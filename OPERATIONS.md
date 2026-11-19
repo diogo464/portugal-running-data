@@ -138,7 +138,13 @@ kept. A manual cleanup Job completed successfully. The first manual scraper Job
 updated six events and pushed its checkpoint, then stopped on the explicit
 `Partidas: 10:00 e 10:15` schedule at Corrida Fim da Europa. That format and its
 entry-limit annotation now have parser support and regression tests. Independent
-API checks confirmed that run's VM and primary IPv4 were both deleted.
+API checks confirmed that run's VM and primary IPv4 were both deleted. A second
+manual run passed that event, skipped the 30 completed records, updated 20 more,
+and pushed another checkpoint. It stopped on Corrida Sporting's pricing label
+`30 de setembro — kit 1 (sócios / não sócios)`, which still needs parser support.
+Its VM was deleted; no managed proxy VMs or newly allocated primary IPs remained.
+All 50 completion stamps pass the updater's completeness checks. The hourly
+cleanup also ran successfully at 11:17 UTC, independently of the manual check.
 
 A successful complete main-dataset sync has not yet been verified. Strict source
 errors still stop the scraper; do not confuse a successful cleanup/pilot or a
