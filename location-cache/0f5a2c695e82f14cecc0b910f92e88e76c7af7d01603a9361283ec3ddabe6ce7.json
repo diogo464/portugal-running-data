@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "request": {
+    "address": "associação vilarinho cima, rua alberto coelho moreira, 229, gandra, paredes, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "229",
+            "short_name": "229",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Vilarinho de Cima",
+            "short_name": "R. Vilarinho de Cima",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Gandra",
+            "short_name": "Gandra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gandra",
+            "short_name": "Gandra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Vilarinho de Cima 229, Gandra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.18139559999999,
+            "lng": -8.4367477
+          },
+          "location_type": "RANGE_INTERPOLATED",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1826756802915,
+              "lng": -8.435419369708496
+            },
+            "southwest": {
+              "lat": 41.1799777197085,
+              "lng": -8.438117330291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "EipSLiBWaWxhcmluaG8gZGUgQ2ltYSAyMjksIEdhbmRyYSwgUG9ydHVnYWwiMRIvChQKEgmfinE6BokkDRGAUjOjrk7ZShDlASoUChIJET5GfwiJJA0RtpclSRgqhrs",
+        "types": [
+          "street_address"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "229",
+            "short_name": "229",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Alberto Coelho Moreira",
+            "short_name": "R. Alberto Coelho Moreira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Gandra",
+            "short_name": "Gandra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gandra",
+            "short_name": "Gandra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4585-248",
+            "short_name": "4585-248",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Alberto Coelho Moreira 229, 4585-248 Gandra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1779818,
+              "lng": -8.4314026
+            },
+            "southwest": {
+              "lat": 41.1776779,
+              "lng": -8.4317684
+            }
+          },
+          "location": {
+            "lat": 41.17783,
+            "lng": -8.4315842
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1791788302915,
+              "lng": -8.430274169708497
+            },
+            "southwest": {
+              "lat": 41.1764808697085,
+              "lng": -8.432972130291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ2QM-gwSJJA0RHsQWbY_lUbo",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Vilarinho de Cima & Rua Alberto Coelho Moreira",
+            "short_name": "R. Vilarinho de Cima & R. Alberto Coelho Moreira",
+            "types": [
+              "intersection"
+            ]
+          },
+          {
+            "long_name": "Gandra",
+            "short_name": "Gandra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gandra",
+            "short_name": "Gandra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Vilarinho de Cima & R. Alberto Coelho Moreira, Gandra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1812202,
+            "lng": -8.4345534
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1825691802915,
+              "lng": -8.433204419708499
+            },
+            "southwest": {
+              "lat": 41.1798712197085,
+              "lng": -8.435902380291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "EkJSLiBWaWxhcmluaG8gZGUgQ2ltYSAmIFIuIEFsYmVydG8gQ29lbGhvIE1vcmVpcmEsIEdhbmRyYSwgUG9ydHVnYWwiZiJkChQKEgltfC7hBYkkDREB3v3Ceja4pxIUChIJbXwu4QWJJA0RAd79wno2uKcaFAoSCRE-Rn8IiSQNEbaXJUkYKoa7GhQKEgkF-Y93A4kkDRFpwhgnjPk-LiIKDWrBixgVQv34-g",
+        "types": [
+          "intersection"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

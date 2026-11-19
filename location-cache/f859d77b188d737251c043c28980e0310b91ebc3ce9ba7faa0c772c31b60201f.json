@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "roma, itália, it",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Roma",
+            "short_name": "Roma",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Roma",
+            "short_name": "Roma",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Roma",
+            "short_name": "RM",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lácio",
+            "short_name": "Lácio",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Roma, Itália",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.0505462,
+              "lng": 12.7302888
+            },
+            "southwest": {
+              "lat": 41.769596,
+              "lng": 12.341707
+            }
+          },
+          "location": {
+            "lat": 41.8967068,
+            "lng": 12.4822025
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 42.0505462,
+              "lng": 12.7302888
+            },
+            "southwest": {
+              "lat": 41.769596,
+              "lng": 12.341707
+            }
+          }
+        },
+        "place_id": "ChIJu46S-ZZhLxMROG5lkwZ3D7k",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

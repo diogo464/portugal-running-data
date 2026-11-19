@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "paseo de la castellana, madrid, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Paseo de la Castellana",
+            "short_name": "P.º de la Castellana",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Madrid",
+            "short_name": "Madrid",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madrid",
+            "short_name": "M",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Comunidad de Madrid",
+            "short_name": "MD",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "28046",
+            "short_name": "28046",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "P.º de la Castellana, 28046 Madrid, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4821187,
+              "lng": -3.683876
+            },
+            "southwest": {
+              "lat": 40.4233887,
+              "lng": -3.6927531
+            }
+          },
+          "location": {
+            "lat": 40.4533402,
+            "lng": -3.6904765
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4821187,
+              "lng": -3.683876
+            },
+            "southwest": {
+              "lat": 40.4233887,
+              "lng": -3.6927531
+            }
+          }
+        },
+        "place_id": "ChIJJSdt_x0pQg0R64zibvuNVxI",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

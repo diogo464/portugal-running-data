@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "benfica, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Benfica",
+            "short_name": "Benfica",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Benfica, Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7590548,
+              "lng": -9.1738533
+            },
+            "southwest": {
+              "lat": 38.7168629,
+              "lng": -9.2198844
+            }
+          },
+          "location": {
+            "lat": 38.7510519,
+            "lng": -9.2026693
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7590548,
+              "lng": -9.1738533
+            },
+            "southwest": {
+              "lat": 38.7168629,
+              "lng": -9.2198844
+            }
+          }
+        },
+        "place_id": "ChIJjyk0Q87MHg0RIEGQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

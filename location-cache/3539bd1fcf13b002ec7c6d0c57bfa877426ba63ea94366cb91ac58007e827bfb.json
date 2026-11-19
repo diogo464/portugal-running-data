@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano de tondela, tondela, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "3460 554",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Parque Urbano de Tondela",
+            "short_name": "Parque Urbano de Tondela",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "121",
+            "short_name": "121",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Comendador Alberto Cardoso Matos",
+            "short_name": "R. Comendador Alberto Cardoso Matos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Tondela e Nandufe",
+            "short_name": "União das freguesias de Tondela e Nandufe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3460-554",
+            "short_name": "3460-554",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Urbano de Tondela, 3460 554, R. Comendador Alberto Cardoso Matos 121, 3460-554 Tondela, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.5192522,
+            "lng": -8.081276299999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5205945302915,
+              "lng": -8.079987469708497
+            },
+            "southwest": {
+              "lat": 40.5178965697085,
+              "lng": -8.082685430291502
+            }
+          }
+        },
+        "place_id": "ChIJL8zUJ9I8Iw0RJkr3BwSvJ3A",
+        "plus_code": {
+          "compound_code": "GW99+PF Tondela, Portugal",
+          "global_code": "8CGHGW99+PF"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

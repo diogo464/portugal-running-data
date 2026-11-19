@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque de jogos do faial, vila verde, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Faial",
+            "short_name": "Faial",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila de Prado",
+            "short_name": "Vila de Prado",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila de Prado",
+            "short_name": "Vila de Prado",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Verde",
+            "short_name": "Vila Verde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4730-458",
+            "short_name": "4730-458",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Faial, 4730-458 Vila de Prado, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.6028062,
+            "lng": -8.4590356
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.6041551802915,
+              "lng": -8.457686619708497
+            },
+            "southwest": {
+              "lat": 41.6014572197085,
+              "lng": -8.460384580291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ6Zi0L9z_JA0RC0SopLH2UFg",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "request": {
+    "address": "toledo a ciudad real, espanha, ciudad real, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cidade Real",
+            "short_name": "Cidade Real",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cidade Real",
+            "short_name": "CR",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castela-Mancha",
+            "short_name": "CM",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cidade Real, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.0062168,
+              "lng": -3.9005951
+            },
+            "southwest": {
+              "lat": 38.9658707,
+              "lng": -3.9533808
+            }
+          },
+          "location": {
+            "lat": 38.9848295,
+            "lng": -3.927377799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0062168,
+              "lng": -3.9005951
+            },
+            "southwest": {
+              "lat": 38.9658707,
+              "lng": -3.9533808
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJTReXPbPcaw0RK5znsegjr-8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Toledo",
+            "short_name": "Toledo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Toledo",
+            "short_name": "TO",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castela-Mancha",
+            "short_name": "CM",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Toledo, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.88605099999999,
+              "lng": -3.9192423
+            },
+            "southwest": {
+              "lat": 39.8383676,
+              "lng": -4.0796176
+            }
+          },
+          "location": {
+            "lat": 39.8681019,
+            "lng": -4.029378299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.88605099999999,
+              "lng": -3.9192423
+            },
+            "southwest": {
+              "lat": 39.8383676,
+              "lng": -4.0796176
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ8f21C60Lag0R_q11auhbf8Y",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

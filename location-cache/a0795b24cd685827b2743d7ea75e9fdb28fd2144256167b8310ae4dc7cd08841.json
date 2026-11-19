@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cais de alcoutim (partida) até sagres (meta), alcoutim, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alcoutim",
+            "short_name": "Alcoutim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alcoutim e Pereiro",
+            "short_name": "União das freguesias de Alcoutim e Pereiro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcoutim",
+            "short_name": "Alcoutim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alcoutim, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.4775176,
+              "lng": -7.4686587
+            },
+            "southwest": {
+              "lat": 37.4653367,
+              "lng": -7.479642499999999
+            }
+          },
+          "location": {
+            "lat": 37.4689817,
+            "lng": -7.4735957
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.4775176,
+              "lng": -7.4686587
+            },
+            "southwest": {
+              "lat": 37.4653367,
+              "lng": -7.479642499999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJowm92zZqEA0RRYMQEvvWKmI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Sagres",
+            "short_name": "Sagres",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sagres",
+            "short_name": "Sagres",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Bispo",
+            "short_name": "Vila do Bpo.",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sagres, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.0712751,
+              "lng": -8.89487
+            },
+            "southwest": {
+              "lat": 36.993499,
+              "lng": -8.997544999999999
+            }
+          },
+          "location": {
+            "lat": 37.0168316,
+            "lng": -8.940585800000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0712751,
+              "lng": -8.89487
+            },
+            "southwest": {
+              "lat": 36.993499,
+              "lng": -8.997544999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJLRpr0hdMGw0RULeQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

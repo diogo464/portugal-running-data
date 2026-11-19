@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque das azenhas de ouca, vagos, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "5",
+            "short_name": "5",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua da Fonte",
+            "short_name": "R. da Fonte",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ouca",
+            "short_name": "Ouca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ouca",
+            "short_name": "Ouca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vagos",
+            "short_name": "Vagos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3840-303",
+            "short_name": "3840-303",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. da Fonte 5, 3840-303 Ouca, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.518391,
+            "lng": -8.6539752
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.51990998029149,
+              "lng": -8.652418719708498
+            },
+            "southwest": {
+              "lat": 40.5172120197085,
+              "lng": -8.655116680291503
+            }
+          }
+        },
+        "place_id": "ChIJNbhAUtGkIw0Rqn0h-Hyo0DM",
+        "plus_code": {
+          "compound_code": "G89W+9C Ouca, Portugal",
+          "global_code": "8CGHG89W+9C"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

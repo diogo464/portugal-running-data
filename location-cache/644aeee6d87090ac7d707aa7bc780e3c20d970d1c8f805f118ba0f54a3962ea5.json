@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque empresarial do camporês (centro de negócios de ansião), ansião, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "N237",
+            "short_name": "N237",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Chão de Couce",
+            "short_name": "Chão de Couce",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Chão de Couce",
+            "short_name": "Chão de Couce",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ansião",
+            "short_name": "Ansião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "N237, Chão de Couce, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.9158841,
+            "lng": -8.3981307
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9172651802915,
+              "lng": -8.396784619708496
+            },
+            "southwest": {
+              "lat": 39.9145672197085,
+              "lng": -8.399482580291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJRatBF1OJIg0R9EztKwEjmWw",
+        "plus_code": {
+          "compound_code": "WJ82+9P Chão de Couce, Portugal",
+          "global_code": "8CFHWJ82+9P"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Empresarial do Camporês,",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Chão de Couce",
+            "short_name": "Chão de Couce",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Chão de Couce",
+            "short_name": "Chão de Couce",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ansião",
+            "short_name": "Ansião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3240-465",
+            "short_name": "3240-465",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Empresarial do Camporês,, 3240-465 Chão de Couce, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.9187904,
+            "lng": -8.3998565
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9199133302915,
+              "lng": -8.397952269708496
+            },
+            "southwest": {
+              "lat": 39.9172153697085,
+              "lng": -8.4006502302915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJL7tTZVSJIg0RFcYLIfolF58",
+        "plus_code": {
+          "compound_code": "WJ92+G3 Chão de Couce, Portugal",
+          "global_code": "8CFHWJ92+G3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia de santa bárbara de nexe (estrada da relva 8), faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estrada da Relva 8, Poço de Mouro",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Santa Bárbara de Nexe",
+            "short_name": "Santa Bárbara de Nexe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8005-517",
+            "short_name": "8005-517",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Estrada da Relva 8, Poço de Mouro, 8005-517, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.1036155,
+            "lng": -7.959675099999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1049522302915,
+              "lng": -7.958220219708497
+            },
+            "southwest": {
+              "lat": 37.1022542697085,
+              "lng": -7.960918180291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ83iSnG5MGw0RSDvIWOvsBzE",
+        "plus_code": {
+          "compound_code": "423R+C4 Santa Bárbara de Nexe, Portugal",
+          "global_code": "8C9J423R+C4"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

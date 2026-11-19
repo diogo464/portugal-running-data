@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "request": {
+    "address": "frente ribeirinha / parque urbano do seixal, seixal, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Urbano do Seixal",
+            "short_name": "Parque Urbano do Seixal",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Avenida Albano Narciso Pereira",
+            "short_name": "Av. Albano Narciso Pereira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias do Seixal, Arrentela e Aldeia de Paio Pires",
+            "short_name": "União das freguesias do Seixal, Arrentela e Aldeia de Paio Pires",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2840-467",
+            "short_name": "2840-467",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Urbano do Seixal, Av. Albano Narciso Pereira, 2840-467 Seixal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6425147,
+            "lng": -9.1027981
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.64263398029151,
+              "lng": -9.101251999999999
+            },
+            "southwest": {
+              "lat": 38.63993601970851,
+              "lng": -9.105885299999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJMT_bnYU1GQ0RQIVln5nxmVI",
+        "plus_code": {
+          "compound_code": "JVVW+2V Seixal, Portugal",
+          "global_code": "8CCGJVVW+2V"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

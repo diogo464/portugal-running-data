@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "request": {
+    "address": "passeio d. luís i, cascais, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Passeio de Dom Luís I",
+            "short_name": "Passeio de Dom Luís I",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Centro Historico",
+            "short_name": "Centro Historico",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cascais",
+            "short_name": "Cascais",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Cascais e Estoril",
+            "short_name": "União das freguesias de Cascais e Estoril",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cascais",
+            "short_name": "Cascais",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2750-427",
+            "short_name": "2750-427",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Passeio de Dom Luís I, Centro Historico, 2750-427 Cascais, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.69751189999999,
+              "lng": -9.4194421
+            },
+            "southwest": {
+              "lat": 38.6965755,
+              "lng": -9.420483299999999
+            }
+          },
+          "location": {
+            "lat": 38.6968936,
+            "lng": -9.4202998
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.69839268029149,
+              "lng": -9.418613719708498
+            },
+            "southwest": {
+              "lat": 38.6956947197085,
+              "lng": -9.421311680291502
+            }
+          }
+        },
+        "place_id": "ChIJs5Qa3y7EHg0RbOtJ52EYawg",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

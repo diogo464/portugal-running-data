@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "camarneira, cantanhede, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Camarneira",
+            "short_name": "Camarneira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Camarneira",
+            "short_name": "Camarneira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cantanhede",
+            "short_name": "Cantanhede",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Camarneira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4321594,
+              "lng": -8.5739603
+            },
+            "southwest": {
+              "lat": 40.3946729,
+              "lng": -8.6189524
+            }
+          },
+          "location": {
+            "lat": 40.4160724,
+            "lng": -8.597322199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4321594,
+              "lng": -8.5739603
+            },
+            "southwest": {
+              "lat": 40.3946729,
+              "lng": -8.6189524
+            }
+          }
+        },
+        "place_id": "ChIJ59GzK-uuIw0RDyB9ziXPMmU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

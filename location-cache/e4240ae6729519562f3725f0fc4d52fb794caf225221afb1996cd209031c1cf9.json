@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia da tocha, cantanhede, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia da Tocha",
+            "short_name": "Praia da Tocha",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Tocha",
+            "short_name": "Tocha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tocha",
+            "short_name": "Tocha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cantanhede",
+            "short_name": "Cantanhede",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3060-689",
+            "short_name": "3060-689",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia da Tocha, 3060-689 Tocha, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.329199,
+            "lng": -8.8418814
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3305479802915,
+              "lng": -8.840532419708497
+            },
+            "southwest": {
+              "lat": 40.3278500197085,
+              "lng": -8.843230380291502
+            }
+          }
+        },
+        "place_id": "ChIJg27IhoPKIw0RcNx_T8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

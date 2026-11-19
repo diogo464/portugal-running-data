@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estremoz, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estremoz",
+            "short_name": "Estremoz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Estremoz (Santa Maria e Santo André)",
+            "short_name": "União das freguesias de Estremoz (Santa Maria e Santo André)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estremoz",
+            "short_name": "Estremoz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Estremoz, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8942457,
+              "lng": -7.527478599999999
+            },
+            "southwest": {
+              "lat": 38.791048,
+              "lng": -7.653573799999999
+            }
+          },
+          "location": {
+            "lat": 38.8425123,
+            "lng": -7.588837799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8942457,
+              "lng": -7.527478599999999
+            },
+            "southwest": {
+              "lat": 38.791048,
+              "lng": -7.653573799999999
+            }
+          }
+        },
+        "place_id": "ChIJ21mj6kBvFw0R_RDEecWRv_U",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

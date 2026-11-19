@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "zegama, gipuzkoa (país basco), espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Zegama",
+            "short_name": "Zegama",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guipúscoa",
+            "short_name": "SS",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "País Basco",
+            "short_name": "PV",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "20215",
+            "short_name": "20215",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "20215 Zegama, Guipúscoa, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.9800172,
+              "lng": -2.287587
+            },
+            "southwest": {
+              "lat": 42.97092079999999,
+              "lng": -2.2953562
+            }
+          },
+          "location": {
+            "lat": 42.9759169,
+            "lng": -2.2909896
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 42.9800172,
+              "lng": -2.287587
+            },
+            "southwest": {
+              "lat": 42.97092079999999,
+              "lng": -2.2953562
+            }
+          }
+        },
+        "place_id": "ChIJs2e5jMc6UA0R4K40IUCnpoo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "capela de são pedro no passeio das romeirinhas, santiago do cacém, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "4",
+            "short_name": "4",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Estrada de Vale Matanças",
+            "short_name": "Est de Vale Matanças",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra",
+            "short_name": "União das freguesias de Santiago do Cacém, Santa Cruz e São Bartolomeu da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Est de Vale Matanças 4, Santiago do Cacém, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.0158454,
+            "lng": -8.6996335
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.01734828029149,
+              "lng": -8.698503819708497
+            },
+            "southwest": {
+              "lat": 38.01465031970849,
+              "lng": -8.701201780291502
+            }
+          }
+        },
+        "place_id": "ChIJn5tx5qHHGw0RRu911fJsK-g",
+        "plus_code": {
+          "compound_code": "2882+84 Santiago do Cacém, Portugal",
+          "global_code": "8CCH2882+84"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

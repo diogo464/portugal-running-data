@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santuário de nossa senhora da ouvida, monteiras, castro daire, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Monteiras",
+            "short_name": "Monteiras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Monteiras",
+            "short_name": "Monteiras",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Monteiras, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.9473553,
+            "lng": -7.897938099999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9483574802915,
+              "lng": -7.895930069708498
+            },
+            "southwest": {
+              "lat": 40.9456595197085,
+              "lng": -7.898628030291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJs4U_C8FWIw0RXJqjx45W0FE",
+        "plus_code": {
+          "compound_code": "W4W2+WR Monteiras, Portugal",
+          "global_code": "8CGJW4W2+WR"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

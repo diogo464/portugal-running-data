@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça da canção, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Inês de Castro",
+            "short_name": "Av. Inês de Castro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santa Clara e Castelo Viegas",
+            "short_name": "União das freguesias de Santa Clara e Castelo Viegas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Inês de Castro, Coimbra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2039608,
+            "lng": -8.4308967
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2051575302915,
+              "lng": -8.430040469708498
+            },
+            "southwest": {
+              "lat": 40.2024595697085,
+              "lng": -8.432738430291502
+            }
+          }
+        },
+        "place_id": "ChIJHwQQkKj5Ig0RXz5cR6qgo9w",
+        "plus_code": {
+          "compound_code": "6H39+HJ Coimbra, Portugal",
+          "global_code": "8CGH6H39+HJ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

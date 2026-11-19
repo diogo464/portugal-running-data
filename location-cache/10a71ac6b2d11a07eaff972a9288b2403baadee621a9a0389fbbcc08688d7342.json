@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça do império (belém), lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça do Império",
+            "short_name": "Praça do Império",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Restelo",
+            "short_name": "Restelo",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Belém",
+            "short_name": "Belém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1400-206",
+            "short_name": "1400-206",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça do Império, Restelo, 1400-206 Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6977763,
+              "lng": -9.2046163
+            },
+            "southwest": {
+              "lat": 38.6962857,
+              "lng": -9.2085974
+            }
+          },
+          "location": {
+            "lat": 38.6971694,
+            "lng": -9.2063788
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6983799802915,
+              "lng": -9.2046163
+            },
+            "southwest": {
+              "lat": 38.6956820197085,
+              "lng": -9.2085974
+            }
+          }
+        },
+        "place_id": "ChIJs5HEV0PLHg0RlS1C-XSH7rY",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

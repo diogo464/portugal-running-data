@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "nisa, portalegre, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Nisa",
+            "short_name": "Nisa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Espírito Santo, Nossa Senhora da Graça e São Simão",
+            "short_name": "União das freguesias de Espírito Santo, Nossa Sra. da Graça e São Simão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nisa",
+            "short_name": "Nisa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Nisa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.5219651,
+              "lng": -7.636097599999999
+            },
+            "southwest": {
+              "lat": 39.5052979,
+              "lng": -7.660123500000001
+            }
+          },
+          "location": {
+            "lat": 39.5152954,
+            "lng": -7.6490125
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5219651,
+              "lng": -7.636097599999999
+            },
+            "southwest": {
+              "lat": 39.5052979,
+              "lng": -7.660123500000001
+            }
+          }
+        },
+        "place_id": "ChIJwyzkX6_xFw0RFsuiAvPjOAg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

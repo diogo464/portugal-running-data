@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua de olivença (parque de transição na rua pedro álvares cabral), barcelos, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Pedro Álvares Cabral",
+            "short_name": "R. Pedro Álvares Cabral",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Pedro Álvares Cabral, Barcelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.54094070000002,
+              "lng": -8.6119718
+            },
+            "southwest": {
+              "lat": 41.53870439999997,
+              "lng": -8.6125397
+            }
+          },
+          "location": {
+            "lat": 41.5396614,
+            "lng": -8.6122755
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.54117153029149,
+              "lng": -8.610906769708498
+            },
+            "southwest": {
+              "lat": 41.53847356970849,
+              "lng": -8.613604730291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "EixSLiBQZWRybyDDgWx2YXJlcyBDYWJyYWwsIEJhcmNlbG9zLCBQb3J0dWdhbCIuKiwKFAoSCUUO_k60UyQNEZpSqSnCY0N5EhQKEgkVF4lPM1IkDRFuR39j2z-xuw",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Olivença",
+            "short_name": "R. Olivença",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Olivença, Barcelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.53966140000002,
+              "lng": -8.6095167
+            },
+            "southwest": {
+              "lat": 41.53652909999998,
+              "lng": -8.612275499999999
+            }
+          },
+          "location": {
+            "lat": 41.5378465,
+            "lng": -8.6111596
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.53966140000002,
+              "lng": -8.6095167
+            },
+            "southwest": {
+              "lat": 41.53652909999998,
+              "lng": -8.612275499999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "EiBSLiBPbGl2ZW7Dp2EsIEJhcmNlbG9zLCBQb3J0dWdhbCIuKiwKFAoSCQ9YA0y0UyQNEYLKvN0PG_szEhQKEgkVF4lPM1IkDRFuR39j2z-xuw",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

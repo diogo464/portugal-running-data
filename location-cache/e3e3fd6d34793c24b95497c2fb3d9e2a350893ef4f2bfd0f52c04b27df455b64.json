@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro de estágio do fc alverca, vila franca de xira, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "2615",
+            "short_name": "2615",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua César Augusto Gonçalves Ferreira",
+            "short_name": "R. César Augusto Gonçalves Ferreira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Alverca do Ribatejo",
+            "short_name": "Alverca do Ribatejo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alverca do Ribatejo e Sobralinho",
+            "short_name": "União das freguesias de Alverca do Ribatejo e Sobralinho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca de Xira",
+            "short_name": "Vila Franca de Xira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2615-391",
+            "short_name": "2615-391",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. César Augusto Gonçalves Ferreira 2615, 2615-391 Alverca do Ribatejo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.89788,
+            "lng": -9.0350158
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8992265802915,
+              "lng": -9.033319819708499
+            },
+            "southwest": {
+              "lat": 38.8965286197085,
+              "lng": -9.036017780291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJfaQgOMgoGQ0RxcilUwV-0C0",
+        "plus_code": {
+          "compound_code": "VXX7+5X Alverca do Ribatejo, Portugal",
+          "global_code": "8CCGVXX7+5X"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

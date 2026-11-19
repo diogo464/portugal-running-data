@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede do grupo desportivo de lousa (rua heróis do ultramar, lousa), loures, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Heróis do Ultramar",
+            "short_name": "R. Heróis do Ultramar",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lousa",
+            "short_name": "Lousa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lousa",
+            "short_name": "Lousa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2670-759",
+            "short_name": "2670-759",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Heróis do Ultramar, 2670-759 Lousa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.8898021,
+            "lng": -9.207754999999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.89118388029149,
+              "lng": -9.206358219708498
+            },
+            "southwest": {
+              "lat": 38.8884859197085,
+              "lng": -9.209056180291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJUQawENHVHg0RAcJez0_dO28",
+        "plus_code": {
+          "compound_code": "VQQR+WV Lousa, Portugal",
+          "global_code": "8CCGVQQR+WV"
+        },
+        "types": [
+          "establishment",
+          "gym",
+          "health",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

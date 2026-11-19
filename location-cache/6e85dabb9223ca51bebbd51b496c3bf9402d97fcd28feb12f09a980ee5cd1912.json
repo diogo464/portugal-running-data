@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida senhora do pranto, nº 20, ílhavo, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "20",
+            "short_name": "20",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida Nossa Senhora do Pranto",
+            "short_name": "Av. Nossa Sra. do Pranto",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ílhavo",
+            "short_name": "Ílhavo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ílhavo (São Salvador)",
+            "short_name": "Ílhavo (São Salvador)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ílhavo",
+            "short_name": "Ílhavo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Nossa Sra. do Pranto 20, Ílhavo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.5983916,
+            "lng": -8.6633405
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5997448302915,
+              "lng": -8.661995169708499
+            },
+            "southwest": {
+              "lat": 40.59704686970851,
+              "lng": -8.664693130291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJW5-oeSy9Iw0R8kmkDDt8t70",
+        "plus_code": {
+          "compound_code": "H8XP+9M Ílhavo, Portugal",
+          "global_code": "8CGHH8XP+9M"
+        },
+        "types": [
+          "street_address"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

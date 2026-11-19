@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "av. camilo tavares de matos (vale de cambra), vale de cambra, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Camilo Tavares Matos",
+            "short_name": "Av. Camilo Tavares Matos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vale de Cambra",
+            "short_name": "Vale de Cambra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vale de Cambra",
+            "short_name": "Vale de Cambra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Camilo Tavares Matos, Vale de Cambra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.8515889,
+              "lng": -8.393753199999999
+            },
+            "southwest": {
+              "lat": 40.8458877,
+              "lng": -8.3944383
+            }
+          },
+          "location": {
+            "lat": 40.8485827,
+            "lng": -8.3940209
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8515889,
+              "lng": -8.392746769708497
+            },
+            "southwest": {
+              "lat": 40.8458877,
+              "lng": -8.395444730291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJMbozmSl6Iw0RtHZFk-BjxCs",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

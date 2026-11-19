@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "covas de ferro, sintra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Covas de Ferro",
+            "short_name": "Covas de Ferro",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Almargem do Bispo",
+            "short_name": "Almargem do Bpo.",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar",
+            "short_name": "União das freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2715-311",
+            "short_name": "2715-311",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Covas de Ferro, 2715-311 Almargem do Bpo., Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.864331,
+            "lng": -9.2487985
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8656799802915,
+              "lng": -9.247449519708498
+            },
+            "southwest": {
+              "lat": 38.8629820197085,
+              "lng": -9.250147480291503
+            }
+          }
+        },
+        "place_id": "ChIJYSqSkovTHg0R8pvM077rACY",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

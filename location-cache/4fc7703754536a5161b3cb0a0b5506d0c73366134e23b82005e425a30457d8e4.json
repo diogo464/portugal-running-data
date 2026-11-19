@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "câmara municipal de nordeste, ilha de são miguel, nordeste, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "22",
+            "short_name": "22",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Jorge M. Reis Machado",
+            "short_name": "R. Jorge M. Reis Machado",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Nordeste",
+            "short_name": "Nordeste",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nordeste",
+            "short_name": "Nordeste",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nordeste",
+            "short_name": "Nordeste",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Jorge M. Reis Machado 22, Nordeste, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.8325447,
+            "lng": -25.1464941
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.83384523029149,
+              "lng": -25.1451836697085
+            },
+            "southwest": {
+              "lat": 37.8311472697085,
+              "lng": -25.1478816302915
+            }
+          }
+        },
+        "place_id": "ChIJh_FHb4MdXQsRvzSRVgKD-qY",
+        "plus_code": {
+          "compound_code": "RVM3+2C Nordeste, Portugal",
+          "global_code": "899PRVM3+2C"
+        },
+        "types": [
+          "city_hall",
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

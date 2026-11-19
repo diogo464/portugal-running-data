@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo espírito santo, bucelas, loures, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo Espírito Santo",
+            "short_name": "Largo Espírito Santo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Bucelas",
+            "short_name": "Bucelas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bucelas",
+            "short_name": "Bucelas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Espírito Santo, Bucelas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9010178,
+              "lng": -9.1182923
+            },
+            "southwest": {
+              "lat": 38.9003806,
+              "lng": -9.1196755
+            }
+          },
+          "location": {
+            "lat": 38.9007311,
+            "lng": -9.1189962
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.90204818029149,
+              "lng": -9.117634919708498
+            },
+            "southwest": {
+              "lat": 38.8993502197085,
+              "lng": -9.120332880291503
+            }
+          }
+        },
+        "place_id": "ChIJdarjE-orGQ0RMpPFRMsGYHA",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

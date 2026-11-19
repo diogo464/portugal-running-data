@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pombal, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Leiria, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.798205,
+              "lng": -8.7350657
+            },
+            "southwest": {
+              "lat": 39.70991799999999,
+              "lng": -8.8768517
+            }
+          },
+          "location": {
+            "lat": 39.74953310000001,
+            "lng": -8.807682999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.798205,
+              "lng": -8.7350657
+            },
+            "southwest": {
+              "lat": 39.70991799999999,
+              "lng": -8.8768517
+            }
+          }
+        },
+        "place_id": "ChIJubLJNBVzIg0RbDzUOSeDr00",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rua de Pombal",
+            "short_name": "R. de Pombal",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Marrazes",
+            "short_name": "Marrazes",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Marrazes e Barosa",
+            "short_name": "União das freguesias de Marrazes e Barosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2415-396",
+            "short_name": "2415-396",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. de Pombal, 2415-396 Marrazes, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7535393,
+              "lng": -8.8100068
+            },
+            "southwest": {
+              "lat": 39.7521351,
+              "lng": -8.8106526
+            }
+          },
+          "location": {
+            "lat": 39.7528425,
+            "lng": -8.810259
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7541861802915,
+              "lng": -8.808980719708497
+            },
+            "southwest": {
+              "lat": 39.7514882197085,
+              "lng": -8.811678680291502
+            }
+          }
+        },
+        "place_id": "ChIJU2KRQxRzIg0RnI4KTAawgOw",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Marquês de Pombal",
+            "short_name": "Av. Marquês de Pombal",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "short_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Marquês de Pombal, Leiria, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7407657,
+              "lng": -8.802515399999999
+            },
+            "southwest": {
+              "lat": 39.7390149,
+              "lng": -8.8090596
+            }
+          },
+          "location": {
+            "lat": 39.7397565,
+            "lng": -8.8059283
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7412392802915,
+              "lng": -8.802515399999999
+            },
+            "southwest": {
+              "lat": 39.7385413197085,
+              "lng": -8.8090596
+            }
+          }
+        },
+        "place_id": "ChIJ4SahnW9zIg0R2_r0Agl0FKw",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

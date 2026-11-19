@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "varsóvia, polónia, pl",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Varsóvia",
+            "short_name": "Varsóvia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Warsaw",
+            "short_name": "Warsaw",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Voivodia da Mazóvia",
+            "short_name": "Voivodia da Mazóvia",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Polônia",
+            "short_name": "PL",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Varsóvia, Polônia",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 52.36815379999999,
+              "lng": 21.2711512
+            },
+            "southwest": {
+              "lat": 52.0978499,
+              "lng": 20.8516883
+            }
+          },
+          "location": {
+            "lat": 52.2296756,
+            "lng": 21.0122287
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 52.36815379999999,
+              "lng": 21.2711512
+            },
+            "southwest": {
+              "lat": 52.0978499,
+              "lng": 20.8516883
+            }
+          }
+        },
+        "place_id": "ChIJAZ-GmmbMHkcR_NPqiCq-8HI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cidade do cabo, áfrica do sul, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cidade do Cabo",
+            "short_name": "Cidade do Cabo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Município metropolitano da Cidade do Cabo",
+            "short_name": "Município metropolitano da Cidade do Cabo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cabo Ocidental",
+            "short_name": "WC",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "África do Sul",
+            "short_name": "ZA",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cidade do Cabo, África do Sul",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": -33.47127,
+              "lng": 19.00467
+            },
+            "southwest": {
+              "lat": -34.3598061,
+              "lng": 18.3074488
+            }
+          },
+          "location": {
+            "lat": -33.922087,
+            "lng": 18.4231418
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": -33.47127,
+              "lng": 19.00467
+            },
+            "southwest": {
+              "lat": -34.3598061,
+              "lng": 18.3074488
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ1-4miA9QzB0Rh6ooKPzhf2g",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

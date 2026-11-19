@@ -1,0 +1,423 @@
+"""Strict parsers for the event page's race cards and registration price phases.
+
+Unknown layouts and malformed calendar dates are errors. Non-calendar pricing
+conditions remain source text with null boundaries; no deadlines are invented.
+"""
+
+from __future__ import annotations
+
+import re
+import unicodedata
+from datetime import date, time
+from typing import Any
+
+from bs4 import Tag
+
+
+MONTHS = {
+    "jan": 1, "janeiro": 1, "fev": 2, "fevereiro": 2,
+    "mar": 3, "marco": 3, "abr": 4, "abril": 4,
+    "mai": 5, "maio": 5, "jun": 6, "junho": 6,
+    "jul": 7, "julho": 7, "ago": 8, "agosto": 8,
+    "set": 9, "setembro": 9, "out": 10, "outubro": 10,
+    "nov": 11, "novembro": 11, "dez": 12, "dezembro": 12,
+}
+
+
+def normalized(value: str) -> str:
+    value = unicodedata.normalize("NFKD", value.casefold())
+    return " ".join("".join(c for c in value if not unicodedata.combining(c)).split())
+
+
+def text(element: Tag) -> str:
+    return " ".join(element.get_text(" ", strip=True).split())
+
+
+def parse_date_parts(value: str) -> tuple[int, int, int | None]:
+    """Read day, month, and optional year; validate the date after resolving its year."""
+    source = value
+    value = normalized(value)
+    iso = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", value)
+    if iso:
+        year, month, day = map(int, iso.groups())
+        return day, month, year
+    numeric = re.fullmatch(r"(\d{1,2})/(\d{1,2})(?:/(\d{4}))?", value)
+    written = re.fullmatch(r"(\d{1,2}) (?:de )?([a-z]+)\.?(?: (?:de )?(\d{4}))?", value)
+    if numeric:
+        day, month, year = numeric.groups()
+        month = int(month)
+    elif written:
+        day, month_name, year = written.groups()
+        if month_name not in MONTHS:
+            raise ValueError(f"Unknown month in {source!r}")
+        month = MONTHS[month_name]
+    else:
+        raise ValueError(f"Unsupported date {source!r}")
+    return int(day), month, int(year) if year is not None else None
+
+
+def parse_portuguese_date(value: str, reference: date | None, *, deadline: bool = False) -> str:
+    """Resolve yearless race dates in the event year, deadlines on/before the race.
+
+    A yearless deadline uses its most recent occurrence on/before the reference date.
+    An explicit year is always retained. No date ranges or natural-language guesses.
+    """
+    day, month, year = parse_date_parts(value)
+    if year is None:
+        if reference is None:
+            raise ValueError(f"Date {value!r} has no year and no event date for context")
+        year = reference.year
+        if deadline and (month, day) > (reference.month, reference.day):
+            year -= 1
+    return date(year, month, day).isoformat()
+
+
+def parse_start_time(value: str) -> str:
+    match = re.fullmatch(r"(\d{1,2})[:h](\d{2})", value.strip())
+    if not match:
+        raise ValueError(f"Unsupported start time {value!r}")
+    hour, minute = map(int, match.groups())
+    return time(hour, minute).strftime("%H:%M")
+
+
+def extract_subevent_name(info: Tag) -> str:
+    names = info.find_all("strong", recursive=False)
+    if len(names) != 1 or not text(names[0]):
+        raise ValueError(f"Expected one nonempty race name: {text(info)!r}")
+    return text(names[0])
+
+
+def is_elevation_annotation(value: str) -> bool:
+    """Recognize one or two metre values, not dates, times, or prices."""
+    metres = r"\+?\d+(?:[.,]\d+)?\s*m"
+    pattern = rf"(?:⛰️ )?{metres}(?:\s*/\s*{metres})? D\+(?: / volta| / Grau [1-9]\d*(?: ATRP)?)?"
+    return (re.fullmatch(pattern, value) is not None
+            or re.fullmatch(rf"(?:⛰️ )?D\+\s*{metres}", value) is not None)
+
+
+def read_schedule(info: Tag) -> dict[str, str]:
+    """Recognize schedule components; time limits/aid details are not start times."""
+    if any(value.strip() for value in info.find_all(string=True, recursive=False)):
+        raise ValueError(f"Unparsed text outside race-heading fields: {text(info)!r}")
+    parts = {}
+    name_seen = False
+    for element in info.find_all(recursive=False):
+        if element.name == "strong":
+            name_seen = True
+            continue
+        if not name_seen:
+            if element.name != "span":
+                raise ValueError(f"Unknown race heading element: {element.name}")
+            continue  # The category badge is not part of the requested schedule.
+        for component in text(element).split("•"):
+            component = component.strip()
+            if is_elevation_annotation(component):
+                continue  # Recognized elevation annotation, not a date or start time.
+            if component.startswith("⛰️ Dificuldade "):
+                continue  # Recognized course difficulty, not part of the schedule.
+            prefixes = {
+                "📅": "date", "⏰ Partida:": "time",
+                "⏱️ Limite:": "time_limit", "💧 Abastecimentos:": "aid_stations",
+                "🎒 Material Obrigatório:": "required_equipment",
+            }
+            for prefix, key in prefixes.items():
+                if component.startswith(prefix):
+                    value = component[len(prefix):].strip()
+                    if not value or key in parts:
+                        raise ValueError(f"Empty/duplicate schedule component {component!r}")
+                    parts[key] = value
+                    break
+            else:
+                raise ValueError(f"Unknown schedule component {component!r}")
+    return parts
+
+
+def extract_subevent_date(schedule: dict[str, str], reference: date | None) -> str | None:
+    if "date" not in schedule:
+        return None
+    return parse_portuguese_date(schedule["date"], reference)
+
+
+def extract_schedule_dates(schedule: dict[str, str], reference: date | None) -> dict[str, Any]:
+    value = schedule.get("date")
+    pair = re.fullmatch(r"(.+?) (a|e) (.+)", normalized(value)) if value else None
+    if pair is None:
+        return {"date": extract_subevent_date(schedule, reference)}
+    start, end = date_range_bounds(pair[1], pair[3], reference, deadline=False)
+    result: dict[str, Any] = {"date": start, "date_end": end}
+    if pair[2] == "e":
+        result["dates"] = [start, end]
+    return result
+
+
+def extract_subevent_time(schedule: dict[str, str]) -> str | None:
+    if "time" not in schedule:
+        return None
+    return parse_start_time(schedule["time"])
+
+
+def date_range_bounds(start_text: str, end_text: str, reference: date | None, *, deadline: bool) -> tuple[str, str]:
+    """Resolve explicit/shared-month endpoints, using race or pricing year semantics."""
+    start_text = re.sub(r"^de\s+", "", normalized(start_text))
+    end_day, end_month, end_year = parse_date_parts(end_text)
+    if re.fullmatch(r"\d{1,2}", start_text):
+        start_day, start_month, start_year = int(start_text), end_month, end_year
+        if start_day > end_day:
+            raise ValueError(f"Reversed shared-month range: {start_text!r} a {end_text!r}")
+    else:
+        start_day, start_month, start_year = parse_date_parts(start_text)
+    if not deadline and start_year is None and end_year is None:
+        if reference is None:
+            raise ValueError("Race dates have no year and no event date for context")
+        start_year = reference.year
+        end_year = start_year + ((end_month, end_day) < (start_month, start_day))
+    if end_year is None:
+        if start_year is not None:
+            # An explicit start year anchors a yearless end, including New Year.
+            end_year = start_year
+            if (end_month, end_day) < (start_month, start_day):
+                end_year += 1
+        else:
+            end_year = date.fromisoformat(parse_portuguese_date(end_text, reference, deadline=True)).year
+    if start_year is None:
+        # An explicit/resolved end year anchors the nearest preceding start.
+        start_year = end_year
+        if (start_month, start_day) > (end_month, end_day):
+            start_year -= 1
+    start = date(start_year, start_month, start_day)
+    end = date(end_year, end_month, end_day)
+    if start > end:
+        raise ValueError(f"Reversed pricing range: {start_text!r} a {end_text!r}")
+    return start.isoformat(), end.isoformat()
+
+
+def parse_pricing_range(start_text: str, end_text: str, reference: date | None) -> dict[str, Any]:
+    start, end = date_range_bounds(start_text, end_text, reference, deadline=True)
+    return {"after": start, "until": end, "after_inclusive": True}
+
+
+def parse_pricing_condition(value: str, reference: date | None, *, name: str | None = None) -> dict[str, Any]:
+    """Accept explicit cutoffs/ranges; a cutoff may also be written in the label."""
+    condition = normalized(value)
+    boundary = re.fullmatch(r"(ate|apos) (.+)", condition)
+    date_range = re.fullmatch(r"(.+?) a (.+)", condition)
+    label_boundary = re.fullmatch(r"(ate|apos) (.+)", normalized(name)) if name else None
+    if boundary:
+        key = "until" if boundary[1] == "ate" else "after"
+        result = {key: parse_portuguese_date(boundary[2], reference, deadline=True)}
+    elif date_range:
+        result = parse_pricing_range(date_range[1], date_range[2], reference)
+    elif label_boundary:
+        # E.g. 'Até 18 de Outubro: ... (18/10/2026)' has an explicit inclusive cutoff.
+        key = "until" if label_boundary[1] == "ate" else "after"
+        result = {key: parse_portuguese_date(value, reference, deadline=True)}
+    else:
+        raise ValueError(f"Unsupported pricing condition: {value!r}")
+    if label_boundary:
+        key = "until" if label_boundary[1] == "ate" else "after"
+        if key not in result or (key == "after" and result.get("after_inclusive")):
+            raise ValueError(f"Conflicting pricing cutoff: {name!r} and {value!r}")
+        label_date = parse_portuguese_date(label_boundary[2], date.fromisoformat(result[key]), deadline=True)
+        if label_date != result[key]:
+            raise ValueError(f"Conflicting pricing dates: {name!r} and {value!r}")
+    return result
+
+
+def split_pricing_label(value: str) -> tuple[str | None, str]:
+    """Separate an optional phase label without splitting colons in price notes."""
+    depth = 0
+    for index, character in enumerate(value):
+        if character == "(":
+            depth += 1
+        elif character == ")":
+            depth -= 1
+        elif character == ":" and depth == 0:
+            return value[:index].strip(), value[index + 1:].strip()
+    return None, value.strip()
+
+
+def trailing_pricing_note(value: str) -> tuple[str, str | None]:
+    """Split only the final outer parentheses, retaining nested notes intact."""
+    depth = 0
+    start = None
+    for index, character in enumerate(value):
+        if character == "(":
+            if depth == 0:
+                start = index
+            depth += 1
+        elif character == ")":
+            depth -= 1
+            if depth < 0:
+                raise ValueError(f"Unbalanced pricing parentheses: {value!r}")
+    if depth:
+        raise ValueError(f"Unbalanced pricing parentheses: {value!r}")
+    if value.endswith(")") and start is not None:
+        return value[:start].strip(), value[start + 1:-1].strip()
+    return value, None
+
+
+def looks_like_calendar_date(value: str) -> bool:
+    """Distinguish date syntax from relative/capacity conditions before parsing."""
+    value = normalized(value)
+    if re.match(r"\d{4}-|\d{1,2}/", value):
+        return True
+    written = re.match(r"\d{1,2} (?P<de>de )?(?P<month>[a-z]+)\.?(?P<year> (?:de )?\d{4})?", value)
+    if not written:
+        return False
+    # A known month or explicit date grammar distinguishes dates from "20 atletas".
+    return written["month"] in MONTHS or bool(written["de"] or written["year"])
+
+
+def has_calendar_condition(value: str, name: str | None) -> bool:
+    condition = normalized(value)
+    boundary = re.fullmatch(r"(?:ate|apos) (.+)", condition)
+    if boundary:
+        return looks_like_calendar_date(boundary[1])
+    if condition.endswith(" a") and looks_like_calendar_date(condition[:-2]):
+        return True
+    if " a " in condition:
+        start, end = condition.split(" a ", 1)
+        return looks_like_calendar_date(re.sub(r"^de\s+", "", start)) or looks_like_calendar_date(end)
+    if condition.startswith("a ") and looks_like_calendar_date(condition[2:]):
+        return True  # An incomplete explicit range is invalid, not an undated offer.
+    label = re.fullmatch(r"(?:ate|apos) (.+)", normalized(name)) if name else None
+    return bool(label and looks_like_calendar_date(label[1]) and looks_like_calendar_date(condition))
+
+
+def pricing_date_prefix(value: str, *, shared_day: bool = False) -> tuple[str, str]:
+    if shared_day and re.fullmatch(r"\d{1,2}", value):
+        return value, ""
+    pattern = (r"\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}(?:/\d{4})?"
+               r"|\d{1,2} (?:de )?[a-z]+\.?(?: (?:de )?\d{4})?")
+    match = re.match(rf"(?:{pattern})(?=$|[\s(])", value)
+    if match is None:
+        raise ValueError(f"Unsupported date {value!r}")
+    suffix = value[match.end():].strip()
+    if suffix == "a" or re.match(r"a \d", suffix):
+        raise ValueError(f"Incomplete or ambiguous pricing range: {value!r}")
+    clock = re.match(r"(?:as|pelas) (\d{1,2}[:h]\d{2})", suffix)
+    if clock:
+        parse_start_time(clock[1])  # Invalid explicit times must not become opaque notes.
+    return match[0], suffix
+
+
+def pricing_condition_core(value: str) -> tuple[str, bool]:
+    """Validate calendar syntax separately from additional text/precision."""
+    value = normalized(value)
+    boundary = re.fullmatch(r"(ate|apos) (.+)", value)
+    if boundary:
+        day, suffix = pricing_date_prefix(boundary[2])
+        return f"{boundary[1]} {day}", bool(suffix)
+    if " a " in value:
+        start, end = value.split(" a ", 1)
+        start, extra_start = pricing_date_prefix(re.sub(r"^de\s+", "", start), shared_day=True)
+        end, extra_end = pricing_date_prefix(end)
+        return f"{start} a {end}", bool(extra_start or extra_end)
+    day, suffix = pricing_date_prefix(value)
+    return day, bool(suffix)
+
+
+def parse_pricing_phase(value: str, reference: date | None) -> dict[str, Any]:
+    """Parse explicit calendar windows; otherwise retain the entire price/note."""
+    trailing_pricing_note(value.strip())  # Validate parentheses in the label too.
+    name, price_text = split_pricing_label(value.strip())
+    name = name or None  # The source sometimes renders an absent label as ": 16 €".
+    price, note = trailing_pricing_note(price_text)
+    if not price_text:
+        raise ValueError(f"Empty pricing text: {value!r}")
+    if note is not None and has_calendar_condition(note, name):
+        if not price:
+            raise ValueError(f"Empty pricing text: {value!r}")
+        core, has_extra_text = pricing_condition_core(note)
+        condition = parse_pricing_condition(core, reference, name=name)
+        if not has_extra_text:
+            return {"name": name, "price": price, **condition}
+        # A day-only boundary cannot express all qualifiers/time precision. Keep all text.
+        return {"name": name, "price": price_text, "until": None, "after": None}
+    # Validate a calendar cutoff in the label even when the note is non-temporal.
+    label = re.fullmatch(r"(ate|apos) (.+)", normalized(name)) if name else None
+    if label and looks_like_calendar_date(label[2]):
+        cutoff = parse_portuguese_date(label[2], reference, deadline=True)
+        if note is None:
+            return {"name": name, "price": price_text, "until" if label[1] == "ate" else "after": cutoff}
+    return {"name": name, "price": price_text, "until": None, "after": None}
+
+
+def split_pricing_rows(value: str) -> list[str]:
+    """A pipe inside a parenthetical note is text, not another pricing phase."""
+    trailing_pricing_note(value)
+    parts = []
+    depth = start = 0
+    for index, character in enumerate(value):
+        if character == "(":
+            depth += 1
+        elif character == ")":
+            depth -= 1
+        elif character == "|" and depth == 0:
+            parts.append(value[start:index].strip())
+            start = index + 1
+    parts.append(value[start:].strip())
+    return parts
+
+
+def extract_subevent_pricing(pricing: Tag | None, reference: date | None) -> list[dict[str, Any]]:
+    if pricing is None:
+        return []
+    rows = pricing.find_all(recursive=False)
+    if rows and all(row.name == "div" for row in rows):
+        if any(value.strip() for value in pricing.find_all(string=True, recursive=False)):
+            raise ValueError(f"Unparsed text outside pricing rows: {text(pricing)!r}")
+    if not rows or any(row.name != "div" for row in rows):
+        rows = [pricing]  # Older cards put pipe-separated phases in one text block.
+    phases = []
+    for row in rows:
+        for part in split_pricing_rows(text(row)):
+            phases.append(parse_pricing_phase(part.strip(), reference))
+    return phases
+
+
+def parse_subevent(card: Tag, reference: date | None) -> dict[str, Any]:
+    if any(value.strip() for value in card.find_all(string=True, recursive=False)):
+        raise ValueError(f"Unparsed text outside race-card columns: {text(card)!r}")
+    columns = card.find_all(recursive=False)
+    if len(columns) not in (1, 2) or any(col.name != "div" for col in columns):
+        raise ValueError(f"Unknown race-card layout: {text(card)!r}")
+    info = columns[0]
+    name = extract_subevent_name(info)
+    try:
+        schedule = read_schedule(info)
+        dates = extract_schedule_dates(schedule, reference)
+        race_time = extract_subevent_time(schedule)
+        pricing_reference = date.fromisoformat(dates["date"]) if dates["date"] else reference
+        pricing = extract_subevent_pricing(columns[1] if len(columns) == 2 else None, pricing_reference)
+    except ValueError as error:
+        raise ValueError(f"{name!r}: {error}") from error
+    return {"name": name, **dates, "time": race_time, "pricing": pricing}
+
+
+def parse_subevents(root: Tag | None, event_date: str | None) -> list[dict[str, Any]]:
+    if root is None:
+        return []
+    headings = []
+    for element in root.find_all(["strong", "h2", "h3", "h4"]):
+        label = normalized(text(element))
+        if "programa de provas" in label or "sub-eventos" in label:
+            if label not in {"🏃 programa de provas & sub-eventos", "programa de provas & sub-eventos"}:
+                raise ValueError(f"Unknown race-program heading {text(element)!r}")
+            headings.append(element)
+    if not headings:
+        return []
+    if len(headings) != 1:
+        raise ValueError("Multiple race programs found")
+    grid = headings[0].find_next_sibling()
+    if grid is None or grid.name != "div":
+        raise ValueError("Race program is missing its card grid")
+    if grid.find_next_sibling() is not None:
+        raise ValueError("Unexpected extra elements after race-program grid")
+    if any(value.strip() for value in grid.find_all(string=True, recursive=False)):
+        raise ValueError("Unparsed text outside race-program cards")
+    cards = grid.find_all(recursive=False)
+    if not cards or any(card.name != "div" for card in cards):
+        raise ValueError("Empty or unknown race-program grid")
+    reference = date.fromisoformat(event_date) if event_date else None
+    return [parse_subevent(card, reference) for card in cards]

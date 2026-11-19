@@ -1,0 +1,81 @@
+{
+  "id": 75285,
+  "slug": "viseu-xmas-run",
+  "url": "https://www.portugalrunning.com/eventos/viseu-xmas-run/",
+  "title": "Viseu Xmas Run 2026",
+  "date": "2026-12-20",
+  "date_start": "2026-12-20",
+  "date_end": "2026-12-20",
+  "description": "O Viseu Xmas Run 2026 celebra a sua 11ª edição na manhã de domingo, 20 de dezembro de 2026, com partida e chegada em pleno Rossio, frente aos Paços do Concelho, no coração histórico de Viseu. Este clássico natalício beirão veste as artérias da cidade-jardim de vermelho e branco num ambiente festivo aberto a atletas, famílias e grupos de amigos.\n\nApós a aula de aquecimento às 10h00, o programa desportivo divide-se entre a Corrida de 10 km (partida às 10h30, cronometrada com chip, abastecimento aos 5 km e troféus para os pódios absolutos masculino e feminino) e a Caminhada de 5 km (partida às 10h35, com opção de kit com gorro ou fato completo de Pai Natal). Ambas as distâncias dispõem de tempo limite de 2 horas e acesso a banhos nas Piscinas Municipais do Fontelo.\n\nPromovido pelo Município de Viseu no âmbito do programa Viseu Ativo, o evento é 100% solidário: a totalidade do valor angariado com as inscrições reverte para o financiamento de atividades e apoio a crianças e jovens em situação de vulnerabilidade social no concelho. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "short_description": "O Viseu Xmas Run 2026 realiza-se a 20 de dezembro no Rossio, em Viseu: corrida 100% solidária de 10 km e caminhada de 5 km às 10h30. Garante já o teu dorsal!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-viseu-xmas-run-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-viseu-xmas-run-2026.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-viseu-xmas-run-2026.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Município de Viseu",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Rossio (Paços do Concelho), Viseu",
+    "street_address": "Rossio (Paços do Concelho)",
+    "locality": "Viseu",
+    "region": "Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://waitastart.com/evento/viseu-xmas-run-2026/",
+  "results_url": null,
+  "regulations_url": "https://waitastart.com/regulamentos/normas_pasticipacao-xmas_run-2026.pdf",
+  "modified_at": "2026-11-18T08:09:51+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-12-20",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "Inscrição Solidária",
+          "price": "10.00 € (online até 17/12)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Solidária 5 km",
+      "date": "2026-12-20",
+      "time": "10:35",
+      "pricing": [
+        {
+          "name": "Com Gorro de Pai Natal",
+          "price": "5.00 €",
+          "until": "2026-12-17"
+        },
+        {
+          "name": "Com Fato de Pai Natal",
+          "price": "7.00 €",
+          "until": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 40.6565861,
+    "longitude": -7.9124712
+  }
+}

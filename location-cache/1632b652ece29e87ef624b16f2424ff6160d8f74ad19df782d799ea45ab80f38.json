@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida da liberdade, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida da Liberdade",
+            "short_name": "Av. da Liberdade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santo António",
+            "short_name": "Santo António",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. da Liberdade, Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7256275,
+              "lng": -9.141464299999999
+            },
+            "southwest": {
+              "lat": 38.7156734,
+              "lng": -9.150458300000002
+            }
+          },
+          "location": {
+            "lat": 38.7205373,
+            "lng": -9.1459023
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7256275,
+              "lng": -9.141464299999999
+            },
+            "southwest": {
+              "lat": 38.7156734,
+              "lng": -9.150458300000002
+            }
+          }
+        },
+        "place_id": "ChIJCWYLEIIzGQ0Rx1_bDsr2_cg",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

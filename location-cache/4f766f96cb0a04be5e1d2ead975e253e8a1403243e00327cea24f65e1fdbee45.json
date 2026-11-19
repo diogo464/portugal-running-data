@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castle street / civic centre, cardiff, reino unido, gb",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castle Street",
+            "short_name": "Castle St",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Cardiff",
+            "short_name": "Cardiff",
+            "types": [
+              "postal_town"
+            ]
+          },
+          {
+            "long_name": "Cardiff",
+            "short_name": "Cardiff",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Wales",
+            "short_name": "Wales",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Reino Unido",
+            "short_name": "GB",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castle St, Cardiff, Reino Unido",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 51.4815032,
+              "lng": -3.1804579
+            },
+            "southwest": {
+              "lat": 51.48073189999999,
+              "lng": -3.1853396
+            }
+          },
+          "location": {
+            "lat": 51.4810349,
+            "lng": -3.1828774
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 51.4824665302915,
+              "lng": -3.1804579
+            },
+            "southwest": {
+              "lat": 51.4797685697085,
+              "lng": -3.1853396
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJtTZuwq8cbkgRi9u0R6jpAS4",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Cathays Park",
+            "short_name": "Cathays Park",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cardiff",
+            "short_name": "Cardiff",
+            "types": [
+              "postal_town"
+            ]
+          },
+          {
+            "long_name": "Cardiff",
+            "short_name": "Cardiff",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Wales",
+            "short_name": "Wales",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Reino Unido",
+            "short_name": "GB",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cathays Park, Cardiff, Reino Unido",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 51.4895471,
+              "lng": -3.1755208
+            },
+            "southwest": {
+              "lat": 51.4837747,
+              "lng": -3.1852198
+            }
+          },
+          "location": {
+            "lat": 51.4871056,
+            "lng": -3.1801579
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 51.4895471,
+              "lng": -3.1755208
+            },
+            "southwest": {
+              "lat": 51.4837747,
+              "lng": -3.1852198
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJYf9mbLscbkgRvSFotZ81fSs",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

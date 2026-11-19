@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "paranhos, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Paranhos",
+            "short_name": "Paranhos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Paranhos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1859353,
+              "lng": -8.571811
+            },
+            "southwest": {
+              "lat": 41.161822,
+              "lng": -8.6278413
+            }
+          },
+          "location": {
+            "lat": 41.1753626,
+            "lng": -8.6084753
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1859353,
+              "lng": -8.571811
+            },
+            "southwest": {
+              "lat": 41.161822,
+              "lng": -8.6278413
+            }
+          }
+        },
+        "place_id": "ChIJSzr_CERkJA0RkESQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

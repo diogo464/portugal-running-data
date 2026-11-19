@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão multiusos das cancelinhas, amareleja, moura, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua das Cancelinhas",
+            "short_name": "R. das Cancelinhas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Amareleja",
+            "short_name": "Amareleja",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amareleja",
+            "short_name": "Amareleja",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moura",
+            "short_name": "Moura",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. das Cancelinhas, Amareleja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.2088004,
+              "lng": -7.228165400000001
+            },
+            "southwest": {
+              "lat": 38.2063826,
+              "lng": -7.232251399999999
+            }
+          },
+          "location": {
+            "lat": 38.2073357,
+            "lng": -7.2298396
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.2089404802915,
+              "lng": -7.228165400000001
+            },
+            "southwest": {
+              "lat": 38.2062425197085,
+              "lng": -7.232251399999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ2e4u5w7bEA0RGlHcH5-eLdg",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia fluvial do faial, vila verde, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida do Cávado",
+            "short_name": "Av. do Cávado",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila de Prado",
+            "short_name": "Vila de Prado",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila de Prado",
+            "short_name": "Vila de Prado",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Verde",
+            "short_name": "Vila Verde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4730-460",
+            "short_name": "4730-460",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. do Cávado, 4730-460 Vila de Prado, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.5978479,
+            "lng": -8.4581625
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5994589802915,
+              "lng": -8.456637769708497
+            },
+            "southwest": {
+              "lat": 41.5967610197085,
+              "lng": -8.459335730291501
+            }
+          }
+        },
+        "place_id": "ChIJLVv0R8P_JA0RnO5wLTDxyHk",
+        "plus_code": {
+          "compound_code": "HGXR+4P Vila de Prado, Portugal",
+          "global_code": "8CHHHGXR+4P"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "antigas instalações dos bombeiros voluntários de fanhões, fanhões, loures, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Manuel D'Almeida Rodrigues Manta",
+            "short_name": "R. Manuel D'Almeida Rodrigues Manta",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Fanhões",
+            "short_name": "Fanhões",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fanhões",
+            "short_name": "Fanhões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2670-739",
+            "short_name": "2670-739",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Manuel D'Almeida Rodrigues Manta, 2670-739 Fanhões, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.8792635,
+            "lng": -9.1503076
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8807748802915,
+              "lng": -9.149080369708498
+            },
+            "southwest": {
+              "lat": 38.8780769197085,
+              "lng": -9.151778330291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJsSLKNXwrGQ0Ri6rIm0ZUSTY",
+        "plus_code": {
+          "compound_code": "VRHX+PV Fanhões, Portugal",
+          "global_code": "8CCGVRHX+PV"
+        },
+        "types": [
+          "establishment",
+          "fire_station",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

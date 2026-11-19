@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "request": {
+    "address": "marina de lagos (hotel marina club lagos resort), lagos, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Edifício da Administração Marina de Lagos",
+            "short_name": "Edifício da Administração Marina de Lagos",
+            "types": [
+              "establishment",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Lagos",
+            "short_name": "Lagos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Gonçalo de Lagos",
+            "short_name": "São Gonçalo de Lagos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lagos",
+            "short_name": "Lagos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8600-315",
+            "short_name": "8600-315",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Edifício da Administração Marina de Lagos, 8600-315 Lagos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.1108873,
+            "lng": -8.6725573
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1122580802915,
+              "lng": -8.671170719708497
+            },
+            "southwest": {
+              "lat": 37.1095601197085,
+              "lng": -8.673868680291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJl3QgaTIwGw0R01z2HaV88Lk",
+        "plus_code": {
+          "compound_code": "486G+9X Lagos, Portugal",
+          "global_code": "8C9H486G+9X"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Edifício da Administração",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Lagos",
+            "short_name": "Lagos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Gonçalo de Lagos",
+            "short_name": "São Gonçalo de Lagos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lagos",
+            "short_name": "Lagos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8600-315",
+            "short_name": "8600-315",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Edifício da Administração, 8600-315 Lagos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.10771829999999,
+            "lng": -8.6740215
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.10919098029149,
+              "lng": -8.6726227197085
+            },
+            "southwest": {
+              "lat": 37.1064930197085,
+              "lng": -8.675320680291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJhV5-rtIxGw0RMi0d3djyxkM",
+        "plus_code": {
+          "compound_code": "485G+39 Lagos, Portugal",
+          "global_code": "8C9H485G+39"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

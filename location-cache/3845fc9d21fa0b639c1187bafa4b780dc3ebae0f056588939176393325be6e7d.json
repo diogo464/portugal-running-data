@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua santa maria dos anjos, esposende, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Santa Maria dos Anjos",
+            "short_name": "R. Santa Maria dos Anjos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Esposende",
+            "short_name": "Esposende",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Esposende, Marinhas e Gandra",
+            "short_name": "União das freguesias de Esposende, Marinhas e Gandra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Esposende",
+            "short_name": "Esposende",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Santa Maria dos Anjos, Esposende, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5335048,
+              "lng": -8.7796151
+            },
+            "southwest": {
+              "lat": 41.5321956,
+              "lng": -8.7830583
+            }
+          },
+          "location": {
+            "lat": 41.5327416,
+            "lng": -8.7813883
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.53419918029149,
+              "lng": -8.7796151
+            },
+            "southwest": {
+              "lat": 41.5315012197085,
+              "lng": -8.7830583
+            }
+          }
+        },
+        "place_id": "ChIJ_399drBLJA0R3_lR4MU9LFE",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

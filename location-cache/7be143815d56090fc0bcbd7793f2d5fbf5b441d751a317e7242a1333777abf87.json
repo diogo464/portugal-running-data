@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça marquês júnior (em frente ao centro cultural), viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pç. Marquês Júnior",
+            "short_name": "Pç. Marquês Júnior",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+            "short_name": "União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pç. Marquês Júnior, Viana do Castelo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.6909126,
+              "lng": -8.8283509
+            },
+            "southwest": {
+              "lat": 41.6902986,
+              "lng": -8.829815199999999
+            }
+          },
+          "location": {
+            "lat": 41.6904793,
+            "lng": -8.8291438
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.69195458029149,
+              "lng": -8.827734069708498
+            },
+            "southwest": {
+              "lat": 41.68925661970849,
+              "lng": -8.830432030291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJh_g2DC-2JQ0RqP_ijWLiCBU",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

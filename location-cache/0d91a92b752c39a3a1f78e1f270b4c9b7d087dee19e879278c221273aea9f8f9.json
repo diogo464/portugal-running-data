@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua d. manuel i (junto aos bombeiros voluntários), moita, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Dom Manuel I",
+            "short_name": "R. Dom Manuel I",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Moita",
+            "short_name": "Moita",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moita",
+            "short_name": "Moita",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moita",
+            "short_name": "Moita",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Dom Manuel I, Moita, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6504761,
+              "lng": -8.9828535
+            },
+            "southwest": {
+              "lat": 38.6472839,
+              "lng": -8.986305699999999
+            }
+          },
+          "location": {
+            "lat": 38.6487884,
+            "lng": -8.9847292
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6504761,
+              "lng": -8.9828535
+            },
+            "southwest": {
+              "lat": 38.6472839,
+              "lng": -8.986305699999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJw35LZnE4GQ0R7KXCTOVkwls",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

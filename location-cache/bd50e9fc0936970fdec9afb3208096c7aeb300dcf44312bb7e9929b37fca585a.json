@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vieira do minho, braga",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vieira do Minho",
+            "short_name": "Vieira do Minho",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vieira do Minho, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7007538,
+              "lng": -7.981525299999999
+            },
+            "southwest": {
+              "lat": 41.5463878,
+              "lng": -8.259574599999999
+            }
+          },
+          "location": {
+            "lat": 41.6135514,
+            "lng": -8.112011599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7007538,
+              "lng": -7.981525299999999
+            },
+            "southwest": {
+              "lat": 41.5463878,
+              "lng": -8.259574599999999
+            }
+          }
+        },
+        "place_id": "ChIJKSnDMvDfJA0REDCQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

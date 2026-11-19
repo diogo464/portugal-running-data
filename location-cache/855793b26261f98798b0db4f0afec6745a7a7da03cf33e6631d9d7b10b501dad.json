@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque desportivo alberto silva, navais, póvoa de varzim, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua do Parque Desportivo",
+            "short_name": "R. do Parque Desportivo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Terroso",
+            "short_name": "Terroso",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Aver-o-Mar, Amorim e Terroso",
+            "short_name": "União das freguesias de Aver-o-Mar, Amorim e Terroso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Póvoa de Varzim",
+            "short_name": "Póvoa de Varzim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Parque Desportivo, Terroso, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4110999,
+              "lng": -8.7147391
+            },
+            "southwest": {
+              "lat": 41.4074144,
+              "lng": -8.7219639
+            }
+          },
+          "location": {
+            "lat": 41.4095737,
+            "lng": -8.7185245
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4110999,
+              "lng": -8.7147391
+            },
+            "southwest": {
+              "lat": 41.4074144,
+              "lng": -8.7219639
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ1c_Imr1FJA0RR4BUWiAWrdA",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

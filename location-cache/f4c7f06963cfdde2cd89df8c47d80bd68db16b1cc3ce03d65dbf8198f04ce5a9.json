@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "marginal de miramar, miramar, vila nova de gaia, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Miramar",
+            "short_name": "Miramar",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Arcozelo",
+            "short_name": "Arcozelo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arcozelo",
+            "short_name": "Arcozelo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Gaia",
+            "short_name": "Vila Nova de Gaia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4410-316",
+            "short_name": "4410-316",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Miramar, 4410-316 Arcozelo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.0681252,
+            "lng": -8.649626999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.06947418029149,
+              "lng": -8.648278019708497
+            },
+            "southwest": {
+              "lat": 41.06677621970849,
+              "lng": -8.6509759802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJTabHz3p6JA0RHIJqA2Dfppg",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

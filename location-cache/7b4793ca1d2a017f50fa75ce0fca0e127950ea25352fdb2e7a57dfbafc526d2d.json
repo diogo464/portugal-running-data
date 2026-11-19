@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano 25 de abril, alcacer do sal, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Urbano 25 de Abril",
+            "short_name": "Parque Urbano 25 de Abril",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Alcácer do Sal",
+            "short_name": "Alcácer do Sal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alcácer do Sal (Santa Maria do Castelo e Santiago) e Santa Susana",
+            "short_name": "União das freguesias de Alcácer do Sal (Santa Maria do Castelo e Santiago) e Santa Susana",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcácer do Sal",
+            "short_name": "Alcácer do Sal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Urbano 25 de Abril, Alcácer do Sal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.3698229,
+              "lng": -8.5003685
+            },
+            "southwest": {
+              "lat": 38.3680643,
+              "lng": -8.5029415
+            }
+          },
+          "location": {
+            "lat": 38.3689458,
+            "lng": -8.5016322
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.3702925802915,
+              "lng": -8.500306019708498
+            },
+            "southwest": {
+              "lat": 38.3675946197085,
+              "lng": -8.503003980291503
+            }
+          }
+        },
+        "place_id": "ChIJ-zVQZpR_GQ0RDzeW-9p_z9A",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

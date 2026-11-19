@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão multiusos de gondomar, gondomar, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Multiusos",
+            "short_name": "Av. Multiusos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Gondomar",
+            "short_name": "Gondomar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Gondomar (São Cosme), Valbom e Jovim",
+            "short_name": "União das freguesias de Gondomar (São Cosme), Valbom e Jovim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gondomar",
+            "short_name": "Gondomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4420-015",
+            "short_name": "4420-015",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Multiusos, 4420-015 Gondomar, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1354016,
+            "lng": -8.538858399999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1367216802915,
+              "lng": -8.537964669708495
+            },
+            "southwest": {
+              "lat": 41.1340237197085,
+              "lng": -8.5406626302915
+            }
+          }
+        },
+        "place_id": "ChIJuRZaTCVjJA0Rtaqw2oQwvrQ",
+        "plus_code": {
+          "compound_code": "4FP6+5F Gondomar, Portugal",
+          "global_code": "8CHH4FP6+5F"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

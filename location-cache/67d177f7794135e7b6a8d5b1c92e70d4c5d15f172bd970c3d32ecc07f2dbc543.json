@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "marateca, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Marateca",
+            "short_name": "Marateca",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Poceirão e Marateca",
+            "short_name": "União das freguesias de Poceirão e Marateca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Palmela",
+            "short_name": "Palmela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Marateca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6627429,
+              "lng": -8.612381
+            },
+            "southwest": {
+              "lat": 38.51320279999999,
+              "lng": -8.8094544
+            }
+          },
+          "location": {
+            "lat": 38.5796755,
+            "lng": -8.6778791
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6627429,
+              "lng": -8.612381
+            },
+            "southwest": {
+              "lat": 38.51320279999999,
+              "lng": -8.8094544
+            }
+          }
+        },
+        "place_id": "ChIJuUozbOdtGQ0RAAmR5L3rAAU",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pista de atletismo do estádio municipal de vendas novas, vendas novas, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida 25 de Abril",
+            "short_name": "Av. 25 de Abril",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vendas Novas",
+            "short_name": "Vendas Novas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vendas Novas",
+            "short_name": "Vendas Novas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vendas Novas",
+            "short_name": "Vendas Novas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7080-135",
+            "short_name": "7080-135",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. 25 de Abril, 7080-135 Vendas Novas, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6728853,
+            "lng": -8.463015
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6747290802915,
+              "lng": -8.461614469708499
+            },
+            "southwest": {
+              "lat": 38.67203111970851,
+              "lng": -8.464312430291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJWdqb2vKfGQ0RETQ4xmg-tpA",
+        "plus_code": {
+          "compound_code": "MGFP+5Q Vendas Novas, Portugal",
+          "global_code": "8CCHMGFP+5Q"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

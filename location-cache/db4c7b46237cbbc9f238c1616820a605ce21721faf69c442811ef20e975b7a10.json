@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia dos pescadores e estádio joão campos (paderne), albufeira, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estádio João Campos",
+            "short_name": "Estádio João Campos",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "Paderne",
+            "short_name": "Paderne",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albufeira",
+            "short_name": "Albufeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Estádio João Campos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1755353,
+              "lng": -8.2030792
+            },
+            "southwest": {
+              "lat": 37.1745033,
+              "lng": -8.203842
+            }
+          },
+          "location": {
+            "lat": 37.1748642,
+            "lng": -8.2033569
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.17636828029149,
+              "lng": -8.2019501197085
+            },
+            "southwest": {
+              "lat": 37.1736703197085,
+              "lng": -8.204648080291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJk7mgFKPIGg0RUl4Zcg6bAnE",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

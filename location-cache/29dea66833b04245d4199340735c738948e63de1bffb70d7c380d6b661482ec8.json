@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "espaço cidadão de constância (av. das forças armadas), constância, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida das Forças Armadas",
+            "short_name": "Av. das Forças Armadas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Constância",
+            "short_name": "Constância",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Constância",
+            "short_name": "Constância",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Constância",
+            "short_name": "Constância",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2250-028",
+            "short_name": "2250-028",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. das Forças Armadas, 2250-028 Constância, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.4747133,
+            "lng": -8.3399973
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4760520802915,
+              "lng": -8.338665669708499
+            },
+            "southwest": {
+              "lat": 39.4733541197085,
+              "lng": -8.341363630291504
+            }
+          }
+        },
+        "place_id": "ChIJwQKKESNlGA0RRgs3Xv3GsVo",
+        "plus_code": {
+          "compound_code": "FMF6+V2 Constância, Portugal",
+          "global_code": "8CFHFMF6+V2"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

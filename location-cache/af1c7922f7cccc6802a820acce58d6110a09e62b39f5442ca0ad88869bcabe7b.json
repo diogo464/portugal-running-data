@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "albufeira, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Albufeira",
+            "short_name": "Albufeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albufeira",
+            "short_name": "Albufeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albufeira",
+            "short_name": "Albufeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Albufeira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1524547,
+              "lng": -8.126931599999999
+            },
+            "southwest": {
+              "lat": 37.0718233,
+              "lng": -8.3090437
+            }
+          },
+          "location": {
+            "lat": 37.0900061,
+            "lng": -8.2448748
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1524547,
+              "lng": -8.126931599999999
+            },
+            "southwest": {
+              "lat": 37.0718233,
+              "lng": -8.3090437
+            }
+          }
+        },
+        "place_id": "ChIJH8TdOK7OGg0RRRBEYqXnIu0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

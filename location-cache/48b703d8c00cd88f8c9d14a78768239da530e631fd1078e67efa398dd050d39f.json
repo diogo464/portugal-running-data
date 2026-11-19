@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "frankfurt, alemanha, de",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Frankfurt am Main",
+            "short_name": "Frankfurt am Main",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Kreisfreie Stadt Frankfurt am Main",
+            "short_name": "Kreisfreie Stadt Frankfurt am Main",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Darmstadt",
+            "short_name": "DA",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Hesse",
+            "short_name": "HE",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alemanha",
+            "short_name": "DE",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Frankfurt am Main, Alemanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 50.2272095,
+              "lng": 8.8003977
+            },
+            "southwest": {
+              "lat": 50.0153001,
+              "lng": 8.4727299
+            }
+          },
+          "location": {
+            "lat": 50.1109221,
+            "lng": 8.6821267
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 50.2272095,
+              "lng": 8.8003977
+            },
+            "southwest": {
+              "lat": 50.0153001,
+              "lng": 8.4727299
+            }
+          }
+        },
+        "place_id": "ChIJxZZwR28JvUcRAMawKVBDIgQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

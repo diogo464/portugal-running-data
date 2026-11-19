@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo do centenário / escola eb 2/3 vallis longus (serra de quinta rei), valongo, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "374",
+            "short_name": "374",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua das Pereiras",
+            "short_name": "R. das Pereiras",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4440-452",
+            "short_name": "4440-452",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. das Pereiras 374, 4440-452 Valongo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1929181,
+            "lng": -8.497410499999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1943247802915,
+              "lng": -8.496133019708498
+            },
+            "southwest": {
+              "lat": 41.1916268197085,
+              "lng": -8.498830980291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJiemwhxFiJA0Rh5k-RgLkeWs",
+        "plus_code": {
+          "compound_code": "5GV3+52 Valongo, Portugal",
+          "global_code": "8CHH5GV3+52"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "school"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "374",
+            "short_name": "374",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua das Pereiras",
+            "short_name": "R. das Pereiras",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4440-452",
+            "short_name": "4440-452",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. das Pereiras 374, 4440-452 Valongo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1925221,
+            "lng": -8.497363199999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1938813302915,
+              "lng": -8.496089119708499
+            },
+            "southwest": {
+              "lat": 41.1911833697085,
+              "lng": -8.498787080291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJn5g9S8BjJA0RIUUKqD_4tF4",
+        "plus_code": {
+          "compound_code": "5GV3+23 Valongo, Portugal",
+          "global_code": "8CHH5GV3+23"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "primary_school",
+          "school"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

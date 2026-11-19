@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castelo de monsaraz, reguengos de monsaraz, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Évora",
+            "short_name": "Évora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Monsaraz",
+            "short_name": "Monsaraz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Reguengos de Monsaraz",
+            "short_name": "Reguengos de Monsaraz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Évora, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.4422826,
+            "lng": -7.381724899999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.4437292302915,
+              "lng": -7.380198419708498
+            },
+            "southwest": {
+              "lat": 38.4410312697085,
+              "lng": -7.382896380291503
+            }
+          }
+        },
+        "place_id": "ChIJx4kTM-g0Fw0RBlevJVEYih0",
+        "plus_code": {
+          "compound_code": "CJR9+W8 Mourão, Portugal",
+          "global_code": "8CCJCJR9+W8"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

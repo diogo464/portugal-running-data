@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça dr. eugénio dias, sobral de monte agraço, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça Doutor Eugénio Dias",
+            "short_name": "Praça Dr. Eugénio Dias",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sobral de Monte Agraço",
+            "short_name": "Sobral de Monte Agraço",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sobral de Monte Agraço",
+            "short_name": "Sobral de Monte Agraço",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sobral de Monte Agraço",
+            "short_name": "Sobral de Monte Agraço",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2590-016",
+            "short_name": "2590-016",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça Dr. Eugénio Dias, 2590-016 Sobral de Monte Agraço, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.01869670000001,
+              "lng": -9.1511069
+            },
+            "southwest": {
+              "lat": 39.0180095,
+              "lng": -9.1518529
+            }
+          },
+          "location": {
+            "lat": 39.0182643,
+            "lng": -9.1513643
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0197020802915,
+              "lng": -9.150130919708497
+            },
+            "southwest": {
+              "lat": 39.0170041197085,
+              "lng": -9.152828880291501
+            }
+          }
+        },
+        "place_id": "ChIJnRuF_vPUGA0Rmj8ztWAd91s",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

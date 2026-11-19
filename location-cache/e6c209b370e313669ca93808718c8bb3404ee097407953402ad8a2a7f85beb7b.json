@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia do cassino e chuí, chuí, rio grande do sul, brasil, br",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Chuí",
+            "short_name": "Chuí",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Chuí",
+            "short_name": "Chuí",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Grande do Sul",
+            "short_name": "RS",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Brasil",
+            "short_name": "BR",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "96255-000",
+            "short_name": "96255-000",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Chuí, RS, 96255-000, Brasil",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": -33.6785825,
+              "lng": -53.4389792
+            },
+            "southwest": {
+              "lat": -33.6933125,
+              "lng": -53.4745102
+            }
+          },
+          "location": {
+            "lat": -33.6894971,
+            "lng": -53.4485314
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": -33.6785825,
+              "lng": -53.4389792
+            },
+            "southwest": {
+              "lat": -33.6933125,
+              "lng": -53.4745102
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJx0mTuGjeDJURkXQCujJWB4E",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Praia do Cassino",
+            "short_name": "Praia do Cassino",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Rio Grande do Sul",
+            "short_name": "RS",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Brasil",
+            "short_name": "BR",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praia do Cassino, Rio Grande do Sul, Brasil",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": -32.1582539,
+              "lng": -52.09754539999999
+            },
+            "southwest": {
+              "lat": -32.2158882,
+              "lng": -52.1892346
+            }
+          },
+          "location": {
+            "lat": -32.2112752,
+            "lng": -52.18194
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": -32.1582539,
+              "lng": -52.09754539999999
+            },
+            "southwest": {
+              "lat": -32.2158882,
+              "lng": -52.1892346
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJbVbmBM6FEZURQALBhYyupME",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "meadela, viana do castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Meadela",
+            "short_name": "Meadela",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+            "short_name": "União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Meadela, Viana do Castelo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7260776,
+              "lng": -8.788470499999999
+            },
+            "southwest": {
+              "lat": 41.69186029999999,
+              "lng": -8.8277176
+            }
+          },
+          "location": {
+            "lat": 41.7068644,
+            "lng": -8.8063072
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7260776,
+              "lng": -8.788470499999999
+            },
+            "southwest": {
+              "lat": 41.69186029999999,
+              "lng": -8.8277176
+            }
+          }
+        },
+        "place_id": "ChIJNSOsz7C3JQ0RILyQ5L3rAAU",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede do vitória futebol clube ermidense, ermidas-sado, santiago do cacém, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "21",
+            "short_name": "21",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Manuel da Fonseca",
+            "short_name": "R. Manuel da Fonseca",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ermidas do Sado",
+            "short_name": "Ermidas do Sado",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ermidas-Sado",
+            "short_name": "Ermidas-Sado",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7565-225",
+            "short_name": "7565-225",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Manuel da Fonseca 21, 7565-225 Ermidas do Sado, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.0066966,
+            "lng": -8.4158951
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.00805958029149,
+              "lng": -8.414688569708497
+            },
+            "southwest": {
+              "lat": 38.00536161970849,
+              "lng": -8.417386530291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ7wsK4n1LGg0RZaXieTO60VQ",
+        "plus_code": {
+          "compound_code": "2H4M+MJ Ermidas do Sado, Portugal",
+          "global_code": "8CCH2H4M+MJ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

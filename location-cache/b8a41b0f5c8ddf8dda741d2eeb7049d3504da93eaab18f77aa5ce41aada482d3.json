@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "porto de abrigo / praça do lyra, porto moniz, ilha da madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua dos Capitães",
+            "short_name": "R. dos Capitães",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto Moniz",
+            "short_name": "Porto Moniz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto Moniz",
+            "short_name": "Porto Moniz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto Moniz",
+            "short_name": "Porto Moniz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "9270-095",
+            "short_name": "9270-095",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. dos Capitães, 9270-095 Porto Moniz, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 32.8653589,
+            "lng": -17.1713717
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 32.8667118802915,
+              "lng": -17.1699769197085
+            },
+            "southwest": {
+              "lat": 32.8640139197085,
+              "lng": -17.1726748802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJH3syPgBJYAwRW6fr5eI0kLE",
+        "plus_code": {
+          "compound_code": "VR8H+4F Porto Moniz, Portugal",
+          "global_code": "8C44VR8H+4F"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

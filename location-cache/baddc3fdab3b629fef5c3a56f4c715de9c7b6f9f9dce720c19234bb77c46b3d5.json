@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo da igreja de cheleiros, mafra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo da Igreja",
+            "short_name": "Largo da Igreja",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo da Igreja, Mafra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9393389,
+              "lng": -9.3704737
+            },
+            "southwest": {
+              "lat": 38.9390983,
+              "lng": -9.3710373
+            }
+          },
+          "location": {
+            "lat": 38.9391197,
+            "lng": -9.37087
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.94056758029149,
+              "lng": -9.369406519708498
+            },
+            "southwest": {
+              "lat": 38.93786961970849,
+              "lng": -9.372104480291503
+            }
+          }
+        },
+        "place_id": "ChIJbZezegHYHg0RCp4ulJyft-0",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

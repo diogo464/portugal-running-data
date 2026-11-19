@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aldeias, armamar",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Aldeias",
+            "short_name": "Aldeias",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Armamar",
+            "short_name": "Armamar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Aldeias, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1359243,
+              "lng": -7.699885200000001
+            },
+            "southwest": {
+              "lat": 41.1019379,
+              "lng": -7.7359829
+            }
+          },
+          "location": {
+            "lat": 41.1135798,
+            "lng": -7.7200296
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1359243,
+              "lng": -7.699885200000001
+            },
+            "southwest": {
+              "lat": 41.1019379,
+              "lng": -7.7359829
+            }
+          }
+        },
+        "place_id": "ChIJPwoTQYtTOw0RADdrKp-RHZ0",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro de interpretação ambiental da serra de montejunto, cadaval, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Serra de Montejunto",
+            "short_name": "Serra de Montejunto",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Serra de Montejunto, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.171369,
+            "lng": -9.0510179
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1736691802915,
+              "lng": -9.049373169708497
+            },
+            "southwest": {
+              "lat": 39.17097121970851,
+              "lng": -9.0520711302915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJVSmCEx3PGA0RgZ59cpEimPk",
+        "plus_code": {
+          "compound_code": "5WCX+GH Cabanas de Torres, Portugal",
+          "global_code": "8CFG5WCX+GH"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7967595,
+              "lng": -9.089635999999999
+            },
+            "southwest": {
+              "lat": 38.6913994,
+              "lng": -9.2298356
+            }
+          },
+          "location": {
+            "lat": 38.7222524,
+            "lng": -9.1393366
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7967595,
+              "lng": -9.089635999999999
+            },
+            "southwest": {
+              "lat": 38.6913994,
+              "lng": -9.2298356
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJO_PkYRozGQ0R0DaQ5L3rAAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

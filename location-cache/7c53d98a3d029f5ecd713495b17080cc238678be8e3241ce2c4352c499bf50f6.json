@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pinheiro de ázere, santa comba dão",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pinheiro de Ázere",
+            "short_name": "Pinheiro de Ázere",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pinheiro de Ázere",
+            "short_name": "Pinheiro de Ázere",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Comba Dão",
+            "short_name": "Santa Comba Dão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pinheiro de Ázere, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3751854,
+              "lng": -8.085761999999999
+            },
+            "southwest": {
+              "lat": 40.3330905,
+              "lng": -8.139325500000002
+            }
+          },
+          "location": {
+            "lat": 40.3614364,
+            "lng": -8.1144552
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3751854,
+              "lng": -8.085761999999999
+            },
+            "southwest": {
+              "lat": 40.3330905,
+              "lng": -8.139325500000002
+            }
+          }
+        },
+        "place_id": "ChIJ3VR5UwkgIw0RnzNv4NaScwQ",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

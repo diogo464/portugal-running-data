@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "valência, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Valência",
+            "short_name": "Valência",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valência",
+            "short_name": "V",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valência",
+            "short_name": "VC",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Valência, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.5073225,
+              "lng": -0.2914778
+            },
+            "southwest": {
+              "lat": 39.308248,
+              "lng": -0.4315448
+            }
+          },
+          "location": {
+            "lat": 39.4738338,
+            "lng": -0.3756348
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5073225,
+              "lng": -0.2914778
+            },
+            "southwest": {
+              "lat": 39.308248,
+              "lng": -0.4315448
+            }
+          }
+        },
+        "place_id": "ChIJb7Dv8ExPYA0ROR1_HwFRo7Q",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

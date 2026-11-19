@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila de frades, vidigueira, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila de Frades",
+            "short_name": "Vila de Frades",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila de Frades",
+            "short_name": "Vila de Frades",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vidigueira",
+            "short_name": "Vidigueira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila de Frades, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.2580797,
+              "lng": -7.7854003
+            },
+            "southwest": {
+              "lat": 38.1980571,
+              "lng": -7.880668899999999
+            }
+          },
+          "location": {
+            "lat": 38.2288062,
+            "lng": -7.834075700000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.2580797,
+              "lng": -7.7854003
+            },
+            "southwest": {
+              "lat": 38.1980571,
+              "lng": -7.880668899999999
+            }
+          }
+        },
+        "place_id": "ChIJfRK7r3wIGg0Rl1DsANNMytI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Vila de Frades",
+            "short_name": "Vila de Frades",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila de Frades",
+            "short_name": "Vila de Frades",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vidigueira",
+            "short_name": "Vidigueira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila de Frades, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.2580602,
+              "lng": -7.7854828
+            },
+            "southwest": {
+              "lat": 38.1977803,
+              "lng": -7.880873499999999
+            }
+          },
+          "location": {
+            "lat": 38.2288062,
+            "lng": -7.834075700000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.2580602,
+              "lng": -7.7854828
+            },
+            "southwest": {
+              "lat": 38.1977803,
+              "lng": -7.880873499999999
+            }
+          }
+        },
+        "place_id": "ChIJfRf0SCsGGg0RMGqQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

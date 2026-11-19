@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "posto de turismo de fátima, ourém, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua de Nossa Senhora de Fátima",
+            "short_name": "R. de Nossa Sra. de Fátima",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nossa Senhora da Piedade",
+            "short_name": "Nossa Sra. da Piedade",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. de Nossa Sra. de Fátima, Ourém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6592603,
+              "lng": -8.5709857
+            },
+            "southwest": {
+              "lat": 39.6566477,
+              "lng": -8.5721016
+            }
+          },
+          "location": {
+            "lat": 39.6579674,
+            "lng": -8.5713337
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6593029802915,
+              "lng": -8.570194669708497
+            },
+            "southwest": {
+              "lat": 39.6566050197085,
+              "lng": -8.572892630291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJX0DqmviBGA0RCQh71bXwlRs",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

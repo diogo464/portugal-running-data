@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "terrugem, sintra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Terrugem",
+            "short_name": "Terrugem",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de São João das Lampas e Terrugem",
+            "short_name": "União das freguesias de São João das Lampas e Terrugem",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Terrugem, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8992808,
+              "lng": -9.329701900000002
+            },
+            "southwest": {
+              "lat": 38.8250695,
+              "lng": -9.397242799999999
+            }
+          },
+          "location": {
+            "lat": 38.847884,
+            "lng": -9.378472799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8992808,
+              "lng": -9.329701900000002
+            },
+            "southwest": {
+              "lat": 38.8250695,
+              "lng": -9.397242799999999
+            }
+          }
+        },
+        "place_id": "ChIJbb8o1g_aHg0R5_e3aZP1vd4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

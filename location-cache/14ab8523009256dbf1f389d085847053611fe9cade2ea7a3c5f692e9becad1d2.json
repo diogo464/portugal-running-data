@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida da república à praça sousa oliveira, nazaré, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça Sousa Oliveira",
+            "short_name": "Praça Sousa Oliveira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2450-199",
+            "short_name": "2450-199",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça Sousa Oliveira, 2450-199 Nazaré, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6019377,
+              "lng": -9.072745800000002
+            },
+            "southwest": {
+              "lat": 39.6015762,
+              "lng": -9.0739556
+            }
+          },
+          "location": {
+            "lat": 39.6017095,
+            "lng": -9.0733715
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6031059302915,
+              "lng": -9.0720017197085
+            },
+            "southwest": {
+              "lat": 39.6004079697085,
+              "lng": -9.074699680291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJVwjyS7mpGA0RRavjGeyLjWQ",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida da Republica",
+            "short_name": "Av. da Republica",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. da Republica, Nazaré, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6026834,
+              "lng": -9.0724867
+            },
+            "southwest": {
+              "lat": 39.5984687,
+              "lng": -9.0743876
+            }
+          },
+          "location": {
+            "lat": 39.6005625,
+            "lng": -9.0732565
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6026834,
+              "lng": -9.072088169708499
+            },
+            "southwest": {
+              "lat": 39.5984687,
+              "lng": -9.074786130291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJf65U-bupGA0Ru5a9bQjMQF8",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "complexo desportivo municipal de marinhais, salvaterra de magos, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Marinhais",
+            "short_name": "Marinhais",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Marinhais",
+            "short_name": "Marinhais",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Salvaterra de Magos",
+            "short_name": "Salvaterra de Magos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Marinhais, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.0716314,
+              "lng": -8.6552244
+            },
+            "southwest": {
+              "lat": 38.9955482,
+              "lng": -8.7518678
+            }
+          },
+          "location": {
+            "lat": 39.0555913,
+            "lng": -8.7295359
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0716314,
+              "lng": -8.6552244
+            },
+            "southwest": {
+              "lat": 38.9955482,
+              "lng": -8.7518678
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJD4gp_P7iGA0RwAKR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

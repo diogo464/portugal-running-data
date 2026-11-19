@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "esgin (escola superior de gestão), idanha-a-nova, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Jardim Municipal de Idanha-a-Nova",
+            "short_name": "Jardim Municipal de Idanha-a-Nova",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "Idanha a Nova",
+            "short_name": "Idanha a Nova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Idanha-a-Nova e Alcafozes",
+            "short_name": "União das freguesias de Idanha-a-Nova e Alcafozes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Idanha-a-Nova",
+            "short_name": "Idanha-a-Nova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Jardim Municipal de Idanha-a-Nova, Idanha a Nova, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9231024,
+              "lng": -7.239927499999999
+            },
+            "southwest": {
+              "lat": 39.9216786,
+              "lng": -7.2425995
+            }
+          },
+          "location": {
+            "lat": 39.9223483,
+            "lng": -7.241182599999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.92373948029149,
+              "lng": -7.239914519708498
+            },
+            "southwest": {
+              "lat": 39.9210415197085,
+              "lng": -7.242612480291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJmwKS-XRwPQ0RJhPgQUdH108",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

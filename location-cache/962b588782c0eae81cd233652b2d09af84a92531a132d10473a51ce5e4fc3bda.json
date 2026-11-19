@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "request": {
+    "address": "volta do duche, sintra (meta: cabo da roca), lisboa, sintra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Volta do Duche",
+            "short_name": "Volta do Duche",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+            "short_name": "União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Volta do Duche, Sintra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7990027,
+              "lng": -9.3860415
+            },
+            "southwest": {
+              "lat": 38.79594549999999,
+              "lng": -9.389858
+            }
+          },
+          "location": {
+            "lat": 38.7977434,
+            "lng": -9.388025
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7990027,
+              "lng": -9.3860415
+            },
+            "southwest": {
+              "lat": 38.79594549999999,
+              "lng": -9.389858
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJBzauYJXaHg0R53CgdbqoEf0",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "s/n",
+            "short_name": "s/n",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Estrada do Cabo da Roca",
+            "short_name": "Estrada do Cabo da Roca",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Colares",
+            "short_name": "Colares",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Colares",
+            "short_name": "Colares",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2705-001",
+            "short_name": "2705-001",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Estrada do Cabo da Roca s/n, 2705-001 Colares, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7804282,
+            "lng": -9.4989171
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7833694,
+              "lng": -9.4891496
+            },
+            "southwest": {
+              "lat": 38.7769047,
+              "lng": -9.506689699999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJjUNdI8DaHg0Rr7P8mKjYOpU",
+        "plus_code": {
+          "compound_code": "QGJ2+5C Colares, Portugal",
+          "global_code": "8CCGQGJ2+5C"
+        },
+        "types": [
+          "establishment",
+          "landmark",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

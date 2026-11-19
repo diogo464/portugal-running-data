@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "request": {
+    "address": "regimento de infantaria nº 13 / avenida carvalho araújo, vila real, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "13",
+            "short_name": "13",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida Carvalho Araújo",
+            "short_name": "Av. Carvalho Araújo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5000-651",
+            "short_name": "5000-651",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Carvalho Araújo 13, 5000-651 Vila Real, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.2955294,
+            "lng": -7.7463665
+          },
+          "location_type": "RANGE_INTERPOLATED",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2968783802915,
+              "lng": -7.745017519708497
+            },
+            "southwest": {
+              "lat": 41.2941804197085,
+              "lng": -7.747715480291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "EjVBdi4gQ2FydmFsaG8gQXJhw7pqbyAxMywgNTAwMC02NTEgVmlsYSBSZWFsLCBQb3J0dWdhbCIwEi4KFAoSCVvGQE0BSzsNEYyo468SY8QxEA0qFAoSCdHXzU4BSzsNEcIgYNuCtmi9",
+        "types": [
+          "street_address"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Praça 25 de Abril",
+            "short_name": "Praça 25 de Abril",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5000-424",
+            "short_name": "5000-424",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça 25 de Abril, 5000-424 Vila Real, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.3100432,
+            "lng": -7.7354353
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3113569302915,
+              "lng": -7.734124319708497
+            },
+            "southwest": {
+              "lat": 41.3086589697085,
+              "lng": -7.736822280291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJRS_F9MlLOw0RxU5YuNKo5Uw",
+        "plus_code": {
+          "compound_code": "8767+2R Vila Real, Portugal",
+          "global_code": "8CHJ8767+2R"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

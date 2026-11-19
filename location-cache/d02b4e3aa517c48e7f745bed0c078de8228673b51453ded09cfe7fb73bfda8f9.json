@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão marialvas, cantanhede, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "nº 19",
+            "short_name": "nº 19",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Luís de Camões",
+            "short_name": "R. Luís de Camões",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Cantanhede",
+            "short_name": "Cantanhede",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Cantanhede e Pocariça",
+            "short_name": "União das freguesias de Cantanhede e Pocariça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cantanhede",
+            "short_name": "Cantanhede",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3060-183",
+            "short_name": "3060-183",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Luís de Camões nº 19, 3060-183 Cantanhede, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.3438076,
+            "lng": -8.5876326
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.34508288029149,
+              "lng": -8.586281469708496
+            },
+            "southwest": {
+              "lat": 40.34238491970849,
+              "lng": -8.5889794302915
+            }
+          }
+        },
+        "place_id": "ChIJs7IhqJGsIw0RVXyW5Wb3FvI",
+        "plus_code": {
+          "compound_code": "8CV6+GW Cantanhede, Portugal",
+          "global_code": "8CGH8CV6+GW"
+        },
+        "types": [
+          "establishment",
+          "gym",
+          "health",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

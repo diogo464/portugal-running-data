@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão de eventos de borba, borba, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Borba",
+            "short_name": "Borba",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Borba (Matriz)",
+            "short_name": "Borba (Matriz)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Borba",
+            "short_name": "Borba",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Borba, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.8100677,
+            "lng": -7.456280599999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8110910802915,
+              "lng": -7.454878469708496
+            },
+            "southwest": {
+              "lat": 38.8083931197085,
+              "lng": -7.457576430291501
+            }
+          }
+        },
+        "place_id": "ChIJc12RHD9rFw0RShvpsaCMq4s",
+        "plus_code": {
+          "compound_code": "RG6V+2F Borba, Portugal",
+          "global_code": "8CCJRG6V+2F"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

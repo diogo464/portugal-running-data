@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jardim henriqueta maia, ílhavo, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Jardim Henriqueta Maia",
+            "short_name": "Jardim Henriqueta Maia",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Avenida 25 de Abril",
+            "short_name": "Av. 25 de Abril",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ílhavo",
+            "short_name": "Ílhavo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ílhavo (São Salvador)",
+            "short_name": "Ílhavo (São Salvador)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ílhavo",
+            "short_name": "Ílhavo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3830-196",
+            "short_name": "3830-196",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Jardim Henriqueta Maia, Av. 25 de Abril, 3830-196 Ílhavo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.601565,
+            "lng": -8.668918
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6030484802915,
+              "lng": -8.667419619708497
+            },
+            "southwest": {
+              "lat": 40.6003505197085,
+              "lng": -8.670117580291501
+            }
+          }
+        },
+        "place_id": "ChIJrbwfyC-9Iw0RS51knNlEfaI",
+        "plus_code": {
+          "compound_code": "J82J+JC Ílhavo, Portugal",
+          "global_code": "8CGHJ82J+JC"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

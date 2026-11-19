@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de futebol do grupo desportivo de igreja nova (rua do campo da bola, igreja nova), mafra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "15",
+            "short_name": "15",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua da Sociedade",
+            "short_name": "R. da Sociedade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Igreja Nova",
+            "short_name": "Igreja Nova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Igreja Nova e Cheleiros",
+            "short_name": "União das freguesias de Igreja Nova e Cheleiros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2640-344",
+            "short_name": "2640-344",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. da Sociedade 15, 2640-344 Igreja Nova, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.9166877,
+            "lng": -9.317321999999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9180566802915,
+              "lng": -9.315939469708496
+            },
+            "southwest": {
+              "lat": 38.9153587197085,
+              "lng": -9.318637430291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJSaLK_lHWHg0R_HRs2pqgjko",
+        "plus_code": {
+          "compound_code": "WM8M+M3 Igreja Nova, Portugal",
+          "global_code": "8CCGWM8M+M3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

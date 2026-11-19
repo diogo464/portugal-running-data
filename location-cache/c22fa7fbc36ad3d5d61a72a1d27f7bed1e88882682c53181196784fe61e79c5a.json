@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida bernardo pimenta, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Bernardo Pimenta",
+            "short_name": "Av. Bernardo Pimenta",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "short_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Bernardo Pimenta, Leiria, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7514851,
+              "lng": -8.8073373
+            },
+            "southwest": {
+              "lat": 39.7491383,
+              "lng": -8.8145709
+            }
+          },
+          "location": {
+            "lat": 39.7503283,
+            "lng": -8.8108176
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7516606802915,
+              "lng": -8.8073373
+            },
+            "southwest": {
+              "lat": 39.7489627197085,
+              "lng": -8.8145709
+            }
+          }
+        },
+        "place_id": "ChIJubtnqBRzIg0RLxYq6Dy3DbM",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

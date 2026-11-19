@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão multiusos da batalha (rua das piscinas), batalha, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua das Piscinas",
+            "short_name": "R. das Piscinas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Batalha",
+            "short_name": "Batalha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Batalha",
+            "short_name": "Batalha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Batalha",
+            "short_name": "Batalha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. das Piscinas, Batalha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6637764,
+              "lng": -8.825121
+            },
+            "southwest": {
+              "lat": 39.6630706,
+              "lng": -8.827317299999999
+            }
+          },
+          "location": {
+            "lat": 39.6636145,
+            "lng": -8.8262741
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6647724802915,
+              "lng": -8.824870169708497
+            },
+            "southwest": {
+              "lat": 39.6620745197085,
+              "lng": -8.827568130291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJhTGDiUh1Ig0RZsJTzvIuiFM",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

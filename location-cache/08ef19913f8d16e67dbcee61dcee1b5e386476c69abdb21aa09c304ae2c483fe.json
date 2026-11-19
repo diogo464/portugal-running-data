@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "unidade de intervenção da gnr, pontinha, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pontinha",
+            "short_name": "Pontinha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Pontinha e Famões",
+            "short_name": "União das freguesias de Pontinha e Famões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Odivelas",
+            "short_name": "Odivelas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pontinha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.79377059999999,
+              "lng": -9.1828678
+            },
+            "southwest": {
+              "lat": 38.7602211,
+              "lng": -9.2246697
+            }
+          },
+          "location": {
+            "lat": 38.7806709,
+            "lng": -9.2083161
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.79377059999999,
+              "lng": -9.1828678
+            },
+            "southwest": {
+              "lat": 38.7602211,
+              "lng": -9.2246697
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJKehnOjfNHg0RRUaRZ7klYhg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

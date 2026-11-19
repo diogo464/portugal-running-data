@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "torre da serra da estrela (partida) / fátima (meta), seia, guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Torre da Serra da Estrela",
+            "short_name": "Torre da Serra da Estrela",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "Alvoco da Serra",
+            "short_name": "Alvoco da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seia",
+            "short_name": "Seia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Torre da Serra da Estrela, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3218978,
+              "lng": -7.6129199
+            },
+            "southwest": {
+              "lat": 40.3218589,
+              "lng": -7.6129711
+            }
+          },
+          "location": {
+            "lat": 40.3218821,
+            "lng": -7.612941399999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3232273302915,
+              "lng": -7.611786519708498
+            },
+            "southwest": {
+              "lat": 40.3205293697085,
+              "lng": -7.614484480291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJGRFTSaAoPQ0RnbKIBeuboW0",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

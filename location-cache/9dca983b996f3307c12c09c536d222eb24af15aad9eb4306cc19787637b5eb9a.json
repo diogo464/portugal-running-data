@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7967595,
+              "lng": -9.089635999999999
+            },
+            "southwest": {
+              "lat": 38.6913994,
+              "lng": -9.2298356
+            }
+          },
+          "location": {
+            "lat": 38.7222524,
+            "lng": -9.1393366
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7967595,
+              "lng": -9.089635999999999
+            },
+            "southwest": {
+              "lat": 38.6913994,
+              "lng": -9.2298356
+            }
+          }
+        },
+        "place_id": "ChIJO_PkYRozGQ0R0DaQ5L3rAAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

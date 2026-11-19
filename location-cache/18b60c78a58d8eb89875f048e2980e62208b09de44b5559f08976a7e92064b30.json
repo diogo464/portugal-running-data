@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia fluvial do areinho, oliveira do douro, vila nova de gaia, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alameda Areinho",
+            "short_name": "Alameda Areinho",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Gaia",
+            "short_name": "Vila Nova de Gaia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira do Douro",
+            "short_name": "Oliveira do Douro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Gaia",
+            "short_name": "Vila Nova de Gaia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alameda Areinho, Vila Nova de Gaia, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1389437,
+            "lng": -8.5853346
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1401363302915,
+              "lng": -8.583845069708497
+            },
+            "southwest": {
+              "lat": 41.13743836970851,
+              "lng": -8.586543030291502
+            }
+          }
+        },
+        "place_id": "ChIJ3wSBA71kJA0Rxk9xD4gxgvM",
+        "plus_code": {
+          "compound_code": "4CQ7+HV Vila Nova de Gaia, Portugal",
+          "global_code": "8CHH4CQ7+HV"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

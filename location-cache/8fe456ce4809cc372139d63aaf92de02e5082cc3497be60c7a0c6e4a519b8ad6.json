@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de futebol de romariz, santa maria da feira, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Romariz",
+            "short_name": "Romariz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Romariz",
+            "short_name": "Romariz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3700-890",
+            "short_name": "3700-890",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "3700-890 Romariz, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.94293589999999,
+            "lng": -8.4580223
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.94428488029149,
+              "lng": -8.456673319708498
+            },
+            "southwest": {
+              "lat": 40.94158691970849,
+              "lng": -8.459371280291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJb2mu2rp_Iw0RxQuPQYmHvJs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Romariz",
+            "short_name": "Romariz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Romariz, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9638534,
+              "lng": -8.4272337
+            },
+            "southwest": {
+              "lat": 40.9240934,
+              "lng": -8.4776619
+            }
+          },
+          "location": {
+            "lat": 40.94293589999999,
+            "lng": -8.4580223
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9638534,
+              "lng": -8.4272337
+            },
+            "southwest": {
+              "lat": 40.9240934,
+              "lng": -8.4776619
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ8f8sa7h_Iw0RsF-Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

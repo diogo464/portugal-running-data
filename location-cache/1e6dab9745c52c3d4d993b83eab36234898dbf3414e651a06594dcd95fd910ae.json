@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "soutocico, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Soutocico",
+            "short_name": "Soutocico",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Arrabal",
+            "short_name": "Arrabal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arrabal",
+            "short_name": "Arrabal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2420-013",
+            "short_name": "2420-013",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Soutocico, 2420-013 Arrabal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.6999395,
+            "lng": -8.7415232
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7012884802915,
+              "lng": -8.740174219708498
+            },
+            "southwest": {
+              "lat": 39.6985905197085,
+              "lng": -8.742872180291503
+            }
+          }
+        },
+        "place_id": "ChIJu7a0boN2Ig0RYpLM077rACY",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

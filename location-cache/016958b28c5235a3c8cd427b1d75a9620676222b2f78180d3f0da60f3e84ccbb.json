@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça do município, fundão, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça do Município",
+            "short_name": "Praça do Município",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Fundão",
+            "short_name": "Fundão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo",
+            "short_name": "União das freguesias de Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fundão",
+            "short_name": "Fundão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praça do Município, Fundão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.1384739,
+              "lng": -7.4998527
+            },
+            "southwest": {
+              "lat": 40.1373313,
+              "lng": -7.501206000000001
+            }
+          },
+          "location": {
+            "lat": 40.1377574,
+            "lng": -7.5007514
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1392515802915,
+              "lng": -7.499180369708498
+            },
+            "southwest": {
+              "lat": 40.1365536197085,
+              "lng": -7.501878330291502
+            }
+          }
+        },
+        "place_id": "ChIJIQToLJg-PQ0RybgJ7V3MQiU",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

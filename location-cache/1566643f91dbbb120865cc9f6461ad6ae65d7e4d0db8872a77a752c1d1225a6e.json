@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "travanca, oliveira de azeméis, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Travanca",
+            "short_name": "Travanca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Travanca",
+            "short_name": "Travanca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Azeméis",
+            "short_name": "Oliveira de Azeméis",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Travanca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.8221294,
+              "lng": -8.4477608
+            },
+            "southwest": {
+              "lat": 40.7975528,
+              "lng": -8.4985059
+            }
+          },
+          "location": {
+            "lat": 40.8143652,
+            "lng": -8.4794356
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8221294,
+              "lng": -8.4477608
+            },
+            "southwest": {
+              "lat": 40.7975528,
+              "lng": -8.4985059
+            }
+          }
+        },
+        "place_id": "ChIJf_MqowZ4Iw0RV7ciK1IdPnM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

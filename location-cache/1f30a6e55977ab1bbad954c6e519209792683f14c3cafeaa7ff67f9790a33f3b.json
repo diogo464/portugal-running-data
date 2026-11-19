@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "request": {
+    "address": "dem, caminha, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Dem Caminha",
+            "short_name": "Dem Caminha",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Dem",
+            "short_name": "Dem",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caminha",
+            "short_name": "Caminha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Dem Caminha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.8341223,
+              "lng": -8.7653273
+            },
+            "southwest": {
+              "lat": 41.8308194,
+              "lng": -8.7663601
+            }
+          },
+          "location": {
+            "lat": 41.8324709,
+            "lng": -8.7660937
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8341223,
+              "lng": -8.764494719708498
+            },
+            "southwest": {
+              "lat": 41.8308194,
+              "lng": -8.767192680291501
+            }
+          }
+        },
+        "place_id": "ChIJgeoeFbe-JQ0RuCsTWRDdQmA",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Dem",
+            "short_name": "Dem",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caminha",
+            "short_name": "Caminha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Dem, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.8549617,
+              "lng": -8.7439853
+            },
+            "southwest": {
+              "lat": 41.8188744,
+              "lng": -8.790838299999999
+            }
+          },
+          "location": {
+            "lat": 41.8404469,
+            "lng": -8.770844
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8549617,
+              "lng": -8.7439853
+            },
+            "southwest": {
+              "lat": 41.8188744,
+              "lng": -8.790838299999999
+            }
+          }
+        },
+        "place_id": "ChIJufmFTL--JQ0RYA6R5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

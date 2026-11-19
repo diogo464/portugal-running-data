@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "condeixa-a-nova, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Condeixa-a-Nova",
+            "short_name": "Condeixa-a-Nova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Condeixa-a-Velha e Condeixa-a-Nova",
+            "short_name": "União das freguesias de Condeixa-a-Velha e Condeixa-a-Nova",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Condeixa-a-Nova",
+            "short_name": "Condeixa-a-Nova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Condeixa-a-Nova, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.1288761,
+              "lng": -8.4875518
+            },
+            "southwest": {
+              "lat": 40.1072438,
+              "lng": -8.5105153
+            }
+          },
+          "location": {
+            "lat": 40.1141535,
+            "lng": -8.498116399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1288761,
+              "lng": -8.4875518
+            },
+            "southwest": {
+              "lat": 40.1072438,
+              "lng": -8.5105153
+            }
+          }
+        },
+        "place_id": "ChIJNfSvmYlYIg0RHvcLdyfOl7o",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

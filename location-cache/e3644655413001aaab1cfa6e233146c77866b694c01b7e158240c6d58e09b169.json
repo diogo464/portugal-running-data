@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano da bouça (av. dr. magalhães lemos), felgueiras, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Agostinho Ribeiro",
+            "short_name": "Av. Agostinho Ribeiro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Felgueiras",
+            "short_name": "Felgueiras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Margaride (Santa Eulália), Várzea, Lagares, Varziela e Moure",
+            "short_name": "União das freguesias de Margaride (Santa Eulália), Várzea, Lagares, Varziela e Moure",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Felgueiras",
+            "short_name": "Felgueiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Agostinho Ribeiro, Felgueiras, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.3667774,
+            "lng": -8.1997751
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3679596302915,
+              "lng": -8.198251219708498
+            },
+            "southwest": {
+              "lat": 41.3652616697085,
+              "lng": -8.200949180291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJQVKTPADrJA0RfkRDQdRL9yo",
+        "plus_code": {
+          "compound_code": "9R82+P3 Felgueiras, Portugal",
+          "global_code": "8CHH9R82+P3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

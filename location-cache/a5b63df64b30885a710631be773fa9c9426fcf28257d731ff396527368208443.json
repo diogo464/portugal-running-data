@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça costa rêgo, avelar, ansião, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça Costa Rêgo",
+            "short_name": "Praça Costa Rêgo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Avelar",
+            "short_name": "Avelar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Avelar",
+            "short_name": "Avelar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ansião",
+            "short_name": "Ansião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praça Costa Rêgo, Avelar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9240505,
+              "lng": -8.356593499999999
+            },
+            "southwest": {
+              "lat": 39.9228847,
+              "lng": -8.3579632
+            }
+          },
+          "location": {
+            "lat": 39.923573,
+            "lng": -8.357571
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.92481658029151,
+              "lng": -8.355929369708498
+            },
+            "southwest": {
+              "lat": 39.92211861970851,
+              "lng": -8.358627330291503
+            }
+          }
+        },
+        "place_id": "ChIJs5U5nIGOIg0R0tejR73-h1o",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

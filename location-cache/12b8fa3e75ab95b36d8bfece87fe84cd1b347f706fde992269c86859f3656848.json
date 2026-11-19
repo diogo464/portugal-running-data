@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça dr. guilherme de abreu, vieira do minho, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça Doutor Guilherme de Abreu",
+            "short_name": "Praça Dr. Guilherme de Abreu",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vieira do Minho",
+            "short_name": "Vieira do Minho",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vieira do Minho",
+            "short_name": "Vieira do Minho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vieira do Minho",
+            "short_name": "Vieira do Minho",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4850-527",
+            "short_name": "4850-527",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça Dr. Guilherme de Abreu, 4850-527 Vieira do Minho, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.6348252,
+              "lng": -8.1389765
+            },
+            "southwest": {
+              "lat": 41.6332281,
+              "lng": -8.1411956
+            }
+          },
+          "location": {
+            "lat": 41.6344478,
+            "lng": -8.1405452
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.63537563029151,
+              "lng": -8.138737069708498
+            },
+            "southwest": {
+              "lat": 41.63267766970851,
+              "lng": -8.141435030291502
+            }
+          }
+        },
+        "place_id": "ChIJi0m1M_wfJQ0ROHym9EbgIYA",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida sá carneiro, funchal, ilha da madeira, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Sá Carneiro",
+            "short_name": "Av. Sá Carneiro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São Martinho",
+            "short_name": "São Martinho",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Funchal",
+            "short_name": "Funchal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Funchal (Sé)",
+            "short_name": "Funchal (Sé)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Funchal",
+            "short_name": "Funchal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Sá Carneiro, São Martinho, Funchal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.6458845,
+              "lng": -16.9126195
+            },
+            "southwest": {
+              "lat": 32.642085,
+              "lng": -16.9177843
+            }
+          },
+          "location": {
+            "lat": 32.6436397,
+            "lng": -16.9150503
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 32.6458845,
+              "lng": -16.9126195
+            },
+            "southwest": {
+              "lat": 32.642085,
+              "lng": -16.9177843
+            }
+          }
+        },
+        "place_id": "ChIJ-dmhBP1fYAwRNdf1Re46FRY",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

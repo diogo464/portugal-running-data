@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano do cevadeiro, vila franca de xira, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Urbano do Cevadeiro",
+            "short_name": "Parque Urbano do Cevadeiro",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Largo dos Forcados",
+            "short_name": "Largo dos Forcados",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Franca de Xira",
+            "short_name": "Vila Franca de Xira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca de Xira",
+            "short_name": "Vila Franca de Xira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca de Xira",
+            "short_name": "Vila Franca de Xira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2600-203",
+            "short_name": "2600-203",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Urbano do Cevadeiro, Largo dos Forcados, 2600-203 Vila Franca de Xira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.9482919,
+            "lng": -8.9921357
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9497299302915,
+              "lng": -8.990928819708497
+            },
+            "southwest": {
+              "lat": 38.9470319697085,
+              "lng": -8.993626780291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ_dDUt8AnGQ0RX-vHDVCNCAY",
+        "plus_code": {
+          "compound_code": "W2X5+84 Vila Franca de Xira, Portugal",
+          "global_code": "8CCHW2X5+84"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

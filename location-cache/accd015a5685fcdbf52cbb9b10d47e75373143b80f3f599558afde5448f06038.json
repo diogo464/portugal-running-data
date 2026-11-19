@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "a.c.d.r. reguengo grande, reguengo grande, lourinhã, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "s/n",
+            "short_name": "s/n",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Largo do Chafariz",
+            "short_name": "Largo do Chafariz",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Reguengo Grande",
+            "short_name": "Reguengo Grande",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Reguengo Grande",
+            "short_name": "Reguengo Grande",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lourinhã",
+            "short_name": "Lourinhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2530-587",
+            "short_name": "2530-587",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo do Chafariz s/n, 2530-587 Reguengo Grande, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.2867924,
+            "lng": -9.2163486
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2881381302915,
+              "lng": -9.215024819708496
+            },
+            "southwest": {
+              "lat": 39.2854401697085,
+              "lng": -9.217722780291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJt1QfH55KHw0RjcoNlcwf2_M",
+        "plus_code": {
+          "compound_code": "7QPM+PF Reguengo Grande, Portugal",
+          "global_code": "8CFG7QPM+PF"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

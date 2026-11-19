@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque de autocaravanismo de souselo, cinfães, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua de Souselo",
+            "short_name": "R. de Souselo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Souselo",
+            "short_name": "Souselo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Souselo",
+            "short_name": "Souselo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cinfães",
+            "short_name": "Cinfães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. de Souselo, Souselo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.0701106,
+            "lng": -8.230450099999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0714720302915,
+              "lng": -8.229099119708499
+            },
+            "southwest": {
+              "lat": 41.0687740697085,
+              "lng": -8.231797080291503
+            }
+          }
+        },
+        "place_id": "ChIJo4HFVfubJA0RNfWUEi5YD7g",
+        "plus_code": {
+          "compound_code": "3QC9+2R Souselo, Portugal",
+          "global_code": "8CHH3QC9+2R"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "point_of_interest",
+          "rv_park"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "portomar, mira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Portomar",
+            "short_name": "Portomar",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3070-352",
+            "short_name": "3070-352",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Portomar, 3070-352 Mira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.443405,
+            "lng": -8.7291562
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4447539802915,
+              "lng": -8.727807219708499
+            },
+            "southwest": {
+              "lat": 40.4420560197085,
+              "lng": -8.730505180291503
+            }
+          }
+        },
+        "place_id": "ChIJQ6QX9cCwIw0R4LOBT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

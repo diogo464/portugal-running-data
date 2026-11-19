@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça da república, lavre, montemor-o-novo, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça da República",
+            "short_name": "Praça da República",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lavre",
+            "short_name": "Lavre",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Cortiçadas de Lavre e Lavre",
+            "short_name": "União das freguesias de Cortiçadas de Lavre e Lavre",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montemor-o-Novo",
+            "short_name": "Montemor-o-Novo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7050-467",
+            "short_name": "7050-467",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça da República, 7050-467 Lavre, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7757428,
+              "lng": -8.3664382
+            },
+            "southwest": {
+              "lat": 38.7753873,
+              "lng": -8.3669519
+            }
+          },
+          "location": {
+            "lat": 38.7755789,
+            "lng": -8.3665862
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7769140302915,
+              "lng": -8.3653460697085
+            },
+            "southwest": {
+              "lat": 38.7742160697085,
+              "lng": -8.368044030291504
+            }
+          }
+        },
+        "place_id": "ChIJH0aU3nakGQ0RkcbW9aYk_C4",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

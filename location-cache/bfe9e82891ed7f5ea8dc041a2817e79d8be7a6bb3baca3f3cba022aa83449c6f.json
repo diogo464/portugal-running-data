@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sierre a zinal (val d'anniviers), cantão de valais, suíça, sierre, ch",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Zinal",
+            "short_name": "Zinal",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Anniviers",
+            "short_name": "Anniviers",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Sierre",
+            "short_name": "Distrito de Sierre",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valais",
+            "short_name": "VS",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Suíça",
+            "short_name": "CH",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3961",
+            "short_name": "3961",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Zinal, 3961 Anniviers, Suíça",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 46.1411878,
+              "lng": 7.6365597
+            },
+            "southwest": {
+              "lat": 46.1230165,
+              "lng": 7.622990000000001
+            }
+          },
+          "location": {
+            "lat": 46.1357214,
+            "lng": 7.6257892
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 46.1411878,
+              "lng": 7.6365597
+            },
+            "southwest": {
+              "lat": 46.1230165,
+              "lng": 7.622990000000001
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJs7yT-jMlj0cR0Os1M1NTyBM",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Val d'Anniviers",
+            "short_name": "Val d'Anniviers",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sierre",
+            "short_name": "Sierre",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sierre",
+            "short_name": "Sierre",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valais",
+            "short_name": "VS",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Suíça",
+            "short_name": "CH",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Val d'Anniviers, Sierre, Suíça",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 46.28319690000003,
+              "lng": 7.5526627
+            },
+            "southwest": {
+              "lat": 46.28293419999998,
+              "lng": 7.552260399999998
+            }
+          },
+          "location": {
+            "lat": 46.2831029,
+            "lng": 7.5524843
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 46.28441453029151,
+              "lng": 7.553810530291501
+            },
+            "southwest": {
+              "lat": 46.28171656970851,
+              "lng": 7.551112569708496
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "EiRWYWwgZCdBbm5pdmllcnMsIFNpZXJyZSwgU3dpdHplcmxhbmQiLiosChQKEgnNceZvQx-PRxGXYrq2SN5KDRIUChIJ51VcuCAgj0cRTlhNfFM9yhU",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

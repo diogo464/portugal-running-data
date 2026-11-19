@@ -1,0 +1,146 @@
+# Running and deploying the pipeline
+
+## Credentials
+
+`.envrc` loads values from `pass`, never literal keys:
+
+- `GOOGLE_MAPS_API_KEY`: `google.com/google-maps-key`
+- `HCLOUD_TOKEN`: `hetzner.com/portugal-run-calendar/api-key`
+
+Run `direnv allow` after reviewing the file, or `source .envrc` in Bash. Do not use
+shell tracing when loading credentials. Hetzner needs a read/write project token;
+Google is needed only for uncached locations. No token is sent to the proxy VM,
+written into cloud-init, or recorded in event/cache metadata. The child command
+receives Google credentials but not `HCLOUD_TOKEN`.
+
+## Existing proxy (no new VM)
+
+```sh
+uv run --no-project --with-requirements requirements.txt \
+  python with-proxy.py --host root@2.29.208.212 -- \
+  python download-pages.py
+```
+
+Use `--event SLUG` for a pilot, or `--dry-run` to fetch only the sitemap and print
+a plan. An unchanged completed event is skipped. Fresh builds replace the entire
+event directory only after all required stages finish (recorded asset 404s and
+unreadable PDFs are accepted outcomes). Failed fresh HTML is retained in a
+reported temporary snapshot; the old event remains untouched.
+
+## Ephemeral Hetzner VM — billable
+
+Select a server type/location available in your project; there is no automatic
+fallback to a more expensive server or another region. Example configuration:
+
+```sh
+uv run --no-project --with-requirements requirements.txt \
+  python with-hetzner.py run --server-type cx23 --location hel1 \
+  --max-runtime 21600 -- python download-pages.py
+```
+
+This creates **one billable VM plus its automatically allocated IPv4 address**.
+It uses the official Hetzner Cloud API over verified HTTPS. API requests have a
+30-second timeout and no write retries; an ambiguous create failure is reconciled
+by its unique run label, not by creating another VM. The control-plane client
+ignores proxy environment settings so cleanup does not depend on the VM.
+
+The default image is Ubuntu 24.04. Cloud-init installs per-run SSH public/client
+and private/host keys generated locally; the client private key never leaves the
+local temporary directory. The pinned host key is verified before the command
+runs: no `ssh-keyscan`/TOFU, disabled host-key checks, or agent forwarding. Pinned
+per-run identities do not consult the local SSH agent either. Bootstrap clears
+Hetzner's forced initial root-password change so PAM permits key-based commands;
+password and keyboard-interactive SSH authentication remain disabled. The
+only SOCKS listener is on local loopback. No public proxy daemon is installed.
+An optional `--firewall-id` attaches an existing firewall without creating or
+deleting it. Allow inbound SSH from the runner and outbound DNS/HTTP(S).
+
+Startup is bounded by `--startup-timeout` (default 300 seconds). The command is
+bounded by `--max-runtime` (default six hours, maximum 24 hours). Child exit status
+is preserved; errors, handled interrupts, and timeout paths attempt teardown.
+Automatically allocated IPv4 is checked/configured for deletion with the VM.
+The VM is deleted only after rechecking the reserved owner/run/name labels, and
+its disappearance is confirmed. Cleanup failure is a nonzero result with a
+recovery warning. Temporary SSH keys are removed locally.
+
+## Independent orphan cleanup is mandatory before unattended use
+
+`finally` cannot run after SIGKILL, loss of the runner, or a provider outage.
+Labels are **not** a Hetzner automatic-expiry feature. Run this from an independent
+scheduled job (not from the VM or only from the scraping Pod):
+
+```sh
+# Read-only preview:
+python with-hetzner.py cleanup
+# Delete expired, owned proxies:
+python with-hetzner.py cleanup --apply
+```
+
+Deletion requires `managed-by=portugal-running-proxy`, a valid unique `run-id`,
+the exact generated `pr-proxy-<run-id>` name, and an expired `expires-at` epoch.
+Do not reuse these reserved labels/names on unrelated servers. Expiry covers
+startup + maximum command runtime + ten minutes of teardown grace. Failed API
+cleanup may leave a billable VM: inspect the console immediately rather than
+assuming a log message means deletion succeeded. If tokens/API access are broken,
+repair them or delete the specifically identified VM manually.
+
+## Production integration (prepared locally, not deployed)
+
+In the infrastructure repository:
+
+- `kubernetes/jobs/portugal-running.sh` installs Python dependencies into a venv,
+  runs the new pipeline, and checkpoints completed events plus the paid geocoding
+  cache to Git even when a later event fails. A failed run never deploys a calendar.
+- The default prepared VM configuration is `cx23` / `hel1`, configurable through
+  `HCLOUD_SERVER_TYPE` / `HCLOUD_LOCATION`. Set `PORTUGAL_RUNNING_SSH_HOST` to use an
+  existing verified SSH host instead. Dependency installation and Git require
+  ordinary runner connectivity; only the acquisition command uses the proxy.
+- `kubernetes/jobs/portugal-running-proxy-cleanup.sh` runs independent cleanup at
+  minute 17 hourly. The workspace image already provides Python and requests.
+- The job generator supports `#@failfast` and `#@deadline` so these safety settings
+  survive regeneration. Shell tracing is disabled (the bootstrap handles SSH
+  secrets), and sensitive kubectl arguments are omitted from failure exceptions.
+  The local generated `kubernetes/jobs.yaml` was regenerated. No Kubernetes
+  resources were applied.
+
+In the calendar repository:
+
+- `scripts/html-event.ts` adapts the new `data.json` and actual saved image files.
+  `scripts/build-data.ts` retains legacy snapshot support for migration.
+- Plain descriptions are escaped and converted to paragraphs before the existing
+  HTML renderer sees them. Missing/404 images are not emitted as broken remote URLs.
+- Calendar dates are not timezone-shifted. Unknown coordinates and unavailable
+  district codes stay null; no districts are guessed. Freshness uses a sitemap
+  marker when available, then HTML modification metadata, otherwise an empty
+  unknown value. Bare `page.html`-only archive directories are skipped with an
+  explicit count, not published as fake events. Missing `data.json` beside a
+  completion stamp/other artifacts, and malformed metadata, still fail the build.
+  This accommodates retained historical inputs and approved page-404 skips;
+  the production job still refuses deployment after any fatal sync failure.
+- Set `PORTUGAL_RUNNING_DATA_DIR` to use a different dataset directory. The default
+  remains the calendar repository's data submodule.
+
+A bounded live `cx23` / `hel1` pilot passed: proxy egress matched the allocated VM,
+a full event refresh downloaded HTML/image/regulations using cached coordinates,
+and a second run skipped the unchanged event with only a sitemap request. The
+wrapper exited zero; separate API checks confirmed deletion of both the VM and
+its primary IPv4, and the local SOCKS listener and temporary keys were removed.
+The initial failed bootstrap test also cleaned up its VM/IP, before the root
+password-expiry fix was applied. Pilot artifacts are separate from `events/`.
+
+Before production rollout: finish a successful complete data sync, review its
+counts/errors, and run a calendar build against that complete dataset. Review/commit/push the data, calendar and infrastructure
+changes in dependency order, then deploy the cleanup job and updated scheduled
+pipeline. No commits, pushes, or deployment were performed. Only the explicitly
+authorized temporary pilot VMs were allocated; both were deleted. Existing
+unrelated working-tree changes were kept.
+
+Offline tests:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 uv run --no-project --with-requirements requirements.txt \
+  python -B -m unittest discover -s tests -q
+# In the calendar repository, after installing its dependencies:
+node_modules/.bin/tsx --test scripts/html-event.test.ts
+node_modules/.bin/tsc --noEmit --incremental false
+```

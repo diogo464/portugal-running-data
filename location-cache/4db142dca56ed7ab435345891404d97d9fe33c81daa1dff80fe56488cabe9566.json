@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça são silvestre, amadora, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça São Silvestre",
+            "short_name": "Praça São Silvestre",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Amadora",
+            "short_name": "Amadora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Falagueira-Venda Nova",
+            "short_name": "Falagueira-Venda Nova",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amadora",
+            "short_name": "Amadora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praça São Silvestre, Amadora, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7579046,
+              "lng": -9.2181182
+            },
+            "southwest": {
+              "lat": 38.7572283,
+              "lng": -9.2189838
+            }
+          },
+          "location": {
+            "lat": 38.7577817,
+            "lng": -9.2187744
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.75891543029149,
+              "lng": -9.217202019708497
+            },
+            "southwest": {
+              "lat": 38.7562174697085,
+              "lng": -9.219899980291501
+            }
+          }
+        },
+        "place_id": "ChIJmbMZFBrNHg0R0ZIqxYugXFs",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

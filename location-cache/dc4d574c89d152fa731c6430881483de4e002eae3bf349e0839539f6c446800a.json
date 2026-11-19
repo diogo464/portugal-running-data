@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cais do mundet, seixal, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça 1º de Maio",
+            "short_name": "Praça 1º de Maio",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias do Seixal, Arrentela e Aldeia de Paio Pires",
+            "short_name": "União das freguesias do Seixal, Arrentela e Aldeia de Paio Pires",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2840-485",
+            "short_name": "2840-485",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça 1º de Maio, 2840-485 Seixal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.64088880000001,
+            "lng": -9.105459999999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6421930802915,
+              "lng": -9.104165969708497
+            },
+            "southwest": {
+              "lat": 38.63949511970851,
+              "lng": -9.106863930291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJo0vS9Pw1GQ0RnNEt5sTzoic",
+        "plus_code": {
+          "compound_code": "JVRV+9R Seixal, Portugal",
+          "global_code": "8CCGJVRV+9R"
+        },
+        "types": [
+          "establishment",
+          "food",
+          "point_of_interest",
+          "restaurant"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

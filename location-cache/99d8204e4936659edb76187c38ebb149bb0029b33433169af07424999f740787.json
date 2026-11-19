@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "recinto da a.r.c.d. mendiga, porto de mós, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mendiga",
+            "short_name": "Mendiga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mendiga",
+            "short_name": "Mendiga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mendiga, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.5241005,
+              "lng": -8.808783499999999
+            },
+            "southwest": {
+              "lat": 39.472525,
+              "lng": -8.875370799999999
+            }
+          },
+          "location": {
+            "lat": 39.4984386,
+            "lng": -8.8482916
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5241005,
+              "lng": -8.808783499999999
+            },
+            "southwest": {
+              "lat": 39.472525,
+              "lng": -8.875370799999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJuXBoO72iGA0RkdvY1VocQK0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

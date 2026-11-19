@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida marechal carmona (em frente ao edifício municipal), vila flor, bragança, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Marechal Carmona",
+            "short_name": "Av. Mal. Carmona",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Flor",
+            "short_name": "Vila Flor",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vila Flor e Nabo",
+            "short_name": "União das freguesias de Vila Flor e Nabo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Flor",
+            "short_name": "Vila Flor",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5360-303",
+            "short_name": "5360-303",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Mal. Carmona, 5360-303 Vila Flor, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3091539,
+              "lng": -7.152429199999999
+            },
+            "southwest": {
+              "lat": 41.3085508,
+              "lng": -7.1568051
+            }
+          },
+          "location": {
+            "lat": 41.3088465,
+            "lng": -7.1547544
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.31020133029149,
+              "lng": -7.152429199999999
+            },
+            "southwest": {
+              "lat": 41.3075033697085,
+              "lng": -7.1568051
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ019ugRd0Ow0RdpgsivtdwGo",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

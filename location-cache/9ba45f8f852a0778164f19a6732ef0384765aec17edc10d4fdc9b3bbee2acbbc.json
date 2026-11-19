@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua conde dom henrique (junto à estátua de d. afonso henriques), guimarães, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Conde Dom Henrique",
+            "short_name": "R. Conde Dom Henrique",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4800-432",
+            "short_name": "4800-432",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Conde Dom Henrique, 4800-432 Guimarães, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4478002,
+              "lng": -8.2918226
+            },
+            "southwest": {
+              "lat": 41.4467617,
+              "lng": -8.2920792
+            }
+          },
+          "location": {
+            "lat": 41.4474401,
+            "lng": -8.2920033
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4486299302915,
+              "lng": -8.290601919708498
+            },
+            "southwest": {
+              "lat": 41.4459319697085,
+              "lng": -8.293299880291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJa-4mBOzvJA0RwvlDdFzLyS4",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "11",
+            "short_name": "11",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Conde Dom Henrique",
+            "short_name": "R. Conde Dom Henrique",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Oliveira, São Paio e São Sebastião",
+            "short_name": "União das freguesias de Oliveira, São Paio e São Sebastião",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4800-412",
+            "short_name": "4800-412",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Conde Dom Henrique 11, 4800-412 Guimarães, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.446925,
+            "lng": -8.2917464
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4482404802915,
+              "lng": -8.290490719708497
+            },
+            "southwest": {
+              "lat": 41.4455425197085,
+              "lng": -8.293188680291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJFfxmBOzvJA0R6lNCOwJzgco",
+        "plus_code": {
+          "compound_code": "CPW5+Q8 Guimarães, Portugal",
+          "global_code": "8CHHCPW5+Q8"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "brooklyn a central park (manhattan), nova iorque, eua, estados unidos da américa, us",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Central Park",
+            "short_name": "Central Park",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Manhattan",
+            "short_name": "Manhattan",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "New York",
+            "short_name": "New York",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "New York County",
+            "short_name": "New York County",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "New York",
+            "short_name": "NY",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estados Unidos",
+            "short_name": "US",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Central Park, New York, NY, EUA",
+        "geometry": {
+          "location": {
+            "lat": 40.7825547,
+            "lng": -73.9655834
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.802487,
+              "lng": -73.94972659999999
+            },
+            "southwest": {
+              "lat": 40.7605328,
+              "lng": -73.9844577
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ4zGFAZpYwokRGUGph3Mf37k",
+        "plus_code": {
+          "compound_code": "Q2MM+2Q Nova Iorque, NY",
+          "global_code": "87G8Q2MM+2Q"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alameda da universidade / estádio josé alvalade, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alameda da Universidade",
+            "short_name": "Alameda da Universidade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Campo Grande",
+            "short_name": "Campo Grande",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alvalade",
+            "short_name": "Alvalade",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alameda da Universidade, Campo Grande, Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7546461,
+              "lng": -9.152534
+            },
+            "southwest": {
+              "lat": 38.7513707,
+              "lng": -9.160145199999999
+            }
+          },
+          "location": {
+            "lat": 38.7528175,
+            "lng": -9.1561793
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7546461,
+              "lng": -9.152534
+            },
+            "southwest": {
+              "lat": 38.7513707,
+              "lng": -9.160145199999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJt57YrQIzGQ0Rxq-MLSdgKRA",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

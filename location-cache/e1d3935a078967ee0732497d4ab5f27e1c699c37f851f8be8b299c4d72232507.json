@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro de estágios do luso, mealhada, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Luso",
+            "short_name": "Luso",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Luso",
+            "short_name": "Luso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mealhada",
+            "short_name": "Mealhada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Luso, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.3763765,
+            "lng": -8.3880313
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3771659302915,
+              "lng": -8.387001219708498
+            },
+            "southwest": {
+              "lat": 40.3744679697085,
+              "lng": -8.389699180291503
+            }
+          }
+        },
+        "place_id": "ChIJncLDg9EDIw0RDUFt_tbe1cs",
+        "plus_code": {
+          "compound_code": "9JG6+HQ Luso, Portugal",
+          "global_code": "8CGH9JG6+HQ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "passeig de picasso, barcelona, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Passeig de Picasso",
+            "short_name": "Passeig de Picasso",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ciutat Vella",
+            "short_name": "Ciutat Vella",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Barcelona",
+            "short_name": "Barcelona",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelona",
+            "short_name": "B",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Catalunya",
+            "short_name": "CT",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "08003",
+            "short_name": "08003",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Passeig de Picasso, Ciutat Vella, 08003 Barcelona, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3890404,
+              "lng": 2.1858645
+            },
+            "southwest": {
+              "lat": 41.3855163,
+              "lng": 2.181487
+            }
+          },
+          "location": {
+            "lat": 41.3871224,
+            "lng": 2.1838904
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3890404,
+              "lng": 2.1858645
+            },
+            "southwest": {
+              "lat": 41.3855163,
+              "lng": 2.181487
+            }
+          }
+        },
+        "place_id": "ChIJOzRQkP2ipBIRwqGv_MF2E0s",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

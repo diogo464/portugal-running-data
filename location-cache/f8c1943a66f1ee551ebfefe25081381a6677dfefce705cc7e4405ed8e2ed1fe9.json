@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "amarante, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Amarante",
+            "short_name": "Amarante",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão",
+            "short_name": "União das freguesias de Amarante (São Gonçalo), Madalena, Cepelos e Gatão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amarante",
+            "short_name": "Amarante",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Amarante, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2886878,
+              "lng": -8.0591528
+            },
+            "southwest": {
+              "lat": 41.2499346,
+              "lng": -8.100924299999999
+            }
+          },
+          "location": {
+            "lat": 41.2732068,
+            "lng": -8.0822829
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2886878,
+              "lng": -8.0591528
+            },
+            "southwest": {
+              "lat": 41.2499346,
+              "lng": -8.100924299999999
+            }
+          }
+        },
+        "place_id": "ChIJ47J5DPC-JA0R7gV_bgHmbcM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

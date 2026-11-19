@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são pedro do sul, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Pedro do Sul",
+            "short_name": "São Pedro do Sul",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de São Pedro do Sul, Várzea e Baiões",
+            "short_name": "União das freguesias de São Pedro do Sul, Várzea e Baiões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Pedro do Sul",
+            "short_name": "São Pedro do Sul",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Pedro do Sul, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7866609,
+              "lng": -8.026919399999999
+            },
+            "southwest": {
+              "lat": 40.7322098,
+              "lng": -8.1007725
+            }
+          },
+          "location": {
+            "lat": 40.7597932,
+            "lng": -8.0640758
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7866609,
+              "lng": -8.026919399999999
+            },
+            "southwest": {
+              "lat": 40.7322098,
+              "lng": -8.1007725
+            }
+          }
+        },
+        "place_id": "ChIJaZaAyVhBIw0RphLT3AGIsfE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

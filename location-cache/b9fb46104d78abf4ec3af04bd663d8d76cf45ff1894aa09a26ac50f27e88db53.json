@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ribeira grande, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ribeira Grande",
+            "short_name": "Ribeira Grande",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ribeira Grande",
+            "short_name": "Ribeira Grande",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ribeira Grande, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.8328313,
+              "lng": -25.5066367
+            },
+            "southwest": {
+              "lat": 37.8048296,
+              "lng": -25.5410628
+            }
+          },
+          "location": {
+            "lat": 37.8226777,
+            "lng": -25.5238789
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.8328313,
+              "lng": -25.5066367
+            },
+            "southwest": {
+              "lat": 37.8048296,
+              "lng": -25.5410628
+            }
+          }
+        },
+        "place_id": "ChIJjTB99cvZXAsRoD-Q5L3rAAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

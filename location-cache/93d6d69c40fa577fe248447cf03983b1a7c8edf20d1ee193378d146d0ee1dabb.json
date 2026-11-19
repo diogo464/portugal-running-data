@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sealife porto (partida) / queimódromo (meta), porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1ª Rua Particular",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "do",
+            "short_name": "do",
+            "types": [
+              "subpremise"
+            ]
+          },
+          {
+            "long_name": "Via do Castelo do Queijo",
+            "short_name": "Via do Castelo do Queijo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Aldoar, Foz do Douro e Nevogilde",
+            "short_name": "União das freguesias de Aldoar, Foz do Douro e Nevogilde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4100-379",
+            "short_name": "4100-379",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "1ª Rua Particular, Via do Castelo do Queijo do, 4100-379 Porto, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1686752,
+            "lng": -8.6874729
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1700309802915,
+              "lng": -8.686344469708498
+            },
+            "southwest": {
+              "lat": 41.1673330197085,
+              "lng": -8.689042430291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJne5P-RNvJA0RdBj2Fykv6w8",
+        "plus_code": {
+          "compound_code": "5897+F2 Porto, Portugal",
+          "global_code": "8CHH5897+F2"
+        },
+        "types": [
+          "aquarium",
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Estrada da Circunvalação",
+            "short_name": "Estr. da Circunvalação",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Aldoar, Foz do Douro e Nevogilde",
+            "short_name": "União das freguesias de Aldoar, Foz do Douro e Nevogilde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4100-078",
+            "short_name": "4100-078",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Estr. da Circunvalação, 4100-078 Porto, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1731071,
+            "lng": -8.6848081
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1746634302915,
+              "lng": -8.683479519708497
+            },
+            "southwest": {
+              "lat": 41.1719654697085,
+              "lng": -8.686177480291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJGc8CQH9vJA0RgGg-1JIwbms",
+        "plus_code": {
+          "compound_code": "58F8+63 Porto, Portugal",
+          "global_code": "8CHH58F8+63"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

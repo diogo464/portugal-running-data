@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "casa do povo de querença, loulé, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Passeio da Azinhaga",
+            "short_name": "Passeio da Azinhaga",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Querença",
+            "short_name": "Querença",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União de freguesias de Querença, Tôr e Benafim",
+            "short_name": "União de freguesias de Querença, Tôr e Benafim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8100-127",
+            "short_name": "8100-127",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Passeio da Azinhaga, 8100-127 Querença, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.1997586,
+            "lng": -7.987245599999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.2010676802915,
+              "lng": -7.985860169708498
+            },
+            "southwest": {
+              "lat": 37.1983697197085,
+              "lng": -7.988558130291502
+            }
+          }
+        },
+        "place_id": "ChIJXynq5Z26Gg0RNRqVjlLP0x0",
+        "plus_code": {
+          "compound_code": "52X7+W4 Querença, Portugal",
+          "global_code": "8C9J52X7+W4"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ermidas sado, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ermidas-Sado",
+            "short_name": "Ermidas-Sado",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ermidas do Sado",
+            "short_name": "Ermidas do Sado",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ermidas-Sado, Ermidas do Sado, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0663942,
+              "lng": -8.2931353
+            },
+            "southwest": {
+              "lat": 37.9617571,
+              "lng": -8.467641799999999
+            }
+          },
+          "location": {
+            "lat": 38.00685970000001,
+            "lng": -8.385532
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0663942,
+              "lng": -8.2931353
+            },
+            "southwest": {
+              "lat": 37.9617571,
+              "lng": -8.467641799999999
+            }
+          }
+        },
+        "place_id": "ChIJZWu2Y-FJGg0RgAmR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

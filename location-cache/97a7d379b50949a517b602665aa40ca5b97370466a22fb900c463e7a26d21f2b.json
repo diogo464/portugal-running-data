@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia dos olivais, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "PT",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Lote C",
+            "short_name": "Lote C",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua General Silva Freire",
+            "short_name": "R. Gen. Silva Freire",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Olivais",
+            "short_name": "Olivais",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1849",
+            "short_name": "1849",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "PT, R. Gen. Silva Freire Lote C, 1849 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7726732,
+            "lng": -9.1128887
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7738604302915,
+              "lng": -9.111591769708497
+            },
+            "southwest": {
+              "lat": 38.7711624697085,
+              "lng": -9.114289730291501
+            }
+          }
+        },
+        "place_id": "ChIJZarWqTwyGQ0RBK4_V57zuro",
+        "plus_code": {
+          "compound_code": "QVFP+3R Lisboa, Portugal",
+          "global_code": "8CCGQVFP+3R"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

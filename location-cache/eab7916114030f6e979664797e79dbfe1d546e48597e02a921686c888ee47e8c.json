@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ribadouro (junto ao douro royal valley hotel &#038; spa), baião, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ribadouro",
+            "short_name": "Ribadouro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ribadouro",
+            "short_name": "Ribadouro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Baião",
+            "short_name": "Baião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ribadouro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.106026,
+              "lng": -8.068041299999999
+            },
+            "southwest": {
+              "lat": 41.0917439,
+              "lng": -8.0970316
+            }
+          },
+          "location": {
+            "lat": 41.1016255,
+            "lng": -8.0900845
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.106026,
+              "lng": -8.068041299999999
+            },
+            "southwest": {
+              "lat": 41.0917439,
+              "lng": -8.0970316
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJh2-dNLajJA0RuRz6srl2Ns0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Lugar de Portela do Rio",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Ribadouro",
+            "short_name": "Ribadouro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ribadouro",
+            "short_name": "Ribadouro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Baião",
+            "short_name": "Baião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4640-400",
+            "short_name": "4640-400",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Lugar de Portela do Rio, 4640-400 Ribadouro, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1031387,
+            "lng": -8.0946634
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.10418198029149,
+              "lng": -8.092934969708498
+            },
+            "southwest": {
+              "lat": 41.10148401970849,
+              "lng": -8.095632930291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJz92WPUyiJA0RuiyLZIbpMxI",
+        "plus_code": {
+          "compound_code": "4W34+74 Ribadouro, Portugal",
+          "global_code": "8CHH4W34+74"
+        },
+        "types": [
+          "establishment",
+          "food",
+          "lodging",
+          "point_of_interest",
+          "restaurant",
+          "spa"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

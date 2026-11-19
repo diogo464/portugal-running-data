@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "request": {
+    "address": "salinas de rio maior (meta: pavilhão multiusos de rio maior), rio maior, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rio Maior, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.3403806,
+            "lng": -8.9314182
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.34174438029149,
+              "lng": -8.929978869708497
+            },
+            "southwest": {
+              "lat": 39.3390464197085,
+              "lng": -8.932676830291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ-7vL4BG5GA0Ry1IhZGkqLuQ",
+        "plus_code": {
+          "compound_code": "83R9+5C Rio Maior, Portugal",
+          "global_code": "8CFH83R9+5C"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "shopping_mall"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "47",
+            "short_name": "47",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Estrada das Salinas",
+            "short_name": "Estr. das Salinas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2040-133",
+            "short_name": "2040-133",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Estr. das Salinas 47, 2040-133 Rio Maior, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.3644702,
+            "lng": -8.9441395
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3658508302915,
+              "lng": -8.9427826697085
+            },
+            "southwest": {
+              "lat": 39.3631528697085,
+              "lng": -8.945480630291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJWZIO0j25GA0RXLscvROx6nU",
+        "plus_code": {
+          "compound_code": "9374+Q8 Rio Maior, Portugal",
+          "global_code": "8CFH9374+Q8"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

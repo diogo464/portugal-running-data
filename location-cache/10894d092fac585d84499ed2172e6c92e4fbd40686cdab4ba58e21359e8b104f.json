@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cais da fonte nova / centro de congressos, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "3810",
+            "short_name": "3810",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Cais da Fonte Nova",
+            "short_name": "Cais da Fonte Nova",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Glória e Vera Cruz",
+            "short_name": "União das freguesias de Glória e Vera Cruz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3810-164",
+            "short_name": "3810-164",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Cais da Fonte Nova 3810, 3810-164 Aveiro, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.6379356,
+            "lng": -8.6438217
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6394464302915,
+              "lng": -8.642529519708496
+            },
+            "southwest": {
+              "lat": 40.6367484697085,
+              "lng": -8.645227480291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ0SB6YAmYIw0RkqI_h3pwcko",
+        "plus_code": {
+          "compound_code": "J9Q4+5F Aveiro, Portugal",
+          "global_code": "8CGHJ9Q4+5F"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

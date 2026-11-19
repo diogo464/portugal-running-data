@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano de albarquel e avenida luísa todi, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Luísa Todi",
+            "short_name": "Av. Luísa Todi",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Luísa Todi, Setúbal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.5245926,
+              "lng": -8.8803925
+            },
+            "southwest": {
+              "lat": 38.5198003,
+              "lng": -8.90315
+            }
+          },
+          "location": {
+            "lat": 38.5227998,
+            "lng": -8.8913472
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.5245926,
+              "lng": -8.8803925
+            },
+            "southwest": {
+              "lat": 38.5198003,
+              "lng": -8.90315
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJw4qnfwhDGQ0RV_qTq8hWqcs",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Urbano de Albarquel",
+            "short_name": "Parque Urbano de Albarquel",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)",
+            "short_name": "União das freguesias de Setúbal (São Julião, Nossa Sra. da Anunciada e Santa Maria da Graça)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Urbano de Albarquel, Setúbal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.5140671,
+            "lng": -8.9098397
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.5158672802915,
+              "lng": -8.908228819708496
+            },
+            "southwest": {
+              "lat": 38.5131693197085,
+              "lng": -8.9109267802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJIdMvv3FDGQ0Rs4rZQadO2wk",
+        "plus_code": {
+          "compound_code": "G37R+J3 Setúbal, Portugal",
+          "global_code": "8CCHG37R+J3"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

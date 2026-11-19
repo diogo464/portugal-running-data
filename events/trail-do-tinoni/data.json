@@ -1,0 +1,144 @@
+{
+  "id": 75391,
+  "slug": "trail-do-tinoni",
+  "url": "https://www.portugalrunning.com/eventos/trail-do-tinoni/",
+  "title": "Trail do Tinóni 2027",
+  "date": "2027-04-25",
+  "date_start": "2027-04-25",
+  "date_end": "2027-04-25",
+  "description": "O Trail do Tinóni 2027 (1ª edição) realiza-se no domingo, 25 de abril de 2027, com partida e chegada no Parque Urbano de Paço de Sousa, no concelho de Penafiel (distrito do Porto). Este evento solidário integra três percursos: Trail de 21 km (900 m D+) às 09:30, Mini Trail de 12 km (450 m D+) às 09:45 e Caminhada de 8 km (250 m D+) às 09:45.\n\nOs percursos percorrem os trilhos e caminhos rurais da Freguesia de Paço de Sousa em regime de semiautossuficiência, com tempo limite de 4 horas, abastecimentos ao longo do trajeto (sem copos descartáveis), t-shirt técnica oficial, banhos quentes e medalha de finisher nas provas competitivas e no Dorsal Solidário VIP. Todas as receitas revertem a favor dos Bombeiros Voluntários de Paço de Sousa.\n\nA organização está a cargo da Associação Humanitária dos Bombeiros Voluntários de Paço de Sousa, com o apoio da Câmara Municipal de Penafiel e da Junta de Freguesia de Paço de Sousa. O secretariado funciona nos Bombeiros Voluntários de Paço de Sousa no sábado, 24 de abril (14:00–20:00), e no domingo, 25 de abril (07:00–08:30). Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "short_description": "O Trail do Tinóni 2027 realiza-se a 25 de abril em Paço de Sousa, Penafiel. Trail 21 km, Mini Trail 12 km e Caminhada 8 km solidária. Consulta o guia e dorsal!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-do-tinoni-2027.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-do-tinoni-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-trail-do-tinoni.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Humanitária dos Bombeiros Voluntários de Paço de Sousa",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Parque Urbano de Paço de Sousa, Penafiel",
+    "street_address": "Parque Urbano de Paço de Sousa",
+    "locality": "Penafiel",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": "Exigente (900 m D+ no Trail 21 km | 450 m D+ no Mini Trail 12 km)",
+  "surface_type": "Trilhos florestais e caminhos rurais",
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://stopandgo.net/events/trail-do-tinoni-2027",
+  "results_url": null,
+  "regulations_url": "https://stopandgo.net/storage/events/trail-do-tinoni-2027/regulamento_pt_1795040258.pdf",
+  "modified_at": "2026-11-19T07:34:07+00:00",
+  "subevents": [
+    {
+      "name": "Trail do Tinóni (21 km)",
+      "date": "2027-04-25",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "12 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "13 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "15 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "17 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail do Tinóni (12 km)",
+      "date": "2027-04-25",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": null,
+          "price": "9 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "10 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "12 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "13 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada (8 km)",
+      "date": "2027-04-25",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": null,
+          "price": "6 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "7 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "9 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "10 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 41.1663369,
+    "longitude": -8.3437242
+  }
+}

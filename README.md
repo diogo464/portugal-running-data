@@ -1,89 +1,347 @@
-# portugal-running-data
-repo with scraper for the portugal running calendar data
+# Portugal Running data
 
-| Filename                                                      | Source Script                                                 | Optional                                                      | Description                                                   |
-| ------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------- |
-| `lastmod`                                                     | `setup-directories`                                           | no                                                            | last modification time extracted from the sitemap file        |
-| `page.html`                                                   | `fetch-page`                                                  | no                                                            | event page from portugalrunning.com                           |
-| `id`                                                          | `extract-id`                                                  | no                                                            | event numeric id from wordpress                               |
-| `data.json`                                                   | `fetch-data`                                                  | no                                                            | json file with some event data                                |
-| `ics`                                                         | `fetch-ics`                                                   | no                                                            | calendar file with location, date and other event information |
-| `location`                                                    | `fetch-location`                                              | yes                                                           | location data for the event                                   |
-| `location-input`                                              | `fetch-location`                                              | yes                                                           | hash of the normalized ICS location used by the location cache |
-| `image`                                                       | `fetch-image`                                                 | yes                                                           | cover image for the event                                     |
-| `date`                                                        | `extract-date`                                                | no                                                            | event date extracted from the ics file                        |
-| `oneline-description`                                         | `fetch-oneline-description`                                   | yes                                                           | ai generated one line description                             |
-| `oneline-description-input`                                  | `fetch-oneline-description`                                   | yes                                                           | hash of visible description text used by the summary cache    |
-| `categories`                                                  | `extract-categories`                                          | no                                                            | event categories                                              |
-| `circuits`                                                    | `extract-circuits`                                            | no                                                            | event circuits                                                |
+HTML-based event extraction from locally saved pages. The legacy API scraper and
+its dataset have been removed; their history remains in Git.
 
-## `fetch-sitemap`
-this script fetches the sitemap that contains a list of event page urls and the last modification date
+- [`download-pages.py`](download-pages.py): sitemap/lastmod-aware download and complete event refresh.
+- [`with-proxy.py`](with-proxy.py): run a command through a temporary private SSH SOCKS proxy.
+- [`with-hetzner.py`](with-hetzner.py): allocate a tagged VM, pin SSH keys, run the proxy, delete the VM; also clean up expired owned VMs.
+- [`OPERATIONS.md`](OPERATIONS.md): credentials, VM lifecycle, cleanup, and production rollout.
+- [`http_client.py`](http_client.py): shared proxy-aware HTTP transport and request rate limiter.
+- [`extract.py`](extract.py): extract each `events/<slug>/page.html` into a sibling `data.json`.
+- [`subevents.py`](subevents.py): strict race-card, date/time, and price-phase parsers.
+- [`extract-coordinates.py`](extract-coordinates.py): cached Google geocoding enrichment.
+- [`extract-images.py`](extract-images.py): download cover/poster images, skipping existing files.
+- [`extract-regulations.py`](extract-regulations.py): download linked PDF/HTML regulations, skipping existing files.
+- [`location-cache/`](location-cache/): Git-friendly geocoding response cache.
+- [`EVENT_FIELDS.md`](EVENT_FIELDS.md): extracted fields, sources, and remaining work.
+- [`probe_sitemap.py`](probe_sitemap.py): sequential HTTP probe.
+- [`tests/test_probe_sitemap.py`](tests/test_probe_sitemap.py): probe regression tests.
 
-## `fetch-pages`
-this script will fetch any missing pages or outdated pages by looking at the lastmod file.
+## Sync pages and all event artifacts
 
-## `extract-ids`
-this script will extract the event ids from the page.html file. this id can be used to later fetch other data related to this event.
+Run the complete pipeline through the existing remote machine (load
+`GOOGLE_MAPS_API_KEY` via `.envrc`/`pass` for uncached locations):
 
-## `fetch-ics`
-this script uses the event id and fetches its ics file.
+```sh
+uv run --no-project --with-requirements requirements.txt \
+  python with-proxy.py --host root@2.29.208.212 -- \
+  python download-pages.py
+```
 
-## `fetch-data`
-this script uses the event id to fetch some event data in json format.
+Or, after installing `requirements.txt`, use the Python commands directly.
+The updater fetches and validates the entire sitemap, then processes events in
+sitemap order: page → HTML extraction → coordinates → images → regulations.
+It saves the validated sitemap at `events/sitemap.xml`.
 
-## `fetch-images`
-some events have a main image in the json data file, this script will fetch that image.
+- `events/<slug>/lastmod` contains the sitemap’s exact lastmod text. A matching
+  marker with complete required artifacts skips that event, without fetching its
+  page or running extraction again.
+- A changed/missing marker or missing required output triggers a **fresh rebuild**.
+  Nothing from the old event directory is reused. The shared `location-cache/`
+  remains outside `events/` and can satisfy geocoding without another API call.
+- Rebuilding happens in a temporary directory. Only after **all stages succeed**
+  is `lastmod` written and the fresh directory published. The entire old directory
+  is then deleted, including obsolete/unknown artifacts. A failed refresh leaves
+  the previous event and marker untouched; failed new events are not published.
+  A downloaded page that fails extraction/enrichment is copied to a reported
+  temporary HTML snapshot for debugging before the failed staging directory is removed.
+  If directory publication/rollback cannot finish, any old backup is retained
+  and its path reported rather than silently deleted.
+- Event-page HTTP 404s are reported and skipped; any old event and marker remain
+  untouched, and the page can be attempted again on a later run. Asset HTTP 404s
+  and invalid/unreadable regulation PDFs are recorded as described below and do
+  not prevent event completion.
+- Processing stops on other errors; earlier completed events remain updated.
+  Sitemap/geocoding failures remain fatal, including HTTP 404: they cannot provide
+  the listing/coordinates. Events absent from the sitemap are not deleted.
+- Requests are sequential, at least one second apart (including redirects and
+  requests made by extraction stages), with verified TLS and no automatic retries.
+  A per-events-directory lock prevents simultaneous updater runs. Do not run the
+  standalone extractors concurrently with an updater.
 
-## `extract-organizer`
-this script extracts the organizer from the class list in the json data file, if one exists.
+Useful options:
 
-## `extract-categories`
-this script extracts a list of categories from the class list in the json data file.
+```sh
+python download-pages.py --dry-run                 # fetch sitemap, print plan, write nothing
+python download-pages.py --event 10km-coronado       # repeat --event to select several slugs
+python download-pages.py --force --event 10km-coronado # rebuild after parser/schema changes
+python download-pages.py --events-dir /path/to/events --cache-dir /path/to/location-cache
+```
 
-## expensive artifact caching
+Use those options after `python download-pages.py` in the SSH-proxy command too.
+`--sitemap`, `--interval` (minimum 1), and `--timeout` are configurable.
+Existing imported snapshots do **not** have completion markers: the first full
+sync will rebuild them, not assume they were fully extracted. Unsupported source
+formats, non-404 HTTP errors, and invalid images still fail hard; a proxy does not
+remove those validation errors. Unreadable regulation PDFs are reported and skipped.
 
-when a sitemap `lastmod` changes, `setup-directories` invalidates source files and locally derived artifacts but preserves `location`, `oneline-description`, and their input hashes.
+### Proxy configuration and lifecycle
 
-`fetch-location` only calls Google Geocoding when the normalized ICS location changes. `fetch-oneline-description` ignores HTML, style, script, and whitespace-only changes and only calls OpenRouter when the visible description text changes. Existing cached outputs without an input hash are adopted on their first run.
+`download-pages.py --proxy URL` overrides `PORTUGAL_RUNNING_PROXY`. Without either,
+project HTTP clients connect directly; ambient `HTTP_PROXY`/`NO_PROXY` settings
+are deliberately not used. HTTP, HTTPS, SOCKS5 and SOCKS5h proxies are supported
+with an explicit host/port. Prefer **SOCKS5h** so DNS is resolved remotely.
 
-## sequential HTTP probe
+```sh
+PORTUGAL_RUNNING_PROXY=socks5h://127.0.0.1:1080 python download-pages.py
+# The same variable applies to the standalone network enrichment scripts:
+PORTUGAL_RUNNING_PROXY=socks5h://127.0.0.1:1080 python extract-images.py events/cdm-beer-mile
+```
 
-`probe_sitemap.py` is a standalone Python 3.9+ script (standard library only). It
-fetches the event sitemap, then downloads every listed URL in sitemap order:
+`with-proxy.py` starts `ssh -D` bound only to `127.0.0.1`, verifies a SOCKS handshake,
+then sets proxy variables for its child. It needs SSH key access and an already
+verified host key; it does not disable host-key checks, forward the SSH agent,
+install a proxy daemon, or expose a public listener on the remote machine.
+The tunnel is closed on normal exit, command failure, and handled interruptions.
+If SSH dies, the child is stopped; project clients never silently retry directly.
+Use foreground commands. Other tools must honor the supplied proxy variables;
+this is not a system-wide VPN or firewall. No cleanup code can run after SIGKILL.
+
+All project HTTP calls, including Google geocoding, use the selected proxy and
+keep end-to-end TLS validation. Proxy/API credentials are not printed in transport
+errors. The diagnostic `probe_sitemap.py` remains a separate, direct-only tool.
+
+`with-hetzner.py run` implements that lifecycle using `HCLOUD_TOKEN`, loaded from
+`pass` by `.envrc`. Server type and location must be supplied explicitly. It creates
+per-run SSH keys, pins the VM host key through cloud-init, waits for readiness,
+runs the existing proxy wrapper, and deletes only its owned VM in `finally`.
+The existing `2.29.208.212` machine is never created or deleted by this tool.
+See [operations](OPERATIONS.md) before creating a billable VM, especially the
+independent expired-VM cleanup needed after SIGKILL or machine loss.
+
+## Extract saved pages
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 extract.py                 # recursively process events/**/page.html
+python3 extract.py /path/to/events # use a different input directory
+```
+
+Extraction is offline. Each input is parsed once, then small `extract_*` functions
+read individual fields from the parsed `HtmlPage`. Missing scalar fields are
+`null`; missing lists are `[]`. Output uses UTF-8, readable indentation, and
+stable ordering. Re-running replaces `data.json` atomically without changing HTML.
+The command **stops on the first error**, reporting the input path, field, and
+problem. A failed page leaves its previous output untouched; previously completed
+pages are not rolled back.
+
+### Extraction philosophy
+
+Missing optional data is different from invalid data. Missing fields may be
+`null`/`[]`; malformed present values, ambiguous metadata, unknown taxonomy slugs,
+and unsupported layouts/conditions must raise errors. Do not catch errors to
+silently omit a field or substitute another source. Add an explicit parser and a
+regression test when a new format is encountered.
+
+Recognized pricing cutoffs have **until** or **after**, or **both** for an inclusive
+`start a end` range. Undated, relative, capacity, and eligibility conditions retain
+the complete price/note with `until: null` and `after: null`. Ranges preserve the source start date and
+set `after_inclusive: true`; literal “após” cutoffs remain exclusive. A cutoff may
+also be explicit in the phase label, e.g. `Até 18 de Outubro: ... (18/10/2026)`;
+conflicting labels/dates still raise.
+
+`price` is the source text, not a normalized numeric amount: for example,
+`"10.00 € + 1 bem alimentar"`, `"Gratuito"`, or `"10,00 USD"`. There is no separate
+`currency` field. Currency symbols, punctuation, and additional requirements are
+retained; only HTML whitespace is normalized. Date conditions remain structured.
+Nested parentheses and pipes inside notes remain text. Missing phase labels,
+including the source's `: 16 €` formatting, become `name: null`; empty prices and
+invalid/conflicting explicit dates still raise. Shared-month ranges such as
+`06 a 08/11/2026` and `de 21/09 a 18/10` are supported.
+
+Additional date qualifiers/clock precision retain the full price text and null
+boundaries, after validating the explicit calendar dates/times. For example,
+`10 € (até 01/12 (s/ t-shirt))` is kept intact. This never hides an impossible date
+or a conflicting label. Not every saved page passes yet: unsupported schedule
+formats and contradictory source metadata still fail.
+To inspect a supported example independently:
+
+```sh
+python3 extract.py events/meia-maratona-descobrimentos
+```
+
+To debug a single field:
+
+```python
+from pathlib import Path
+from extract import parse_html, extract_date
+
+page = parse_html(Path("events/corta-mato-escolar-tomar/page.html").read_text(encoding="utf-8"))
+print(extract_date(page))
+```
+
+See [event fields](EVENT_FIELDS.md#current-datajson) for the current output schema.
+It is a new schema, not a drop-in replacement for the old WordPress API response.
+
+## Enrich coordinates
+
+Install `requirements.txt` for the shared HTTP/proxy transport. Provide the same
+`GOOGLE_MAPS_API_KEY` environment variable as the old scraper; with the previous
+password-store setup:
+
+```sh
+export GOOGLE_MAPS_API_KEY="$(pass show google.com/google-maps-key)"
+python3 extract-coordinates.py
+# Or restrict the input directory:
+python3 extract-coordinates.py events/meia-maratona-descobrimentos
+```
+
+It recursively updates `data.json` files, preserving every other field:
+
+- An existing `coordinates` key is skipped **without modification**, including
+  `"unknown"` (or a manually set value). Remove the key to enrich that file again.
+- New values are `{"latitude": ..., "longitude": ...}` or `"unknown"` when the
+  input location is missing/empty or Google returns `ZERO_RESULTS`.
+- The query combines street address, venue/name, locality, region, and country,
+  normalizing case, Unicode, whitespace, and duplicate comma-separated parts.
+  It uses Google’s first ranked match, like the old scraper. Precision depends on
+  the input address and Google’s result; it is not necessarily the starting line.
+- `location-cache/<sha256>.json` stores successful and zero-result responses.
+  The hash covers the normalized non-secret request, API endpoint, and cache
+  version. API keys are never included in the cache request metadata.
+- Cache hits need **no API key or network access**. Only a cache miss uses the key.
+  `--cache-dir PATH` changes the default cache directory next to the script.
+- API/quota/billing errors, invalid coordinates, and corrupt caches stop processing
+  rather than becoming `"unknown"`. Requests have a 30-second timeout and no retries.
+  Failed pages retain their existing JSON; earlier successful updates remain.
+
+Commit the cache entries alongside the event data; the scripts do not run Git
+commands. Entries have no automatic expiry; see [`location-cache/README.md`](location-cache/README.md).
+Run only one enrichment process at a time. Run enrichment **after** `extract.py`:
+HTML extraction regenerates `data.json`, removing any previous coordinates, but
+the persistent cache avoids repeat API calls for unchanged location queries.
+
+## Download images
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 extract-images.py
+# Or process one event:
+python3 extract-images.py events/meia-maratona-descobrimentos
+```
+
+The script reads the `image` and `images` URLs from each `data.json`; it does not
+change JSON, coordinates, or HTML. The primary `image` is the cover, falling back
+to the first `images` URL when no primary is supplied. Duplicate URLs are removed.
+Files are saved beside `data.json`:
+
+- `cover.webp` (or `.jpg`, `.png`, `.gif`): main/cover image.
+- `image-001.<extension>`, `image-002.<extension>`, etc.: additional images in order.
+
+Extensions come from the downloaded image format, not the URL. Images are not
+converted or recompressed. Pillow validates the file structure and decodes the
+image before it is published atomically. Existing files with a supported extension
+are skipped **without a request or overwrite**, even if the source URL changes;
+delete the old file to refresh it. Multiple files for the same stem are an error.
+
+Downloads are sequential, with a 30-second request timeout, a 25 MiB per-image
+limit, and no retries. HTTP 404s are skipped and recorded in
+`cover.not-found.json` / `image-001.not-found.json`, etc., containing the source
+URL and status (no error-page body or fake image). Matching markers skip requests
+on subsequent runs. Other HTTP errors, invalid metadata, MIME/type mismatches,
+unsupported formats, and truncated/corrupt images stop the script. Failed
+transfers leave no final image or temporary files; earlier successful downloads
+remain. PNG, JPEG, WebP, and GIF are supported; unknown formats fail hard.
+
+## Download regulations
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 extract-regulations.py
+# Or process one event:
+python3 extract-regulations.py events/6-cascatas-trail-running
+```
+
+The script reads `regulations_url` from each `data.json` and writes beside it:
+
+- `regulations.pdf` for a PDF, including extensionless download endpoints.
+- `regulations.html` for a linked HTML page. This is a **source-page snapshot**:
+  it may be a landing page rather than the rules themselves. Embedded PDF links,
+  buttons, JavaScript, and login forms are not followed or executed. Only normal
+  HTTP(S) redirects are followed.
+
+Absent/null URLs are skipped without a request. Existing `regulations.pdf` or
+`regulations.html` files are also skipped without modification or revalidation;
+remove the file to refresh it if the source URL changes. Having both is an error.
+`data.json`, its coordinates, saved HTML, and images remain unchanged.
+
+Downloads are sequential, with verified TLS, a 30-second request timeout, a
+50 MiB per-document limit, and no retries. PDF structure is checked using pypdf
+in strict mode. PDFs that fail validation (including parser repair warnings,
+missing pages/EOF markers, and password requirements) are **skipped**, not repaired
+or published. `regulations.invalid-pdf.json` records the source URL and rejection
+reason; it is distinct from a missing URL or HTTP 404. Matching markers suppress
+repeat requests. Changed URLs are requested again; successful downloads remove
+the old marker. Delete the marker, or use the updater's `--force`, to retry.
+
+Network/HTTP failures other than 404, incomplete transfers, filesystem failures,
+MIME mismatches, and non-PDF responses to PDF links still stop processing.
+HTML must be a complete page with readable text; recognized error,
+login, and challenge headings are rejected. HTML returned for an expected PDF
+is an error, never a PDF download or an automatic HTML fallback.
+
+Only validated, complete downloads are published, atomically and without an
+overwrite. HTTP 404s are reported separately from absent URLs and recorded as
+`regulations.not-found.json` with the source URL and status, without saving an
+error page as a regulation. Matching markers skip subsequent requests. Other HTTP
+errors, invalid URLs, unsupported formats, and invalid HTML still stop the script;
+failed transfers and rejected PDFs leave no final document or temporary file.
+
+### Recorded asset 404s
+
+`missing_resources.py` manages the per-asset `*.not-found.json` files and the
+separate `regulations.invalid-pdf.json` rejection marker. Only actual HTTP 404
+responses qualify as not-found; PDF validation failures use the rejection marker,
+not a fabricated 404. An HTTP 200 error page or malformed image remains fatal. The original URLs in `data.json` are never removed or changed.
+A marker applies only to its exact URL; changed URLs are requested again, and a
+successful download removes the old marker. Malformed markers raise errors.
+
+A matching 404 or PDF-rejection marker satisfies the updater's asset-completeness
+check; the event can receive `lastmod` even with unavailable assets. A changed sitemap `lastmod`
+or `--force` rebuilds in a fresh directory and therefore retries missing assets.
+For a standalone downloader, remove the corresponding marker to retry. Existing
+real files still take precedence and are never overwritten. These markers should
+be kept with the event data; they do not mean an asset was downloaded.
+
+## Run the probe
+
+Requires Python 3.9+; no third-party dependencies.
 
 ```sh
 python3 -u probe_sitemap.py --output /tmp/portugal-running-probe-$(date -u +%Y%m%dT%H%M%SZ)
 ```
 
-- Uses the Chrome User-Agent shown in the earlier HTTP tests; no cookies, proxy,
-  retries, or cache-busting parameters. TLS certificates are verified.
-- Starts requests at least one second apart, with no parallelism. Redirects count
-  as requests and follow the same rate limit (maximum ten redirects per fetch).
-- Stops on the first HTTP error, unexpected status, network error, truncated body,
-  or invalid sitemap. The failing response is saved too. Exit status is 0 for
-  completion, 1 for failure, and 130 for an interrupted run.
-- Does not modify `events/`, commit data, or deploy the website.
-- Requires a new output directory for each run. Options: `--sitemap`, `--interval`
-  (minimum 1 second), `--timeout` (socket timeout, default 30 seconds), and
-  `--user-agent`. Sitemap indexes are not supported; provide a `urlset` sitemap.
+The probe fetches the sitemap and downloads every listed URL in order. It starts
+requests at least one second apart, without parallelism or retries. Redirects
+are recorded and rate-limited too (maximum ten redirects per fetch).
 
-Output files:
+It stops on the first HTTP error, unexpected status, network error, truncated
+body, or invalid sitemap, retaining the failing response. Exit codes: 0 for
+completion, 1 for failure, and 130 for interruption.
 
-- `000001.http`, etc.: response status line, headers (including duplicates), then
-  a blank line and the response body bytes. Responses are streamed to disk; partial
-  bodies are retained on failure. No HTTP response means the file is empty.
-- `requests.jsonl`: one record per request with URL, status, headers, timestamps,
-  duration, body offset/size, response filename, and any transport error.
-- `urls.json`: the ordered URLs extracted from the sitemap.
-- `summary.json`: live state, request counts, completed page count, and last request;
-  includes the failure reason and finish timestamp when the probe stops.
+Requests use a Chrome User-Agent, verified TLS, and no cookies, proxies, or
+cache-busting. A failure is not necessarily an IP block: inspect the response.
+Cache hits can affect the results; counts include the sitemap and redirects.
 
-Request counts include the sitemap and redirects, not only event pages. A failure
-is not necessarily an IP block: inspect the saved status and body. Cache-hit
-responses may also affect the result, so the response headers are retained.
+Options: `--sitemap`, `--output` (required; new directory), `--interval` (minimum
+1 second), `--timeout` (socket timeout; default 30 seconds), and `--user-agent`.
+Provide a URL sitemap (`urlset`), not a sitemap index.
 
-To run detached on a systemd host, copy the script there, then:
+### Output
+
+- `000001.http`, etc.: status line, response headers, blank line, and body bytes.
+  Partial bodies are retained; the file is empty if no HTTP response arrived.
+- `requests.jsonl`: request URLs, headers, status codes, timestamps, durations,
+  response filenames, body offsets/sizes, and transport errors.
+- `urls.json`: ordered sitemap URLs.
+- `summary.json`: live progress, counters, last request, and final outcome.
+
+No Git commits, data publication, or website deployment are performed by the probe.
+
+## Run in the background
+
+Copy `probe_sitemap.py` to `/root/portugal-running-probe/` on a systemd host:
 
 ```sh
 base=/root/portugal-running-probe
@@ -96,14 +354,19 @@ systemd-run --unit="portugal-running-probe-$run" \
   /usr/bin/python3 -u "$base/probe_sitemap.py" --output "$base/runs/$run"
 ```
 
-The process survives SSH disconnects but does not automatically restart on failure
-or reboot. Use `systemctl status portugal-running-probe-<run>` to check it,
-`tail -f /root/portugal-running-probe/logs/<run>.log` to follow progress, and
-`systemctl stop portugal-running-probe-<run>` to stop it. SIGTERM records an
-interrupted run in `summary.json`.
+It survives SSH disconnects but does not restart automatically after failure or
+reboot. Monitor with `systemctl status portugal-running-probe-<run>` and
+`tail -f /root/portugal-running-probe/logs/<run>.log`. Stop with
+`systemctl stop portugal-running-probe-<run>`; SIGTERM records an interrupted run.
 
-Tests (local mock HTTP server; no requests to Portugal Running):
+## Tests
+
+Extractor tests use small HTML fixtures; probe tests use a local mock HTTP server;
+coordinate/image/regulations tests mock HTTP responses. No tests contact external sites:
 
 ```sh
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v
 ```
+
+The previous Kubernetes pipeline called `just ci` and the calendar builder read
+`events/`. Those integrations must be replaced before deploying this rewrite.

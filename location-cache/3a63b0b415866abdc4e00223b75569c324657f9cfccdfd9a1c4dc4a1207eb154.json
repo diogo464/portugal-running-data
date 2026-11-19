@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça do município, vila do porto, ilha de santa maria, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila do Porto",
+            "short_name": "Vila do Porto",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Porto",
+            "short_name": "Vila do Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila do Porto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.0089062,
+              "lng": -25.122816
+            },
+            "southwest": {
+              "lat": 36.9392684,
+              "lng": -25.1855588
+            }
+          },
+          "location": {
+            "lat": 36.9568069,
+            "lng": -25.1412354
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0089062,
+              "lng": -25.122816
+            },
+            "southwest": {
+              "lat": 36.9392684,
+              "lng": -25.1855588
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJHfhIuDyRZwsRGyHa8fZRUAc",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

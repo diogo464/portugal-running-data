@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro social de brufe e pavilhão multiusos, brufe, vila nova de famalicão, braga, brufe (vila nova de famalicão), pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "4760",
+            "short_name": "4760",
+            "types": [
+              "subpremise"
+            ]
+          },
+          {
+            "long_name": "1582",
+            "short_name": "1582",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Jorge Ferreira da Costa Ortiga",
+            "short_name": "R. Jorge Ferreira da Costa Ortiga",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Brufe",
+            "short_name": "Brufe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Jorge Ferreira da Costa Ortiga 1582 4760, Vila Nova de Famalicão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.41129189999999,
+            "lng": -8.5383255
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4126331802915,
+              "lng": -8.537072769708498
+            },
+            "southwest": {
+              "lat": 41.4099352197085,
+              "lng": -8.539770730291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJZ-s6SytZJA0RKUdpKUiBN2g",
+        "plus_code": {
+          "compound_code": "CF66+GM Vila Nova de Famalicão, Portugal",
+          "global_code": "8CHHCF66+GM"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "1582",
+            "short_name": "1582",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Jorge Ferreira da Costa Ortiga",
+            "short_name": "R. Jorge Ferreira da Costa Ortiga",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Brufe",
+            "short_name": "Brufe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Jorge Ferreira da Costa Ortiga 1582, Vila Nova de Famalicão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.4109877,
+            "lng": -8.5391133
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4123882302915,
+              "lng": -8.5378645197085
+            },
+            "southwest": {
+              "lat": 41.4096902697085,
+              "lng": -8.540562480291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ3widKt1ZJA0RvSC-MP93ehE",
+        "plus_code": {
+          "compound_code": "CF66+99 Vila Nova de Famalicão, Portugal",
+          "global_code": "8CHHCF66+99"
+        },
+        "types": [
+          "establishment",
+          "health",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

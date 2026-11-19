@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "request": {
+    "address": "malieveld / koningskade, haia, países baixos, nl",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Malieveld",
+            "short_name": "Malieveld",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "64",
+            "short_name": "64",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Koningskade",
+            "short_name": "Koningskade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Haagse Hout",
+            "short_name": "Haagse Hout",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Den Haag",
+            "short_name": "Den Haag",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Den Haag",
+            "short_name": "Den Haag",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Zuid-Holland",
+            "short_name": "ZH",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Países Baixos",
+            "short_name": "NL",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2596 AA",
+            "short_name": "2596 AA",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Malieveld, Koningskade 64, 2596 AA Den Haag, Países Baixos",
+        "geometry": {
+          "location": {
+            "lat": 52.0855869,
+            "lng": 4.3197449
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 52.0871729802915,
+              "lng": 4.320869630291502
+            },
+            "southwest": {
+              "lat": 52.0844750197085,
+              "lng": 4.318171669708497
+            }
+          }
+        },
+        "place_id": "ChIJ____v3O3xUcRumK6-sQ-Lfk",
+        "plus_code": {
+          "compound_code": "38P9+6V Haia, Países Baixos",
+          "global_code": "9F4638P9+6V"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cais de embarque de alcoutim, alcoutim, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "8700",
+            "short_name": "8700",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida Professor Doutor César Oliveira",
+            "short_name": "Av. Prof. Dr. César Oliveira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Fuseta",
+            "short_name": "Fuseta",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Moncarapacho e Fuseta",
+            "short_name": "União das freguesias de Moncarapacho e Fuseta",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Olhão",
+            "short_name": "Olhão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8700-038",
+            "short_name": "8700-038",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Prof. Dr. César Oliveira 8700, 8700-038 Fuseta, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.0539075,
+            "lng": -7.743605799999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0552419802915,
+              "lng": -7.742301169708498
+            },
+            "southwest": {
+              "lat": 37.0525440197085,
+              "lng": -7.744999130291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ27zXfpkBEA0RJn-dXFGGY7E",
+        "plus_code": {
+          "compound_code": "3734+HH Fuseta, Portugal",
+          "global_code": "8C9J3734+HH"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "travel_agency"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Condes de Alcoutim",
+            "short_name": "Av. Condes de Alcoutim",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Alcoutim",
+            "short_name": "Alcoutim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alcoutim e Pereiro",
+            "short_name": "União das freguesias de Alcoutim e Pereiro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcoutim",
+            "short_name": "Alcoutim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Condes de Alcoutim, Alcoutim, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.4697765,
+              "lng": -7.473806400000001
+            },
+            "southwest": {
+              "lat": 37.4687016,
+              "lng": -7.4766811
+            }
+          },
+          "location": {
+            "lat": 37.4691842,
+            "lng": -7.475209
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.4705880302915,
+              "lng": -7.473806400000001
+            },
+            "southwest": {
+              "lat": 37.4678900697085,
+              "lng": -7.4766811
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJyaMvJDRqEA0RNcODi-jVdtE",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

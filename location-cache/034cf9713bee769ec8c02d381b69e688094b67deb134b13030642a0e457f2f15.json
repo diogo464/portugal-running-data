@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque da cidade de lourosa, santa maria da feira, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque da Cidade de Lourosa",
+            "short_name": "Parque da Cidade de Lourosa",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "2200",
+            "short_name": "2200",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua 1º de Maio",
+            "short_name": "R. 1º de Maio",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lourosa",
+            "short_name": "Lourosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lourosa",
+            "short_name": "Lourosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque da Cidade de Lourosa, R. 1º de Maio 2200, Lourosa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.9754459,
+            "lng": -8.542802499999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.97679773029149,
+              "lng": -8.541545269708497
+            },
+            "southwest": {
+              "lat": 40.97409976970849,
+              "lng": -8.544243230291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJLwMzE29_JA0RuCrgCLOJmJc",
+        "plus_code": {
+          "compound_code": "XFG4+5V Lourosa, Portugal",
+          "global_code": "8CGHXFG4+5V"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Parque da Cidade de Lourosa",
+            "short_name": "Parque da Cidade de Lourosa",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "259",
+            "short_name": "259",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Pedreiras",
+            "short_name": "R. Pedreiras",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lourosa",
+            "short_name": "Lourosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lourosa",
+            "short_name": "Lourosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque da Cidade de Lourosa, R. Pedreiras 259, Lourosa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.9781986,
+            "lng": -8.5394407
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9795127802915,
+              "lng": -8.5378855197085
+            },
+            "southwest": {
+              "lat": 40.9768148197085,
+              "lng": -8.540583480291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJIRZYH25_JA0RuvGDpu7g6fA",
+        "plus_code": {
+          "compound_code": "XFH6+76 Lourosa, Portugal",
+          "global_code": "8CGHXFH6+76"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

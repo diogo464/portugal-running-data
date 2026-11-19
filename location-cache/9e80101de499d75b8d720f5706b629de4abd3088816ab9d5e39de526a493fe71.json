@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro cultural e recreativo do dianteiro, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Torres do Mondego",
+            "short_name": "Torres do Mondego",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3030-226",
+            "short_name": "3030-226",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Torres do Mondego, 3030-226 Coimbra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2355613,
+            "lng": -8.3637914
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.23691643029149,
+              "lng": -8.362460419708498
+            },
+            "southwest": {
+              "lat": 40.23421846970849,
+              "lng": -8.365158380291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJZQ1U_9X7Ig0R0JPOjNJKq0k",
+        "plus_code": {
+          "compound_code": "6JPP+6F Coimbra, Portugal",
+          "global_code": "8CGH6JPP+6F"
+        },
+        "types": [
+          "cafe",
+          "establishment",
+          "food",
+          "point_of_interest",
+          "store"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

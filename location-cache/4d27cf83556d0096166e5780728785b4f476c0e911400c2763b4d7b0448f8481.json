@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida central, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Central",
+            "short_name": "Av. Central",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Praça da República",
+            "short_name": "Praça da República",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Central, Praça da República, Braga, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5520985,
+              "lng": -8.418251
+            },
+            "southwest": {
+              "lat": 41.5514202,
+              "lng": -8.4235628
+            }
+          },
+          "location": {
+            "lat": 41.5518126,
+            "lng": -8.4205687
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5531083302915,
+              "lng": -8.418251
+            },
+            "southwest": {
+              "lat": 41.5504103697085,
+              "lng": -8.4235628
+            }
+          }
+        },
+        "place_id": "ChIJ-SfMK8D-JA0Rl-sMgRJugBE",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

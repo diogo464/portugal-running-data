@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua general morais sarmento / campo cf benfica, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua General Morais Sarmento",
+            "short_name": "R. Gen. Morais Sarmento",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Benfica",
+            "short_name": "Benfica",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Gen. Morais Sarmento, Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.74912279999999,
+              "lng": -9.197649799999999
+            },
+            "southwest": {
+              "lat": 38.7484738,
+              "lng": -9.2008084
+            }
+          },
+          "location": {
+            "lat": 38.7486919,
+            "lng": -9.1989935
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7501472802915,
+              "lng": -9.197649799999999
+            },
+            "southwest": {
+              "lat": 38.7474493197085,
+              "lng": -9.2008084
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJrZ4oudfMHg0RUW4_jJli28I",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

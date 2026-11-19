@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque de lazer da murteira, vista alegre, ílhavo, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque de Merendas da Murteira - Vista Alegre",
+            "short_name": "Parque de Merendas da Murteira - Vista Alegre",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "3830",
+            "short_name": "3830",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Via da Vista Alegre",
+            "short_name": "Via da Vista Alegre",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ílhavo",
+            "short_name": "Ílhavo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ílhavo (São Salvador)",
+            "short_name": "Ílhavo (São Salvador)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ílhavo",
+            "short_name": "Ílhavo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque de Merendas da Murteira - Vista Alegre, Via da Vista Alegre 3830, Ílhavo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.592102,
+            "lng": -8.6851064
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5934633302915,
+              "lng": -8.683567069708499
+            },
+            "southwest": {
+              "lat": 40.5907653697085,
+              "lng": -8.686265030291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJQ1iM9de9Iw0RdUsj-TRr5dc",
+        "plus_code": {
+          "compound_code": "H8R7+RX Ílhavo, Portugal",
+          "global_code": "8CGHH8R7+RX"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

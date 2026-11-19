@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "amares (partida) a caldelas (chegada), amares, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Amares",
+            "short_name": "Amares",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Amares e Figueiredo",
+            "short_name": "União das freguesias de Amares e Figueiredo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amares",
+            "short_name": "Amares",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Amares, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.6382347,
+              "lng": -8.340021799999999
+            },
+            "southwest": {
+              "lat": 41.6242719,
+              "lng": -8.3577735
+            }
+          },
+          "location": {
+            "lat": 41.6318252,
+            "lng": -8.3503217
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.6382347,
+              "lng": -8.340021799999999
+            },
+            "southwest": {
+              "lat": 41.6242719,
+              "lng": -8.3577735
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJDcJc14sCJQ0RUb4vYoRvzxk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

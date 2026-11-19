@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida viscondes guedes teixeira, lamego, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Visconde Guedes Teixeira",
+            "short_name": "Avenida VISC Guedes Teixeira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sé",
+            "short_name": "Sé",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lamego (Almacave e Sé)",
+            "short_name": "Lamego (Almacave e Sé)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lamego",
+            "short_name": "Lamego",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Avenida VISC Guedes Teixeira, Sé, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0972864,
+              "lng": -7.806800199999999
+            },
+            "southwest": {
+              "lat": 41.0955834,
+              "lng": -7.809009
+            }
+          },
+          "location": {
+            "lat": 41.0964836,
+            "lng": -7.8077292
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0977838802915,
+              "lng": -7.806555619708496
+            },
+            "southwest": {
+              "lat": 41.0950859197085,
+              "lng": -7.809253580291501
+            }
+          }
+        },
+        "place_id": "ChIJ7SbBHWCrJA0RybZzJC3kmbY",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

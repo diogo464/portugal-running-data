@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia de perre, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1257",
+            "short_name": "1257",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Estrada da Igreja",
+            "short_name": "Estr. da Igreja",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Perre",
+            "short_name": "Perre",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Perre",
+            "short_name": "Perre",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4925-587",
+            "short_name": "4925-587",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Estr. da Igreja 1257, 4925-587 Perre, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.7218829,
+            "lng": -8.7821938
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7232001802915,
+              "lng": -8.780873569708497
+            },
+            "southwest": {
+              "lat": 41.7205022197085,
+              "lng": -8.783571530291502
+            }
+          }
+        },
+        "place_id": "ChIJ-3u-FHO3JQ0RWni5Jp5_iI4",
+        "plus_code": {
+          "compound_code": "P6C9+Q4 Perre, Portugal",
+          "global_code": "8CHHP6C9+Q4"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

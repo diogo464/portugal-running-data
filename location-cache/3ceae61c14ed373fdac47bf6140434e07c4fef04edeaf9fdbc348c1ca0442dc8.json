@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "request": {
+    "address": "hobie beach, summerstrand, gqeberha (port elizabeth), port elizabeth, áfrica do sul, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "25",
+            "short_name": "25",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Marine Drive",
+            "short_name": "Marine Dr",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Summerstrand",
+            "short_name": "Summerstrand",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Gqeberha",
+            "short_name": "Gqeberha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nelson Mandela Bay Metropolitan Municipality",
+            "short_name": "Nelson Mandela Bay Metropolitan Municipality",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Eastern Cape",
+            "short_name": "EC",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "África do Sul",
+            "short_name": "ZA",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6001",
+            "short_name": "6001",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "25 Marine Dr, Summerstrand, Gqeberha, 6001, África do Sul",
+        "geometry": {
+          "location": {
+            "lat": -33.9824504,
+            "lng": 25.6651422
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": -33.9814675697085,
+              "lng": 25.6663813302915
+            },
+            "southwest": {
+              "lat": -33.9841655302915,
+              "lng": 25.6636833697085
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJJyGNHQAzZR4RPXXLQTxHaIM",
+        "plus_code": {
+          "compound_code": "2M98+23 Guquebera, África do Sul",
+          "global_code": "4GR72M98+23"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Hobie beach",
+            "short_name": "Hobie beach",
+            "types": [
+              "establishment",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Summerstrand",
+            "short_name": "Summerstrand",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Gqeberha",
+            "short_name": "Gqeberha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nelson Mandela Bay Metropolitan Municipality",
+            "short_name": "Nelson Mandela Bay Metropolitan Municipality",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Eastern Cape",
+            "short_name": "EC",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "África do Sul",
+            "short_name": "ZA",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6001",
+            "short_name": "6001",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Hobie beach, Summerstrand, Gqeberha, 6001, África do Sul",
+        "geometry": {
+          "location": {
+            "lat": -33.9824504,
+            "lng": 25.6651422
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": -33.98137431970849,
+              "lng": 25.6666868802915
+            },
+            "southwest": {
+              "lat": -33.98407228029149,
+              "lng": 25.6639889197085
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ5VBYMwAzZR4RyEu3794nN_A",
+        "plus_code": {
+          "compound_code": "2M98+23 Guquebera, África do Sul",
+          "global_code": "4GR72M98+23"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão gimnodesportivo de sever do vouga (av. comendador augusto martins pereira), sever do vouga, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "3740",
+            "short_name": "3740",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida Comendador Augusto Martins Pereira",
+            "short_name": "Av. Comendador Augusto Martins Pereira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sever do Vouga",
+            "short_name": "Sever do Vouga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sever do Vouga",
+            "short_name": "Sever do Vouga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sever do Vouga",
+            "short_name": "Sever do Vouga",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Comendador Augusto Martins Pereira 3740, Sever do Vouga, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7266385,
+            "lng": -8.3651087
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7278907302915,
+              "lng": -8.363742119708498
+            },
+            "southwest": {
+              "lat": 40.7251927697085,
+              "lng": -8.366440080291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ6fPUeL9zIw0RUwLhb-tzV24",
+        "plus_code": {
+          "compound_code": "PJGM+MX Sever do Vouga, Portugal",
+          "global_code": "8CGHPJGM+MX"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

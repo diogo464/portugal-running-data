@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila franca do campo, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Franca Do Campo",
+            "short_name": "Vila Franca Do Campo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Miguel",
+            "short_name": "São Miguel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca do Campo",
+            "short_name": "Vila Franca do Campo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Franca Do Campo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.7294275,
+              "lng": -25.4243224
+            },
+            "southwest": {
+              "lat": 37.7116636,
+              "lng": -25.4491764
+            }
+          },
+          "location": {
+            "lat": 37.7156417,
+            "lng": -25.4344536
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.7294275,
+              "lng": -25.4243224
+            },
+            "southwest": {
+              "lat": 37.7116636,
+              "lng": -25.4491764
+            }
+          }
+        },
+        "place_id": "ChIJlz4wp10mXQsR8R4AhiKAubI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida dos combatentes da grande guerra, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida dos Combatentes da Grande Guerra",
+            "short_name": "Av. dos Combatentes da Grande Guerra",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+            "short_name": "União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. dos Combatentes da Grande Guerra, Viana do Castelo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.6949957,
+              "lng": -8.8280064
+            },
+            "southwest": {
+              "lat": 41.6911377,
+              "lng": -8.831796299999999
+            }
+          },
+          "location": {
+            "lat": 41.6931965,
+            "lng": -8.8297337
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.6949957,
+              "lng": -8.8280064
+            },
+            "southwest": {
+              "lat": 41.6911377,
+              "lng": -8.831796299999999
+            }
+          }
+        },
+        "place_id": "ChIJo9s9uS62JQ0RuM7iW8dr81Y",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

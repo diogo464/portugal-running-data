@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua maputo, barreiro, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua de Maputo",
+            "short_name": "Rua de Maputo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Barreiro",
+            "short_name": "Barreiro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barreiro",
+            "short_name": "Barreiro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barreiro",
+            "short_name": "Barreiro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rua de Maputo, Barreiro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.65055150000003,
+              "lng": -9.0638297
+            },
+            "southwest": {
+              "lat": 38.64348269999998,
+              "lng": -9.067062400000001
+            }
+          },
+          "location": {
+            "lat": 38.6472239,
+            "lng": -9.0647983
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.65055150000003,
+              "lng": -9.0638297
+            },
+            "southwest": {
+              "lat": 38.64348269999998,
+              "lng": -9.067062400000001
+            }
+          }
+        },
+        "place_id": "EiFSdWEgZGUgTWFwdXRvLCBCYXJyZWlybywgUG9ydHVnYWwiLiosChQKEgn3C1AeLjYZDRHpdjmXTr_GwhIUChIJNVChMEE2GQ0R97WUXVzARvY",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

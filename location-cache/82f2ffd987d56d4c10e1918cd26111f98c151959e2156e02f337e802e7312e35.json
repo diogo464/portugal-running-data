@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jardim público da covilhã / sede ufcc canhoso, covilhã, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida Frei Heitor Pinto",
+            "short_name": "Av. Frei Heitor Pinto",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Covilhã",
+            "short_name": "Covilhã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Covilhã e Canhoso",
+            "short_name": "União das freguesias de Covilhã e Canhoso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Covilhã",
+            "short_name": "Covilhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6200-176",
+            "short_name": "6200-176",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Frei Heitor Pinto 1, 6200-176 Covilhã, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2834024,
+            "lng": -7.504174099999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.28474603029149,
+              "lng": -7.502971669708498
+            },
+            "southwest": {
+              "lat": 40.28204806970849,
+              "lng": -7.505669630291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ-RTIlMQjPQ0RfeaRnjnmrRM",
+        "plus_code": {
+          "compound_code": "7FMW+98 Covilhã, Portugal",
+          "global_code": "8CGJ7FMW+98"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castelo Branco, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          },
+          "location": {
+            "lat": 39.8197117,
+            "lng": -7.4964662
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ23-QlShcPQ0RQB67VSpqcBw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

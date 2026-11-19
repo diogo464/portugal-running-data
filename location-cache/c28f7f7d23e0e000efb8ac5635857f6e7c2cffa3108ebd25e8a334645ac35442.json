@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "zona de lazer de aldeias, armamar, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua da Pereira",
+            "short_name": "R. da Pereira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Aldeias",
+            "short_name": "Aldeias",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Armamar",
+            "short_name": "Armamar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5110-020",
+            "short_name": "5110-020",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. da Pereira, 5110-020, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1111628,
+            "lng": -7.7171867
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1123425302915,
+              "lng": -7.715856319708498
+            },
+            "southwest": {
+              "lat": 41.1096445697085,
+              "lng": -7.718554280291503
+            }
+          }
+        },
+        "place_id": "ChIJd2wgcQBTOw0RYJK4EA_njGg",
+        "plus_code": {
+          "compound_code": "476M+F4 Aldeias, Portugal",
+          "global_code": "8CHJ476M+F4"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "palaeur, roma, itália, it",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Piazzale Pier Luigi Nervi",
+            "short_name": "Piazzale Pier Luigi Nervi",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Roma",
+            "short_name": "Roma",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Roma",
+            "short_name": "Roma",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Città metropolitana di Roma Capitale",
+            "short_name": "RM",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lazio",
+            "short_name": "Lazio",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "00144",
+            "short_name": "00144",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Piazzale Pier Luigi Nervi, 1, 00144 Roma RM, Itália",
+        "geometry": {
+          "location": {
+            "lat": 41.8252534,
+            "lng": 12.4665412
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8272894,
+              "lng": 12.4688199
+            },
+            "southwest": {
+              "lat": 41.8242605,
+              "lng": 12.4650058
+            }
+          }
+        },
+        "place_id": "ChIJlw8kehmLJRMRgYV0kvxC9DA",
+        "plus_code": {
+          "compound_code": "RFG8+4J Roma, Itália",
+          "global_code": "8FHJRFG8+4J"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

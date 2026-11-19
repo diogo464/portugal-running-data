@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça do município (entre o posto de turismo e a cgd), covilhã, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Covilhã",
+            "short_name": "Covilhã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Martinho",
+            "short_name": "São Martinho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Covilhã",
+            "short_name": "Covilhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Covilhã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3149734,
+              "lng": -7.464640999999999
+            },
+            "southwest": {
+              "lat": 40.2564916,
+              "lng": -7.5378348
+            }
+          },
+          "location": {
+            "lat": 40.2805633,
+            "lng": -7.504327199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3149734,
+              "lng": -7.464640999999999
+            },
+            "southwest": {
+              "lat": 40.2564916,
+              "lng": -7.5378348
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJOXcFtrsjPQ0Ru5zEx4lIWKs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Praça do Município",
+            "short_name": "Praça do Município",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6000-251",
+            "short_name": "6000-251",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça do Município, 6000-251 Castelo Branco, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8253226,
+              "lng": -7.4912259
+            },
+            "southwest": {
+              "lat": 39.8228212,
+              "lng": -7.4934248
+            }
+          },
+          "location": {
+            "lat": 39.8240508,
+            "lng": -7.4920698
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8254208802915,
+              "lng": -7.490976369708497
+            },
+            "southwest": {
+              "lat": 39.8227229197085,
+              "lng": -7.493674330291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJCyJPgChcPQ0RFzEvXB-s88s",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

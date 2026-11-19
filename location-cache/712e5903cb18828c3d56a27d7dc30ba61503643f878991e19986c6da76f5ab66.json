@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida do porto de pesca (partida) à marina de peniche (meta), peniche, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo da Ribeira",
+            "short_name": "Largo da Ribeira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2520-619",
+            "short_name": "2520-619",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo da Ribeira, 2520-619 Peniche, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.3536659,
+            "lng": -9.3785454
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.35502933029149,
+              "lng": -9.377206169708499
+            },
+            "southwest": {
+              "lat": 39.35233136970849,
+              "lng": -9.379904130291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ3R344nZHHw0RplEYJ5Rud48",
+        "plus_code": {
+          "compound_code": "9J3C+FH Peniche, Portugal",
+          "global_code": "8CFG9J3C+FH"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

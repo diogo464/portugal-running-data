@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque nacional da peneda-gerês (vila do gerês e montalegre), montalegre, vila real, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Nacional da Peneda-Gerês",
+            "short_name": "Parque Nacional da Peneda-Gerês",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Nacional da Peneda-Gerês, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.7282173,
+            "lng": -8.1626317
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 42.044003,
+              "lng": -7.791561199999999
+            },
+            "southwest": {
+              "lat": 41.7282173,
+              "lng": -8.314634
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJI8VH_RdpJQ0Rto2yvpE7GW0",
+        "plus_code": {
+          "compound_code": "PRHP+7W Gerês, Portugal",
+          "global_code": "8CHHPRHP+7W"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Gerês",
+            "short_name": "Gerês",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vilar da Veiga",
+            "short_name": "Vilar da Veiga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Terras de Bouro",
+            "short_name": "Terras de Bouro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4845-075",
+            "short_name": "4845-075",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "4845-075 Gerês, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.7279146,
+            "lng": -8.1631798
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7292635802915,
+              "lng": -8.161830819708499
+            },
+            "southwest": {
+              "lat": 41.7265656197085,
+              "lng": -8.164528780291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJf9MtAOYYJQ0R0646CAexulk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

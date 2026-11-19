@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão municipal do entroncamento, entroncamento, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Artur Dias Morga",
+            "short_name": "R. Artur Dias Morga",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Entroncamento",
+            "short_name": "Entroncamento",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nossa Senhora de Fátima",
+            "short_name": "Nossa Sra. de Fátima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Entroncamento",
+            "short_name": "Entroncamento",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2330-059",
+            "short_name": "2330-059",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Artur Dias Morga, 2330-059 Entroncamento, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.470606,
+            "lng": -8.4678788
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4719480302915,
+              "lng": -8.466927219708497
+            },
+            "southwest": {
+              "lat": 39.4692500697085,
+              "lng": -8.469625180291501
+            }
+          }
+        },
+        "place_id": "ChIJW13oaYliGA0RJ7woHlp1kO8",
+        "plus_code": {
+          "compound_code": "FGCJ+6R Entroncamento, Portugal",
+          "global_code": "8CFHFGCJ+6R"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

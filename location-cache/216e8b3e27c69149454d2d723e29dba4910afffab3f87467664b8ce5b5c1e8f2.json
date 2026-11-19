@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santuário de nossa senhora da assunção, santo tirso, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Monte Córdova",
+            "short_name": "Monte Córdova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Monte Córdova",
+            "short_name": "Monte Córdova",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santo Tirso",
+            "short_name": "Santo Tirso",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Monte Córdova, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.3250787,
+            "lng": -8.4475885
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3263258302915,
+              "lng": -8.445911619708498
+            },
+            "southwest": {
+              "lat": 41.3236278697085,
+              "lng": -8.448609580291503
+            }
+          }
+        },
+        "place_id": "ChIJj1ZYOQT1JA0RmyesF-1c0ns",
+        "plus_code": {
+          "compound_code": "8HG2+2X Monte Córdova, Portugal",
+          "global_code": "8CHH8HG2+2X"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

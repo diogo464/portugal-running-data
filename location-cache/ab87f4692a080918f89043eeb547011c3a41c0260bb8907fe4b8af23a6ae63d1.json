@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça do mercado (junto ao mercado municipal), mirandela, bragança, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça do Mercado",
+            "short_name": "Praça do Mercado",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Mirandela",
+            "short_name": "Mirandela",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mirandela",
+            "short_name": "Mirandela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mirandela",
+            "short_name": "Mirandela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5370-347",
+            "short_name": "5370-347",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça do Mercado, 5370-347 Mirandela, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4875403,
+              "lng": -7.180599300000001
+            },
+            "southwest": {
+              "lat": 41.48726730000001,
+              "lng": -7.180688699999999
+            }
+          },
+          "location": {
+            "lat": 41.4875367,
+            "lng": -7.1806812
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.48875278029151,
+              "lng": -7.179295019708499
+            },
+            "southwest": {
+              "lat": 41.48605481970851,
+              "lng": -7.181992980291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJc0lqmtIOOw0R632sBwZ7eaQ",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

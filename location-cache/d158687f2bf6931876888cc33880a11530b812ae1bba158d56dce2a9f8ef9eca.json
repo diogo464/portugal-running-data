@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "request": {
+    "address": "via del circo massimo / via degli annibaldi (coliseu), roma, itália, it",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Via del Circo Massimo",
+            "short_name": "Via del Circo Massimo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Roma",
+            "short_name": "Roma",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Roma",
+            "short_name": "Roma",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Città metropolitana di Roma Capitale",
+            "short_name": "RM",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lazio",
+            "short_name": "Lazio",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Via del Circo Massimo, Roma RM, Itália",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.8872956,
+              "lng": 12.4882218
+            },
+            "southwest": {
+              "lat": 41.8832633,
+              "lng": 12.4821293
+            }
+          },
+          "location": {
+            "lat": 41.885296,
+            "lng": 12.48522
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8872956,
+              "lng": 12.4882218
+            },
+            "southwest": {
+              "lat": 41.8832633,
+              "lng": 12.4821293
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJzT2xI8thLxMRE5yTTedMgGY",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Piazza del Colosseo",
+            "short_name": "P.za del Colosseo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Roma",
+            "short_name": "Roma",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Roma",
+            "short_name": "Roma",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Città metropolitana di Roma Capitale",
+            "short_name": "RM",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lazio",
+            "short_name": "Lazio",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "00184",
+            "short_name": "00184",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "P.za del Colosseo, 1, 00184 Roma RM, Itália",
+        "geometry": {
+          "location": {
+            "lat": 41.8902102,
+            "lng": 12.4922309
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8908647802915,
+              "lng": 12.4934928
+            },
+            "southwest": {
+              "lat": 41.8881668197085,
+              "lng": 12.4902449
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJrRMgU7ZhLxMRxAOFkC7I8Sg",
+        "plus_code": {
+          "compound_code": "VFRR+3V Roma, Itália",
+          "global_code": "8FHJVFRR+3V"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

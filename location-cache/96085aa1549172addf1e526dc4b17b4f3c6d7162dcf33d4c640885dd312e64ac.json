@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça do município de mortágua, viseu, mortágua, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça do Município",
+            "short_name": "Praça do Município",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Mortágua",
+            "short_name": "Mortágua",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Mortágua, Vale de Remígio, Cortegaça e Almaça",
+            "short_name": "União das freguesias de Mortágua, Vale de Remígio, Cortegaça e Almaça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mortágua",
+            "short_name": "Mortágua",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praça do Município, Mortágua, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3978074,
+              "lng": -8.2282191
+            },
+            "southwest": {
+              "lat": 40.3969311,
+              "lng": -8.2288173
+            }
+          },
+          "location": {
+            "lat": 40.3973431,
+            "lng": -8.2284582
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3987182302915,
+              "lng": -8.227169219708498
+            },
+            "southwest": {
+              "lat": 40.3960202697085,
+              "lng": -8.229867180291503
+            }
+          }
+        },
+        "place_id": "ChIJgy2CiCMcIw0RVsWboABNub4",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

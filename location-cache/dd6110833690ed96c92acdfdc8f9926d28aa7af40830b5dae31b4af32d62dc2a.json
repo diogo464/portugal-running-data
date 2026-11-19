@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque desportivo das andorinhas, sobradelo da goma, póvoa de lanhoso, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sobradelo da Goma",
+            "short_name": "Sobradelo da Goma",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sobradelo da Goma",
+            "short_name": "Sobradelo da Goma",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Póvoa de Lanhoso",
+            "short_name": "Póvoa de Lanhoso",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4830-721",
+            "short_name": "4830-721",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "4830-721 Sobradelo da Goma, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.5647824,
+            "lng": -8.1825192
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.56613138029149,
+              "lng": -8.181170219708497
+            },
+            "southwest": {
+              "lat": 41.5634334197085,
+              "lng": -8.183868180291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJMY6dWyHhJA0RoO4RrnNWkXE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "almada, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Almada",
+            "short_name": "Almada",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almada",
+            "short_name": "Almada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Almada, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6884139,
+              "lng": -9.128496
+            },
+            "southwest": {
+              "lat": 38.6412592,
+              "lng": -9.186883
+            }
+          },
+          "location": {
+            "lat": 38.6801945,
+            "lng": -9.1561382
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6884139,
+              "lng": -9.128496
+            },
+            "southwest": {
+              "lat": 38.6412592,
+              "lng": -9.186883
+            }
+          }
+        },
+        "place_id": "ChIJNRH_CRw1GQ0RetYqZOvcpvw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

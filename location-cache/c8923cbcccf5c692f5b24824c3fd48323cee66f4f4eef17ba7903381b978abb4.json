@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "exponor – feira internacional do porto, leça da palmeira, matosinhos, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Doutor António Macedo",
+            "short_name": "Av. Dr. António Macedo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Leça da Palmeira, Matosinhos",
+            "short_name": "Leça da Palmeira, Matosinhos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Matosinhos e Leça da Palmeira",
+            "short_name": "União das Freguesias de Matosinhos e Leça da Palmeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Matosinhos",
+            "short_name": "Matosinhos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4454-515",
+            "short_name": "4454-515",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Dr. António Macedo, 4454-515 Leça da Palmeira, Matosinhos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.198145,
+            "lng": -8.6917265
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.19945533029151,
+              "lng": -8.690225669708498
+            },
+            "southwest": {
+              "lat": 41.19675736970851,
+              "lng": -8.692923630291501
+            }
+          }
+        },
+        "place_id": "ChIJV_PL74doJA0RDY2RFj51bkc",
+        "plus_code": {
+          "compound_code": "58X5+78 Leça da Palmeira, Portugal",
+          "global_code": "8CHH58X5+78"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "complexo desportivo da união desportiva da serra, santa catarina da serra, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "53",
+            "short_name": "53",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua do Desportivo",
+            "short_name": "R. do Desportivo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Santa Catarina da Serra",
+            "short_name": "Santa Catarina da Serra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santa Catarina da Serra e Chainça",
+            "short_name": "União das freguesias de Santa Catarina da Serra e Chainça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2495-143",
+            "short_name": "2495-143",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Desportivo 53, 2495-143 Santa Catarina da Serra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.667766,
+            "lng": -8.6824464
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6691999802915,
+              "lng": -8.681019369708498
+            },
+            "southwest": {
+              "lat": 39.6665020197085,
+              "lng": -8.683717330291502
+            }
+          }
+        },
+        "place_id": "ChIJX6Bcmrl3Ig0RQKMMS7Gsvvw",
+        "plus_code": {
+          "compound_code": "M899+42 Santa Catarina da Serra, Portugal",
+          "global_code": "8CFHM899+42"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

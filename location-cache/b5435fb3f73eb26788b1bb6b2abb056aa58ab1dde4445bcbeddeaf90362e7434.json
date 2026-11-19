@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida dos bombeiros egitanienses (junto ao cc la vie), guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida dos Bombeiros",
+            "short_name": "Av. dos Bombeiros",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São Romão",
+            "short_name": "São Romão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Seia, São Romão e Lapa dos Dinheiros",
+            "short_name": "União das freguesias de Seia, São Romão e Lapa dos Dinheiros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seia",
+            "short_name": "Seia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. dos Bombeiros, São Romão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4022227,
+              "lng": -7.716212100000001
+            },
+            "southwest": {
+              "lat": 40.40125870000001,
+              "lng": -7.7172939
+            }
+          },
+          "location": {
+            "lat": 40.40176,
+            "lng": -7.7167422
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4030896802915,
+              "lng": -7.715404019708499
+            },
+            "southwest": {
+              "lat": 40.4003917197085,
+              "lng": -7.718101980291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJBzNXJMHVPA0RQvr-tx36vts",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "5",
+            "short_name": "5",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida dos Bombeiros Voluntários Egitanienses",
+            "short_name": "Av. dos Bombeiros Voluntários Egitanienses",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Guarda",
+            "short_name": "Guarda",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guarda",
+            "short_name": "Guarda",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guarda",
+            "short_name": "Guarda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6300-523",
+            "short_name": "6300-523",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. dos Bombeiros Voluntários Egitanienses 5, 6300-523 Guarda, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.5405916,
+            "lng": -7.2663615
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5417649302915,
+              "lng": -7.264790219708498
+            },
+            "southwest": {
+              "lat": 40.5390669697085,
+              "lng": -7.267488180291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJKcTkalTlPA0RBr1JPUSRbjM",
+        "plus_code": {
+          "compound_code": "GPRM+6F Guarda, Portugal",
+          "global_code": "8CGJGPRM+6F"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "shopping_mall"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

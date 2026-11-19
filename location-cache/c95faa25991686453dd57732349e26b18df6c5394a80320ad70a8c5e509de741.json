@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "request": {
+    "address": "partida na praia de faro / meta no jardim manuel bívar, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia de Faro",
+            "short_name": "Praia de Faro",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montenegro",
+            "short_name": "Montenegro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praia de Faro, Faro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.0150504,
+              "lng": -7.9793682
+            },
+            "southwest": {
+              "lat": 36.9978539,
+              "lng": -8.0067416
+            }
+          },
+          "location": {
+            "lat": 37.0082108,
+            "lng": -7.9947287
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0150504,
+              "lng": -7.9793682
+            },
+            "southwest": {
+              "lat": 36.9978539,
+              "lng": -8.0067416
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJsaTGthdNBQ0RbniHk2xIwJ0",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "12",
+            "short_name": "12",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Praça Dom Francisco Gomes",
+            "short_name": "Praça Dom Francisco Gomes",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Faro (Sé e São Pedro)",
+            "short_name": "União das freguesias de Faro (Sé e São Pedro)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8000-269",
+            "short_name": "8000-269",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça Dom Francisco Gomes 12, 8000-269 Faro, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.0156567,
+            "lng": -7.9349182
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.01690823029151,
+              "lng": -7.933473069708499
+            },
+            "southwest": {
+              "lat": 37.01421026970851,
+              "lng": -7.936171030291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJvUr508BSBQ0RBqBQVBIJ0_o",
+        "plus_code": {
+          "compound_code": "2388+72 Faro, Portugal",
+          "global_code": "8C9J2388+72"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estrada n6-7 (carcavelos) / ponte vasco da gama / praça do comércio (lisboa), lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ponte Vasco da Gama",
+            "short_name": "PTE Vasco da Gama",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "PTE Vasco da Gama, Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.78677660000002,
+              "lng": -9.091320699999999
+            },
+            "southwest": {
+              "lat": 38.78615939999997,
+              "lng": -9.1008028
+            }
+          },
+          "location": {
+            "lat": 38.7866404,
+            "lng": -9.0962667
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7878169802915,
+              "lng": -9.091320699999999
+            },
+            "southwest": {
+              "lat": 38.7851190197085,
+              "lng": -9.1008028
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "EiNQVEUgVmFzY28gZGEgR2FtYSwgTGlzYm9hLCBQb3J0dWdhbCIuKiwKFAoSCVM7fe2RMBkNETNSc0H6qA7VEhQKEgk78-RhGjMZDRHQNpDkvesABA",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria Maior",
+            "short_name": "Santa Maria Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1100-148",
+            "short_name": "1100-148",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "1100-148 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7072828,
+            "lng": -9.136361299999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.70889518029149,
+              "lng": -9.135109469708498
+            },
+            "southwest": {
+              "lat": 38.7061972197085,
+              "lng": -9.137807430291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJY0ulMHo0GQ0RROAoa18vUzA",
+        "plus_code": {
+          "compound_code": "PV47+WF Lisboa, Portugal",
+          "global_code": "8CCGPV47+WF"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "N6-7",
+            "short_name": "N6-7",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Cascais",
+            "short_name": "Cascais",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "N6-7, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7086062,
+              "lng": -9.322921299999999
+            },
+            "southwest": {
+              "lat": 38.676267,
+              "lng": -9.3451118
+            }
+          },
+          "location": {
+            "lat": 38.6932676,
+            "lng": -9.3335045
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7086062,
+              "lng": -9.322921299999999
+            },
+            "southwest": {
+              "lat": 38.676267,
+              "lng": -9.3451118
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ3zWLe9LIHg0RRwH03pn7cOY",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

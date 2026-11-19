@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "calle hernani (partida) / boulevard (meta), san sebastián, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Hernani Kalea",
+            "short_name": "Hernani K.",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Donostia / San Sebastián",
+            "short_name": "Donostia / San Sebastián",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gipuzkoa",
+            "short_name": "SS",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Euskadi",
+            "short_name": "PV",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Hernani K., Donostia / San Sebastián, Gipuzkoa, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 43.3216572,
+              "lng": -1.9832594
+            },
+            "southwest": {
+              "lat": 43.31910939999999,
+              "lng": -1.9850943
+            }
+          },
+          "location": {
+            "lat": 43.3203252,
+            "lng": -1.9841142
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 43.32173228029149,
+              "lng": -1.982827869708498
+            },
+            "southwest": {
+              "lat": 43.3190343197085,
+              "lng": -1.985525830291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJudOqP1KlUQ0RghDA9wfMjDI",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

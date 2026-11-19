@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "baía de cascais, cidadela, cascais, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Passeio de Dom Luís I",
+            "short_name": "Passeio de Dom Luís I",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Cascais",
+            "short_name": "Cascais",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Cascais e Estoril",
+            "short_name": "União das freguesias de Cascais e Estoril",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cascais",
+            "short_name": "Cascais",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2759-444",
+            "short_name": "2759-444",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Passeio de Dom Luís I, 2759-444 Cascais, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6968936,
+            "lng": -9.4202998
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.69824258029149,
+              "lng": -9.418950819708497
+            },
+            "southwest": {
+              "lat": 38.6955446197085,
+              "lng": -9.421648780291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJKSoexmDFHg0RzYfwbOoZ5_w",
+        "plus_code": {
+          "compound_code": "MHWH+QV Cascais, Portugal",
+          "global_code": "8CCGMHWH+QV"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

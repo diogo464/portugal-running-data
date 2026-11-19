@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo do conde, castelo de paiva, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo Conde de Castelo de Paiva",
+            "short_name": "Largo Conde de Castelo de Paiva",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Castelo de Paiva",
+            "short_name": "Castelo de Paiva",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Sobrado e Bairros",
+            "short_name": "União das freguesias de Sobrado e Bairros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo de Paiva",
+            "short_name": "Castelo de Paiva",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4550-103",
+            "short_name": "4550-103",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Conde de Castelo de Paiva, 4550-103 Castelo de Paiva, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0412983,
+              "lng": -8.2708719
+            },
+            "southwest": {
+              "lat": 41.0405528,
+              "lng": -8.272239899999999
+            }
+          },
+          "location": {
+            "lat": 41.0410744,
+            "lng": -8.2712454
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0422745302915,
+              "lng": -8.270206919708498
+            },
+            "southwest": {
+              "lat": 41.0395765697085,
+              "lng": -8.272904880291502
+            }
+          }
+        },
+        "place_id": "ChIJtQZpl_OcJA0RruAPQ6sMtd4",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

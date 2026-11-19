@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio municipal de óbidos, óbidos, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Bairro dos Arcos",
+            "short_name": "Bairro dos Arcos",
+            "types": [
+              "establishment",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Rua do Ginásio",
+            "short_name": "R. do Ginásio",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Óbidos",
+            "short_name": "Óbidos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria, São Pedro e Sobral da Lagoa",
+            "short_name": "Santa Maria, São Pedro e Sobral da Lagoa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Município do Óbidos",
+            "short_name": "Município do Óbidos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2510-081",
+            "short_name": "2510-081",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Bairro dos Arcos, R. do Ginásio, 2510-081 Óbidos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.3521144,
+            "lng": -9.1567495
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3534572802915,
+              "lng": -9.155079619708498
+            },
+            "southwest": {
+              "lat": 39.3507593197085,
+              "lng": -9.157777580291503
+            }
+          }
+        },
+        "place_id": "ChIJJX3egR61GA0Rn-yqnRnSN_Q",
+        "plus_code": {
+          "compound_code": "9R2V+R8 Óbidos, Portugal",
+          "global_code": "8CFG9R2V+R8"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida de dom carlos i, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida de Dom Carlos I",
+            "short_name": "Av. de Dom Carlos I",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Aldoar, Foz do Douro e Nevogilde",
+            "short_name": "União das freguesias de Aldoar, Foz do Douro e Nevogilde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. de Dom Carlos I, Porto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.149987,
+              "lng": -8.6672783
+            },
+            "southwest": {
+              "lat": 41.14696929999999,
+              "lng": -8.6765618
+            }
+          },
+          "location": {
+            "lat": 41.1476451,
+            "lng": -8.6720089
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.149987,
+              "lng": -8.6672783
+            },
+            "southwest": {
+              "lat": 41.14696929999999,
+              "lng": -8.6765618
+            }
+          }
+        },
+        "place_id": "ChIJcVmmSJtvJA0R-Jtoje7qS4s",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

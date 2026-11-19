@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ciies de vale são cosme (antiga escola didáxis), vila nova de famalicão, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ciies (Vale São Cosme)",
+            "short_name": "Ciies (Vale São Cosme)",
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "transit_station"
+            ]
+          },
+          {
+            "long_name": "Vale de São Cosme",
+            "short_name": "Vale de São Cosme",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vale (São Cosme), Telhado e Portela",
+            "short_name": "União das freguesias de Vale (São Cosme), Telhado e Portela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ciies (Vale São Cosme), Vale de São Cosme, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.440245,
+            "lng": -8.479849999999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.44158048029151,
+              "lng": -8.478456819708498
+            },
+            "southwest": {
+              "lat": 41.43888251970851,
+              "lng": -8.4811547802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJD1vpi_z3JA0RUnnorjmP7Ak",
+        "plus_code": {
+          "compound_code": "CGRC+33 Vale de São Cosme, Portugal",
+          "global_code": "8CHHCGRC+33"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "transit_station"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Ciies (Vale São Cosme)",
+            "short_name": "Ciies (Vale São Cosme)",
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "transit_station"
+            ]
+          },
+          {
+            "long_name": "Vale de São Cosme",
+            "short_name": "Vale de São Cosme",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vale (São Cosme), Telhado e Portela",
+            "short_name": "União das freguesias de Vale (São Cosme), Telhado e Portela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ciies (Vale São Cosme), Vale de São Cosme, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.440221,
+            "lng": -8.479777
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.44157738029149,
+              "lng": -8.478452319708497
+            },
+            "southwest": {
+              "lat": 41.4388794197085,
+              "lng": -8.481150280291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJLwhXifz3JA0Rj5USQoCidBk",
+        "plus_code": {
+          "compound_code": "CGRC+33 Vale de São Cosme, Portugal",
+          "global_code": "8CHHCGRC+33"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "transit_station"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

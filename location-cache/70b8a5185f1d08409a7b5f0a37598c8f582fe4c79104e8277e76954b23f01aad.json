@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "quinta das arcas, rua central da lomba, sobrado, valongo, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Quinta das Arcas",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Sobrado",
+            "short_name": "Sobrado",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Campo e Sobrado",
+            "short_name": "União das freguesias de Campo e Sobrado",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4440-392",
+            "short_name": "4440-392",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Quinta das Arcas, 4440-392 Sobrado, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.200748,
+            "lng": -8.4549509
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2021013302915,
+              "lng": -8.453630319708497
+            },
+            "southwest": {
+              "lat": 41.19940336970851,
+              "lng": -8.456328280291501
+            }
+          }
+        },
+        "place_id": "ChIJxbyHxY-JJA0RHIjEmlgbRew",
+        "plus_code": {
+          "compound_code": "6G2W+72 Sobrado, Portugal",
+          "global_code": "8CHH6G2W+72"
+        },
+        "types": [
+          "establishment",
+          "food",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

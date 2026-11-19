@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida dos aliados, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida dos Aliados",
+            "short_name": "Av. dos Aliados",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+            "short_name": "União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. dos Aliados, Porto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1498331,
+              "lng": -8.610216
+            },
+            "southwest": {
+              "lat": 41.1466853,
+              "lng": -8.611601
+            }
+          },
+          "location": {
+            "lat": 41.1483096,
+            "lng": -8.6108148
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1498331,
+              "lng": -8.609559519708498
+            },
+            "southwest": {
+              "lat": 41.1466853,
+              "lng": -8.612257480291502
+            }
+          }
+        },
+        "place_id": "ChIJj_1AWeNkJA0RENJtVObMjXM",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

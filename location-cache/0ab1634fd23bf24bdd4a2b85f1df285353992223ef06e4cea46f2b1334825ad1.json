@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "piazza duomo, florença, itália, it",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Piazza del Duomo",
+            "short_name": "Piazza del Duomo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Firenze",
+            "short_name": "Firenze",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Firenze",
+            "short_name": "Firenze",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Città Metropolitana di Firenze",
+            "short_name": "FI",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Toscana",
+            "short_name": "Toscana",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "50122",
+            "short_name": "50122",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Piazza del Duomo, 50122 Firenze FI, Itália",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 43.7737353,
+              "lng": 11.2580472
+            },
+            "southwest": {
+              "lat": 43.7724126,
+              "lng": 11.2552132
+            }
+          },
+          "location": {
+            "lat": 43.7734385,
+            "lng": 11.2565501
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 43.77442293029149,
+              "lng": 11.2580472
+            },
+            "southwest": {
+              "lat": 43.77172496970849,
+              "lng": 11.2552132
+            }
+          }
+        },
+        "place_id": "ChIJ7TMbwgNUKhMRGo4s8jZZGCY",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

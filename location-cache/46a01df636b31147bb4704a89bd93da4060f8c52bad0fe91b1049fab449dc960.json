@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia de ermesinde, rua d. antónio ferreira gomes, 365, valongo, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "365",
+            "short_name": "365",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Dom António Ferreira Gomes",
+            "short_name": "R. Dom António Ferreira Gomes",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ermesinde",
+            "short_name": "Ermesinde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ermesinde",
+            "short_name": "Ermesinde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4445-398",
+            "short_name": "4445-398",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Dom António Ferreira Gomes 365, 4445-398 Ermesinde, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.2135039,
+            "lng": -8.5472737
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2148121302915,
+              "lng": -8.546055419708496
+            },
+            "southwest": {
+              "lat": 41.2121141697085,
+              "lng": -8.548753380291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJTyvNAUFhJA0RGDQ2YhZkeDE",
+        "plus_code": {
+          "compound_code": "6F73+C3 Ermesinde, Portugal",
+          "global_code": "8CHH6F73+C3"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

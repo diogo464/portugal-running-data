@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque da piedade, elvas, portalegre, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estr. Nacional",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "4",
+            "short_name": "4",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida de Badajoz",
+            "short_name": "Av. de Badajoz",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Elvas",
+            "short_name": "Elvas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Assunção, Ajuda, Salvador e Santo Ildefonso",
+            "short_name": "Assunção, Ajuda, Salvador e Santo Ildefonso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Elvas",
+            "short_name": "Elvas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7350-325",
+            "short_name": "7350-325",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Estr. Nacional, Av. de Badajoz 4, 7350-325 Elvas, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.8731802,
+            "lng": -7.180162200000001
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8745540302915,
+              "lng": -7.178820969708498
+            },
+            "southwest": {
+              "lat": 38.8718560697085,
+              "lng": -7.181518930291503
+            }
+          }
+        },
+        "place_id": "ChIJx6B8H9IdFw0ROebpaBo3oII",
+        "plus_code": {
+          "compound_code": "VRF9+7W Elvas, Portugal",
+          "global_code": "8CCJVRF9+7W"
+        },
+        "types": [
+          "campground",
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

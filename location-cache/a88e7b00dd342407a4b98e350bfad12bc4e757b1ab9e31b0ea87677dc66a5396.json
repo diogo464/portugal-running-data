@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila de rei, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castelo Branco, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          },
+          "location": {
+            "lat": 39.8197117,
+            "lng": -7.4964662
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ23-QlShcPQ0RQB67VSpqcBw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Vila de Rei",
+            "short_name": "Vila de Rei",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila de Rei",
+            "short_name": "Vila de Rei",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila de Rei",
+            "short_name": "Vila de Rei",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila de Rei, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6913011,
+              "lng": -8.1311152
+            },
+            "southwest": {
+              "lat": 39.6684686,
+              "lng": -8.154164999999999
+            }
+          },
+          "location": {
+            "lat": 39.6769902,
+            "lng": -8.1426331
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6913011,
+              "lng": -8.1311152
+            },
+            "southwest": {
+              "lat": 39.6684686,
+              "lng": -8.154164999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJcSrdqEl1GA0R3RXdF9eP9Gk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

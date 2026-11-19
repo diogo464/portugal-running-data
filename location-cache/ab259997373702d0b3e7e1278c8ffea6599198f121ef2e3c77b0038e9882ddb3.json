@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "basílica de são torcato, guimarães, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua do mosteiro",
+            "short_name": "Rua do mosteiro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Torcato",
+            "short_name": "São Torcato",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4810-000",
+            "short_name": "4810-000",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Rua do mosteiro, 4810-000 Guimarães, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.4818112,
+            "lng": -8.258476
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.48307628029149,
+              "lng": -8.256949919708498
+            },
+            "southwest": {
+              "lat": 41.48037831970849,
+              "lng": -8.259647880291503
+            }
+          }
+        },
+        "place_id": "ChIJ47_QTo3lJA0RaaN7jGYX7Ik",
+        "plus_code": {
+          "compound_code": "FPJR+PJ Guimarães, Portugal",
+          "global_code": "8CHHFPJR+PJ"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

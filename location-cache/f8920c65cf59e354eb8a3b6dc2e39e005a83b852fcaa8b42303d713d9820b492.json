@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça general silveira, chaves, vila real, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo General Silveira",
+            "short_name": "Largo Gen. Silveira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Chaves",
+            "short_name": "Chaves",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria Maior",
+            "short_name": "Santa Maria Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Chaves",
+            "short_name": "Chaves",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Gen. Silveira, Chaves, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.741356,
+              "lng": -7.469071699999999
+            },
+            "southwest": {
+              "lat": 41.7404831,
+              "lng": -7.4700862
+            }
+          },
+          "location": {
+            "lat": 41.740843,
+            "lng": -7.4694547
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7422685302915,
+              "lng": -7.468229969708498
+            },
+            "southwest": {
+              "lat": 41.7395705697085,
+              "lng": -7.470927930291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ5fvrsGjeOg0RJxS0p7Pu8K0",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

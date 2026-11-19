@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "strasse des 17. juni / porta de brandemburgo, berlim, alemanha, de",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pariser Platz",
+            "short_name": "Pariser Platz",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Mitte",
+            "short_name": "Mitte",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Berlin",
+            "short_name": "Berlin",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Kreisfreie Stadt Berlin",
+            "short_name": "Kreisfreie Stadt Berlin",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Berlin",
+            "short_name": "BE",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alemanha",
+            "short_name": "DE",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "10117",
+            "short_name": "10117",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Pariser Platz, 10117 Berlin, Alemanha",
+        "geometry": {
+          "location": {
+            "lat": 52.5162746,
+            "lng": 13.377704
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 52.5177848302915,
+              "lng": 13.3805679
+            },
+            "southwest": {
+              "lat": 52.5150868697085,
+              "lng": 13.377704
+            }
+          }
+        },
+        "place_id": "ChIJiQnyVcZRqEcRY0xnhE77uyY",
+        "plus_code": {
+          "compound_code": "G98H+G3 Berlim, Alemanha",
+          "global_code": "9F4MG98H+G3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "request": {
+    "address": "videmonte (passadiços do mondego), guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Videmonte",
+            "short_name": "Videmonte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Videmonte",
+            "short_name": "Videmonte",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guarda",
+            "short_name": "Guarda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Videmonte, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.51138830000001,
+            "lng": -7.383840800000001
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5125006302915,
+              "lng": -7.382223369708497
+            },
+            "southwest": {
+              "lat": 40.5098026697085,
+              "lng": -7.384921330291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJQa8_givnPA0RSh1H8x31Olc",
+        "plus_code": {
+          "compound_code": "GJ68+HF Videmonte, Portugal",
+          "global_code": "8CGJGJ68+HF"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

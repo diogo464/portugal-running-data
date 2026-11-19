@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida de samil, vigo, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Samil",
+            "short_name": "Av. Samil",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vigo",
+            "short_name": "Vigo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vigo",
+            "short_name": "Vigo",
+            "types": [
+              "administrative_area_level_4",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pontevedra",
+            "short_name": "PO",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Samil, Vigo, Pontevedra, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.22292240000002,
+              "lng": -8.771157099999998
+            },
+            "southwest": {
+              "lat": 42.20316139999997,
+              "lng": -8.776995699999999
+            }
+          },
+          "location": {
+            "lat": 42.2132136,
+            "lng": -8.7743961
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 42.22292240000002,
+              "lng": -8.771157099999998
+            },
+            "southwest": {
+              "lat": 42.20316139999997,
+              "lng": -8.776995699999999
+            }
+          }
+        },
+        "place_id": "EiJBdi4gU2FtaWwsIFZpZ28sIFBvbnRldmVkcmEsIFNwYWluIi4qLAoUChIJ08ShtnWKJQ0RG7jtfaMa_r0SFAoSCZPBsmEUYi8NEZ_USxetHUR7",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

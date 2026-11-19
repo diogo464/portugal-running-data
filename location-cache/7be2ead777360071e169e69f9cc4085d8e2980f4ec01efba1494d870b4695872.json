@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santiago do cacém, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santiago do Cacém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.042905,
+              "lng": -8.6237233
+            },
+            "southwest": {
+              "lat": 37.9007092,
+              "lng": -8.7784813
+            }
+          },
+          "location": {
+            "lat": 38.0162314,
+            "lng": -8.6956768
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.042905,
+              "lng": -8.6237233
+            },
+            "southwest": {
+              "lat": 37.9007092,
+              "lng": -8.7784813
+            }
+          }
+        },
+        "place_id": "ChIJ4fanTRXHGw0RV266cmvlEaU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "penalva do castelo, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Penalva do Castelo",
+            "short_name": "Penalva do Castelo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penalva do Castelo",
+            "short_name": "Penalva do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Penalva do Castelo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7264784,
+              "lng": -7.572292600000001
+            },
+            "southwest": {
+              "lat": 40.6241776,
+              "lng": -7.745701599999999
+            }
+          },
+          "location": {
+            "lat": 40.6768582,
+            "lng": -7.6971909
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7264784,
+              "lng": -7.572292600000001
+            },
+            "southwest": {
+              "lat": 40.6241776,
+              "lng": -7.745701599999999
+            }
+          }
+        },
+        "place_id": "ChIJv0I-36zJPA0RMk7tVet6ODI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pinhel, guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pinhel",
+            "short_name": "Pinhel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pinhel, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9712188,
+              "lng": -6.9538321
+            },
+            "southwest": {
+              "lat": 40.5876493,
+              "lng": -7.2624442
+            }
+          },
+          "location": {
+            "lat": 40.778586,
+            "lng": -7.135937699999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9712188,
+              "lng": -6.9538321
+            },
+            "southwest": {
+              "lat": 40.5876493,
+              "lng": -7.2624442
+            }
+          }
+        },
+        "place_id": "ChIJ1S0RPk5gPA0RU-efu6Qtf-A",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

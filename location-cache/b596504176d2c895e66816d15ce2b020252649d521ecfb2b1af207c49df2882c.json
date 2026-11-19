@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça do império / jardins de belém, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "36",
+            "short_name": "36",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Vieira Portuense",
+            "short_name": "R. Vieira Portuense",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Belém",
+            "short_name": "Belém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1300-571",
+            "short_name": "1300-571",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Vieira Portuense 36, 1300-571 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6970076,
+            "lng": -9.2024963
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6984189302915,
+              "lng": -9.201038119708498
+            },
+            "southwest": {
+              "lat": 38.6957209697085,
+              "lng": -9.203736080291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJPUA9P0XLHg0RdssbBUY7N14",
+        "plus_code": {
+          "compound_code": "MQWX+R2 Lisboa, Portugal",
+          "global_code": "8CCGMQWX+R2"
+        },
+        "types": [
+          "establishment",
+          "food",
+          "point_of_interest",
+          "restaurant"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

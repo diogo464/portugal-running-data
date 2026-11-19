@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "paseo de las delicias, sevilha, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Paseo de las Delicias",
+            "short_name": "P.º de las Delicias",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sevilla",
+            "short_name": "Sevilla",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sevilla",
+            "short_name": "SE",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Andalucía",
+            "short_name": "AN",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "P.º de las Delicias, Sevilla, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.3830983,
+              "lng": -5.9872235
+            },
+            "southwest": {
+              "lat": 37.3687942,
+              "lng": -5.9964783
+            }
+          },
+          "location": {
+            "lat": 37.3800299,
+            "lng": -5.9943356
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.3830983,
+              "lng": -5.9872235
+            },
+            "southwest": {
+              "lat": 37.3687942,
+              "lng": -5.9964783
+            }
+          }
+        },
+        "place_id": "ChIJfUHZeiNsEg0RbdwYST_K46w",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

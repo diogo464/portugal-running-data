@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo trindade coelho, mogadouro, bragança, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo Trindade Coelho",
+            "short_name": "Largo Trindade Coelho",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Mogadouro",
+            "short_name": "Mogadouro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Mogadouro, Valverde, Vale de Porco e Vilar de Rei",
+            "short_name": "União das freguesias de Mogadouro, Valverde, Vale de Porco e Vilar de Rei",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mogadouro",
+            "short_name": "Mogadouro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5200-213",
+            "short_name": "5200-213",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Trindade Coelho, 5200-213 Mogadouro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.341264,
+              "lng": -6.7154517
+            },
+            "southwest": {
+              "lat": 41.3406423,
+              "lng": -6.716412999999999
+            }
+          },
+          "location": {
+            "lat": 41.3408261,
+            "lng": -6.7161318
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.34230213029149,
+              "lng": -6.714583369708498
+            },
+            "southwest": {
+              "lat": 41.3396041697085,
+              "lng": -6.717281330291502
+            }
+          }
+        },
+        "place_id": "ChIJPf7-InLrOw0Ru-zEQjMvvCE",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

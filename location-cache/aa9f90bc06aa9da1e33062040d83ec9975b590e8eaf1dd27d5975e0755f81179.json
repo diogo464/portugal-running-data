@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "herdade do esporão, reguengos de monsaraz, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Herdade do Esporão",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Edifício Enoturismo",
+            "short_name": "Edifício Enoturismo",
+            "types": [
+              "establishment",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Reguengos de Monsaraz",
+            "short_name": "Reguengos de Monsaraz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Reguengos de Monsaraz",
+            "short_name": "Reguengos de Monsaraz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7200-999",
+            "short_name": "7200-999",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Herdade do Esporão, Edifício Enoturismo, 7200-999, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.3799123,
+            "lng": -7.560947899999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.3812217302915,
+              "lng": -7.559319269708498
+            },
+            "southwest": {
+              "lat": 38.37852376970851,
+              "lng": -7.562017230291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJsW3GGqVMFw0R9rCSO0HxuEs",
+        "plus_code": {
+          "compound_code": "9CHQ+XJ São Marcos do Campo, Portugal",
+          "global_code": "8CCJ9CHQ+XJ"
+        },
+        "types": [
+          "establishment",
+          "food",
+          "point_of_interest",
+          "restaurant"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

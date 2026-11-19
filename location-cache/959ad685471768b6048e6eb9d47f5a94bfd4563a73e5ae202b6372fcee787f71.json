@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila do gerês (praceta honório de lima), terras de bouro, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praceta Honório de Lima",
+            "short_name": "Praceta Honório de Lima",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vilar da Veiga",
+            "short_name": "Vilar da Veiga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Terras de Bouro",
+            "short_name": "Terras de Bouro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4845-075",
+            "short_name": "4845-075",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praceta Honório de Lima, 4845-075, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7299837,
+              "lng": -8.1616398
+            },
+            "southwest": {
+              "lat": 41.7294131,
+              "lng": -8.1619386
+            }
+          },
+          "location": {
+            "lat": 41.7296669,
+            "lng": -8.1616688
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7310473802915,
+              "lng": -8.160440219708498
+            },
+            "southwest": {
+              "lat": 41.7283494197085,
+              "lng": -8.163138180291503
+            }
+          }
+        },
+        "place_id": "ChIJmYpU8OkYJQ0R6dhs17UDP3Q",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

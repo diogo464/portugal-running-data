@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque verde da cidade, alcobaça, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Verde",
+            "short_name": "Parque Verde",
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "transit_station"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Évora de Alcobaça",
+            "short_name": "Évora de Alcobaça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Verde, Alcobaça, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.546854,
+            "lng": -8.969158
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5482024302915,
+              "lng": -8.967807619708498
+            },
+            "southwest": {
+              "lat": 39.5455044697085,
+              "lng": -8.970505580291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJhSTHUdOlGA0R1H2q5Ljm81g",
+        "plus_code": {
+          "compound_code": "G2WJ+P8 Alcobaça, Portugal",
+          "global_code": "8CFHG2WJ+P8"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "transit_station"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

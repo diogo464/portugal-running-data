@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mercado municipal de portalegre / arena dos reis, portalegre, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "115",
+            "short_name": "115",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua General Conde Jorge de Avilez",
+            "short_name": "R. Gen. Conde Jorge de Avilez",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias da Sé e São Lourenço",
+            "short_name": "União das freguesias da Sé e São Lourenço",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7300-126",
+            "short_name": "7300-126",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Gen. Conde Jorge de Avilez 115, 7300-126 Portalegre, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.29735790000001,
+            "lng": -7.427937200000001
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2987356302915,
+              "lng": -7.426360269708497
+            },
+            "southwest": {
+              "lat": 39.2960376697085,
+              "lng": -7.429058230291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ3ZcLyIS9Fw0RUDhk-WJKtRc",
+        "plus_code": {
+          "compound_code": "7HWC+WR Portalegre, Portugal",
+          "global_code": "8CFJ7HWC+WR"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

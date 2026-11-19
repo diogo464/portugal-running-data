@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça do comércio, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça do Comércio",
+            "short_name": "Praça do Comércio",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria Maior",
+            "short_name": "Santa Maria Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1100-148",
+            "short_name": "1100-148",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça do Comércio, 1100-148 Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.70851660000002,
+              "lng": -9.135384900000002
+            },
+            "southwest": {
+              "lat": 38.70667729999997,
+              "lng": -9.1375617
+            }
+          },
+          "location": {
+            "lat": 38.7082152,
+            "lng": -9.1367268
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.70894593029149,
+              "lng": -9.135124319708499
+            },
+            "southwest": {
+              "lat": 38.70624796970849,
+              "lng": -9.137822280291504
+            }
+          }
+        },
+        "place_id": "Ei5QcmHDp2EgZG8gQ29tw6lyY2lvLCAxMTAwLTE0OCBMaXNib2EsIFBvcnR1Z2FsIi4qLAoUChIJ3WyNOno0GQ0RtuJ6FHiwL4YSFAoSCTvz5GEaMxkNEdA2kOS96wAE",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

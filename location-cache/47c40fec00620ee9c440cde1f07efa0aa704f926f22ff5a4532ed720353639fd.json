@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rio de loba, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rio de Loba",
+            "short_name": "Rio de Loba",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio de Loba",
+            "short_name": "Rio de Loba",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3505-503",
+            "short_name": "3505-503",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "3505-503 Rio de Loba, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.6645885,
+            "lng": -7.877895199999998
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6659374802915,
+              "lng": -7.876546219708497
+            },
+            "southwest": {
+              "lat": 40.6632395197085,
+              "lng": -7.879244180291501
+            }
+          }
+        },
+        "place_id": "ChIJYf2RVXE2Iw0R7wFPHKdhJi8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

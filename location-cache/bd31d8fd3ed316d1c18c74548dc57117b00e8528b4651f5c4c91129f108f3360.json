@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio municipal manuela machado, meadela, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Álvaro Feijó",
+            "short_name": "R. Álvaro Feijó",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+            "short_name": "União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4900-584",
+            "short_name": "4900-584",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Álvaro Feijó, 4900-584 Viana do Castelo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.7174531,
+            "lng": -8.817573
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.71875268029149,
+              "lng": -8.816714269708497
+            },
+            "southwest": {
+              "lat": 41.7160547197085,
+              "lng": -8.819412230291501
+            }
+          }
+        },
+        "place_id": "ChIJp9RuR8G3JQ0RrThShW4zook",
+        "plus_code": {
+          "compound_code": "P58J+XX Viana do Castelo, Portugal",
+          "global_code": "8CHHP58J+XX"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

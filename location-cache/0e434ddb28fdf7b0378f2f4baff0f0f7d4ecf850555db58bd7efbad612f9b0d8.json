@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "request": {
+    "address": "associação recreativa do carvalhal de turquel, turquel, alcobaça, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "65",
+            "short_name": "65",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Principal",
+            "short_name": "Rua Principal",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Évora de Alcobaça",
+            "short_name": "Évora de Alcobaça",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Évora de Alcobaça",
+            "short_name": "Évora de Alcobaça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rua Principal 65, Évora de Alcobaça, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.5118642,
+            "lng": -8.9941868
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5131745302915,
+              "lng": -8.992814719708496
+            },
+            "southwest": {
+              "lat": 39.5104765697085,
+              "lng": -8.995512680291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJETZEV56lGA0RxqDj4XD2wrE",
+        "plus_code": {
+          "compound_code": "G264+P8 Évora de Alcobaça, Portugal",
+          "global_code": "8CFHG264+P8"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Acipreste",
+            "short_name": "Acipreste",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Évora de Alcobaça",
+            "short_name": "Évora de Alcobaça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Acipreste, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.5055129,
+            "lng": -9.0142943
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5068322802915,
+              "lng": -9.013281919708497
+            },
+            "southwest": {
+              "lat": 39.5041343197085,
+              "lng": -9.015979880291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJc-VC-JuvGA0RrbZsLpATShY",
+        "plus_code": {
+          "compound_code": "GX4P+67 Acipreste, Portugal",
+          "global_code": "8CFGGX4P+67"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

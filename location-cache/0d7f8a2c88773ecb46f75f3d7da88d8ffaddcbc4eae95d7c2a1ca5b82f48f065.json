@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "request": {
+    "address": "câmara municipal de gondomar (rua dos combatentes da grande guerra), gondomar, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Gondomar",
+            "short_name": "Gondomar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Foz do Sousa e Covelo",
+            "short_name": "União das Freguesias de Foz do Sousa e Covelo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gondomar",
+            "short_name": "Gondomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4515-152",
+            "short_name": "4515-152",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "4515-152 Gondomar, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1178539,
+            "lng": -8.495222799999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.11920783029149,
+              "lng": -8.494064169708498
+            },
+            "southwest": {
+              "lat": 41.1165098697085,
+              "lng": -8.496762130291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ3-HKBgB9JA0RUWGqxQRDi-4",
+        "plus_code": {
+          "compound_code": "4G93+4W Gondomar, Portugal",
+          "global_code": "8CHH4G93+4W"
+        },
+        "types": [
+          "establishment",
+          "parking",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Praça Manuel Guedes",
+            "short_name": "Praça Manuel Guedes",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São Cosme",
+            "short_name": "S. Cosme",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Gondomar (São Cosme), Valbom e Jovim",
+            "short_name": "União das freguesias de Gondomar (São Cosme), Valbom e Jovim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gondomar",
+            "short_name": "Gondomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4420-193",
+            "short_name": "4420-193",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça Manuel Guedes, 4420-193 S. Cosme, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1440883,
+            "lng": -8.536441
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1452465302915,
+              "lng": -8.534872419708497
+            },
+            "southwest": {
+              "lat": 41.1425485697085,
+              "lng": -8.537570380291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJedUAhiJjJA0R5xQHZIJRMW4",
+        "plus_code": {
+          "compound_code": "4FV7+JC São Cosme, Portugal",
+          "global_code": "8CHH4FV7+JC"
+        },
+        "types": [
+          "city_hall",
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

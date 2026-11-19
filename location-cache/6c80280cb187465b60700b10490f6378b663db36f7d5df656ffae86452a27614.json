@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede da adrm, mata dos milagres, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mata",
+            "short_name": "Mata",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Milagres",
+            "short_name": "Milagres",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Milagres",
+            "short_name": "Milagres",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2415-019",
+            "short_name": "2415-019",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Mata, 2415-019 Milagres, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.8071788,
+            "lng": -8.769512299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.80852778029151,
+              "lng": -8.768163319708497
+            },
+            "southwest": {
+              "lat": 39.80582981970851,
+              "lng": -8.770861280291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJn1jitwxyIg0RhdmOh2wh_GM",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

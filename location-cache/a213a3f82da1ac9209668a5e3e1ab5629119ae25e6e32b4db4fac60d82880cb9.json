@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jardins da avenida júlio graça, vila do conde, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Júlio Graça",
+            "short_name": "Av. Júlio Graça",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Júlio Graça, Vila do Conde, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3531997,
+              "lng": -8.744674999999999
+            },
+            "southwest": {
+              "lat": 41.3459456,
+              "lng": -8.7494934
+            }
+          },
+          "location": {
+            "lat": 41.3494104,
+            "lng": -8.7473951
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3531997,
+              "lng": -8.744674999999999
+            },
+            "southwest": {
+              "lat": 41.3459456,
+              "lng": -8.7494934
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJP8gI4f9DJA0R0HgS827jBPY",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

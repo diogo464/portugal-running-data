@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "abiul, pombal, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Abiul",
+            "short_name": "Abiul",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Abiul",
+            "short_name": "Abiul",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pombal",
+            "short_name": "Pombal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Abiul, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.8727341,
+            "lng": -8.5393352
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.87408308029149,
+              "lng": -8.537986219708497
+            },
+            "southwest": {
+              "lat": 39.8713851197085,
+              "lng": -8.540684180291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ0XMG4adjIg0RI78nca8UgeY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Leiria, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.798205,
+              "lng": -8.7350657
+            },
+            "southwest": {
+              "lat": 39.70991799999999,
+              "lng": -8.8768517
+            }
+          },
+          "location": {
+            "lat": 39.74953310000001,
+            "lng": -8.807682999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.798205,
+              "lng": -8.7350657
+            },
+            "southwest": {
+              "lat": 39.70991799999999,
+              "lng": -8.8768517
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJubLJNBVzIg0RbDzUOSeDr00",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

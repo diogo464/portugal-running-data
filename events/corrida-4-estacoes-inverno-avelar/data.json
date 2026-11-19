@@ -1,0 +1,106 @@
+{
+  "id": 75108,
+  "slug": "corrida-4-estacoes-inverno-avelar",
+  "url": "https://www.portugalrunning.com/eventos/corrida-4-estacoes-inverno-avelar/",
+  "title": "Corrida 4 Estações Inverno Avelar 2027",
+  "date": "2027-01-31",
+  "date_start": "2027-01-31",
+  "date_end": "2027-01-31",
+  "description": "A Corrida 4 Estações Inverno Avelar 2027 realiza-se na manhã de domingo, 31 de janeiro de 2027, com partida simultânea às 10:30 na Praça Costa Rêgo, junto ao Jardim de Avelar, na vila de Avelar, concelho de Ansião e distrito de Leiria. Integrada na etapa de inverno do Circuito de Corrida 4 Estações Portugal, a prova é promovida pela Associação Desportiva 4 Estações com o apoio institucional da Junta de Freguesia de Avelar.\n\nSituada nas Terras de Sicó, numa localização com rápidos acessos rodoviários pelo IC8 e pela A13 a cerca de 20 minutos de Coimbra, a vila de Avelar acolhe duas propostas de corrida de estrada e convívio: a competitiva Corrida de 10 km — estruturada em três caixas de partida por tempos (Caixa A sub-40 min masculinos e sub-50 min femininos mediante comprovativo, Caixa B e Caixa C), com abastecimento líquido aos 5 km, barreira horária intermédia de 45 minutos aos 5 km e tempo limite de 1h20 — e a lúdica Caminhada de 5 km, aberta a participantes de todas as idades e com escalão especial para menores de 12 anos.\n\nA organização pela Associação Desportiva 4 Estações assegura dorsal oficial (personalizado com nome e equipa para inscrições concluídas até 16 de janeiro de 2027), seguro desportivo, diploma digital, medalhão finisher na corrida de 10 km, medalha alusiva na caminhada de 5 km, abastecimento na meta e balneários para banhos no Pavilhão Gimnodesportivo de Avelar, garantindo ainda inscrição gratuita para atletas com deficiência, mobilidade condicionada ou visão reduzida e respetivo guia. A entrega de prémios tem lugar às 12:00 e distingue o pódio geral, os escalões etários, as três primeiras equipas e a equipa com mais finalistas acima de 15 elementos nos 10 km. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "short_description": "A Corrida 4 Estações Inverno Avelar 2027 realiza-se a 31 de janeiro em Avelar, Ansião. Corrida de 10 km e caminhada de 5 km. Consulta preços e inscreve-te já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-corrida-4-estacoes-inverno-avelar-2027.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-corrida-4-estacoes-inverno-avelar-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-corrida-4-estacoes-inverno-avelar-2027.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [
+    "quatro-estacoes"
+  ],
+  "circuit_slugs": [
+    "circuito-4-estacoes"
+  ],
+  "organizer": "Associação Desportiva 4 Estações",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Praça Costa Rêgo, Avelar",
+    "street_address": "Praça Costa Rêgo",
+    "locality": "Ansião",
+    "region": "Leiria",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": "Asfalto e arruamentos urbanos",
+  "logistics_support": "Secretariado na Praça Costa Rêgo (30 jan 11:00–17:30 e 31 jan 08:00–10:00), abastecimento aos 5 km e na meta, e banhos no Pavilhão Gimnodesportivo de Avelar",
+  "event_url": null,
+  "registration_url": "https://goinonline.pt/home/athlete/54ba3c281e09a2e6e77f46323339490ce4acf29f2f70db863e",
+  "results_url": null,
+  "regulations_url": "https://goinonline.pt/home/terms/54ba3c281e09a2e6e77f46323339490ce4acf29f2f70db863e",
+  "modified_at": "2026-11-17T06:54:18+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-01-31",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,51 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "14,50 €",
+          "after": "2026-12-01",
+          "until": "2026-12-20",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "16,50 €",
+          "after": "2026-12-21",
+          "until": "2027-01-16",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2027-01-31",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10,51 €",
+          "until": "2026-12-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12,50 €",
+          "after": "2026-12-15",
+          "until": "2027-01-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "Menores de 12 anos",
+          "price": "3,00 € (fase única (via email))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 39.923573,
+    "longitude": -8.357571
+  }
+}

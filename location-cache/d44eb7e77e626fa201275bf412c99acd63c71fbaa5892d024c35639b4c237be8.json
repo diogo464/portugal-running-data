@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "request": {
+    "address": "beato innovation district, av. infante d. henrique, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Travessa Grilo",
+            "short_name": "Tv. Grilo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beato",
+            "short_name": "Beato",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1950-147",
+            "short_name": "1950-147",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Tv. Grilo 1, 1950-147 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7320862,
+            "lng": -9.1059161
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7334532302915,
+              "lng": -9.104646219708497
+            },
+            "southwest": {
+              "lat": 38.7307552697085,
+              "lng": -9.107344180291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJoTi-NdEzGQ0RV07ZNjl-EOA",
+        "plus_code": {
+          "compound_code": "PVJV+RJ Lisboa, Portugal",
+          "global_code": "8CCGPVJV+RJ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "71",
+            "short_name": "71",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua da Manutenção",
+            "short_name": "Rua da Manutenção",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beato",
+            "short_name": "Beato",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1900-500",
+            "short_name": "1900-500",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Rua da Manutenção 71, 1900-500 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.730336,
+            "lng": -9.107232400000001
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.73166863029149,
+              "lng": -9.105836419708499
+            },
+            "southwest": {
+              "lat": 38.7289706697085,
+              "lng": -9.108534380291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJv5GKfQ8zGQ0R0XMOOEmL1_Q",
+        "plus_code": {
+          "compound_code": "PVJV+44 Lisboa, Portugal",
+          "global_code": "8CCGPVJV+44"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

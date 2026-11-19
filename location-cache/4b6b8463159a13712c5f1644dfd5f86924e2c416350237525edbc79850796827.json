@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "casa do povo de fajã grande, lajes das flores, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fajã Grande",
+            "short_name": "Fajã Grande",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fajã Grande",
+            "short_name": "Fajã Grande",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lajes das Flores",
+            "short_name": "Lajes das Flores",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fajã Grande, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.4542477,
+            "lng": -31.2625878
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.45558698029149,
+              "lng": -31.2612604197085
+            },
+            "southwest": {
+              "lat": 39.4528890197085,
+              "lng": -31.2639583802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJT4euoIIiMgsR4lqblMMA2Cs",
+        "plus_code": {
+          "compound_code": "FP3P+MX Fajã Grande, Portugal",
+          "global_code": "89FCFP3P+MX"
+        },
+        "types": [
+          "city_hall",
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castelo de terena / campo de jogos josé vitorino, alandroal, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Terena (São Pedro)",
+            "short_name": "Terena (São Pedro)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alandroal",
+            "short_name": "Alandroal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Terena (São Pedro), Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6233803,
+            "lng": -7.410914399999998
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.62468623029149,
+              "lng": -7.409624669708498
+            },
+            "southwest": {
+              "lat": 38.6219882697085,
+              "lng": -7.412322630291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJeaXaU4U5Fw0R_tF97P_b1pk",
+        "plus_code": {
+          "compound_code": "JHFQ+9J São Miguel da Mota, Portugal",
+          "global_code": "8CCJJHFQ+9J"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Terena (São Pedro)",
+            "short_name": "Terena (São Pedro)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alandroal",
+            "short_name": "Alandroal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6216388,
+            "lng": -7.4072132
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6227806802915,
+              "lng": -7.405998019708497
+            },
+            "southwest": {
+              "lat": 38.6200827197085,
+              "lng": -7.408695980291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ2V4jP1o4Fw0RDQl9Jh21PKo",
+        "plus_code": {
+          "compound_code": "JHCV+M4 São Miguel da Mota, Portugal",
+          "global_code": "8CCJJHCV+M4"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

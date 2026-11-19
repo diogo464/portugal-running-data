@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro cultural recreativo e desportivo de arrimal (rua do outeiro, porto de mós, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua do Outeiro",
+            "short_name": "R. do Outeiro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Arrimal",
+            "short_name": "Arrimal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Arrimal e Mendiga",
+            "short_name": "União das freguesias de Arrimal e Mendiga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Outeiro, Arrimal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.50893180000001,
+              "lng": -8.8693609
+            },
+            "southwest": {
+              "lat": 39.4909711,
+              "lng": -8.8776344
+            }
+          },
+          "location": {
+            "lat": 39.4992172,
+            "lng": -8.8724855
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.50893180000001,
+              "lng": -8.8693609
+            },
+            "southwest": {
+              "lat": 39.4909711,
+              "lng": -8.8776344
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJE0XDGNmiGA0RAyhNf8lLtXU",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

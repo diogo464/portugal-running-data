@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça da cidade velha (staroměstské náměstí), praga, república checa, cz",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Staroměstské náměstí & Staroměstské nám.",
+            "short_name": "Staroměstské náměstí & Staroměstské nám.",
+            "types": [
+              "intersection"
+            ]
+          },
+          {
+            "long_name": "Praha 1",
+            "short_name": "Praha 1",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Hlavní město Praha",
+            "short_name": "Hlavní město Praha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Hlavní město Praha",
+            "short_name": "Hlavní město Praha",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tchéquia",
+            "short_name": "CZ",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "110 00",
+            "short_name": "110 00",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Staroměstské náměstí & Staroměstské nám., 110 00 Praha 1, Tchéquia",
+        "geometry": {
+          "location": {
+            "lat": 50.087244,
+            "lng": 14.4217772
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 50.0885929802915,
+              "lng": 14.4231261802915
+            },
+            "southwest": {
+              "lat": 50.0858950197085,
+              "lng": 14.4204282197085
+            }
+          }
+        },
+        "place_id": "EklTdGFyb23Em3N0c2vDqSBuw6FtxJtzdMOtICYgU3Rhcm9txJtzdHNrw6kgbsOhbS4sIDExMCAwMCBQcmFoYSAxLCBDemVjaGlhImYiZAoUChIJrez6QumUC0cRdP510Q_uqDQSFAoSCa3s-kLplAtHEXT-ddEP7qg0GhQKEgkXqB8-6ZQLRxE3E6Vpy0GIBRoUChIJN7DQRumUC0cR_JOwCrZWXFsiCg34tNodFayWmAg",
+        "types": [
+          "intersection"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

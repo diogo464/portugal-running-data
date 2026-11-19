@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede da ucrd praiense, praias do sado, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "219",
+            "short_name": "219",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Principal de Praias do Sado",
+            "short_name": "R. Principal de Praias do Sado",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sado",
+            "short_name": "Sado",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Principal de Praias do Sado 219, Setúbal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.5153931,
+            "lng": -8.8338158
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.5168526802915,
+              "lng": -8.832417269708499
+            },
+            "southwest": {
+              "lat": 38.5141547197085,
+              "lng": -8.835115230291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJW8sHZABpGQ0RP_CYa5zfEDQ",
+        "plus_code": {
+          "compound_code": "G588+5F Setúbal, Portugal",
+          "global_code": "8CCHG588+5F"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

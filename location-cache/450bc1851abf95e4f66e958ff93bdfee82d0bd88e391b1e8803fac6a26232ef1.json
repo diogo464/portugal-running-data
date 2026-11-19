@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia do magoito, sintra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia do Magoito",
+            "short_name": "Praia do Magoito",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praia do Magoito, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8648882,
+              "lng": -9.4487595
+            },
+            "southwest": {
+              "lat": 38.8578258,
+              "lng": -9.4528117
+            }
+          },
+          "location": {
+            "lat": 38.8599695,
+            "lng": -9.450946499999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8648882,
+              "lng": -9.448280100000002
+            },
+            "southwest": {
+              "lat": 38.8578258,
+              "lng": -9.4528117
+            }
+          }
+        },
+        "place_id": "ChIJH13L2FPZHg0RJQKBxMptKlI",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

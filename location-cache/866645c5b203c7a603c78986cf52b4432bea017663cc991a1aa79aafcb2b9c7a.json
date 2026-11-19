@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão açor arena, vila franca do campo, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "119",
+            "short_name": "119",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rotunda dos Frades",
+            "short_name": "Rotunda dos Frades",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Franca Do Campo",
+            "short_name": "Vila Franca Do Campo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Pedro",
+            "short_name": "São Pedro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca do Campo",
+            "short_name": "Vila Franca do Campo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rotunda dos Frades 119, Vila Franca Do Campo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.7165697,
+            "lng": -25.4409242
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.71784728029149,
+              "lng": -25.4395721197085
+            },
+            "southwest": {
+              "lat": 37.71514931970849,
+              "lng": -25.4422700802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJlW-GqUMmXQsRkkjyPKPSVl8",
+        "plus_code": {
+          "compound_code": "PH85+JJ Vila Franca Do Campo, Portugal",
+          "global_code": "899PPH85+JJ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

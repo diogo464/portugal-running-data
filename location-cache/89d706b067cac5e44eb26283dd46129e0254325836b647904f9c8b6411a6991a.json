@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aqueduto da água de prata e praça do giraldo, praça do giraldo, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "87",
+            "short_name": "87",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua do Cano",
+            "short_name": "R. do Cano",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Évora",
+            "short_name": "Évora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+            "short_name": "União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Évora",
+            "short_name": "Évora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7000-592",
+            "short_name": "7000-592",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Cano 87, 7000-592 Évora, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.5758082,
+            "lng": -7.912670800000001
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.5771682802915,
+              "lng": -7.911306969708496
+            },
+            "southwest": {
+              "lat": 38.5744703197085,
+              "lng": -7.914004930291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJy3wu9-DkGQ0Rwlrj8cSKCbA",
+        "plus_code": {
+          "compound_code": "H3GP+8W Évora, Portugal",
+          "global_code": "8CCJH3GP+8W"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Praça do Giraldo",
+            "short_name": "Praça do Giraldo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Évora",
+            "short_name": "Évora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+            "short_name": "União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Évora",
+            "short_name": "Évora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7000-508",
+            "short_name": "7000-508",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça do Giraldo, 7000-508 Évora, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.5710834,
+              "lng": -7.908903499999999
+            },
+            "southwest": {
+              "lat": 38.5703143,
+              "lng": -7.9098394
+            }
+          },
+          "location": {
+            "lat": 38.5707131,
+            "lng": -7.9094453
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.5720478302915,
+              "lng": -7.908022469708497
+            },
+            "southwest": {
+              "lat": 38.5693498697085,
+              "lng": -7.910720430291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJMZNhOtzkGQ0RxmRvD3eVAOI",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

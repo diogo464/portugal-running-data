@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida da liberdade (jardim municipal), campo maior, portalegre, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida da Liberdade",
+            "short_name": "Av. da Liberdade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Campo Maior",
+            "short_name": "Campo Maior",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Campo Maior",
+            "short_name": "Campo Maior",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. da Liberdade, Campo Maior, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.0154638,
+              "lng": -7.067323
+            },
+            "southwest": {
+              "lat": 39.0138629,
+              "lng": -7.0703486
+            }
+          },
+          "location": {
+            "lat": 39.0150945,
+            "lng": -7.0684675
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0160123302915,
+              "lng": -7.067323
+            },
+            "southwest": {
+              "lat": 39.0133143697085,
+              "lng": -7.0703486
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJkawuHN39Fg0Rjh-lgQLxYEc",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

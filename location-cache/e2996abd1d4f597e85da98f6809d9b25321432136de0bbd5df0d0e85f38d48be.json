@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro histórico de barcelos, barcelos, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ponte Medieval de Barcelos",
+            "short_name": "Ponte Medieval de Barcelos",
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "4",
+            "short_name": "4",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Fernando Magalhães",
+            "short_name": "R. Fernando Magalhães",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro)",
+            "short_name": "União das freguesias de Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4755-060",
+            "short_name": "4755-060",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Ponte Medieval de Barcelos, R. Fernando Magalhães 4, 4755-060 Barcelos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.5274907,
+            "lng": -8.6222751
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5288377302915,
+              "lng": -8.620884969708499
+            },
+            "southwest": {
+              "lat": 41.5261397697085,
+              "lng": -8.623582930291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ4w9t7jFSJA0RYSBccnHqu-U",
+        "plus_code": {
+          "compound_code": "G9GH+X3 Barcelos, Portugal",
+          "global_code": "8CHHG9GH+X3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

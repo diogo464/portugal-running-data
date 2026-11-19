@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida dr. joão martins de azevedo, torres novas, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Doutor João Martins de Azevedo",
+            "short_name": "Av. Dr. João Martins de Azevedo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Torres Novas",
+            "short_name": "Torres Novas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Torres Novas (São Pedro), Lapas e Ribeira Branca",
+            "short_name": "União das freguesias de Torres Novas (São Pedro), Lapas e Ribeira Branca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Novas",
+            "short_name": "Torres Novas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Dr. João Martins de Azevedo, Torres Novas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4824381,
+              "lng": -8.536055
+            },
+            "southwest": {
+              "lat": 39.4805794,
+              "lng": -8.5420616
+            }
+          },
+          "location": {
+            "lat": 39.4819425,
+            "lng": -8.5395383
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.48285773029149,
+              "lng": -8.536055
+            },
+            "southwest": {
+              "lat": 39.48015976970849,
+              "lng": -8.5420616
+            }
+          }
+        },
+        "place_id": "ChIJ4UOyWO2IGA0RmFYeQ_8ee_c",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

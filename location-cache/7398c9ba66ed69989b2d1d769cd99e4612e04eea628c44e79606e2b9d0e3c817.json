@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pala do pavilhão de portugal, parque das nações (lisboa), lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pavilhão de Portugal Cais Português Startup",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Parque das Nações",
+            "short_name": "Parque das Nações",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1990-221",
+            "short_name": "1990-221",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Pavilhão de Portugal Cais Português Startup, 1990-221 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7668088,
+            "lng": -9.09477
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.76843648029151,
+              "lng": -9.093779819708498
+            },
+            "southwest": {
+              "lat": 38.76573851970851,
+              "lng": -9.096477780291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJQxURSgAxGQ0RMOzMUqaDads",
+        "plus_code": {
+          "compound_code": "QW84+P3 Lisboa, Portugal",
+          "global_code": "8CCGQW84+P3"
+        },
+        "types": [
+          "establishment",
+          "museum",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

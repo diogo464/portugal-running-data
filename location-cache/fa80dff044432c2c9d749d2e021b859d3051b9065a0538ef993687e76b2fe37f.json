@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ferreira do zêzere, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ferreira do Zêzere",
+            "short_name": "Ferreira do Zêzere",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ferreira do Zêzere",
+            "short_name": "Ferreira do Zêzere",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ferreira do Zêzere",
+            "short_name": "Ferreira do Zêzere",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ferreira do Zêzere, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7004695,
+              "lng": -8.279649299999999
+            },
+            "southwest": {
+              "lat": 39.68539140000001,
+              "lng": -8.3074751
+            }
+          },
+          "location": {
+            "lat": 39.6932751,
+            "lng": -8.290370099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7004695,
+              "lng": -8.279649299999999
+            },
+            "southwest": {
+              "lat": 39.68539140000001,
+              "lng": -8.3074751
+            }
+          }
+        },
+        "place_id": "ChIJJyrInVudIg0Rw-lzar0QooE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

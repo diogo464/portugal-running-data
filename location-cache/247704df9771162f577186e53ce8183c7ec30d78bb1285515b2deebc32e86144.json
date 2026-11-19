@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça 25 de abril, fafe, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça 25 de Abril",
+            "short_name": "Praça 25 de Abril",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Fafe",
+            "short_name": "Fafe",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fafe",
+            "short_name": "Fafe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fafe",
+            "short_name": "Fafe",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4820-142",
+            "short_name": "4820-142",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça 25 de Abril, 4820-142 Fafe, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.45240159999999,
+              "lng": -8.1681712
+            },
+            "southwest": {
+              "lat": 41.4510951,
+              "lng": -8.1720989
+            }
+          },
+          "location": {
+            "lat": 41.4517276,
+            "lng": -8.1698322
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4530973302915,
+              "lng": -8.1681712
+            },
+            "southwest": {
+              "lat": 41.4503993697085,
+              "lng": -8.1720989
+            }
+          }
+        },
+        "place_id": "ChIJfRq3EmfoJA0Rsmckli6ormc",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

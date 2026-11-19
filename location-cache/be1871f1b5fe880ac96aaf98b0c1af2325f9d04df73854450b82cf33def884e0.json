@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida teniente flomesta / catedral de múrcia, múrcia, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "s/n",
+            "short_name": "s/n",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Calle Trapería",
+            "short_name": "C. Trapería",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Murcia",
+            "short_name": "Murcia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Murcia",
+            "short_name": "MU",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Región de Murcia",
+            "short_name": "MC",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "30001",
+            "short_name": "30001",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "C. Trapería, s/n, 30001 Murcia, Espanha",
+        "geometry": {
+          "location": {
+            "lat": 37.9840473,
+            "lng": -1.1285752
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.9856650802915,
+              "lng": -1.127384719708498
+            },
+            "southwest": {
+              "lat": 37.9829671197085,
+              "lng": -1.130082680291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJl6w1NBuCYw0RaTl8sK1ekK4",
+        "plus_code": {
+          "compound_code": "XVMC+JH Múrcia, Espanha",
+          "global_code": "8C9WXVMC+JH"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

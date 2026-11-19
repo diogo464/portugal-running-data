@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ancede, baião, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ancede",
+            "short_name": "Ancede",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Ancede e Ribadouro",
+            "short_name": "União das freguesias de Ancede e Ribadouro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Baião",
+            "short_name": "Baião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ancede, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1047439,
+            "lng": -8.0610593
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.10609288029149,
+              "lng": -8.059710319708497
+            },
+            "southwest": {
+              "lat": 41.1033949197085,
+              "lng": -8.062408280291502
+            }
+          }
+        },
+        "place_id": "ChIJ61eFiI2jJA0RYDUNdMmTrP0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Ancede e Ribadouro",
+            "short_name": "União das freguesias de Ancede e Ribadouro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Baião",
+            "short_name": "Baião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Ancede e Ribadouro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1261513,
+              "lng": -8.013365499999999
+            },
+            "southwest": {
+              "lat": 41.0895849,
+              "lng": -8.0970316
+            }
+          },
+          "location": {
+            "lat": 41.1047439,
+            "lng": -8.0610593
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1261513,
+              "lng": -8.013365499999999
+            },
+            "southwest": {
+              "lat": 41.0895849,
+              "lng": -8.0970316
+            }
+          }
+        },
+        "place_id": "ChIJL3o_a42jJA0R04bNMRvpAt4",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

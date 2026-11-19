@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia de pinheiro de ázere, santa comba dão, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Escola",
+            "short_name": "R. Escola",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Pinheiro de Ázere",
+            "short_name": "Pinheiro de Ázere",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pinheiro de Ázere",
+            "short_name": "Pinheiro de Ázere",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Comba Dão",
+            "short_name": "Santa Comba Dão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3440-198",
+            "short_name": "3440-198",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Escola 1, 3440-198 Pinheiro de Ázere, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.3618865,
+            "lng": -8.1165373
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3632004302915,
+              "lng": -8.115220269708496
+            },
+            "southwest": {
+              "lat": 40.3605024697085,
+              "lng": -8.117918230291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJK3sf2GwgIw0RupVSRbfNQsg",
+        "plus_code": {
+          "compound_code": "9V6M+Q9 Pinheiro de Ázere, Portugal",
+          "global_code": "8CGH9V6M+Q9"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alameda da estação, trofa, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alameda da Estação",
+            "short_name": "Alameda da Estação",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "BOUGADO (São Martinho)",
+            "short_name": "BOUGADO (São Martinho)",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Bougado (São Martinho e Santiago)",
+            "short_name": "União das freguesias de Bougado (São Martinho e Santiago)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Trofa",
+            "short_name": "Trofa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alameda da Estação, BOUGADO (São Martinho), Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.3400216,
+            "lng": -8.5534552
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3412999802915,
+              "lng": -8.551999619708498
+            },
+            "southwest": {
+              "lat": 41.3386020197085,
+              "lng": -8.554697580291501
+            }
+          }
+        },
+        "place_id": "ChIJ1zVJUJReJA0RTFV3L9VIyYw",
+        "plus_code": {
+          "compound_code": "8CRW+2J BOUGADO (São Martinho), Portugal",
+          "global_code": "8CHH8CRW+2J"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

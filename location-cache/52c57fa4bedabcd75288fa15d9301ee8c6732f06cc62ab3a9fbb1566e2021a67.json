@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sidney, austrália, au",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sydney",
+            "short_name": "Sydney",
+            "types": [
+              "colloquial_area",
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nova Gales do Sul",
+            "short_name": "NSW",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Austrália",
+            "short_name": "AU",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sydney Nova Gales do Sul, Austrália",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": -33.5781409,
+              "lng": 151.3430209
+            },
+            "southwest": {
+              "lat": -34.118347,
+              "lng": 150.5209286
+            }
+          },
+          "location": {
+            "lat": -33.8622503,
+            "lng": 151.207684
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": -33.5781409,
+              "lng": 151.3430209
+            },
+            "southwest": {
+              "lat": -34.118347,
+              "lng": 150.5209286
+            }
+          }
+        },
+        "place_id": "ChIJP3Sa8ziYEmsRUKgyFmh9AQM",
+        "types": [
+          "colloquial_area",
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

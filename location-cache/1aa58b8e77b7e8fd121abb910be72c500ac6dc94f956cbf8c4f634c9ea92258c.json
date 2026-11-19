@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ferreira-a-nova, figueira da foz, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ferreira-a-Nova",
+            "short_name": "Ferreira-a-Nova",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ferreira-a-Nova, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.29204989999999,
+              "lng": -8.6998754
+            },
+            "southwest": {
+              "lat": 40.1598709,
+              "lng": -8.7608629
+            }
+          },
+          "location": {
+            "lat": 40.2370749,
+            "lng": -8.7385165
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.29204989999999,
+              "lng": -8.6998754
+            },
+            "southwest": {
+              "lat": 40.1598709,
+              "lng": -8.7608629
+            }
+          }
+        },
+        "place_id": "ChIJ2wllcxBMIg0RxOUpeuFXkB0",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

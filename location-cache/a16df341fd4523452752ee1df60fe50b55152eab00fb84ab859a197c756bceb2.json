@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "europarque, santa maria da feira, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Interior do Europarque",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Rua Interior ao Europarque",
+            "short_name": "R. Interior ao Europarque",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo",
+            "short_name": "União das freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4520-153",
+            "short_name": "4520-153",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "EUROPARQUE, Rua Interior do Europarque, R. Interior ao Europarque, 4520-153 Santa Maria da Feira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.9358646,
+            "lng": -8.5779298
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9368048302915,
+              "lng": -8.576033469708499
+            },
+            "southwest": {
+              "lat": 40.9341068697085,
+              "lng": -8.578731430291503
+            }
+          }
+        },
+        "place_id": "ChIJnc6vUDGHIw0RXLCyjfBJRxQ",
+        "plus_code": {
+          "compound_code": "WCPC+8R Santa Maria da Feira, Portugal",
+          "global_code": "8CGHWCPC+8R"
+        },
+        "types": [
+          "establishment",
+          "food",
+          "point_of_interest",
+          "restaurant"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

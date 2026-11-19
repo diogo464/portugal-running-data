@@ -1,0 +1,763 @@
+
+<!DOCTYPE html>
+
+<html lang="pt" class="ie8 no-js" xmlns="http://www.w3.org/1999/html">
+<html lang="pt" class="ie9 no-js">
+<html lang="pt">
+
+<head>
+    <base href="../">    <title>SPORTchip - Cronometragem de eventos</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="author" content="Hsoft">
+    <meta name="MobileOptimized" content="320">
+    <!-- favicon links-->
+    <link rel="icon" type="image/icon" href="images/favicon.ico">
+    <!-- main css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fonts.css">
+
+    <link rel="stylesheet" href="css/timeline.css"/>
+    <link rel="stylesheet" href="css/font-awesome.css">
+    <link rel="stylesheet" href="css/custom-animation.css">
+    <link rel="stylesheet" href="js/plugin/owl/owl.carousel.min.css">
+    <link rel="stylesheet" href="js/plugin/owl/owl.theme.css">
+    <link rel="stylesheet" href="js/plugin/magnific/magnific-popup.css">
+    <link href="js/plugin/revolution/css/settings.css" rel="stylesheet" type="text/css">
+    <link href="js/plugin/revolution/css/layers.css" rel="stylesheet" type="text/css">
+    <link href="js/plugin/revolution/css/navigation.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.datatables.net/1.11.3/css/jquery.dataTables.min.css" rel="stylesheet" type="text/css">
+    <!-- Mapbox GL JS -->
+    <link href="https://api.mapbox.com/mapbox-gl-js/v2.3.1/mapbox-gl.css" rel="stylesheet" />
+    <script src="https://api.mapbox.com/mapbox-gl-js/v2.3.1/mapbox-gl.js"></script>
+
+    <!-- Mapbox Geocoder -->
+    <link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.0.1/mapbox-gl-geocoder.css" />
+    <script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v5.0.1/mapbox-gl-geocoder.min.js"></script>
+
+
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+
+    <!-- JS jQuery + DataTables -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+
+
+</head>
+
+<body>
+
+
+
+<div class="loader_wrapper">
+    <div class='loader'>
+        <img src="images/sportchiplogo.gif" alt="loader">
+    </div>
+</div>
+
+
+<!--Top bar start-->
+<div class="cy_top_wrapper">
+    <div class="cy_top_info">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12">
+                    <div class="cy_top_detail">
+                        <ul>
+                            <li><a href="mailto:geral@sportchip.net">Email: geral@sportchip.net</a></li>
+                            <li><a href="tel:939584874">Telemóvel: 939 584 874</a></li>
+                            <li>
+                                <ul>
+                                    <li><a target="_blank" href="https://www.facebook.com/sportchipcrono"><i
+                                                    class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                                    <!--<li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-google-plus" aria-hidden="true"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+                                    <li><a href="#"><i class="fa fa-tumblr" aria-hidden="true"></i></a></li>-->
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--Menus Start-->
+<div class="cy_menu_wrapper">
+    <div class="cy_logo_box">
+        <a href="./"><img style="margin-left: 0px; margin-top: 10px;" src="images/logo2.png" alt="logo"
+                          class="img-fluid"/></a>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12">
+                <button class="cy_menu_btn">
+                    <i class="fa fa-bars" aria-hidden="true"></i>
+                </button>
+                <button class="cy_menu_btntwo">
+                    <a href="#" class="search_open" style="color:#2f3942"><i class="fa fa-search"></i></a>
+                </button>
+                <div class="cy_menu">
+                    <nav>
+                        <ul>
+                            <li><a href="./">Início</a></li>
+                            <li><a href="empresa">Empresa</a></li>
+                            <li><a href="servicos">Serviços</a></li>
+                            <li><a href="eventos">Eventos</a></li>
+                            <li><a href="trofeus">Troféus</a></li>
+                            <li><a href="resultados">Resultados</a></li>
+                            <li><a style="margin-right: 17px;" href="contatos">Contatos</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<!-- search section-->
+<div class="cy_search_form">
+    <button class="search_close"><i class="fa fa-times"></i></button>
+    <div class="cy_search_input">
+        <!--<form class="search__form" action="./search.php">
+            <input name="search" placeholder="Procura" type="text" autocomplete="off">
+            <button type="submit"><i class="fa fa-search"></i></button>
+        </form>-->
+
+
+        <form class="search__form" action="search" method="post">
+
+            <input name="search" placeholder="Procura" type="text" autocomplete="off">
+            <button type="submit"><i class="fa fa-search"></i></button>
+        </form>
+    </div>
+</div>
+
+        <div class="cy_bread_wrapper">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-12 col-md-12">
+                        <h1>1º Corrida dos Bombeiros Voluntários de Mortágua</h1>
+                        <p id="width"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+
+<script>
+    function OpenInNewTab() {
+        var form = document.createElement("form");
+        form.method = "GET";
+        form.action = "error";
+        // form.target = "_blank";
+        document.body.appendChild(form);
+        form.submit();
+    }
+</script>
+<!--Events Section Start-->
+
+<div class="cy_event_wrapper cy_event_single">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-md-12">
+
+
+                <div class="cy_event_box">
+                    <div class="fullbox">
+                        <div class="cy_event_imgdetalhes">
+                            <img src="images/eventos/26cd9752-091b-4566-8db4-07f3f26a4581.jpg" alt="event single"/>
+                        </div>
+                    </div>
+
+                    <div class="visible_sidebar">
+                        <div class="sidebar cy_sidebar cy_event_sidebar">
+
+                            
+
+                <!--event sidebar-->
+
+                <div class="widgettwo event_class">
+                    <div class="cy_event_det_box">
+                        <div class="row">
+                            <div class="col-lg-12 col-md-12">
+                                <div class="contador">
+                                    <h5>
+                                        <span class="countdown"></span>
+                                    </h5>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="widgettwo event_class">
+                    <div class="cy_event_det_box">
+                        <div class="row">
+                            <div class="col-lg-12 col-md-12">
+
+
+                                <h1>Detalhes de Evento</h1>
+                                <p><span><i class="fa fa-calendar"
+                                            aria-hidden="true"></i></span>&nbsp;15&nbsp novembro                                    &nbsp2026</p>
+                                <p><span><i class="fa fa-hourglass"
+                                            aria-hidden="true"></i></span>&nbsp;09:30H                                </p>
+                                <p><span><i class="fa fa-user"
+                                            aria-hidden="true"></i></span>AHBV Mortágua </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                
+                
+                    <div class="widgettwo event_class">
+                        <div class="cy_event_box">
+                            <h3 class="widget-title">Inscrições</h3>
+                            <ul class="class_ul">
+                                
+                                    <li style="list-style-type: none;">
+
+                                        <div class="col-lg-12 col-md-12">
+                                            <div class="btnbox">
+                                                <a target="_blank" href="https://bttmanager.com/out/evento/1063/inscrever/bttmanager"
+                                                                   class="cy_button">Inscrever</a>
+                                            </div>
+                                        </div>
+
+
+                                    </li>
+                                    
+                                    <li style="list-style-type: none;">
+
+                                        <div class="col-lg-12 col-md-12">
+                                            <div class="btnbox">
+                                                <a target="_blank" href="https://bttmanager.com/out/evento/1063/inscritos/bttmanager"
+                                                                   class="cy_button">Lista de Inscritos</a>
+                                            </div>
+                                        </div>
+
+
+                                    </li>
+                                    
+                                    <li style="list-style-type: none;">
+
+                                        <div class="col-lg-12 col-md-12">
+                                            <div class="btnbox">
+                                                <a target="_blank" href="https://bttmanager.com/out/evento/1063/pagamentos/bttmanager"
+                                                                   class="cy_button">Pagamentos Expirados</a>
+                                            </div>
+                                        </div>
+
+
+                                    </li>
+                                    
+
+                            </ul>
+
+                        </div>
+                    </div>
+
+                    
+                    <div class="widgettwo event_class">
+                        <div class="cy_event_box">
+                            <h3 class="widget-title">Classificações</h3>
+                            <ul class="class_ul">
+                                
+                                    <li style="list-style-type: none;">
+
+                                        <div class="col-lg-12 col-md-12">
+                                            <div class="btnbox">
+                                                <a target="_blank" href="index.php?pg=liveMaratonas&id=420"
+                                                                   class="cy_button">Classificações ON-LINE (oficiosas)</a>
+                                            </div>
+                                        </div>
+
+
+                                    </li>
+                                                                        <li class="textbtn">
+                                        <p>Se tiver alguma duvida não hesite em contactar: <a
+                                                    style="color: dodgerblue;"
+                                                    href="mailto:geral@sportchip.net">geral@sportchip.net</a></p>
+                                    </li>
+                                    
+
+                            </ul>
+
+                        </div>
+                    </div>
+
+                    
+
+                
+                <div class="widget widget_recent_entries" style="text-align: inherit;">
+                    <h3 class="widget-title">Próximos Eventos</h3>
+                    <ul style="text-align: inherit;">
+                        
+                                <li>
+                                    <div class="recent_cmnt_img">
+                                        <a href="evento/437"><img height="90px"
+                                                                                src="images/eventos/49bb3f83-8059-41fe-acdb-f3b6947f3fee.jpg"
+                                                                                alt="post"/></a>
+                                    </div>
+                                    <div class="recent_cmnt_data">
+                                        <h4>
+                                            <a href="evento/437">9ª Corrida | São Silvestre Alqueidão da Serra</a>
+                                        </h4>
+                                        <a class="black"
+                                           href="evento/437">05 &nbspDEZ                                            , 2026</a>
+                                    </div>
+                                </li>
+                                
+                                <li>
+                                    <div class="recent_cmnt_img">
+                                        <a href="evento/426"><img height="90px"
+                                                                                src="images/eventos/5fbb11dd-559e-44b8-96b9-e51634e3b717.jpeg"
+                                                                                alt="post"/></a>
+                                    </div>
+                                    <div class="recent_cmnt_data">
+                                        <h4>
+                                            <a href="evento/426">CENTRAUTO - São Silvestre | CAMARNEIRA</a>
+                                        </h4>
+                                        <a class="black"
+                                           href="evento/426">19 &nbspDEZ                                            , 2026</a>
+                                    </div>
+                                </li>
+                                                    </ul>
+                </div>
+                                <!--Sociallinks-->
+                <div class="widget widget_social_links">
+                    <h3 class="widget-title">Partilha Isto</h3>
+                    <ul>
+                        <li><a target="_blank" href="http://www.facebook.com/share.php?u=https://sportchip.net/evento/420-1-corrida-dos-bombeiros-voluntarios-de-mortagua"><i
+                                        class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a target="_blank" href="https://twitter.com/intent/tweet?text=https://sportchip.net/evento/420-1-corrida-dos-bombeiros-voluntarios-de-mortagua"><i
+                                        class="fa fa-twitter" aria-hidden="true"></i></a></li>
+
+                    </ul>
+                </div>
+
+
+                                        </div>
+                    </div>
+                                            <div class="cy_event_datadetalhes">
+                            <h2>Regulamento</h2>
+                            <p><p>A 1.ª Corrida dos Bombeiros Voluntários de Mortágua é organizada pela Associação</p><p>Humanitária dos Bombeiros Voluntários de Mortágua.</p><p><br></p><p>A prova realiza-se no dia 15 de novembro de 2026, no concelho de Mortágua, num</p><p>percurso de aproximadamente 10 quilómetros em estrada.</p><p><br></p><p>A organização contará com o apoio das entidades públicas, forças de segurança,</p><p>patrocinadores, parceiros e voluntários envolvidos na realização do evento.</p><p><br></p><p> A prova tem como principais objetivos:</p><p>o promover a prática de atividade física e hábitos de vida saudáveis;</p><p>o incentivar a participação da população em iniciativas de caráter desportivo;</p><p>o aproximar a comunidade dos Bombeiros Voluntários de Mortágua;</p><p>o contribuir para a angariação de fundos e apoio à atividade da Associação</p><p>Humanitária dos Bombeiros Voluntários de Mortágua.</p></p>
+
+                        </div>
+                                                                    <div class="cy_event_details" id="mapaDiv">
+                            <div class="row">
+                                <h2>Ponto de Encontro</h2>
+                                <div class="col-lg-12 col-md-12">
+                                    <div id='map'></div>
+                                    <a style="width: 157px; margin-top: 20px" class="cy_button" target="_blank"
+                                       href="https://www.google.com/maps/place/40.39904089561212,-8.227235539517077"><b>Direções</b></a>
+
+
+                                </div>
+                            </div>
+                        </div>
+
+                                        </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 visible_sidebartwo">
+                <div class="sidebar cy_sidebar cy_event_sidebar">
+
+                    
+
+                <!--event sidebar-->
+
+                <div class="widgettwo event_class">
+                    <div class="cy_event_det_box">
+                        <div class="row">
+                            <div class="col-lg-12 col-md-12">
+                                <div class="contador">
+                                    <h5>
+                                        <span class="countdown"></span>
+                                    </h5>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="widgettwo event_class">
+                    <div class="cy_event_det_box">
+                        <div class="row">
+                            <div class="col-lg-12 col-md-12">
+
+
+                                <h1>Detalhes de Evento</h1>
+                                <p><span><i class="fa fa-calendar"
+                                            aria-hidden="true"></i></span>&nbsp;15&nbsp novembro                                    &nbsp2026</p>
+                                <p><span><i class="fa fa-hourglass"
+                                            aria-hidden="true"></i></span>&nbsp;09:30H                                </p>
+                                <p><span><i class="fa fa-user"
+                                            aria-hidden="true"></i></span>AHBV Mortágua </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                
+                
+                    <div class="widgettwo event_class">
+                        <div class="cy_event_box">
+                            <h3 class="widget-title">Inscrições</h3>
+                            <ul class="class_ul">
+                                
+                                    <li style="list-style-type: none;">
+
+                                        <div class="col-lg-12 col-md-12">
+                                            <div class="btnbox">
+                                                <a target="_blank" href="https://bttmanager.com/out/evento/1063/inscrever/bttmanager"
+                                                                   class="cy_button">Inscrever</a>
+                                            </div>
+                                        </div>
+
+
+                                    </li>
+                                    
+                                    <li style="list-style-type: none;">
+
+                                        <div class="col-lg-12 col-md-12">
+                                            <div class="btnbox">
+                                                <a target="_blank" href="https://bttmanager.com/out/evento/1063/inscritos/bttmanager"
+                                                                   class="cy_button">Lista de Inscritos</a>
+                                            </div>
+                                        </div>
+
+
+                                    </li>
+                                    
+                                    <li style="list-style-type: none;">
+
+                                        <div class="col-lg-12 col-md-12">
+                                            <div class="btnbox">
+                                                <a target="_blank" href="https://bttmanager.com/out/evento/1063/pagamentos/bttmanager"
+                                                                   class="cy_button">Pagamentos Expirados</a>
+                                            </div>
+                                        </div>
+
+
+                                    </li>
+                                    
+
+                            </ul>
+
+                        </div>
+                    </div>
+
+                    
+                    <div class="widgettwo event_class">
+                        <div class="cy_event_box">
+                            <h3 class="widget-title">Classificações</h3>
+                            <ul class="class_ul">
+                                
+                                    <li style="list-style-type: none;">
+
+                                        <div class="col-lg-12 col-md-12">
+                                            <div class="btnbox">
+                                                <a target="_blank" href="index.php?pg=liveMaratonas&id=420"
+                                                                   class="cy_button">Classificações ON-LINE (oficiosas)</a>
+                                            </div>
+                                        </div>
+
+
+                                    </li>
+                                                                        <li class="textbtn">
+                                        <p>Se tiver alguma duvida não hesite em contactar: <a
+                                                    style="color: dodgerblue;"
+                                                    href="mailto:geral@sportchip.net">geral@sportchip.net</a></p>
+                                    </li>
+                                    
+
+                            </ul>
+
+                        </div>
+                    </div>
+
+                    
+
+                
+                <div class="widget widget_recent_entries" style="text-align: inherit;">
+                    <h3 class="widget-title">Próximos Eventos</h3>
+                    <ul style="text-align: inherit;">
+                        
+                                <li>
+                                    <div class="recent_cmnt_img">
+                                        <a href="evento/437"><img height="90px"
+                                                                                src="images/eventos/49bb3f83-8059-41fe-acdb-f3b6947f3fee.jpg"
+                                                                                alt="post"/></a>
+                                    </div>
+                                    <div class="recent_cmnt_data">
+                                        <h4>
+                                            <a href="evento/437">9ª Corrida | São Silvestre Alqueidão da Serra</a>
+                                        </h4>
+                                        <a class="black"
+                                           href="evento/437">05 &nbspDEZ                                            , 2026</a>
+                                    </div>
+                                </li>
+                                
+                                <li>
+                                    <div class="recent_cmnt_img">
+                                        <a href="evento/426"><img height="90px"
+                                                                                src="images/eventos/5fbb11dd-559e-44b8-96b9-e51634e3b717.jpeg"
+                                                                                alt="post"/></a>
+                                    </div>
+                                    <div class="recent_cmnt_data">
+                                        <h4>
+                                            <a href="evento/426">CENTRAUTO - São Silvestre | CAMARNEIRA</a>
+                                        </h4>
+                                        <a class="black"
+                                           href="evento/426">19 &nbspDEZ                                            , 2026</a>
+                                    </div>
+                                </li>
+                                                    </ul>
+                </div>
+                                <!--Sociallinks-->
+                <div class="widget widget_social_links">
+                    <h3 class="widget-title">Partilha Isto</h3>
+                    <ul>
+                        <li><a target="_blank" href="http://www.facebook.com/share.php?u=https://sportchip.net/evento/420-1-corrida-dos-bombeiros-voluntarios-de-mortagua"><i
+                                        class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a target="_blank" href="https://twitter.com/intent/tweet?text=https://sportchip.net/evento/420-1-corrida-dos-bombeiros-voluntarios-de-mortagua"><i
+                                        class="fa fa-twitter" aria-hidden="true"></i></a></li>
+
+                    </ul>
+                </div>
+
+
+                                </div>
+            </div>
+
+
+            
+
+        </div>
+    </div>
+</div>
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        const longitude = parseFloat('-8.227235539517077');
+        const latitude = parseFloat('40.39904089561212');
+
+        if (
+            isNaN(longitude) || isNaN(latitude) ||
+            longitude < -180 || longitude > 180 ||
+            latitude < -90 || latitude > 90
+        ) {
+            document.getElementById('mapaDiv').style.display = "none"
+            return;
+        }
+
+        mapboxgl.accessToken = 'pk.eyJ1IjoiYm9vcGl0MjAyMiIsImEiOiJja3h5dzVwM2MyNHpwMnZvemJoMHFkMm9yIn0.egpXtmRR3pnjpXs5XzEhTQ';
+        const map = new mapboxgl.Map({
+            container: 'map',
+            style: 'mapbox://styles/mapbox/streets-v11',
+            center: [longitude, 40.39904089561212],
+            zoom: 15
+        });
+
+        const geojson = {
+            type: 'FeatureCollection',
+            features: [
+                {
+                    type: 'Feature',
+                    geometry: {type: 'Point', coordinates: [longitude, latitude]},
+                    properties: {description: 'Descricao'}
+                },
+            ]
+        };
+
+
+        for (const feature of geojson.features) {
+            const el = document.createElement('div');
+            el.className = 'marker';
+            new mapboxgl.Marker(el).setLngLat(feature.geometry.coordinates).addTo(map);
+        }
+
+
+    });
+
+
+    const dataAlvo = new Date("2026-11-15 09:30:00").getTime();
+
+    function atualizarCountdown() {
+        const agora = new Date().getTime();
+        const distancia = dataAlvo - agora;
+
+        const elementos = document.querySelectorAll(".countdown");
+
+
+        const comparaDataAlvo = new Date(dataAlvo)
+        const comparaDataAgora = new Date(agora)
+        let texto;
+
+        // Se for hoje
+        if (comparaDataAlvo.getDate() === comparaDataAgora.getDate() && comparaDataAlvo.getMonth() === comparaDataAgora.getMonth() && comparaDataAlvo.getFullYear() === comparaDataAgora.getFullYear()) {
+            texto = `<span class="texto-contador">A Decorrer...</span>`;
+        } else if (distancia < 0) {
+            texto = "Terminado";
+        } else {
+
+            const dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+            const horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+            const segundos = Math.floor((distancia % (1000 * 60)) / 1000);
+
+            texto = `<span class="texto-contador">Começa em...</span> <br><br> ${dias} <span  class="day-contador">Dias</span> &nbsp;&nbsp;${horas}<span  class="day-contador">Hor</span> &nbsp;&nbsp;${minutos}<span  class="day-contador">Min</span> &nbsp;&nbsp;${segundos}<span  class="day-contador">Seg</span>`;
+        }
+
+        elementos.forEach(el => el.innerHTML = texto);
+    }
+
+    // Atualiza imediatamente e depois a cada segundo
+    atualizarCountdown();
+    setInterval(atualizarCountdown, 1000);
+</script>
+<!--Footer section start-->
+<footer>
+    <div class="cy_footer_wrapper cy_section_padding padder_bottom75">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget cy_footer_about">
+                        <img src="images/logo.png" alt="logo" class="img-fluid"/>
+                        <!--<p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>-->
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h1 class="widget-title">Links Utéis</h1>
+                        <div class="cy_foo_links">
+                            <div class="cy_post_info">
+                                <a href="termos"><p>Termos & condições</p></a>
+                            </div>
+                        </div>
+                        <div class="cy_foo_links">
+                            <div class="cy_post_info">
+                                <a href="termos"><p>Política de Privacidade</p></a>
+                            </div>
+                        </div>
+                        <div class="cy_foo_links">
+                            <div class="cy_post_info">
+                                <a target="_blank" href="https://www.livroreclamacoes.pt/inicio"><p>Livro de Reclamações
+                                        Online</p></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h1 class="widget-title">Website</h1>
+
+                        <div class="cy_foo_links">
+                            <div class="cy_post_info">
+                                <a href="empresa"><p>Empresa</p></a>
+                            </div>
+                        </div>
+                        <div class="cy_foo_links">
+                            <div class="cy_post_info">
+                                <a href="servicos"><p>Serviços</p></a>
+                            </div>
+                        </div>
+                        <div class="cy_foo_links">
+                            <div class="cy_post_info">
+                                <a href="eventos"><p>Eventos</p></a>
+                            </div>
+                        </div>
+                        <div class="cy_foo_links">
+                            <div class="cy_post_info">
+                                <a href="contatos"><p>Contatos</p></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h1 class="widget-title">Contatos</h1>
+                    </div>
+                    <div class="cy_foo_contact">
+                        <span><img src="images/svg/phone.svg" alt="phone"></span>
+                        <div class="cy_post_info">
+                            <p><a href="tel:939584874">939 584 874</a></p>
+
+                        </div>
+                    </div>
+                    <div class="cy_foo_contact">
+                        <span><img src="images/svg/email.svg" alt="email"></span>
+                        <div class="cy_post_info">
+                            <p><a href="mailto:geral@sportchip.net">geral@sportchip.net</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Bottom footer start-->
+    <div class="cy_btm_footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12">
+                    <P>© 2021 SportChip, Todos os direitos reservados. | Powered by <a target="_blank"
+                                                                                       href="https://www.boopit.pt/home">BoopIT</a>
+                    </P>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!--Go to top start-->
+<div class="cy_go_to">
+    <div class="cy_go_top">
+        <img width="60" height="60" src="images/footer/chronometer.png" alt="Back to top">
+    </div>
+</div>
+<!--scripts start-->
+<script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+<script src="js/jquery.js"></script>
+
+<script src="js/tether.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.countTo.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/plugin/owl/owl.carousel.min.js"></script>
+<script src="js/plugin/magnific/jquery.magnific-popup.min.js"></script>
+<!--Revolution slider js-->
+<script src="js/plugin/revolution/js/jquery.themepunch.revolution.min.js"></script>
+<script src="js/plugin/revolution/js/jquery.themepunch.tools.min.js"></script>
+<script src="js/plugin/revolution/js/revolution.extension.navigation.min.js"></script>
+<script src="js/plugin/revolution/js/revolution.extension.slideanims.min.js"></script>
+<script src="js/plugin/revolution/js/revolution.extension.layeranimation.min.js"></script>
+<script src="js/plugin/revolution/js/revolution.extension.parallax.min.js"></script>
+<script src="js/plugin/revolution/js/revolution.extension.kenburn.min.js"></script>
+<script src="js/jquery.nice-select.min.js"></script>
+<script src="js/custom.js"></script>
+<script src="js/resultados.js"></script>
+<script src="js/script.js"></script>
+
+
+<script src="js/resultadosv2.js"></script>
+
+<script type="text/javascript" src="https://cdn.datatables.net/buttons/1.2.1/js/dataTables.buttons.min.js"></script>
+<script type="text/javascript" src="js/buttons.js"></script>
+<script type="text/javascript" src="https://cdn.datatables.net/buttons/2.0.1/js/buttons.bootstrap5.min.js"></script>
+<script src="https://www.google.com/recaptcha/api.js"></script>
+
+
+</body>
+</html>

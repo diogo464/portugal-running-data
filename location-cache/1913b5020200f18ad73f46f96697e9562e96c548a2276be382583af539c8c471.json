@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ifevi – instituto feiral de vigo (av. do aeroporto, 772, cabral), vigo, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "772",
+            "short_name": "772",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida do Aeroporto",
+            "short_name": "Av. do Aeroporto",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vigo",
+            "short_name": "Vigo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pontevedra",
+            "short_name": "PO",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "36318",
+            "short_name": "36318",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. do Aeroporto, 772, Cabral, 36318 Vigo, Pontevedra, Espanha",
+        "geometry": {
+          "location": {
+            "lat": 42.2228126,
+            "lng": -8.6369772
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 42.2247301302915,
+              "lng": -8.636040319708497
+            },
+            "southwest": {
+              "lat": 42.22203216970851,
+              "lng": -8.638738280291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJgXbPG2F9Lw0RByF0Vq48uO4",
+        "plus_code": {
+          "compound_code": "69F7+46 Vigo, Espanha",
+          "global_code": "8CJH69F7+46"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

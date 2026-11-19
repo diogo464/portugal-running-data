@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aqua portimão shopping center, portimão, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "72",
+            "short_name": "72",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua de São Pedro",
+            "short_name": "R. de São Pedro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Portimão",
+            "short_name": "Portimão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portimão",
+            "short_name": "Portimão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portimão",
+            "short_name": "Portimão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8500",
+            "short_name": "8500",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. de São Pedro 72, 8500 Portimão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.1477687,
+            "lng": -8.5435857
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1485923802915,
+              "lng": -8.542307619708497
+            },
+            "southwest": {
+              "lat": 37.1458944197085,
+              "lng": -8.545005580291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJR3PdzZAoGw0RVNh-aw3VVIA",
+        "plus_code": {
+          "compound_code": "4FX4+4H Portimão, Portugal",
+          "global_code": "8C9H4FX4+4H"
+        },
+        "types": [
+          "clothing_store",
+          "establishment",
+          "food",
+          "grocery_or_supermarket",
+          "point_of_interest",
+          "restaurant",
+          "shopping_mall",
+          "store",
+          "supermarket"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

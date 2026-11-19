@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castelo de belmonte a proença-a-nova, castelo branco, proença-a-nova, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Proença-a-Nova",
+            "short_name": "Proença-a-Nova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Proença-a-Nova, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.87060779999999,
+              "lng": -7.7396663
+            },
+            "southwest": {
+              "lat": 39.5657831,
+              "lng": -8.035753699999999
+            }
+          },
+          "location": {
+            "lat": 39.7582894,
+            "lng": -7.828636800000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.87060779999999,
+              "lng": -7.7396663
+            },
+            "southwest": {
+              "lat": 39.5657831,
+              "lng": -8.035753699999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJeclWhFSoIg0RmIixhkPVU8Q",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Belmonte",
+            "short_name": "Belmonte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Belmonte e Colmeal da Torre",
+            "short_name": "União das freguesias de Belmonte e Colmeal da Torre",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Belmonte",
+            "short_name": "Belmonte",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6250-047",
+            "short_name": "6250-047",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "6250-047 Belmonte, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.3592096,
+            "lng": -7.3482112
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3604519302915,
+              "lng": -7.346909169708496
+            },
+            "southwest": {
+              "lat": 40.3577539697085,
+              "lng": -7.349607130291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJuze3t4IaPQ0RtYx5QP4RG-s",
+        "plus_code": {
+          "compound_code": "9M52+MP Belmonte, Portugal",
+          "global_code": "8CGJ9M52+MP"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

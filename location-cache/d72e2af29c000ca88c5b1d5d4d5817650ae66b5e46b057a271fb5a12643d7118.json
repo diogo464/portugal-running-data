@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de futebol de vale de santiago, odemira, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "QH4J+F7",
+            "short_name": "QH4J+F7",
+            "types": [
+              "plus_code"
+            ]
+          },
+          {
+            "long_name": "Colos",
+            "short_name": "Colos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vale de Santiago",
+            "short_name": "Vale de Santiago",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Odemira",
+            "short_name": "Odemira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "QH4J+F7, Colos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.7561873,
+            "lng": -8.4192814
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.7575763802915,
+              "lng": -8.417820869708496
+            },
+            "southwest": {
+              "lat": 37.7548784197085,
+              "lng": -8.4205188302915
+            }
+          }
+        },
+        "place_id": "ChIJGVuMPwBVGg0RfYJWTRhkFLs",
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

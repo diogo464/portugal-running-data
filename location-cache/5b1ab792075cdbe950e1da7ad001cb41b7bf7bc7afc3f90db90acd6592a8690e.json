@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "request": {
+    "address": "partida: av. lusíada (benfica) / chegada: av. fontes pereira de melo (marquês de pombal), lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Lusíada",
+            "short_name": "Av. Lusíada",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Lusíada, Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.758485,
+              "lng": -9.1649891
+            },
+            "southwest": {
+              "lat": 38.7486608,
+              "lng": -9.1954432
+            }
+          },
+          "location": {
+            "lat": 38.7500023,
+            "lng": -9.1801834
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.758485,
+              "lng": -9.1649891
+            },
+            "southwest": {
+              "lat": 38.7486608,
+              "lng": -9.1954432
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJL9Wo99cyGQ0RPMPRqmtXJFw",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Praça do Marquês de Pombal & Avenida Fontes Pereira de Melo",
+            "short_name": "Pç do Marquês de Pombal & Av. Fontes Pereira de Melo",
+            "types": [
+              "intersection"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Avenidas Novas",
+            "short_name": "Avenidas Novas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1070-051",
+            "short_name": "1070-051",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Pç do Marquês de Pombal & Av. Fontes Pereira de Melo, 1070-051 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7260679,
+            "lng": -9.149712599999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.72741688029149,
+              "lng": -9.148363619708498
+            },
+            "southwest": {
+              "lat": 38.7247189197085,
+              "lng": -9.151061580291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ElFQw6cgZG8gTWFycXXDqnMgZGUgUG9tYmFsICYgQXYuIEZvbnRlcyBQZXJlaXJhIGRlIE1lbG8sIDEwNzAtMDUxIExpc2JvYSwgUG9ydHVnYWwiZiJkChQKEgk9iYnndjMZDRFKM2fStRqj4hIUChIJPYmJ53YzGQ0RSjNn0rUao-IaFAoSCdfJReJ2MxkNETThYkE20FAfGhQKEglzngzHdTMZDRGzVmBoKjH2piIKDQchFRcVWt2L-g",
+        "types": [
+          "intersection"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

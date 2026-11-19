@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "request": {
+    "address": "george r. brown convention center (congress ave &#038; fannin st), houston, estados unidos da américa, us",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "900",
+            "short_name": "900",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Dallas Street",
+            "short_name": "Dallas St",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Central Business District",
+            "short_name": "Central Business District",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Houston",
+            "short_name": "Houston",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Harris County",
+            "short_name": "Harris County",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Texas",
+            "short_name": "TX",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estados Unidos",
+            "short_name": "US",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "77002",
+            "short_name": "77002",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "900 Dallas St, Houston, TX 77002, EUA",
+        "geometry": {
+          "location": {
+            "lat": 29.7558298,
+            "lng": -95.3669232
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 29.7572163802915,
+              "lng": -95.3655437197085
+            },
+            "southwest": {
+              "lat": 29.7545184197085,
+              "lng": -95.36824168029152
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ1SSVVQC_QIYRzAtLc2LVaIQ",
+        "plus_code": {
+          "compound_code": "QJ4M+86 Central Business District, Houston, TX",
+          "global_code": "76X6QJ4M+86"
+        },
+        "types": [
+          "establishment",
+          "health",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Capitol Lofts",
+            "short_name": "Capitol Lofts",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "711",
+            "short_name": "711",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Main Street",
+            "short_name": "Main St",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Central Business District",
+            "short_name": "Central Business District",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Houston",
+            "short_name": "Houston",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Harris County",
+            "short_name": "Harris County",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Texas",
+            "short_name": "TX",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estados Unidos",
+            "short_name": "US",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "77002",
+            "short_name": "77002",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Capitol Lofts, 711 Main St, Houston, TX 77002, EUA",
+        "geometry": {
+          "location": {
+            "lat": 29.7587521,
+            "lng": -95.3632466
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 29.75994768029149,
+              "lng": -95.3621397197085
+            },
+            "southwest": {
+              "lat": 29.7572497197085,
+              "lng": -95.3648376802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJNX73OQC_QIYRwfkBi8ZRuWU",
+        "plus_code": {
+          "compound_code": "QJ5P+GP Central Business District, Houston, TX",
+          "global_code": "76X6QJ5P+GP"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "caldas da rainha, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Caldas da Rainha",
+            "short_name": "Caldas da Rainha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório",
+            "short_name": "União das freguesias de Caldas da Rainha - Nossa Sra. do Pópulo, Coto e São Gregório",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caldas da Rainha",
+            "short_name": "Caldas da Rainha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Caldas da Rainha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4967513,
+              "lng": -9.0960152
+            },
+            "southwest": {
+              "lat": 39.3819356,
+              "lng": -9.1769537
+            }
+          },
+          "location": {
+            "lat": 39.4061871,
+            "lng": -9.1348206
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4967513,
+              "lng": -9.0960152
+            },
+            "southwest": {
+              "lat": 39.3819356,
+              "lng": -9.1769537
+            }
+          }
+        },
+        "place_id": "ChIJ0aKCoFCyGA0RnPyOjo0ZmrM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

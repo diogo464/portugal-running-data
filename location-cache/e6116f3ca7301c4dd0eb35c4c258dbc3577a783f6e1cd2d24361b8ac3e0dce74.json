@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "regimento de infantaria 15, tomar, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "10A",
+            "short_name": "10A",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Coimbra",
+            "short_name": "R. Coimbra",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Tomar",
+            "short_name": "Tomar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais",
+            "short_name": "União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tomar",
+            "short_name": "Tomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Coimbra 10A, Tomar, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.6108166,
+            "lng": -8.3981342
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.61213923029149,
+              "lng": -8.396812319708499
+            },
+            "southwest": {
+              "lat": 39.60944126970849,
+              "lng": -8.399510280291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJuQIXnrR-GA0Rrm5y8RtHOJE",
+        "plus_code": {
+          "compound_code": "JJ62+8P Tomar, Portugal",
+          "global_code": "8CFHJJ62+8P"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

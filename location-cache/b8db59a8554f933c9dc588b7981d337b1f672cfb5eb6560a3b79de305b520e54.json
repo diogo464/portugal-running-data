@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque de desporto e lazer da chã, alqueidão da serra, porto de mós, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alqueidão da Serra",
+            "short_name": "Alqueidão da Serra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alqueidão da Serra",
+            "short_name": "Alqueidão da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alqueidão da Serra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.6207646,
+            "lng": -8.7843571
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.62205103029149,
+              "lng": -8.783065219708497
+            },
+            "southwest": {
+              "lat": 39.6193530697085,
+              "lng": -8.785763180291502
+            }
+          }
+        },
+        "place_id": "ChIJezc4SgCfGA0Rl8WEneckAts",
+        "plus_code": {
+          "compound_code": "J6C8+87 Alqueidão da Serra, Portugal",
+          "global_code": "8CFHJ6C8+87"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

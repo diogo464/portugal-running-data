@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sesimbra natura park, sesimbra, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sesimbra Natura Park",
+            "short_name": "Sesimbra Natura Park",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "km 13.9",
+            "short_name": "km 13.9",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "N378",
+            "short_name": "N378",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sesimbra (Castelo)",
+            "short_name": "Sesimbra (Castelo)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sesimbra",
+            "short_name": "Sesimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2970-679",
+            "short_name": "2970-679",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Sesimbra Natura Park, N378 km 13.9, 2970-679, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.5245048,
+            "lng": -9.100766
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.52585593029149,
+              "lng": -9.099356419708498
+            },
+            "southwest": {
+              "lat": 38.52315796970849,
+              "lng": -9.102054380291502
+            }
+          }
+        },
+        "place_id": "ChIJyVbvw9pOGQ0R33V6TuVy7kI",
+        "plus_code": {
+          "compound_code": "GVFX+RM Quinta do Conde, Portugal",
+          "global_code": "8CCGGVFX+RM"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

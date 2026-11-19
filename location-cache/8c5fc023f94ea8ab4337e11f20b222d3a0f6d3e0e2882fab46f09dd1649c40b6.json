@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jardim do visconde da barreira, barreira, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Santíssimo Salvador",
+            "short_name": "R. Santíssimo Salvador",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "short_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2410-023",
+            "short_name": "2410-023",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Santíssimo Salvador, 2410-023 Leiria, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.697475,
+            "lng": -8.7955585
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.69882398029149,
+              "lng": -8.794135019708499
+            },
+            "southwest": {
+              "lat": 39.69612601970849,
+              "lng": -8.796832980291503
+            }
+          }
+        },
+        "place_id": "ChIJm0bBsPl0Ig0RoXIfwahhmHE",
+        "plus_code": {
+          "compound_code": "M6W3+XQ Leiria, Portugal",
+          "global_code": "8CFHM6W3+XQ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

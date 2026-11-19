@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila do espinhal, espinhal, penela, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Espinhal",
+            "short_name": "Espinhal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espinhal",
+            "short_name": "Espinhal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penela",
+            "short_name": "Penela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3230-070",
+            "short_name": "3230-070",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "3230-070 Espinhal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.0127163,
+            "lng": -8.349205699999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.0140652802915,
+              "lng": -8.347856719708497
+            },
+            "southwest": {
+              "lat": 40.0113673197085,
+              "lng": -8.3505546802915
+            }
+          }
+        },
+        "place_id": "ChIJB8j7JdTyIg0RSwi_U3SJyqY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

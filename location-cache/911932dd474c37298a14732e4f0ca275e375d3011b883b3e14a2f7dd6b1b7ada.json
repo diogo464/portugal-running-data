@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "benedita, alcobaça",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Benedita",
+            "short_name": "Benedita",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Benedita",
+            "short_name": "Benedita",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Benedita, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4474563,
+              "lng": -8.9230162
+            },
+            "southwest": {
+              "lat": 39.38482279999999,
+              "lng": -9.0131195
+            }
+          },
+          "location": {
+            "lat": 39.4270324,
+            "lng": -8.9797955
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4474563,
+              "lng": -8.9230162
+            },
+            "southwest": {
+              "lat": 39.38482279999999,
+              "lng": -9.0131195
+            }
+          }
+        },
+        "place_id": "ChIJ0VGwKv26GA0RmywkKonAW4U",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mpumalanga, áfrica do sul, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mpumalanga",
+            "short_name": "MP",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "África do Sul",
+            "short_name": "ZA",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mpumalanga, África do Sul",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": -23.9674964,
+              "lng": 32.033743
+            },
+            "southwest": {
+              "lat": -27.5061501,
+              "lng": 28.2434649
+            }
+          },
+          "location": {
+            "lat": -25.565336,
+            "lng": 30.5279096
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": -23.9674964,
+              "lng": 32.033743
+            },
+            "southwest": {
+              "lat": -27.5061501,
+              "lng": 28.2434649
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJPSAvTvpg6h4RhGvk9A3foGQ",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

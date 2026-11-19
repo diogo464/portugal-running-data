@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenue des champs-élysées / avenue foch, paris, frança, fr",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenue des Champs-Élysées",
+            "short_name": "Av. des Champs-Élysées",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Paris",
+            "short_name": "Paris",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paris",
+            "short_name": "Paris",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Île-de-France",
+            "short_name": "IDF",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "França",
+            "short_name": "FR",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "75008",
+            "short_name": "75008",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. des Champs-Élysées, 75008 Paris, França",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 48.8748338,
+              "lng": 2.3200376
+            },
+            "southwest": {
+              "lat": 48.86553180000001,
+              "lng": 2.2952047
+            }
+          },
+          "location": {
+            "lat": 48.87294,
+            "lng": 2.2979343
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 48.8748338,
+              "lng": 2.3200376
+            },
+            "southwest": {
+              "lat": 48.86553180000001,
+              "lng": 2.2952047
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJUXgA-MRv5kcR9mSP84enoVo",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

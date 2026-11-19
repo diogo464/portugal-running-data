@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aguiar da beira, guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Aguiar da Beira",
+            "short_name": "Aguiar da Beira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Aguiar da Beira e Coruche",
+            "short_name": "União das freguesias de Aguiar da Beira e Coruche",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aguiar da Beira",
+            "short_name": "Aguiar da Beira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Aguiar da Beira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.8485378,
+              "lng": -7.504761500000001
+            },
+            "southwest": {
+              "lat": 40.7758848,
+              "lng": -7.598858600000001
+            }
+          },
+          "location": {
+            "lat": 40.816453,
+            "lng": -7.5454104
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8485378,
+              "lng": -7.504761500000001
+            },
+            "southwest": {
+              "lat": 40.7758848,
+              "lng": -7.598858600000001
+            }
+          }
+        },
+        "place_id": "ChIJrexZ27q7PA0RaYvLYzsFTFU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

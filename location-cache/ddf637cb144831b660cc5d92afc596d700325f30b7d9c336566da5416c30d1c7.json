@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arena shopping, torres vedras, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "2",
+            "short_name": "2",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua António Alves Ferreira",
+            "short_name": "R. António Alves Ferreira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria, São Pedro e Matacães",
+            "short_name": "Santa Maria, São Pedro e Matacães",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2560-256",
+            "short_name": "2560-256",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. António Alves Ferreira 2, 2560-256 Torres Vedras, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.1014982,
+            "lng": -9.252943799999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1027361302915,
+              "lng": -9.251324619708498
+            },
+            "southwest": {
+              "lat": 39.1000381697085,
+              "lng": -9.254022580291503
+            }
+          }
+        },
+        "place_id": "ChIJE4TZ-JQtHw0RpDGbF0S9Gc8",
+        "plus_code": {
+          "compound_code": "4P2W+HR Torres Vedras, Portugal",
+          "global_code": "8CFG4P2W+HR"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "shopping_mall"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

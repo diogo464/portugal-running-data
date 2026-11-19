@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "main street, boston, estados unidos da américa, us",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Main Street",
+            "short_name": "Main St",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Charlestown",
+            "short_name": "Charlestown",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Boston",
+            "short_name": "Boston",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Suffolk County",
+            "short_name": "Suffolk County",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Massachusetts",
+            "short_name": "MA",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estados Unidos",
+            "short_name": "US",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "02129",
+            "short_name": "02129",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Main St, Boston, MA 02129, EUA",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.3863193,
+              "lng": -71.0616623
+            },
+            "southwest": {
+              "lat": 42.3719092,
+              "lng": -71.0765188
+            }
+          },
+          "location": {
+            "lat": 42.3790582,
+            "lng": -71.0687447
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 42.3863193,
+              "lng": -71.0616623
+            },
+            "southwest": {
+              "lat": 42.3719092,
+              "lng": -71.0765188
+            }
+          }
+        },
+        "place_id": "ChIJqW_VPyJ044kRsJZrqUx45f0",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

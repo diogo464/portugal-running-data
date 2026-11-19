@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo do centenário, valongo, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo do Centenário",
+            "short_name": "Largo do Centenário",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4440-452",
+            "short_name": "4440-452",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo do Centenário, 4440-452 Valongo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1902847,
+              "lng": -8.498653299999999
+            },
+            "southwest": {
+              "lat": 41.1892434,
+              "lng": -8.4997896
+            }
+          },
+          "location": {
+            "lat": 41.1897735,
+            "lng": -8.499191
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1911130302915,
+              "lng": -8.497872469708497
+            },
+            "southwest": {
+              "lat": 41.1884150697085,
+              "lng": -8.500570430291502
+            }
+          }
+        },
+        "place_id": "ChIJ3-gSCxNiJA0RHvNBzlJXZas",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

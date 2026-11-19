@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "chemin frank-thomas, genebra, suíça, ch",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Chemin Frank-Thomas",
+            "short_name": "Chem. Frank-Thomas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Genève",
+            "short_name": "Genève",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Genève",
+            "short_name": "Genève",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Genève",
+            "short_name": "GE",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Suíça",
+            "short_name": "CH",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Chem. Frank-Thomas, Genève, Suíça",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 46.20393900000003,
+              "lng": 6.1748351
+            },
+            "southwest": {
+              "lat": 46.20262459999999,
+              "lng": 6.169561000000001
+            }
+          },
+          "location": {
+            "lat": 46.20324,
+            "lng": 6.17226
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 46.2046307802915,
+              "lng": 6.174835100000001
+            },
+            "southwest": {
+              "lat": 46.20193281970851,
+              "lng": 6.169561000000001
+            }
+          }
+        },
+        "place_id": "EihDaGVtLiBGcmFuay1UaG9tYXMsIEdlbsOodmUsIFN3aXR6ZXJsYW5kIi4qLAoUChIJz0IxSE5ljEcRj_pmL90AGd0SFAoSCevi0JMGZYxHETm8C3s1lbag",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

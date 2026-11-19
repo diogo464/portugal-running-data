@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça da república (arcada), braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça da República",
+            "short_name": "Praça da República",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Praça da República",
+            "short_name": "Praça da República",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Braga (São José de São Lázaro e São João do Souto)",
+            "short_name": "União das freguesias de Braga (São José de São Lázaro e São João do Souto)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praça da República, Braga, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5516083,
+              "lng": -8.4209069
+            },
+            "southwest": {
+              "lat": 41.551118,
+              "lng": -8.4232201
+            }
+          },
+          "location": {
+            "lat": 41.5514462,
+            "lng": -8.4219621
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5527121302915,
+              "lng": -8.420714519708499
+            },
+            "southwest": {
+              "lat": 41.5500141697085,
+              "lng": -8.423412480291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ8ePL2MH-JA0RVj4jBPSmHF8",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "100",
+            "short_name": "100",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida de Lamas",
+            "short_name": "Avenida de Lamas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Real, Dume e Semelhe",
+            "short_name": "União das freguesias de Real, Dume e Semelhe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4700-068",
+            "short_name": "4700-068",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Avenida de Lamas 100, 4700-068 Braga, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.5791769,
+            "lng": -8.4288303
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5808787302915,
+              "lng": -8.428140469708497
+            },
+            "southwest": {
+              "lat": 41.5781807697085,
+              "lng": -8.430838430291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJAVi4Zvn-JA0RlurMfufwGhE",
+        "plus_code": {
+          "compound_code": "HHHC+MF Braga, Portugal",
+          "global_code": "8CHHHHHC+MF"
+        },
+        "types": [
+          "department_store",
+          "establishment",
+          "point_of_interest",
+          "store"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

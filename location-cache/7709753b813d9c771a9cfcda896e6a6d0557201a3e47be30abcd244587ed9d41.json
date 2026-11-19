@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia da gandra, ponte de lima, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Gandra",
+            "short_name": "Gandra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponte de Lima",
+            "short_name": "Pte. de Lima",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Gandra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7934804,
+              "lng": -8.4781686
+            },
+            "southwest": {
+              "lat": 41.7718812,
+              "lng": -8.510001599999999
+            }
+          },
+          "location": {
+            "lat": 41.7809537,
+            "lng": -8.502332599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7934804,
+              "lng": -8.4781686
+            },
+            "southwest": {
+              "lat": 41.7718812,
+              "lng": -8.510001599999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJi6ljufCnJQ0RwBaR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

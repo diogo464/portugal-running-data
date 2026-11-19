@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "complexo desportivo de vila real de santo antónio, vila real de santo antónio, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Complexo Desportivo",
+            "short_name": "Complexo Desportivo",
+            "types": [
+              "establishment",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8900-211",
+            "short_name": "8900-211",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Complexo Desportivo, 8900-211 Vila Real de Santo António, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.1885747,
+            "lng": -7.418835800000001
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1895066802915,
+              "lng": -7.417199769708497
+            },
+            "southwest": {
+              "lat": 37.1868087197085,
+              "lng": -7.419897730291502
+            }
+          }
+        },
+        "place_id": "ChIJjYH21GYiEA0RlSK8oWxKIBA",
+        "plus_code": {
+          "compound_code": "5HQJ+CF Vila Real de Santo António, Portugal",
+          "global_code": "8C9J5HQJ+CF"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

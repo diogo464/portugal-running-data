@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "bonfim, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Bonfim",
+            "short_name": "Bonfim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Bonfim, Porto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1671831,
+              "lng": -8.5864078
+            },
+            "southwest": {
+              "lat": 41.1383506,
+              "lng": -8.6046937
+            }
+          },
+          "location": {
+            "lat": 41.1508146,
+            "lng": -8.5941554
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1671831,
+              "lng": -8.5864078
+            },
+            "southwest": {
+              "lat": 41.1383506,
+              "lng": -8.6046937
+            }
+          }
+        },
+        "place_id": "ChIJDbbN3_JkJA0REESQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça josé máximo da costa, lourinhã, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça José Máximo da Costa",
+            "short_name": "Praça José Máximo da Costa",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lourinhã",
+            "short_name": "Lourinhã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Lourinhã e Atalaia",
+            "short_name": "União das freguesias de Lourinhã e Atalaia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lourinhã",
+            "short_name": "Lourinhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2530-875",
+            "short_name": "2530-875",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça José Máximo da Costa, 2530-875 Lourinhã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2438193,
+              "lng": -9.3120882
+            },
+            "southwest": {
+              "lat": 39.24287289999999,
+              "lng": -9.3126948
+            }
+          },
+          "location": {
+            "lat": 39.2435374,
+            "lng": -9.3122042
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2446950802915,
+              "lng": -9.311042519708497
+            },
+            "southwest": {
+              "lat": 39.2419971197085,
+              "lng": -9.313740480291502
+            }
+          }
+        },
+        "place_id": "ChIJtaNsrFA2Hw0R-Dd6l95MC20",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

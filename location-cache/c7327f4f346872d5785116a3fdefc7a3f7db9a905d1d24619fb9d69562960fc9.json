@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça do duque de saldanha, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça Duque de Saldanha",
+            "short_name": "Praça Duque de Saldanha",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1050-094",
+            "short_name": "1050-094",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça Duque de Saldanha, 1050-094 Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.734204,
+              "lng": -9.1442316
+            },
+            "southwest": {
+              "lat": 38.7333382,
+              "lng": -9.1454423
+            }
+          },
+          "location": {
+            "lat": 38.7337323,
+            "lng": -9.1443745
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.73512008029149,
+              "lng": -9.143487969708497
+            },
+            "southwest": {
+              "lat": 38.7324221197085,
+              "lng": -9.146185930291502
+            }
+          }
+        },
+        "place_id": "ChIJ0015BqAzGQ0RXN68b0EZOz4",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

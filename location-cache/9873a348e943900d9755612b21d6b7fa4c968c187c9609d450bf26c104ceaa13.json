@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de futebol de melides (campo do castelo), grândola, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Melides",
+            "short_name": "Melides",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Melides",
+            "short_name": "Melides",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Grândola",
+            "short_name": "Grândola",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Melides, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.2590403,
+              "lng": -8.6445373
+            },
+            "southwest": {
+              "lat": 38.0997212,
+              "lng": -8.7975032
+            }
+          },
+          "location": {
+            "lat": 38.147037,
+            "lng": -8.7291925
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.2590403,
+              "lng": -8.6445373
+            },
+            "southwest": {
+              "lat": 38.0997212,
+              "lng": -8.7975032
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJUzYD_7jEGw0RPoDavGB2zV8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Campo do Castelo",
+            "short_name": "Campo do Castelo",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Praia de Âncora",
+            "short_name": "Vila Praia de Âncora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Praia de Âncora",
+            "short_name": "Vila Praia de Âncora",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caminha",
+            "short_name": "Caminha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4910-432",
+            "short_name": "4910-432",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Campo do Castelo, 4910-432 Vila Praia de Âncora, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.8161942,
+            "lng": -8.866218199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.81754318029149,
+              "lng": -8.864869219708496
+            },
+            "southwest": {
+              "lat": 41.81484521970849,
+              "lng": -8.8675671802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJNZvX5szAJQ0R-d5ut61GtV4",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

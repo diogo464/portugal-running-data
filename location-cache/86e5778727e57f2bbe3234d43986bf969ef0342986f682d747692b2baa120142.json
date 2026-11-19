@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça do município, vila verde, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça do Município",
+            "short_name": "Praça do Município",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Verde",
+            "short_name": "Vila Verde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Verde e Barbudo",
+            "short_name": "Vila Verde e Barbudo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Verde",
+            "short_name": "Vila Verde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4730-749",
+            "short_name": "4730-749",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça do Município, 4730-749 Vila Verde, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.6491689,
+              "lng": -8.4357299
+            },
+            "southwest": {
+              "lat": 41.6483459,
+              "lng": -8.4364154
+            }
+          },
+          "location": {
+            "lat": 41.6485711,
+            "lng": -8.4360362
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.65010638029149,
+              "lng": -8.434723669708498
+            },
+            "southwest": {
+              "lat": 41.64740841970849,
+              "lng": -8.437421630291503
+            }
+          }
+        },
+        "place_id": "ChIJz5qME6oBJQ0RuSavVzT_mEE",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

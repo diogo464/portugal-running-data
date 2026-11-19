@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "piazza del duomo, milão, itália, it",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Piazza del Duomo",
+            "short_name": "P.za del Duomo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Milano",
+            "short_name": "Milano",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Milano",
+            "short_name": "Milano",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Città metropolitana di Milano",
+            "short_name": "MI",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lombardia",
+            "short_name": "Lombardia",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "P.za del Duomo, Milano MI, Itália",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 45.465222,
+              "lng": 9.1931513
+            },
+            "southwest": {
+              "lat": 45.4631427,
+              "lng": 9.1878116
+            }
+          },
+          "location": {
+            "lat": 45.4637188,
+            "lng": 9.1906043
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 45.4655313302915,
+              "lng": 9.1931513
+            },
+            "southwest": {
+              "lat": 45.4628333697085,
+              "lng": 9.1878116
+            }
+          }
+        },
+        "place_id": "ChIJ31GTk67GhkcRPw6Nl8LeRdQ",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

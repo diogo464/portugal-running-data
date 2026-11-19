@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "quartel dos bombeiros voluntários de mortágua, mortágua, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "13",
+            "short_name": "13",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida Bombeiros Voluntários",
+            "short_name": "Av. Bombeiros Voluntários",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Mortágua",
+            "short_name": "Mortágua",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Mortágua, Vale de Remígio, Cortegaça e Almaça",
+            "short_name": "União das freguesias de Mortágua, Vale de Remígio, Cortegaça e Almaça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mortágua",
+            "short_name": "Mortágua",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3450-122",
+            "short_name": "3450-122",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Bombeiros Voluntários 13, 3450-122 Mortágua, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.39913079999999,
+            "lng": -8.2274823
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4003868302915,
+              "lng": -8.225902219708498
+            },
+            "southwest": {
+              "lat": 40.3976888697085,
+              "lng": -8.228600180291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJpVmcYiEcIw0R8hugiV7vKq0",
+        "plus_code": {
+          "compound_code": "9QXF+M2 Mortágua, Portugal",
+          "global_code": "8CGH9QXF+M2"
+        },
+        "types": [
+          "establishment",
+          "fire_station",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

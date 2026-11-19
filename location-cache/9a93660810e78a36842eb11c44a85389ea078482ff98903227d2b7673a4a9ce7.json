@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jardim da sereia / parque de santa cruz, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque de Santa Cruz",
+            "short_name": "Parque de Santa Cruz",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Bairro Sousa Pinto",
+            "short_name": "BR Sousa Pinto",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+            "short_name": "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3000-393",
+            "short_name": "3000-393",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque de Santa Cruz, BR Sousa Pinto, 3000-393 Coimbra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2094929,
+            "lng": -8.4189817
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2108409802915,
+              "lng": -8.417741069708496
+            },
+            "southwest": {
+              "lat": 40.2081430197085,
+              "lng": -8.4204390302915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJr4fZEuz5Ig0R56peFOI6j50",
+        "plus_code": {
+          "compound_code": "6H5J+QC Coimbra, Portugal",
+          "global_code": "8CGH6H5J+QC"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
