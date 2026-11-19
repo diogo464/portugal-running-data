@@ -89,8 +89,12 @@ repair them or delete the specifically identified VM manually.
 In the infrastructure repository:
 
 - `kubernetes/jobs/portugal-running.sh` installs Python dependencies into a venv,
-  runs the new pipeline, and checkpoints completed events plus the paid geocoding
-  cache to Git even when a later event fails. A failed run never deploys a calendar.
+  runs the pipeline, and pushes completed events plus the paid geocoding cache
+  before checking the scraper exit status. An event-local failure is logged as
+  `Event failed: <slug>: <stage>: ...`; the rest of the sitemap is still processed.
+  Failed events keep their previous version (or stay unpublished); retry them on
+  the next pass. Any failed refresh makes the Job fail and blocks the website build
+  and deployment, even if the data checkpoint was pushed successfully.
   The daily CronJob explicitly opts into the redesigned website with
   `PORTUGAL_RUNNING_BUILD_CALENDAR=1` and `PORTUGAL_RUNNING_CALENDAR_BRANCH=main`.
   A release requires a complete pass (even a missing event page blocks deployment).
@@ -196,11 +200,10 @@ for all 2,600 checkpoint records. It did not push an image or touch production.
 When calendar `main` advanced to the redesign, the first manual scrape was
 stopped gracefully; it pushed 31 completed updates (151 skipped), checkpoint
 `353e13242`, and deleted its proxy. The final release Job uses calendar `main`.
-A successful complete main-dataset sync has not yet been verified. Strict source
-errors still stop the scraper; do not confuse a successful cleanup/pilot or a
-checkpoint commit with complete acquisition. Before enabling website deployment,
-finish the sync, review its counts/errors, and validate the user's updated website
-against the complete dataset.
+That main-branch Job checkpointed 86 more events (`3effea729`) and exited 1
+when the Torres Novas regulations download timed out. The updater now finishes
+other independent events on such failures. A successful complete main-dataset
+sync has not yet been verified; a checkpoint commit is not a website release.
 
 Offline tests:
 

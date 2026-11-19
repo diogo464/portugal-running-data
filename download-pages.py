@@ -25,7 +25,8 @@ from urllib.request import Request
 import xml.etree.ElementTree as ET
 
 import extract
-from http_client import HttpClient, PROXY_ENV, check_download_status, retry_transfer, retry_transient_downloads, use_client, validate_url
+from http_client import (HttpClient, PROXY_ENV, RetryAfterLimitError, TransportError, check_download_status,
+                         retry_transfer, retry_transient_downloads, use_client, validate_url)
 from missing_resources import ResourceNotFound, known_missing
 
 
@@ -168,18 +169,37 @@ def is_current(directory: Path, event: Event) -> bool:
     return True
 
 
+class EventRefreshError(ValueError):
+    """An isolated source/transfer failure in the new event, not a shared-state failure."""
+
+
+@contextmanager
+def event_stage(name):
+    try:
+        yield
+    except (ResourceNotFound, RetryAfterLimitError):
+        raise  # Existing page-404 handling / upstream asked for a long pause.
+    except (TransportError, ValueError) as error:
+        raise EventRefreshError(f"{name}: {error}") from error
+
+
 def build_event(event, directory, client, geocoder):
     stages = extractors()
     with use_client(client):
         page = directory / "page.html"
-        page.write_bytes(fetch_document(client, event.url, MAX_PAGE_BYTES, {"text/html", "application/xhtml+xml"}))
+        with event_stage("page"):
+            page.write_bytes(fetch_document(client, event.url, MAX_PAGE_BYTES, {"text/html", "application/xhtml+xml"}))
         try:
-            data = extract.extract_file(page)
-            if data.get("slug") != event.slug or not data.get("id") or not data.get("title"):
-                raise ValueError("Downloaded HTML is not the expected event (id/title/slug mismatch)")
+            with event_stage("HTML"):
+                data = extract.extract_file(page)
+                if data.get("slug") != event.slug or not data.get("id") or not data.get("title"):
+                    raise ValueError("Downloaded HTML is not the expected event (id/title/slug mismatch)")
+            # Shared paid service/cache: do not fan out on a credential, quota or cache error.
             stages.coordinates.enrich_file(directory / "data.json", geocoder)
-            stages.images.extract_file(directory / "data.json")
-            stages.regulations.extract_file(directory / "data.json")
+            with event_stage("images"):
+                stages.images.extract_file(directory / "data.json")
+            with event_stage("regulations"):
+                stages.regulations.extract_file(directory / "data.json")
         except (OSError, ValueError):
             # Keep the exact fresh input for debugging without publishing a failed event.
             try:
@@ -271,10 +291,14 @@ def run(args, client):
         temporary.unlink(missing_ok=True)
     stages = extractors()
     geocoder = stages.coordinates.GoogleGeocoder(args.cache_dir, os.environ.get("GOOGLE_MAPS_API_KEY"))
-    updated = skipped = not_found = 0
+    updated = skipped = not_found = failed = 0
     for event in events:
         try:
             result = sync_event(event, args.events_dir, lambda entry, stage: build_event(entry, stage, client, geocoder), force=args.force)
+        except EventRefreshError as error:
+            failed += 1
+            print(f"Event failed: {event.slug}: {error}", file=sys.stderr, flush=True)
+            continue
         except (OSError, ValueError) as error:
             raise ValueError(f"{args.events_dir / event.slug}: {error}") from error
         updated += result == "updated"
@@ -284,8 +308,9 @@ def run(args, client):
         print(f"{label}: {event.slug}", flush=True)
     print(f"Updated {updated}; skipped {skipped}; missing pages {not_found}; HTTP requests {client.requests}; "
           f"geocoding cache hits {geocoder.cache_hits}; Google API requests {geocoder.api_requests}.")
-    if args.require_complete and not_found:
-        raise ValueError(f"Cannot release calendar: {not_found} sitemap event page(s) returned 404")
+    if failed or (args.require_complete and not_found):
+        raise ValueError(f"Cannot release calendar: {failed} event refresh(es) failed; "
+                         f"{not_found} sitemap event page(s) returned 404")
 
 
 def main():

@@ -30,6 +30,10 @@ class TransportError(OSError):
     """Transport failures deliberately omit URLs and proxy/API credentials."""
 
 
+class RetryAfterLimitError(TransportError):
+    """Stop the pass rather than sending another request before the upstream deadline."""
+
+
 class TransientTransferError(TransportError):
     def __init__(self, reason, retry_after=0):
         super().__init__(reason)
@@ -81,10 +85,10 @@ def retry_transfer(transfer):
             try:
                 return transfer(*args, **kwargs)
             except TransientTransferError as error:
+                if error.retry_after > MAX_RETRY_AFTER:
+                    raise RetryAfterLimitError(f"{error}; Retry-After exceeds {MAX_RETRY_AFTER}s") from None
                 if attempt == len(RETRY_DELAYS):
                     raise
-                if error.retry_after > MAX_RETRY_AFTER:
-                    raise TransportError(f"{error}; Retry-After exceeds {MAX_RETRY_AFTER}s") from None
                 delay = max(RETRY_DELAYS[attempt], error.retry_after)
                 print(f"Download retry {attempt + 1}/{len(RETRY_DELAYS)} in {delay:g}s ({error})", file=sys.stderr, flush=True)
                 time.sleep(delay)

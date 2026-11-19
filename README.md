@@ -52,9 +52,13 @@ It saves the validated sitemap at `events/sitemap.xml`.
   untouched, and the page can be attempted again on a later run. Asset HTTP 404s
   are recorded as described below. Regulations are archived byte-for-byte,
   including unreadable HTML and malformed PDFs; content readability does not block completion.
-- Processing stops on other errors; earlier completed events remain updated.
-  Sitemap/geocoding failures remain fatal, including HTTP 404: they cannot provide
-  the listing/coordinates. Events absent from the sitemap are not deleted.
+- A failed event page, HTML extraction, image or regulations file is reported by
+  slug and stage. The updater continues with the next event but exits nonzero
+  after the pass if any such refresh failed. The job pushes completed event
+  directories and paid cache entries before exiting; it never builds or deploys
+  the calendar on partial success. The next pass retries unfinished events.
+  Sitemap, shared geocoding/cache, filesystem and publication errors still stop
+  the pass immediately. Events absent from the sitemap are not deleted.
 - Requests are sequential, at least one second apart (including retries and
   redirects), with verified TLS. The updater retries failed sitemap, page, image
   and regulation GETs up to **three times**, after **2, 4, and 8 seconds**, on
@@ -62,8 +66,8 @@ It saves the validated sitemap at `events/sitemap.xml`.
   A longer valid `Retry-After` takes precedence; over 120 seconds the run stops
   rather than retrying too soon. Each retry starts the transfer from byte zero.
   Paid geocoding, standalone commands, 404s, TLS/validation and filesystem
-  failures are not retried. Exhaustion still stops the run without publishing
-  the failed event.
+  failures are not retried. An exhausted event transfer fails that event, not
+  the remaining queue.
   A per-events-directory lock prevents simultaneous updater runs. Do not run the
   standalone extractors concurrently with an updater.
 

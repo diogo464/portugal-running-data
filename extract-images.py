@@ -18,7 +18,7 @@ import warnings
 
 from PIL import Image, ImageSequence
 
-from http_client import check_download_status, open_url as urlopen, retry_transfer, run_network_cli
+from http_client import RetryAfterLimitError, TransportError, check_download_status, open_url as urlopen, retry_transfer, run_network_cli
 from missing_resources import ResourceNotFound, clear_missing, known_missing, record_missing
 
 
@@ -146,6 +146,8 @@ def validate_image(path: Path, content_type: str | None) -> str:
     except ImageDownloadError:
         raise
     except (OSError, ValueError, SyntaxError, EOFError, Image.DecompressionBombError, Image.DecompressionBombWarning) as error:
+        if isinstance(error, OSError) and error.errno is not None:
+            raise  # Disk/permission error, not bad image bytes.
         raise ImageDownloadError(f"Invalid image data ({type(error).__name__})") from error
 
     if content_type is not None:
@@ -193,7 +195,9 @@ def extract_file(path: Path) -> tuple[int, int]:
     for stem, url in image_jobs(data):
         try:
             image_path, created = download_image(path.parent, stem, url)
-        except (OSError, ValueError) as error:
+        except RetryAfterLimitError:
+            raise
+        except (TransportError, ValueError) as error:
             raise ImageDownloadError(f"{stem}: {error}") from error
         if image_path is None:
             skipped += 1

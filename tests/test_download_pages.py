@@ -9,8 +9,9 @@ import unittest
 from unittest.mock import MagicMock, patch
 
 from PIL import Image
+import requests
 
-from http_client import HttpClient
+from http_client import HttpClient, RetryAfterLimitError
 from missing_resources import ResourceNotFound, record_invalid_pdf, record_missing
 
 
@@ -233,21 +234,77 @@ class DownloadPagesTests(unittest.TestCase):
                 download.run(self.args(), MagicMock())
         self.assertEqual(self.snapshot(), before)
 
-    def test_run_stops_at_first_error_but_keeps_completed_earlier_events(self):
+    def test_shared_geocoder_failure_still_stops_before_later_events(self):
         body = sitemap([(ORIGIN + f"/eventos/{slug}/", NEW) for slug in ("one", "two", "three")])
         seen = []
         def build(event, folder, client, geocoder):
             seen.append(event.slug)
             if event.slug == "two":
-                raise ValueError("unsupported pricing")
+                raise download.extractors().coordinates.GeocodingError("quota exhausted")
             self.builder(event, folder)
         with patch.object(download, "fetch_document", return_value=body), patch.object(download, "build_event", side_effect=build), contextlib.redirect_stdout(io.StringIO()):
-            with self.assertRaisesRegex(ValueError, "two.*unsupported pricing"):
+            with self.assertRaisesRegex(ValueError, "two.*quota exhausted"):
                 download.run(self.args(), MagicMock())
         self.assertEqual(seen, ["one", "two"])
         self.assertEqual((self.root / "one" / "lastmod").read_text(), NEW)
         self.assertFalse((self.root / "two").exists())
         self.assertFalse((self.root / "three").exists())
+
+    def test_partial_pass_preserves_failed_refreshes_and_next_pass_resumes_only_them(self):
+        old = self.seed()
+        old_files = {p.name: p.read_bytes() for p in old.iterdir()}
+        pages = {slug: f"{ORIGIN}/eventos/{slug}/" for slug in ('before', 'race', 'bad-page', 'after')}
+        rules = ORIGIN + '/regulations.pdf'
+        listing = sitemap([(url, NEW) for url in pages.values()])
+        failing = True
+
+        def respond(url, **kwargs):
+            if url == SITEMAP:
+                body, mime = listing, 'application/xml'
+            elif url == rules:
+                if failing:
+                    raise requests.ConnectTimeout('sensitive URL not to be logged')
+                body, mime = b'complete rules', 'text/plain'
+            else:
+                slug = next(slug for slug, page in pages.items() if page == url)
+                schema = json.dumps({'@type': 'SportsEvent', 'name': slug, 'startDate': '2026-11-29'})
+                link = f'<a href="{rules}">Ver Regulamento</a>' if slug == 'race' else ''
+                body = (f'<link rel="canonical" href="{url}"><script type="application/ld+json">{schema}</script>'
+                        f'<div class="evo_event_content" id="post-123">{link}</div>').encode()
+                if failing and slug == 'bad-page':
+                    body = b'not an event'
+                mime = 'text/html'
+            res = MagicMock(status_code=200, url=url, headers={'Content-Type': mime})
+            stream = io.BytesIO(body)
+            res.raw.read.side_effect = lambda size, decode_content: stream.read(size)
+            return res
+
+        with HttpClient() as client, patch.object(client.session, 'get', side_effect=respond) as get, \
+                patch('http_client.time.sleep'), patch.object(tempfile, 'tempdir', str(self.base)), \
+                contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO()) as err:
+            with self.assertRaisesRegex(ValueError, '2 event refresh\\(es\\) failed'):
+                download.run(self.args(), client)  # Fail even without the optional page-404 release gate.
+            self.assertIn('Event failed: race: regulations:', err.getvalue())
+            self.assertIn('Event failed: bad-page: HTML:', err.getvalue())
+            self.assertNotIn('sensitive URL', err.getvalue())
+            self.assertIn('Updated 2; skipped 0', out.getvalue())
+            self.assertEqual(sum(c.args == (rules,) for c in get.call_args_list), 4)
+            self.assertEqual({p.name: p.read_bytes() for p in old.iterdir()}, old_files)
+            self.assertFalse((self.root / 'bad-page').exists())
+            for slug in ('before', 'after'):
+                self.assertEqual((self.root / slug / 'lastmod').read_text(), NEW)
+            self.assertEqual(list(self.root.glob('.refresh-*')), [])
+
+            get.reset_mock(); failing = False
+            download.run(self.args(require_complete=True), client)
+            self.assertEqual([c.args[0] for c in get.call_args_list], [SITEMAP, pages['race'], rules, pages['bad-page']])
+            self.assertEqual((old / 'regulations.pdf').read_bytes(), b'complete rules')
+            self.assertEqual((old / 'lastmod').read_text(), NEW)
+
+    def test_event_stages_do_not_downgrade_disk_errors_or_long_retry_after(self):
+        for err in (PermissionError('disk unavailable'), RetryAfterLimitError('back off')):
+            with self.subTest(err=err), self.assertRaises(type(err)), download.event_stage('regulations'):
+                raise err
 
     def test_full_pipeline_runs_all_stages_through_one_client_then_skips(self):
         self.check_full_pipeline(200)
