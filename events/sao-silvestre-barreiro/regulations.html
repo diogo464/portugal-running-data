@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="">
+	<meta name="author" content="Habil Interactive">
+	<title>6ª Edição Barreiro São Silvestre 2026</title>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Condensed:300,300i,400,400i,700,700i|Open+Sans:400,600,600i,700,700i" />
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" />
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" />
+	<link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css" />
+	<!-- <link rel="stylesheet" href="/site/templates/scripts/owl-carousel/owl.carousel.css"> -->
+	<link rel="stylesheet" href="/site/templates/styles/style.css" />
+	<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+	<!--[if lt IE 9]>
+	<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+	<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+	<script src='/site/modules/EmailObfuscation/emo.min.js'></script>
+</head>
+<body class="event">
+<nav class="navbar navbar-fixed-top" role="navigation" id="event-top">
+	<div class="container">
+		<!-- Brand and toggle get grouped for better mobile display -->
+		<div id="event-title"><h1><a href="/eventos/6-edicao-barreiro-sao-silvestre-2026/">6ª Edição Barreiro São Silvestre 2026</a></h1></div>
+		<div class="navbar-header">
+			<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#top-navigation">
+				<span class="sr-only">Toggle navigation</span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+			</button>
+						<div class="by"><span class="by-text">BY</span><img src="/site/templates/images/logo-we-run-white.png" width="50px" alt="WeRun" /></div>
+			<style>
+				@media (min-width: 767px) {
+					.event-menu-mobile {
+						display: none;
+					}
+				}
+				.event-menu-mobile {
+					float:right;
+					width: 17rem;
+				}
+				.event-menu-mobile > .current {
+					font-family: "Roboto Condensed", sans-serif;
+					font-weight: 300;
+					font-size: 20px;
+					color: #cde9ff;
+					padding-top: 0px;
+					padding-bottom: 0px;
+					padding-left: 25px;
+					padding-right: 20px;
+					text-transform: none;
+				}
+				.event-menu-mobile > .current > div {
+					display: inline-block;
+				}
+				.event-menu-mobile > .current > i {
+					float: right;
+					line-height: 28px;
+				}
+				.event-menu-mobile.closed > .options {
+					display: none;
+				}
+				.event-menu-mobile > .options {
+					position: absolute;
+					z-index: 99;
+					background-color: #1074c0;
+					padding: 10px;
+				}
+				.event-menu-mobile > .options > a {
+					display: block;
+					font-family: "Roboto Condensed", sans-serif;
+					font-weight: 300;
+					font-size: 20px;
+					color: #cde9ff;
+					padding-top: 11px;
+					padding-bottom: 11px;
+					padding-left: 15px;
+					padding-right: 15px;
+					text-transform: none;
+					text-decoration: none;
+					line-height: 21px;
+					-webkit-transition: all 0.3s ease-out;
+					-moz-transition: all 0.3s ease-out;
+					-ms-transition: all 0.3s ease-out;
+					-o-transition: all 0.3s ease-out;
+					transition: all 0.3s ease-out;
+				}
+				.event-menu-mobile > .options > a:hover {
+					color: #eee;
+					background-color: rgba(255, 255, 255, 0.2);
+				}
+				.main-content h4 {
+					margin-bottom: 15px;
+				}
+			</style>
+			<div id="event-menu-mobile" class="navbar-nav event-menu-mobile closed">
+				<div class="current">
+					<div id='event-menu-mobile-text'>
+						O Evento					</div>
+					<i id="event-menu-mobile-icon" class="fa fa-chevron-down" aria-hidden="true"></i>
+				</div>
+				<div id="event-menu-options" class="options">
+					<a href="https://6edicaobarreirosaosilvestre.admeus.org/" target="_blank">Inscreva-se já!</a>				</div>
+			</div>
+			<script type='text/javascript' src='/wire/modules/Jquery/JqueryCore/jquery-1.11.1.js'></script>
+			<script>
+				$(document).ready(function() {
+
+					var container = document.getElementById('event-menu-mobile');
+					var text = document.getElementById('event-menu-mobile-text');
+					var icon = document.getElementById('event-menu-mobile-icon');
+					var open = false;
+
+					icon.addEventListener("click", toggleFilter);
+					text.addEventListener("click", toggleFilter);
+
+					function toggleFilter() {
+						if (open==true) {
+							container.classList.replace("open", "closed");
+							icon.classList.replace("fa-chevron-up", "fa-chevron-down");
+							open = false;
+						} else {
+							container.classList.replace("closed", "open");
+							icon.classList.replace("fa-chevron-down", "fa-chevron-up");
+							open = true;
+						}
+					}
+				});
+			</script>
+		</div>
+		<!-- Collect the nav links, forms, and other content for toggling -->
+		<style>
+			#event-top {
+				background-color: #1074c0;
+			}
+			body.event {
+				padding-top: 98px;
+			}
+			.main-content > h4 {
+				margin-bottom: 0;
+			}
+			#event-top ul.navbar-nav li a {
+				font-family: "Roboto Condensed", sans-serif;
+				font-weight: 300;
+				font-size: 20px;
+				color: #cde9ff;
+				padding-top: 16px;
+				padding-bottom: 16px;
+				padding-left: 15px;
+				padding-right: 15px;
+				text-transform: none;
+			}
+		</style>
+		<div class="collapse navbar-collapse" id="top-navigation">
+						<ul class="nav navbar-nav navbar-right main-menu">
+				<li class=""><a href="/"><span class="nav-label">Início</span></a></li><li class=" active"><a href="/eventos/"><span class="nav-label">Eventos</span></a></li><li><a href="/resultados/"><span class="nav-label">Resultados</span></a></li><li><a href="/servicos/"><span class="nav-label">Sobre nós</span></a></li><li class=""><a href="https://werun.pt/atletas-werun/"><span class="nav-label">Atletas We Run</span></a></li><li><a href="/contactos/"><span class="nav-label">Contactos</span></a></li><li class=""><a href="https://werun.pt/parceiros/"><span class="nav-label">Parceiros</span></a></li>				<li><a href="https://www.facebook.com/WeRun.pt" target="_blank"><i class="fa fa-facebook"></i></a></li>
+		<li><a href="https://www.instagram.com/werun.pt" target="_blank"><i class="fa fa-instagram"></i></a></li>			</ul>
+					</div>
+		<!-- /.navbar-collapse -->
+	</div>
+	<!-- /.container -->
+</nav>
+<style>
+	.event-cover .container .event-button .button .btn-action {
+		color: white;
+		background-color: #1074c0;
+		/*border: 1px solid #1074c0;*/
+		-webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    letter-spacing: normal;
+    text-weight: 700;
+    /*color: #eee;*/
+    font-weight: 400;
+	}
+	.panel .panel-heading {
+		background-color: white;
+		border: none;
+		color: #1074c0;
+		border: 1px solid #1074c0;
+		-moz-border-radius: 1rem;
+		-webkit-border-radius: 1rem;
+		border-radius: 1rem;
+		background-clip: padding-box;
+	}
+	.panel .panel-body {
+    background-color: white;
+	}
+	.reservation-button .btn-action {
+		color: white;
+		background-color: #1074c0;
+		/*border: 1px solid #1074c0;*/
+		-webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    letter-spacing: normal;
+    font-weight: 300;
+	}
+	.nav.event-menu {
+		display: none;
+	}
+	.navbar-header > .event-menu {
+		display: none;
+	}
+	.navbar-header > .event-menu > li{
+		display: inline;
+	}
+	.navbar-fixed-bottom .navbar-collapse, .navbar-fixed-top .navbar-collapse {
+    max-height: 400px;
+	}
+	@media (max-width: 1200px) {
+		.event-cover {
+			height: 400px;
+		}
+	}
+	@media (min-width: 768px) and (max-width: 992px) {
+		.event-cover {
+			height: 380px;
+		}
+		.col-md-4.poster {
+			width: 40%;
+			float: left;
+		}
+		.col-md-3.event-menu {
+			width: 30%;
+			float: right;
+		}
+		.col-md-9 {
+			width: 70%;
+		}
+	}
+	@media (max-width: 767px) {
+		body.event {
+			padding-top: 96px;
+		}
+		/*.nav.main-menu {
+			display: table-cell; vertical-align: top;
+			width: 60%;
+		}
+		.nav.event-menu {
+			display: table-cell; vertical-align: top;
+			width: 50%;
+		}*/
+		.navbar-header > .by {
+			display: inline-block;
+		}
+		.navbar-header > .event-menu {
+			display: inline-block;
+			float:right;
+			margin-top:12px;
+			margin-right:2px;
+		}
+		.navbar-header > .event-menu a {
+			text-decoration: none;
+		}
+		.event-cover {
+			height: 380px;
+		}
+		.col-md-4.poster {
+			width: 40%;
+			float: left;
+		}
+		.col-md-3.event-menu {
+			display: none;
+		}
+	}
+	@media (max-width: 750px) {
+		.event-cover {
+			height: 350px;
+		}
+	}
+	@media (max-width: 700px) {
+		.event-cover {
+			height: 330px;
+		}
+		.col-md-4.poster {
+			width: 300px;
+			float: left;
+		}
+	}
+	#event-action {
+		z-index: 100;
+	}
+</style>
+<div class="event-cover" style="background-image: url('/site/assets/files/6703/banner_barreiro.1920x430.png');">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-4 poster">
+				<div class="event-poster">
+					<img src="/site/assets/files/6703/cartaz_ss_barreiro_2026-1.600x850.png" class="img-responsive" />
+				</div>
+			</div>
+			<div class="col-md-5">
+			</div>
+			<div class="col-md-3 event-menu">
+				<div class="event-button" id="event-action">
+											<div class="event-date">
+							<div class="day">1</div>
+							<div class="month">Dez</div>
+						</div>
+										<div class="local">Barreiro</div>
+					<div class="button"><a href="/eventos/6-edicao-barreiro-sao-silvestre-2026/" class="btn btn-lg btn-action btn-block">O Evento</a></div>
+										<div class="button">
+						<a href="https://6edicaobarreirosaosilvestre.admeus.org/" target="_blank" class="btn btn-lg btn-action btn-block">INSCREVA-SE JÁ!</a>					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="container event-content main-content">
+	<div class="row">
+		<div class="col-md-9">
+			<p>.</p>
+
+<p>A 6ª Edição da Barreiro São Silvestre será organizada pela Associação Corridacessível, contará com uma corrida de 10km e uma caminhada de 6km.</p>									<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784543484-283-1" href="#1784543484-283-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">1. Data / Hora / Local</h3>
+								</div>
+							</a>
+							<div id="1784543484-283-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>A corrida decorrerá no dia 01 de dezembro de 2026, na Rua Maputo (Polis, letras Barreiro) e terá início às 16h30, tanto a corrida como a caminhada.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784543518-0781-1" href="#1784543518-0781-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">2. Partida / Distância</h3>
+								</div>
+							</a>
+							<div id="1784543518-0781-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>A caminhada terá um percurso de 6kms.</p>
+
+<p>A corrida Barreiro São Silvestre terá um percurso de 10 kms.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784543539-4895-1" href="#1784543539-4895-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">3. Abastecimentos</h3>
+								</div>
+							</a>
+							<div id="1784543539-4895-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Haverá 2 abastecimentos:</p>
+
+<ul>
+	<li>Um líquido, aos 5km, na corrida</li>
+	<li>Outro líquido e um sólido na meta</li>
+</ul></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784543564-8879-1" href="#1784543564-8879-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">4. Inscrições/ Valores/ Modo de Pagamento/ Limite de Inscrições</h3>
+								</div>
+							</a>
+							<div id="1784543564-8879-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>As inscrições serão efetuadas através do site <a href="https://werun.pt/">https://werun.pt/</a> com os seguintes valores (<a href="#_bookmark0">Tabela 1</a>):</p>
+
+<table cellspacing="0">
+	<tbody>
+		<tr>
+			<td> </td>
+			<td>
+			<p>Caminhada (6 kms)</p>
+			</td>
+			<td>
+			<p>Corrida (10 kms)</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Até 15 de Agosto</p>
+			</td>
+			<td>
+			<p>9 €</p>
+			</td>
+			<td>
+			<p>11 €</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Até 15 de Setembro</p>
+			</td>
+			<td>
+			<p>11 €</p>
+			</td>
+			<td>
+			<p>13 €</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Até 15 de Outubro</p>
+			</td>
+			<td>
+			<p>12€</p>
+			</td>
+			<td>
+			<p>14€</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Até 23 de Novembro</p>
+			</td>
+			<td>
+			<p>13€</p>
+			</td>
+			<td>
+			<p>15€</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p> última hora (**)</p>
+			</td>
+			<td>
+			<p>14€</p>
+			</td>
+			<td>
+			<p>16€</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p><em>Tabela 1 - Valores da caminhada e da corrida</em></p>
+
+<p>(**) Nesta fase os dorsais não têm nome do atleta, as inscrições de última hora serão feitas apenas no secretariado do Evento.</p>
+
+<ul>
+	<li>Preencher formulário de inscrição e efetuar o pagamento por Referência Multibanco através da opção “pagamentos de serviços” ou transferência bancária. Estas opções de pagamento têm validade de 3 dias. Findo este prazo a sua inscrição será apagada da lista de inscritos. Se não receber o e-mail comprovativo da sua inscrição, verifique na pasta de SPAM.</li>
+</ul>
+
+<ul>
+	<li>No dia do evento não se aceitam inscrições.</li>
+	<li>Em momento algum o valor da inscrição será devolvido, caso o atleta desista da prova, a qualquer tempo. Em caso de distância antecipada, somente serão permitidas as transferências de inscrição para outro atleta, que devem ser feitas dentro dos prazos de inscrição, enviando e-mail para a organização.</li>
+	<li>Não haverá lugar ao reembolso do valor da inscrição em caso de desistência, ou cancelamento da prova, qualquer que seja o motivo alheio à organização.</li>
+	<li>
+	<p><strong><ins>OFERTA ESPECIAL PARA EQUIPAS</ins>: Por cada 10 inscrições, recebes mais 2 grátis</strong><em>.</em> Após inscreveres a tua equipa de 10 elementos envia-nos um email para <span id="emo_email_1" class="emo_email">Enable JavaScript to view protected content.</span> com os dados dos atletas oferta, que acrescentamos na tua equipa.</p>
+	</li>
+	<li>
+	<p><strong><ins>OFERTA ESPECIAL PARA EQUIPAS</ins>: Por cada 5 inscrições, recebes mais 1 grátis</strong><em>.</em> Após inscreveres a tua equipa de 5 elementos envia-nos um email para <span id="emo_email_2" class="emo_email">Enable JavaScript to view protected content.</span> com os dados do atleta oferta, que acrescentamos na tua equipa.</p>
+	</li>
+</ul></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784547201-5622-1" href="#1784547201-5622-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">5. Kit do Atleta /Secretariado</h3>
+								</div>
+							</a>
+							<div id="1784547201-5622-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>O kit do atleta é composto por:</p>
+
+<ul>
+	<li>
+	<ul>
+		<li>Uma t-shirt de manga curta da Marca Joma</li>
+		<li>Dorsal</li>
+		<li>Chip</li>
+	</ul>
+	</li>
+</ul>
+
+<p><ins>A recolha do Kit será feita</ins></p>
+
+<ul>
+	<li>No , <ins>dia <strong>29/11/2026 </strong> no Luso Futebol Clube na Av. Henrique Galvão 26, 2830-336 Barreiro (</ins><a href="https://www.google.com/maps/place/Luso+Futebol+Clube/@38.6623511,-9.083791,17z/data=!4m14!1m7!3m6!1s0xd193669bc5179e1:0x88a257290d0ec891!2sLuso+Futebol+Clube!8m2!3d38.6623469!4d-9.0812161!16s%2Fg%2F12vscqsm0!3m5!1s0xd193669bc5179e1:0x88a257290d0ec891!8m2!3d38.6623469!4d-9.0812161!16s%2Fg%2F12vscqsm0?entry=ttu&amp;g_ep=EgoyMDI0MTEwNi4wIKXMDSoASAFQAw%3D%3D">Localização</a>)<ins> <strong>das 15h às</strong> <strong>20h00</strong></ins></li>
+	<li>
+	<p>No , <ins>dia <strong>30/11/2026 </strong> na Matrizauto do Montijo (</ins><a href="https://www.google.com/maps/place/Matrizauto/@38.6950964,-8.947736,17z/data=!3m1!4b1!4m6!3m5!1s0xd19390066112695:0xda1538785d74e162!8m2!3d38.6950964!4d-8.947736!16s%2Fg%2F11x_yrd7nb!18m1!1e1?entry=ttu&amp;g_ep=EgoyMDI2MTAwNS4wIKXMDSoASAFQAw%3D%3D">Localização</a>)<ins> <strong>das 12h às</strong> <strong>19h00</strong></ins><ins>, </ins>através da confirmação de inscrição recebida na caixa de e-mail após o pagamento, em caso de recolha do kit do atleta em nome de outro participante pode ocorrer desde que seja apresentado o comprovativo de inscrição.</p>
+	</li>
+	<li>
+	<p>Dia da prova, a partir das 13h30m até ás 15h30, no local da partida na Rua Maputo (Polis, letras Barreiro) <a href="https://www.google.com/maps/place/Parque+Recreativo+da+Cidade+(Polis)/@38.6470898,-9.0673406,17z/data=!4m15!1m8!3m7!1s0xd19362e1e500bf7:0xc2c6bf4e973976e9!2sRua+de+Maputo!3b1!8m2!3d38.6470856!4d-9.0647657!16s%2Fg%2F119x39tft!3m5!1s0xd19362e450e1cf1:0x16abdd8b2521a30c!8m2!3d38.6481324!4d-9.0652063!16s%2Fg%2F11bxb9t1k8?entry=ttu&amp;g_ep=EgoyMDI0MTEwNi4wIKXMDSoASAFQAw%3D%3D">Localização</a>, somente para Atletas de fora do Concelho.</p>
+	</li>
+</ul>
+
+<p>Todos os participantes têm direito ao seguro.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784547268-8476-1" href="#1784547268-8476-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">6. Prémios</h3>
+								</div>
+							</a>
+							<div id="1784547268-8476-1" class="panel-collapse collapse">
+								<div class="panel-body"><ul>
+	<li>Todos os participantes têm direito a uma medalha <em>finisher </em>de metal.</li>
+	<li>Prémios aos 10 primeiros na geral M/F:
+	<ul>
+		<li>1.º lugar da geral M/F – 250 euros (€)</li>
+		<li>2.º lugar da geral M/F – 175 euros (€)</li>
+		<li>3.º lugar da geral M/F – 100 euros (€)</li>
+		<li>4º lugar da geral M/F -     50 euros (€)</li>
+		<li>5º lugar da geral M/F -     40 euros (€)</li>
+		<li>6º lugar da geral M/F -     30 euros (€)</li>
+		<li>7º lugar da geral M/F -     20 euros (€)</li>
+		<li>8º lugar da geral M/F -     20 euros (€)</li>
+		<li>9º lugar da geral M/F -     20 euros (€)</li>
+		<li>10º lugr da geral M/F -     20 euros (€)  </li>
+	</ul>
+	</li>
+	<li>Troféus aos 3 primeiros de cada escalão M/F:</li>
+</ul>
+
+<ul>
+	<li>1.º lugar – 40 (€)</li>
+	<li>2.º lugar – 30 (€)</li>
+	<li>3.º lugar - 20(€)</li>
+</ul>
+
+<h3> </h3>
+
+<ul>
+	<li>
+	<h3>Prémios para as 3 Equipas mais numerosas.</h3>
+	</li>
+</ul></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784547838-1707-1" href="#1784547838-1707-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">7. Condições de Participação</h3>
+								</div>
+							</a>
+							<div id="1784547838-1707-1" class="panel-collapse collapse">
+								<div class="panel-body"><ul>
+	<li>Podem participar todos os indivíduos de ambos os sexos na corrida de 10 km e nascidos antes de 2008 (tem que ter 18 anos no dia do evento)</li>
+	<li>A caminhada (6 km) é aberta a todas as faixas etárias.</li>
+	<li>É proibido qualquer veículo motorizado ou com rodas a acompanhar os participantes.</li>
+	<li>A organização não aconselha carrinhos de bebé.</li>
+	<li>A aptidão física dos participantes será da responsabilidade dos intervenientes ou dos responsáveis das respetivas equipas. Existirá uma equipa de apoio médico no local da competição, assim como um serviço de ambulância.</li>
+</ul></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784547898-8766-1" href="#1784547898-8766-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">8. Escalões Etários</h3>
+								</div>
+							</a>
+							<div id="1784547898-8766-1" class="panel-collapse collapse">
+								<div class="panel-body"><ul>
+	<li>Juniores M/F (18 aos 19 anos)</li>
+	<li>Seniores M/F (20 aos 34 anos)</li>
+	<li>Veteranos M/F 35 (dos 35 aos 39 anos)</li>
+	<li>Veteranos M/F 40 (dos 40 aos 44 anos)</li>
+	<li>Veteranos M/F 45 (dos 45 aos 49 anos)</li>
+	<li>Veteranos M/F 50 (dos 50 aos 54 anos)</li>
+	<li>Veteranos M/F 55 (dos 55 aos 59 anos)</li>
+	<li>Veteranos M/F 60 (60 anos aos 64 anos)</li>
+	<li>Veteranos M/F 65 (65 ou mais anos)</li>
+</ul>
+
+<p>Classificações no sítio da prova em tempo real no site <a href="https://werun.pt/">https://werun.pt/</a></p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784547926-5147-1" href="#1784547926-5147-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">9. Dados dos Atletas</h3>
+								</div>
+							</a>
+							<div id="1784547926-5147-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Os dados dos participantes, nomeadamente o e-mail e número de telemóvel, serão mantidos pela organização para eventuais contatos posteriores sobre esta e próximas edições, respeitando a lei da proteção de dados, Lei n.º 38/2012 – DRE.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784547949-9256-1" href="#1784547949-9256-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">10. Cedência de Imagens</h3>
+								</div>
+							</a>
+							<div id="1784547949-9256-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Os participantes ao proceder a inscrição, autoriza de forma gratuita os direitos de utilização da sua imagem tal como a sua captação nas filmagens que terão lugar durante o evento, autorizando a sua reprodução em peças comunicacionais de apoio.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784547977-1122-1" href="#1784547977-1122-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">11. Fim de Prova</h3>
+								</div>
+							</a>
+							<div id="1784547977-1122-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Todos os participantes que acabarem a Corrida e a Caminhada têm direito a garrafas de água e uma bola de manteiga.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1784548002-8945-1" href="#1784548002-8945-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">12. Dorsal e Chip</h3>
+								</div>
+							</a>
+							<div id="1784548002-8945-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>A utilização do dorsal e do chip é obrigatória. O dorsal deverá ser colocado na parte frontal. O dorsal é pessoal e intransmissível.</p></div>
+							</div>
+						</div>
+												<div class="event-reservation">
+					<a name="reservation"></a>
+														<div class="text-center reservation-button"><a href="https://6edicaobarreirosaosilvestre.admeus.org/" target="_blank" class="btn btn-lg btn-action">INSCREVA-SE JÁ!</a></div>
+												</div>
+					</div>
+		<div class="col-md-3">
+		</div>
+	</div>
+</div>
+<div class="partners">
+	<div class="container text-center">
+					<h3>Apoios</h3>
+			<div class="logos">
+				<div class="supporter"><img src="http://werun.pt/site/assets/files/6703/matrizauto.100x0.png" /></div>			</div>
+			</div>
+</div>
+<footer>
+			<style>
+			footer .footer-body h4:first-child {
+				color: white;
+			}
+		</style>
+		<div class="container footer-body">
+			<div class="row">
+				<div class="col-md-4">
+					<h4>Contactos</h4>
+Praceta da Quintinha, Nº 5a <br />2620-161 Odivelas<br />
+<span id="emo_email_3" class="emo_email">Enable JavaScript to view protected content.</span><br />
+TL (+351) <b>218 228 784</b><small> (chamada para a rede fixa nacional)</small><br />
+TM (+351) <b>963 704 536</b><small> (chamada para a rede móvel nacional)</small><br />				</div>
+				<div class="col-md-8">
+					<div id="form-newsletter">
+    <link href="https://em.marketmail.pt/css/embedded.css" rel="stylesheet" type="text/css">
+    <style>
+        .subscribe-embedded-form {
+            color: #333;
+            background-color: transparent!important;
+            padding: 0;
+            margin-left:0;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+        .subscribe-embedded-form label {
+            color: #555!important;
+        }
+        .subscribe-embedded-form label.error {
+            color: white !important;
+            margin-top: 6px !important;
+            margin-bottom: 5px !important;
+            margin-left: 0px !important;
+            text-align: left;
+            padding-left: 0px !important;
+        }
+        .subscribe-embedded-form .checkbox label {
+            position: absolute;
+            margin-top: 0 !important;
+            padding-left: 25px;
+            color:rgba(255, 255, 255, 0.5) !important;
+        }
+        .subscribe-embedded-form .checkbox label input {
+            position: absolute;
+            top: 1px;
+            left: 25px;
+        }
+        .subscribe-embedded-form .checkbox label label.error {
+            position: absolute;
+            left: 5px;
+            color: white !important;
+        }
+    </style>
+    <div class="subscribe-embedded-form">
+        <form action="https://em.marketmail.pt/lists/5b06a32672741/embedded-form-subscribe-captcha" method="POST" class="form-validate-jqueryz">
+            <div style="margin-bottom:20px; display:inline-block; width: calc(100% - 100px);" class="form-group control-text">
+                <input id="EMAIL" placeholder="E-mail *" value="" type="text" name="EMAIL" class="form-control required email " >
+            </div>
+            <div style="display:inline-block; float:right;" class="form-button">
+                <button class="btn btn-primary">Subscrever</button>
+            </div>
+            <div style="margin-bottom:0; display:inline-block; width:48%;" class="form-group control-text">
+                <input id="FIRST_NAME" placeholder="Nome" value="" type="text" name="FIRST_NAME" class="form-control " >
+            </div>
+            <div style="margin-bottom:0; display:inline-block; width:48%; float:right"  class="form-group control-text">
+                <input id="LAST_NAME" placeholder="Apelido" value="" type="text" name="LAST_NAME" class="form-control " ></div>
+            <div class="form-group control-checkboxes">
+                <div class="checkboxes-container">
+                    <div class="checkbox">
+                        <label>
+                            Aceito as Condições de Utilização e Política de Confidencialidade<span style="margin:2px; padding:0px; background-color:transparent">*</span>
+                            <input type="checkbox" id="RPGD[]" name="RPGD[]" value="1" class="styled">
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+    <link href="https://em.marketmail.pt/assets/css/icons/icomoon/styles.css" rel="stylesheet" type="text/css">
+    <link href="https://em.marketmail.pt/assets/css/components.css" rel="stylesheet" type="text/css">
+    <link href="https://em.marketmail.pt/css/app.css?v=3.0.18-rc5" rel="stylesheet" type="text/css">
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/core/libraries/jquery.min.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/forms/validation/validate.min.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/pickers/pickadate/picker.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/pickers/pickadate/picker.date.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/forms/styling/uniform.min.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/pickers/anytime.min.js"></script>
+    <script>
+    var DATATABLE_TRANSLATE_URL = 'https://em.marketmail.pt/datatable_locale';
+    var JVALIDATE_TRANSLATE_URL = 'https://em.marketmail.pt/jquery_validate_locale';
+    var APP_URL = 'https://em.marketmail.pt';
+    var LANG_OK = 'OK';
+    var LANG_DELETE_VALIDATE = 'Pff introduza o texto exactamente como ele é mostrado para confirmar a eliminação.';
+    var LANG_DATE_FORMAT = 'yyyy-mm-dd';
+    var LANG_ANY_DATETIME_FORMAT = '%Z-%m-%d, %H:%i';
+    var LANG_J_DATE_FORMAT = 'yyyy-mm-dd';
+    var CSRF_TOKEN = "lUwiQla3VadHwbtmvmD1I9UDfDpqQDgWLzqWom4x";
+    </script>
+    <script>
+      $.noConflict();jQuery( document ).ready(function( $ ) {
+        $(".subscribe-embedded-form form").validate({rules:{"RPGD[]": {required: true}, 
+                                                            EMAIL: {required: true,email: true,remote: "https://em.marketmail.pt/lists/5b06a32672741/check-email" }},
+                                                     messages: {"RPGD[]": "Este campo é necessário.",
+                                                                "EMAIL": "Este campo é necessário." }});
+        $('.pickadate').pickadate({format: LANG_J_DATE_FORMAT, selectYears: 100});
+        if ($(".pickadatetime").length) {
+            $(".pickadatetime").AnyTime_picker({format: LANG_ANY_DATETIME_FORMAT});
+        }});
+    </script>
+</div>
+				</div>
+			</div>
+		</div>
+		<style>
+		.copyright > .container > ul {
+			display: inline;
+		}
+		.copyright > .container > ul > li {
+			display: inline;
+			margin-left: 1em;
+		}
+	</style>
+	<div class="copyright">
+		<div class="container text-center">
+			&copy; 2026 - We Run			<ul class="list-unstyled page-list">
+	<li><a href="/termos-e-condicoes/">Termos&nbsp;e&nbsp;Condições</a></li>
+	<li><a href="/resolucao-alternativa-de-litigios/">Resolução&nbsp;Alternativa&nbsp;de&nbsp;Litígios</li>
+	<li><a href="/politica-de-confidencialidade/">Política&nbsp;de&nbsp;Confidencialidade</li>
+</ul>
+		</div>
+	</div>
+</footer>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
+<!-- <script src="/site/templates/scripts/owl-carousel/owl.carousel.min.js"></script> -->
+<script src="/site/templates/scripts/main.js"></script>
+<script src="/site/templates/scripts/ajax-forms.js"></script>
+<script src="/site/templates/scripts/signup/signup.js"></script>
+	<script type="text/javascript" src="//www.bol.pt/scripts/jquery.bol.iframe-1.2.0.js?v=10"></script>
+	<script type="text/javascript">
+		$(document).ready(function () {
+			var opcoes = {
+				url: 'https://6edicaobarreirosaosilvestre.admeus.org/',
+				width: '100%',
+				heightDefault: '720px'
+			};
+			$(".iframeBilheteiraOnline").bol_iFrame(opcoes).addClass("Sucesso");
+		});
+	</script>
+	<div id="eu_cookie" >
+		Este site utiliza cookies para melhorar a sua experiência de navegação. <a href="/termos-e-condicoes/">Saiba mais...</a>&nbsp;&nbsp;&nbsp;<a href="#" id="remove_eu_cookie" class="cookie-button">Concordo</a>
+	</div>
+	<script type="text/javascript">
+
+		function SetCookie(c_name, value, expiredays) {
+			var exdate = new Date();
+			exdate.setDate(exdate.getDate() + expiredays);
+			document.cookie = c_name + "=" + escape(value) + ";path=/" + ((expiredays==null) ? "" : ";expires=" + exdate.toGMTString());
+		}
+
+		if(document.cookie.indexOf("eu_cookie") === -1) {
+			$("#eu_cookie").show();
+			$('.navbar-fixed-top').css('margin-top', $('#eu_cookie').outerHeight(true));
+			$('body').css('margin-top', $('#eu_cookie').outerHeight(true));
+		}
+
+		$(window).resize(function() {
+			$('.navbar-fixed-top').css('margin-top', $('#eu_cookie').outerHeight(true));
+			$('body').css('margin-top', $('#eu_cookie').outerHeight(true));
+		});
+
+		$("#remove_eu_cookie").click(function() {
+			SetCookie('eu_cookie_apt','eu_cookie_apt', 365 * 3);
+			$("#eu_cookie").hide();
+			$('body').animate({'margin-top': 0}, 300);
+			$('.navbar-fixed-top').animate({'margin-top': 0}, 300);
+		});
+
+	</script>
+
+<!-- emo -->
+<script>
+ var emo_addr = new Array();
+ emo_addr[0] = "Cp6OfrKPmbWnJ0qdYx7hScwREX+4DF5VvyMB8.teANLuHiQTIo1G3Z9zsglaj2Uk";
+ emo_addr[1] = "dKfvE9oyDzJ2mtci4Z2.4wrN46mv+Pb.XB3M4wrN4PxTqt.QXt2CF9c1FwsQDPYMdt.QXt2CF9c1FwsQDPYjn9fU";
+ emo_addr[2] = emo_addr[1];
+ emo_addr[3] = emo_addr[1];
+ addLoadEvent(emo_replace());
+</script>
+
+</body>
+</html>

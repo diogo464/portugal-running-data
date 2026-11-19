@@ -43,6 +43,62 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/sao-silvestre-de-fatima-2026/regulamento_pt_1787734847.pdf",
   "modified_at": "2026-11-15T23:19:34+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Competitiva 10K",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "15.00 €",
+          "after": "2026-09-01",
+          "until": "2026-10-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "16.00 €",
+          "after": "2026-10-17",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "17.00 € (16/11 a 01/12 (s/ t-shirt))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida Competitiva 5K",
+      "date": "2026-12-05",
+      "time": "19:10",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "after": "2026-09-01",
+          "until": "2026-10-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13.00 €",
+          "after": "2026-10-17",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "14.00 € (16/11 a 01/12 (s/ t-shirt))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.6177579,
     "longitude": -8.6514618

@@ -44,6 +44,72 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2026/ssaveiro/Regulamento-ssaveiro-2026_Rev20260828-min.pdf",
   "modified_at": "2026-11-15T23:18:44+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10K",
+      "date": "2026-11-28",
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2026-09-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "14.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "18.00 €",
+          "until": "2026-10-14"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "22.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "5ª Fase",
+          "price": "25.00 €",
+          "until": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5K",
+      "date": "2026-11-28",
+      "time": "17:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8.00 €",
+          "until": "2026-09-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "13.00 €",
+          "until": "2026-10-14"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "17.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "5ª Fase",
+          "price": "20.00 €",
+          "until": "2026-11-23"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.6379356,
     "longitude": -8.6438217

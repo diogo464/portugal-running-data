@@ -44,6 +44,74 @@
   "results_url": null,
   "regulations_url": "https://werun.pt/eventos/6-edicao-barreiro-sao-silvestre-2026/",
   "modified_at": "2026-11-15T23:19:23+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10K",
+      "date": "2026-12-01",
+      "time": "16:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "11.00 €",
+          "until": "2026-08-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13.00 €",
+          "until": "2026-09-15"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "14.00 €",
+          "until": "2026-10-15"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "15.00 €",
+          "until": "2026-11-23"
+        },
+        {
+          "name": "Última Hora",
+          "price": "16.00 € (Secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 6K",
+      "date": "2026-12-01",
+      "time": "16:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "9.00 €",
+          "until": "2026-08-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "11.00 €",
+          "until": "2026-09-15"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "12.00 €",
+          "until": "2026-10-15"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "13.00 €",
+          "until": "2026-11-23"
+        },
+        {
+          "name": "Última Hora",
+          "price": "14.00 € (Secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.6472239,
     "longitude": -9.0647983
