@@ -97,6 +97,11 @@ image or regulation.
 incomplete JSON-LD `offers` summary. Each subevent has `name`, `date` (`YYYY-MM-DD`),
 `time` (`HH:MM`, local source time), and `pricing` (an array). A missing date/time
 is `null`; a missing pricing block is `[]`. Present but unknown data raises.
+Explicitly listed starts such as **Partidas: 10:00 e 10:15** add
+`times: ["10:00", "10:15"]` in source order and set `time: null`: no single wave
+is selected as the start for everyone. Every time is validated; duplicate times
+or conflicting singular/plural labels raise. Entry-capacity annotations such as
+**Limite: 3.000 vagas** are not start times.
 No race program means `[]`, unless JSON-LD advertises offers/subevents that would
 otherwise be silently lost. Known annotations such as time limits, single or
 paired elevation values (e.g. `87m / 145m D+`), and aid stations are not mistaken

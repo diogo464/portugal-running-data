@@ -84,24 +84,28 @@ cleanup may leave a billable VM: inspect the console immediately rather than
 assuming a log message means deletion succeeded. If tokens/API access are broken,
 repair them or delete the specifically identified VM manually.
 
-## Production integration (prepared locally, not deployed)
+## Production integration
 
 In the infrastructure repository:
 
 - `kubernetes/jobs/portugal-running.sh` installs Python dependencies into a venv,
   runs the new pipeline, and checkpoints completed events plus the paid geocoding
   cache to Git even when a later event fails. A failed run never deploys a calendar.
-- The default prepared VM configuration is `cx23` / `hel1`, configurable through
+  Website build/deployment is also disabled by default, pending the user's calendar
+  update; explicitly set `PORTUGAL_RUNNING_BUILD_CALENDAR=1` to enable it later.
+- The default VM configuration is `cx23` / `hel1`, configurable through
   `HCLOUD_SERVER_TYPE` / `HCLOUD_LOCATION`. Set `PORTUGAL_RUNNING_SSH_HOST` to use an
   existing verified SSH host instead. Dependency installation and Git require
   ordinary runner connectivity; only the acquisition command uses the proxy.
 - `kubernetes/jobs/portugal-running-proxy-cleanup.sh` runs independent cleanup at
-  minute 17 hourly. The workspace image already provides Python and requests.
+  minute 17 hourly. A shallow sparse clone checks out only root-level code, not
+  the HTML dataset/history. The workspace image already provides Python and requests.
 - The job generator supports `#@failfast` and `#@deadline` so these safety settings
   survive regeneration. Shell tracing is disabled (the bootstrap handles SSH
   secrets), and sensitive kubectl arguments are omitted from failure exceptions.
-  The local generated `kubernetes/jobs.yaml` was regenerated. No Kubernetes
-  resources were applied.
+  The generated `kubernetes/jobs.yaml` and both CronJobs were updated in namespace
+  `jobs` on `citadel` on 2026-11-19. The scraper runs daily at 06:00 UTC; independent
+  cleanup runs hourly. Other Kubernetes resources were not applied.
 
 In the calendar repository:
 
@@ -128,12 +132,19 @@ its primary IPv4, and the local SOCKS listener and temporary keys were removed.
 The initial failed bootstrap test also cleaned up its VM/IP, before the root
 password-expiry fix was applied. Pilot artifacts are separate from `events/`.
 
-Before production rollout: finish a successful complete data sync, review its
-counts/errors, and run a calendar build against that complete dataset. Review/commit/push the data, calendar and infrastructure
-changes in dependency order, then deploy the cleanup job and updated scheduled
-pipeline. No commits, pushes, or deployment were performed. Only the explicitly
-authorized temporary pilot VMs were allocated; both were deleted. Existing
-unrelated working-tree changes were kept.
+The coordinated data/calendar/infrastructure changes were committed and pushed
+before deploying the two CronJobs. Existing unrelated working-tree changes were
+kept. A manual cleanup Job completed successfully. The first manual scraper Job
+updated six events and pushed its checkpoint, then stopped on the explicit
+`Partidas: 10:00 e 10:15` schedule at Corrida Fim da Europa. That format and its
+entry-limit annotation now have parser support and regression tests. Independent
+API checks confirmed that run's VM and primary IPv4 were both deleted.
+
+A successful complete main-dataset sync has not yet been verified. Strict source
+errors still stop the scraper; do not confuse a successful cleanup/pilot or a
+checkpoint commit with complete acquisition. Before enabling website deployment,
+finish the sync, review its counts/errors, and validate the user's updated website
+against the complete dataset.
 
 Offline tests:
 

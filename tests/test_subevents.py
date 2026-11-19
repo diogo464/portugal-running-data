@@ -230,6 +230,25 @@ class SubeventTests(unittest.TestCase):
         data = extract.extract_event(race_page(schedule="📅 29 Nov • ⏰ Partida: 10:00 • ⏱️ Limite: 2h30"))
         self.assertEqual(data["subevents"][0]["time"], "10:00")
 
+    def test_multiple_starts_and_entry_limit_preserve_each_wave(self):
+        schedule = "📅 31 Jan 2027 • ⏰ Partidas: 10:00 e 10:15 • Limite: 3.000 vagas"
+        race = extract.extract_event(race_page(schedule=schedule, event_date="2027-01-31"))["subevents"][0]
+        self.assertEqual(race["date"], "2027-01-31")
+        self.assertIsNone(race["time"])
+        self.assertEqual(race["times"], ["10:00", "10:15"])
+        race = extract.extract_event(race_page(schedule="⏰ Partidas: 9h05, 10:00 e 10:15"))["subevents"][0]
+        self.assertEqual(race["times"], ["09:05", "10:00", "10:15"])
+
+    def test_invalid_duplicate_or_conflicting_multiple_starts_raise(self):
+        for schedule in (
+            "⏰ Partidas: 10:00 e 24:00", "⏰ Partidas: 10:00 e 10:70",
+            "⏰ Partidas: 10:00 e a definir", "⏰ Partidas: 10:00 e 10:00",
+            "⏰ Partidas: 10:00", "⏰ Partidas: 10:00 e 10:15 • ⏰ Partida: 10:00",
+            "⏰ Partidas: 10:00 e 10:15 • Limite: muitas vagas",
+        ):
+            with self.subTest(schedule=schedule), self.assertRaises(ValueError):
+                extract.extract_event(race_page(schedule=schedule))
+
     def test_known_course_annotations_do_not_become_start_times(self):
         schedule = "📅 29 Nov • ⏰ Partida: 10:00 • ⛰️ 1100m D+ • ⛰️ Dificuldade Média/Alta • 🎒 Material Obrigatório: Copo e apito (Controlo Zero às 08:30)"
         race = extract.extract_event(race_page(schedule=schedule))["subevents"][0]

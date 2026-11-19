@@ -113,10 +113,12 @@ def read_schedule(info: Tag) -> dict[str, str]:
             component = component.strip()
             if is_elevation_annotation(component):
                 continue  # Recognized elevation annotation, not a date or start time.
+            if re.fullmatch(r"Limite: [1-9]\d*(?:\.\d{3})* vagas", component):
+                continue  # Entry capacity, not a starting time.
             if component.startswith("⛰️ Dificuldade "):
                 continue  # Recognized course difficulty, not part of the schedule.
             prefixes = {
-                "📅": "date", "⏰ Partida:": "time",
+                "📅": "date", "⏰ Partida:": "time", "⏰ Partidas:": "times",
                 "⏱️ Limite:": "time_limit", "💧 Abastecimentos:": "aid_stations",
                 "🎒 Material Obrigatório:": "required_equipment",
             }
@@ -154,6 +156,18 @@ def extract_subevent_time(schedule: dict[str, str]) -> str | None:
     if "time" not in schedule:
         return None
     return parse_start_time(schedule["time"])
+
+
+def extract_schedule_times(schedule: dict[str, str]) -> dict[str, Any]:
+    """Keep explicitly listed starts without choosing one wave as the race time."""
+    if "times" not in schedule:
+        return {"time": extract_subevent_time(schedule)}
+    if "time" in schedule:
+        raise ValueError("Conflicting singular and multiple start times")
+    starts = [parse_start_time(value) for value in re.split(r"\s+e\s+|\s*,\s*", schedule["times"])]
+    if len(starts) < 2 or len(set(starts)) != len(starts):
+        raise ValueError("Expected at least two distinct explicit start times")
+    return {"time": None, "times": starts}
 
 
 def date_range_bounds(start_text: str, end_text: str, reference: date | None, *, deadline: bool) -> tuple[str, str]:
@@ -387,12 +401,12 @@ def parse_subevent(card: Tag, reference: date | None) -> dict[str, Any]:
     try:
         schedule = read_schedule(info)
         dates = extract_schedule_dates(schedule, reference)
-        race_time = extract_subevent_time(schedule)
+        times = extract_schedule_times(schedule)
         pricing_reference = date.fromisoformat(dates["date"]) if dates["date"] else reference
         pricing = extract_subevent_pricing(columns[1] if len(columns) == 2 else None, pricing_reference)
     except ValueError as error:
         raise ValueError(f"{name!r}: {error}") from error
-    return {"name": name, **dates, "time": race_time, "pricing": pricing}
+    return {"name": name, **dates, **times, "pricing": pricing}
 
 
 def parse_subevents(root: Tag | None, event_date: str | None) -> list[dict[str, Any]]:

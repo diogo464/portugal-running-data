@@ -368,5 +368,7 @@ coordinate/image/regulations tests mock HTTP responses. No tests contact externa
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v
 ```
 
-The previous Kubernetes pipeline called `just ci` and the calendar builder read
-`events/`. Those integrations must be replaced before deploying this rewrite.
+The Kubernetes scraper now uses `download-pages.py` through an ephemeral proxy,
+with independent hourly orphan cleanup. Website build/deployment is disabled by
+default until the calendar is ready (`PORTUGAL_RUNNING_BUILD_CALENDAR=1` opts in).
+See [OPERATIONS.md](OPERATIONS.md) for rollout status and remaining validation.
