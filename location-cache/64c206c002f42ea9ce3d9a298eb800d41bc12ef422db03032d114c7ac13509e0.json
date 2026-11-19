@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque adão barata, loures, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Passeio do Parque da Cidade",
+            "short_name": "Passeio do PQ da Cidade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2670-331",
+            "short_name": "2670-331",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Passeio do PQ da Cidade, 2670-331 Loures, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.8246522,
+            "lng": -9.160129699999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8259938302915,
+              "lng": -9.158671669708495
+            },
+            "southwest": {
+              "lat": 38.8232958697085,
+              "lng": -9.1613696302915
+            }
+          }
+        },
+        "place_id": "ChIJ8TVyXQAtGQ0RwQ_EwnFgSp0",
+        "plus_code": {
+          "compound_code": "RRFQ+VW Loures, Portugal",
+          "global_code": "8CCGRRFQ+VW"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "câmara de lobos, madeira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Câmara de Lobos",
+            "short_name": "Câmara de Lobos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Câmara de Lobos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.6719408,
+              "lng": -16.9593028
+            },
+            "southwest": {
+              "lat": 32.6440687,
+              "lng": -17.0181694
+            }
+          },
+          "location": {
+            "lat": 32.6607565,
+            "lng": -16.9867462
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.6719408,
+              "lng": -16.9593028
+            },
+            "southwest": {
+              "lat": 32.6440687,
+              "lng": -17.0181694
+            }
+          }
+        },
+        "place_id": "ChIJyR0p1JleYAwR0D-Q5L3rAAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

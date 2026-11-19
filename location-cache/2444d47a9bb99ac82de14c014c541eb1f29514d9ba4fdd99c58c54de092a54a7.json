@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "grimancelos, barcelos, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Grimancelos",
+            "short_name": "Grimancelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Viatodos, Grimancelos, Minhotães e Monte de Fralães",
+            "short_name": "União das freguesias de Viatodos, Grimancelos, Minhotães e Monte de Fralães",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Grimancelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4518766,
+              "lng": -8.5698191
+            },
+            "southwest": {
+              "lat": 41.4310215,
+              "lng": -8.59916
+            }
+          },
+          "location": {
+            "lat": 41.4425438,
+            "lng": -8.5858382
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4518766,
+              "lng": -8.5698191
+            },
+            "southwest": {
+              "lat": 41.4310215,
+              "lng": -8.59916
+            }
+          }
+        },
+        "place_id": "ChIJb58iDqlQJA0RE2HRJrYWUP0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

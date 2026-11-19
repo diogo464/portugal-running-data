@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida de nosso senhor do socorro, labruja, ponte de lima, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida de Nosso Senhor do Socorro",
+            "short_name": "Avenida de Nosso Senhor do Socorro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Labruja",
+            "short_name": "Labruja",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponte de Lima",
+            "short_name": "Pte. de Lima",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Avenida de Nosso Senhor do Socorro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.8431961,
+              "lng": -8.5933944
+            },
+            "southwest": {
+              "lat": 41.8412952,
+              "lng": -8.5954553
+            }
+          },
+          "location": {
+            "lat": 41.8422915,
+            "lng": -8.5941737
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8435946302915,
+              "lng": -8.593075869708498
+            },
+            "southwest": {
+              "lat": 41.8408966697085,
+              "lng": -8.595773830291503
+            }
+          }
+        },
+        "place_id": "ChIJQzoVT_OjJQ0RjnehVibj9dI",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

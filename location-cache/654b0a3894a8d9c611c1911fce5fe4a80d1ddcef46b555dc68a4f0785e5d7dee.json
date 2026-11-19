@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aldeia do bispo, sabugal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Aldeia do Bispo",
+            "short_name": "Aldeia do Bpo.",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sabugal",
+            "short_name": "Sabugal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Aldeia do Bpo., Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3380477,
+              "lng": -6.8196281
+            },
+            "southwest": {
+              "lat": 40.2997672,
+              "lng": -6.893466999999999
+            }
+          },
+          "location": {
+            "lat": 40.3151253,
+            "lng": -6.8511814
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3380477,
+              "lng": -6.8196281
+            },
+            "southwest": {
+              "lat": 40.2997672,
+              "lng": -6.893466999999999
+            }
+          }
+        },
+        "place_id": "ChIJz3oOryKxPQ0REM6Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

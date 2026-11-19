@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "moinhos da gândara, figueira da foz",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Moinhos da Gândara",
+            "short_name": "Moinhos da Gândara",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Moinhos da Gândara, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2569612,
+              "lng": -8.7481618
+            },
+            "southwest": {
+              "lat": 40.2099756,
+              "lng": -8.795429799999999
+            }
+          },
+          "location": {
+            "lat": 40.226327,
+            "lng": -8.7646388
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2569612,
+              "lng": -8.7481618
+            },
+            "southwest": {
+              "lat": 40.2099756,
+              "lng": -8.795429799999999
+            }
+          }
+        },
+        "place_id": "ChIJtTMwXsJLIg0RMKeQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

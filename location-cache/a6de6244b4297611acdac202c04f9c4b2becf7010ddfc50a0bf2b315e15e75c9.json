@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "nazaré, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Nazaré, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6501193,
+              "lng": -8.9709567
+            },
+            "southwest": {
+              "lat": 39.5744273,
+              "lng": -9.0859806
+            }
+          },
+          "location": {
+            "lat": 39.6015562,
+            "lng": -9.0677509
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6501193,
+              "lng": -8.9709567
+            },
+            "southwest": {
+              "lat": 39.5744273,
+              "lng": -9.0859806
+            }
+          }
+        },
+        "place_id": "ChIJF9RqLyOoGA0RbxBCr3HY0gM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "póvoa de santa iria, vila franca de xira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Póvoa de Santa Iria",
+            "short_name": "Póvoa de Santa Iria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Póvoa de Santa Iria e Forte da Casa",
+            "short_name": "União das freguesias de Póvoa de Santa Iria e Forte da Casa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca de Xira",
+            "short_name": "Vila Franca de Xira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Póvoa de Santa Iria, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8701894,
+              "lng": -9.05015
+            },
+            "southwest": {
+              "lat": 38.8421269,
+              "lng": -9.0867994
+            }
+          },
+          "location": {
+            "lat": 38.86130010000001,
+            "lng": -9.0649483
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8701894,
+              "lng": -9.05015
+            },
+            "southwest": {
+              "lat": 38.8421269,
+              "lng": -9.0867994
+            }
+          }
+        },
+        "place_id": "ChIJD0CD0OYuGQ0RdvPq1M8a6Us",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

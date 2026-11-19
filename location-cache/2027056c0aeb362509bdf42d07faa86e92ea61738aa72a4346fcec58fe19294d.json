@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cadaval, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cadaval",
+            "short_name": "Cadaval",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias do Cadaval e Pêro Moniz",
+            "short_name": "União das freguesias do Cadaval e Pêro Moniz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cadaval",
+            "short_name": "Cadaval",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cadaval, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2610399,
+              "lng": -9.0775407
+            },
+            "southwest": {
+              "lat": 39.2219606,
+              "lng": -9.1322133
+            }
+          },
+          "location": {
+            "lat": 39.2411158,
+            "lng": -9.1043375
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2610399,
+              "lng": -9.0775407
+            },
+            "southwest": {
+              "lat": 39.2219606,
+              "lng": -9.1322133
+            }
+          }
+        },
+        "place_id": "ChIJqSLvTdjLGA0RgxlstooFBg0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

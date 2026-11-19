@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia do tarquínio, costa da caparica, almada, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia do Tarquínio-Paraíso",
+            "short_name": "Praia do Tarquínio-Paraíso",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "35",
+            "short_name": "35",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida General Humberto Delgado",
+            "short_name": "Av. Gen. Humberto Delgado",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Costa de Caparica",
+            "short_name": "Costa de Caparica",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almada",
+            "short_name": "Almada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praia do Tarquínio-Paraíso, Av. Gen. Humberto Delgado 35, Costa de Caparica, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.641964,
+            "lng": -9.239191
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6435334802915,
+              "lng": -9.236906069708496
+            },
+            "southwest": {
+              "lat": 38.6408355197085,
+              "lng": -9.2396040302915
+            }
+          }
+        },
+        "place_id": "ChIJVScIt2DKHg0RvnT5axZuP0w",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alvados, porto de mós, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alvados",
+            "short_name": "Alvados",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alvados",
+            "short_name": "Alvados",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alvados, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.5867362,
+              "lng": -8.728747
+            },
+            "southwest": {
+              "lat": 39.5268495,
+              "lng": -8.7977071
+            }
+          },
+          "location": {
+            "lat": 39.5526081,
+            "lng": -8.765693599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5867362,
+              "lng": -8.728747
+            },
+            "southwest": {
+              "lat": 39.5268495,
+              "lng": -8.7977071
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJOU5sYkCZGA0RmMw2kSs0Kjc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7967595,
+              "lng": -9.089635999999999
+            },
+            "southwest": {
+              "lat": 38.6913994,
+              "lng": -9.2298356
+            }
+          },
+          "location": {
+            "lat": 38.7222524,
+            "lng": -9.1393366
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7967595,
+              "lng": -9.089635999999999
+            },
+            "southwest": {
+              "lat": 38.6913994,
+              "lng": -9.2298356
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJO_PkYRozGQ0R0DaQ5L3rAAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

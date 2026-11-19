@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova de milfontes, beja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova de Milfontes",
+            "short_name": "Vila Nova de Milfontes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Milfontes",
+            "short_name": "Vila Nova de Milfontes",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Odemira",
+            "short_name": "Odemira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova de Milfontes, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.819871,
+              "lng": -8.6870572
+            },
+            "southwest": {
+              "lat": 37.7178168,
+              "lng": -8.812510099999999
+            }
+          },
+          "location": {
+            "lat": 37.7239951,
+            "lng": -8.7817132
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.819871,
+              "lng": -8.6870572
+            },
+            "southwest": {
+              "lat": 37.7178168,
+              "lng": -8.812510099999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJnVz1nnqhGw0RwDdKZ4p7Qbo",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Beja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.1625867,
+              "lng": -7.6326306
+            },
+            "southwest": {
+              "lat": 37.7764605,
+              "lng": -8.083150999999999
+            }
+          },
+          "location": {
+            "lat": 37.9687786,
+            "lng": -7.872159999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1625867,
+              "lng": -7.6326306
+            },
+            "southwest": {
+              "lat": 37.7764605,
+              "lng": -8.083150999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJp4xxnIZ0Gg0Rqcpgw4o2rFg",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

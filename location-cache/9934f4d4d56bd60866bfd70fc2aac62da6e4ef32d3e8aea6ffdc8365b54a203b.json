@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova da barquinha, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova da Barquinha",
+            "short_name": "Vila Nova da Barquinha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova da Barquinha",
+            "short_name": "Vila Nova da Barquinha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova da Barquinha",
+            "short_name": "Vila Nova da Barquinha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova da Barquinha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4820876,
+              "lng": -8.393301
+            },
+            "southwest": {
+              "lat": 39.4517779,
+              "lng": -8.4435887
+            }
+          },
+          "location": {
+            "lat": 39.4590031,
+            "lng": -8.4320452
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4820876,
+              "lng": -8.393301
+            },
+            "southwest": {
+              "lat": 39.4517779,
+              "lng": -8.4435887
+            }
+          }
+        },
+        "place_id": "ChIJOe38zadjGA0RbwLMAP26cIU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova da Barquinha",
+            "short_name": "Vila Nova da Barquinha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova da Barquinha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.5210058,
+              "lng": -8.3270951
+            },
+            "southwest": {
+              "lat": 39.4470456,
+              "lng": -8.4677473
+            }
+          },
+          "location": {
+            "lat": 39.4801445,
+            "lng": -8.4293891
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5210058,
+              "lng": -8.3270951
+            },
+            "southwest": {
+              "lat": 39.4470456,
+              "lng": -8.4677473
+            }
+          }
+        },
+        "place_id": "ChIJ0aPuRlNiGA0RK6hUmEQ1zmo",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

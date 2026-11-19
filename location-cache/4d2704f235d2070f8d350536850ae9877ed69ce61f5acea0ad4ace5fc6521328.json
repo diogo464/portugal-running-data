@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila franca das naves, guarda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Franca das Naves",
+            "short_name": "Vila Franca das Naves",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vila Franca das Naves e Feital",
+            "short_name": "União das freguesias de Vila Franca das Naves e Feital",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Trancoso",
+            "short_name": "Trancoso",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Franca das Naves, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7448955,
+              "lng": -7.239111100000001
+            },
+            "southwest": {
+              "lat": 40.7029493,
+              "lng": -7.285003199999999
+            }
+          },
+          "location": {
+            "lat": 40.7253644,
+            "lng": -7.2591249
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7448955,
+              "lng": -7.239111100000001
+            },
+            "southwest": {
+              "lat": 40.7029493,
+              "lng": -7.285003199999999
+            }
+          }
+        },
+        "place_id": "ChIJqQ5eSVPtPA0RRfZY5c7-YJs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

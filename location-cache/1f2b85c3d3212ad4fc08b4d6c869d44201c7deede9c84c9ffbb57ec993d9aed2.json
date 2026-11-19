@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cercal do alentejo, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cercal",
+            "short_name": "Cercal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cercal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.9045037,
+              "lng": -8.565458399999999
+            },
+            "southwest": {
+              "lat": 37.7493932,
+              "lng": -8.735725799999999
+            }
+          },
+          "location": {
+            "lat": 37.8005245,
+            "lng": -8.6719946
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.9045037,
+              "lng": -8.565458399999999
+            },
+            "southwest": {
+              "lat": 37.7493932,
+              "lng": -8.735725799999999
+            }
+          }
+        },
+        "place_id": "ChIJq1Kmqm6lGw0RylG_u2SkDQQ",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

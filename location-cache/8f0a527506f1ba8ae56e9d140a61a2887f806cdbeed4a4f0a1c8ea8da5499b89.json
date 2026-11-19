@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vendas novas, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vendas Novas",
+            "short_name": "Vendas Novas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vendas Novas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7546045,
+              "lng": -8.3782395
+            },
+            "southwest": {
+              "lat": 38.5421163,
+              "lng": -8.6584678
+            }
+          },
+          "location": {
+            "lat": 38.6540819,
+            "lng": -8.550128299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7546045,
+              "lng": -8.3782395
+            },
+            "southwest": {
+              "lat": 38.5421163,
+              "lng": -8.6584678
+            }
+          }
+        },
+        "place_id": "ChIJKwYMjRp1GQ0RcDOQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

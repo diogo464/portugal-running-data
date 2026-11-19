@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "peva, moimenta da beira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Peva e Segões",
+            "short_name": "União das freguesias de Peva e Segões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moimenta da Beira",
+            "short_name": "Moimenta da Beira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Peva e Segões, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9323726,
+              "lng": -7.644658
+            },
+            "southwest": {
+              "lat": 40.8535709,
+              "lng": -7.716126999999999
+            }
+          },
+          "location": {
+            "lat": 40.8717714,
+            "lng": -7.691624500000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9323726,
+              "lng": -7.644658
+            },
+            "southwest": {
+              "lat": 40.8535709,
+              "lng": -7.716126999999999
+            }
+          }
+        },
+        "place_id": "ChIJOQuhOWmuPA0RoDCR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

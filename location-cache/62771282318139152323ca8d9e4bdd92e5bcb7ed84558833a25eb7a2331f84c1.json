@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lourinhã, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lourinhã",
+            "short_name": "Lourinhã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Lourinhã e Atalaia",
+            "short_name": "União das freguesias de Lourinhã e Atalaia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lourinhã",
+            "short_name": "Lourinhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lourinhã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.292896,
+              "lng": -9.2437153
+            },
+            "southwest": {
+              "lat": 39.2141883,
+              "lng": -9.3430049
+            }
+          },
+          "location": {
+            "lat": 39.2425234,
+            "lng": -9.3132718
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.292896,
+              "lng": -9.2437153
+            },
+            "southwest": {
+              "lat": 39.2141883,
+              "lng": -9.3430049
+            }
+          }
+        },
+        "place_id": "ChIJ4RpKTWo2Hw0RI5CL2x_d4vg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

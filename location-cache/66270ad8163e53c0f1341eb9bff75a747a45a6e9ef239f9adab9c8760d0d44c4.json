@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "viana do castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Viana do Castelo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.8297078,
+              "lng": -8.642059500000002
+            },
+            "southwest": {
+              "lat": 41.6063805,
+              "lng": -8.881058300000001
+            }
+          },
+          "location": {
+            "lat": 41.723447,
+            "lng": -8.770147
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8297078,
+              "lng": -8.642059500000002
+            },
+            "southwest": {
+              "lat": 41.6063805,
+              "lng": -8.881058300000001
+            }
+          }
+        },
+        "place_id": "ChIJVxYzmC22JQ0Rw73vQV45ITI",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

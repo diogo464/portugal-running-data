@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cinfães, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cinfães",
+            "short_name": "Cinfães",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cinfães",
+            "short_name": "Cinfães",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cinfães",
+            "short_name": "Cinfães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cinfães, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.08218919999999,
+              "lng": -8.083439
+            },
+            "southwest": {
+              "lat": 41.0666066,
+              "lng": -8.107230699999999
+            }
+          },
+          "location": {
+            "lat": 41.0723718,
+            "lng": -8.0891935
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.08218919999999,
+              "lng": -8.083439
+            },
+            "southwest": {
+              "lat": 41.0666066,
+              "lng": -8.107230699999999
+            }
+          }
+        },
+        "place_id": "ChIJQ-DhLoGhJA0R4yLcY88O1Js",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

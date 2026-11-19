@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fermentelos, águeda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fermentelos",
+            "short_name": "Fermentelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fermentelos",
+            "short_name": "Fermentelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fermentelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5805454,
+              "lng": -8.502265699999999
+            },
+            "southwest": {
+              "lat": 40.5501375,
+              "lng": -8.5581519
+            }
+          },
+          "location": {
+            "lat": 40.5687114,
+            "lng": -8.5255326
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5805454,
+              "lng": -8.502265699999999
+            },
+            "southwest": {
+              "lat": 40.5501375,
+              "lng": -8.5581519
+            }
+          }
+        },
+        "place_id": "ChIJtb_YfNagIw0Rb41NPlebVaM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

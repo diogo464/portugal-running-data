@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "custóias, matosinhos",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Custóias",
+            "short_name": "Custóias",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Custóias, Leça do Balio e Guifões",
+            "short_name": "União das freguesias de Custóias, Leça do Balio e Guifões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Matosinhos",
+            "short_name": "Matosinhos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Custóias, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2265186,
+              "lng": -8.6323174
+            },
+            "southwest": {
+              "lat": 41.1855601,
+              "lng": -8.664771
+            }
+          },
+          "location": {
+            "lat": 41.2023934,
+            "lng": -8.6414565
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2265186,
+              "lng": -8.6323174
+            },
+            "southwest": {
+              "lat": 41.1855601,
+              "lng": -8.664771
+            }
+          }
+        },
+        "place_id": "ChIJt9babgFmJA0RsX4D7BWMwvU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "igreja do imaculado coração de maria, funchal, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "11",
+            "short_name": "11",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua da Levada de Santa Luzia",
+            "short_name": "Rua da Levada de St. Luzia",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Funchal",
+            "short_name": "Funchal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Imaculado Coração de Maria",
+            "short_name": "Imaculado Coração de Maria",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Funchal",
+            "short_name": "Funchal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "9050-217",
+            "short_name": "9050-217",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Rua da Levada de St. Luzia 11, 9050-217 Funchal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 32.661581,
+            "lng": -16.9151657
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 32.6628597802915,
+              "lng": -16.91375756970849
+            },
+            "southwest": {
+              "lat": 32.6601618197085,
+              "lng": -16.9164555302915
+            }
+          }
+        },
+        "place_id": "ChIJE3qjIN9fYAwR5xxy__9gPq8",
+        "plus_code": {
+          "compound_code": "M36M+JW Funchal, Portugal",
+          "global_code": "8C45M36M+JW"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "oliveira do hospital, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Oliveira do Hospital",
+            "short_name": "Oliveira do Hospital",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Oliveira do Hospital e São Paio de Gramaços",
+            "short_name": "União das freguesias de Oliveira do Hospital e São Paio de Gramaços",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira do Hospital",
+            "short_name": "Oliveira do Hospital",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Oliveira do Hospital, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3766873,
+              "lng": -7.8318878
+            },
+            "southwest": {
+              "lat": 40.3318792,
+              "lng": -7.8767847
+            }
+          },
+          "location": {
+            "lat": 40.3608614,
+            "lng": -7.862203200000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3766873,
+              "lng": -7.8318878
+            },
+            "southwest": {
+              "lat": 40.3318792,
+              "lng": -7.8767847
+            }
+          }
+        },
+        "place_id": "ChIJibZBbe7VIg0RuuqGFr9jhcA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

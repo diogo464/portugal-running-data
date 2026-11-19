@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "carrazeda de ansiães, bragança",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Carrazeda de Ansiães",
+            "short_name": "Carrazeda de Ansiães",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Carrazeda de Ansiães",
+            "short_name": "Carrazeda de Ansiães",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Carrazeda de Ansiães",
+            "short_name": "Carrazeda de Ansiães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Carrazeda de Ansiães, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2684316,
+              "lng": -7.2796011
+            },
+            "southwest": {
+              "lat": 41.2252522,
+              "lng": -7.320323399999999
+            }
+          },
+          "location": {
+            "lat": 41.2428631,
+            "lng": -7.307555700000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2684316,
+              "lng": -7.2796011
+            },
+            "southwest": {
+              "lat": 41.2252522,
+              "lng": -7.320323399999999
+            }
+          }
+        },
+        "place_id": "ChIJGeCZ0a1vOw0R2KCSQEoBfEk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

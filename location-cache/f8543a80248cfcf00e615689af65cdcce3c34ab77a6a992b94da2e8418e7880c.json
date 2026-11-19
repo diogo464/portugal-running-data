@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "agroal, ourém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Agroal",
+            "short_name": "Agroal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Freixianda, Ribeira do Fárrio e Formigais",
+            "short_name": "União das freguesias de Freixianda, Ribeira do Fárrio e Formigais",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Agroal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.67754499999999,
+            "lng": -8.431096
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.67889398029149,
+              "lng": -8.429747019708499
+            },
+            "southwest": {
+              "lat": 39.67619601970849,
+              "lng": -8.432444980291503
+            }
+          }
+        },
+        "place_id": "ChIJoxQpZtSBIg0R11T0JpOPJ6E",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

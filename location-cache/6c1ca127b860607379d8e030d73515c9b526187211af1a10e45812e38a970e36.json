@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo militar de santa margarida, abrantes",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Margarida da Coutada",
+            "short_name": "Santa Margarida da Coutada",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Constância",
+            "short_name": "Constância",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Margarida da Coutada, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.44596749999999,
+            "lng": -8.2962931
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4472944302915,
+              "lng": -8.294921219708497
+            },
+            "southwest": {
+              "lat": 39.4445964697085,
+              "lng": -8.297619180291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJleY9S05vGA0RJytMKvk4UeQ",
+        "plus_code": {
+          "compound_code": "CPW3+9F Tramagal, Portugal",
+          "global_code": "8CFHCPW3+9F"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

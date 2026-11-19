@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são vicente ferreira, ponta delgada, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Vicente de Ferreira",
+            "short_name": "São Vicente de Ferreira",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Vicente Ferreira",
+            "short_name": "São Vicente Ferreira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Vicente Ferreira",
+            "short_name": "São Vicente Ferreira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponta Delgada",
+            "short_name": "Ponta Delgada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Vicente de Ferreira, São Vicente Ferreira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.817552,
+            "lng": -25.66905
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.8189009802915,
+              "lng": -25.6677010197085
+            },
+            "southwest": {
+              "lat": 37.8162030197085,
+              "lng": -25.6703989802915
+            }
+          }
+        },
+        "place_id": "ChIJ8yAcfrYsQwsR0LfZwDufe7g",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

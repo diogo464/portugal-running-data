@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santa luzia, beja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Beja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.1625867,
+              "lng": -7.6326306
+            },
+            "southwest": {
+              "lat": 37.7764605,
+              "lng": -8.083150999999999
+            }
+          },
+          "location": {
+            "lat": 37.9687786,
+            "lng": -7.872159999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1625867,
+              "lng": -7.6326306
+            },
+            "southwest": {
+              "lat": 37.7764605,
+              "lng": -8.083150999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJp4xxnIZ0Gg0Rqcpgw4o2rFg",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Luzia",
+            "short_name": "Santa Luzia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Luzia",
+            "short_name": "Santa Luzia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourique",
+            "short_name": "Ourique",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Luzia, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.7689335,
+              "lng": -8.358514999999999
+            },
+            "southwest": {
+              "lat": 37.6881579,
+              "lng": -8.466776
+            }
+          },
+          "location": {
+            "lat": 37.7329391,
+            "lng": -8.385532
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.7689335,
+              "lng": -8.358514999999999
+            },
+            "southwest": {
+              "lat": 37.6881579,
+              "lng": -8.466776
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJH1OreiVUGg0R5XGTXA14F3M",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

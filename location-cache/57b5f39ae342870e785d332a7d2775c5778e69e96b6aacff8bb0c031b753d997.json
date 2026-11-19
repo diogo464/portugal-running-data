@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "igreja paroquial de são félix, são pedro do sul, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Félix",
+            "short_name": "São Félix",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Félix",
+            "short_name": "São Félix",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Pedro do Sul",
+            "short_name": "São Pedro do Sul",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Félix, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7859922,
+            "lng": -8.052586699999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.78739908029149,
+              "lng": -8.051194769708497
+            },
+            "southwest": {
+              "lat": 40.7847011197085,
+              "lng": -8.053892730291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ_wWU145DIw0RSBvdAOYBu4k",
+        "plus_code": {
+          "compound_code": "QWPW+9X São Félix, Portugal",
+          "global_code": "8CGHQWPW+9X"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

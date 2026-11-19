@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santa cruz, torres vedras",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Cruz",
+            "short_name": "Santa Cruz",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Silveira",
+            "short_name": "Silveira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Silveira",
+            "short_name": "Silveira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2560-498",
+            "short_name": "2560-498",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Cruz, 2560-498 Silveira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.1340863,
+            "lng": -9.3814444
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1354352802915,
+              "lng": -9.380095419708498
+            },
+            "southwest": {
+              "lat": 39.1327373197085,
+              "lng": -9.382793380291503
+            }
+          }
+        },
+        "place_id": "ChIJXV00g4M6Hw0RfGbsn014wsM",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "berlim, alemanha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Berlim",
+            "short_name": "Berlim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Kreisfreie Stadt Berlin",
+            "short_name": "Kreisfreie Stadt Berlin",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Berlim",
+            "short_name": "BE",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alemanha",
+            "short_name": "DE",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Berlim, Alemanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 52.6755077,
+              "lng": 13.7611593
+            },
+            "southwest": {
+              "lat": 52.3382456,
+              "lng": 13.0883476
+            }
+          },
+          "location": {
+            "lat": 52.52000659999999,
+            "lng": 13.404954
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 52.6755077,
+              "lng": 13.7611593
+            },
+            "southwest": {
+              "lat": 52.3382456,
+              "lng": 13.0883476
+            }
+          }
+        },
+        "place_id": "ChIJAVkDPzdOqEcRcDteW0YgIQQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "louro, vila nova de famalicão",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Louro",
+            "short_name": "Louro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Louro",
+            "short_name": "Louro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Louro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.44648249999999,
+              "lng": -8.5257788
+            },
+            "southwest": {
+              "lat": 41.4189871,
+              "lng": -8.5581544
+            }
+          },
+          "location": {
+            "lat": 41.4371338,
+            "lng": -8.5500416
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.44648249999999,
+              "lng": -8.5257788
+            },
+            "southwest": {
+              "lat": 41.4189871,
+              "lng": -8.5581544
+            }
+          }
+        },
+        "place_id": "ChIJ7af6U8xZJA0RpGz5svex6dY",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

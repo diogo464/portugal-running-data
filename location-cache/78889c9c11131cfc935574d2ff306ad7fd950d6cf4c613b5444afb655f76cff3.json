@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "almargem do bispo, sintra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Almargem do Bispo",
+            "short_name": "Almargem do Bpo.",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar",
+            "short_name": "União das freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2715-311",
+            "short_name": "2715-311",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "2715-311 Almargem do Bpo., Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8938314,
+              "lng": -9.2305836
+            },
+            "southwest": {
+              "lat": 38.8043266,
+              "lng": -9.3029988
+            }
+          },
+          "location": {
+            "lat": 38.8484282,
+            "lng": -9.2694885
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8938314,
+              "lng": -9.2305836
+            },
+            "southwest": {
+              "lat": 38.8043266,
+              "lng": -9.3029988
+            }
+          }
+        },
+        "place_id": "ChIJRWMgmd7THg0RfWI9cHg4V7Q",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

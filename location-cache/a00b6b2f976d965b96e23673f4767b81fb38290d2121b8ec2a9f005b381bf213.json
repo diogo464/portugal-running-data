@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "request": {
+    "address": "passeio das dunas, vilamoura",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Passeio das Dunas",
+            "short_name": "Passeio das Dunas",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Quarteira",
+            "short_name": "Quarteira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Quarteira",
+            "short_name": "Quarteira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8125-301",
+            "short_name": "8125-301",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Passeio das Dunas, 8125-301 Quarteira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.0708435,
+            "lng": -8.1110487
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0722210802915,
+              "lng": -8.109715669708498
+            },
+            "southwest": {
+              "lat": 37.0695231197085,
+              "lng": -8.112413630291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJl14S9B61Gg0RgiTFTVKjhnI",
+        "plus_code": {
+          "compound_code": "3VCQ+8H Quarteira, Portugal",
+          "global_code": "8C9H3VCQ+8H"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

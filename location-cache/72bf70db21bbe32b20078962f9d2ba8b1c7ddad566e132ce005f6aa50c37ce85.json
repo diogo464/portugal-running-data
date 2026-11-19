@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "penina, faro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Penina",
+            "short_name": "Penina",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União de freguesias de Querença, Tôr e Benafim",
+            "short_name": "União de freguesias de Querença, Tôr e Benafim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Penina, Loulé, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.2502961,
+            "lng": -8.1147206
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.2516450802915,
+              "lng": -8.113371619708499
+            },
+            "southwest": {
+              "lat": 37.2489471197085,
+              "lng": -8.116069580291503
+            }
+          }
+        },
+        "place_id": "ChIJ1WENiJO4Gg0RgXE0ipc9Gfo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

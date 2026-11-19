@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de futebol dos montinhos dos pegos (coruche), santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Coruche",
+            "short_name": "Coruche",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Coruche, Fajarda e Erra",
+            "short_name": "União das freguesias de Coruche, Fajarda e Erra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coruche",
+            "short_name": "Coruche",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Coruche, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.9535306,
+            "lng": -8.4923071
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.95503188029151,
+              "lng": -8.490836119708497
+            },
+            "southwest": {
+              "lat": 38.95233391970851,
+              "lng": -8.493534080291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJq6qqd5kAGQ0RmSifsz-df8k",
+        "plus_code": {
+          "compound_code": "XG35+C3 Coruche, Portugal",
+          "global_code": "8CCHXG35+C3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

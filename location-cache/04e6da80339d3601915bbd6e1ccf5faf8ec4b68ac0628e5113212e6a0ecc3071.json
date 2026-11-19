@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "barcelos, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Barcelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5437254,
+              "lng": -8.6061158
+            },
+            "southwest": {
+              "lat": 41.5247734,
+              "lng": -8.6530157
+            }
+          },
+          "location": {
+            "lat": 41.5335052,
+            "lng": -8.619289199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5437254,
+              "lng": -8.6061158
+            },
+            "southwest": {
+              "lat": 41.5247734,
+              "lng": -8.6530157
+            }
+          }
+        },
+        "place_id": "ChIJFReJTzNSJA0Rbkd_Y9s_sbs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pataias, alcobaça",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alcobaça, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.56001080000001,
+              "lng": -8.9514759
+            },
+            "southwest": {
+              "lat": 39.5074697,
+              "lng": -8.9942213
+            }
+          },
+          "location": {
+            "lat": 39.5503343,
+            "lng": -8.9730531
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.56001080000001,
+              "lng": -8.9514759
+            },
+            "southwest": {
+              "lat": 39.5074697,
+              "lng": -8.9942213
+            }
+          }
+        },
+        "place_id": "ChIJDxLPS8qlGA0Rk5T5ZnW2A3w",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

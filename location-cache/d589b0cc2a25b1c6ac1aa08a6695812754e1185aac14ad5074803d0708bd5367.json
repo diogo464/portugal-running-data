@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão de festas, vila chã de ourique, cartaxo, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Chã de Ourique",
+            "short_name": "Vila Chã de Ourique",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Chã de Ourique",
+            "short_name": "Vila Chã de Ourique",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cartaxo",
+            "short_name": "Cartaxo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Chã de Ourique, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2117472,
+              "lng": -8.7044078
+            },
+            "southwest": {
+              "lat": 39.1340455,
+              "lng": -8.798041999999999
+            }
+          },
+          "location": {
+            "lat": 39.1728489,
+            "lng": -8.7536237
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2117472,
+              "lng": -8.7044078
+            },
+            "southwest": {
+              "lat": 39.1340455,
+              "lng": -8.798041999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJn63gJbzoGA0RbOeUh71Ud6g",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "airó, barcelos",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Airó",
+            "short_name": "Airó",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Airó, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5236479,
+              "lng": -8.541527199999999
+            },
+            "southwest": {
+              "lat": 41.503019,
+              "lng": -8.5719364
+            }
+          },
+          "location": {
+            "lat": 41.52105239999999,
+            "lng": -8.5469765
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5236479,
+              "lng": -8.541527199999999
+            },
+            "southwest": {
+              "lat": 41.503019,
+              "lng": -8.5719364
+            }
+          }
+        },
+        "place_id": "ChIJ7T70A6RWJA0RAGyQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

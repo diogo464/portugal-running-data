@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "bairro, famalicão",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vila Nova de Famalicão e Calendário",
+            "short_name": "União das freguesias de Vila Nova de Famalicão e Calendário",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova de Famalicão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4256435,
+              "lng": -8.5138502
+            },
+            "southwest": {
+              "lat": 41.4031551,
+              "lng": -8.5304667
+            }
+          },
+          "location": {
+            "lat": 41.4116818,
+            "lng": -8.5224051
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4256435,
+              "lng": -8.5138502
+            },
+            "southwest": {
+              "lat": 41.4031551,
+              "lng": -8.5304667
+            }
+          }
+        },
+        "place_id": "ChIJf2S5E1xYJA0RM_IDcSzNiTk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Bairro",
+            "short_name": "Bairro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bairro",
+            "short_name": "Bairro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Bairro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3834769,
+              "lng": -8.4113601
+            },
+            "southwest": {
+              "lat": 41.3626979,
+              "lng": -8.4417895
+            }
+          },
+          "location": {
+            "lat": 41.373586,
+            "lng": -8.4276787
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3834769,
+              "lng": -8.4113601
+            },
+            "southwest": {
+              "lat": 41.3626979,
+              "lng": -8.4417895
+            }
+          }
+        },
+        "place_id": "ChIJq10KnZ32JA0RoH-Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

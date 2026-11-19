@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vimioso, bragança",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vimioso",
+            "short_name": "Vimioso",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vimioso",
+            "short_name": "Vimioso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vimioso",
+            "short_name": "Vimioso",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vimioso, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5988334,
+              "lng": -6.5159867
+            },
+            "southwest": {
+              "lat": 41.5716112,
+              "lng": -6.5409659
+            }
+          },
+          "location": {
+            "lat": 41.5844451,
+            "lng": -6.529121099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5988334,
+              "lng": -6.5159867
+            },
+            "southwest": {
+              "lat": 41.5716112,
+              "lng": -6.5409659
+            }
+          }
+        },
+        "place_id": "ChIJJfnFQI_QOw0RJNcHN9-0ecc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

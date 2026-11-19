@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são francisco da serra, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Francisco da Serra",
+            "short_name": "São Francisco da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Francisco da Serra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.1269489,
+              "lng": -8.591922
+            },
+            "southwest": {
+              "lat": 38.0445859,
+              "lng": -8.736423799999999
+            }
+          },
+          "location": {
+            "lat": 38.0911325,
+            "lng": -8.671060299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1269489,
+              "lng": -8.591922
+            },
+            "southwest": {
+              "lat": 38.0445859,
+              "lng": -8.736423799999999
+            }
+          }
+        },
+        "place_id": "ChIJpdke7fnFGw0R74b-hHP2zUE",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

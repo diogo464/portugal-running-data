@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "satão, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sátão",
+            "short_name": "Sátão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sátão",
+            "short_name": "Sátão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sátão",
+            "short_name": "Sátão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sátão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7765931,
+              "lng": -7.721021299999999
+            },
+            "southwest": {
+              "lat": 40.715108,
+              "lng": -7.7755097
+            }
+          },
+          "location": {
+            "lat": 40.7423572,
+            "lng": -7.732120099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7765931,
+              "lng": -7.721021299999999
+            },
+            "southwest": {
+              "lat": 40.715108,
+              "lng": -7.7755097
+            }
+          }
+        },
+        "place_id": "ChIJKVNcgvq0PA0RMnCE6S60a_M",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

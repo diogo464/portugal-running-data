@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "calvaria, porto de mós",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estrada da Calvaria",
+            "short_name": "Estr. da Calvaria",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Calvaria de Cima",
+            "short_name": "Calvaria de Cima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Estr. da Calvaria, Porto de Mós, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.63391920000002,
+              "lng": -8.854295999999998
+            },
+            "southwest": {
+              "lat": 39.62837659999997,
+              "lng": -8.8608992
+            }
+          },
+          "location": {
+            "lat": 39.6310581,
+            "lng": -8.8585666
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.63391920000002,
+              "lng": -8.854295999999998
+            },
+            "southwest": {
+              "lat": 39.62837659999997,
+              "lng": -8.8608992
+            }
+          }
+        },
+        "place_id": "EipFc3RyLiBkYSBDYWx2YXJpYSwgUG9ydG8gZGUgTcOzcywgUG9ydHVnYWwiLiosChQKEglhd4jYcqAYDRHXHKboayLtZhIUChIJFXQaxSygGA0RgNyQ5L3rAAU",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

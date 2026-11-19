@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castêlo da maia, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castêlo da Maia",
+            "short_name": "Castêlo da Maia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gemunde",
+            "short_name": "Gemunde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Maia",
+            "short_name": "Maia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4475-076",
+            "short_name": "4475-076",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "4475-076 Castêlo da Maia, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.2634682,
+            "lng": -8.6152492
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.26481718029149,
+              "lng": -8.613900219708498
+            },
+            "southwest": {
+              "lat": 41.2621192197085,
+              "lng": -8.6165981802915
+            }
+          }
+        },
+        "place_id": "ChIJFZp00J9nJA0RP5NRZvr9gNk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

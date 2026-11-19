@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castelo de penedono, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Penedono",
+            "short_name": "Penedono",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Penedono e Granja",
+            "short_name": "União das freguesias de Penedono e Granja",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penedono",
+            "short_name": "Penedono",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Penedono, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.989973,
+            "lng": -7.393869899999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9911540302915,
+              "lng": -7.392310169708497
+            },
+            "southwest": {
+              "lat": 40.9884560697085,
+              "lng": -7.395008130291502
+            }
+          }
+        },
+        "place_id": "ChIJo6cRa-KePA0RIEgDIPTB8i4",
+        "plus_code": {
+          "compound_code": "XJQ4+XF Penedono, Portugal",
+          "global_code": "8CGJXJQ4+XF"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

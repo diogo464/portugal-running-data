@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça dos restauradores, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça dos Restauradores",
+            "short_name": "Praça dos Restauradores",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria Maior",
+            "short_name": "Santa Maria Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1250-001",
+            "short_name": "1250-001",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça dos Restauradores, 1250-001 Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7159106,
+              "lng": -9.1410968
+            },
+            "southwest": {
+              "lat": 38.7156266,
+              "lng": -9.141421099999999
+            }
+          },
+          "location": {
+            "lat": 38.7157819,
+            "lng": -9.1412387
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.71711758029151,
+              "lng": -9.139909969708498
+            },
+            "southwest": {
+              "lat": 38.71441961970851,
+              "lng": -9.1426079302915
+            }
+          }
+        },
+        "place_id": "ChIJn8p634AzGQ0RT9bdPSe-EwI",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

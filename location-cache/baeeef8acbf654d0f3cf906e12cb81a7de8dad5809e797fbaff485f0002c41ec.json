@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque desportivo de penafiel, penafiel, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "582",
+            "short_name": "582",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "CM1293",
+            "short_name": "CM1293",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Marecos",
+            "short_name": "Marecos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4560",
+            "short_name": "4560",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "CM1293 582, 4560 Marecos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1909251,
+            "lng": -8.2933936
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1920499802915,
+              "lng": -8.292122819708496
+            },
+            "southwest": {
+              "lat": 41.1893520197085,
+              "lng": -8.2948207802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ_ShYDQCRJA0REBxoJWs9pAY",
+        "plus_code": {
+          "compound_code": "5PR4+9J Marecos, Portugal",
+          "global_code": "8CHH5PR4+9J"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

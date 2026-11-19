@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "nespereira, gouveia",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Nespereira",
+            "short_name": "Nespereira",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gouveia",
+            "short_name": "Gouveia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nespereira",
+            "short_name": "Nespereira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gouveia",
+            "short_name": "Gouveia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6290-205",
+            "short_name": "6290-205",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Nespereira, 6290-205 Gouveia, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.5167939,
+            "lng": -7.6092928
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.51814288029149,
+              "lng": -7.607943819708498
+            },
+            "southwest": {
+              "lat": 40.51544491970849,
+              "lng": -7.610641780291503
+            }
+          }
+        },
+        "place_id": "ChIJFVMUJZ3aPA0RFGjorxuZQk0",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

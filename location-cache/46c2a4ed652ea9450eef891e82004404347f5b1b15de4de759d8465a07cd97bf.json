@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vigo, espanha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vigo",
+            "short_name": "Vigo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vigo",
+            "short_name": "Vigo",
+            "types": [
+              "administrative_area_level_4",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pontevedra",
+            "short_name": "PO",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vigo, Pontevedra, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.2621592,
+              "lng": -8.672200799999999
+            },
+            "southwest": {
+              "lat": 42.1900191,
+              "lng": -8.778651
+            }
+          },
+          "location": {
+            "lat": 42.24059889999999,
+            "lng": -8.7207268
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 42.2621592,
+              "lng": -8.672200799999999
+            },
+            "southwest": {
+              "lat": 42.1900191,
+              "lng": -8.778651
+            }
+          }
+        },
+        "place_id": "ChIJk8GyYRRiLw0Rn9RLF60dRHs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

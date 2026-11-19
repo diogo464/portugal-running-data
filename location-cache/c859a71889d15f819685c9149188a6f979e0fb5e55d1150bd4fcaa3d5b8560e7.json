@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "peniche, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Peniche, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4210646,
+              "lng": -9.3576298
+            },
+            "southwest": {
+              "lat": 39.3480666,
+              "lng": -9.517028999999999
+            }
+          },
+          "location": {
+            "lat": 39.3603291,
+            "lng": -9.387622
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4210646,
+              "lng": -9.3576298
+            },
+            "southwest": {
+              "lat": 39.3480666,
+              "lng": -9.517028999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJRaEFmMRFHw0R82uVoJb1yiY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

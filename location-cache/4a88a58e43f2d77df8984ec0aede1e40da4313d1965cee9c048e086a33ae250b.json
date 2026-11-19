@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tapada militar de mafra (campo dos plátanos), mafra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua General Norton de Matos",
+            "short_name": "R. Gen. Norton de Matos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2640-507",
+            "short_name": "2640-507",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Gen. Norton de Matos 1, 2640-507 Mafra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.941629,
+            "lng": -9.328316000000001
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9429026302915,
+              "lng": -9.327208769708498
+            },
+            "southwest": {
+              "lat": 38.9402046697085,
+              "lng": -9.329906730291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJW9B4JQDXHg0R50UWryn9XXY",
+        "plus_code": {
+          "compound_code": "WMRC+MM Mafra, Portugal",
+          "global_code": "8CCGWMRC+MM"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

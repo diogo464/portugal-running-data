@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio municipal da branca, vila da branca, albergaria-a-velha, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "15",
+            "short_name": "15",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua do Vale de Égua",
+            "short_name": "R. do Vale de Égua",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Branca",
+            "short_name": "Branca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albergaria-a-Velha",
+            "short_name": "Albergaria-a-Velha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Vale de Égua 15, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7489511,
+            "lng": -8.4855018
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7504455802915,
+              "lng": -8.484456219708498
+            },
+            "southwest": {
+              "lat": 40.74774761970851,
+              "lng": -8.487154180291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ8SGTlIqdIw0RmJDpqq3b92k",
+        "plus_code": {
+          "compound_code": "PGX7+HQ Pinheiro da Bemposta, Portugal",
+          "global_code": "8CGHPGX7+HQ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

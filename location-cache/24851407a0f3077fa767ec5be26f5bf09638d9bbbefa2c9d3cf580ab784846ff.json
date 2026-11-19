@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "request": {
+    "address": "instalações da lusical, alcanede, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alcanede",
+            "short_name": "Alcanede",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcanede",
+            "short_name": "Alcanede",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2025-201",
+            "short_name": "2025-201",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "2025-201 Alcanede, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.4486274,
+            "lng": -8.848175000000001
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4498645802915,
+              "lng": -8.8468962697085
+            },
+            "southwest": {
+              "lat": 39.4471666197085,
+              "lng": -8.849594230291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJScNPwxCWGA0R7mUlxexrr5k",
+        "plus_code": {
+          "compound_code": "C5X2+FP Alcanede, Portugal",
+          "global_code": "8CFHC5X2+FP"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "store"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_4",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pará",
+            "short_name": "PA",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Brasil",
+            "short_name": "BR",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santarém, PA, Brasil",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": -2.4058051,
+              "lng": -54.6687524
+            },
+            "southwest": {
+              "lat": -2.4973763,
+              "lng": -54.806725
+            }
+          },
+          "location": {
+            "lat": -2.4406918,
+            "lng": -54.7136192
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": -2.4058051,
+              "lng": -54.6687524
+            },
+            "southwest": {
+              "lat": -2.4973763,
+              "lng": -54.806725
+            }
+          }
+        },
+        "place_id": "ChIJ1UqwPCH5iJIRR9Zn150_voA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santarém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.5568946
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.899447499999999
+            }
+          },
+          "location": {
+            "lat": 39.2848804,
+            "lng": -8.704075
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.5568946
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.899447499999999
+            }
+          }
+        },
+        "place_id": "ChIJw7IlYcvsGA0RYDqQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

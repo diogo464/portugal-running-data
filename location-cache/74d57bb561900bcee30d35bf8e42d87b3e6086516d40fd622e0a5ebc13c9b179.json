@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arrimal, porto de mós",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arrimal",
+            "short_name": "Arrimal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arrimal",
+            "short_name": "Arrimal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Arrimal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.5354043,
+              "lng": -8.854638699999999
+            },
+            "southwest": {
+              "lat": 39.4652509,
+              "lng": -8.9044448
+            }
+          },
+          "location": {
+            "lat": 39.4869989,
+            "lng": -8.881981699999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5354043,
+              "lng": -8.854638699999999
+            },
+            "southwest": {
+              "lat": 39.4652509,
+              "lng": -8.9044448
+            }
+          }
+        },
+        "place_id": "ChIJjd2kcyijGA0ROVXW1x0CjWo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

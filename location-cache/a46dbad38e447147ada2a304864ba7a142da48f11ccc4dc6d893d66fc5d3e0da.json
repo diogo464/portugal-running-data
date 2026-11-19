@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova de monsarros, anadia",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova de Monsarros",
+            "short_name": "Vila Nova de Monsarros",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Monsarros",
+            "short_name": "Vila Nova de Monsarros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Anadia",
+            "short_name": "Anadia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova de Monsarros, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.4092995,
+            "lng": -8.397875299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.41064848029149,
+              "lng": -8.396526319708498
+            },
+            "southwest": {
+              "lat": 40.4079505197085,
+              "lng": -8.399224280291502
+            }
+          }
+        },
+        "place_id": "ChIJpZ3VFFUBIw0Rc8Lsp5ZUnR0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

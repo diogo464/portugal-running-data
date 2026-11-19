@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila de campo, valongo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Campo",
+            "short_name": "Campo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Campo",
+            "short_name": "Campo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Campo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1969984,
+              "lng": -8.442039099999999
+            },
+            "southwest": {
+              "lat": 41.1451909,
+              "lng": -8.484331
+            }
+          },
+          "location": {
+            "lat": 41.1825411,
+            "lng": -8.4631866
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1969984,
+              "lng": -8.442039099999999
+            },
+            "southwest": {
+              "lat": 41.1451909,
+              "lng": -8.484331
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJQQKD_8aJJA0RZMeF1pkW7IE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

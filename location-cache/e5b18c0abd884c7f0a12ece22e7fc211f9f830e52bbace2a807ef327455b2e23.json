@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "request": {
+    "address": "coruche, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Coruche",
+            "short_name": "Coruche",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Coruche, Fajarda e Erra",
+            "short_name": "União das freguesias de Coruche, Fajarda e Erra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coruche",
+            "short_name": "Coruche",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Coruche, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.0449064,
+              "lng": -8.3863474
+            },
+            "southwest": {
+              "lat": 38.8293304,
+              "lng": -8.6157197
+            }
+          },
+          "location": {
+            "lat": 38.9596619,
+            "lng": -8.52473
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0449064,
+              "lng": -8.3863474
+            },
+            "southwest": {
+              "lat": 38.8293304,
+              "lng": -8.6157197
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJLUrgjLsAGQ0RcVP9rctYbdk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santarém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.5568946
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.899447499999999
+            }
+          },
+          "location": {
+            "lat": 39.2848804,
+            "lng": -8.704075
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.5568946
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.899447499999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJw7IlYcvsGA0RYDqQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

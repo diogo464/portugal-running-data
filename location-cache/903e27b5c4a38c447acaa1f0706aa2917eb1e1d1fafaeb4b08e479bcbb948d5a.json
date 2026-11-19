@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "strömbron (em frente ao palácio real), estocolmo, suécia, se",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Kungliga slottet",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Södermalm",
+            "short_name": "Södermalm",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Stockholm",
+            "short_name": "Stockholm",
+            "types": [
+              "postal_town"
+            ]
+          },
+          {
+            "long_name": "Stockholms län",
+            "short_name": "Stockholms län",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Suécia",
+            "short_name": "SE",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "107 70",
+            "short_name": "107 70",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Kungliga slottet, 107 70 Stockholm, Suécia",
+        "geometry": {
+          "location": {
+            "lat": 59.3268215,
+            "lng": 18.0717194
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 59.3281397302915,
+              "lng": 18.0734848
+            },
+            "southwest": {
+              "lat": 59.3254417697085,
+              "lng": 18.0696767
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJAUpMflidX0YRNj52SJZ6-b0",
+        "plus_code": {
+          "compound_code": "83GC+PM Estocolmo, Suécia",
+          "global_code": "9FFW83GC+PM"
+        },
+        "types": [
+          "establishment",
+          "museum",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

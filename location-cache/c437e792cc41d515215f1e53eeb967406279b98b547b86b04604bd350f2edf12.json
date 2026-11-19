@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mira, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4627393,
+              "lng": -8.687094499999999
+            },
+            "southwest": {
+              "lat": 40.3710037,
+              "lng": -8.785450599999999
+            }
+          },
+          "location": {
+            "lat": 40.4287977,
+            "lng": -8.738126099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4627393,
+              "lng": -8.687094499999999
+            },
+            "southwest": {
+              "lat": 40.3710037,
+              "lng": -8.785450599999999
+            }
+          }
+        },
+        "place_id": "ChIJ48CixzGxIw0RZxIi4ZpGt9g",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

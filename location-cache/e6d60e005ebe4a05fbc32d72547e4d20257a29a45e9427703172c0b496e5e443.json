@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "seia, guarda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Seia",
+            "short_name": "Seia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Seia, São Romão e Lapa dos Dinheiros",
+            "short_name": "União das freguesias de Seia, São Romão e Lapa dos Dinheiros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seia",
+            "short_name": "Seia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Seia, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4535352,
+              "lng": -7.635612200000001
+            },
+            "southwest": {
+              "lat": 40.3958802,
+              "lng": -7.726713999999999
+            }
+          },
+          "location": {
+            "lat": 40.4148619,
+            "lng": -7.707845000000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4535352,
+              "lng": -7.635612200000001
+            },
+            "southwest": {
+              "lat": 40.3958802,
+              "lng": -7.726713999999999
+            }
+          }
+        },
+        "place_id": "ChIJaxhdbYjWPA0RoAjx9I6PihU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rio de moinhos, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rio de Moinhos",
+            "short_name": "Rio de Moinhos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sátão",
+            "short_name": "Sátão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rio de Moinhos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7299005,
+              "lng": -7.6800563
+            },
+            "southwest": {
+              "lat": 40.6911573,
+              "lng": -7.7286182
+            }
+          },
+          "location": {
+            "lat": 40.7136965,
+            "lng": -7.6967532
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7299005,
+              "lng": -7.6800563
+            },
+            "southwest": {
+              "lat": 40.6911573,
+              "lng": -7.7286182
+            }
+          }
+        },
+        "place_id": "ChIJQ2wEsfy1PA0RQDiR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "macedo de cavaleiros, bragança, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Macedo de Cavaleiros",
+            "short_name": "Macedo de Cavaleiros",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Macedo de Cavaleiros",
+            "short_name": "Macedo de Cavaleiros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Macedo de Cavaleiros",
+            "short_name": "Macedo de Cavaleiros",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Macedo de Cavaleiros, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5673414,
+              "lng": -6.9352403
+            },
+            "southwest": {
+              "lat": 41.513998,
+              "lng": -6.989788
+            }
+          },
+          "location": {
+            "lat": 41.5370005,
+            "lng": -6.9617993
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5673414,
+              "lng": -6.9352403
+            },
+            "southwest": {
+              "lat": 41.513998,
+              "lng": -6.989788
+            }
+          }
+        },
+        "place_id": "ChIJOYF9XqalOw0RyfFJLJS7zDg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

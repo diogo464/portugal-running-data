@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida marginal (estação cp de algés), oeiras, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Marginal",
+            "short_name": "Av. Marginal",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Algés",
+            "short_name": "Algés",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "short_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Marginal, Algés, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.69886940000002,
+              "lng": -9.2272337
+            },
+            "southwest": {
+              "lat": 38.69795079999998,
+              "lng": -9.2363728
+            }
+          },
+          "location": {
+            "lat": 38.6987761,
+            "lng": -9.2318335
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6997590802915,
+              "lng": -9.2272337
+            },
+            "southwest": {
+              "lat": 38.6970611197085,
+              "lng": -9.2363728
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "Eh5Bdi4gTWFyZ2luYWwsIEFsZ8OpcywgUG9ydHVnYWwiLiosChQKEglXO8nT18geDRHLApuQYq1ZAxIUChIJOyaO0n7LHg0RszY1y6rdhFs",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

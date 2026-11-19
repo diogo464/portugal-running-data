@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão da associação recreativa de s. miguel, são miguel de poiares, vila nova de poiares, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "N17",
+            "short_name": "N17",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São Miguel de Poiares",
+            "short_name": "São Miguel de Poiares",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Poiares",
+            "short_name": "Vila Nova de Poiares",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "N17, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.212218,
+            "lng": -8.232082
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.21367378029149,
+              "lng": -8.230879119708497
+            },
+            "southwest": {
+              "lat": 40.2109758197085,
+              "lng": -8.233577080291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJcbRLutTlIg0R4sANKH6zqTQ",
+        "plus_code": {
+          "compound_code": "6Q69+V5 São Miguel de Poiares, Portugal",
+          "global_code": "8CGH6Q69+V5"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "outeiro, viana do castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Outeiro",
+            "short_name": "Outeiro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Outeiro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7903657,
+              "lng": -8.76125
+            },
+            "southwest": {
+              "lat": 41.7347306,
+              "lng": -8.8151783
+            }
+          },
+          "location": {
+            "lat": 41.751304,
+            "lng": -8.785858
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7903657,
+              "lng": -8.76125
+            },
+            "southwest": {
+              "lat": 41.7347306,
+              "lng": -8.8151783
+            }
+          }
+        },
+        "place_id": "ChIJ7V6wk8m5JQ0RoLyQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

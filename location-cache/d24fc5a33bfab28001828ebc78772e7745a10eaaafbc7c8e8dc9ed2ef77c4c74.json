@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "beselga, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Beselga",
+            "short_name": "Beselga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beselga",
+            "short_name": "Beselga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penedono",
+            "short_name": "Penedono",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Beselga, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.9416517,
+            "lng": -7.4270584
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9430006802915,
+              "lng": -7.425709419708498
+            },
+            "southwest": {
+              "lat": 40.94030271970851,
+              "lng": -7.428407380291502
+            }
+          }
+        },
+        "place_id": "ChIJ-driwqKYPA0RtIovIHsneB4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

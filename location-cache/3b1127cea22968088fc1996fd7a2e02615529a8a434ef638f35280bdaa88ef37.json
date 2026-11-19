@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "nápoles, itália",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Nápoles",
+            "short_name": "Nápoles",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nápoles",
+            "short_name": "NA",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Campânia",
+            "short_name": "Campânia",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Nápoles, Itália",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9159323,
+              "lng": 14.3537066
+            },
+            "southwest": {
+              "lat": 40.7912357,
+              "lng": 14.1323039
+            }
+          },
+          "location": {
+            "lat": 40.8517983,
+            "lng": 14.26812
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9159323,
+              "lng": 14.3537066
+            },
+            "southwest": {
+              "lat": 40.7912357,
+              "lng": 14.1323039
+            }
+          }
+        },
+        "place_id": "ChIJmX5sak8IOxMRHRl4O8Es9T0",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

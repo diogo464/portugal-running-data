@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lobão, santa maria da feira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lobão",
+            "short_name": "Lobão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lobão",
+            "short_name": "Lobão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lobão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0013731,
+              "lng": -8.47189
+            },
+            "southwest": {
+              "lat": 40.96434430000001,
+              "lng": -8.512177699999999
+            }
+          },
+          "location": {
+            "lat": 40.9849212,
+            "lng": -8.4890382
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0013731,
+              "lng": -8.47189
+            },
+            "southwest": {
+              "lat": 40.96434430000001,
+              "lng": -8.512177699999999
+            }
+          }
+        },
+        "place_id": "ChIJD52BOuF_JA0RMovxhtzacrk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

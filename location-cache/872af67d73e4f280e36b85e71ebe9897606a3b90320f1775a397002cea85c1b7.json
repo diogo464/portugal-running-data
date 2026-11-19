@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia da barra, ílhavo, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia da Barra",
+            "short_name": "Praia da Barra",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praia da Barra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6438881,
+              "lng": -8.7477824
+            },
+            "southwest": {
+              "lat": 40.6085912,
+              "lng": -8.7567959
+            }
+          },
+          "location": {
+            "lat": 40.6288024,
+            "lng": -8.7501818
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6438881,
+              "lng": -8.7477824
+            },
+            "southwest": {
+              "lat": 40.6085912,
+              "lng": -8.7567959
+            }
+          }
+        },
+        "place_id": "ChIJ7_tq2_2VIw0Rz3yHAAPX8Wc",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

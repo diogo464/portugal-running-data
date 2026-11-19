@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arcozelo da serra, guarda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Doutor Sílvio Gomes Henriques",
+            "short_name": "R. Dr. Sílvio Gomes Henriques",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Arcozelo da Serra",
+            "short_name": "Arcozelo da Serra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arcozelo",
+            "short_name": "Arcozelo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gouveia",
+            "short_name": "Gouveia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6290-051",
+            "short_name": "6290-051",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Dr. Sílvio Gomes Henriques 1, 6290-051 Arcozelo da Serra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.5404339,
+            "lng": -7.626566799999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5418325302915,
+              "lng": -7.625318119708496
+            },
+            "southwest": {
+              "lat": 40.5391345697085,
+              "lng": -7.628016080291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJCwMiBBzQPA0R2ITmx_WoyIk",
+        "plus_code": {
+          "compound_code": "G9RF+59 São Paio, Portugal",
+          "global_code": "8CGJG9RF+59"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "monumento a hércules, sobralinho, vila franca de xira, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": ",Portugal",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Alhandra",
+            "short_name": "Alhandra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alhandra, São João dos Montes e Calhandriz",
+            "short_name": "União das freguesias de Alhandra, São João dos Montes e Calhandriz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca de Xira",
+            "short_name": "Vila Franca de Xira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2600-486",
+            "short_name": "2600-486",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": ",Portugal, 2600-486 Alhandra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.9253569,
+            "lng": -9.015297799999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9267774302915,
+              "lng": -9.014043019708497
+            },
+            "southwest": {
+              "lat": 38.9240794697085,
+              "lng": -9.016740980291502
+            }
+          }
+        },
+        "place_id": "ChIJUZlTh4EoGQ0R_W2TDstmg3I",
+        "plus_code": {
+          "compound_code": "WXGM+4V Alhandra, Portugal",
+          "global_code": "8CCGWXGM+4V"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "atenas, grécia, gr",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Atenas",
+            "short_name": "Atenas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Atenas Central",
+            "short_name": "Atenas Central",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Grécia",
+            "short_name": "GR",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Atenas, Grécia",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0328563,
+              "lng": 23.7896925
+            },
+            "southwest": {
+              "lat": 37.9488181,
+              "lng": 23.6869862
+            }
+          },
+          "location": {
+            "lat": 37.9838096,
+            "lng": 23.7275388
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0328563,
+              "lng": 23.7896925
+            },
+            "southwest": {
+              "lat": 37.9488181,
+              "lng": 23.6869862
+            }
+          }
+        },
+        "place_id": "ChIJ8UNwBh-9oRQR3Y1mdkU1Nic",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

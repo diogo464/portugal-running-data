@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fráguas, rio maior",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fráguas",
+            "short_name": "Fráguas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fráguas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.3960114,
+              "lng": -8.831375399999999
+            },
+            "southwest": {
+              "lat": 39.3456693,
+              "lng": -8.8908568
+            }
+          },
+          "location": {
+            "lat": 39.3774172,
+            "lng": -8.8550867
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3960114,
+              "lng": -8.831375399999999
+            },
+            "southwest": {
+              "lat": 39.3456693,
+              "lng": -8.8908568
+            }
+          }
+        },
+        "place_id": "ChIJid_miEG-GA0R80GwHEksWiE",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

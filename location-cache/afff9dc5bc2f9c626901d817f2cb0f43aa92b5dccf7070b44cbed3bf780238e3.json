@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque de lazer da vila de roriz, santo tirso, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque de Lazer (Roriz)",
+            "short_name": "Parque de Lazer (Roriz)",
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "transit_station"
+            ]
+          },
+          {
+            "long_name": "Roriz",
+            "short_name": "Roriz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Roriz",
+            "short_name": "Roriz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santo Tirso",
+            "short_name": "Santo Tirso",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4795-334",
+            "short_name": "4795-334",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque de Lazer (Roriz), 4795-334 Roriz, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.344036,
+            "lng": -8.383121
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.34540543029149,
+              "lng": -8.381805019708498
+            },
+            "southwest": {
+              "lat": 41.3427074697085,
+              "lng": -8.384502980291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJW62t9przJA0R5Qq6CW-0xYg",
+        "plus_code": {
+          "compound_code": "8JV8+JQ Roriz, Portugal",
+          "global_code": "8CHH8JV8+JQ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "transit_station"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Parque de Lazer (Roriz)",
+            "short_name": "Parque de Lazer (Roriz)",
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "transit_station"
+            ]
+          },
+          {
+            "long_name": "Roriz",
+            "short_name": "Roriz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Roriz",
+            "short_name": "Roriz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santo Tirso",
+            "short_name": "Santo Tirso",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4795-334",
+            "short_name": "4795-334",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque de Lazer (Roriz), 4795-334 Roriz, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.34387,
+            "lng": -8.383449299999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3452250802915,
+              "lng": -8.382111269708497
+            },
+            "southwest": {
+              "lat": 41.3425271197085,
+              "lng": -8.384809230291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJgT4s8JrzJA0R4emc6miKo4o",
+        "plus_code": {
+          "compound_code": "8JV8+GJ Roriz, Portugal",
+          "global_code": "8CHH8JV8+GJ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "transit_station"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

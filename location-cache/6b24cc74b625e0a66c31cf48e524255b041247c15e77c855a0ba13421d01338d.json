@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santiago de compostela, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santiago de Compostela",
+            "short_name": "Santiago de Compostela",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago de Compostela",
+            "short_name": "Santiago de Compostela",
+            "types": [
+              "administrative_area_level_4",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Corunha",
+            "short_name": "C",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santiago de Compostela, Corunha, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.9056883,
+              "lng": -8.520756
+            },
+            "southwest": {
+              "lat": 42.8547216,
+              "lng": -8.5687833
+            }
+          },
+          "location": {
+            "lat": 42.8768606,
+            "lng": -8.5441729
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 42.9056883,
+              "lng": -8.520756
+            },
+            "southwest": {
+              "lat": 42.8547216,
+              "lng": -8.5687833
+            }
+          }
+        },
+        "place_id": "ChIJp3Hd4kT-Lg0REeOHwIhoFOA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

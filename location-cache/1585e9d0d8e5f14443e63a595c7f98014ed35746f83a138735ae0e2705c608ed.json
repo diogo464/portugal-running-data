@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio municipal dr. magalhães pessoa, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arrabalde d'Aquém",
+            "short_name": "Arrabalde d'Aquém",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Arrabalde d'Aquém",
+            "short_name": "Arrabalde d'Aquém",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "short_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2400-137",
+            "short_name": "2400-137",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Arrabalde d'Aquém, 2400-137 Leiria, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.7487752,
+            "lng": -8.812923999999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.74984888029149,
+              "lng": -8.812182419708497
+            },
+            "southwest": {
+              "lat": 39.7471509197085,
+              "lng": -8.814880380291502
+            }
+          }
+        },
+        "place_id": "ChIJ04sNtWpzIg0RBvcezXFvkW0",
+        "plus_code": {
+          "compound_code": "P5XP+GR Leiria, Portugal",
+          "global_code": "8CFHP5XP+GR"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

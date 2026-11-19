@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avinguda dels tarongers, valência, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avinguda dels Tarongers",
+            "short_name": "Av. dels Tarongers",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "València",
+            "short_name": "València",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valencia",
+            "short_name": "V",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Comunidad Valenciana",
+            "short_name": "VC",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. dels Tarongers, València, Valencia, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4833321,
+              "lng": -0.3271951
+            },
+            "southwest": {
+              "lat": 39.4730357,
+              "lng": -0.3513021
+            }
+          },
+          "location": {
+            "lat": 39.4779652,
+            "lng": -0.3392503
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4833321,
+              "lng": -0.3271951
+            },
+            "southwest": {
+              "lat": 39.4730357,
+              "lng": -0.3513021
+            }
+          }
+        },
+        "place_id": "ChIJ02aFqodIYA0RGmtRwHTB0ck",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

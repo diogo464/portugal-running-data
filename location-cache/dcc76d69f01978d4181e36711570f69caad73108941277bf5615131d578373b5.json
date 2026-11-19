@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "request": {
+    "address": "quinta das pratas, cartaxo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Quinta das Pratas",
+            "short_name": "Quinta das Pratas",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "do",
+            "short_name": "do",
+            "types": [
+              "subpremise"
+            ]
+          },
+          {
+            "long_name": "Circular Urbana",
+            "short_name": "Circular Urbana",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Cartaxo",
+            "short_name": "Cartaxo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias do Cartaxo e Vale da Pinta",
+            "short_name": "União das freguesias do Cartaxo e Vale da Pinta",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cartaxo",
+            "short_name": "Cartaxo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2070-099",
+            "short_name": "2070-099",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Quinta das Pratas, Circular Urbana do, 2070-099 Cartaxo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.1695637,
+            "lng": -8.796564600000002
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1709602302915,
+              "lng": -8.7951952697085
+            },
+            "southwest": {
+              "lat": 39.16826226970851,
+              "lng": -8.797893230291505
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ_T5vZADpGA0RMQrAZt5CXRI",
+        "plus_code": {
+          "compound_code": "5693+R9 Cartaxo, Portugal",
+          "global_code": "8CFH5693+R9"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

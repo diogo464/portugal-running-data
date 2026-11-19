@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "perre, viana do castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Perre",
+            "short_name": "Perre",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Perre",
+            "short_name": "Perre",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Perre, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7621775,
+              "lng": -8.7535446
+            },
+            "southwest": {
+              "lat": 41.7068871,
+              "lng": -8.8252274
+            }
+          },
+          "location": {
+            "lat": 41.7218345,
+            "lng": -8.7795016
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7621775,
+              "lng": -8.7535446
+            },
+            "southwest": {
+              "lat": 41.7068871,
+              "lng": -8.8252274
+            }
+          }
+        },
+        "place_id": "ChIJebjqdkG3JQ0RDf7DCtSnPFA",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

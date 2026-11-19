@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santo antónio dos cavaleiros, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santo António dos Cavaleiros",
+            "short_name": "Santo António dos Cavaleiros",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santo António dos Cavaleiros e Frielas",
+            "short_name": "União das freguesias de Santo António dos Cavaleiros e Frielas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santo António dos Cavaleiros, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8220113,
+              "lng": -9.1544467
+            },
+            "southwest": {
+              "lat": 38.8004544,
+              "lng": -9.1894771
+            }
+          },
+          "location": {
+            "lat": 38.8134044,
+            "lng": -9.166081
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8220113,
+              "lng": -9.1544467
+            },
+            "southwest": {
+              "lat": 38.8004544,
+              "lng": -9.1894771
+            }
+          }
+        },
+        "place_id": "ChIJz55hFmstGQ0R9nPygLV3P9A",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "igreja de santa justa, valongo, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Igreja de Santa Justa",
+            "short_name": "Igreja de Santa Justa",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4440-452",
+            "short_name": "4440-452",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Igreja de Santa Justa, 4440-452 Valongo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.17778140000001,
+              "lng": -8.4973981
+            },
+            "southwest": {
+              "lat": 41.1775369,
+              "lng": -8.4976594
+            }
+          },
+          "location": {
+            "lat": 41.1776575,
+            "lng": -8.497516899999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1790081302915,
+              "lng": -8.496179769708496
+            },
+            "southwest": {
+              "lat": 41.17631016970851,
+              "lng": -8.4988777302915
+            }
+          }
+        },
+        "place_id": "ChIJGyZnh29iJA0Rk2T35NAWKfw",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

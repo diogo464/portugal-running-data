@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque verde do juncal, porto de mós, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Verde do Juncal",
+            "short_name": "Parque Verde do Juncal",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "2480",
+            "short_name": "2480",
+            "types": [
+              "subpremise"
+            ]
+          },
+          {
+            "long_name": "15",
+            "short_name": "15",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua da Escola",
+            "short_name": "R. da Escola",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Juncal",
+            "short_name": "Juncal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Juncal",
+            "short_name": "Juncal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Verde do Juncal, R. da Escola 15 2480, Juncal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.60320600000001,
+            "lng": -8.899299899999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.60465303029151,
+              "lng": -8.897977969708496
+            },
+            "southwest": {
+              "lat": 39.60195506970851,
+              "lng": -8.9006759302915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJwWAalCqhGA0R3yYcBYq2bx0",
+        "plus_code": {
+          "compound_code": "J432+77 Juncal, Portugal",
+          "global_code": "8CFHJ432+77"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fontão, ponte de lima",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fontão",
+            "short_name": "Fontão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponte de Lima",
+            "short_name": "Pte. de Lima",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fontão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7566785,
+              "lng": -8.6366813
+            },
+            "southwest": {
+              "lat": 41.7320622,
+              "lng": -8.674588199999999
+            }
+          },
+          "location": {
+            "lat": 41.7497134,
+            "lng": -8.662259700000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7566785,
+              "lng": -8.6366813
+            },
+            "southwest": {
+              "lat": 41.7320622,
+              "lng": -8.674588199999999
+            }
+          }
+        },
+        "place_id": "ChIJsZQRruSvJQ0RQOOvZJqCkDI",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Fontão",
+            "short_name": "Fontão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fontão",
+            "short_name": "Fontão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponte de Lima",
+            "short_name": "Pte. de Lima",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fontão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.7497134,
+            "lng": -8.662259700000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7510623802915,
+              "lng": -8.6609107197085
+            },
+            "southwest": {
+              "lat": 41.7483644197085,
+              "lng": -8.663608680291505
+            }
+          }
+        },
+        "place_id": "ChIJpYb8WgCwJQ0RUb5hN5-NiEw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida silva gomes (junto ao e-leclerc), amora, seixal, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Silva Gomes",
+            "short_name": "Av. Silva Gomes",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Amora",
+            "short_name": "Amora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amora",
+            "short_name": "Amora",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Silva Gomes, Amora, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6281136,
+              "lng": -9.1096477
+            },
+            "southwest": {
+              "lat": 38.6217188,
+              "lng": -9.1120681
+            }
+          },
+          "location": {
+            "lat": 38.6250707,
+            "lng": -9.1104397
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6281136,
+              "lng": -9.109508919708498
+            },
+            "southwest": {
+              "lat": 38.6217188,
+              "lng": -9.112206880291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJt56omAVKGQ0RGo2nIrFyr0I",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "96",
+            "short_name": "96",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida Silva Gomes",
+            "short_name": "Av. Silva Gomes",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Amora",
+            "short_name": "Amora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amora",
+            "short_name": "Amora",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2845-146",
+            "short_name": "2845-146",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Silva Gomes 96, 2845-146 Amora, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6258661,
+            "lng": -9.1118539
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6273145802915,
+              "lng": -9.110446169708498
+            },
+            "southwest": {
+              "lat": 38.6246166197085,
+              "lng": -9.113144130291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJdVGD6wVKGQ0Rn5u0dWdncvM",
+        "plus_code": {
+          "compound_code": "JVGQ+87 Amora, Portugal",
+          "global_code": "8CCGJVGQ+87"
+        },
+        "types": [
+          "establishment",
+          "food",
+          "grocery_or_supermarket",
+          "point_of_interest",
+          "store",
+          "supermarket"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

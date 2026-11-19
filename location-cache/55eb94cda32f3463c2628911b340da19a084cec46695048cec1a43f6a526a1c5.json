@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "póvoa de são domingos, agueda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Póvoa de São Domingos",
+            "short_name": "Póvoa de São Domingos",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aguada de Cima",
+            "short_name": "Aguada de Cima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Póvoa de São Domingos, Águeda, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.5180937,
+            "lng": -8.3601792
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5194426802915,
+              "lng": -8.358830219708496
+            },
+            "southwest": {
+              "lat": 40.5167447197085,
+              "lng": -8.3615281802915
+            }
+          }
+        },
+        "place_id": "ChIJtaYBRgwPIw0R-sh5UXszVVw",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

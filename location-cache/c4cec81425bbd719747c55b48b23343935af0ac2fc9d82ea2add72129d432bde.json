@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão gimnodesportivo de covão do lobo, vagos, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Covão do Lobo",
+            "short_name": "Covão do Lobo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Fonte de Angeão e Covão do Lobo",
+            "short_name": "União das freguesias de Fonte de Angeão e Covão do Lobo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vagos",
+            "short_name": "Vagos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3840-133",
+            "short_name": "3840-133",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "3840-133 Covão do Lobo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.4424491,
+            "lng": -8.6496599
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.44379723029149,
+              "lng": -8.648204269708495
+            },
+            "southwest": {
+              "lat": 40.4410992697085,
+              "lng": -8.6509022302915
+            }
+          }
+        },
+        "place_id": "ChIJq6pqBtCvIw0Rt9ferR3zFLo",
+        "plus_code": {
+          "compound_code": "C9R2+X4 Covão do Lobo, Portugal",
+          "global_code": "8CGHC9R2+X4"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

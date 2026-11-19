@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "paris, frança",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Paris",
+            "short_name": "Paris",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paris",
+            "short_name": "Paris",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Île-de-France",
+            "short_name": "IDF",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "França",
+            "short_name": "FR",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Paris, França",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 48.9021476,
+              "lng": 2.4698511
+            },
+            "southwest": {
+              "lat": 48.8155622,
+              "lng": 2.2242171
+            }
+          },
+          "location": {
+            "lat": 48.8575475,
+            "lng": 2.3513765
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 48.9021476,
+              "lng": 2.4698511
+            },
+            "southwest": {
+              "lat": 48.8155622,
+              "lng": 2.2242171
+            }
+          }
+        },
+        "place_id": "ChIJD7fiBh9u5kcRYJSMaMOCCwQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

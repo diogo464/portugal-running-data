@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vermoil, pombal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vermoil",
+            "short_name": "Vermoil",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pombal",
+            "short_name": "Pombal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vermoil, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8905755,
+              "lng": -8.6337946
+            },
+            "southwest": {
+              "lat": 39.8127609,
+              "lng": -8.7137476
+            }
+          },
+          "location": {
+            "lat": 39.8484534,
+            "lng": -8.657609599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8905755,
+              "lng": -8.6337946
+            },
+            "southwest": {
+              "lat": 39.8127609,
+              "lng": -8.7137476
+            }
+          }
+        },
+        "place_id": "ChIJMdnavhJlIg0RAqGy_GFyj1g",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

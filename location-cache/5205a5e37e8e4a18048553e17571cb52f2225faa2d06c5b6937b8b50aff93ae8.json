@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rapoula, guarda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rapoula",
+            "short_name": "Rapoula",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Guarda",
+            "short_name": "Guarda",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pêra do Moço",
+            "short_name": "Pêra do Moço",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guarda",
+            "short_name": "Guarda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rapoula, Guarda, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6058503,
+              "lng": -7.201254199999999
+            },
+            "southwest": {
+              "lat": 40.5898451,
+              "lng": -7.212708
+            }
+          },
+          "location": {
+            "lat": 40.5951655,
+            "lng": -7.207679499999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6058503,
+              "lng": -7.201254199999999
+            },
+            "southwest": {
+              "lat": 40.5898451,
+              "lng": -7.212708
+            }
+          }
+        },
+        "place_id": "ChIJJ8BnypTwPA0REKNAAXkdpkg",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

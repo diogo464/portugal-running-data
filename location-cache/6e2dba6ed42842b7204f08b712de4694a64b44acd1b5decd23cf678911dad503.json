@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tomar, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tomar",
+            "short_name": "Tomar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais",
+            "short_name": "União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tomar",
+            "short_name": "Tomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tomar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6294317,
+              "lng": -8.356964099999999
+            },
+            "southwest": {
+              "lat": 39.5660674,
+              "lng": -8.4382383
+            }
+          },
+          "location": {
+            "lat": 39.6053819,
+            "lng": -8.4043125
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6294317,
+              "lng": -8.356964099999999
+            },
+            "southwest": {
+              "lat": 39.5660674,
+              "lng": -8.4382383
+            }
+          }
+        },
+        "place_id": "ChIJK8leGat-GA0R6uUjP8gMizY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vale, arcos de valdevez",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vale",
+            "short_name": "Vale",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arcos de Valdevez",
+            "short_name": "Arcos de Valdevez",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vale, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.8683442,
+              "lng": -8.3265523
+            },
+            "southwest": {
+              "lat": 41.8274075,
+              "lng": -8.392604
+            }
+          },
+          "location": {
+            "lat": 41.8377914,
+            "lng": -8.3719928
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8683442,
+              "lng": -8.3265523
+            },
+            "southwest": {
+              "lat": 41.8274075,
+              "lng": -8.392604
+            }
+          }
+        },
+        "place_id": "ChIJyemHb4MOJQ0RsA2R5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

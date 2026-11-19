@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mosteiro de são dinis e são bernardo (largo dom dinis), odivelas, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo Dom Dinis",
+            "short_name": "Largo Dom Dinis",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Odivelas",
+            "short_name": "Odivelas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Odivelas",
+            "short_name": "Odivelas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Odivelas",
+            "short_name": "Odivelas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2675-368",
+            "short_name": "2675-368",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Dom Dinis, 2675-368 Odivelas, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7912851,
+            "lng": -9.182402399999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.79275363029149,
+              "lng": -9.181109619708499
+            },
+            "southwest": {
+              "lat": 38.79005566970849,
+              "lng": -9.183807580291504
+            }
+          }
+        },
+        "place_id": "ChIJr6dcvKkyGQ0RebLnhPG1JpQ",
+        "plus_code": {
+          "compound_code": "QRR9+G2 Odivelas, Portugal",
+          "global_code": "8CCGQRR9+G2"
+        },
+        "types": [
+          "establishment",
+          "place_of_worship",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

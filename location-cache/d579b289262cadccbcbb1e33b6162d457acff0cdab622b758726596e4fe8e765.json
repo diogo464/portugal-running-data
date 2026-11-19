@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vilar maior, sabugal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vilar Maior",
+            "short_name": "Vilar Maior",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sabugal",
+            "short_name": "Sabugal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vilar Maior",
+            "short_name": "Vilar Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sabugal",
+            "short_name": "Sabugal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vilar Maior, Sabugal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.517468,
+              "lng": -6.879206399999999
+            },
+            "southwest": {
+              "lat": 40.4519941,
+              "lng": -6.960773
+            }
+          },
+          "location": {
+            "lat": 40.4736897,
+            "lng": -6.938586399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.517468,
+              "lng": -6.879206399999999
+            },
+            "southwest": {
+              "lat": 40.4519941,
+              "lng": -6.960773
+            }
+          }
+        },
+        "place_id": "ChIJ5TGov2ZSPA0RWnlzZmQ_zds",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

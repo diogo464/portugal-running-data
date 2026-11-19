@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ventosa, torres vedras",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ventosa",
+            "short_name": "Ventosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ventosa",
+            "short_name": "Ventosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2565-842",
+            "short_name": "2565-842",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "2565-842 Ventosa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.0680303,
+            "lng": -9.3064965
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.06937928029149,
+              "lng": -9.305147519708498
+            },
+            "southwest": {
+              "lat": 39.0666813197085,
+              "lng": -9.307845480291503
+            }
+          }
+        },
+        "place_id": "ChIJ9dEHq_YuHw0RCAUz-uPJejg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ponte de lima, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ponte de Lima",
+            "short_name": "Pte. de Lima",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arca e Ponte de Lima",
+            "short_name": "Arca e Ponte de Lima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponte de Lima",
+            "short_name": "Pte. de Lima",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pte. de Lima, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7752454,
+              "lng": -8.5770036
+            },
+            "southwest": {
+              "lat": 41.7553083,
+              "lng": -8.5982694
+            }
+          },
+          "location": {
+            "lat": 41.7622565,
+            "lng": -8.5832339
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7752454,
+              "lng": -8.5770036
+            },
+            "southwest": {
+              "lat": 41.7553083,
+              "lng": -8.5982694
+            }
+          }
+        },
+        "place_id": "ChIJEQcPA_GlJQ0RzmZ8_rWwtzQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

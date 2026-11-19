@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santa cruz (arcozelo das maias) / parque urbano de oliveira de frades, oliveira de frades, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Urbano de Oliveira de Frades",
+            "short_name": "Parque Urbano de Oliveira de Frades",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Frades",
+            "short_name": "Oliveira de Frades",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Oliveira de Frades, Souto de Lafões e Sejães",
+            "short_name": "União das freguesias de Oliveira de Frades, Souto de Lafões e Sejães",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Frades",
+            "short_name": "Oliveira de Frades",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3680-115",
+            "short_name": "3680-115",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Urbano de Oliveira de Frades, 3680-115 Oliveira de Frades, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7294293,
+            "lng": -8.1748727
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7308241802915,
+              "lng": -8.173752819708499
+            },
+            "southwest": {
+              "lat": 40.7281262197085,
+              "lng": -8.176450780291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJFb35dMVrIw0RU0XySrDuUq0",
+        "plus_code": {
+          "compound_code": "PRHG+Q3 Oliveira de Frades, Portugal",
+          "global_code": "8CGHPRHG+Q3"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Cruz",
+            "short_name": "Santa Cruz",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Frades",
+            "short_name": "Oliveira de Frades",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arcozelo das Maias",
+            "short_name": "Arcozelo das Maias",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Frades",
+            "short_name": "Oliveira de Frades",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Cruz, Oliveira de Frades, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7358799,
+            "lng": -8.2540956
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7372288802915,
+              "lng": -8.252746619708498
+            },
+            "southwest": {
+              "lat": 40.7345309197085,
+              "lng": -8.255444580291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJGwKcYiVsIw0R1aXZecS7FSM",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "paredes, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Paredes, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2597714,
+              "lng": -8.296195599999999
+            },
+            "southwest": {
+              "lat": 41.0682927,
+              "lng": -8.473972
+            }
+          },
+          "location": {
+            "lat": 41.1934529,
+            "lng": -8.418422399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2597714,
+              "lng": -8.296195599999999
+            },
+            "southwest": {
+              "lat": 41.0682927,
+              "lng": -8.473972
+            }
+          }
+        },
+        "place_id": "ChIJVyfU7W2OJA0RzkQxCS5Ho5c",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

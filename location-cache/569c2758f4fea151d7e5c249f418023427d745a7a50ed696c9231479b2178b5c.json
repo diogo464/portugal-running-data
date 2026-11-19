@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida do brasil, vila nova de famalicão, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida do Brasil",
+            "short_name": "Av. do Brasil",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vila Nova de Famalicão e Calendário",
+            "short_name": "União das freguesias de Vila Nova de Famalicão e Calendário",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. do Brasil, Vila Nova de Famalicão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.41091180000003,
+              "lng": -8.513875300000002
+            },
+            "southwest": {
+              "lat": 41.40988349999998,
+              "lng": -8.5164939
+            }
+          },
+          "location": {
+            "lat": 41.4103637,
+            "lng": -8.5152378
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4117466302915,
+              "lng": -8.513835619708498
+            },
+            "southwest": {
+              "lat": 41.4090486697085,
+              "lng": -8.516533580291503
+            }
+          }
+        },
+        "place_id": "EjBBdi4gZG8gQnJhc2lsLCBWaWxhIE5vdmEgZGUgRmFtYWxpY8OjbywgUG9ydHVnYWwiLiosChQKEgnBdxVOXFgkDRFLMrN7e7LVIxIUChIJf2S5E1xYJA0RM_IDcSzNiTk",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

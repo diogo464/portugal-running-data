@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sebolido, penafiel",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sebolido",
+            "short_name": "Sebolido",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sebolido",
+            "short_name": "Sebolido",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sebolido, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.048798,
+            "lng": -8.345632199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.05014698029149,
+              "lng": -8.344283219708496
+            },
+            "southwest": {
+              "lat": 41.04744901970849,
+              "lng": -8.3469811802915
+            }
+          }
+        },
+        "place_id": "ChIJy-qBdXqDJA0RUPxSsXDz84A",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Sebolido",
+            "short_name": "Sebolido",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sebolido, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.08254,
+              "lng": -8.3242022
+            },
+            "southwest": {
+              "lat": 41.0401032,
+              "lng": -8.3612282
+            }
+          },
+          "location": {
+            "lat": 41.048798,
+            "lng": -8.345632199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.08254,
+              "lng": -8.3242022
+            },
+            "southwest": {
+              "lat": 41.0401032,
+              "lng": -8.3612282
+            }
+          }
+        },
+        "place_id": "ChIJCQPYknmDJA0RQfyQJSmLAmk",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

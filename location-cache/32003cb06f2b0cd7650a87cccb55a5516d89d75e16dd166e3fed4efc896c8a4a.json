@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "belém, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Belém",
+            "short_name": "Belém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Belém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7196415,
+              "lng": -9.1859368
+            },
+            "southwest": {
+              "lat": 38.6800326,
+              "lng": -9.237942799999999
+            }
+          },
+          "location": {
+            "lat": 38.7024607,
+            "lng": -9.2177513
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7196415,
+              "lng": -9.1859368
+            },
+            "southwest": {
+              "lat": 38.6800326,
+              "lng": -9.237942799999999
+            }
+          }
+        },
+        "place_id": "ChIJ2z8k6VzLHg0RoEKQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "monsanto, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Florestal de Monsanto",
+            "short_name": "Parque Florestal de Monsanto",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Florestal de Monsanto, Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7235491,
+            "lng": -9.1917632
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7252198802915,
+              "lng": -9.191238469708498
+            },
+            "southwest": {
+              "lat": 38.7225219197085,
+              "lng": -9.193936430291503
+            }
+          }
+        },
+        "place_id": "ChIJF9IfO8zMHg0Ruh60BZnTq3E",
+        "plus_code": {
+          "compound_code": "PRF5+C7 Lisboa, Portugal",
+          "global_code": "8CCGPRF5+C7"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pedroso, vila nova de gaia",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Pedroso e Seixezelo",
+            "short_name": "União das freguesias de Pedroso e Seixezelo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Gaia",
+            "short_name": "Vila Nova de Gaia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Pedroso e Seixezelo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0945298,
+              "lng": -8.5307328
+            },
+            "southwest": {
+              "lat": 41.0264956,
+              "lng": -8.5934577
+            }
+          },
+          "location": {
+            "lat": 41.0635619,
+            "lng": -8.5584366
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0945298,
+              "lng": -8.5307328
+            },
+            "southwest": {
+              "lat": 41.0264956,
+              "lng": -8.5934577
+            }
+          }
+        },
+        "place_id": "ChIJXcpaeGx8JA0RvPuVVaOxdLo",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

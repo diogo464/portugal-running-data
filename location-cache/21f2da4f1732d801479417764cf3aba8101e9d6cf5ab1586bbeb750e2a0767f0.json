@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova de tazem, gouveia",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova de Tazem",
+            "short_name": "Vila Nova de Tazem",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Tazem",
+            "short_name": "Vila Nova de Tazem",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gouveia",
+            "short_name": "Gouveia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova de Tazem, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5275764,
+              "lng": -7.6737104
+            },
+            "southwest": {
+              "lat": 40.48686730000001,
+              "lng": -7.7421004
+            }
+          },
+          "location": {
+            "lat": 40.5094432,
+            "lng": -7.7090854
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5275764,
+              "lng": -7.6737104
+            },
+            "southwest": {
+              "lat": 40.48686730000001,
+              "lng": -7.7421004
+            }
+          }
+        },
+        "place_id": "ChIJ131TfCzSPA0Ry4tMj6nVnpM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

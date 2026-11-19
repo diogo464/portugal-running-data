@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua gomes palma, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Gomes Palma",
+            "short_name": "R. Gomes Palma",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+            "short_name": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7800-490",
+            "short_name": "7800-490",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Gomes Palma, 7800-490 Beja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0125938,
+              "lng": -7.864082400000001
+            },
+            "southwest": {
+              "lat": 38.0118995,
+              "lng": -7.865104
+            }
+          },
+          "location": {
+            "lat": 38.0122537,
+            "lng": -7.8646165
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0135956302915,
+              "lng": -7.863244219708498
+            },
+            "southwest": {
+              "lat": 38.01089766970851,
+              "lng": -7.865942180291502
+            }
+          }
+        },
+        "place_id": "ChIJVR5_j4d0Gg0REn0WZ_tnK-E",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

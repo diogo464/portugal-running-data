@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "request": {
+    "address": "quinta de cima do palácio do marquês de pombal, estação agronómica nacional, oeiras, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Quinta de Cima do Palácio do Marquês de Pombal",
+            "short_name": "Quinta de Cima do Palácio do Marquês de Pombal",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias",
+            "short_name": "União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2780-203",
+            "short_name": "2780-203",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Quinta de Cima do Palácio do Marquês de Pombal, 2780-203 Oeiras, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.69482660000001,
+            "lng": -9.3153682
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6961757802915,
+              "lng": -9.314034769708497
+            },
+            "southwest": {
+              "lat": 38.69347781970851,
+              "lng": -9.316732730291502
+            }
+          }
+        },
+        "place_id": "ChIJedd2nw3JHg0RIngRE4dA2uc",
+        "plus_code": {
+          "compound_code": "MMVM+WV Oeiras, Portugal",
+          "global_code": "8CCGMMVM+WV"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

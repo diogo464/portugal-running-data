@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo da igreja de s. pedro, paradela, águeda, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Paradela",
+            "short_name": "Paradela",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Recardães e Espinhel",
+            "short_name": "União das freguesias de Recardães e Espinhel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Paradela, Águeda, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.5457426,
+            "lng": -8.4891626
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5470915802915,
+              "lng": -8.487813619708499
+            },
+            "southwest": {
+              "lat": 40.5443936197085,
+              "lng": -8.490511580291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJXV7xo2CnIw0RUJWAT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "gondar, caminha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Gondar E Orbacém",
+            "short_name": "Gondar E Orbacém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Gondar e Orbacém",
+            "short_name": "União das freguesias de Gondar e Orbacém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caminha",
+            "short_name": "Caminha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Gondar E Orbacém, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.8183522,
+            "lng": -8.7798045
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8197011802915,
+              "lng": -8.778455519708498
+            },
+            "southwest": {
+              "lat": 41.8170032197085,
+              "lng": -8.7811534802915
+            }
+          }
+        },
+        "place_id": "ChIJyz2gQjK5JQ0R09kw-iIDpBQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

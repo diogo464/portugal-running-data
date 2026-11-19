@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro de interpretação ambiental do bioria, salreu, estarreja, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Bioria Estarreja",
+            "short_name": "Bioria Estarreja",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "53",
+            "short_name": "53",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua do Cadaval",
+            "short_name": "R. do Cadaval",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Salreu",
+            "short_name": "Salreu",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Salreu",
+            "short_name": "Salreu",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estarreja",
+            "short_name": "Estarreja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3865-218",
+            "short_name": "3865-218",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Bioria Estarreja, R. do Cadaval 53, 3865-218 Salreu, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7326532,
+            "lng": -8.568088
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7339701302915,
+              "lng": -8.566743769708498
+            },
+            "southwest": {
+              "lat": 40.7312721697085,
+              "lng": -8.569441730291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJrWi_vgicIw0RroPBhHgE6Nc",
+        "plus_code": {
+          "compound_code": "PCMJ+3Q Salreu, Portugal",
+          "global_code": "8CGHPCMJ+3Q"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

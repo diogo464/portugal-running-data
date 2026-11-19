@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque papa francisco, loures, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Papa Francisco - Loures",
+            "short_name": "Parque Papa Francisco - Loures",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Bobadela",
+            "short_name": "Bobadela",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santa Iria de Azoia, São João da Talha e Bobadela",
+            "short_name": "União das freguesias de Santa Iria de Azoia, São João da Talha e Bobadela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Papa Francisco - Loures, Bobadela, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.8043653,
+            "lng": -9.093869399999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8056244802915,
+              "lng": -9.092256519708497
+            },
+            "southwest": {
+              "lat": 38.8029265197085,
+              "lng": -9.094954480291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJwYw3JAAvGQ0R82k0aw-jkeA",
+        "plus_code": {
+          "compound_code": "RW34+PF Bobadela, Portugal",
+          "global_code": "8CCGRW34+PF"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

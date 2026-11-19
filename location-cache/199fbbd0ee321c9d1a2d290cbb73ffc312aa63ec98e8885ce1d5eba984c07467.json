@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ovar, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ovar",
+            "short_name": "Ovar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã",
+            "short_name": "União das freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ovar",
+            "short_name": "Ovar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ovar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.8951064,
+              "lng": -8.603335699999999
+            },
+            "southwest": {
+              "lat": 40.7957316,
+              "lng": -8.695981
+            }
+          },
+          "location": {
+            "lat": 40.8596399,
+            "lng": -8.6253313
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8951064,
+              "lng": -8.603335699999999
+            },
+            "southwest": {
+              "lat": 40.7957316,
+              "lng": -8.695981
+            }
+          }
+        },
+        "place_id": "ChIJb9QJhY6FIw0R9ldMxsEpU74",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

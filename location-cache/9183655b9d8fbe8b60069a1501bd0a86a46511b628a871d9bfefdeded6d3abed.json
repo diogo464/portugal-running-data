@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque verde do bonito, entroncamento, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Verde do Bonito",
+            "short_name": "Parque Verde do Bonito",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Rua do Bonito",
+            "short_name": "Rua do Bonito",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Entroncamento",
+            "short_name": "Entroncamento",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nossa Senhora de Fátima",
+            "short_name": "Nossa Sra. de Fátima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Entroncamento",
+            "short_name": "Entroncamento",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2330-534",
+            "short_name": "2330-534",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Verde do Bonito, Rua do Bonito, 2330-534 Entroncamento, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.4814211,
+            "lng": -8.4652233
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4838602,
+              "lng": -8.4636537
+            },
+            "southwest": {
+              "lat": 39.478189,
+              "lng": -8.4688479
+            }
+          }
+        },
+        "place_id": "ChIJiTGHvJNiGA0R5ko2dd95mh8",
+        "plus_code": {
+          "compound_code": "FGJM+HW Entroncamento, Portugal",
+          "global_code": "8CFHFGJM+HW"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

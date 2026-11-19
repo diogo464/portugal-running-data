@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aldeia do xisto de fajão, pampilhosa da serra, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fajão",
+            "short_name": "Fajão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fajão-Vidual",
+            "short_name": "Fajão-Vidual",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pampilhosa da Serra",
+            "short_name": "Pampilhosa da Serra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fajão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.1495149,
+            "lng": -7.922276399999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1506274802915,
+              "lng": -7.921049569708496
+            },
+            "southwest": {
+              "lat": 40.1479295197085,
+              "lng": -7.923747530291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJuaH0-wbPIg0RRUqF3TLFkNY",
+        "plus_code": {
+          "compound_code": "43XH+R3 Fajão, Portugal",
+          "global_code": "8CGJ43XH+R3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

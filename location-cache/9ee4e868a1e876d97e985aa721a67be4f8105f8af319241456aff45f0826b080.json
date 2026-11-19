@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano de oliveira de azeméis, oliveira de azeméis, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Oliveira de Azeméis",
+            "short_name": "Oliveira de Azeméis",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madail",
+            "short_name": "União das freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madail",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Azeméis",
+            "short_name": "Oliveira de Azeméis",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Oliveira de Azeméis, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.86088590000001,
+              "lng": -8.448119799999999
+            },
+            "southwest": {
+              "lat": 40.8248691,
+              "lng": -8.4924584
+            }
+          },
+          "location": {
+            "lat": 40.839305,
+            "lng": -8.4770079
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.86088590000001,
+              "lng": -8.448119799999999
+            },
+            "southwest": {
+              "lat": 40.8248691,
+              "lng": -8.4924584
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJrd0H8mV4Iw0RQeWnGySjD9w",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

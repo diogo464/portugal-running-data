@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "piscinas cobertas municipais de mação, mação, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mação",
+            "short_name": "Mação",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Mação, Penhascoso e Aboboreira",
+            "short_name": "União das freguesias de Mação, Penhascoso e Aboboreira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mação",
+            "short_name": "Mação",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mação, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.5769834,
+              "lng": -7.9873249
+            },
+            "southwest": {
+              "lat": 39.5434501,
+              "lng": -8.0133688
+            }
+          },
+          "location": {
+            "lat": 39.5567185,
+            "lng": -7.9957904
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5769834,
+              "lng": -7.9873249
+            },
+            "southwest": {
+              "lat": 39.5434501,
+              "lng": -8.0133688
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJwU75U8oPGA0RXE_LcGMUGOw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

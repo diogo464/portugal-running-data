@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque de exposições de aveiro (aveiro parquexpo), aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Dom Manuel de Almeida Trindade",
+            "short_name": "Av. Dom Manuel de Almeida Trindade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Joana",
+            "short_name": "Santa Joana",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3810-488",
+            "short_name": "3810-488",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Dom Manuel de Almeida Trindade, 3810-488 Aveiro, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.6350305,
+            "lng": -8.6329273
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6354194302915,
+              "lng": -8.630817169708498
+            },
+            "southwest": {
+              "lat": 40.6327214697085,
+              "lng": -8.633515130291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJk3EjJJ6iIw0R_6ZA-gQTCc0",
+        "plus_code": {
+          "compound_code": "J9P8+2R Aveiro, Portugal",
+          "global_code": "8CGHJ9P8+2R"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

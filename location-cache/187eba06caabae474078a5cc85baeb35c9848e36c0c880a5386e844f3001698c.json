@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "riba de ave, vila nova de famalicão",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Riba d'Ave",
+            "short_name": "Riba d'Ave",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Riba de Ave",
+            "short_name": "Riba de Ave",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Riba d'Ave, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4008864,
+              "lng": -8.376800099999999
+            },
+            "southwest": {
+              "lat": 41.380861,
+              "lng": -8.3999141
+            }
+          },
+          "location": {
+            "lat": 41.38755460000001,
+            "lng": -8.388272299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4008864,
+              "lng": -8.376800099999999
+            },
+            "southwest": {
+              "lat": 41.380861,
+              "lng": -8.3999141
+            }
+          }
+        },
+        "place_id": "ChIJ878GJEjxJA0RmeYg-xeBdn4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

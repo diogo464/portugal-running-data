@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça progresso e avenida 8, espinho, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "197",
+            "short_name": "197",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua 35",
+            "short_name": "R. 35",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Espinho",
+            "short_name": "Espinho",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espinho",
+            "short_name": "Espinho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espinho",
+            "short_name": "Espinho",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4500-208",
+            "short_name": "4500-208",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. 35 197, 4500-208 Espinho, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.00322389999999,
+            "lng": -8.644231699999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0045938302915,
+              "lng": -8.642728869708497
+            },
+            "southwest": {
+              "lat": 41.0018958697085,
+              "lng": -8.645426830291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJlQlGFH15JA0R4DyrHMI5aEk",
+        "plus_code": {
+          "compound_code": "2934+78 Espinho, Portugal",
+          "global_code": "8CHH2934+78"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

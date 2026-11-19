@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "porto de leixões, leça da palmeira, matosinhos, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Porto de Leixões",
+            "short_name": "Porto de Leixões",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Leça da Palmeira",
+            "short_name": "Leça da Palmeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Matosinhos e Leça da Palmeira",
+            "short_name": "União das freguesias de Matosinhos e Leça da Palmeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Matosinhos",
+            "short_name": "Matosinhos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Porto de Leixões, Leça da Palmeira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.19034770000003,
+              "lng": -8.6823813
+            },
+            "southwest": {
+              "lat": 41.17667569999997,
+              "lng": -8.7052923
+            }
+          },
+          "location": {
+            "lat": 41.1807389,
+            "lng": -8.6943104
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.19034770000003,
+              "lng": -8.6823813
+            },
+            "southwest": {
+              "lat": 41.17667569999997,
+              "lng": -8.7052923
+            }
+          }
+        },
+        "place_id": "Ei5Qb3J0byBkZSBMZWl4w7VlcywgTGXDp2EgZGEgUGFsbWVpcmEsIFBvcnR1Z2FsIi4qLAoUChIJA0Lv0DNvJA0RY31-uClyBFASFAoSCa9-u6orbyQNEb8uTofPGAlB",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

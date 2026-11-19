@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "gondidelos, vila nova de famalicão",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Gondifelos",
+            "short_name": "Gondifelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Gondifelos, Cavalões e Outiz",
+            "short_name": "União das freguesias de Gondifelos, Cavalões e Outiz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Gondifelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4327188,
+              "lng": -8.5778746
+            },
+            "southwest": {
+              "lat": 41.3953004,
+              "lng": -8.6228369
+            }
+          },
+          "location": {
+            "lat": 41.4226199,
+            "lng": -8.607979
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4327188,
+              "lng": -8.5778746
+            },
+            "southwest": {
+              "lat": 41.3953004,
+              "lng": -8.6228369
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJK_bMi2ZaJA0R4u7_BAL-ssA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "penhas da saúde, covilhã",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Penhas da Saúde",
+            "short_name": "Penhas da Saúde",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Cortes do Meio",
+            "short_name": "Cortes do Meio",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cortes do Meio",
+            "short_name": "Cortes do Meio",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Covilhã",
+            "short_name": "Covilhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Penhas da Saúde, Cortes do Meio, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.3080932,
+            "lng": -7.5489823
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.30944218029151,
+              "lng": -7.547633319708497
+            },
+            "southwest": {
+              "lat": 40.30674421970851,
+              "lng": -7.550331280291502
+            }
+          }
+        },
+        "place_id": "ChIJbzdn-SAkPQ0R0c1_t9WawPw",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

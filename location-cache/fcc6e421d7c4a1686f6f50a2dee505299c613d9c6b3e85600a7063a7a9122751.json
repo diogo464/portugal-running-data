@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pinhal da murteira, ílhavo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua do pinhal da Murteira",
+            "short_name": "Rua do pinhal da Murteira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ílhavo",
+            "short_name": "Ílhavo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ílhavo (São Salvador)",
+            "short_name": "Ílhavo (São Salvador)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ílhavo",
+            "short_name": "Ílhavo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rua do pinhal da Murteira, Ílhavo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5946061,
+              "lng": -8.6825795
+            },
+            "southwest": {
+              "lat": 40.5920048,
+              "lng": -8.683955
+            }
+          },
+          "location": {
+            "lat": 40.5933118,
+            "lng": -8.6834396
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5946544302915,
+              "lng": -8.681918269708499
+            },
+            "southwest": {
+              "lat": 40.5919564697085,
+              "lng": -8.684616230291502
+            }
+          }
+        },
+        "place_id": "ChIJ_yd_pR-9Iw0RXyC2TNgtRq8",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

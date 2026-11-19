@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ronfe, guimarães",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ronfe",
+            "short_name": "Ronfe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ronfe",
+            "short_name": "Ronfe",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ronfe, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4506417,
+              "lng": -8.364586599999999
+            },
+            "southwest": {
+              "lat": 41.4227556,
+              "lng": -8.4060649
+            }
+          },
+          "location": {
+            "lat": 41.4398474,
+            "lng": -8.3841093
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4506417,
+              "lng": -8.364586599999999
+            },
+            "southwest": {
+              "lat": 41.4227556,
+              "lng": -8.4060649
+            }
+          }
+        },
+        "place_id": "ChIJawQNJsjwJA0RUHmQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Ronfe",
+            "short_name": "Ronfe",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ronfe",
+            "short_name": "Ronfe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ronfe, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4506417,
+              "lng": -8.364586599999999
+            },
+            "southwest": {
+              "lat": 41.4227556,
+              "lng": -8.4060649
+            }
+          },
+          "location": {
+            "lat": 41.4398474,
+            "lng": -8.3841093
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4506417,
+              "lng": -8.364586599999999
+            },
+            "southwest": {
+              "lat": 41.4227556,
+              "lng": -8.4060649
+            }
+          }
+        },
+        "place_id": "ChIJKYNuibnwJA0RSQG1B-goZDs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

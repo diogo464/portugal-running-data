@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "request": {
+    "address": "partida: estádio nacional (jamor, algés) | chegada: centro cultural de belém (praça do império, lisboa), lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça do Império",
+            "short_name": "Praça do Império",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Belém",
+            "short_name": "Belém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1449-003",
+            "short_name": "1449-003",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça do Império, 1449-003 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6955029,
+            "lng": -9.208354199999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6967862802915,
+              "lng": -9.207412069708498
+            },
+            "southwest": {
+              "lat": 38.69408831970851,
+              "lng": -9.210110030291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJW51RQkPLHg0RNpVMhpDspDY",
+        "plus_code": {
+          "compound_code": "MQWR+6M Lisboa, Portugal",
+          "global_code": "8CCGMQWR+6M"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "store",
+          "tourist_attraction"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Estádio de Honra",
+            "short_name": "Estádio de Honra",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "short_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1495-751",
+            "short_name": "1495-751",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Estádio de Honra, 1495-751 Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7101535,
+              "lng": -9.2588747
+            },
+            "southwest": {
+              "lat": 38.707571,
+              "lng": -9.2622795
+            }
+          },
+          "location": {
+            "lat": 38.7086142,
+            "lng": -9.2608892
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7102112302915,
+              "lng": -9.2588747
+            },
+            "southwest": {
+              "lat": 38.7075132697085,
+              "lng": -9.262321
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ0yw39QvMHg0Rb5FlEDQ99mE",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

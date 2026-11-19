@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fórum machico, machico, ilha da madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Edifício Fórum",
+            "short_name": "Edifício Fórum",
+            "types": [
+              "establishment",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Praia de Machico",
+            "short_name": "Praia de Machico",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Machico",
+            "short_name": "Machico",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Machico",
+            "short_name": "Machico",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Machico",
+            "short_name": "Machico",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "9200-108",
+            "short_name": "9200-108",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Edifício Fórum, Praia de Machico, 9200-108 Machico, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 32.7166007,
+            "lng": -16.7652331
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 32.7178899302915,
+              "lng": -16.7642348697085
+            },
+            "southwest": {
+              "lat": 32.7151919697085,
+              "lng": -16.7669328302915
+            }
+          }
+        },
+        "place_id": "ChIJv323_AtjYAwRHJ4m1-IERS4",
+        "plus_code": {
+          "compound_code": "P68M+JW Machico, Portugal",
+          "global_code": "8C45P68M+JW"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

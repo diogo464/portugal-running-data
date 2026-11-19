@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "almoster, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Almoster",
+            "short_name": "Almoster",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Almoster, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2731915,
+              "lng": -8.736669299999999
+            },
+            "southwest": {
+              "lat": 39.1977035,
+              "lng": -8.875767399999999
+            }
+          },
+          "location": {
+            "lat": 39.2412527,
+            "lng": -8.7934325
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2731915,
+              "lng": -8.736669299999999
+            },
+            "southwest": {
+              "lat": 39.1977035,
+              "lng": -8.875767399999999
+            }
+          }
+        },
+        "place_id": "ChIJ4RnDL4jpGA0RQMKQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

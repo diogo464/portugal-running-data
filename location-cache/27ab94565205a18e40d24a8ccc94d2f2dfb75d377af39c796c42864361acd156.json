@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sendim, miranda do douro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sendim",
+            "short_name": "Sendim",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pinilla de Fermoselle",
+            "short_name": "Pinilla de Fermoselle",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sendim",
+            "short_name": "Sendim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Miranda do Douro",
+            "short_name": "Miranda do Douro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sendim, Pinilla de Fermoselle, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4156909,
+              "lng": -6.376172599999999
+            },
+            "southwest": {
+              "lat": 41.3435192,
+              "lng": -6.4722107
+            }
+          },
+          "location": {
+            "lat": 41.3724981,
+            "lng": -6.418385
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4156909,
+              "lng": -6.376172599999999
+            },
+            "southwest": {
+              "lat": 41.3435192,
+              "lng": -6.4722107
+            }
+          }
+        },
+        "place_id": "ChIJ8z80bDbgOw0RaXyJywpsMyI",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Sendim e Atenor",
+            "short_name": "União das freguesias de Sendim e Atenor",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Miranda do Douro",
+            "short_name": "Miranda do Douro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Sendim e Atenor, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4616469,
+              "lng": -6.376172599999999
+            },
+            "southwest": {
+              "lat": 41.3435192,
+              "lng": -6.532523599999999
+            }
+          },
+          "location": {
+            "lat": 41.3912687,
+            "lng": -6.4396888
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4616469,
+              "lng": -6.376172599999999
+            },
+            "southwest": {
+              "lat": 41.3435192,
+              "lng": -6.532523599999999
+            }
+          }
+        },
+        "place_id": "ChIJS3NTc4vgOw0RaUHm2vUl4bw",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

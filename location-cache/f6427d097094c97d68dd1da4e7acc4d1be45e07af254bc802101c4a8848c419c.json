@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ota, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ota",
+            "short_name": "Ota",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alenquer",
+            "short_name": "Alenquer",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ota, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.1823769,
+              "lng": -8.918676
+            },
+            "southwest": {
+              "lat": 39.0757501,
+              "lng": -9.018508599999999
+            }
+          },
+          "location": {
+            "lat": 39.1108745,
+            "lng": -8.9902879
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1823769,
+              "lng": -8.918676
+            },
+            "southwest": {
+              "lat": 39.0757501,
+              "lng": -9.018508599999999
+            }
+          }
+        },
+        "place_id": "ChIJW7IaTMTaGA0RaGwbDk3auvw",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

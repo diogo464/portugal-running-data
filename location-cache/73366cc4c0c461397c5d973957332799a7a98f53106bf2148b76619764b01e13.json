@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aldeia da tôr, loulé, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Aldeia da Tôr",
+            "short_name": "Aldeia da Tôr",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União de freguesias de Querença, Tôr e Benafim",
+            "short_name": "União de freguesias de Querença, Tôr e Benafim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8100-381",
+            "short_name": "8100-381",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Aldeia da Tôr, 8100-381 Loulé, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.1953743,
+            "lng": -8.0350632
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1967232802915,
+              "lng": -8.033714219708497
+            },
+            "southwest": {
+              "lat": 37.1940253197085,
+              "lng": -8.036412180291501
+            }
+          }
+        },
+        "place_id": "ChIJ-1Ku-aewGg0Rca6LfiKzOJA",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

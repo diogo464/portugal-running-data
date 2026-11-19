@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila franca de xira, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Franca de Xira",
+            "short_name": "Vila Franca de Xira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca de Xira",
+            "short_name": "Vila Franca de Xira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca de Xira",
+            "short_name": "Vila Franca de Xira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Franca de Xira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.989165,
+              "lng": -8.957951
+            },
+            "southwest": {
+              "lat": 38.931617,
+              "lng": -9.0220437
+            }
+          },
+          "location": {
+            "lat": 38.9549979,
+            "lng": -8.9888982
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.989165,
+              "lng": -8.957951
+            },
+            "southwest": {
+              "lat": 38.931617,
+              "lng": -9.0220437
+            }
+          }
+        },
+        "place_id": "ChIJzY7T3O0nGQ0RmHTGQAKoiLI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

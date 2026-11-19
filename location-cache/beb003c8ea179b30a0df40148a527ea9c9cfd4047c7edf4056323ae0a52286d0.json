@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida dom carlos i (jardim do passeio alegre), foz do douro, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "828",
+            "short_name": "828",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua do Passeio Alegre",
+            "short_name": "R. do Passeio Alegre",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Aldoar, Foz do Douro e Nevogilde",
+            "short_name": "União das freguesias de Aldoar, Foz do Douro e Nevogilde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4150-570",
+            "short_name": "4150-570",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Passeio Alegre 828, 4150-570 Porto, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1482061,
+            "lng": -8.6708015
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1497783802915,
+              "lng": -8.669148219708498
+            },
+            "southwest": {
+              "lat": 41.1470804197085,
+              "lng": -8.671846180291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJz772j4ZvJA0RInS1lNHpzQM",
+        "plus_code": {
+          "compound_code": "48XH+7M Porto, Portugal",
+          "global_code": "8CHH48XH+7M"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

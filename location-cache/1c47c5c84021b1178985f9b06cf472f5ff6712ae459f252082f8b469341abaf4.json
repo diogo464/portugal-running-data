@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida machado santos, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Machado Santos",
+            "short_name": "Av. Machado Santos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Domingos de Benfica",
+            "short_name": "São Domingos de Benfica",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Machado Santos, Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7547079,
+              "lng": -9.181252899999999
+            },
+            "southwest": {
+              "lat": 38.7518696,
+              "lng": -9.1836755
+            }
+          },
+          "location": {
+            "lat": 38.7534101,
+            "lng": -9.1821742
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7547079,
+              "lng": -9.181115219708497
+            },
+            "southwest": {
+              "lat": 38.7518696,
+              "lng": -9.183813180291502
+            }
+          }
+        },
+        "place_id": "ChIJue-CNdYyGQ0REXtd4gyuJyk",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

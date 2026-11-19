@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "moimenta de maceira dão, mangualde, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Moimenta de Maceira Dão e Lobelhe do Mato",
+            "short_name": "União das freguesias de Moimenta de Maceira Dão e Lobelhe do Mato",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mangualde",
+            "short_name": "Mangualde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Moimenta de Maceira Dão e Lobelhe do Mato, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.592279,
+              "lng": -7.8047896
+            },
+            "southwest": {
+              "lat": 40.5602059,
+              "lng": -7.849518899999999
+            }
+          },
+          "location": {
+            "lat": 40.57873439999999,
+            "lng": -7.8126649
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.592279,
+              "lng": -7.8047896
+            },
+            "southwest": {
+              "lat": 40.5602059,
+              "lng": -7.849518899999999
+            }
+          }
+        },
+        "place_id": "ChIJI7b64AMzIw0RUC-R5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Moimenta de Maceira Dão",
+            "short_name": "Moimenta de Maceira Dão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Moimenta de Maceira Dão e Lobelhe do Mato",
+            "short_name": "União das freguesias de Moimenta de Maceira Dão e Lobelhe do Mato",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mangualde",
+            "short_name": "Mangualde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Moimenta de Maceira Dão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.57873439999999,
+            "lng": -7.8126649
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.58008338029149,
+              "lng": -7.811315919708497
+            },
+            "southwest": {
+              "lat": 40.57738541970849,
+              "lng": -7.814013880291502
+            }
+          }
+        },
+        "place_id": "ChIJ14-H-xszIw0RLznnQsyyiA4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

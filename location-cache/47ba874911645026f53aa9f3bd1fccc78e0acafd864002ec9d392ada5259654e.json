@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida brasil, vila do conde, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida do Brasil",
+            "short_name": "Av. do Brasil",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. do Brasil, Vila do Conde, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3588935,
+              "lng": -8.750525999999999
+            },
+            "southwest": {
+              "lat": 41.3416877,
+              "lng": -8.7563773
+            }
+          },
+          "location": {
+            "lat": 41.3501417,
+            "lng": -8.753586
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3588935,
+              "lng": -8.750525999999999
+            },
+            "southwest": {
+              "lat": 41.3416877,
+              "lng": -8.7563773
+            }
+          }
+        },
+        "place_id": "ChIJdyh7f6tGJA0ROfXzuqTjzlw",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

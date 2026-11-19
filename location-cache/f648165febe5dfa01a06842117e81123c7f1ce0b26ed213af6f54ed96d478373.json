@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "malveira, mafra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Malveira",
+            "short_name": "Malveira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Malveira e São Miguel de Alcainça",
+            "short_name": "União das freguesias de Malveira e São Miguel de Alcainça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Malveira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9473497,
+              "lng": -9.2365987
+            },
+            "southwest": {
+              "lat": 38.9139173,
+              "lng": -9.2893825
+            }
+          },
+          "location": {
+            "lat": 38.9314809,
+            "lng": -9.2574655
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9473497,
+              "lng": -9.2365987
+            },
+            "southwest": {
+              "lat": 38.9139173,
+              "lng": -9.2893825
+            }
+          }
+        },
+        "place_id": "ChIJOW2HAcDVHg0RG9ad0eegiqw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

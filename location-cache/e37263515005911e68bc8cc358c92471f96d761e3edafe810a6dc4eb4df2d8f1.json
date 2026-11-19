@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de jogos das lajes do pico, ilha do pico, açores, lajes do pico, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lajes do Pico",
+            "short_name": "Lajes do Pico",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pico",
+            "short_name": "Pico",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lajes do Pico, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.4073973,
+              "lng": -28.2017325
+            },
+            "southwest": {
+              "lat": 38.3839203,
+              "lng": -28.2533169
+            }
+          },
+          "location": {
+            "lat": 38.39976770000001,
+            "lng": -28.2519641
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.4073973,
+              "lng": -28.2017325
+            },
+            "southwest": {
+              "lat": 38.3839203,
+              "lng": -28.2533169
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJgakZpP2jRwsRID-Q5L3rAAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

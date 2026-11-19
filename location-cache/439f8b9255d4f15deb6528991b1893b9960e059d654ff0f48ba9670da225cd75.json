@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de futebol de parada de ester, castro daire, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parada de Ester (Escolas",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Parada de Ester",
+            "short_name": "Parada de Ester",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Parada de Ester e Ester",
+            "short_name": "União das freguesias de Parada de Ester e Ester",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3600",
+            "short_name": "3600",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parada de Ester (Escolas, 3600 Parada de Ester, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.9312839,
+            "lng": -8.0516113
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.93269178029149,
+              "lng": -8.050411419708498
+            },
+            "southwest": {
+              "lat": 40.92999381970849,
+              "lng": -8.053109380291502
+            }
+          }
+        },
+        "place_id": "ChIJ149qAwBfIw0RgtcZISpvKK8",
+        "plus_code": {
+          "compound_code": "WWJX+G9 Parada de Ester, Portugal",
+          "global_code": "8CGHWWJX+G9"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

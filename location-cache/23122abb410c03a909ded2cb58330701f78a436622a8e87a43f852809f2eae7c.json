@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santa clara-a-nova, almodôvar",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Clara-a-Nova",
+            "short_name": "Santa Clara-a-Nova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Clara-a-Nova",
+            "short_name": "Santa Clara-a-Nova",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almodôvar",
+            "short_name": "Almodôvar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Clara-a-Nova, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.5500987,
+              "lng": -8.0688664
+            },
+            "southwest": {
+              "lat": 37.3800274,
+              "lng": -8.2093283
+            }
+          },
+          "location": {
+            "lat": 37.4889526,
+            "lng": -8.145232499999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.5500987,
+              "lng": -8.0688664
+            },
+            "southwest": {
+              "lat": 37.3800274,
+              "lng": -8.2093283
+            }
+          }
+        },
+        "place_id": "ChIJ4e-pJybtGg0R1OHScEHgjNE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

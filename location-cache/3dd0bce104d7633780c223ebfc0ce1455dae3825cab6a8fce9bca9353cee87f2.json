@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "quinta da lomba, barreiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Quinta da Lomba",
+            "short_name": "Q.ta da Lomba",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barreiro",
+            "short_name": "Barreiro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alto do Seixalinho, Santo André e Verderena",
+            "short_name": "União das freguesias de Alto do Seixalinho, Santo André e Verderena",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barreiro",
+            "short_name": "Barreiro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2830-176",
+            "short_name": "2830-176",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Q.ta da Lomba, 2830-176 Barreiro, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6447641,
+            "lng": -9.0568846
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.64611308029149,
+              "lng": -9.055535619708499
+            },
+            "southwest": {
+              "lat": 38.64341511970849,
+              "lng": -9.058233580291501
+            }
+          }
+        },
+        "place_id": "ChIJl9KI09I3GQ0RI0XbuYe0t9w",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

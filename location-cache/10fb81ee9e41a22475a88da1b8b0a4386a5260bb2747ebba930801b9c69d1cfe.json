@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "felgueiras, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Felgueiras",
+            "short_name": "Felgueiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Felgueiras, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4118734,
+              "lng": -8.1096171
+            },
+            "southwest": {
+              "lat": 41.2939123,
+              "lng": -8.2801153
+            }
+          },
+          "location": {
+            "lat": 41.3688566,
+            "lng": -8.1994276
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4118734,
+              "lng": -8.1096171
+            },
+            "southwest": {
+              "lat": 41.2939123,
+              "lng": -8.2801153
+            }
+          }
+        },
+        "place_id": "ChIJn4FTHqHrJA0RgDiQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

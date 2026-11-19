@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rossas, arouca",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rossas",
+            "short_name": "Rossas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arouca",
+            "short_name": "Arouca",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rossas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9273637,
+              "lng": -8.2967198
+            },
+            "southwest": {
+              "lat": 40.8746018,
+              "lng": -8.3359335
+            }
+          },
+          "location": {
+            "lat": 40.9057311,
+            "lng": -8.3034531
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9273637,
+              "lng": -8.2967198
+            },
+            "southwest": {
+              "lat": 40.8746018,
+              "lng": -8.3359335
+            }
+          }
+        },
+        "place_id": "ChIJJTnLi6Z8Iw0RsFyQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

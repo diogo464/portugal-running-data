@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio universitário de lisboa, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Professor Egas Moniz",
+            "short_name": "Av. Prof. Egas Moniz",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alvalade",
+            "short_name": "Alvalade",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1600-190",
+            "short_name": "1600-190",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Prof. Egas Moniz, 1600-190 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.75185,
+            "lng": -9.1625361
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7539437,
+              "lng": -9.1591468
+            },
+            "southwest": {
+              "lat": 38.7501154,
+              "lng": -9.1654524
+            }
+          }
+        },
+        "place_id": "ChIJC-s1KRwzGQ0R25aUXs84HEM",
+        "plus_code": {
+          "compound_code": "QR2P+PX Lisboa, Portugal",
+          "global_code": "8CCGQR2P+PX"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

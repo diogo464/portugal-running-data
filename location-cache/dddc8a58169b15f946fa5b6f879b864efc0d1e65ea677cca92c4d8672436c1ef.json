@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua arnaldo borges (centro comunitário sebastião martins), prazins santo tirso, guimarães, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Centro Comunitário Sebastião Martins",
+            "short_name": "Centro Comunitário Sebastião Martins",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "48",
+            "short_name": "48",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Rotunda",
+            "short_name": "R. Rotunda",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Prazins (Santo Tirso)",
+            "short_name": "Prazins (Santo Tirso)",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Prazins Santo Tirso e Corvite",
+            "short_name": "União das freguesias de Prazins Santo Tirso e Corvite",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4800",
+            "short_name": "4800",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Centro Comunitário Sebastião Martins, R. Rotunda 48, 4800 Prazins (Santo Tirso), Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.483192,
+            "lng": -8.3209993
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4845809802915,
+              "lng": -8.319706669708498
+            },
+            "southwest": {
+              "lat": 41.4818830197085,
+              "lng": -8.322404630291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJZ_-9EwD7JA0RYNHDYMkv_pI",
+        "plus_code": {
+          "compound_code": "FMMH+7J Prazins (Santo Tirso), Portugal",
+          "global_code": "8CHHFMMH+7J"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

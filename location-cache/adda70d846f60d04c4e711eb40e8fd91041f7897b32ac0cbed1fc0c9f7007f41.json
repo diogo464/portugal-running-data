@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "monte gordo, vila real de santo antónio",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Monte Gordo",
+            "short_name": "Monte Gordo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Monte Gordo",
+            "short_name": "Monte Gordo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Monte Gordo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1952295,
+              "lng": -7.4396616
+            },
+            "southwest": {
+              "lat": 37.1756628,
+              "lng": -7.472999600000001
+            }
+          },
+          "location": {
+            "lat": 37.1825903,
+            "lng": -7.4520212
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1952295,
+              "lng": -7.4396616
+            },
+            "southwest": {
+              "lat": 37.1756628,
+              "lng": -7.472999600000001
+            }
+          }
+        },
+        "place_id": "ChIJO2f3II4YEA0R-m2pXkRtul0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

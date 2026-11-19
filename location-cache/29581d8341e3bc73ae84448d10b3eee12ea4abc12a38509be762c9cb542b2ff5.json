@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tarouca, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tarouca",
+            "short_name": "Tarouca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Tarouca e Dálvares",
+            "short_name": "União das freguesias de Tarouca e Dálvares",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tarouca",
+            "short_name": "Tarouca",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tarouca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0362484,
+              "lng": -7.7600184
+            },
+            "southwest": {
+              "lat": 40.9774925,
+              "lng": -7.830319999999999
+            }
+          },
+          "location": {
+            "lat": 41.0174461,
+            "lng": -7.775003600000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0362484,
+              "lng": -7.7600184
+            },
+            "southwest": {
+              "lat": 40.9774925,
+              "lng": -7.830319999999999
+            }
+          }
+        },
+        "place_id": "ChIJ4SgMelNVIw0RJKrrCGIMuwY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

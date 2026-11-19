@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia foz do lizandro, ericeira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ericeira",
+            "short_name": "Ericeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ericeira",
+            "short_name": "Ericeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ericeira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.99038640000001,
+              "lng": -9.374818699999999
+            },
+            "southwest": {
+              "lat": 38.9503018,
+              "lng": -9.423311199999999
+            }
+          },
+          "location": {
+            "lat": 38.9681277,
+            "lng": -9.4073004
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.99038640000001,
+              "lng": -9.374818699999999
+            },
+            "southwest": {
+              "lat": 38.9503018,
+              "lng": -9.423311199999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJl2_9rQ4nHw0RTKoQDGEMLHQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Praia da Foz do Lizandro",
+            "short_name": "Praia da Foz do Lizandro",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praia da Foz do Lizandro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9452302,
+              "lng": -9.411810899999999
+            },
+            "southwest": {
+              "lat": 38.9385875,
+              "lng": -9.4168943
+            }
+          },
+          "location": {
+            "lat": 38.9413562,
+            "lng": -9.4150168
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9452302,
+              "lng": -9.411810899999999
+            },
+            "southwest": {
+              "lat": 38.9385875,
+              "lng": -9.4168943
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJqd4X-3knHw0RcnxqlAHpRUI",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Ericeira",
+            "short_name": "Ericeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ericeira",
+            "short_name": "Ericeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ericeira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.99038640000001,
+              "lng": -9.374818699999999
+            },
+            "southwest": {
+              "lat": 38.9503876,
+              "lng": -9.423311199999999
+            }
+          },
+          "location": {
+            "lat": 38.9664933,
+            "lng": -9.417616899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.99038640000001,
+              "lng": -9.374818699999999
+            },
+            "southwest": {
+              "lat": 38.9503876,
+              "lng": -9.423311199999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJtXkReZ8nHw0Re8H0_DHnyf0",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

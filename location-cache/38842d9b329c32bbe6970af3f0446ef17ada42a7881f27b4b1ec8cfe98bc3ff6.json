@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "figueiró da serra, guarda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Figueiró da Serra",
+            "short_name": "Figueiró da Serra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Figueiró da Serra",
+            "short_name": "Figueiró da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gouveia",
+            "short_name": "Gouveia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Figueiró da Serra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.55472,
+              "lng": -7.459722500000001
+            },
+            "southwest": {
+              "lat": 40.5080674,
+              "lng": -7.5077704
+            }
+          },
+          "location": {
+            "lat": 40.5392598,
+            "lng": -7.4868283
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.55472,
+              "lng": -7.459722500000001
+            },
+            "southwest": {
+              "lat": 40.5080674,
+              "lng": -7.5077704
+            }
+          }
+        },
+        "place_id": "ChIJtfA87NvcPA0RotH0ulxjfCo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

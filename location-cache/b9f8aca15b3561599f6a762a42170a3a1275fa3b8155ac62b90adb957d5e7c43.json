@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "autódromo do estoril, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Alfredo César Torres",
+            "short_name": "Av. Alfredo César Torres",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Alcabideche",
+            "short_name": "Alcabideche",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcabideche",
+            "short_name": "Alcabideche",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cascais",
+            "short_name": "Cascais",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2646-901",
+            "short_name": "2646-901",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Alfredo César Torres, 2646-901 Alcabideche, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7490973,
+            "lng": -9.393499
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7504480802915,
+              "lng": -9.391578169708499
+            },
+            "southwest": {
+              "lat": 38.7477501197085,
+              "lng": -9.394276130291503
+            }
+          }
+        },
+        "place_id": "ChIJqwKki4KtHg0R-KYMMw9I1BQ",
+        "plus_code": {
+          "compound_code": "PJX4+JJ Alcabideche, Portugal",
+          "global_code": "8CCGPJX4+JJ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

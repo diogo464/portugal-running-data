@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "coentrail, castanheira de pêra, coentral",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Coentral (Coentral Grande)",
+            "short_name": "Coentral (Coentral Grande)",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coentral",
+            "short_name": "Coentral",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castanheira de Pêra",
+            "short_name": "Castanheira de Pêra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Coentral (Coentral Grande), Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.0897359,
+              "lng": -8.1426313
+            },
+            "southwest": {
+              "lat": 40.03116869999999,
+              "lng": -8.2060057
+            }
+          },
+          "location": {
+            "lat": 40.0638314,
+            "lng": -8.1794247
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.0897359,
+              "lng": -8.1426313
+            },
+            "southwest": {
+              "lat": 40.03116869999999,
+              "lng": -8.2060057
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJjwq6NqvrIg0Ro2szn-Qzr6I",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

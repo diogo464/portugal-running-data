@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "belmonte, castelo branco",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Belmonte",
+            "short_name": "Belmonte",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Belmonte",
+            "short_name": "Belmonte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Belmonte e Colmeal da Torre",
+            "short_name": "União das freguesias de Belmonte e Colmeal da Torre",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Belmonte",
+            "short_name": "Belmonte",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Belmonte, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.37383550000001,
+              "lng": -7.2960535
+            },
+            "southwest": {
+              "lat": 40.2973801,
+              "lng": -7.393070999999999
+            }
+          },
+          "location": {
+            "lat": 40.351063,
+            "lng": -7.3408535
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.37383550000001,
+              "lng": -7.2960535
+            },
+            "southwest": {
+              "lat": 40.2973801,
+              "lng": -7.393070999999999
+            }
+          }
+        },
+        "place_id": "ChIJs83gXCMcPQ0RfFX4rCNPlCY",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

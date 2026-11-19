@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "porto moniz, ilha da madeira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Porto Moniz",
+            "short_name": "Porto Moniz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Porto Moniz, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.8692561,
+              "lng": -17.1636634
+            },
+            "southwest": {
+              "lat": 32.8640518,
+              "lng": -17.1770685
+            }
+          },
+          "location": {
+            "lat": 32.8659619,
+            "lng": -17.1673851
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.8692561,
+              "lng": -17.1636634
+            },
+            "southwest": {
+              "lat": 32.8640518,
+              "lng": -17.1770685
+            }
+          }
+        },
+        "place_id": "ChIJWe6SLqtPYAwREECQ5L3rAAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

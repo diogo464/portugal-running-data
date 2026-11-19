@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "calvaria, porto de mós, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Calvaria de Cima",
+            "short_name": "Calvaria de Cima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Calvaria de Cima, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.65151220000001,
+              "lng": -8.8360754
+            },
+            "southwest": {
+              "lat": 39.6138781,
+              "lng": -8.8913666
+            }
+          },
+          "location": {
+            "lat": 39.6430709,
+            "lng": -8.8639045
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.65151220000001,
+              "lng": -8.8360754
+            },
+            "southwest": {
+              "lat": 39.6138781,
+              "lng": -8.8913666
+            }
+          }
+        },
+        "place_id": "ChIJh3Jw1m-gGA0RENyQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

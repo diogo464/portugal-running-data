@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mesão frio, vila real",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mesão Frio",
+            "short_name": "Mesão Frio",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mesão Frio (Santo André)",
+            "short_name": "Mesão Frio (Santo André)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mesão Frio",
+            "short_name": "Mesão Frio",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mesão Frio, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.172388,
+              "lng": -7.8827754
+            },
+            "southwest": {
+              "lat": 41.1557772,
+              "lng": -7.8984182
+            }
+          },
+          "location": {
+            "lat": 41.1615708,
+            "lng": -7.887673400000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.172388,
+              "lng": -7.8827754
+            },
+            "southwest": {
+              "lat": 41.1557772,
+              "lng": -7.8984182
+            }
+          }
+        },
+        "place_id": "ChIJ15VloBmuJA0RuFGDb8ozBZU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junqueira / castro marim golfe, castro marim, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sitio do Lavajinho",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Castro Marim",
+            "short_name": "Castro Marim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Marim",
+            "short_name": "Castro Marim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8950-190",
+            "short_name": "8950-190",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Sitio do Lavajinho, 8950-190, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.2355881,
+            "lng": -7.46955
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.2370213802915,
+              "lng": -7.468318569708498
+            },
+            "southwest": {
+              "lat": 37.2343234197085,
+              "lng": -7.471016530291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJveoG7gsYEA0RFYoiwBW8TUU",
+        "plus_code": {
+          "compound_code": "6GPJ+65 Castro Marim, Portugal",
+          "global_code": "8C9J6GPJ+65"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

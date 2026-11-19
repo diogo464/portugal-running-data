@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão multiusos de tábua, tábua, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "T2",
+            "short_name": "T2",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Indústria",
+            "short_name": "R. Indústria",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Tábua",
+            "short_name": "Tábua",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tábua",
+            "short_name": "Tábua",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tábua",
+            "short_name": "Tábua",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3420-316",
+            "short_name": "3420-316",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Indústria T2, 3420-316 Tábua, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.3649884,
+            "lng": -8.0183616
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3660952302915,
+              "lng": -8.016648769708498
+            },
+            "southwest": {
+              "lat": 40.3633972697085,
+              "lng": -8.019346730291502
+            }
+          }
+        },
+        "place_id": "ChIJmVaaxWUnIw0RSkcPbVhohuQ",
+        "plus_code": {
+          "compound_code": "9X7J+XM Tábua, Portugal",
+          "global_code": "8CGH9X7J+XM"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

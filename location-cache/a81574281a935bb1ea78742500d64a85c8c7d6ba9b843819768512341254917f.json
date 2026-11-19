@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "macieira, lousada",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Macieira",
+            "short_name": "Macieira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lousada",
+            "short_name": "Lousada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Macieira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2964258,
+              "lng": -8.2326198
+            },
+            "southwest": {
+              "lat": 41.2847702,
+              "lng": -8.254304099999999
+            }
+          },
+          "location": {
+            "lat": 41.28721600000001,
+            "lng": -8.243039
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2964258,
+              "lng": -8.2326198
+            },
+            "southwest": {
+              "lat": 41.2847702,
+              "lng": -8.254304099999999
+            }
+          }
+        },
+        "place_id": "ChIJHxu0Sj-TJA0R0O6Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

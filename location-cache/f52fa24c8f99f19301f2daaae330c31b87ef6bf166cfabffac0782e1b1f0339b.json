@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "request": {
+    "address": "complexo desportivo da raboleirada (paul), covilhã, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Covilhã",
+            "short_name": "Covilhã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Martinho",
+            "short_name": "São Martinho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Covilhã",
+            "short_name": "Covilhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Covilhã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3149734,
+              "lng": -7.464640999999999
+            },
+            "southwest": {
+              "lat": 40.2564916,
+              "lng": -7.5378348
+            }
+          },
+          "location": {
+            "lat": 40.2805633,
+            "lng": -7.504327199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3149734,
+              "lng": -7.464640999999999
+            },
+            "southwest": {
+              "lat": 40.2564916,
+              "lng": -7.5378348
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJOXcFtrsjPQ0Ru5zEx4lIWKs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rua do Complexo Desportivo",
+            "short_name": "R. do Complexo Desportivo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Complexo Desportivo, Castelo Branco, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8078245,
+              "lng": -7.5044203
+            },
+            "southwest": {
+              "lat": 39.7884478,
+              "lng": -7.5091573
+            }
+          },
+          "location": {
+            "lat": 39.7978252,
+            "lng": -7.506185
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8078245,
+              "lng": -7.5044203
+            },
+            "southwest": {
+              "lat": 39.7884478,
+              "lng": -7.5091573
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJo8wzH7xePQ0RMjiL10rZJus",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

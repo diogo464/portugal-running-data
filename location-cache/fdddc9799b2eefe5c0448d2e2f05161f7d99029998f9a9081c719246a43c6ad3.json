@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jardim santa eufémia / mercado municipal, celorico da beira, guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "6",
+            "short_name": "6",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Largo da Corredoura",
+            "short_name": "Largo da Corredoura",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Celorico da Beira",
+            "short_name": "Celorico da Beira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Celorico (São Pedro e Santa Maria) e Vila Boa do Mondego",
+            "short_name": "União das freguesias de Celorico (São Pedro e Santa Maria) e Vila Boa do Mondego",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Celorico da Beira",
+            "short_name": "Celorico da Beira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6360-335",
+            "short_name": "6360-335",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo da Corredoura 6, 6360-335 Celorico da Beira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.6338583,
+            "lng": -7.392759
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6351563302915,
+              "lng": -7.391540269708497
+            },
+            "southwest": {
+              "lat": 40.6324583697085,
+              "lng": -7.394238230291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJTQNB-HjpPA0RtR8FEOmp4Is",
+        "plus_code": {
+          "compound_code": "JJM4+GV Celorico da Beira, Portugal",
+          "global_code": "8CGJJJM4+GV"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ilha do faial, açores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ilha do Faial",
+            "short_name": "Ilha do Faial",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Horta",
+            "short_name": "Horta",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ilha do Faial, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6440634,
+              "lng": -28.5982553
+            },
+            "southwest": {
+              "lat": 38.5151748,
+              "lng": -28.8347866
+            }
+          },
+          "location": {
+            "lat": 38.5912552,
+            "lng": -28.6964752
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6440634,
+              "lng": -28.5982553
+            },
+            "southwest": {
+              "lat": 38.5151748,
+              "lng": -28.8347866
+            }
+          }
+        },
+        "place_id": "ChIJ58qRXEwKOAsRjHuFZUqTi5g",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lousã, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lousã",
+            "short_name": "Lousã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Lousã e Vilarinho",
+            "short_name": "União das freguesias de Lousã e Vilarinho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lousã",
+            "short_name": "Lousã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lousã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.1289153,
+              "lng": -8.2312849
+            },
+            "southwest": {
+              "lat": 40.100486,
+              "lng": -8.278782399999999
+            }
+          },
+          "location": {
+            "lat": 40.1125621,
+            "lng": -8.2468738
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1289153,
+              "lng": -8.2312849
+            },
+            "southwest": {
+              "lat": 40.100486,
+              "lng": -8.278782399999999
+            }
+          }
+        },
+        "place_id": "ChIJSRZnapLuIg0RC1_Pb1ei8Pg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

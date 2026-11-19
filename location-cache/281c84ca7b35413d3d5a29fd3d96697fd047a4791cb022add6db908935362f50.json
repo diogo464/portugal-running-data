@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cabeceiras de basto, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cabeceiras de Basto",
+            "short_name": "Cabeceiras de Basto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Refojos de Basto",
+            "short_name": "Refojos de Basto",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cabeceiras de Basto",
+            "short_name": "Cabeceiras de Basto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cabeceiras de Basto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5286888,
+              "lng": -7.951477799999999
+            },
+            "southwest": {
+              "lat": 41.4918207,
+              "lng": -8.0041303
+            }
+          },
+          "location": {
+            "lat": 41.5116939,
+            "lng": -7.9979753
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5286888,
+              "lng": -7.951477799999999
+            },
+            "southwest": {
+              "lat": 41.4918207,
+              "lng": -8.0041303
+            }
+          }
+        },
+        "place_id": "ChIJZzrjfJLaJA0RR2cf9hA3jiU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

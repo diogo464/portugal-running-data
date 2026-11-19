@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova de paiva, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova de Paiva",
+            "short_name": "Vila Nova de Paiva",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Paiva",
+            "short_name": "Vila Nova de Paiva",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Paiva",
+            "short_name": "Vila Nova de Paiva",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova de Paiva, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.8678325,
+              "lng": -7.711025999999999
+            },
+            "southwest": {
+              "lat": 40.8293371,
+              "lng": -7.7516237
+            }
+          },
+          "location": {
+            "lat": 40.8508324,
+            "lng": -7.7309812
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8678325,
+              "lng": -7.711025999999999
+            },
+            "southwest": {
+              "lat": 40.8293371,
+              "lng": -7.7516237
+            }
+          }
+        },
+        "place_id": "ChIJ92JB-mSyPA0RzBntnfdflwo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

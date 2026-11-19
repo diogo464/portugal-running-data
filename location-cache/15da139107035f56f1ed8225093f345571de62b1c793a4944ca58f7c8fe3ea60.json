@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "bagunte, vila do conde",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Bagunte",
+            "short_name": "Bagunte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Bagunte, Ferreiró, Outeiro Maior e Parada",
+            "short_name": "União das freguesias de Bagunte, Ferreiró, Outeiro Maior e Parada",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Bagunte, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3927108,
+              "lng": -8.6322481
+            },
+            "southwest": {
+              "lat": 41.3469592,
+              "lng": -8.6941589
+            }
+          },
+          "location": {
+            "lat": 41.3706421,
+            "lng": -8.6624913
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3927108,
+              "lng": -8.6322481
+            },
+            "southwest": {
+              "lat": 41.3469592,
+              "lng": -8.6941589
+            }
+          }
+        },
+        "place_id": "ChIJJwVd8rREJA0RZYaWdoxCM9Q",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "oriente, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque das Nações",
+            "short_name": "Parque das Nações",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Parque das Nações",
+            "short_name": "Parque das Nações",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque das Nações, Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.79673409999999,
+              "lng": -9.090099
+            },
+            "southwest": {
+              "lat": 38.7531861,
+              "lng": -9.1051609
+            }
+          },
+          "location": {
+            "lat": 38.7686316,
+            "lng": -9.095858
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.79673409999999,
+              "lng": -9.090099
+            },
+            "southwest": {
+              "lat": 38.7531861,
+              "lng": -9.1051609
+            }
+          }
+        },
+        "place_id": "ChIJa-MuBYkxGQ0Rbp63LPEbsj0",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jerumelho, mafra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Jerumelo",
+            "short_name": "Jerumelo",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Serreira",
+            "short_name": "Serreira",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Milharado",
+            "short_name": "Milharado",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2665-001",
+            "short_name": "2665-001",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Jerumelo, Serreira, 2665-001 Mafra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.955085,
+            "lng": -9.2391459
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9564339802915,
+              "lng": -9.237796919708499
+            },
+            "southwest": {
+              "lat": 38.9537360197085,
+              "lng": -9.240494880291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJMa-VT38qHw0RTSAz52fBpyM",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

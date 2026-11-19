@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são jacinto, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Jacinto",
+            "short_name": "São Jacinto",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Jacinto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7067861,
+              "lng": -8.7144526
+            },
+            "southwest": {
+              "lat": 40.6431347,
+              "lng": -8.7636459
+            }
+          },
+          "location": {
+            "lat": 40.6632131,
+            "lng": -8.7298378
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7067861,
+              "lng": -8.7144526
+            },
+            "southwest": {
+              "lat": 40.6431347,
+              "lng": -8.7636459
+            }
+          }
+        },
+        "place_id": "ChIJFQPc2mCWIw0RWZuTxnJK640",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "São Jacinto",
+            "short_name": "São Jacinto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Jacinto",
+            "short_name": "São Jacinto",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Jacinto, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.6632131,
+            "lng": -8.7298378
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6645620802915,
+              "lng": -8.728488819708499
+            },
+            "southwest": {
+              "lat": 40.6618641197085,
+              "lng": -8.731186780291504
+            }
+          }
+        },
+        "place_id": "ChIJKwaPHmeWIw0R1Oky3NXMGi0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

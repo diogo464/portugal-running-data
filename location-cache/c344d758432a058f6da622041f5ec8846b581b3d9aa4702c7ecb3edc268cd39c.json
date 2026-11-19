@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mata nacional da machada, barreiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mata Nacional da Machada",
+            "short_name": "Mata Nacional da Machada",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Vale de Zebro",
+            "short_name": "Vale de Zebro",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Palhais",
+            "short_name": "Palhais",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Palhais e Coina",
+            "short_name": "União das freguesias de Palhais e Coina",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barreiro",
+            "short_name": "Barreiro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mata Nacional da Machada, Vale de Zebro, Palhais, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6158608,
+            "lng": -9.0392026
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6172405302915,
+              "lng": -9.037834719708497
+            },
+            "southwest": {
+              "lat": 38.6145425697085,
+              "lng": -9.040532680291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ8fTa1EdIGQ0Rkw1Nx6qdxdk",
+        "plus_code": {
+          "compound_code": "JX86+88 Palhais, Portugal",
+          "global_code": "8CCGJX86+88"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sertã, castelo branco",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sertã",
+            "short_name": "Sertã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sertã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.94869370000001,
+              "lng": -7.9158576
+            },
+            "southwest": {
+              "lat": 39.7269793,
+              "lng": -8.293123399999999
+            }
+          },
+          "location": {
+            "lat": 39.82218659999999,
+            "lng": -8.090174
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.94869370000001,
+              "lng": -7.9158576
+            },
+            "southwest": {
+              "lat": 39.7269793,
+              "lng": -8.293123399999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJoZauz0qiIg0RzQFih2tip3U",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

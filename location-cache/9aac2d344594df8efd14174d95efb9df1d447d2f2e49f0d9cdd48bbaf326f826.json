@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "oleiros, castelo branco",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Oleiros",
+            "short_name": "Oleiros",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Oleiros, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.05914860000001,
+              "lng": -7.6910889
+            },
+            "southwest": {
+              "lat": 39.8107037,
+              "lng": -8.0882296
+            }
+          },
+          "location": {
+            "lat": 39.9160229,
+            "lng": -7.9157099
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.05914860000001,
+              "lng": -7.6910889
+            },
+            "southwest": {
+              "lat": 39.8107037,
+              "lng": -8.0882296
+            }
+          }
+        },
+        "place_id": "ChIJ7XGn-QaxIg0RvpkZyINyfyI",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

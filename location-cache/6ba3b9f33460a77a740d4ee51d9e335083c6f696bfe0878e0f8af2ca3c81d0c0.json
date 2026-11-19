@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vilarinho das cambas, vila nova de famalicão, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vilarinho das Cambas",
+            "short_name": "Vilarinho das Cambas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vilarinho das Cambas",
+            "short_name": "Vilarinho das Cambas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vilarinho das Cambas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4027442,
+              "lng": -8.5404359
+            },
+            "southwest": {
+              "lat": 41.3695622,
+              "lng": -8.584208
+            }
+          },
+          "location": {
+            "lat": 41.3876278,
+            "lng": -8.555621
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4027442,
+              "lng": -8.5404359
+            },
+            "southwest": {
+              "lat": 41.3695622,
+              "lng": -8.584208
+            }
+          }
+        },
+        "place_id": "ChIJSYaF9mtZJA0ROASxut-2Ju8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Vilarinho das Cambas",
+            "short_name": "Vilarinho das Cambas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vilarinho das Cambas",
+            "short_name": "Vilarinho das Cambas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vilarinho das Cambas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4027442,
+              "lng": -8.5404359
+            },
+            "southwest": {
+              "lat": 41.3695622,
+              "lng": -8.584208
+            }
+          },
+          "location": {
+            "lat": 41.387519,
+            "lng": -8.5546332
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4027442,
+              "lng": -8.5404359
+            },
+            "southwest": {
+              "lat": 41.3695622,
+              "lng": -8.584208
+            }
+          }
+        },
+        "place_id": "ChIJu89eS29ZJA0RcIKQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

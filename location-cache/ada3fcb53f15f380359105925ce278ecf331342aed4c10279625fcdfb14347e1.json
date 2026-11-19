@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "passeio carlos do carmo (belém), lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Passeio Carlos do Carmo",
+            "short_name": "Passeio Carlos do Carmo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Belém",
+            "short_name": "Belém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Passeio Carlos do Carmo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.69688420000003,
+              "lng": -9.1875491
+            },
+            "southwest": {
+              "lat": 38.69501139999998,
+              "lng": -9.197790399999997
+            }
+          },
+          "location": {
+            "lat": 38.6958092,
+            "lng": -9.1930389
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6972967802915,
+              "lng": -9.1875491
+            },
+            "southwest": {
+              "lat": 38.6945988197085,
+              "lng": -9.197790399999997
+            }
+          }
+        },
+        "place_id": "EiFQYXNzZWlvIENhcmxvcyBkbyBDYXJtbywgUG9ydHVnYWwiLiosChQKEglh9UHhsjQZDRFJI7BUlla_cRIUChIJ2z8k6VzLHg0RoEKQ5L3rAAU",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

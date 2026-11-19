@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fanhões, loures",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fanhões",
+            "short_name": "Fanhões",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fanhões",
+            "short_name": "Fanhões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fanhões, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9078867,
+              "lng": -9.1337823
+            },
+            "southwest": {
+              "lat": 38.8734824,
+              "lng": -9.190908799999999
+            }
+          },
+          "location": {
+            "lat": 38.8922525,
+            "lng": -9.1732936
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9078867,
+              "lng": -9.1337823
+            },
+            "southwest": {
+              "lat": 38.8734824,
+              "lng": -9.190908799999999
+            }
+          }
+        },
+        "place_id": "ChIJcyk2sn0rGQ0ReFXXCGRleqs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Fanhões",
+            "short_name": "Fanhões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fanhões",
+            "short_name": "Fanhões",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fanhões, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9078477,
+              "lng": -9.1337823
+            },
+            "southwest": {
+              "lat": 38.8734824,
+              "lng": -9.190908799999999
+            }
+          },
+          "location": {
+            "lat": 38.8806492,
+            "lng": -9.1530837
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9078477,
+              "lng": -9.1337823
+            },
+            "southwest": {
+              "lat": 38.8734824,
+              "lng": -9.190908799999999
+            }
+          }
+        },
+        "place_id": "ChIJ9TTznGkrGQ0REEaQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

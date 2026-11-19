@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia de são martinho da gândara, oliveira de azeméis, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "438 A",
+            "short_name": "438 A",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Dona Emília Lopes da Rocha",
+            "short_name": "R. Dona Emília Lopes da Rocha",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São Martinho da Gândara",
+            "short_name": "São Martinho da Gândara",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Azeméis",
+            "short_name": "Oliveira de Azeméis",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3720-549",
+            "short_name": "3720-549",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Dona Emília Lopes da Rocha 438 A, 3720-549, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.8468765,
+            "lng": -8.527059
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8482337302915,
+              "lng": -8.525803019708496
+            },
+            "southwest": {
+              "lat": 40.8455357697085,
+              "lng": -8.5285009802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ9Qn5O4qDIw0R_W93Ugag8Ic",
+        "plus_code": {
+          "compound_code": "RFWF+Q5 Válega, Portugal",
+          "global_code": "8CGHRFWF+Q5"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

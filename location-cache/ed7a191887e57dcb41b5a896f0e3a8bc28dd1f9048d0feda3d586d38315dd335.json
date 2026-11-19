@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são bento, ilha terceira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Bento",
+            "short_name": "São Bento",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Terceira",
+            "short_name": "Terceira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Bento, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6677102,
+              "lng": -27.199078
+            },
+            "southwest": {
+              "lat": 38.6536021,
+              "lng": -27.2099332
+            }
+          },
+          "location": {
+            "lat": 38.661298,
+            "lng": -27.2044064
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6677102,
+              "lng": -27.199078
+            },
+            "southwest": {
+              "lat": 38.6536021,
+              "lng": -27.2099332
+            }
+          }
+        },
+        "place_id": "ChIJdVafHwx_RgsRrdblCx4DCY0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

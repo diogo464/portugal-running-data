@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "oiã, oliveira do bairro, oia",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Oiã",
+            "short_name": "Oiã",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oiã",
+            "short_name": "Oiã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira do Bairro",
+            "short_name": "Oliveira do Bairro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Oiã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5639469,
+              "lng": -8.495461800000001
+            },
+            "southwest": {
+              "lat": 40.50942089999999,
+              "lng": -8.581894799999999
+            }
+          },
+          "location": {
+            "lat": 40.5434735,
+            "lng": -8.540593
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5639469,
+              "lng": -8.495461800000001
+            },
+            "southwest": {
+              "lat": 40.50942089999999,
+              "lng": -8.581894799999999
+            }
+          }
+        },
+        "place_id": "ChIJRTgzEdSmIw0RcqXgKW30eWw",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

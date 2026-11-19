@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "nelas, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Nelas",
+            "short_name": "Nelas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nelas",
+            "short_name": "Nelas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nelas",
+            "short_name": "Nelas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Nelas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5535731,
+              "lng": -7.822384599999999
+            },
+            "southwest": {
+              "lat": 40.4864107,
+              "lng": -7.8820028
+            }
+          },
+          "location": {
+            "lat": 40.53347309999999,
+            "lng": -7.853855599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5535731,
+              "lng": -7.822384599999999
+            },
+            "southwest": {
+              "lat": 40.4864107,
+              "lng": -7.8820028
+            }
+          }
+        },
+        "place_id": "ChIJr1N90BsyIw0RqoLEqPM-WUQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

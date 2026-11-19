@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "povoação, açores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Povoação",
+            "short_name": "Povoação",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Povoação",
+            "short_name": "Povoação",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Povoação",
+            "short_name": "Povoação",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Povoação, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.7486524,
+            "lng": -25.2390903
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.75000138029149,
+              "lng": -25.23774131970849
+            },
+            "southwest": {
+              "lat": 37.7473034197085,
+              "lng": -25.2404392802915
+            }
+          }
+        },
+        "place_id": "ChIJn9rFmA0fXQsRkD-Q5L3rAAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Povoação",
+            "short_name": "Povoação",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Povoação",
+            "short_name": "Povoação",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Povoação, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.8097542,
+              "lng": -25.2131824
+            },
+            "southwest": {
+              "lat": 37.7397965,
+              "lng": -25.2856483
+            }
+          },
+          "location": {
+            "lat": 37.7486889,
+            "lng": -25.2391314
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.8097542,
+              "lng": -25.2131824
+            },
+            "southwest": {
+              "lat": 37.7397965,
+              "lng": -25.2856483
+            }
+          }
+        },
+        "place_id": "ChIJ-3aKiwgfXQsRqOCJqC5VOhE",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

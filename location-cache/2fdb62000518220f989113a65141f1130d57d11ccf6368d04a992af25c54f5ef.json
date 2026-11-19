@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "reixida, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Reixida",
+            "short_name": "Reixida",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "short_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2410-856",
+            "short_name": "2410-856",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Reixida, 2410-856 Leiria, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.68177650000001,
+            "lng": -8.780749199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.68312548029151,
+              "lng": -8.779400219708496
+            },
+            "southwest": {
+              "lat": 39.68042751970851,
+              "lng": -8.7820981802915
+            }
+          }
+        },
+        "place_id": "ChIJf81hPbF1Ig0REGOAT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo espírito santo, alenquer, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo Espírito Santo",
+            "short_name": "Largo Espírito Santo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Alenquer",
+            "short_name": "Alenquer",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alenquer (Santo Estêvão e Triana)",
+            "short_name": "União das freguesias de Alenquer (Santo Estêvão e Triana)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alenquer",
+            "short_name": "Alenquer",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Espírito Santo, Alenquer, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.0533164,
+              "lng": -9.0088781
+            },
+            "southwest": {
+              "lat": 39.0523472,
+              "lng": -9.009094
+            }
+          },
+          "location": {
+            "lat": 39.0528008,
+            "lng": -9.0089871
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0541807802915,
+              "lng": -9.007637069708498
+            },
+            "southwest": {
+              "lat": 39.0514828197085,
+              "lng": -9.010335030291502
+            }
+          }
+        },
+        "place_id": "ChIJ7ykV4f7ZGA0RgPMI0_tp8Bk",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

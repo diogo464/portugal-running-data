@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "moimenta da beira, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Moimenta da Beira",
+            "short_name": "Moimenta da Beira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moimenta da Beira",
+            "short_name": "Moimenta da Beira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moimenta da Beira",
+            "short_name": "Moimenta da Beira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Moimenta da Beira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0092028,
+              "lng": -7.581489400000001
+            },
+            "southwest": {
+              "lat": 40.9706801,
+              "lng": -7.6241373
+            }
+          },
+          "location": {
+            "lat": 40.9817183,
+            "lng": -7.613923300000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0092028,
+              "lng": -7.581489400000001
+            },
+            "southwest": {
+              "lat": 40.9706801,
+              "lng": -7.6241373
+            }
+          }
+        },
+        "place_id": "ChIJySfQaS2mPA0RVRA5mbnmklc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Moimenta da Beira",
+            "short_name": "Moimenta da Beira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Moimenta da Beira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0591069,
+              "lng": -7.5309865
+            },
+            "southwest": {
+              "lat": 40.8535709,
+              "lng": -7.7573344
+            }
+          },
+          "location": {
+            "lat": 40.9801722,
+            "lng": -7.6127821
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0591069,
+              "lng": -7.5309865
+            },
+            "southwest": {
+              "lat": 40.8535709,
+              "lng": -7.7573344
+            }
+          }
+        },
+        "place_id": "ChIJG3_ZJiimPA0R5Fgl3NhmPsQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

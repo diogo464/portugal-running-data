@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alvaiázere, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alvaiázere",
+            "short_name": "Alvaiázere",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alvaiázere, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9012043,
+              "lng": -8.301048999999999
+            },
+            "southwest": {
+              "lat": 39.7308904,
+              "lng": -8.4839664
+            }
+          },
+          "location": {
+            "lat": 39.82239879999999,
+            "lng": -8.374571699999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9012043,
+              "lng": -8.301048999999999
+            },
+            "southwest": {
+              "lat": 39.7308904,
+              "lng": -8.4839664
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJi1zZy96FIg0RkDWQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

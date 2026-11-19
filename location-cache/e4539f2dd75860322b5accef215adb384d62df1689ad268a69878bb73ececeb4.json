@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "chamonix, frança",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Chamonix-Mont-Blanc",
+            "short_name": "Chamonix-Mont-Blanc",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alta Sabóia",
+            "short_name": "Alta Sabóia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Auvérnia-Ródano-Alpes",
+            "short_name": "Auvérnia-Ródano-Alpes",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "França",
+            "short_name": "FR",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Chamonix-Mont-Blanc, França",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 46.0311516,
+              "lng": 7.044309999999999
+            },
+            "southwest": {
+              "lat": 45.8280353,
+              "lng": 6.8137205
+            }
+          },
+          "location": {
+            "lat": 45.923697,
+            "lng": 6.869433
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 46.0311516,
+              "lng": 7.044309999999999
+            },
+            "southwest": {
+              "lat": 45.8280353,
+              "lng": 6.8137205
+            }
+          }
+        },
+        "place_id": "ChIJ5y7-LQZMiUcRgKO65CqrCAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

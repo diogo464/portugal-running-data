@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "penha garcia, idanha-a-nova",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Penha Garcia",
+            "short_name": "Penha Garcia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penha Garcia",
+            "short_name": "Penha Garcia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Idanha-a-Nova",
+            "short_name": "Idanha-a-Nova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Penha Garcia, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.1006732,
+              "lng": -6.863785
+            },
+            "southwest": {
+              "lat": 39.9690413,
+              "lng": -7.0480003
+            }
+          },
+          "location": {
+            "lat": 40.040093,
+            "lng": -7.0183836
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1006732,
+              "lng": -6.863785
+            },
+            "southwest": {
+              "lat": 39.9690413,
+              "lng": -7.0480003
+            }
+          }
+        },
+        "place_id": "ChIJvdvRS7aePQ0RZWdutFWp9YU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

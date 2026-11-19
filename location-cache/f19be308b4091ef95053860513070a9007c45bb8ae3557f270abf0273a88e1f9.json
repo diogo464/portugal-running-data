@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de futebol leões da serra, airó, barcelos, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "4755",
+            "short_name": "4755",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua da Junqueira",
+            "short_name": "R. da Junqueira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Airó",
+            "short_name": "Airó",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. da Junqueira 4755, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.512743,
+            "lng": -8.568289799999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5141221302915,
+              "lng": -8.566929019708496
+            },
+            "southwest": {
+              "lat": 41.5114241697085,
+              "lng": -8.5696269802915
+            }
+          }
+        },
+        "place_id": "ChIJZ9JXTKxWJA0RWjgQntkPWoo",
+        "plus_code": {
+          "compound_code": "GC7J+3M Várzea, Portugal",
+          "global_code": "8CHHGC7J+3M"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

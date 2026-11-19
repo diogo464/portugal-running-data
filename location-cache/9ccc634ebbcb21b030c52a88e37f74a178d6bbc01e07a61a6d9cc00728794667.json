@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rio de moinhos, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rio de Moinhos",
+            "short_name": "Rio de Moinhos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Borba",
+            "short_name": "Borba",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rio de Moinhos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8157348,
+              "lng": -7.4505551
+            },
+            "southwest": {
+              "lat": 38.7130139,
+              "lng": -7.564224599999999
+            }
+          },
+          "location": {
+            "lat": 38.7677774,
+            "lng": -7.503066899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8157348,
+              "lng": -7.4505551
+            },
+            "southwest": {
+              "lat": 38.7130139,
+              "lng": -7.564224599999999
+            }
+          }
+        },
+        "place_id": "ChIJi2O7RxRqFw0RMK-Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "paradela do vouga, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Paradela",
+            "short_name": "Paradela",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paradela",
+            "short_name": "Paradela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sever do Vouga",
+            "short_name": "Sever do Vouga",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Paradela, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7097601,
+              "lng": -8.3314607
+            },
+            "southwest": {
+              "lat": 40.6773768,
+              "lng": -8.379209699999999
+            }
+          },
+          "location": {
+            "lat": 40.7005468,
+            "lng": -8.3566622
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7097601,
+              "lng": -8.3314607
+            },
+            "southwest": {
+              "lat": 40.6773768,
+              "lng": -8.379209699999999
+            }
+          }
+        },
+        "place_id": "ChIJ8bSelKtzIw0RR-jZEocFC2s",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

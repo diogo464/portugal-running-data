@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alvite, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alvite",
+            "short_name": "Alvite",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moimenta da Beira",
+            "short_name": "Moimenta da Beira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alvite, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9909769,
+              "lng": -7.689045999999998
+            },
+            "southwest": {
+              "lat": 40.9387643,
+              "lng": -7.7573344
+            }
+          },
+          "location": {
+            "lat": 40.9793129,
+            "lng": -7.710675299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9909769,
+              "lng": -7.689045999999998
+            },
+            "southwest": {
+              "lat": 40.9387643,
+              "lng": -7.7573344
+            }
+          }
+        },
+        "place_id": "ChIJDy3RA82rPA0ROxv9lXav98A",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

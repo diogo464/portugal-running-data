@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ruivães, vila nova de famalicão",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ruivães",
+            "short_name": "Ruivães",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Ruivães e Novais",
+            "short_name": "União das freguesias de Ruivães e Novais",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ruivães, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4086893,
+              "lng": -8.422586299999999
+            },
+            "southwest": {
+              "lat": 41.38978710000001,
+              "lng": -8.4538191
+            }
+          },
+          "location": {
+            "lat": 41.396975,
+            "lng": -8.442602299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4086893,
+              "lng": -8.422586299999999
+            },
+            "southwest": {
+              "lat": 41.38978710000001,
+              "lng": -8.4538191
+            }
+          }
+        },
+        "place_id": "ChIJs59z3Fj2JA0RaUQb0gb17iY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

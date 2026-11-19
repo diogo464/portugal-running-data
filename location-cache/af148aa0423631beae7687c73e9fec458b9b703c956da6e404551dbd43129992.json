@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vilar do monte, macedo de cavaleiros",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vilar do Monte",
+            "short_name": "Vilar do Monte",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Macedo de Cavaleiros",
+            "short_name": "Macedo de Cavaleiros",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vilar do Monte",
+            "short_name": "Vilar do Monte",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Macedo de Cavaleiros",
+            "short_name": "Macedo de Cavaleiros",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vilar do Monte, Macedo de Cavaleiros, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5146409,
+              "lng": -6.9322573
+            },
+            "southwest": {
+              "lat": 41.47866,
+              "lng": -6.971157499999999
+            }
+          },
+          "location": {
+            "lat": 41.50500940000001,
+            "lng": -6.9479814
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5146409,
+              "lng": -6.9322573
+            },
+            "southwest": {
+              "lat": 41.47866,
+              "lng": -6.971157499999999
+            }
+          }
+        },
+        "place_id": "ChIJqfkqn-akOw0RmDU7MP9Bdo4",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

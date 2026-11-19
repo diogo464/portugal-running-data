@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sequeirô, santo tirso",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sequeiró",
+            "short_name": "Sequeiró",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Areias, Sequeiró, Lama e Palmeira",
+            "short_name": "União das freguesias de Areias, Sequeiró, Lama e Palmeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santo Tirso",
+            "short_name": "Santo Tirso",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sequeiró, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3756264,
+              "lng": -8.4406359
+            },
+            "southwest": {
+              "lat": 41.3545948,
+              "lng": -8.4636642
+            }
+          },
+          "location": {
+            "lat": 41.3641613,
+            "lng": -8.4543251
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3756264,
+              "lng": -8.4406359
+            },
+            "southwest": {
+              "lat": 41.3545948,
+              "lng": -8.4636642
+            }
+          }
+        },
+        "place_id": "ChIJkQ97G9r1JA0RsPmQ5L3rAAU",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estalagem do cruzeiro (aljubarrota), alcobaça, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "8",
+            "short_name": "8",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Estrada Nacional",
+            "short_name": "Estr. Nacional",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Aljubarrota",
+            "short_name": "Aljubarrota",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Estr. Nacional 8, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.563196,
+            "lng": -8.9358408
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5644785802915,
+              "lng": -8.934275169708497
+            },
+            "southwest": {
+              "lat": 39.5617806197085,
+              "lng": -8.936973130291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJu1wWfKWmGA0RqE3w9Id5aqo",
+        "plus_code": {
+          "compound_code": "H377+7M Maiorga, Portugal",
+          "global_code": "8CFHH377+7M"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

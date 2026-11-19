@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tregosa, barcelos",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tregosa",
+            "short_name": "Tregosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tregosa",
+            "short_name": "Tregosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tregosa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.6407408,
+              "lng": -8.6742311
+            },
+            "southwest": {
+              "lat": 41.6201503,
+              "lng": -8.707860499999999
+            }
+          },
+          "location": {
+            "lat": 41.63576949999999,
+            "lng": -8.695395999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.6407408,
+              "lng": -8.6742311
+            },
+            "southwest": {
+              "lat": 41.6201503,
+              "lng": -8.707860499999999
+            }
+          }
+        },
+        "place_id": "ChIJP7UfS1iyJQ0RdtPZKs9_ogU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

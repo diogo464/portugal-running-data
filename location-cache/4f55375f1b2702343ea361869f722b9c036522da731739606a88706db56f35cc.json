@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "torres vedras",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria do Castelo e São Miguel",
+            "short_name": "Santa Maria do Castelo e São Miguel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Torres Vedras, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.1350726,
+              "lng": -9.2136132
+            },
+            "southwest": {
+              "lat": 39.0509895,
+              "lng": -9.3123551
+            }
+          },
+          "location": {
+            "lat": 39.09177589999999,
+            "lng": -9.2600341
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1350726,
+              "lng": -9.2136132
+            },
+            "southwest": {
+              "lat": 39.0509895,
+              "lng": -9.3123551
+            }
+          }
+        },
+        "place_id": "ChIJUxs6LcItHw0RiKarfvzELMo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Torres Vedras, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2162046,
+              "lng": -9.1257261
+            },
+            "southwest": {
+              "lat": 39.0040683,
+              "lng": -9.422101600000001
+            }
+          },
+          "location": {
+            "lat": 39.0788156,
+            "lng": -9.2342196
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2162046,
+              "lng": -9.1257261
+            },
+            "southwest": {
+              "lat": 39.0040683,
+              "lng": -9.422101600000001
+            }
+          }
+        },
+        "place_id": "ChIJxcHu5sYtHw0RIBcHQMjs2XQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

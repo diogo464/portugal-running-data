@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "request": {
+    "address": "montejunto, cadaval",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Travessa do Montejunto",
+            "short_name": "Tv. do Montejunto",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vilar",
+            "short_name": "Vilar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cadaval",
+            "short_name": "Cadaval",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tv. do Montejunto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.1834217,
+              "lng": -9.088472500000002
+            },
+            "southwest": {
+              "lat": 39.1827798,
+              "lng": -9.089552699999999
+            }
+          },
+          "location": {
+            "lat": 39.1830957,
+            "lng": -9.0887854
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1844497302915,
+              "lng": -9.087663619708497
+            },
+            "southwest": {
+              "lat": 39.1817517697085,
+              "lng": -9.090361580291502
+            }
+          }
+        },
+        "place_id": "ChIJ96Xx4I_OGA0RNNAUqCY9TJk",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rua do Montejunto",
+            "short_name": "R. do Montejunto",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Cadaval",
+            "short_name": "Cadaval",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Montejunto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.21226290000001,
+              "lng": -8.996586500000001
+            },
+            "southwest": {
+              "lat": 39.21064689999998,
+              "lng": -8.9993505
+            }
+          },
+          "location": {
+            "lat": 39.211579,
+            "lng": -8.9979975
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2128038802915,
+              "lng": -8.996586500000001
+            },
+            "southwest": {
+              "lat": 39.2101059197085,
+              "lng": -8.9993505
+            }
+          }
+        },
+        "place_id": "EhpSLiBkbyBNb250ZWp1bnRvLCBQb3J0dWdhbCIuKiwKFAoSCbM0wI3lxRgNERcRTFYnLJC_EhQKEgn9QC21FMkYDRGwNpDkvesABA",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

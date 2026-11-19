@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ouça, vagos",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ouca",
+            "short_name": "Ouca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vagos",
+            "short_name": "Vagos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ouca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5358347,
+              "lng": -8.6177042
+            },
+            "southwest": {
+              "lat": 40.4783303,
+              "lng": -8.665990899999999
+            }
+          },
+          "location": {
+            "lat": 40.51739329999999,
+            "lng": -8.646005299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5358347,
+              "lng": -8.6177042
+            },
+            "southwest": {
+              "lat": 40.4783303,
+              "lng": -8.665990899999999
+            }
+          }
+        },
+        "place_id": "ChIJV6PejdukIw0RTf0n_x6aUOY",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

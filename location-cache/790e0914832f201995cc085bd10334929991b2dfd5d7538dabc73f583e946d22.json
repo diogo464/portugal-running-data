@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque eduardo vii, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Eduardo VII de Inglaterra",
+            "short_name": "Parque Eduardo VII de Inglaterra",
+            "types": [
+              "establishment",
+              "lodging",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Avenidas Novas",
+            "short_name": "Avenidas Novas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1070-051",
+            "short_name": "1070-051",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Eduardo VII de Inglaterra, 1070-051 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7283001,
+            "lng": -9.1526828
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.730615,
+              "lng": -9.150793199999999
+            },
+            "southwest": {
+              "lat": 38.7260327,
+              "lng": -9.1543282
+            }
+          }
+        },
+        "place_id": "ChIJ9QG0S3EzGQ0RwqIa7mEIsKk",
+        "plus_code": {
+          "compound_code": "PRHW+8W Lisboa, Portugal",
+          "global_code": "8CCGPRHW+8W"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

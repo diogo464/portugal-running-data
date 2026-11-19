@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "câmara municipal de pinhel (largo ministro duarte pacheco), pinhel, guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Nº 8",
+            "short_name": "Nº 8",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Largo Ministro Duarte Pacheco",
+            "short_name": "Largo Ministro Duarte Pacheco",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Pinhel",
+            "short_name": "Pinhel",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pinhel",
+            "short_name": "Pinhel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pinhel",
+            "short_name": "Pinhel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6400-358",
+            "short_name": "6400-358",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Ministro Duarte Pacheco Nº 8, 6400-358 Pinhel, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7758633,
+            "lng": -7.0632217
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.77714348029149,
+              "lng": -7.061973269708498
+            },
+            "southwest": {
+              "lat": 40.77444551970849,
+              "lng": -7.064671230291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ--lm-E5gPA0Rgrq0fPcBMFk",
+        "plus_code": {
+          "compound_code": "QWGP+8P Pinhel, Portugal",
+          "global_code": "8CGJQWGP+8P"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

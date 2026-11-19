@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "nossa senhora de machede, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Nossa Senhora de Machede",
+            "short_name": "Nossa Sra. de Machede",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nossa Senhora de Machede",
+            "short_name": "Nossa Sra. de Machede",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Évora",
+            "short_name": "Évora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Nossa Sra. de Machede, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6260173,
+              "lng": -7.6088699
+            },
+            "southwest": {
+              "lat": 38.4910652,
+              "lng": -7.8725906
+            }
+          },
+          "location": {
+            "lat": 38.5783058,
+            "lng": -7.775687199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6260173,
+              "lng": -7.6088699
+            },
+            "southwest": {
+              "lat": 38.4910652,
+              "lng": -7.8725906
+            }
+          }
+        },
+        "place_id": "ChIJmTOY3Q1YFw0RE3dkjR0Z7bA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Nossa Senhora de Machede",
+            "short_name": "Nossa Sra. de Machede",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nossa Senhora de Machede",
+            "short_name": "Nossa Sra. de Machede",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Évora",
+            "short_name": "Évora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Nossa Sra. de Machede, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6259713,
+              "lng": -7.6088628
+            },
+            "southwest": {
+              "lat": 38.4910771,
+              "lng": -7.872594899999999
+            }
+          },
+          "location": {
+            "lat": 38.5784167,
+            "lng": -7.775703899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6259713,
+              "lng": -7.6088628
+            },
+            "southwest": {
+              "lat": 38.4910771,
+              "lng": -7.872594899999999
+            }
+          }
+        },
+        "place_id": "ChIJaQKGs31XFw0RsFGQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

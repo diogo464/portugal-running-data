@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia da vieira, marinha grande",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia da Vieira",
+            "short_name": "Praia da Vieira",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Vieira de Leiria",
+            "short_name": "Vieira de Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vieira de Leiria",
+            "short_name": "Vieira de Leiria",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Marinha Grande",
+            "short_name": "M.nha Grande",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2430-678",
+            "short_name": "2430-678",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia da Vieira, 2430-678 Vieira de Leiria, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.8739013,
+            "lng": -8.969306
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8752502802915,
+              "lng": -8.967957019708496
+            },
+            "southwest": {
+              "lat": 39.8725523197085,
+              "lng": -8.970654980291501
+            }
+          }
+        },
+        "place_id": "ChIJDezvQCgRIg0RW0-02JQOfMA",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

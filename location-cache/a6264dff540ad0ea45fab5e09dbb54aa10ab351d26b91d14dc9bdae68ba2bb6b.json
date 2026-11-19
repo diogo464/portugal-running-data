@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "antas, penalva do castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Antas",
+            "short_name": "Antas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Antas",
+            "short_name": "Antas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penalva do Castelo",
+            "short_name": "Penalva do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Antas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6822737,
+              "lng": -7.5420774
+            },
+            "southwest": {
+              "lat": 40.6453299,
+              "lng": -7.5977572
+            }
+          },
+          "location": {
+            "lat": 40.6649412,
+            "lng": -7.573478299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6822737,
+              "lng": -7.5420774
+            },
+            "southwest": {
+              "lat": 40.6453299,
+              "lng": -7.5977572
+            }
+          }
+        },
+        "place_id": "ChIJp04w_1fGPA0RYM7W38qBKNE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "porto novo, torres vedras",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Porto Novo",
+            "short_name": "Porto Novo",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de A dos Cunhados e Maceira",
+            "short_name": "União das freguesias de A dos Cunhados e Maceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2560-100",
+            "short_name": "2560-100",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Porto Novo, 2560-100 Torres Vedras, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.1771007,
+            "lng": -9.355562899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1784496802915,
+              "lng": -9.354213919708497
+            },
+            "southwest": {
+              "lat": 39.1757517197085,
+              "lng": -9.3569118802915
+            }
+          }
+        },
+        "place_id": "ChIJ7fFPr7wwHw0RLPaNpaKuBBA",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

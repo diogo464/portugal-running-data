@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia fluvial do trabulo, satão, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia Fluvial do Trabulo",
+            "short_name": "Praia Fluvial do Trabulo",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Q8CX+RF",
+            "short_name": "Q8CX+RF",
+            "types": [
+              "plus_code"
+            ]
+          },
+          {
+            "long_name": "Decermilo",
+            "short_name": "Decermilo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Romãs, Decermilo e Vila Longa",
+            "short_name": "União das freguesias de Romãs, Decermilo e Vila Longa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sátão",
+            "short_name": "Sátão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Q8CX+RF Praia Fluvial do Trabulo, Decermilo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.772036,
+            "lng": -7.6513444
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7733744302915,
+              "lng": -7.649961669708498
+            },
+            "southwest": {
+              "lat": 40.7706764697085,
+              "lng": -7.652659630291502
+            }
+          }
+        },
+        "place_id": "ChIJV7ISXgC3PA0RWGOnOSt4Fpg",
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

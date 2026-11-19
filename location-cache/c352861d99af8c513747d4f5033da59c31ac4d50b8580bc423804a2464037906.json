@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque das amendoeiras, são brás de alportel, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua António Bentes Benemérito",
+            "short_name": "R. António Bentes Benemérito",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São Brás de Alportel",
+            "short_name": "São Brás de Alportel",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Brás de Alportel",
+            "short_name": "São Brás de Alportel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Brás de Alportel",
+            "short_name": "São Brás de Alportel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. António Bentes Benemérito 1, São Brás de Alportel, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.1556463,
+            "lng": -7.889136799999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1569954802915,
+              "lng": -7.887787769708498
+            },
+            "southwest": {
+              "lat": 37.15429751970851,
+              "lng": -7.890485730291502
+            }
+          }
+        },
+        "place_id": "ChIJUVUscNyuGg0RDSTyrY-k8Z4",
+        "plus_code": {
+          "compound_code": "5446+78 São Brás de Alportel, Portugal",
+          "global_code": "8C9J5446+78"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

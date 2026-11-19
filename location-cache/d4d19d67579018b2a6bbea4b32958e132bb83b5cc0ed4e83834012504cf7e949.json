@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vilar do torno e alentém, lousada",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vilar do Torno e Alentém",
+            "short_name": "Vilar do Torno e Alentém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vilar do Torno e Alentém",
+            "short_name": "Vilar do Torno e Alentém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lousada",
+            "short_name": "Lousada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vilar do Torno e Alentém, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.283954,
+            "lng": -8.2133586
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2853029802915,
+              "lng": -8.212009619708498
+            },
+            "southwest": {
+              "lat": 41.2826050197085,
+              "lng": -8.214707580291503
+            }
+          }
+        },
+        "place_id": "ChIJWz4MmJmUJA0RqP9gnvSCp4s",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

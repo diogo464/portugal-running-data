@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida dom josé alves correia da silva (junto ao posto de turismo de fátima), ourém, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida de Dom José Alves Correia da Silva",
+            "short_name": "Av. de Dom José Alves Correia da Silva",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Fátima",
+            "short_name": "Fátima",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fátima",
+            "short_name": "Fátima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. de Dom José Alves Correia da Silva, Fátima, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6346807,
+              "lng": -8.666246899999999
+            },
+            "southwest": {
+              "lat": 39.6254619,
+              "lng": -8.684126899999999
+            }
+          },
+          "location": {
+            "lat": 39.6287053,
+            "lng": -8.6766512
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6346807,
+              "lng": -8.666246899999999
+            },
+            "southwest": {
+              "lat": 39.6254619,
+              "lng": -8.684126899999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJa9Y7vzudGA0RjdXRDu0uo-w",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

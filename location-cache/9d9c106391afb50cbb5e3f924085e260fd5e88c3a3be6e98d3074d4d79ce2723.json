@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo conde torres novas (campo da feira), penafiel, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Travessa Conde Torres Novas",
+            "short_name": "Travessa Conde Torres Novas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Travessa Conde Torres Novas, Penafiel, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2025124,
+              "lng": -8.287974
+            },
+            "southwest": {
+              "lat": 41.20230919999999,
+              "lng": -8.288701
+            }
+          },
+          "location": {
+            "lat": 41.2024317,
+            "lng": -8.2883718
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2037597802915,
+              "lng": -8.286988519708498
+            },
+            "southwest": {
+              "lat": 41.2010618197085,
+              "lng": -8.289686480291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJP7WEIsCRJA0RvI8lJIsleLY",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Largo da Feira",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4580-014",
+            "short_name": "4580-014",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo da Feira, 4580-014 Paredes, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.2051674,
+            "lng": -8.3303867
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.20654028029151,
+              "lng": -8.329010469708498
+            },
+            "southwest": {
+              "lat": 41.20384231970851,
+              "lng": -8.331708430291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJm0y9mJuPJA0RVjFt-zk1N5A",
+        "plus_code": {
+          "compound_code": "6M49+3R Paredes, Portugal",
+          "global_code": "8CHH6M49+3R"
+        },
+        "types": [
+          "establishment",
+          "parking",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

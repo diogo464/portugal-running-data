@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila verde, braga",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Verde",
+            "short_name": "Vila Verde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Verde, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7706084,
+              "lng": -8.3061917
+            },
+            "southwest": {
+              "lat": 41.568887,
+              "lng": -8.54736
+            }
+          },
+          "location": {
+            "lat": 41.6674768,
+            "lng": -8.4622987
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7706084,
+              "lng": -8.3061917
+            },
+            "southwest": {
+              "lat": 41.568887,
+              "lng": -8.54736
+            }
+          }
+        },
+        "place_id": "ChIJ2-VqrAcBJQ0REZcwWTXrVYk",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

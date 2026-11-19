@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio universitário de coimbra, santa clara, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pavilhão 1 - Estádio Universitário de Coimbra s/n",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santa Clara e Castelo Viegas",
+            "short_name": "União das freguesias de Santa Clara e Castelo Viegas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3040-256",
+            "short_name": "3040-256",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Pavilhão 1 - Estádio Universitário de Coimbra s/n, 3040-256 Coimbra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2059267,
+            "lng": -8.4343317
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2074179802915,
+              "lng": -8.432668769708497
+            },
+            "southwest": {
+              "lat": 40.2047200197085,
+              "lng": -8.435366730291502
+            }
+          }
+        },
+        "place_id": "ChIJrZzZTwf5Ig0Rx7a34pvwRIE",
+        "plus_code": {
+          "compound_code": "6H48+97 Coimbra, Portugal",
+          "global_code": "8CGH6H48+97"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

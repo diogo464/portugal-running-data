@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "beato, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Beato",
+            "short_name": "Beato",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Beato, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7411707,
+              "lng": -9.096589
+            },
+            "southwest": {
+              "lat": 38.7205466,
+              "lng": -9.1264758
+            }
+          },
+          "location": {
+            "lat": 38.73223610000001,
+            "lng": -9.113797
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7411707,
+              "lng": -9.096589
+            },
+            "southwest": {
+              "lat": 38.7205466,
+              "lng": -9.1264758
+            }
+          }
+        },
+        "place_id": "ChIJucp6suYzGQ0RCNbQpT1fmjU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

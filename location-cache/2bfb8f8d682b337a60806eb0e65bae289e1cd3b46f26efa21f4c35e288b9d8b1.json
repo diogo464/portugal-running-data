@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "request": {
+    "address": "casal vasco, fornos de algodres",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fornos de Algodres",
+            "short_name": "Fornos de Algodres",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Casal Vasco",
+            "short_name": "Casal Vasco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fornos de Algodres",
+            "short_name": "Fornos de Algodres",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fornos de Algodres, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.6557405,
+            "lng": -7.544881500000001
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6562885302915,
+              "lng": -7.543958769708498
+            },
+            "southwest": {
+              "lat": 40.6535905697085,
+              "lng": -7.546656730291502
+            }
+          }
+        },
+        "place_id": "ChIJo8wxs6jHPA0Reij2Wz90upE",
+        "plus_code": {
+          "compound_code": "MF44+72 Fornos de Algodres, Portugal",
+          "global_code": "8CGJMF44+72"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

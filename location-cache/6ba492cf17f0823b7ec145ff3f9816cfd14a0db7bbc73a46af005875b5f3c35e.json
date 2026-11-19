@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "capela, penafiel",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Capela",
+            "short_name": "Capela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Capela, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.11825340000001,
+              "lng": -8.314943699999999
+            },
+            "southwest": {
+              "lat": 41.0715975,
+              "lng": -8.3793378
+            }
+          },
+          "location": {
+            "lat": 41.1015646,
+            "lng": -8.348014599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.11825340000001,
+              "lng": -8.314943699999999
+            },
+            "southwest": {
+              "lat": 41.0715975,
+              "lng": -8.3793378
+            }
+          }
+        },
+        "place_id": "ChIJ02PGvv6EJA0RgPWQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

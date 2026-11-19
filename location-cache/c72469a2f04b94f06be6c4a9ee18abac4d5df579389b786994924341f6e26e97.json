@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça da restauração, santo aleixo da restauração, moura, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santo Aleixo da Restauração",
+            "short_name": "Santo Aleixo da Restauração",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Safara e Santo Aleixo da Restauração",
+            "short_name": "União das freguesias de Safara e Santo Aleixo da Restauração",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moura",
+            "short_name": "Moura",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santo Aleixo da Restauração, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.0680832,
+            "lng": -7.1524218
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.06941708029149,
+              "lng": -7.151062719708498
+            },
+            "southwest": {
+              "lat": 38.06671911970849,
+              "lng": -7.153760680291502
+            }
+          }
+        },
+        "place_id": "ChIJxxV2vfnhEA0RzNs4edMitjE",
+        "plus_code": {
+          "compound_code": "3R9X+62 Santo Aleixo da Restauração, Portugal",
+          "global_code": "8CCJ3R9X+62"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "chã, vila real",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Chã",
+            "short_name": "Chã",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montalegre",
+            "short_name": "Montalegre",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Chã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.8195021,
+              "lng": -7.689953000000001
+            },
+            "southwest": {
+              "lat": 41.7464914,
+              "lng": -7.8379758
+            }
+          },
+          "location": {
+            "lat": 41.7845879,
+            "lng": -7.784886699999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8195021,
+              "lng": -7.689953000000001
+            },
+            "southwest": {
+              "lat": 41.7464914,
+              "lng": -7.8379758
+            }
+          }
+        },
+        "place_id": "ChIJmwunWSotJQ0R2Y4xAXb54zE",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

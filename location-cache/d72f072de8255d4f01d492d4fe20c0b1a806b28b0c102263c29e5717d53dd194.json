@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "terreiro / centro histórico de vila nova de cerveira, vila nova de cerveira, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Terreiro - Praça da Liberdade",
+            "short_name": "Terreiro - Praça da Liberdade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Cerveira",
+            "short_name": "Vila Nova de Cerveira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vila Nova de Cerveira e Lovelhe",
+            "short_name": "União das freguesias de Vila Nova de Cerveira e Lovelhe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Cerveira",
+            "short_name": "Vila Nova de Cerveira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4920-278",
+            "short_name": "4920-278",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Terreiro - Praça da Liberdade, 4920-278 Vila Nova de Cerveira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.9406874,
+              "lng": -8.743040299999999
+            },
+            "southwest": {
+              "lat": 41.940025,
+              "lng": -8.7444169
+            }
+          },
+          "location": {
+            "lat": 41.9405074,
+            "lng": -8.7438656
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.9417051802915,
+              "lng": -8.742379619708496
+            },
+            "southwest": {
+              "lat": 41.93900721970851,
+              "lng": -8.7450775802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJN-_KZn6WJQ0R0VrEhDEi57Q",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

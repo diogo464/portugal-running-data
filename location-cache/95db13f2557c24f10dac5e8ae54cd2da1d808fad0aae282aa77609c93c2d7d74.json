@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia ribeira d ilhas, ericeira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia da Ribeira D'Ilhas",
+            "short_name": "Praia da Ribeira D'Ilhas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ericeira",
+            "short_name": "Ericeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ericeira",
+            "short_name": "Ericeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2655-319",
+            "short_name": "2655-319",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia da Ribeira D'Ilhas, 2655-319 Ericeira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9894075,
+              "lng": -9.4154506
+            },
+            "southwest": {
+              "lat": 38.9883466,
+              "lng": -9.4165786
+            }
+          },
+          "location": {
+            "lat": 38.9888836,
+            "lng": -9.4159933
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9902260302915,
+              "lng": -9.414665619708497
+            },
+            "southwest": {
+              "lat": 38.9875280697085,
+              "lng": -9.417363580291502
+            }
+          }
+        },
+        "place_id": "ChIJsytlc_kmHw0RbkuuZWw8r5w",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

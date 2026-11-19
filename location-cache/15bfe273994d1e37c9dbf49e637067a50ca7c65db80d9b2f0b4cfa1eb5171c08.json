@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são miguel, açores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Miguel",
+            "short_name": "São Miguel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca do Campo",
+            "short_name": "Vila Franca do Campo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Miguel, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.7856356,
+              "lng": -25.4142173
+            },
+            "southwest": {
+              "lat": 37.71351190000001,
+              "lng": -25.4676485
+            }
+          },
+          "location": {
+            "lat": 37.7157107,
+            "lng": -25.4344998
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.7856356,
+              "lng": -25.4142173
+            },
+            "southwest": {
+              "lat": 37.71351190000001,
+              "lng": -25.4676485
+            }
+          }
+        },
+        "place_id": "ChIJNb6bYbwnXQsRLkEJ6rRDuZM",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

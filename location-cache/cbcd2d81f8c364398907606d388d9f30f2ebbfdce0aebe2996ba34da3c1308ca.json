@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alcochete, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alcochete",
+            "short_name": "Alcochete",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alcochete, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8261419,
+              "lng": -8.8102958
+            },
+            "southwest": {
+              "lat": 38.671371,
+              "lng": -9.0310597
+            }
+          },
+          "location": {
+            "lat": 38.7142831,
+            "lng": -8.8583309
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8261419,
+              "lng": -8.8102958
+            },
+            "southwest": {
+              "lat": 38.671371,
+              "lng": -9.0310597
+            }
+          }
+        },
+        "place_id": "ChIJe8Uoufk5GQ0RsfBPGa0rvjA",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

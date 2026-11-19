@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "valezim, guarda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Valezim",
+            "short_name": "Valezim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valezim",
+            "short_name": "Valezim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seia",
+            "short_name": "Seia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Valezim, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3627949,
+              "lng": -7.7118002
+            },
+            "southwest": {
+              "lat": 40.3549168,
+              "lng": -7.7233394
+            }
+          },
+          "location": {
+            "lat": 40.35961169999999,
+            "lng": -7.7198878
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3627949,
+              "lng": -7.7118002
+            },
+            "southwest": {
+              "lat": 40.3549168,
+              "lng": -7.7233394
+            }
+          }
+        },
+        "place_id": "ChIJqZmm1BQqPQ0RzB_O9LatWMo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Valezim",
+            "short_name": "Valezim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seia",
+            "short_name": "Seia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Valezim, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3777014,
+              "lng": -7.675741500000001
+            },
+            "southwest": {
+              "lat": 40.3400689,
+              "lng": -7.7408789
+            }
+          },
+          "location": {
+            "lat": 40.3596116,
+            "lng": -7.7198878
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3777014,
+              "lng": -7.675741500000001
+            },
+            "southwest": {
+              "lat": 40.3400689,
+              "lng": -7.7408789
+            }
+          }
+        },
+        "place_id": "ChIJn9dKGRQqPQ0RANKQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

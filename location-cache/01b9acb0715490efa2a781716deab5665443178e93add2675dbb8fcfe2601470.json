@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jamor, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estádio de Honra",
+            "short_name": "Estádio de Honra",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "short_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1495-751",
+            "short_name": "1495-751",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Estádio de Honra, 1495-751 Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7101535,
+              "lng": -9.2588747
+            },
+            "southwest": {
+              "lat": 38.707571,
+              "lng": -9.2622795
+            }
+          },
+          "location": {
+            "lat": 38.7086142,
+            "lng": -9.2608892
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7102112302915,
+              "lng": -9.2588747
+            },
+            "southwest": {
+              "lat": 38.7075132697085,
+              "lng": -9.262321
+            }
+          }
+        },
+        "place_id": "ChIJ0yw39QvMHg0Rb5FlEDQ99mE",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

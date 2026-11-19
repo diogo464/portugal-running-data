@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "airão são joão, guimarães, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São João Batista de Airão",
+            "short_name": "São João Batista de Airão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Airão Santa Maria, Airão São João e Vermil",
+            "short_name": "União das freguesias de Airão Santa Maria, Airão São João e Vermil",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São João Batista de Airão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.4575,
+            "lng": -8.423888999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4588489802915,
+              "lng": -8.422540019708496
+            },
+            "southwest": {
+              "lat": 41.4561510197085,
+              "lng": -8.4252379802915
+            }
+          }
+        },
+        "place_id": "ChIJu99-B9z5JA0RZMm0P-4I_7A",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

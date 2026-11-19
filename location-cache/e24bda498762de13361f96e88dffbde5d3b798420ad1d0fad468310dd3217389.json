@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça velha, angra do heroísmo, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça Velha",
+            "short_name": "Praça Velha",
+            "types": [
+              "town_square"
+            ]
+          },
+          {
+            "long_name": "Angra do Heroísmo",
+            "short_name": "Angra do Heroísmo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sé",
+            "short_name": "Sé",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Angra do Heroísmo",
+            "short_name": "Angra do Heroísmo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "9700-091",
+            "short_name": "9700-091",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça Velha, 9700-091 Angra do Heroísmo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6559164,
+            "lng": -27.2187121
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.65726538029149,
+              "lng": -27.2173631197085
+            },
+            "southwest": {
+              "lat": 38.65456741970849,
+              "lng": -27.2200610802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJMckFDh1_RgsRJINtKDx76B0",
+        "types": [
+          "town_square"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

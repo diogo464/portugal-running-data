@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão do futebol clube ribadense, ribas de cima, loures, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "26, 2670",
+            "short_name": "26, 2670",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Estrada das Ribas",
+            "short_name": "Estr. das Ribas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Fanhões",
+            "short_name": "Fanhões",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fanhões",
+            "short_name": "Fanhões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Estr. das Ribas 26, 2670, Fanhões, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.9036874,
+            "lng": -9.175288499999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9050804802915,
+              "lng": -9.174018969708497
+            },
+            "southwest": {
+              "lat": 38.9023825197085,
+              "lng": -9.176716930291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJvzJDw6grGQ0Rorsj_l7qNm4",
+        "plus_code": {
+          "compound_code": "WR3F+FV Fanhões, Portugal",
+          "global_code": "8CCGWR3F+FV"
+        },
+        "types": [
+          "establishment",
+          "gym",
+          "health",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

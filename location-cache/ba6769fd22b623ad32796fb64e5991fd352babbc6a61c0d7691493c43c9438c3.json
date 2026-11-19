@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são martinho da gândara, oliveira de azeméis",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Martinho da Gândara",
+            "short_name": "São Martinho da Gândara",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Martinho da Gândara",
+            "short_name": "São Martinho da Gândara",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Azeméis",
+            "short_name": "Oliveira de Azeméis",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Martinho da Gândara, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.8572521,
+            "lng": -8.533553
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8586010802915,
+              "lng": -8.532204019708496
+            },
+            "southwest": {
+              "lat": 40.8559031197085,
+              "lng": -8.534901980291501
+            }
+          }
+        },
+        "place_id": "ChIJGbrD1bODIw0RuBtgeTRTiXM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "São Martinho da Gândara",
+            "short_name": "São Martinho da Gândara",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Azeméis",
+            "short_name": "Oliveira de Azeméis",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Martinho da Gândara, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.861891,
+              "lng": -8.5089241
+            },
+            "southwest": {
+              "lat": 40.8300791,
+              "lng": -8.5508594
+            }
+          },
+          "location": {
+            "lat": 40.8572521,
+            "lng": -8.533553
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.861891,
+              "lng": -8.5089241
+            },
+            "southwest": {
+              "lat": 40.8300791,
+              "lng": -8.5508594
+            }
+          }
+        },
+        "place_id": "ChIJqxWDEquDIw0RMGKQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

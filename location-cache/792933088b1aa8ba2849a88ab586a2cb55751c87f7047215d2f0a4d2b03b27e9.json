@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "polidesportivo de quintos, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Quintos",
+            "short_name": "Quintos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Quintos",
+            "short_name": "Quintos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Quintos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0028259,
+              "lng": -7.6399651
+            },
+            "southwest": {
+              "lat": 37.8063335,
+              "lng": -7.772731199999999
+            }
+          },
+          "location": {
+            "lat": 37.962942,
+            "lng": -7.7061408
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0028259,
+              "lng": -7.6399651
+            },
+            "southwest": {
+              "lat": 37.8063335,
+              "lng": -7.772731199999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJrWlpNAycEA0RT6Lf3jMh0cs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

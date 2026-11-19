@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alameda do senhor da pedra, miramar, vila nova de gaia, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alameda do Senhor da Pedra",
+            "short_name": "Alameda do Sr. da Pedra",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Gaia",
+            "short_name": "Vila Nova de Gaia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santa Marinha e São Pedro da Afurada",
+            "short_name": "União das freguesias de Santa M.nha e São Pedro da Afurada",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Gaia",
+            "short_name": "Vila Nova de Gaia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alameda do Sr. da Pedra, Vila Nova de Gaia, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.07069360000003,
+              "lng": -8.652529
+            },
+            "southwest": {
+              "lat": 41.06899629999997,
+              "lng": -8.656718999999999
+            }
+          },
+          "location": {
+            "lat": 41.069632,
+            "lng": -8.654476
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0711939302915,
+              "lng": -8.652529
+            },
+            "southwest": {
+              "lat": 41.0684959697085,
+              "lng": -8.656718999999999
+            }
+          }
+        },
+        "place_id": "EjRBbGFtZWRhIGRvIFNyLiBkYSBQZWRyYSwgVmlsYSBOb3ZhIGRlIEdhaWEsIFBvcnR1Z2FsIi4qLAoUChIJxT-xfXl6JA0RfOrETSpd2KwSFAoSCfE2QHQnZSQNEXXdrVLPUH1n",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

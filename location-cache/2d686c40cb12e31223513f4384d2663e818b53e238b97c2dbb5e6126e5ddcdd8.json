@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "terras de bouro, braga",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Terras de Bouro",
+            "short_name": "Terras de Bouro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moimenta",
+            "short_name": "Moimenta",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Terras de Bouro",
+            "short_name": "Terras de Bouro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Terras de Bouro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.72148989999999,
+              "lng": -8.3005611
+            },
+            "southwest": {
+              "lat": 41.7133941,
+              "lng": -8.3207045
+            }
+          },
+          "location": {
+            "lat": 41.7167409,
+            "lng": -8.306244399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.72148989999999,
+              "lng": -8.3005611
+            },
+            "southwest": {
+              "lat": 41.7133941,
+              "lng": -8.3207045
+            }
+          }
+        },
+        "place_id": "ChIJ41gHaLUEJQ0R3YAUsK5xlcg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

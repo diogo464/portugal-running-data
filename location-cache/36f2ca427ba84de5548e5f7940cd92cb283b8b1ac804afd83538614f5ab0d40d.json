@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "antiga cerâmica arganilense, sobreiral, arganil, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Cidade do Rio de Janeiro",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Bairro Sobreiral",
+            "short_name": "Bairro Sobreiral",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Arganil",
+            "short_name": "Arganil",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arganil",
+            "short_name": "Arganil",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arganil",
+            "short_name": "Arganil",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3300-145",
+            "short_name": "3300-145",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Rua Cidade do Rio de Janeiro, Bairro Sobreiral, 3300-145 Arganil, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2191483,
+            "lng": -8.062328599999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2205373802915,
+              "lng": -8.060904769708499
+            },
+            "southwest": {
+              "lat": 40.2178394197085,
+              "lng": -8.063602730291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJn0M0LpLcIg0RsBCuxRgl5Mc",
+        "plus_code": {
+          "compound_code": "6W9Q+M3 Arganil, Portugal",
+          "global_code": "8CGH6W9Q+M3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

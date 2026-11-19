@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lamas, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lamas",
+            "short_name": "Lamas",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moledo",
+            "short_name": "Moledo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lamas, Castro Daire, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.8314155,
+            "lng": -7.912527399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.83276448029149,
+              "lng": -7.911178419708497
+            },
+            "southwest": {
+              "lat": 40.8300665197085,
+              "lng": -7.913876380291501
+            }
+          }
+        },
+        "place_id": "ChIJQ2EBCjVOIw0R0GqBT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

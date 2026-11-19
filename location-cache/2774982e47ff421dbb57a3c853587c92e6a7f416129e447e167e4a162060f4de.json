@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "figueiró da granja, guarda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Figueiró da Granja",
+            "short_name": "Figueiró da Granja",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fornos de Algodres",
+            "short_name": "Fornos de Algodres",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Figueiró da Granja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6537586,
+              "lng": -7.458234999999999
+            },
+            "southwest": {
+              "lat": 40.6125295,
+              "lng": -7.5177049
+            }
+          },
+          "location": {
+            "lat": 40.6302212,
+            "lng": -7.4868283
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6537586,
+              "lng": -7.458234999999999
+            },
+            "southwest": {
+              "lat": 40.6125295,
+              "lng": -7.5177049
+            }
+          }
+        },
+        "place_id": "ChIJHfWkS9bDPA0R8MiQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estrada da serafina, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estrada da Serafina",
+            "short_name": "Estrada da Serafina",
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "transit_station"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Benfica",
+            "short_name": "Benfica",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1500-624",
+            "short_name": "1500-624",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Estrada da Serafina, 1500-624 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.736671,
+            "lng": -9.182596
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.73803248029149,
+              "lng": -9.181239569708499
+            },
+            "southwest": {
+              "lat": 38.7353345197085,
+              "lng": -9.183937530291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ2bAkOjEzGQ0RvHiTtop4iME",
+        "plus_code": {
+          "compound_code": "PRP8+MX Lisboa, Portugal",
+          "global_code": "8CCGPRP8+MX"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "transit_station"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Estrada da Serafina",
+            "short_name": "Estrada da Serafina",
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "transit_station"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Domingos de Benfica",
+            "short_name": "São Domingos de Benfica",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Estrada da Serafina, Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.736951,
+            "lng": -9.183027
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.73827963029149,
+              "lng": -9.181693969708498
+            },
+            "southwest": {
+              "lat": 38.7355816697085,
+              "lng": -9.184391930291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ92KXQDEzGQ0R_OoW6Jh5xyw",
+        "plus_code": {
+          "compound_code": "PRP8+QQ Lisboa, Portugal",
+          "global_code": "8CCGPRP8+QQ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "transit_station"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

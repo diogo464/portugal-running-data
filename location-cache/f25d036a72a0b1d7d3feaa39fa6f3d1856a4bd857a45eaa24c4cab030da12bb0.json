@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "quintela de orgens, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Quintela",
+            "short_name": "Quintela",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Orgens",
+            "short_name": "Orgens",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3510-683",
+            "short_name": "3510-683",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Quintela, 3510-683 Viseu, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.6773032,
+            "lng": -7.940699599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6786521802915,
+              "lng": -7.939350619708496
+            },
+            "southwest": {
+              "lat": 40.6759542197085,
+              "lng": -7.942048580291501
+            }
+          }
+        },
+        "place_id": "ChIJl1BOTuY3Iw0R_hkT-XTeGUE",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

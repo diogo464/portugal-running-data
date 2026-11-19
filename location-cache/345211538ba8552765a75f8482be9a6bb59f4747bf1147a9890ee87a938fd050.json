@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mação, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mação",
+            "short_name": "Mação",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mação, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.747834,
+              "lng": -7.808988199999999
+            },
+            "southwest": {
+              "lat": 39.4694045,
+              "lng": -8.108310099999999
+            }
+          },
+          "location": {
+            "lat": 39.60433140000001,
+            "lng": -7.981084500000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.747834,
+              "lng": -7.808988199999999
+            },
+            "southwest": {
+              "lat": 39.4694045,
+              "lng": -8.108310099999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJZfEogfUFGA0RMDqQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

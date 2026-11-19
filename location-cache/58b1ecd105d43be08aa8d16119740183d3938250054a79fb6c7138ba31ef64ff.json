@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cambres, lamego",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cambres",
+            "short_name": "Cambres",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lamego",
+            "short_name": "Lamego",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cambres, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1618669,
+              "lng": -7.775107999999999
+            },
+            "southwest": {
+              "lat": 41.1162539,
+              "lng": -7.8298412
+            }
+          },
+          "location": {
+            "lat": 41.1281566,
+            "lng": -7.8006614
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1618669,
+              "lng": -7.775107999999999
+            },
+            "southwest": {
+              "lat": 41.1162539,
+              "lng": -7.8298412
+            }
+          }
+        },
+        "place_id": "ChIJEwjsYNGsJA0RiVMOyN2_oyw",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Cambres",
+            "short_name": "Cambres",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cambres",
+            "short_name": "Cambres",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lamego",
+            "short_name": "Lamego",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5100-386",
+            "short_name": "5100-386",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "5100-386 Cambres, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1281566,
+            "lng": -7.8006614
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.12950558029149,
+              "lng": -7.799312419708498
+            },
+            "southwest": {
+              "lat": 41.1268076197085,
+              "lng": -7.802010380291502
+            }
+          }
+        },
+        "place_id": "ChIJoQZxCeesJA0RPOWEqRbm94A",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Lamego",
+            "short_name": "Lamego",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lamego",
+            "short_name": "Lamego",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lamego, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1374534,
+              "lng": -7.768687000000001
+            },
+            "southwest": {
+              "lat": 41.0460617,
+              "lng": -7.860191799999999
+            }
+          },
+          "location": {
+            "lat": 41.0953745,
+            "lng": -7.812380500000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1374534,
+              "lng": -7.768687000000001
+            },
+            "southwest": {
+              "lat": 41.0460617,
+              "lng": -7.860191799999999
+            }
+          }
+        },
+        "place_id": "ChIJdeek6GOrJA0R-3diSpAA9OY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

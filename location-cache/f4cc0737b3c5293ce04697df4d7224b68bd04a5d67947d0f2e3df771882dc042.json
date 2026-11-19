@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rans, penafiel, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Penafiel",
+            "short_name": "R. Penafiel",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ramalde",
+            "short_name": "Ramalde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Penafiel, Porto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1664232,
+              "lng": -8.6600586
+            },
+            "southwest": {
+              "lat": 41.1646256,
+              "lng": -8.660617199999999
+            }
+          },
+          "location": {
+            "lat": 41.1652789,
+            "lng": -8.6603856
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1668733802915,
+              "lng": -8.658988919708497
+            },
+            "southwest": {
+              "lat": 41.1641754197085,
+              "lng": -8.661686880291501
+            }
+          }
+        },
+        "place_id": "ChIJ9WtFq2JvJA0RlKH4x62EZgA",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rans",
+            "short_name": "Rans",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rans",
+            "short_name": "Rans",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rans, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1695351,
+            "lng": -8.2996575
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1708840802915,
+              "lng": -8.298308519708499
+            },
+            "southwest": {
+              "lat": 41.1681861197085,
+              "lng": -8.301006480291504
+            }
+          }
+        },
+        "place_id": "ChIJ1T-y4SSQJA0R2CFsdqIpCYM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rans",
+            "short_name": "Rans",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rans, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1791488,
+              "lng": -8.277301699999999
+            },
+            "southwest": {
+              "lat": 41.16036039999999,
+              "lng": -8.3139333
+            }
+          },
+          "location": {
+            "lat": 41.1695351,
+            "lng": -8.2996575
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1791488,
+              "lng": -8.277301699999999
+            },
+            "southwest": {
+              "lat": 41.16036039999999,
+              "lng": -8.3139333
+            }
+          }
+        },
+        "place_id": "ChIJg0_OYTmQJA0R4PaQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

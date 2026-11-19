@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pedreiras, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pedreiras",
+            "short_name": "Pedreiras",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pedreiras, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.61735050000001,
+              "lng": -8.8409715
+            },
+            "southwest": {
+              "lat": 39.5639756,
+              "lng": -8.886980099999999
+            }
+          },
+          "location": {
+            "lat": 39.590211,
+            "lng": -8.863516599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.61735050000001,
+              "lng": -8.8409715
+            },
+            "southwest": {
+              "lat": 39.5639756,
+              "lng": -8.886980099999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJka-y_7qhGA0RUNyQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

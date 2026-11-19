@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "concavada, abrantes, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Concavada",
+            "short_name": "Concavada",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alvega e Concavada",
+            "short_name": "União das freguesias de Alvega e Concavada",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Abrantes",
+            "short_name": "Abrantes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Concavada, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4762024,
+              "lng": -8.051367
+            },
+            "southwest": {
+              "lat": 39.4202374,
+              "lng": -8.1152341
+            }
+          },
+          "location": {
+            "lat": 39.45187079999999,
+            "lng": -8.070364300000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4762024,
+              "lng": -8.051367
+            },
+            "southwest": {
+              "lat": 39.4202374,
+              "lng": -8.1152341
+            }
+          }
+        },
+        "place_id": "ChIJ6xJGxAoUGA0RmqxvNRz2Hbg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

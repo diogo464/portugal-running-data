@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lavre, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lavre",
+            "short_name": "Lavre",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lavre",
+            "short_name": "Lavre",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montemor-o-Novo",
+            "short_name": "Montemor-o-Novo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lavre, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.869109,
+              "lng": -8.2443004
+            },
+            "southwest": {
+              "lat": 38.7272558,
+              "lng": -8.4157031
+            }
+          },
+          "location": {
+            "lat": 38.7740254,
+            "lng": -8.370968399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.869109,
+              "lng": -8.2443004
+            },
+            "southwest": {
+              "lat": 38.7272558,
+              "lng": -8.4157031
+            }
+          }
+        },
+        "place_id": "ChIJj_cTu3akGQ0RuGBa03aeflY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

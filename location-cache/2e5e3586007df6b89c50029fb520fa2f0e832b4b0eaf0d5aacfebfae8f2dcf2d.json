@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fonte boa, esposende, gondomar, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fonte Boa",
+            "short_name": "Fonte Boa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Fonte Boa e Rio Tinto",
+            "short_name": "União das freguesias de Fonte Boa e Rio Tinto",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Esposende",
+            "short_name": "Esposende",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4740-420",
+            "short_name": "4740-420",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "4740-420 Fonte Boa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.4997171,
+            "lng": -8.739303099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5010660802915,
+              "lng": -8.737954119708498
+            },
+            "southwest": {
+              "lat": 41.4983681197085,
+              "lng": -8.740652080291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJy4xQsK9OJA0RzUxUS_Sn5Qs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Gondomar",
+            "short_name": "Gondomar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Souto Santa Maria, Souto São Salvador e Gondomar",
+            "short_name": "União das freguesias de Souto Santa Maria, Souto São Salvador e Gondomar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Gondomar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.54123149999999,
+              "lng": -8.254679399999999
+            },
+            "southwest": {
+              "lat": 41.5115395,
+              "lng": -8.2877087
+            }
+          },
+          "location": {
+            "lat": 41.5289432,
+            "lng": -8.264878
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.54123149999999,
+              "lng": -8.254679399999999
+            },
+            "southwest": {
+              "lat": 41.5115395,
+              "lng": -8.2877087
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJoVD2CGLkJA0RjwcezQ06W2s",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

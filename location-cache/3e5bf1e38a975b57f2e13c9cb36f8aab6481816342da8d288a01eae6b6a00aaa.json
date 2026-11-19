@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "abela, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Abela",
+            "short_name": "Abela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Abela, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0712873,
+              "lng": -8.4326181
+            },
+            "southwest": {
+              "lat": 37.9286811,
+              "lng": -8.6133929
+            }
+          },
+          "location": {
+            "lat": 37.9876524,
+            "lng": -8.506200699999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0712873,
+              "lng": -8.4326181
+            },
+            "southwest": {
+              "lat": 37.9286811,
+              "lng": -8.6133929
+            }
+          }
+        },
+        "place_id": "ChIJddtYMXq1Gw0RUAmR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

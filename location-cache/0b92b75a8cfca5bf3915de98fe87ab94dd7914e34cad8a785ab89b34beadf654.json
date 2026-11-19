@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santa maria de lamas, santa maria da feira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Maria de Lamas",
+            "short_name": "Santa Maria de Lamas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Maria de Lamas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9905147,
+              "lng": -8.5556541
+            },
+            "southwest": {
+              "lat": 40.968841,
+              "lng": -8.5802429
+            }
+          },
+          "location": {
+            "lat": 40.9798659,
+            "lng": -8.5708985
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9905147,
+              "lng": -8.5556541
+            },
+            "southwest": {
+              "lat": 40.968841,
+              "lng": -8.5802429
+            }
+          }
+        },
+        "place_id": "ChIJnxXxn0p_JA0R4F-Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

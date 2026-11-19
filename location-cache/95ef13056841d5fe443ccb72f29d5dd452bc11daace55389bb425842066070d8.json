@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo de santana, bagunte, vila do conde, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo Santana",
+            "short_name": "Largo Santana",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Bagunte",
+            "short_name": "Bagunte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Bagunte, Ferreiró, Outeiro Maior e Parada",
+            "short_name": "União das freguesias de Bagunte, Ferreiró, Outeiro Maior e Parada",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4480-204",
+            "short_name": "4480-204",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Santana, 4480-204 Bagunte, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3709637,
+              "lng": -8.6615196
+            },
+            "southwest": {
+              "lat": 41.3705036,
+              "lng": -8.662550999999999
+            }
+          },
+          "location": {
+            "lat": 41.3706278,
+            "lng": -8.6622774
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3720826302915,
+              "lng": -8.660686319708496
+            },
+            "southwest": {
+              "lat": 41.3693846697085,
+              "lng": -8.6633842802915
+            }
+          }
+        },
+        "place_id": "ChIJa0azi7REJA0Rn-vXCnbJG-0",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fermelã, estarreja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Canelas e Fermelã",
+            "short_name": "União das freguesias de Canelas e Fermelã",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estarreja",
+            "short_name": "Estarreja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Canelas e Fermelã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.741483,
+              "lng": -8.5113895
+            },
+            "southwest": {
+              "lat": 40.6888038,
+              "lng": -8.6096456
+            }
+          },
+          "location": {
+            "lat": 40.7132869,
+            "lng": -8.539144
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.741483,
+              "lng": -8.5113895
+            },
+            "southwest": {
+              "lat": 40.6888038,
+              "lng": -8.6096456
+            }
+          }
+        },
+        "place_id": "ChIJ0b50jqWeIw0R7nsS6CXKplo",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

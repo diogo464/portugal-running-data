@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "baixa da banheira, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Baixa da Banheira",
+            "short_name": "Baixa da Banheira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Baixa da Banheira e Vale da Amoreira",
+            "short_name": "União das freguesias de Baixa da Banheira e Vale da Amoreira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moita",
+            "short_name": "Moita",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Baixa da Banheira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.684119,
+              "lng": -9.0320371
+            },
+            "southwest": {
+              "lat": 38.6485895,
+              "lng": -9.0506251
+            }
+          },
+          "location": {
+            "lat": 38.6595324,
+            "lng": -9.0434313
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.684119,
+              "lng": -9.0320371
+            },
+            "southwest": {
+              "lat": 38.6485895,
+              "lng": -9.0506251
+            }
+          }
+        },
+        "place_id": "ChIJU8X7p7k3GQ0Rs4a72YMeHYs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

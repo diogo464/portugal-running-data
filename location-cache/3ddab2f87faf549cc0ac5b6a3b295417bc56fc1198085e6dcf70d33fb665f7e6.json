@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "penafiel, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Penafiel, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.24800940000001,
+              "lng": -8.168958800000002
+            },
+            "southwest": {
+              "lat": 41.0401032,
+              "lng": -8.392568899999999
+            }
+          },
+          "location": {
+            "lat": 41.1630618,
+            "lng": -8.2869478
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.24800940000001,
+              "lng": -8.168958800000002
+            },
+            "southwest": {
+              "lat": 41.0401032,
+              "lng": -8.392568899999999
+            }
+          }
+        },
+        "place_id": "ChIJ31vEBHaQJA0RADmQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "nau quinhentista, rua cais da alfândega, vila do conde, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "12",
+            "short_name": "12",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua do Cais das Lavandeiras",
+            "short_name": "R. do Cais das Lavandeiras",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4480-789",
+            "short_name": "4480-789",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Cais das Lavandeiras 12, 4480-789 Vila do Conde, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.350542,
+            "lng": -8.74291
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3519830802915,
+              "lng": -8.741667219708498
+            },
+            "southwest": {
+              "lat": 41.3492851197085,
+              "lng": -8.744365180291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJfzfOUJtFJA0Rpc-OWLLAwSM",
+        "plus_code": {
+          "compound_code": "9724+6R Vila do Conde, Portugal",
+          "global_code": "8CHH9724+6R"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

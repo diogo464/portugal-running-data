@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "canha, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Canha",
+            "short_name": "Canha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Canha",
+            "short_name": "Canha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montijo",
+            "short_name": "Montijo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Canha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.845423,
+              "lng": -8.4909721
+            },
+            "southwest": {
+              "lat": 38.6774332,
+              "lng": -8.766494
+            }
+          },
+          "location": {
+            "lat": 38.7723991,
+            "lng": -8.638059799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.845423,
+              "lng": -8.4909721
+            },
+            "southwest": {
+              "lat": 38.6774332,
+              "lng": -8.766494
+            }
+          }
+        },
+        "place_id": "ChIJ90Ly8GUOGQ0RU0aCXtSjbys",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

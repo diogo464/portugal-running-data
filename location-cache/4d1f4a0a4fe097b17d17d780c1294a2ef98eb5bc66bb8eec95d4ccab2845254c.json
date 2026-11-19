@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "góis, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Góis",
+            "short_name": "Góis",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Góis, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2128621,
+              "lng": -7.948666299999998
+            },
+            "southwest": {
+              "lat": 39.9602327,
+              "lng": -8.1803941
+            }
+          },
+          "location": {
+            "lat": 40.0859893,
+            "lng": -8.112011599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2128621,
+              "lng": -7.948666299999998
+            },
+            "southwest": {
+              "lat": 39.9602327,
+              "lng": -8.1803941
+            }
+          }
+        },
+        "place_id": "ChIJu-Mg4T7BIg0RADKQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

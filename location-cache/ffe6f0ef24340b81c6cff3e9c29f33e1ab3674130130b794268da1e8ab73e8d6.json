@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lousada, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lousada",
+            "short_name": "Lousada",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Cristelos, Boim e Ordem",
+            "short_name": "União das freguesias de Cristelos, Boim e Ordem",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lousada",
+            "short_name": "Lousada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lousada, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.305198,
+              "lng": -8.2696405
+            },
+            "southwest": {
+              "lat": 41.246931,
+              "lng": -8.3059155
+            }
+          },
+          "location": {
+            "lat": 41.2778714,
+            "lng": -8.2815432
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.305198,
+              "lng": -8.2696405
+            },
+            "southwest": {
+              "lat": 41.246931,
+              "lng": -8.3059155
+            }
+          }
+        },
+        "place_id": "ChIJt9c2C-2SJA0RkMLWsBJARH8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

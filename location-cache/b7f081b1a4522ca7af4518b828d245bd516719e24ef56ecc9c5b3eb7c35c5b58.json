@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "luso, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Luso",
+            "short_name": "Luso",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Luso",
+            "short_name": "Luso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mealhada",
+            "short_name": "Mealhada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Luso, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4023809,
+              "lng": -8.3537575
+            },
+            "southwest": {
+              "lat": 40.3452919,
+              "lng": -8.4319629
+            }
+          },
+          "location": {
+            "lat": 40.3852407,
+            "lng": -8.3771782
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4023809,
+              "lng": -8.3537575
+            },
+            "southwest": {
+              "lat": 40.3452919,
+              "lng": -8.4319629
+            }
+          }
+        },
+        "place_id": "ChIJeWLqHccDIw0R2HtVQafyfpI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

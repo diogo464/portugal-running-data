@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alegrete, portalegre",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alegrete",
+            "short_name": "Alegrete",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alegrete, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.29345,
+              "lng": -7.239991000000001
+            },
+            "southwest": {
+              "lat": 39.1891197,
+              "lng": -7.362789100000001
+            }
+          },
+          "location": {
+            "lat": 39.23873890000001,
+            "lng": -7.323797000000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.29345,
+              "lng": -7.239991000000001
+            },
+            "southwest": {
+              "lat": 39.1891197,
+              "lng": -7.362789100000001
+            }
+          }
+        },
+        "place_id": "ChIJw8UOVeakFw0RPzM7IYMlaYc",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

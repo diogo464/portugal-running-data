@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são pedro de merelim, braga",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Pedro de Merelim",
+            "short_name": "São Pedro de Merelim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Merelim (São Pedro) e Frossos",
+            "short_name": "União das freguesias de Merelim (São Pedro) e Frossos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Pedro de Merelim, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.578,
+            "lng": -8.452
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.57934898029149,
+              "lng": -8.450651019708499
+            },
+            "southwest": {
+              "lat": 41.57665101970849,
+              "lng": -8.453348980291503
+            }
+          }
+        },
+        "place_id": "ChIJiYfTXKX_JA0R-4Dfp_wBZVg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo e capela de são simão, pedrulha, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Capela de São Simão",
+            "short_name": "Capela de São Simão",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+            "short_name": "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Capela de São Simão, Coimbra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2418389,
+              "lng": -8.444479099999999
+            },
+            "southwest": {
+              "lat": 40.2417562,
+              "lng": -8.4446639
+            }
+          },
+          "location": {
+            "lat": 40.2417867,
+            "lng": -8.4445351
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2429916802915,
+              "lng": -8.443280619708496
+            },
+            "southwest": {
+              "lat": 40.2402937197085,
+              "lng": -8.4459785802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJC-y0adT4Ig0RUcnWT54O5Ok",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+            "short_name": "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu), Coimbra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2417679,
+            "lng": -8.444558599999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2429902302915,
+              "lng": -8.443320369708498
+            },
+            "southwest": {
+              "lat": 40.2402922697085,
+              "lng": -8.446018330291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJIeW3adT4Ig0RsCuYNQ3ytWc",
+        "plus_code": {
+          "compound_code": "6HR4+P5 Coimbra, Portugal",
+          "global_code": "8CGH6HR4+P5"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

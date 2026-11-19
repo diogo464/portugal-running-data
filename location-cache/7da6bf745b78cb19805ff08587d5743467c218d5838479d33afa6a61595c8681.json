@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "boa ventura, madeira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Boaventura",
+            "short_name": "Boaventura",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Boaventura",
+            "short_name": "Boaventura",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Boaventura, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.8211787,
+              "lng": -16.9693705
+            },
+            "southwest": {
+              "lat": 32.8134294,
+              "lng": -16.9769536
+            }
+          },
+          "location": {
+            "lat": 32.8197267,
+            "lng": -16.9732351
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.8211787,
+              "lng": -16.9693705
+            },
+            "southwest": {
+              "lat": 32.8134294,
+              "lng": -16.9769536
+            }
+          }
+        },
+        "place_id": "ChIJO-2kEztDYAwRlZQdoI3h-3E",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

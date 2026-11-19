@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mira de aire, minde",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mira de Aire",
+            "short_name": "Mira de Aire",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira de Aire",
+            "short_name": "Mira de Aire",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mira de Aire, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.5677282,
+              "lng": -8.6873803
+            },
+            "southwest": {
+              "lat": 39.5207845,
+              "lng": -8.744618299999999
+            }
+          },
+          "location": {
+            "lat": 39.5411755,
+            "lng": -8.715083100000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5677282,
+              "lng": -8.6873803
+            },
+            "southwest": {
+              "lat": 39.5207845,
+              "lng": -8.744618299999999
+            }
+          }
+        },
+        "place_id": "ChIJl46bhqWbGA0R5koYwd3OiPc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

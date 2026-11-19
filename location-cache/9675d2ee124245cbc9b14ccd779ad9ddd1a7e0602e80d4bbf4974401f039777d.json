@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida de sines (junto ao parque central), santiago do cacém, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida de Sines",
+            "short_name": "Av. de Sines",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Santo André",
+            "short_name": "Santo André",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. de Sines, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0667326,
+              "lng": -8.77841
+            },
+            "southwest": {
+              "lat": 38.04404359999999,
+              "lng": -8.7921836
+            }
+          },
+          "location": {
+            "lat": 38.0551238,
+            "lng": -8.7861353
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0667326,
+              "lng": -8.77841
+            },
+            "southwest": {
+              "lat": 38.04404359999999,
+              "lng": -8.7921836
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJUYSs43PBGw0RuXTvYGuGLus",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

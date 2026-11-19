@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ilha de são jorge, açores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Jorge",
+            "short_name": "São Jorge",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Jorge, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7566325,
+              "lng": -27.7526211
+            },
+            "southwest": {
+              "lat": 38.5333804,
+              "lng": -28.3176189
+            }
+          },
+          "location": {
+            "lat": 38.6409678,
+            "lng": -28.0303189
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7566325,
+              "lng": -27.7526211
+            },
+            "southwest": {
+              "lat": 38.5333804,
+              "lng": -28.3176189
+            }
+          }
+        },
+        "place_id": "ChIJb1q-Cry2RwsRJ-RHppun5NQ",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

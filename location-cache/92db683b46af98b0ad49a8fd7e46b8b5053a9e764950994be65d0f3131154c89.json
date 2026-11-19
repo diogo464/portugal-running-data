@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "telhado, penacova",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Telhado",
+            "short_name": "Telhado",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penacova",
+            "short_name": "Penacova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Figueira de Lorvão",
+            "short_name": "Figueira de Lorvão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penacova",
+            "short_name": "Penacova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Telhado, Penacova, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2977327,
+            "lng": -8.3387766
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2990816802915,
+              "lng": -8.337427619708496
+            },
+            "southwest": {
+              "lat": 40.2963837197085,
+              "lng": -8.3401255802915
+            }
+          }
+        },
+        "place_id": "ChIJOxYDYxz9Ig0RJr99HMaMqgo",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

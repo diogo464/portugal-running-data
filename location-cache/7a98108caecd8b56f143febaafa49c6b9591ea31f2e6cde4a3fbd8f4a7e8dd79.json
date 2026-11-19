@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cabroelo, penafiel, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cabroelo",
+            "short_name": "Cabroelo",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Capela",
+            "short_name": "Capela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cabroelo, Penafiel, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.0964861,
+            "lng": -8.338996999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0978350802915,
+              "lng": -8.337648019708498
+            },
+            "southwest": {
+              "lat": 41.0951371197085,
+              "lng": -8.340345980291502
+            }
+          }
+        },
+        "place_id": "ChIJucJSB-OEJA0RB6nKkYapWHg",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

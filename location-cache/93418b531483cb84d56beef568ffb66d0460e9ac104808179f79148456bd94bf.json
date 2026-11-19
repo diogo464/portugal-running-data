@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "bidoeira de cima, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Bidoeira de Cima",
+            "short_name": "Bidoeira de Cima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Bidoeira de Cima, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8750834,
+              "lng": -8.724692
+            },
+            "southwest": {
+              "lat": 39.8199324,
+              "lng": -8.7750951
+            }
+          },
+          "location": {
+            "lat": 39.8454663,
+            "lng": -8.752053
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8750834,
+              "lng": -8.724692
+            },
+            "southwest": {
+              "lat": 39.8199324,
+              "lng": -8.7750951
+            }
+          }
+        },
+        "place_id": "ChIJ7xG-otdtIg0REMGQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

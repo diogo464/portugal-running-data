@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia de guifões, matosinhos, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "300",
+            "short_name": "300",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Largo Padre Joaquim Pereira dos Santos",
+            "short_name": "Largo Padre Joaquim Pereira dos Santos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Guifões",
+            "short_name": "Guifões",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Custóias, Leça do Balio e Guifões",
+            "short_name": "União das freguesias de Custóias, Leça do Balio e Guifões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Matosinhos",
+            "short_name": "Matosinhos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4460-033",
+            "short_name": "4460-033",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Padre Joaquim Pereira dos Santos 300, 4460-033 Guifões, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.20063570000001,
+            "lng": -8.6653292
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2018898802915,
+              "lng": -8.663982819708497
+            },
+            "southwest": {
+              "lat": 41.1991919197085,
+              "lng": -8.666680780291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJkaMJAKxoJA0RJ6YXghNTziA",
+        "plus_code": {
+          "compound_code": "682M+7V Guifões, Portugal",
+          "global_code": "8CHH682M+7V"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque verde da várzea, torres vedras",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Verde da Várzea",
+            "short_name": "Parque Verde da Várzea",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria, São Pedro e Matacães",
+            "short_name": "Santa Maria, São Pedro e Matacães",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Verde da Várzea, Torres Vedras, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.086603,
+            "lng": -9.2623229
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.08846278029149,
+              "lng": -9.261267169708498
+            },
+            "southwest": {
+              "lat": 39.0857648197085,
+              "lng": -9.263965130291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ2d--9hAtHw0RYecuf1UJQTA",
+        "plus_code": {
+          "compound_code": "3PPQ+J3 Torres Vedras, Portugal",
+          "global_code": "8CFG3PPQ+J3"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

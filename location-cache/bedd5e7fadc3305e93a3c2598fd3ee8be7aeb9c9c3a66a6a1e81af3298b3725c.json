@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "moura, beja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São João Batista",
+            "short_name": "São João Batista",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Moura (Santo Agostinho e São João Baptista) e Santo Amador",
+            "short_name": "União das freguesias de Moura (Santo Agostinho e São João Baptista) e Santo Amador",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moura",
+            "short_name": "Moura",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São João Batista, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.15,
+            "lng": -7.469721999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1513489802915,
+              "lng": -7.468373019708497
+            },
+            "southwest": {
+              "lat": 38.1486510197085,
+              "lng": -7.471070980291501
+            }
+          }
+        },
+        "place_id": "ChIJPZjzJju_EA0RaIN3EjzNZaw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

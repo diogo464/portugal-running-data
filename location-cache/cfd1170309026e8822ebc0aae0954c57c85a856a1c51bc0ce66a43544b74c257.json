@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "borba, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Borba",
+            "short_name": "Borba",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Borba (Matriz)",
+            "short_name": "Borba (Matriz)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Borba",
+            "short_name": "Borba",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Borba, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8450471,
+              "lng": -7.391637800000001
+            },
+            "southwest": {
+              "lat": 38.7741672,
+              "lng": -7.5086573
+            }
+          },
+          "location": {
+            "lat": 38.8068177,
+            "lng": -7.458405000000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8450471,
+              "lng": -7.391637800000001
+            },
+            "southwest": {
+              "lat": 38.7741672,
+              "lng": -7.5086573
+            }
+          }
+        },
+        "place_id": "ChIJ6Qk31TVrFw0RidgXfhAjBZ8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

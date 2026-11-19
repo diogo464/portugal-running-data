@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "algés, oeiras",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Algés",
+            "short_name": "Algés",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "short_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Algés, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7168629,
+              "lng": -9.219884799999999
+            },
+            "southwest": {
+              "lat": 38.6937483,
+              "lng": -9.2391358
+            }
+          },
+          "location": {
+            "lat": 38.7022246,
+            "lng": -9.2296032
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7168629,
+              "lng": -9.219884799999999
+            },
+            "southwest": {
+              "lat": 38.6937483,
+              "lng": -9.2391358
+            }
+          }
+        },
+        "place_id": "ChIJOyaO0n7LHg0RszY1y6rdhFs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

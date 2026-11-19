@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fajã grande, ilha das flores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fajã Grande",
+            "short_name": "Fajã Grande",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fajã Grande",
+            "short_name": "Fajã Grande",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Flores",
+            "short_name": "Flores",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fajã Grande, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.45924979999999,
+              "lng": -31.2593866
+            },
+            "southwest": {
+              "lat": 39.4500462,
+              "lng": -31.2646545
+            }
+          },
+          "location": {
+            "lat": 39.4547861,
+            "lng": -31.2619213
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.45924979999999,
+              "lng": -31.2593866
+            },
+            "southwest": {
+              "lat": 39.4500462,
+              "lng": -31.2646545
+            }
+          }
+        },
+        "place_id": "ChIJR0NeipwiMgsR3jq2841NMLs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

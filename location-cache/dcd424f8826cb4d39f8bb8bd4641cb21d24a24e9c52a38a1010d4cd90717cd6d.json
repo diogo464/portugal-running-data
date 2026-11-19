@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro cultural do cartaxo (rua 5 de outubro), cartaxo, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua 5 de Outubro",
+            "short_name": "R. 5 de Outubro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Cartaxo",
+            "short_name": "Cartaxo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias do Cartaxo e Vale da Pinta",
+            "short_name": "União das freguesias do Cartaxo e Vale da Pinta",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cartaxo",
+            "short_name": "Cartaxo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2070-059",
+            "short_name": "2070-059",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. 5 de Outubro, 2070-059 Cartaxo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.1603246,
+              "lng": -8.7839191
+            },
+            "southwest": {
+              "lat": 39.1536894,
+              "lng": -8.7873625
+            }
+          },
+          "location": {
+            "lat": 39.1569753,
+            "lng": -8.7854962
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1603246,
+              "lng": -8.7839191
+            },
+            "southwest": {
+              "lat": 39.1536894,
+              "lng": -8.7873625
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJD0f_MILoGA0R00cGEPIiHZA",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

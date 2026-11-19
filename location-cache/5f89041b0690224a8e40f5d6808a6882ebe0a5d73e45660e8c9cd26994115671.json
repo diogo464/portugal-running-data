@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ourique, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ourique",
+            "short_name": "Ourique",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourique",
+            "short_name": "Ourique",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourique",
+            "short_name": "Ourique",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ourique, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.6663297,
+              "lng": -8.2038722
+            },
+            "southwest": {
+              "lat": 37.6449412,
+              "lng": -8.2392338
+            }
+          },
+          "location": {
+            "lat": 37.6523839,
+            "lng": -8.2260526
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.6663297,
+              "lng": -8.2038722
+            },
+            "southwest": {
+              "lat": 37.6449412,
+              "lng": -8.2392338
+            }
+          }
+        },
+        "place_id": "ChIJiwXCl3j2Gg0Rds12p2UEtbo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

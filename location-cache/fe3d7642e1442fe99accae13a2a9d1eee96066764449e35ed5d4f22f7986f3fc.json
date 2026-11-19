@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castro marim, faro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castro Marim",
+            "short_name": "Castro Marim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Marim",
+            "short_name": "Castro Marim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Marim",
+            "short_name": "Castro Marim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castro Marim, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.2246,
+              "lng": -7.4377827
+            },
+            "southwest": {
+              "lat": 37.2093593,
+              "lng": -7.455061699999999
+            }
+          },
+          "location": {
+            "lat": 37.2174177,
+            "lng": -7.441205099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.2246,
+              "lng": -7.4377827
+            },
+            "southwest": {
+              "lat": 37.2093593,
+              "lng": -7.455061699999999
+            }
+          }
+        },
+        "place_id": "ChIJ_2ZrNQwYEA0RA0BkbDz2sBA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

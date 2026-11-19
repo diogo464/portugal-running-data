@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sabugal, guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sabugal",
+            "short_name": "Sabugal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias do Sabugal e Aldeia de Santo António",
+            "short_name": "União das freguesias do Sabugal e Aldeia de Santo António",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sabugal",
+            "short_name": "Sabugal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sabugal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3698439,
+              "lng": -7.0077048
+            },
+            "southwest": {
+              "lat": 40.3032624,
+              "lng": -7.096269599999999
+            }
+          },
+          "location": {
+            "lat": 40.3516608,
+            "lng": -7.089524099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3698439,
+              "lng": -7.0077048
+            },
+            "southwest": {
+              "lat": 40.3032624,
+              "lng": -7.096269599999999
+            }
+          }
+        },
+        "place_id": "ChIJT188yYCpPQ0R0M-Q5L3rAAU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

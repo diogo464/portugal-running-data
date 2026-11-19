@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castelo de montemor-o-novo, montemor-o-novo, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montemor-o-Novo",
+            "short_name": "Montemor-o-Novo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Nossa Senhora da Vila, Nossa Senhora do Bispo e Silveiras",
+            "short_name": "União das freguesias de Nossa Sra. da Vila, Nossa Sra. do Bpo. e Silveiras",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montemor-o-Novo",
+            "short_name": "Montemor-o-Novo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Montemor-o-Novo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6415254,
+            "lng": -8.2179384
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6429214802915,
+              "lng": -8.216555269708497
+            },
+            "southwest": {
+              "lat": 38.6402235197085,
+              "lng": -8.219253230291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJaTVSLSGUGQ0R0dJbESiC9uA",
+        "plus_code": {
+          "compound_code": "JQRJ+JR Montemor-o-Novo, Portugal",
+          "global_code": "8CCHJQRJ+JR"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

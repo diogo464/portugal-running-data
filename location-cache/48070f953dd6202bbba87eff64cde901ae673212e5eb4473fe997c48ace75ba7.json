@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano da zona norte, avenida d. joão i, almeirim, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Zona Norte",
+            "short_name": "Parque Zona Norte",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "22",
+            "short_name": "22",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida Dom João I",
+            "short_name": "Avenida Dom João I",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Almeirim",
+            "short_name": "Almeirim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almeirim",
+            "short_name": "Almeirim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almeirim",
+            "short_name": "Almeirim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2080-014",
+            "short_name": "2080-014",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Zona Norte, Avenida Dom João I 22, 2080-014 Almeirim, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.2139611,
+            "lng": -8.6202874
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2150686802915,
+              "lng": -8.619172219708497
+            },
+            "southwest": {
+              "lat": 39.2123707197085,
+              "lng": -8.621870180291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJNwBLXqnxGA0R-15UrX95bJM",
+        "plus_code": {
+          "compound_code": "697H+HV Almeirim, Portugal",
+          "global_code": "8CFH697H+HV"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

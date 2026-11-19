@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "foz do arelho, caldas da rainha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Foz do Arelho",
+            "short_name": "Foz do Arelho",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Foz do Arelho",
+            "short_name": "Foz do Arelho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caldas da Rainha",
+            "short_name": "Caldas da Rainha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Foz do Arelho, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.45351429999999,
+              "lng": -9.1850842
+            },
+            "southwest": {
+              "lat": 39.4160169,
+              "lng": -9.2357823
+            }
+          },
+          "location": {
+            "lat": 39.4365442,
+            "lng": -9.2134149
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.45351429999999,
+              "lng": -9.1850842
+            },
+            "southwest": {
+              "lat": 39.4160169,
+              "lng": -9.2357823
+            }
+          }
+        },
+        "place_id": "ChIJL0JE7WlNHw0RM2oQE-__LXw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano da póvoa da galega, mafra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Urbano @O_Saloio da Póvoa da Galega",
+            "short_name": "Parque Urbano @O_Saloio da Póvoa da Galega",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "20",
+            "short_name": "20",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua das Lajes",
+            "short_name": "R. das Lajes",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Milharado",
+            "short_name": "Milharado",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Milharado",
+            "short_name": "Milharado",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2665-357",
+            "short_name": "2665-357",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Urbano @O_Saloio da Póvoa da Galega, R. das Lajes 20, 2665-357 Milharado, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.9306662,
+            "lng": -9.2009643
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9318350302915,
+              "lng": -9.199597569708496
+            },
+            "southwest": {
+              "lat": 38.9291370697085,
+              "lng": -9.2022955302915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJVcNpvNrVHg0RtoY2kimYKF8",
+        "plus_code": {
+          "compound_code": "WQJX+7J Milharado, Portugal",
+          "global_code": "8CCGWQJX+7J"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

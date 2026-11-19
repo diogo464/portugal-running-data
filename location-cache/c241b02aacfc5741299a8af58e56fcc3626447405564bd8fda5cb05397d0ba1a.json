@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fiães, santa maria da feira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fiães",
+            "short_name": "Fiães",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fiães, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0003556,
+              "lng": -8.507527300000001
+            },
+            "southwest": {
+              "lat": 40.9683423,
+              "lng": -8.538248
+            }
+          },
+          "location": {
+            "lat": 40.99176810000001,
+            "lng": -8.5236358
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0003556,
+              "lng": -8.507527300000001
+            },
+            "southwest": {
+              "lat": 40.9683423,
+              "lng": -8.538248
+            }
+          }
+        },
+        "place_id": "ChIJyVCQNqF_JA0Rqq47uKJk6_k",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

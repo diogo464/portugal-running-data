@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jardim da avenida da liberdade, portalegre, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida da Liberdade",
+            "short_name": "Av. da Liberdade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias da Sé e São Lourenço",
+            "short_name": "União das freguesias da Sé e São Lourenço",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. da Liberdade, Portalegre, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.29971889999999,
+              "lng": -7.4276575
+            },
+            "southwest": {
+              "lat": 39.29533,
+              "lng": -7.430699300000001
+            }
+          },
+          "location": {
+            "lat": 39.2977107,
+            "lng": -7.4291177
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.29971889999999,
+              "lng": -7.4276575
+            },
+            "southwest": {
+              "lat": 39.29533,
+              "lng": -7.430699300000001
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ21867IS9Fw0RMrbfIh_5Vmw",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vinhais, bragança",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vinhais",
+            "short_name": "Vinhais",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vinhais, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.9907577,
+              "lng": -6.860957
+            },
+            "southwest": {
+              "lat": 41.6711325,
+              "lng": -7.2135977
+            }
+          },
+          "location": {
+            "lat": 41.8224297,
+            "lng": -7.0498442
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.9907577,
+              "lng": -6.860957
+            },
+            "southwest": {
+              "lat": 41.6711325,
+              "lng": -7.2135977
+            }
+          }
+        },
+        "place_id": "ChIJv-KZStBQOg0RSQlKdJbghw0",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

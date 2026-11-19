@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça d. fernando ii, são pedro de sintra, sintra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça Dom Fernando II",
+            "short_name": "Praça Dom Fernando II",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+            "short_name": "União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praça Dom Fernando II, Sintra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7908528,
+              "lng": -9.379276299999999
+            },
+            "southwest": {
+              "lat": 38.7896121,
+              "lng": -9.380490499999999
+            }
+          },
+          "location": {
+            "lat": 38.7902977,
+            "lng": -9.3800426
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.79158143029149,
+              "lng": -9.378534419708497
+            },
+            "southwest": {
+              "lat": 38.78888346970849,
+              "lng": -9.381232380291502
+            }
+          }
+        },
+        "place_id": "ChIJyQo84LraHg0RwNzWjRUKepA",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

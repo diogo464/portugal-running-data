@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "request": {
+    "address": "timex park, charneca da caparica, almada, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Quinta dos Medronheiros",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "20",
+            "short_name": "20",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Timex Park",
+            "short_name": "Rua Timex Park",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Charneca de Caparica",
+            "short_name": "Charneca de Caparica",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Charneca de Caparica e Sobreda",
+            "short_name": "União das freguesias de Charneca de Caparica e Sobreda",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almada",
+            "short_name": "Almada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2820-486",
+            "short_name": "2820-486",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Rua Quinta dos Medronheiros, Rua Timex Park 20, 2820-486 Charneca de Caparica, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.639497,
+            "lng": -9.1880039
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6408728302915,
+              "lng": -9.186680769708497
+            },
+            "southwest": {
+              "lat": 38.6381748697085,
+              "lng": -9.189378730291502
+            }
+          }
+        },
+        "place_id": "ChIJhZNAAZ41GQ0RjbK2VXp5_pM",
+        "plus_code": {
+          "compound_code": "JRQ6+QQ Charneca de Caparica, Portugal",
+          "global_code": "8CCGJRQ6+QQ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

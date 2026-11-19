@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alcoutim, faro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alcoutim",
+            "short_name": "Alcoutim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alcoutim, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.52913059999999,
+              "lng": -7.4370819
+            },
+            "southwest": {
+              "lat": 37.2755691,
+              "lng": -7.896838199999999
+            }
+          },
+          "location": {
+            "lat": 37.4333964,
+            "lng": -7.654811
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.52913059999999,
+              "lng": -7.4370819
+            },
+            "southwest": {
+              "lat": 37.2755691,
+              "lng": -7.896838199999999
+            }
+          }
+        },
+        "place_id": "ChIJ91h4LzdqEA0RiaBuuLz4HZs",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

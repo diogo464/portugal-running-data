@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "friedrich-ebert-anlage / festhalle, frankfurt, alemanha, de",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ludwig-Erhard-Anlage 1",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Frankfurt am Main",
+            "short_name": "Frankfurt am Main",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Frankfurt am Main-Innenstadt II",
+            "short_name": "Frankfurt am Main-Innenstadt II",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Kreisfreie Stadt Frankfurt am Main",
+            "short_name": "Kreisfreie Stadt Frankfurt am Main",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Darmstadt",
+            "short_name": "DA",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Hessen",
+            "short_name": "HE",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alemanha",
+            "short_name": "DE",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "60327",
+            "short_name": "60327",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Messe Frankfurt Venue GmbH, Ludwig-Erhard-Anlage 1, Frankfurt am Main-Innenstadt II, 60327 Frankfurt am Main, Alemanha",
+        "geometry": {
+          "location": {
+            "lat": 50.111863,
+            "lng": 8.6508638
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 50.1135866802915,
+              "lng": 8.6519405802915
+            },
+            "southwest": {
+              "lat": 50.11088871970851,
+              "lng": 8.649242619708495
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJC5k5DFkJvUcRYtBCPP52ey0",
+        "plus_code": {
+          "compound_code": "4M62+P8 Frankfurt am Main, Alemanha",
+          "global_code": "9F2C4M62+P8"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="">
+	<meta name="author" content="Habil Interactive">
+	<title>10º Grande Prémio do Vale Grande 2026 - 10KM</title>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Condensed:300,300i,400,400i,700,700i|Open+Sans:400,600,600i,700,700i" />
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" />
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" />
+	<link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css" />
+	<!-- <link rel="stylesheet" href="/site/templates/scripts/owl-carousel/owl.carousel.css"> -->
+	<link rel="stylesheet" href="/site/templates/styles/style.css" />
+	<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+	<!--[if lt IE 9]>
+	<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+	<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+	<script src='/site/modules/EmailObfuscation/emo.min.js'></script>
+</head>
+<body class="event">
+<nav class="navbar navbar-fixed-top" role="navigation" id="event-top">
+	<div class="container">
+		<!-- Brand and toggle get grouped for better mobile display -->
+		<div id="event-title"><h1><a href="/eventos/10-grande-premio-do-vale-grande-2026/">10º Grande Prémio do Vale Grande 2026 - 10KM</a></h1></div>
+		<div class="navbar-header">
+			<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#top-navigation">
+				<span class="sr-only">Toggle navigation</span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+			</button>
+						<div class="by"><span class="by-text">BY</span><img src="/site/templates/images/logo-wetiming-white.png" width="50px" alt="WeTiming" class="wetiming-little-logo" /></div>
+			<style>
+				@media (min-width: 767px) {
+					.event-menu-mobile {
+						display: none;
+					}
+				}
+				.event-menu-mobile {
+					float:right;
+					width: 17rem;
+				}
+				.event-menu-mobile > .current {
+					font-family: "Roboto Condensed", sans-serif;
+					font-weight: 300;
+					font-size: 20px;
+					color: #cde9ff;
+					padding-top: 0px;
+					padding-bottom: 0px;
+					padding-left: 25px;
+					padding-right: 20px;
+					text-transform: none;
+				}
+				.event-menu-mobile > .current > div {
+					display: inline-block;
+				}
+				.event-menu-mobile > .current > i {
+					float: right;
+					line-height: 28px;
+				}
+				.event-menu-mobile.closed > .options {
+					display: none;
+				}
+				.event-menu-mobile > .options {
+					position: absolute;
+					z-index: 99;
+					background-color: #1074c0;
+					padding: 10px;
+				}
+				.event-menu-mobile > .options > a {
+					display: block;
+					font-family: "Roboto Condensed", sans-serif;
+					font-weight: 300;
+					font-size: 20px;
+					color: #cde9ff;
+					padding-top: 11px;
+					padding-bottom: 11px;
+					padding-left: 15px;
+					padding-right: 15px;
+					text-transform: none;
+					text-decoration: none;
+					line-height: 21px;
+					-webkit-transition: all 0.3s ease-out;
+					-moz-transition: all 0.3s ease-out;
+					-ms-transition: all 0.3s ease-out;
+					-o-transition: all 0.3s ease-out;
+					transition: all 0.3s ease-out;
+				}
+				.event-menu-mobile > .options > a:hover {
+					color: #eee;
+					background-color: rgba(255, 255, 255, 0.2);
+				}
+				.main-content h4 {
+					margin-bottom: 15px;
+				}
+			</style>
+			<div id="event-menu-mobile" class="navbar-nav event-menu-mobile closed">
+				<div class="current">
+					<div id='event-menu-mobile-text'>
+						O Evento					</div>
+					<i id="event-menu-mobile-icon" class="fa fa-chevron-down" aria-hidden="true"></i>
+				</div>
+				<div id="event-menu-options" class="options">
+					<a href="/eventos/10-grande-premio-do-vale-grande-2026/percursos/">Percursos</a><a href="/eventos/10-grande-premio-do-vale-grande-2026/10-grande-premio-do-vale-grande-2026-5km/">10º Grande Prémio do Vale Grande 2026 - 5KM</a><a href="https://gpvalegrande2026.admeus.org/" target="_blank">Inscreva-se já!</a>				</div>
+			</div>
+			<script type='text/javascript' src='/wire/modules/Jquery/JqueryCore/jquery-1.11.1.js'></script>
+			<script>
+				$(document).ready(function() {
+
+					var container = document.getElementById('event-menu-mobile');
+					var text = document.getElementById('event-menu-mobile-text');
+					var icon = document.getElementById('event-menu-mobile-icon');
+					var open = false;
+
+					icon.addEventListener("click", toggleFilter);
+					text.addEventListener("click", toggleFilter);
+
+					function toggleFilter() {
+						if (open==true) {
+							container.classList.replace("open", "closed");
+							icon.classList.replace("fa-chevron-up", "fa-chevron-down");
+							open = false;
+						} else {
+							container.classList.replace("closed", "open");
+							icon.classList.replace("fa-chevron-down", "fa-chevron-up");
+							open = true;
+						}
+					}
+				});
+			</script>
+		</div>
+		<!-- Collect the nav links, forms, and other content for toggling -->
+		<style>
+			#event-top {
+				background-color: #1074c0;
+			}
+			body.event {
+				padding-top: 98px;
+			}
+			.main-content > h4 {
+				margin-bottom: 0;
+			}
+			#event-top ul.navbar-nav li a {
+				font-family: "Roboto Condensed", sans-serif;
+				font-weight: 300;
+				font-size: 20px;
+				color: #cde9ff;
+				padding-top: 16px;
+				padding-bottom: 16px;
+				padding-left: 15px;
+				padding-right: 15px;
+				text-transform: none;
+			}
+		</style>
+		<div class="collapse navbar-collapse" id="top-navigation">
+						<ul class="nav navbar-nav navbar-right main-menu">
+				<li class=""><a href="/"><span class="nav-label">Início</span></a></li><li class=" active"><a href="/eventos/"><span class="nav-label">Eventos</span></a></li><li><a href="/resultados/"><span class="nav-label">Resultados</span></a></li><li><a href="/servicos/"><span class="nav-label">Sobre nós</span></a></li><li class=""><a href="https://werun.pt/atletas-werun/"><span class="nav-label">Atletas We Run</span></a></li><li><a href="/contactos/"><span class="nav-label">Contactos</span></a></li><li class=""><a href="https://werun.pt/parceiros/"><span class="nav-label">Parceiros</span></a></li>				<li><a href="https://www.facebook.com/WeRun.pt" target="_blank"><i class="fa fa-facebook"></i></a></li>
+		<li><a href="https://www.instagram.com/werun.pt" target="_blank"><i class="fa fa-instagram"></i></a></li>			</ul>
+					</div>
+		<!-- /.navbar-collapse -->
+	</div>
+	<!-- /.container -->
+</nav>
+<style>
+	.event-cover .container .event-button .button .btn-action {
+		color: white;
+		background-color: #1074c0;
+		/*border: 1px solid #1074c0;*/
+		-webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    letter-spacing: normal;
+    text-weight: 700;
+    /*color: #eee;*/
+    font-weight: 400;
+	}
+	.panel .panel-heading {
+		background-color: white;
+		border: none;
+		color: #1074c0;
+		border: 1px solid #1074c0;
+		-moz-border-radius: 1rem;
+		-webkit-border-radius: 1rem;
+		border-radius: 1rem;
+		background-clip: padding-box;
+	}
+	.panel .panel-body {
+    background-color: white;
+	}
+	.reservation-button .btn-action {
+		color: white;
+		background-color: #1074c0;
+		/*border: 1px solid #1074c0;*/
+		-webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    letter-spacing: normal;
+    font-weight: 300;
+	}
+	.nav.event-menu {
+		display: none;
+	}
+	.navbar-header > .event-menu {
+		display: none;
+	}
+	.navbar-header > .event-menu > li{
+		display: inline;
+	}
+	.navbar-fixed-bottom .navbar-collapse, .navbar-fixed-top .navbar-collapse {
+    max-height: 400px;
+	}
+	@media (max-width: 1200px) {
+		.event-cover {
+			height: 400px;
+		}
+	}
+	@media (min-width: 768px) and (max-width: 992px) {
+		.event-cover {
+			height: 380px;
+		}
+		.col-md-4.poster {
+			width: 40%;
+			float: left;
+		}
+		.col-md-3.event-menu {
+			width: 30%;
+			float: right;
+		}
+		.col-md-9 {
+			width: 70%;
+		}
+	}
+	@media (max-width: 767px) {
+		body.event {
+			padding-top: 96px;
+		}
+		/*.nav.main-menu {
+			display: table-cell; vertical-align: top;
+			width: 60%;
+		}
+		.nav.event-menu {
+			display: table-cell; vertical-align: top;
+			width: 50%;
+		}*/
+		.navbar-header > .by {
+			display: inline-block;
+		}
+		.navbar-header > .event-menu {
+			display: inline-block;
+			float:right;
+			margin-top:12px;
+			margin-right:2px;
+		}
+		.navbar-header > .event-menu a {
+			text-decoration: none;
+		}
+		.event-cover {
+			height: 380px;
+		}
+		.col-md-4.poster {
+			width: 40%;
+			float: left;
+		}
+		.col-md-3.event-menu {
+			display: none;
+		}
+	}
+	@media (max-width: 750px) {
+		.event-cover {
+			height: 350px;
+		}
+	}
+	@media (max-width: 700px) {
+		.event-cover {
+			height: 330px;
+		}
+		.col-md-4.poster {
+			width: 300px;
+			float: left;
+		}
+	}
+	#event-action {
+		z-index: 100;
+	}
+</style>
+<div class="event-cover" style="background-image: url('/site/assets/files/6658/werun-4.1920x430.jpg');">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-4 poster">
+				<div class="event-poster">
+					<img src="/site/assets/files/6658/cartaz_1-1.600x850.jpeg" class="img-responsive" />
+				</div>
+			</div>
+			<div class="col-md-5">
+			</div>
+			<div class="col-md-3 event-menu">
+				<div class="event-button" id="event-action">
+											<div class="event-date">
+							<div class="day">5</div>
+							<div class="month">Out</div>
+						</div>
+										<div class="local">Odivelas</div>
+					<div class="button"><a href="/eventos/10-grande-premio-do-vale-grande-2026/" class="btn btn-lg btn-action btn-block">O Evento</a></div>
+					<div class="button"><a href="/eventos/10-grande-premio-do-vale-grande-2026/percursos/" class="btn btn-lg btn-action btn-block">Percursos</a></div><div class="button"><a href="/eventos/10-grande-premio-do-vale-grande-2026/10-grande-premio-do-vale-grande-2026-5km/" class="btn btn-lg btn-action btn-block">10º Grande Prémio do Vale Grande 2026 - 5KM</a></div>					<div class="button">
+						<a href="https://gpvalegrande2026.admeus.org/" target="_blank" class="btn btn-lg btn-action btn-block">INSCREVA-SE JÁ!</a>					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="container event-content main-content">
+	<div class="row">
+		<div class="col-md-9">
+			<p>.</p>
+
+<p>A Associação Vale Grande e a Câmara Municipal de Odivelas, com a colaboração da Polícia de Segurança Pública, dos Bombeiros Voluntários da Pontinha e da WeRun promovem, no próximo dia 5 de Outubro de 2026, pelas 09:45 Horas, uma prova de atletismo de estrada, designada por Grande Prémio do Vale Grande, na distância de 10 km.</p>
+
+<p>A prova destina-se a participantes de todas as idades e de ambos os sexos, estando limitada a 1000 participantes.</p>
+
+<h3><a href="https://werun.pt/site/assets/files/6658/guia_do_atleta_-_10_gp_vale_grande_2026.pdf">GUIA DO ATLETA</a></h3>
+
+<h3><a href="https://werun.pt/site/assets/files/6658/listagem_de_inscricoes_pdf_gp_vale_grande_-_guia.pdf">LISTAGEM DE INSCRITOS</a></h3>						<div class="organization">
+							<h2>Organização</h2>
+							Este evento é organizado por <strong>Associação Vale Grande e Câmara Municipal de Odivelas.</strong><br />
+															Contacto: <span id="emo_email_1" class="emo_email">Enable JavaScript to view protected content.</span><br />
+														Sistemas de cronometragem: <a href="https://werun.pt/servicos/" target="_blank">WeTiming</a>
+						</div>
+														<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330079-917-1" href="#1780330079-917-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">1. Data/ Hora/ Local</h3>
+								</div>
+							</a>
+							<div id="1780330079-917-1" class="panel-collapse collapse">
+								<div class="panel-body"><p><strong>Data: </strong>5 de Outubro de 2026.</p>
+
+<p><strong>Horário das provas:</strong></p>
+
+<p style="list-style-type:none;">1.1 Corrida do Valentim: 9:00 Horas;</p>
+
+<p>1.2 Corrida 10 km: 09:45 Horas;</p>
+
+<p>1.3 Corrida 5 km: 09:50 Horas;</p>
+
+<p>1.4 Caminhada: 09:55 Horas.</p>
+
+
+
+<p><strong>Local: </strong></p>
+
+<p>Todas as provas têm início e fim na sede da Associação Vale Grande, que fica localizada na Rua São Domingos nº 205, 1675-253 Pontinha, no concelho de Odivelas.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330161-1385-1" href="#1780330161-1385-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">2. Distância e Percurso</h3>
+								</div>
+							</a>
+							<div id="1780330161-1385-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>2.1 Corrida de juniores, seniores e veteranos (masculinos e femininos) - 10 km.</p>
+
+<p>2.2 Corrida e caminhada - 5 km.</p>
+
+<p>2.3 Corrida do Valentim:</p>
+
+<ul>
+	<li>Bambis - (até 6 anos) - 150 metros.</li>
+	<li>Benjamins A - (7 aos 9 anos) - 500 metros (1 volta).</li>
+	<li>Benjamins B - (10 aos 11 anos) - 500 metros (1 volta).</li>
+	<li>Infantis - (12 aos 13 anos) - 1000 metros (2 voltas).</li>
+	<li>Iniciados - (14 aos 15 anos) - 1500 metros (3 voltas).</li>
+	<li>Juvenis - (16 aos 17 anos) - 2000 metros (4 voltas).</li>
+</ul>
+
+<p style="margin-left:48px;"><a href="https://werun.pt/eventos/10-grande-premio-do-vale-grande-2026/percursos/">Percursos</a></p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330214-924-1" href="#1780330214-924-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">3. Preço e prazo da Inscrição</h3>
+								</div>
+							</a>
+							<div id="1780330214-924-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>3.1 Corrida do Valentim (bambis, benjamins A e B, infantis, iniciados e juvenis) - Inscrição gratuita.</p>
+
+<p>3.2 Caminhada – Inscrição gratuita. Apenas para os atletas inscritos na caminhada, caso pretendam a camisola da prova, esta tem um custo de 5 Euros.</p>
+
+<p>Nota: As inscrições para a corrida da pequenada e caminhada encerram no dia 2 de Outubro pelas 23:59 horas.</p>
+
+<p>3.3 Corrida de 5 km </p>
+
+<p>1ª fase até 14 de Setembro – 7 Euros.</p>
+
+<p>2ª fase até 2 de Outubro – 9 Euros.</p>
+
+<p>3.4 Corrida de 10 km</p>
+
+<p>1ª fase até 14 de Setembro - 12 Euros.</p>
+
+<p>2ª fase até 2 de Outubro - 14 Euros.</p>
+
+<p>Nota: As inscrições para a corrida dos 5 km e 10 km encerram no dia 2 de Outubro pelas 23:59 Horas.</p>
+
+<p><strong>Limite de Participantes</strong></p>
+
+<p>O evento está limitado à participação máxima de 1000 participantes.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330281-0932-1" href="#1780330281-0932-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">4. Método de Inscrição</h3>
+								</div>
+							</a>
+							<div id="1780330281-0932-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Online, através do site Oficial Werun.pt sendo o pagamento efetuado através de referência de pagamento.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330366-9025-1" href="#1780330366-9025-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">5. Abastecimento</h3>
+								</div>
+							</a>
+							<div id="1780330366-9025-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Teremos 3 abastecimentos líquidos ao longo da corrida dos 10 km (aos 4 km; 6 km e 9 km (distâncias aproximadas que poderão sofrer alterações), 1 abastecimento para a corrida dos 5 km e caminhada (aos 4 km). Haverá ainda abastecimento no final para todos os participantes: água, bebida isotónica e fruta.</p>
+
+<p>Como já vem sendo hábito, haverá um grande convívio no final da prova, com um delicioso porco no espeto e imperial, para todos os atletas participantes, oferta do clube Associação Vale Grande.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330399-5706-1" href="#1780330399-5706-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">6. Kit do Atleta</h3>
+								</div>
+							</a>
+							<div id="1780330399-5706-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>O kit do atleta, é composto por uma t-shirt técnica unissexo (na Corrida dos 10 km, 5 km e Corrida do Valentim, sendo opcional para a caminhada, mediante o pagamento de 5 euros), dorsal, chip para os participantes na corrida de 5 e 10 km e medalha para todos os finishers.</p>
+
+<p>Estará disponível no site da prova um diploma eletrónico de participação para todos os participantes.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330443-4228-1" href="#1780330443-4228-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">7. Entrega Kit Atleta</h3>
+								</div>
+							</a>
+							<div id="1780330443-4228-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Véspera da prova (04/10) - 14:30 até às 18:30 Horas na Associação Vale Grande (local da prova).</p>
+
+<p>Dia da prova (05/10) - 7:30 até às 9:00 Horas na Associação Vale Grande (local da prova).</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330507-7211-1" href="#1780330507-7211-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">8. Obrigatoriedade dos Participantes</h3>
+								</div>
+							</a>
+							<div id="1780330507-7211-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>É obrigatória a utilização do respetivo dorsal, colocado no peito, em cada uma das provas, bem como do chip na corrida de 5 Km e 10 km.</p>
+
+<p>A organização desqualificará todos os atletas que:</p>
+
+<p>Não tenham o dorsal devidamente colocado;</p>
+
+<p>Utilizem o dorsal de outro atleta;</p>
+
+<p>Dobrem ou manipulem a publicidade do dorsal.</p>
+
+<p>Os atletas que não tenham o dorsal colocado, não serão autorizados a circular no percurso e não terão acesso aos brindes.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330555-6489-1" href="#1780330555-6489-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">9. Prémios</h3>
+								</div>
+							</a>
+							<div id="1780330555-6489-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>9.1 Vencedores da corrida de 10 km</p>
+
+<p>Serão atribuídos troféus e também prémios monetários aos 3 primeiros classificados da geral masculina e feminina. E ainda, outras ofertas que a organização consiga junto dos patrocinadores.</p>
+
+<p>São estes os prémios monetários:</p>
+
+<ul>
+	<li>60 euros ao 1º classificado M/F;</li>
+	<li>40 euros ao 2º classificado M/F;</li>
+	<li>20 euros ao 3º classificado M/F.</li>
+</ul>
+
+<p>Serão ainda atribuídos troféus aos 3 primeiros classificados de cada escalão M/F.</p>
+
+
+
+<p>9.2 Vencedores da corrida de 5 km</p>
+
+<p>Serão atribuídos troféus e outras ofertas que a organização consiga junto dos patrocinadores aos 5 primeiros classificados da geral masculina e feminina.</p>
+
+<p>Não haverá troféus por escalão.</p>
+
+
+
+<p>9.3 Prémios por equipas</p>
+
+<p>Serão atribuídas <strong>taças às 5 primeiras equipas</strong> na prova dos 10 km.</p>
+
+<p>A classificação coletiva será apurada com base nos quatro primeiros de cada equipa independente do escalão etário. Em caso de empate prevalece a equipa com o atleta melhor classificado.</p>
+
+
+
+<p><strong>Prémio para a equipa mais numerosa</strong> a participar na corrida dos 10 km.</p>
+
+
+
+<p><strong>Todos os atletas</strong></p>
+
+<p>Todos os atletas de cada uma das provas que cortem a meta irão receber a medalha finisher. Haverá um abastecimento no final com fruta, água, bebida isotónica, imperial e o tradicional porco no espeto.</p>
+
+
+
+<p>- No site do evento também terão disponível para Download um diploma de Participação eletrónico.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330623-6905-1" href="#1780330623-6905-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">10. Escalões Etários</h3>
+								</div>
+							</a>
+							<div id="1780330623-6905-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Na corrida de 5 km e 10 Km:</p>
+
+<p>Masculinos e Femininos: juniores e seniores (18/34 anos); Veteranos l (35/39 anos); Veteranos ll (40/44 anos); Veteranos lll (45/49 anos); Veteranos lV (50/54 anos); Veteranos V (55/59 anos); Veteranos Vl (60 a 64 anos); Veteranos VII (65 a 69 anos); Veteranos VIII (+ 70 anos).</p>
+
+<p>Nota: De acordo com os regulamentos da Federação Portuguesa de Atletismo, não poderão participar na prova de 5 Km e 10 km indivíduos com idades inferiores às estabelecidas.</p>
+
+<p>Na corrida da pequenada não haverá classificações. Todos os atletas finishers receberão uma medalha de participação.</p>
+
+<p>Na caminhada não haverá classificações, nem existe qualquer limite etário à participação, salvaguardando que menores de 12 anos devem ser acompanhados pelos pais, tutor ou responsável.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330666-4131-1" href="#1780330666-4131-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">11. Comportamentos Anti-Desportivos</h3>
+								</div>
+							</a>
+							<div id="1780330666-4131-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Serão desclassificados ou convidados a abandonar a prova por parte da organização aqueles que:</p>
+
+<p>- Apresentem mau estado físico;</p>
+
+<p>- Não apresentem o dorsal bem visível no peito;</p>
+
+<p>- Não tenham o chip colocado corretamente no sapato;</p>
+
+<p>- Não cumpram o percurso na totalidade;</p>
+
+<p>- Não respeitem as indicações da organização;</p>
+
+<p>- Manifestem comportamento anti-desportivo.</p>
+
+<p>De igual modo, as autoridades de segurança obrigarão a abandonar o percurso, aqueles que se deslocarem de bicicleta, patins ou outro meio locomotor.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330715-8016-1" href="#1780330715-8016-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">12. Assistência médica</h3>
+								</div>
+							</a>
+							<div id="1780330715-8016-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>A organização da prova disponibilizará aos participantes apoio médico durante a partida, percurso e meta.</p>
+
+<p>Caso haja necessidade de continuidade do atendimento médico de emergência, este será efetuado no serviço nacional de saúde, sob a responsabilidade do mesmo.</p>
+
+<p>A equipa médica terá autoridade para retirar de qualquer uma das provas, atletas que não se revelem aptos a participar ou que tenham recebido cuidados médicos vitais durante a prova.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330761-9587-1" href="#1780330761-9587-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">13. Reclamações</h3>
+								</div>
+							</a>
+							<div id="1780330761-9587-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>As reclamações deverão ser efetuadas de acordo com a normativa da International Association of Athletics Federations (IAAF) e da Federação Portuguesa de Atletismo (FPA), juntando 50 euros à reclamação. Este valor ficará depositado até que se resolva a reclamação apresentada, demorando o tempo necessário para comprovar e consultar os dados apresentados. O valor será restituído se a reclamação for justificada.</p>
+
+<p>Qualquer reclamação terá de ser apresentada por escrito em papel timbrado da organização no local do evento.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330827-4922-1" href="#1780330827-4922-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">14. Condições de Participação</h3>
+								</div>
+							</a>
+							<div id="1780330827-4922-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>A concentração dos atletas dos 5 e 10 km far-se-à nos 15 minutos anteriores ao horário previsto, segundo as instruções da organização;</p>
+
+
+
+<p>Durante a corrida e no final haverá postos de abastecimento com água, bem como posto de assistência médica para qualquer emergência.</p>
+
+<p>A organização garante a todos os concorrentes dos 5 e 10Km, que levem o seu dorsal e chip devidamente colocado na região abdominal, a atribuição de classificação e tempo, através de um sistema de cronometragem que opera em RFID.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330859-2397-1" href="#1780330859-2397-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">15. Seguro Desportivo</h3>
+								</div>
+							</a>
+							<div id="1780330859-2397-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Todos os participantes, devidamente inscritos, estão cobertos por uma apólice de seguro de acidentes pessoais, com as coberturas previstas no Dec. Lei do Seguro Desportivo (D.L. 10/2009), não se responsabilizando a organização por quaisquer outros riscos que os abrangidos pela referida apólice.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330884-3547-1" href="#1780330884-3547-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">16. Cedência dos Direitos de imagem</h3>
+								</div>
+							</a>
+							<div id="1780330884-3547-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>O participante, ao proceder à inscrição, autoriza a cedência, de forma gratuita e incondicional, os direitos de utilização da sua imagem tal como captada nas filmagens que terão lugar durante o evento, autorizando a sua reprodução em peças comunicacionais de apoio.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330907-7865-1" href="#1780330907-7865-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">17. Cancelamento da Inscrição</h3>
+								</div>
+							</a>
+							<div id="1780330907-7865-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>A organização não aceita a devolução do valor da inscrição.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1780330941-5175-1" href="#1780330941-5175-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">18. Política de cancelamento da prova</h3>
+								</div>
+							</a>
+							<div id="1780330941-5175-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>O cancelamento da prova pode ocorrer devido a fatores externos à organização, nomeadamente:</p>
+
+<p>Catástrofes naturais, greves, manifestações, impossibilidade de usar as vias de circulação de trânsito, impossibilidade de usar telecomunicações, restrições do governo e nova legislação.</p>
+
+<p>Nestes casos, a organização reserva-se no direito de nos 30 dias seguintes à data prevista para a realização da prova, emitir um parecer acerca das ações a serem tomadas resultantes da gravidade do cancelamento.</p></div>
+							</div>
+						</div>
+												<div class="event-results">
+					<a href="/resultados/10-grande-premio-do-vale-grande-2026" class="btn btn-lg btn-action">Ver Resultados Deste Evento...</a>
+				</div>
+					</div>
+		<div class="col-md-3">
+		</div>
+	</div>
+</div>
+<div class="partners">
+	<div class="container text-center">
+			</div>
+</div>
+<footer>
+			<style>
+			footer .footer-body h4:first-child {
+				color: white;
+			}
+		</style>
+		<div class="container footer-body">
+			<div class="row">
+				<div class="col-md-4">
+					<h4>Contactos</h4>
+Praceta da Quintinha, Nº 5a <br />2620-161 Odivelas<br />
+<span id="emo_email_2" class="emo_email">Enable JavaScript to view protected content.</span><br />
+TL (+351) <b>218 228 784</b><small> (chamada para a rede fixa nacional)</small><br />
+TM (+351) <b>963 704 536</b><small> (chamada para a rede móvel nacional)</small><br />				</div>
+				<div class="col-md-8">
+					<div id="form-newsletter">
+    <link href="https://em.marketmail.pt/css/embedded.css" rel="stylesheet" type="text/css">
+    <style>
+        .subscribe-embedded-form {
+            color: #333;
+            background-color: transparent!important;
+            padding: 0;
+            margin-left:0;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+        .subscribe-embedded-form label {
+            color: #555!important;
+        }
+        .subscribe-embedded-form label.error {
+            color: white !important;
+            margin-top: 6px !important;
+            margin-bottom: 5px !important;
+            margin-left: 0px !important;
+            text-align: left;
+            padding-left: 0px !important;
+        }
+        .subscribe-embedded-form .checkbox label {
+            position: absolute;
+            margin-top: 0 !important;
+            padding-left: 25px;
+            color:rgba(255, 255, 255, 0.5) !important;
+        }
+        .subscribe-embedded-form .checkbox label input {
+            position: absolute;
+            top: 1px;
+            left: 25px;
+        }
+        .subscribe-embedded-form .checkbox label label.error {
+            position: absolute;
+            left: 5px;
+            color: white !important;
+        }
+    </style>
+    <div class="subscribe-embedded-form">
+        <form action="https://em.marketmail.pt/lists/5b06a32672741/embedded-form-subscribe-captcha" method="POST" class="form-validate-jqueryz">
+            <div style="margin-bottom:20px; display:inline-block; width: calc(100% - 100px);" class="form-group control-text">
+                <input id="EMAIL" placeholder="E-mail *" value="" type="text" name="EMAIL" class="form-control required email " >
+            </div>
+            <div style="display:inline-block; float:right;" class="form-button">
+                <button class="btn btn-primary">Subscrever</button>
+            </div>
+            <div style="margin-bottom:0; display:inline-block; width:48%;" class="form-group control-text">
+                <input id="FIRST_NAME" placeholder="Nome" value="" type="text" name="FIRST_NAME" class="form-control " >
+            </div>
+            <div style="margin-bottom:0; display:inline-block; width:48%; float:right"  class="form-group control-text">
+                <input id="LAST_NAME" placeholder="Apelido" value="" type="text" name="LAST_NAME" class="form-control " ></div>
+            <div class="form-group control-checkboxes">
+                <div class="checkboxes-container">
+                    <div class="checkbox">
+                        <label>
+                            Aceito as Condições de Utilização e Política de Confidencialidade<span style="margin:2px; padding:0px; background-color:transparent">*</span>
+                            <input type="checkbox" id="RPGD[]" name="RPGD[]" value="1" class="styled">
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+    <link href="https://em.marketmail.pt/assets/css/icons/icomoon/styles.css" rel="stylesheet" type="text/css">
+    <link href="https://em.marketmail.pt/assets/css/components.css" rel="stylesheet" type="text/css">
+    <link href="https://em.marketmail.pt/css/app.css?v=3.0.18-rc5" rel="stylesheet" type="text/css">
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/core/libraries/jquery.min.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/forms/validation/validate.min.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/pickers/pickadate/picker.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/pickers/pickadate/picker.date.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/forms/styling/uniform.min.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/pickers/anytime.min.js"></script>
+    <script>
+    var DATATABLE_TRANSLATE_URL = 'https://em.marketmail.pt/datatable_locale';
+    var JVALIDATE_TRANSLATE_URL = 'https://em.marketmail.pt/jquery_validate_locale';
+    var APP_URL = 'https://em.marketmail.pt';
+    var LANG_OK = 'OK';
+    var LANG_DELETE_VALIDATE = 'Pff introduza o texto exactamente como ele é mostrado para confirmar a eliminação.';
+    var LANG_DATE_FORMAT = 'yyyy-mm-dd';
+    var LANG_ANY_DATETIME_FORMAT = '%Z-%m-%d, %H:%i';
+    var LANG_J_DATE_FORMAT = 'yyyy-mm-dd';
+    var CSRF_TOKEN = "lUwiQla3VadHwbtmvmD1I9UDfDpqQDgWLzqWom4x";
+    </script>
+    <script>
+      $.noConflict();jQuery( document ).ready(function( $ ) {
+        $(".subscribe-embedded-form form").validate({rules:{"RPGD[]": {required: true}, 
+                                                            EMAIL: {required: true,email: true,remote: "https://em.marketmail.pt/lists/5b06a32672741/check-email" }},
+                                                     messages: {"RPGD[]": "Este campo é necessário.",
+                                                                "EMAIL": "Este campo é necessário." }});
+        $('.pickadate').pickadate({format: LANG_J_DATE_FORMAT, selectYears: 100});
+        if ($(".pickadatetime").length) {
+            $(".pickadatetime").AnyTime_picker({format: LANG_ANY_DATETIME_FORMAT});
+        }});
+    </script>
+</div>
+				</div>
+			</div>
+		</div>
+		<style>
+		.copyright > .container > ul {
+			display: inline;
+		}
+		.copyright > .container > ul > li {
+			display: inline;
+			margin-left: 1em;
+		}
+	</style>
+	<div class="copyright">
+		<div class="container text-center">
+			&copy; 2026 - We Run			<ul class="list-unstyled page-list">
+	<li><a href="/termos-e-condicoes/">Termos&nbsp;e&nbsp;Condições</a></li>
+	<li><a href="/resolucao-alternativa-de-litigios/">Resolução&nbsp;Alternativa&nbsp;de&nbsp;Litígios</li>
+	<li><a href="/politica-de-confidencialidade/">Política&nbsp;de&nbsp;Confidencialidade</li>
+</ul>
+		</div>
+	</div>
+</footer>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
+<!-- <script src="/site/templates/scripts/owl-carousel/owl.carousel.min.js"></script> -->
+<script src="/site/templates/scripts/main.js"></script>
+<script src="/site/templates/scripts/ajax-forms.js"></script>
+<script src="/site/templates/scripts/signup/signup.js"></script>
+	<script type="text/javascript" src="//www.bol.pt/scripts/jquery.bol.iframe-1.2.0.js?v=10"></script>
+	<script type="text/javascript">
+		$(document).ready(function () {
+			var opcoes = {
+				url: 'https://gpvalegrande2026.admeus.org/',
+				width: '100%',
+				heightDefault: '720px'
+			};
+			$(".iframeBilheteiraOnline").bol_iFrame(opcoes).addClass("Sucesso");
+		});
+	</script>
+	<div id="eu_cookie" >
+		Este site utiliza cookies para melhorar a sua experiência de navegação. <a href="/termos-e-condicoes/">Saiba mais...</a>&nbsp;&nbsp;&nbsp;<a href="#" id="remove_eu_cookie" class="cookie-button">Concordo</a>
+	</div>
+	<script type="text/javascript">
+
+		function SetCookie(c_name, value, expiredays) {
+			var exdate = new Date();
+			exdate.setDate(exdate.getDate() + expiredays);
+			document.cookie = c_name + "=" + escape(value) + ";path=/" + ((expiredays==null) ? "" : ";expires=" + exdate.toGMTString());
+		}
+
+		if(document.cookie.indexOf("eu_cookie") === -1) {
+			$("#eu_cookie").show();
+			$('.navbar-fixed-top').css('margin-top', $('#eu_cookie').outerHeight(true));
+			$('body').css('margin-top', $('#eu_cookie').outerHeight(true));
+		}
+
+		$(window).resize(function() {
+			$('.navbar-fixed-top').css('margin-top', $('#eu_cookie').outerHeight(true));
+			$('body').css('margin-top', $('#eu_cookie').outerHeight(true));
+		});
+
+		$("#remove_eu_cookie").click(function() {
+			SetCookie('eu_cookie_apt','eu_cookie_apt', 365 * 3);
+			$("#eu_cookie").hide();
+			$('body').animate({'margin-top': 0}, 300);
+			$('.navbar-fixed-top').animate({'margin-top': 0}, 300);
+		});
+
+	</script>
+
+<!-- emo -->
+<script>
+ var emo_addr = new Array();
+ emo_addr[0] = "X5N0OAt2YR+zMh3UGeLn8grmIQlWBPckFZ9vCSod7qs.DEjbpTywuH4fiJ16VKxa";
+ emo_addr[1] = "UtOFI4TZBfMKYogEWHKSWrAqWNYFl2RSQvu9WrAqW2eb3oPSBoADzdQZWtgdBoAjQtgXQ4HZlrpjI4KEYvJdQmRZWNJ4IrTSQfRZWoeSGtPEIrSDzohbWnpbIniX";
+ emo_addr[2] = "UtOFI4TZBfMKYogEWHKSWrAqWNYFl2RSQvu9WrAqW2eb3oSjQoKXP4gyPrijB2G9UoSjQoKXP4gyPrijB2GVz4Ox";
+ addLoadEvent(emo_replace());
+</script>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "boston, estados unidos da américa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Boston",
+            "short_name": "Boston",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Condado de Suffolk",
+            "short_name": "Condado de Suffolk",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Massachusetts",
+            "short_name": "MA",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estados Unidos",
+            "short_name": "US",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Boston, MA, EUA",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.40082,
+              "lng": -70.748802
+            },
+            "southwest": {
+              "lat": 42.227911,
+              "lng": -71.19124699999999
+            }
+          },
+          "location": {
+            "lat": 42.3555076,
+            "lng": -71.0565364
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 42.40082,
+              "lng": -70.748802
+            },
+            "southwest": {
+              "lat": 42.227911,
+              "lng": -71.19124699999999
+            }
+          }
+        },
+        "place_id": "ChIJGzE9DS1l44kRoOhiASS_fHg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

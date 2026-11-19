@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alvito, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alvito",
+            "short_name": "Alvito",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alvito",
+            "short_name": "Alvito",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alvito",
+            "short_name": "Alvito",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alvito, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.2650683,
+              "lng": -7.979632499999998
+            },
+            "southwest": {
+              "lat": 38.2453748,
+              "lng": -8.0043566
+            }
+          },
+          "location": {
+            "lat": 38.2558735,
+            "lng": -7.991930099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.2650683,
+              "lng": -7.979632499999998
+            },
+            "southwest": {
+              "lat": 38.2453748,
+              "lng": -8.0043566
+            }
+          }
+        },
+        "place_id": "ChIJgw0iUv0aGg0RPUWalX-gb-E",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila verde de ficalho, serpa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Verde de Ficalho",
+            "short_name": "Vila Verde de Ficalho",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Verde de Ficalho",
+            "short_name": "Vila Verde de Ficalho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Serpa",
+            "short_name": "Serpa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Verde de Ficalho, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.004637,
+              "lng": -7.248260200000001
+            },
+            "southwest": {
+              "lat": 37.82384649999999,
+              "lng": -7.363498900000001
+            }
+          },
+          "location": {
+            "lat": 37.9472557,
+            "lng": -7.301404300000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.004637,
+              "lng": -7.248260200000001
+            },
+            "southwest": {
+              "lat": 37.82384649999999,
+              "lng": -7.363498900000001
+            }
+          }
+        },
+        "place_id": "ChIJHRUdOrfvEA0RNiYq1hSqQVQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ilha do pico, açores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ilha do Pico",
+            "short_name": "Ilha do Pico",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ilha do Pico, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.56143120000001,
+              "lng": -28.0281957
+            },
+            "southwest": {
+              "lat": 38.3820707,
+              "lng": -28.5419682
+            }
+          },
+          "location": {
+            "lat": 38.4580494,
+            "lng": -28.3228165
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.56143120000001,
+              "lng": -28.0281957
+            },
+            "southwest": {
+              "lat": 38.3820707,
+              "lng": -28.5419682
+            }
+          }
+        },
+        "place_id": "ChIJmU9lqIOXRwsRRgwGaz6o8TE",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

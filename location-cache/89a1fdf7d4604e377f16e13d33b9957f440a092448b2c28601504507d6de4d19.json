@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mombeja, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mombeja",
+            "short_name": "Mombeja",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mombeja",
+            "short_name": "Mombeja",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mombeja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0578939,
+              "lng": -7.943878599999999
+            },
+            "southwest": {
+              "lat": 37.9772984,
+              "lng": -8.0678508
+            }
+          },
+          "location": {
+            "lat": 38.0239578,
+            "lng": -8.0368557
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0578939,
+              "lng": -7.943878599999999
+            },
+            "southwest": {
+              "lat": 37.9772984,
+              "lng": -8.0678508
+            }
+          }
+        },
+        "place_id": "ChIJXTToIqNsGg0R_lGmqgYXsuo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

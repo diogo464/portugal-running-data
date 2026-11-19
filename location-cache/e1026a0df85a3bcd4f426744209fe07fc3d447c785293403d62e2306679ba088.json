@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pinheiro da bemposta, oliveira de azeméis",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pinheiro da Bemposta",
+            "short_name": "Pinheiro da Bemposta",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pinheiro da Bemposta",
+            "short_name": "Pinheiro da Bemposta",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Azeméis",
+            "short_name": "Oliveira de Azeméis",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pinheiro da Bemposta, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.8041592,
+              "lng": -8.4665825
+            },
+            "southwest": {
+              "lat": 40.7587645,
+              "lng": -8.5263828
+            }
+          },
+          "location": {
+            "lat": 40.7843537,
+            "lng": -8.490186500000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8041592,
+              "lng": -8.4665825
+            },
+            "southwest": {
+              "lat": 40.7587645,
+              "lng": -8.5263828
+            }
+          }
+        },
+        "place_id": "ChIJJzan0WadIw0RDEli7QIdZkI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

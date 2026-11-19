@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "madrid, espanha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Madrid",
+            "short_name": "Madrid",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madri",
+            "short_name": "M",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madrid",
+            "short_name": "MD",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Madrid, Madri, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5638447,
+              "lng": -3.5249115
+            },
+            "southwest": {
+              "lat": 40.3120639,
+              "lng": -3.8341618
+            }
+          },
+          "location": {
+            "lat": 40.41672790000001,
+            "lng": -3.7032905
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5638447,
+              "lng": -3.5249115
+            },
+            "southwest": {
+              "lat": 40.3120639,
+              "lng": -3.8341618
+            }
+          }
+        },
+        "place_id": "ChIJgTwKgJcpQg0RaSKMYcHeNsQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

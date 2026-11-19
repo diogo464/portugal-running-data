@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "belas, sintra, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Belas",
+            "short_name": "Belas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Queluz e Belas",
+            "short_name": "União das freguesias de Queluz e Belas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Belas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8183542,
+              "lng": -9.2407171
+            },
+            "southwest": {
+              "lat": 38.7589751,
+              "lng": -9.313984699999999
+            }
+          },
+          "location": {
+            "lat": 38.7763669,
+            "lng": -9.2642429
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8183542,
+              "lng": -9.2407171
+            },
+            "southwest": {
+              "lat": 38.7589751,
+              "lng": -9.313984699999999
+            }
+          }
+        },
+        "place_id": "ChIJR2PG1vHNHg0RA4L3ZPXR42o",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

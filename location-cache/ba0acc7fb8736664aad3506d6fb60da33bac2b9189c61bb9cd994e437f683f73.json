@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "golegã, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Golegã",
+            "short_name": "Golegã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Golegã",
+            "short_name": "Golegã",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Golegã",
+            "short_name": "Golegã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Golegã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4596553,
+              "lng": -8.4345435
+            },
+            "southwest": {
+              "lat": 39.3640119,
+              "lng": -8.522307399999999
+            }
+          },
+          "location": {
+            "lat": 39.4047966,
+            "lng": -8.4880572
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4596553,
+              "lng": -8.4345435
+            },
+            "southwest": {
+              "lat": 39.3640119,
+              "lng": -8.522307399999999
+            }
+          }
+        },
+        "place_id": "ChIJY_vIkeZhGA0RsX1qqLFWa8Y",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "brotas, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Brotas",
+            "short_name": "Brotas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mora",
+            "short_name": "Mora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Brotas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9114632,
+              "lng": -8.0627368
+            },
+            "southwest": {
+              "lat": 38.8049683,
+              "lng": -8.2028455
+            }
+          },
+          "location": {
+            "lat": 38.8613997,
+            "lng": -8.1229329
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9114632,
+              "lng": -8.0627368
+            },
+            "southwest": {
+              "lat": 38.8049683,
+              "lng": -8.2028455
+            }
+          }
+        },
+        "place_id": "ChIJD87IHB64GQ0RZhX0XMTwTeY",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

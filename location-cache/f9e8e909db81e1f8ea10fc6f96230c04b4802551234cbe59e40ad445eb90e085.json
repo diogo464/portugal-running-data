@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "penafirme, torres vedras",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Póvoa de Penafirme",
+            "short_name": "Póvoa de Penafirme",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "A dos Cunhados",
+            "short_name": "A dos Cunhados",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de A dos Cunhados e Maceira",
+            "short_name": "União das freguesias de A dos Cunhados e Maceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Póvoa de Penafirme, A dos Cunhados, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.1475592,
+            "lng": -9.3578829
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.14890818029149,
+              "lng": -9.356533919708497
+            },
+            "southwest": {
+              "lat": 39.14621021970849,
+              "lng": -9.359231880291501
+            }
+          }
+        },
+        "place_id": "ChIJawy8lHwwHw0RR1dgJm4x04Y",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

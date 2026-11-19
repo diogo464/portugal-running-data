@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila real, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Real, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3635472,
+              "lng": -7.6639146
+            },
+            "southwest": {
+              "lat": 41.2401615,
+              "lng": -7.790294800000001
+            }
+          },
+          "location": {
+            "lat": 41.3011532,
+            "lng": -7.7409832
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3635472,
+              "lng": -7.6639146
+            },
+            "southwest": {
+              "lat": 41.2401615,
+              "lng": -7.790294800000001
+            }
+          }
+        },
+        "place_id": "ChIJL_SzFKlLOw0RA3aSE13pF0w",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

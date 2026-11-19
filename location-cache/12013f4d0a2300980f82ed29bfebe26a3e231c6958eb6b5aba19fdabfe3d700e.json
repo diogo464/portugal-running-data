@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua direita, caminha, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Direita",
+            "short_name": "R. Direita",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Caminha",
+            "short_name": "Caminha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Caminha (Matriz) e Vilarelho",
+            "short_name": "União das freguesias de Caminha (Matriz) e Vilarelho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caminha",
+            "short_name": "Caminha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Direita, Caminha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.8787679,
+              "lng": -8.8379984
+            },
+            "southwest": {
+              "lat": 41.8763915,
+              "lng": -8.838859800000002
+            }
+          },
+          "location": {
+            "lat": 41.8777301,
+            "lng": -8.8383213
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.87892868029149,
+              "lng": -8.8370801197085
+            },
+            "southwest": {
+              "lat": 41.8762307197085,
+              "lng": -8.839778080291504
+            }
+          }
+        },
+        "place_id": "ChIJXVYa5grAJQ0Rv_CnQMYBm1A",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arrabal, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arrabal",
+            "short_name": "Arrabal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arrabal",
+            "short_name": "Arrabal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Arrabal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7275636,
+              "lng": -8.704164
+            },
+            "southwest": {
+              "lat": 39.6700781,
+              "lng": -8.7598157
+            }
+          },
+          "location": {
+            "lat": 39.6998267,
+            "lng": -8.7284033
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7275636,
+              "lng": -8.704164
+            },
+            "southwest": {
+              "lat": 39.6700781,
+              "lng": -8.7598157
+            }
+          }
+        },
+        "place_id": "ChIJ_wNzR492Ig0RkL-Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

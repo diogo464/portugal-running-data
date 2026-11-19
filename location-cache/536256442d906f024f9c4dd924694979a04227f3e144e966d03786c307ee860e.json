@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "request": {
+    "address": "évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Évora",
+            "short_name": "Évora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santo Antão",
+            "short_name": "Santo Antão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Évora",
+            "short_name": "Évora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Évora, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6169193,
+              "lng": -7.843514600000001
+            },
+            "southwest": {
+              "lat": 38.5227211,
+              "lng": -7.9785036
+            }
+          },
+          "location": {
+            "lat": 38.571431,
+            "lng": -7.913501999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6169193,
+              "lng": -7.843514600000001
+            },
+            "southwest": {
+              "lat": 38.5227211,
+              "lng": -7.9785036
+            }
+          }
+        },
+        "place_id": "ChIJnRODON_kGQ0RbO-9wzGKraY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Distrito de Évora, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.0269314,
+              "lng": -7.106776
+            },
+            "southwest": {
+              "lat": 38.1546502,
+              "lng": -8.6584678
+            }
+          },
+          "location": {
+            "lat": 38.5499451,
+            "lng": -7.959286299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0269314,
+              "lng": -7.106776
+            },
+            "southwest": {
+              "lat": 38.1546502,
+              "lng": -8.6584678
+            }
+          }
+        },
+        "place_id": "ChIJd6RBNKnjGQ0Rn7HqtYv-QWQ",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são joão da madeira, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São João da Madeira",
+            "short_name": "São João da Madeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João da Madeira",
+            "short_name": "São João da Madeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João da Madeira",
+            "short_name": "São João da Madeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São João da Madeira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9166053,
+              "lng": -8.473612
+            },
+            "southwest": {
+              "lat": 40.8788333,
+              "lng": -8.5120447
+            }
+          },
+          "location": {
+            "lat": 40.90052379999999,
+            "lng": -8.490671599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9166053,
+              "lng": -8.473612
+            },
+            "southwest": {
+              "lat": 40.8788333,
+              "lng": -8.5120447
+            }
+          }
+        },
+        "place_id": "ChIJm_z2efuBIw0RSobLphvom0M",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

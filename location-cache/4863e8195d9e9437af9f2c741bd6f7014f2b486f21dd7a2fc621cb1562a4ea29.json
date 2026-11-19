@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fundão, castelo branco",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fundão",
+            "short_name": "Fundão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fundão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.272355,
+              "lng": -7.251902599999999
+            },
+            "southwest": {
+              "lat": 39.9776654,
+              "lng": -7.8172826
+            }
+          },
+          "location": {
+            "lat": 40.1137263,
+            "lng": -7.394882000000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.272355,
+              "lng": -7.251902599999999
+            },
+            "southwest": {
+              "lat": 39.9776654,
+              "lng": -7.8172826
+            }
+          }
+        },
+        "place_id": "ChIJYSdE4Tc5PQ0RMDGQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

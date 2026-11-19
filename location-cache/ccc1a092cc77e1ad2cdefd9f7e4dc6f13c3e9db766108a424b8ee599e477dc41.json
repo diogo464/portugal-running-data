@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua dr. josé pedreira (junto ao centro coordenador de transportes), vila nova de cerveira, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Dr. José Pedreira",
+            "short_name": "Rua Dr. José Pedreira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Cerveira",
+            "short_name": "Vila Nova de Cerveira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vila Nova de Cerveira e Lovelhe",
+            "short_name": "União das freguesias de Vila Nova de Cerveira e Lovelhe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Cerveira",
+            "short_name": "Vila Nova de Cerveira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rua Dr. José Pedreira, Vila Nova de Cerveira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.93914119999999,
+              "lng": -8.7456215
+            },
+            "southwest": {
+              "lat": 41.9375012,
+              "lng": -8.746739999999999
+            }
+          },
+          "location": {
+            "lat": 41.9383521,
+            "lng": -8.7459889
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.93967018029149,
+              "lng": -8.744831769708497
+            },
+            "southwest": {
+              "lat": 41.9369722197085,
+              "lng": -8.747529730291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJeTvvIn-WJQ0RoY-euD7zOSE",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

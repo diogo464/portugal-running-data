@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lajeosa do dão, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lajeosa do Dão",
+            "short_name": "Lajeosa do Dão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lajeosa do Dão",
+            "short_name": "Lajeosa do Dão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lajeosa do Dão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.5325529,
+            "lng": -7.992632599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5339018802915,
+              "lng": -7.991283619708497
+            },
+            "southwest": {
+              "lat": 40.5312039197085,
+              "lng": -7.993981580291502
+            }
+          }
+        },
+        "place_id": "ChIJ2zwN0No6Iw0R0fSfC3fDWfk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Lajeosa do Dão",
+            "short_name": "Lajeosa do Dão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lajeosa do Dão, Tondela, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5463209,
+              "lng": -7.9591536
+            },
+            "southwest": {
+              "lat": 40.4865423,
+              "lng": -8.0357521
+            }
+          },
+          "location": {
+            "lat": 40.5325529,
+            "lng": -7.992632599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5463209,
+              "lng": -7.9591536
+            },
+            "southwest": {
+              "lat": 40.4865423,
+              "lng": -8.0357521
+            }
+          }
+        },
+        "place_id": "ChIJabG4myslIw0R4DuR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

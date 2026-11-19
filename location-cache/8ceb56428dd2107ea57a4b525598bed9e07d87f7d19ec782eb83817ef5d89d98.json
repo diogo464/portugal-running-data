@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arruda dos vinhos, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arruda dos Vinhos",
+            "short_name": "Arruda dos Vinhos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arruda dos Vinhos",
+            "short_name": "Arruda dos Vinhos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arruda dos Vinhos",
+            "short_name": "Arruda dos Vinhos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Arruda dos Vinhos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.0287945,
+              "lng": -9.023305599999999
+            },
+            "southwest": {
+              "lat": 38.9536455,
+              "lng": -9.1056745
+            }
+          },
+          "location": {
+            "lat": 38.9829298,
+            "lng": -9.0776401
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0287945,
+              "lng": -9.023305599999999
+            },
+            "southwest": {
+              "lat": 38.9536455,
+              "lng": -9.1056745
+            }
+          }
+        },
+        "place_id": "ChIJJ8_Fc0bWGA0Rtl9iRJGMVNE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

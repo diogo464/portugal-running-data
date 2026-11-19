@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lordelo, vila real",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lordelo",
+            "short_name": "Lordelo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lordelo, Vila Real, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3325809,
+              "lng": -7.7423043
+            },
+            "southwest": {
+              "lat": 41.2987421,
+              "lng": -7.7798981
+            }
+          },
+          "location": {
+            "lat": 41.31745009999999,
+            "lng": -7.765528499999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3325809,
+              "lng": -7.7423043
+            },
+            "southwest": {
+              "lat": 41.2987421,
+              "lng": -7.7798981
+            }
+          }
+        },
+        "place_id": "ChIJ_wqAKsBKOw0RcL6Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

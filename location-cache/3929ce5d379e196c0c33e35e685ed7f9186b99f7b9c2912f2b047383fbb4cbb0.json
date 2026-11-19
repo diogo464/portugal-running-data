@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "hamburgo, alemanha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Hamburgo",
+            "short_name": "Hamburgo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Hamburg",
+            "short_name": "Hamburg",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Hamburgo",
+            "short_name": "HH",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alemanha",
+            "short_name": "DE",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Hamburgo, Alemanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 53.96490619999999,
+              "lng": 10.3252768
+            },
+            "southwest": {
+              "lat": 53.39501079999999,
+              "lng": 8.4131904
+            }
+          },
+          "location": {
+            "lat": 53.5488282,
+            "lng": 9.987170299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 53.717145,
+              "lng": 10.123492
+            },
+            "southwest": {
+              "lat": 53.399999,
+              "lng": 9.732151000000002
+            }
+          }
+        },
+        "place_id": "ChIJuRMYfoNhsUcRoDrWe_I9JgQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

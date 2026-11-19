@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estrada n222-3 (em frente ao tribunal judicial), são joão da pesqueira, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "N222-3",
+            "short_name": "N222-3",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São João da Pesqueira",
+            "short_name": "São João da Pesqueira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de São João da Pesqueira e Várzea de Trevões",
+            "short_name": "União das freguesias de São João da Pesqueira e Várzea de Trevões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João da Pesqueira",
+            "short_name": "São João da Pesqueira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "N222-3, São João da Pesqueira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.14885700000004,
+              "lng": -7.3653862
+            },
+            "southwest": {
+              "lat": 41.13555049999997,
+              "lng": -7.403001999999999
+            }
+          },
+          "location": {
+            "lat": 41.1450914,
+            "lng": -7.3837945
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.14885700000004,
+              "lng": -7.3653862
+            },
+            "southwest": {
+              "lat": 41.13555049999997,
+              "lng": -7.403001999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "EilOMjIyLTMsIFPDo28gSm_Do28gZGEgUGVzcXVlaXJhLCBQb3J0dWdhbCIuKiwKFAoSCT_FW0SjZjsNEQXM_MKSdLQjEhQKEgkD_yTsFWc7DRFKRKrjKIwFNQ",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "3",
+            "short_name": "3",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "N222",
+            "short_name": "N222",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São João da Pesqueira",
+            "short_name": "São João da Pesqueira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de São João da Pesqueira e Várzea de Trevões",
+            "short_name": "União das freguesias de São João da Pesqueira e Várzea de Trevões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João da Pesqueira",
+            "short_name": "São João da Pesqueira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "N222 3, São João da Pesqueira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1396694,
+              "lng": -7.3959278
+            },
+            "southwest": {
+              "lat": 41.139496,
+              "lng": -7.396141399999999
+            }
+          },
+          "location": {
+            "lat": 41.1395827,
+            "lng": -7.396034599999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.14093168029149,
+              "lng": -7.394641319708498
+            },
+            "southwest": {
+              "lat": 41.1382337197085,
+              "lng": -7.397339280291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJtdGxuSBnOw0RvGKiSQrFHyU",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

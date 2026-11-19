@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arganil, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arganil",
+            "short_name": "Arganil",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arganil",
+            "short_name": "Arganil",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arganil",
+            "short_name": "Arganil",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Arganil, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2309358,
+              "lng": -8.043009999999999
+            },
+            "southwest": {
+              "lat": 40.2088623,
+              "lng": -8.0605197
+            }
+          },
+          "location": {
+            "lat": 40.2197311,
+            "lng": -8.0542138
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2309358,
+              "lng": -8.043009999999999
+            },
+            "southwest": {
+              "lat": 40.2088623,
+              "lng": -8.0605197
+            }
+          }
+        },
+        "place_id": "ChIJK7L1epvcIg0RD9GbmeoqKUg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

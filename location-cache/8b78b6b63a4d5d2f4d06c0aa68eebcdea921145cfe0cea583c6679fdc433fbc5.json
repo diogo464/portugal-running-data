@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio do sport clube de rio tinto (rua de s. mamede, rio tinto, gondomar, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "715",
+            "short_name": "715",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua São Mamede",
+            "short_name": "R. São Mamede",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Rio Tinto",
+            "short_name": "Rio Tinto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Tinto",
+            "short_name": "Rio Tinto",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gondomar",
+            "short_name": "Gondomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4435-298",
+            "short_name": "4435-298",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. São Mamede 715, 4435-298 Rio Tinto, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.183998,
+            "lng": -8.5472738
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.18530648029149,
+              "lng": -8.545849969708497
+            },
+            "southwest": {
+              "lat": 41.1826085197085,
+              "lng": -8.548547930291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJO2cQ4b9jJA0R9zWwjTKXtVc",
+        "plus_code": {
+          "compound_code": "5FM3+H3 Rio Tinto, Portugal",
+          "global_code": "8CHH5FM3+H3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

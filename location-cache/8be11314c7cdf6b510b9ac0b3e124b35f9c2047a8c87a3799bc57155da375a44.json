@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "request": {
+    "address": "quartel dos bombeiros voluntários de alcobaça, alcobaça, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Luís de Camões",
+            "short_name": "R. Luís de Camões",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alcobaça e Vestiaria",
+            "short_name": "União das freguesias de Alcobaça e Vestiaria",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Luís de Camões, Alcobaça, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.5545548,
+            "lng": -8.9764403
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5560453302915,
+              "lng": -8.975383169708499
+            },
+            "southwest": {
+              "lat": 39.5533473697085,
+              "lng": -8.978081130291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJTRgzqnmmGA0RUuftA_kbUMM",
+        "plus_code": {
+          "compound_code": "H23F+RC Alcobaça, Portugal",
+          "global_code": "8CFHH23F+RC"
+        },
+        "types": [
+          "establishment",
+          "fire_station",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

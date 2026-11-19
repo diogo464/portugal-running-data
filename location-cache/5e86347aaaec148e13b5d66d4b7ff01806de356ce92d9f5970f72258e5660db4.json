@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo da igreja de santa quitéria, chainça, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "5",
+            "short_name": "5",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Largo de Santa Quitéria",
+            "short_name": "Largo de Santa Quitéria",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Chainça",
+            "short_name": "Chainça",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santa Catarina da Serra e Chainça",
+            "short_name": "União das freguesias de Santa Catarina da Serra e Chainça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2495-240",
+            "short_name": "2495-240",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo de Santa Quitéria 5, 2495-240 Chainça, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.6661675,
+            "lng": -8.7098475
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6675849302915,
+              "lng": -8.708482669708498
+            },
+            "southwest": {
+              "lat": 39.6648869697085,
+              "lng": -8.711180630291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJQXaFjjF2Ig0RMylb1DFvsQY",
+        "plus_code": {
+          "compound_code": "M78R+F3 Chainça, Portugal",
+          "global_code": "8CFHM78R+F3"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lapa do lobo, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lapa do Lobo",
+            "short_name": "Lapa do Lobo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lapa do Lobo",
+            "short_name": "Lapa do Lobo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nelas",
+            "short_name": "Nelas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lapa do Lobo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.48869639999999,
+              "lng": -7.8881668
+            },
+            "southwest": {
+              "lat": 40.456016,
+              "lng": -7.926846099999999
+            }
+          },
+          "location": {
+            "lat": 40.4705216,
+            "lng": -7.910264699999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.48869639999999,
+              "lng": -7.8881668
+            },
+            "southwest": {
+              "lat": 40.456016,
+              "lng": -7.926846099999999
+            }
+          }
+        },
+        "place_id": "ChIJb_5oqAQvIw0R7pBoAoYF7KY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Lapa do Lobo",
+            "short_name": "Lapa do Lobo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lapa do Lobo",
+            "short_name": "Lapa do Lobo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nelas",
+            "short_name": "Nelas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lapa do Lobo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.48869639999999,
+              "lng": -7.8881668
+            },
+            "southwest": {
+              "lat": 40.456016,
+              "lng": -7.926846099999999
+            }
+          },
+          "location": {
+            "lat": 40.4736895,
+            "lng": -7.9170612
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.48869639999999,
+              "lng": -7.8881668
+            },
+            "southwest": {
+              "lat": 40.456016,
+              "lng": -7.926846099999999
+            }
+          }
+        },
+        "place_id": "ChIJfTRbk-QuIw0REDKR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

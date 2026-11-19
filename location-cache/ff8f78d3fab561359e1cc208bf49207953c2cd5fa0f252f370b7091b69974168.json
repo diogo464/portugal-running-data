@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "barrocas, torres vedras",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Barrocas",
+            "short_name": "Barrocas",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Pedro da Cadeira",
+            "short_name": "São Pedro da Cadeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Pedro da Cadeira",
+            "short_name": "São Pedro da Cadeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Barrocas, São Pedro da Cadeira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.09042669999999,
+            "lng": -9.3942145
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.09177568029149,
+              "lng": -9.392865519708499
+            },
+            "southwest": {
+              "lat": 39.0890777197085,
+              "lng": -9.395563480291504
+            }
+          }
+        },
+        "place_id": "ChIJayPKlz4lHw0RA0hrLEj0liA",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

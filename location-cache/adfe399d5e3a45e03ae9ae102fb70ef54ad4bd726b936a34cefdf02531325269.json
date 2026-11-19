@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "argoncilhe, santa maria da feira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Argoncilhe",
+            "short_name": "Argoncilhe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Argoncilhe",
+            "short_name": "Argoncilhe",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Argoncilhe, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0405085,
+              "lng": -8.520327199999999
+            },
+            "southwest": {
+              "lat": 40.9976194,
+              "lng": -8.5576621
+            }
+          },
+          "location": {
+            "lat": 41.0217731,
+            "lng": -8.5383339
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0405085,
+              "lng": -8.520327199999999
+            },
+            "southwest": {
+              "lat": 40.9976194,
+              "lng": -8.5576621
+            }
+          }
+        },
+        "place_id": "ChIJcW-am4p-JA0R9bRlh6HEyLw",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

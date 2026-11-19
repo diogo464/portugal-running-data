@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cem soldos, tomar",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cem Soldos",
+            "short_name": "Cem Soldos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Madalena e Beselga",
+            "short_name": "União das freguesias de Madalena e Beselga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tomar",
+            "short_name": "Tomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cem Soldos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.5862775,
+            "lng": -8.4513309
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5876264802915,
+              "lng": -8.449981919708499
+            },
+            "southwest": {
+              "lat": 39.5849285197085,
+              "lng": -8.452679880291502
+            }
+          }
+        },
+        "place_id": "ChIJY1Nny9B9GA0RpTjCkE57Wxc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

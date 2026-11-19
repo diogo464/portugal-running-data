@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lagoa, faro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Lagoa e Carvoeiro",
+            "short_name": "União das freguesias de Lagoa e Carvoeiro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lagoa",
+            "short_name": "Lagoa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Lagoa e Carvoeiro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1507605,
+              "lng": -8.4010614
+            },
+            "southwest": {
+              "lat": 37.0853276,
+              "lng": -8.4940357
+            }
+          },
+          "location": {
+            "lat": 37.1148828,
+            "lng": -8.4293891
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1507605,
+              "lng": -8.4010614
+            },
+            "southwest": {
+              "lat": 37.0853276,
+              "lng": -8.4940357
+            }
+          }
+        },
+        "place_id": "ChIJpzu43_jWGg0RALSQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Lagoa",
+            "short_name": "Lagoa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Lagoa e Carvoeiro",
+            "short_name": "União das freguesias de Lagoa e Carvoeiro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lagoa",
+            "short_name": "Lagoa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lagoa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1507605,
+              "lng": -8.4010614
+            },
+            "southwest": {
+              "lat": 37.0856451,
+              "lng": -8.4740107
+            }
+          },
+          "location": {
+            "lat": 37.1346307,
+            "lng": -8.451247
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1507605,
+              "lng": -8.4010614
+            },
+            "southwest": {
+              "lat": 37.0856451,
+              "lng": -8.4740107
+            }
+          }
+        },
+        "place_id": "ChIJqdPvp_7WGg0RyuVyn1Lyvyc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Lagoa",
+            "short_name": "Lagoa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lagoa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1798832,
+              "lng": -8.3693613
+            },
+            "southwest": {
+              "lat": 37.0853276,
+              "lng": -8.5324146
+            }
+          },
+          "location": {
+            "lat": 37.1346084,
+            "lng": -8.4513272
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1798832,
+              "lng": -8.3693613
+            },
+            "southwest": {
+              "lat": 37.0853276,
+              "lng": -8.5324146
+            }
+          }
+        },
+        "place_id": "ChIJGcrqJ7DXGg0R8DOQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

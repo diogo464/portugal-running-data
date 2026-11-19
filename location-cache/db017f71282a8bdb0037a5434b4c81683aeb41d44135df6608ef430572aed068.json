@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "request": {
+    "address": "piazza ferretto (mestre) / riva sette martiri, veneza, itália, it",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Riva dei Sette Martiri",
+            "short_name": "Riva dei Sette Martiri",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Venezia",
+            "short_name": "Venezia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Venezia",
+            "short_name": "Venezia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Città Metropolitana di Venezia",
+            "short_name": "VE",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Veneto",
+            "short_name": "Veneto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "30122",
+            "short_name": "30122",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Riva dei Sette Martiri, 30122 Venezia VE, Itália",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 45.4319863,
+              "lng": 12.3548922
+            },
+            "southwest": {
+              "lat": 45.4300568,
+              "lng": 12.3507138
+            }
+          },
+          "location": {
+            "lat": 45.4310222,
+            "lng": 12.352817
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 45.4323705302915,
+              "lng": 12.3548922
+            },
+            "southwest": {
+              "lat": 45.42967256970851,
+              "lng": 12.3507138
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJkWYx1S-ufkcR54uY9ifinYY",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Piazza Erminio Ferretto",
+            "short_name": "Piazza Erminio Ferretto",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Venezia",
+            "short_name": "Venezia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Venezia",
+            "short_name": "Venezia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Città Metropolitana di Venezia",
+            "short_name": "VE",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Veneto",
+            "short_name": "Veneto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "30100",
+            "short_name": "30100",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Piazza Erminio Ferretto, 30100 Venezia VE, Itália",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 45.4948875,
+              "lng": 12.2425929
+            },
+            "southwest": {
+              "lat": 45.4926332,
+              "lng": 12.2401245
+            }
+          },
+          "location": {
+            "lat": 45.4938011,
+            "lng": 12.2412126
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 45.49510933029149,
+              "lng": 12.2427076802915
+            },
+            "southwest": {
+              "lat": 45.4924113697085,
+              "lng": 12.2400097197085
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJYd9eej-0fkcRCwTWoUY5lr4",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

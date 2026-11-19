@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "celorico de basto, braga",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Celorico de Basto",
+            "short_name": "Celorico de Basto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Britelo, Gémeos e Ourilhe",
+            "short_name": "União das freguesias de Britelo, Gémeos e Ourilhe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Celorico de Basto",
+            "short_name": "Celorico de Basto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Celorico de Basto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4051307,
+              "lng": -7.967179600000001
+            },
+            "southwest": {
+              "lat": 41.3707603,
+              "lng": -8.0146646
+            }
+          },
+          "location": {
+            "lat": 41.3889737,
+            "lng": -7.999703599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4051307,
+              "lng": -7.967179600000001
+            },
+            "southwest": {
+              "lat": 41.3707603,
+              "lng": -8.0146646
+            }
+          }
+        },
+        "place_id": "ChIJO8PzfIrGJA0RfO98Mne4ITo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

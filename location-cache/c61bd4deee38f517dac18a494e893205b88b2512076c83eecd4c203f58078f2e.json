@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "request": {
+    "address": "viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Viseu, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7325793,
+              "lng": -7.8250273
+            },
+            "southwest": {
+              "lat": 40.6072458,
+              "lng": -7.9660481
+            }
+          },
+          "location": {
+            "lat": 40.6565861,
+            "lng": -7.9124712
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7325793,
+              "lng": -7.8250273
+            },
+            "southwest": {
+              "lat": 40.6072458,
+              "lng": -7.9660481
+            }
+          }
+        },
+        "place_id": "ChIJzVzD6z42Iw0RmkTnIYjAv_Y",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Viseu, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2146578,
+              "lng": -7.304573100000001
+            },
+            "southwest": {
+              "lat": 40.3226383,
+              "lng": -8.3594476
+            }
+          },
+          "location": {
+            "lat": 40.770916,
+            "lng": -7.872159999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2146578,
+              "lng": -7.304573100000001
+            },
+            "southwest": {
+              "lat": 40.3226383,
+              "lng": -8.3594476
+            }
+          }
+        },
+        "place_id": "ChIJCyhU8FE2Iw0RxX05dc6r9pM",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

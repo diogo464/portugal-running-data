@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "paço, lourinhã",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Paço",
+            "short_name": "Paço",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "São Bartolomeu de Galegos",
+            "short_name": "São Bartolomeu de Galegos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de São Bartolomeu dos Galegos e Moledo",
+            "short_name": "União das freguesias de São Bartolomeu dos Galegos e Moledo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lourinhã",
+            "short_name": "Lourinhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Paço, São Bartolomeu de Galegos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.2972694,
+            "lng": -9.2852657
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2986183802915,
+              "lng": -9.283916719708499
+            },
+            "southwest": {
+              "lat": 39.2959204197085,
+              "lng": -9.286614680291503
+            }
+          }
+        },
+        "place_id": "ChIJxSyA-_NJHw0REOGCT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

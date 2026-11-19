@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pedrosas, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pedrosas",
+            "short_name": "Pedrosas",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Sátão",
+            "short_name": "Sátão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sátão",
+            "short_name": "Sátão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sátão",
+            "short_name": "Sátão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pedrosas, Sátão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7455265,
+            "lng": -7.771577099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7468754802915,
+              "lng": -7.770228119708498
+            },
+            "southwest": {
+              "lat": 40.7441775197085,
+              "lng": -7.772926080291501
+            }
+          }
+        },
+        "place_id": "ChIJu0T4Adu0PA0RsFyBT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

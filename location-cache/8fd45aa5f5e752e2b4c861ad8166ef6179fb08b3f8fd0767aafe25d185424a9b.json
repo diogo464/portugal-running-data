@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque da quinta do moinho velho, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque da Quinta do Moinho Velho",
+            "short_name": "Parque da Quinta do Moinho Velho",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "15",
+            "short_name": "15",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Bairro Disco de Cima",
+            "short_name": "R. Bairro Disco de Cima",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6000-224",
+            "short_name": "6000-224",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque da Quinta do Moinho Velho, R. Bairro Disco de Cima 15, 6000-224 Castelo Branco, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.8225809,
+            "lng": -7.481057499999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8241175802915,
+              "lng": -7.479414969708497
+            },
+            "southwest": {
+              "lat": 39.8214196197085,
+              "lng": -7.482112930291501
+            }
+          }
+        },
+        "place_id": "ChIJw_f1QgFdPQ0RKglr-sFsP20",
+        "plus_code": {
+          "compound_code": "RGF9+2H Castelo Branco, Portugal",
+          "global_code": "8CFJRGF9+2H"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

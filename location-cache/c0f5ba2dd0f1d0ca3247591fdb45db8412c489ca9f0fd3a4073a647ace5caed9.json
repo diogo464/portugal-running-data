@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cartaxo, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santarém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.5568946
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.899447499999999
+            }
+          },
+          "location": {
+            "lat": 39.2848804,
+            "lng": -8.704075
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.5568946
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.899447499999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJw7IlYcvsGA0RYDqQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

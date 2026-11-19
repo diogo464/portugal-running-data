@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "grutas de mira de aire, porto de mós, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Grutas de Mira de Aire",
+            "short_name": "Grutas de Mira de Aire",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Mira de Aire",
+            "short_name": "Mira de Aire",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira de Aire",
+            "short_name": "Mira de Aire",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2485-050",
+            "short_name": "2485-050",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Grutas de Mira de Aire, 2485-050 Mira de Aire, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.5401732,
+            "lng": -8.7040315
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5414600302915,
+              "lng": -8.702664919708496
+            },
+            "southwest": {
+              "lat": 39.5387620697085,
+              "lng": -8.705362880291501
+            }
+          }
+        },
+        "place_id": "ChIJUbvmJ6ibGA0RqXXmQgt6lFc",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

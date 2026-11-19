@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano de são pedro da cova, gondomar",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Urbano de São Pedro da Cova",
+            "short_name": "Parque Urbano de São Pedro da Cova",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Rua de Vila Verde",
+            "short_name": "R. de Vila Verde",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São Pedro da Cova",
+            "short_name": "São Pedro da Cova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Fânzeres e São Pedro da Cova",
+            "short_name": "União das freguesias de Fânzeres e São Pedro da Cova",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gondomar",
+            "short_name": "Gondomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4510-386",
+            "short_name": "4510-386",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Urbano de São Pedro da Cova, R. de Vila Verde, 4510-386 São Pedro da Cova, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1628409,
+            "lng": -8.5089819
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1642092802915,
+              "lng": -8.507815769708499
+            },
+            "southwest": {
+              "lat": 41.1615113197085,
+              "lng": -8.510513730291503
+            }
+          }
+        },
+        "place_id": "ChIJFX1cB9djJA0RmUIY8Q3VA7w",
+        "plus_code": {
+          "compound_code": "5F7R+4C São Pedro da Cova, Portugal",
+          "global_code": "8CHH5F7R+4C"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

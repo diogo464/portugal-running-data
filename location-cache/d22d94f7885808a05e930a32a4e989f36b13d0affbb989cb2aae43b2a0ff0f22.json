@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "request": {
+    "address": "odemira, beja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Odemira",
+            "short_name": "Odemira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Salvador e Santa Maria",
+            "short_name": "São Salvador e Santa Maria",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Odemira",
+            "short_name": "Odemira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7630-174",
+            "short_name": "7630-174",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "7630-174 Odemira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.6889485,
+              "lng": -8.549252599999999
+            },
+            "southwest": {
+              "lat": 37.5864906,
+              "lng": -8.713299899999999
+            }
+          },
+          "location": {
+            "lat": 37.6098303,
+            "lng": -8.6270628
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.6889485,
+              "lng": -8.549252599999999
+            },
+            "southwest": {
+              "lat": 37.5864906,
+              "lng": -8.713299899999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJX3DcwBUGGw0R-rQ_kGtEg4U",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Beja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.1625867,
+              "lng": -7.6326306
+            },
+            "southwest": {
+              "lat": 37.7764605,
+              "lng": -8.083150999999999
+            }
+          },
+          "location": {
+            "lat": 37.9687786,
+            "lng": -7.872159999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1625867,
+              "lng": -7.6326306
+            },
+            "southwest": {
+              "lat": 37.7764605,
+              "lng": -8.083150999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJp4xxnIZ0Gg0Rqcpgw4o2rFg",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

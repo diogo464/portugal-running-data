@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ourique, beja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ourique",
+            "short_name": "Ourique",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourique",
+            "short_name": "Ourique",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourique",
+            "short_name": "Ourique",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ourique, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.6663297,
+              "lng": -8.2038722
+            },
+            "southwest": {
+              "lat": 37.6449412,
+              "lng": -8.2392338
+            }
+          },
+          "location": {
+            "lat": 37.6523839,
+            "lng": -8.2260526
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.6663297,
+              "lng": -8.2038722
+            },
+            "southwest": {
+              "lat": 37.6449412,
+              "lng": -8.2392338
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJiwXCl3j2Gg0Rds12p2UEtbo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Beja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.1625867,
+              "lng": -7.6326306
+            },
+            "southwest": {
+              "lat": 37.7764605,
+              "lng": -8.083150999999999
+            }
+          },
+          "location": {
+            "lat": 37.9687786,
+            "lng": -7.872159999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1625867,
+              "lng": -7.6326306
+            },
+            "southwest": {
+              "lat": 37.7764605,
+              "lng": -8.083150999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJp4xxnIZ0Gg0Rqcpgw4o2rFg",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

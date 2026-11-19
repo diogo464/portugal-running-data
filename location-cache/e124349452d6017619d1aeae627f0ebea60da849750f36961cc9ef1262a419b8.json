@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "melides, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Melides",
+            "short_name": "Melides",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Melides",
+            "short_name": "Melides",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Grândola",
+            "short_name": "Grândola",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Melides, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.2590403,
+              "lng": -8.6445373
+            },
+            "southwest": {
+              "lat": 38.0997212,
+              "lng": -8.7975032
+            }
+          },
+          "location": {
+            "lat": 38.147037,
+            "lng": -8.7291925
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.2590403,
+              "lng": -8.6445373
+            },
+            "southwest": {
+              "lat": 38.0997212,
+              "lng": -8.7975032
+            }
+          }
+        },
+        "place_id": "ChIJUzYD_7jEGw0RPoDavGB2zV8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

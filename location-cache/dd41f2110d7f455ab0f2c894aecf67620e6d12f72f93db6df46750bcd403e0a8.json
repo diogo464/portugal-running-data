@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são pedro de peneferrin, sintra, são pedro de peneferrim",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Pedro de Penaferrim",
+            "short_name": "São Pedro de Penaferrim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+            "short_name": "União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2710-508",
+            "short_name": "2710-508",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "2710-508 São Pedro de Penaferrim, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7911955,
+            "lng": -9.3803024
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7925444802915,
+              "lng": -9.378953419708496
+            },
+            "southwest": {
+              "lat": 38.7898465197085,
+              "lng": -9.381651380291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJa27UE7vaHg0RWWsTmiMaF0U",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

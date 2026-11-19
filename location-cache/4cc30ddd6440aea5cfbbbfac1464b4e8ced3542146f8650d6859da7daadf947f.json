@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santiago litém, pombal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santiago de Litém",
+            "short_name": "Santiago de Litém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago de Litém",
+            "short_name": "Santiago de Litém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pombal",
+            "short_name": "Pombal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santiago de Litém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8793016,
+              "lng": -8.5437038
+            },
+            "southwest": {
+              "lat": 39.81122329999999,
+              "lng": -8.6637829
+            }
+          },
+          "location": {
+            "lat": 39.8443196,
+            "lng": -8.6012602
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8793016,
+              "lng": -8.5437038
+            },
+            "southwest": {
+              "lat": 39.81122329999999,
+              "lng": -8.6637829
+            }
+          }
+        },
+        "place_id": "ChIJASReTMJkIg0RR103eOrSCEo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

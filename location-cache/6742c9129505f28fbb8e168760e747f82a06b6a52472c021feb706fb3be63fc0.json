@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "portel, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Portel",
+            "short_name": "Portel",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portel",
+            "short_name": "Portel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portel",
+            "short_name": "Portel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Portel, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.3149954,
+              "lng": -7.692604599999999
+            },
+            "southwest": {
+              "lat": 38.298791,
+              "lng": -7.7103143
+            }
+          },
+          "location": {
+            "lat": 38.3080341,
+            "lng": -7.704278299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.3149954,
+              "lng": -7.692604599999999
+            },
+            "southwest": {
+              "lat": 38.298791,
+              "lng": -7.7103143
+            }
+          }
+        },
+        "place_id": "ChIJM8kXCVKpEA0Rjn4tBqnGDN8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

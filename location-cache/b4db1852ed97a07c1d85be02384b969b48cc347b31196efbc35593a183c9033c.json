@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alcoentre, azambuja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alcoentre",
+            "short_name": "Alcoentre",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcoentre",
+            "short_name": "Alcoentre",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Azambuja",
+            "short_name": "Azambuja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alcoentre, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2554674,
+              "lng": -8.911588
+            },
+            "southwest": {
+              "lat": 39.1621193,
+              "lng": -9.0047113
+            }
+          },
+          "location": {
+            "lat": 39.21403,
+            "lng": -8.957657099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2554674,
+              "lng": -8.911588
+            },
+            "southwest": {
+              "lat": 39.1621193,
+              "lng": -9.0047113
+            }
+          }
+        },
+        "place_id": "ChIJ1zIZyTDEGA0RBZahyMNnLYk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Alcoentre",
+            "short_name": "Alcoentre",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcoentre",
+            "short_name": "Alcoentre",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Azambuja",
+            "short_name": "Azambuja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alcoentre, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2554674,
+              "lng": -8.9115858
+            },
+            "southwest": {
+              "lat": 39.1621141,
+              "lng": -9.0047462
+            }
+          },
+          "location": {
+            "lat": 39.209211,
+            "lng": -8.959282199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2554674,
+              "lng": -8.9115858
+            },
+            "southwest": {
+              "lat": 39.1621141,
+              "lng": -9.0047462
+            }
+          }
+        },
+        "place_id": "ChIJYe6QLTfEGA0R-GQDeOoHPfA",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

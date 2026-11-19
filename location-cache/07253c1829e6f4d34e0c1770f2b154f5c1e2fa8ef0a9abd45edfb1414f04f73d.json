@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são sebastião da giesteira, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Sebastião da Giesteira",
+            "short_name": "São Sebastião da Giesteira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Sebastião da Giesteira",
+            "short_name": "São Sebastião da Giesteira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Évora",
+            "short_name": "Évora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Sebastião da Giesteira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6301875,
+              "lng": -8.0479088
+            },
+            "southwest": {
+              "lat": 38.5595794,
+              "lng": -8.165740999999999
+            }
+          },
+          "location": {
+            "lat": 38.5860116,
+            "lng": -8.1015047
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6301875,
+              "lng": -8.0479088
+            },
+            "southwest": {
+              "lat": 38.5595794,
+              "lng": -8.165740999999999
+            }
+          }
+        },
+        "place_id": "ChIJWWaGROPsGQ0RCdTrMT_sjm0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

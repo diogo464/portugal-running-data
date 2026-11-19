@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia de ceira, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "12",
+            "short_name": "12",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Doutor Manuel Chaves e Castro",
+            "short_name": "R. Dr. Manuel Chaves e Castro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ceira",
+            "short_name": "Ceira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ceira",
+            "short_name": "Ceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3030-853",
+            "short_name": "3030-853",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Dr. Manuel Chaves e Castro 12, 3030-853 Ceira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.1729276,
+            "lng": -8.391541199999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1743004302915,
+              "lng": -8.390115669708498
+            },
+            "southwest": {
+              "lat": 40.1716024697085,
+              "lng": -8.392813630291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJVZwDcgT6Ig0R2ucrZGIIUa0",
+        "plus_code": {
+          "compound_code": "5JF5+59 Ceira, Portugal",
+          "global_code": "8CGH5JF5+59"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

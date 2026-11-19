@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "povoação da passagem, vieira de leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Passagem",
+            "short_name": "Passagem",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Vieira de Leiria",
+            "short_name": "Vieira de Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vieira de Leiria",
+            "short_name": "Vieira de Leiria",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Marinha Grande",
+            "short_name": "M.nha Grande",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2430-717",
+            "short_name": "2430-717",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Passagem, 2430-717 Vieira de Leiria, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.8768811,
+            "lng": -8.9140418
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8782300802915,
+              "lng": -8.912692819708498
+            },
+            "southwest": {
+              "lat": 39.8755321197085,
+              "lng": -8.915390780291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJnf-Xi_oTIg0RApbM077rACY",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

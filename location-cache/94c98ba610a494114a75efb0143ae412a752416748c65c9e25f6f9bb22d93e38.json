@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça marquês de pombal, vila real de santo antónio (partida) – plaza de la ribera, ayamonte (meta), vila real de santo antónio, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça do Marquês de Pombal",
+            "short_name": "Praça do Marquês de Pombal",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8900-267",
+            "short_name": "8900-267",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça do Marquês de Pombal, 8900-267 Vila Real de Santo António, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.19456479999999,
+            "lng": -7.4155092
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1955338302915,
+              "lng": -7.413865619708497
+            },
+            "southwest": {
+              "lat": 37.1928358697085,
+              "lng": -7.416563580291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJETPMRvUiEA0RLZQ5GBNHHJI",
+        "plus_code": {
+          "compound_code": "5HVM+RQ Vila Real de Santo António, Portugal",
+          "global_code": "8C9J5HVM+RQ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Paseo de la Ribera",
+            "short_name": "P.º de la Ribera",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ayamonte",
+            "short_name": "Ayamonte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Huelva",
+            "short_name": "H",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Andalucía",
+            "short_name": "AN",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "21400",
+            "short_name": "21400",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "P.º de la Ribera, 1, 21400 Ayamonte, Huelva, Espanha",
+        "geometry": {
+          "location": {
+            "lat": 37.2123914,
+            "lng": -7.407640300000001
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.2137107802915,
+              "lng": -7.406263669708498
+            },
+            "southwest": {
+              "lat": 37.2110128197085,
+              "lng": -7.408961630291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJm7a9E6wjEA0RFOhpQh4EYpY",
+        "plus_code": {
+          "compound_code": "6H6R+XW Ayamonte, Espanha",
+          "global_code": "8C9J6H6R+XW"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

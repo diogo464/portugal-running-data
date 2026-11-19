@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "penalobo, sabugal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pena Lobo",
+            "short_name": "Pena Lobo",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sabugal",
+            "short_name": "Sabugal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Pousafoles do Bispo, Pena Lobo e Lomba",
+            "short_name": "União das freguesias de Pousafoles do Bispo, Pena Lobo e Lomba",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sabugal",
+            "short_name": "Sabugal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pena Lobo, Sabugal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4103836,
+              "lng": -7.186980200000001
+            },
+            "southwest": {
+              "lat": 40.3532428,
+              "lng": -7.2436449
+            }
+          },
+          "location": {
+            "lat": 40.3927439,
+            "lng": -7.203965599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4103836,
+              "lng": -7.186980200000001
+            },
+            "southwest": {
+              "lat": 40.3532428,
+              "lng": -7.2436449
+            }
+          }
+        },
+        "place_id": "ChIJYTpNLmoCPQ0RPYxPvRQ4_mY",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

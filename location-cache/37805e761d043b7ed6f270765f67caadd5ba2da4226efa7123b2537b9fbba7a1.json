@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro desportivo olímpico - estádio (taipa), macau, mo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Olimpica",
+            "short_name": "Av. Olimpica",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Macau",
+            "short_name": "MO",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Olimpica, Macau",
+        "geometry": {
+          "location": {
+            "lat": 22.1545941,
+            "lng": 113.553495
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 22.1558009802915,
+              "lng": 113.5551816802915
+            },
+            "southwest": {
+              "lat": 22.1531030197085,
+              "lng": 113.5524837197085
+            }
+          }
+        },
+        "place_id": "ChIJN1savwtwATQRh-NPZVvjatM",
+        "plus_code": {
+          "compound_code": "5H33+R9 Taipa, Macau",
+          "global_code": "7PJM5H33+R9"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

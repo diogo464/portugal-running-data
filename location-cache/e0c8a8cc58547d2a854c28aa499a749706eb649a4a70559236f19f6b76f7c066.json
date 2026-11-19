@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "coolsingel / ponte erasmus, roterdão, países baixos, nl",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Coolsingel",
+            "short_name": "Coolsingel",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Rotterdam",
+            "short_name": "Rotterdam",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rotterdam",
+            "short_name": "Rotterdam",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Zuid-Holland",
+            "short_name": "ZH",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Países Baixos",
+            "short_name": "NL",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Coolsingel, Rotterdam, Países Baixos",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 51.9242808,
+              "lng": 4.4816606
+            },
+            "southwest": {
+              "lat": 51.91752870000001,
+              "lng": 4.4776695
+            }
+          },
+          "location": {
+            "lat": 51.9209209,
+            "lng": 4.4797361
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 51.9242808,
+              "lng": 4.4816606
+            },
+            "southwest": {
+              "lat": 51.91752870000001,
+              "lng": 4.4776695
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJV4Pcy1gzxEcRACBodJyTzbw",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

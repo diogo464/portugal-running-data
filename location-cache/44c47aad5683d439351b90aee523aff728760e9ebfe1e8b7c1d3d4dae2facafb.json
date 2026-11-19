@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são martinho da gândra, ponte de lima, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Extensão de Saúde São Martinho da Gandra (C. São Ponte de Lima)",
+            "short_name": "Extensão de Saúde São Martinho da Gandra (C. São Ponte de Lima)",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "17",
+            "short_name": "17",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Largo do Terreiro",
+            "short_name": "Largo do Terreiro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Gandra",
+            "short_name": "Gandra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gandra",
+            "short_name": "Gandra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponte de Lima",
+            "short_name": "Pte. de Lima",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4990-643",
+            "short_name": "4990-643",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Extensão de Saúde São Martinho da Gandra (C. São Ponte de Lima), Largo do Terreiro 17, 4990-643 Gandra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7803779,
+              "lng": -8.501325399999999
+            },
+            "southwest": {
+              "lat": 41.7801775,
+              "lng": -8.5015646
+            }
+          },
+          "location": {
+            "lat": 41.7802758,
+            "lng": -8.5014406
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7816444802915,
+              "lng": -8.500096019708499
+            },
+            "southwest": {
+              "lat": 41.77894651970851,
+              "lng": -8.502793980291504
+            }
+          }
+        },
+        "place_id": "ChIJb7famuunJQ0RICOH25k3THA",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

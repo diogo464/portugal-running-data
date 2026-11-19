@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pêro viseu, fundão",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Peroviseu",
+            "short_name": "Peroviseu",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pero Viseu",
+            "short_name": "Pero Viseu",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fundão",
+            "short_name": "Fundão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Peroviseu, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2233986,
+              "lng": -7.3962274
+            },
+            "southwest": {
+              "lat": 40.174017,
+              "lng": -7.468905200000001
+            }
+          },
+          "location": {
+            "lat": 40.2064515,
+            "lng": -7.4433748
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2233986,
+              "lng": -7.3962274
+            },
+            "southwest": {
+              "lat": 40.174017,
+              "lng": -7.468905200000001
+            }
+          }
+        },
+        "place_id": "ChIJjybj92M9PQ0RXjqbBjNi4Gg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

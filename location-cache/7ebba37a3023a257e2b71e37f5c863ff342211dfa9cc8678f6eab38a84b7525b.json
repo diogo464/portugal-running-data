@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila do conde, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila do Conde, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3739525,
+              "lng": -8.7239025
+            },
+            "southwest": {
+              "lat": 41.3366068,
+              "lng": -8.764520599999999
+            }
+          },
+          "location": {
+            "lat": 41.3517302,
+            "lng": -8.7478619
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3739525,
+              "lng": -8.7239025
+            },
+            "southwest": {
+              "lat": 41.3366068,
+              "lng": -8.764520599999999
+            }
+          }
+        },
+        "place_id": "ChIJK8zzMB1EJA0RL7fmGybSX_M",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila do Conde, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4257092,
+              "lng": -8.6106236
+            },
+            "southwest": {
+              "lat": 41.2554948,
+              "lng": -8.767960799999999
+            }
+          },
+          "location": {
+            "lat": 41.33333630000001,
+            "lng": -8.6820636
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4257092,
+              "lng": -8.6106236
+            },
+            "southwest": {
+              "lat": 41.2554948,
+              "lng": -8.767960799999999
+            }
+          }
+        },
+        "place_id": "ChIJo9z9G29DJA0RUDmQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

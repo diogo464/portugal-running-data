@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo de mendões, são mamede do coronado, trofa, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Mamede do Coronado",
+            "short_name": "São Mamede do Coronado",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Trofa",
+            "short_name": "Trofa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Coronado (São Romão e São Mamede)",
+            "short_name": "União das freguesias de Coronado (São Romão e São Mamede)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Trofa",
+            "short_name": "Trofa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Mamede do Coronado, Trofa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.2764373,
+            "lng": -8.5708712
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.27778628029149,
+              "lng": -8.569522219708498
+            },
+            "southwest": {
+              "lat": 41.2750883197085,
+              "lng": -8.572220180291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJscXkoqxgJA0R1kD_yUuRir4",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

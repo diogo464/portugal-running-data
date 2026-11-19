@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila chã, alenquer",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Chã",
+            "short_name": "Vila Chã",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Alenquer",
+            "short_name": "Alenquer",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ventosa",
+            "short_name": "Ventosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alenquer",
+            "short_name": "Alenquer",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Chã, Alenquer, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.1205485,
+            "lng": -9.1212555
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.12189748029149,
+              "lng": -9.119906519708497
+            },
+            "southwest": {
+              "lat": 39.11919951970849,
+              "lng": -9.122604480291502
+            }
+          }
+        },
+        "place_id": "ChIJFWXJIA3SGA0R4LqAT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

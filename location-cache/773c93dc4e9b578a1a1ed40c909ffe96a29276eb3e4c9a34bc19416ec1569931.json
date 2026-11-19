@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "w algarve, albufeira, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estrada da Galé Sesmarias - CX Postal 290",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "H",
+            "short_name": "H",
+            "types": [
+              "subpremise"
+            ]
+          },
+          {
+            "long_name": "Albufeira",
+            "short_name": "Albufeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albufeira e Olhos de Água",
+            "short_name": "Albufeira e Olhos de Água",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albufeira",
+            "short_name": "Albufeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8200-385",
+            "short_name": "8200-385",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Estrada da Galé Sesmarias - CX Postal 290, H, 8200-385 Albufeira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.0796637,
+            "lng": -8.301115
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0808360802915,
+              "lng": -8.299503569708499
+            },
+            "southwest": {
+              "lat": 37.07813811970851,
+              "lng": -8.302201530291503
+            }
+          }
+        },
+        "place_id": "ChIJNdpB6CDNGg0RWZZf6m0nbwc",
+        "plus_code": {
+          "compound_code": "3MHX+VH Albufeira, Portugal",
+          "global_code": "8C9H3MHX+VH"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

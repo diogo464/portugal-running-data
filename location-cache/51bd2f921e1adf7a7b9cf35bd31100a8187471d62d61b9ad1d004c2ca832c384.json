@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "quinta de santoínho, darque, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida do",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Santoinho",
+            "short_name": "Santoinho",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Darque",
+            "short_name": "Darque",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4935-176",
+            "short_name": "4935-176",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Avenida do, Santoinho, 4935-176 Viana do Castelo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.6770213,
+            "lng": -8.7839931
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.6783559802915,
+              "lng": -8.782727719708497
+            },
+            "southwest": {
+              "lat": 41.6756580197085,
+              "lng": -8.785425680291501
+            }
+          }
+        },
+        "place_id": "ChIJV4BauYy2JQ0R1THnNSLyw_Y",
+        "plus_code": {
+          "compound_code": "M6G8+RC Viana do Castelo, Portugal",
+          "global_code": "8CHHM6G8+RC"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

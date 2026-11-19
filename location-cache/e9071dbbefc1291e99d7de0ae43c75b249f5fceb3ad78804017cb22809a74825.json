@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila do caramulo (museu do caramulo), tondela, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "42",
+            "short_name": "42",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Jean Lurcat",
+            "short_name": "R. Jean Lurcat",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Caramulo",
+            "short_name": "Caramulo",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guardão",
+            "short_name": "Guardão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3475-031",
+            "short_name": "3475-031",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Jean Lurcat 42, Caramulo, 3475-031, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.5696123,
+            "lng": -8.171947099999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5709507802915,
+              "lng": -8.170619919708496
+            },
+            "southwest": {
+              "lat": 40.5682528197085,
+              "lng": -8.173317880291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ8b72MGcWIw0R_9_9-TSda0A",
+        "plus_code": {
+          "compound_code": "HR9H+R6 Varzielas, Portugal",
+          "global_code": "8CGHHR9H+R6"
+        },
+        "types": [
+          "establishment",
+          "museum",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

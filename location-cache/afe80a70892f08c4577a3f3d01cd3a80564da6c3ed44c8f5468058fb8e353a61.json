@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ereira, cartaxo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ereira",
+            "short_name": "Ereira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ereira",
+            "short_name": "Ereira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cartaxo",
+            "short_name": "Cartaxo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ereira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.1877787,
+              "lng": -8.8505421
+            },
+            "southwest": {
+              "lat": 39.16161779999999,
+              "lng": -8.8972904
+            }
+          },
+          "location": {
+            "lat": 39.1764212,
+            "lng": -8.866413
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1877787,
+              "lng": -8.8505421
+            },
+            "southwest": {
+              "lat": 39.16161779999999,
+              "lng": -8.8972904
+            }
+          }
+        },
+        "place_id": "ChIJOyFE4u7CGA0RSPeO3mkeBCw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

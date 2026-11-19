@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça da califórnia (marginal de sesimbra), sesimbra, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça da Califórnia",
+            "short_name": "PC da Califórnia",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sesimbra",
+            "short_name": "Sesimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sesimbra (Santiago)",
+            "short_name": "Sesimbra (Santiago)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sesimbra",
+            "short_name": "Sesimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2970-760",
+            "short_name": "2970-760",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "PC da Califórnia, 2970-760 Sesimbra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.4424904,
+              "lng": -9.0947812
+            },
+            "southwest": {
+              "lat": 38.4418652,
+              "lng": -9.096034399999999
+            }
+          },
+          "location": {
+            "lat": 38.4421378,
+            "lng": -9.0954145
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.4435267802915,
+              "lng": -9.094058819708497
+            },
+            "southwest": {
+              "lat": 38.4408288197085,
+              "lng": -9.096756780291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ0SX5iotRGQ0Rf0qXFGea4tM",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

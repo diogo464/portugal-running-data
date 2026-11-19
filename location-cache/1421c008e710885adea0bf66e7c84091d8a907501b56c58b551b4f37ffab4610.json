@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "plaza de la constitución, huelva, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Plaza de la Constitución",
+            "short_name": "Pl. de la Constitución",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Huelva",
+            "short_name": "Huelva",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Huelva",
+            "short_name": "H",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Andalucía",
+            "short_name": "AN",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "21003",
+            "short_name": "21003",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Pl. de la Constitución, 21003 Huelva, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.2566282,
+              "lng": -6.949368199999999
+            },
+            "southwest": {
+              "lat": 37.2563225,
+              "lng": -6.949934499999999
+            }
+          },
+          "location": {
+            "lat": 37.2563448,
+            "lng": -6.949406
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.2578243302915,
+              "lng": -6.948302369708498
+            },
+            "southwest": {
+              "lat": 37.2551263697085,
+              "lng": -6.951000330291501
+            }
+          }
+        },
+        "place_id": "ChIJVSlqWCTQEQ0R-_v76E-bIHc",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

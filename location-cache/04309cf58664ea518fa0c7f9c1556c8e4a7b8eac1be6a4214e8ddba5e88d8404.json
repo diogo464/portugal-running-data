@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jardim municipal da povoação, povoação, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "6",
+            "short_name": "6",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "EN1-1A",
+            "short_name": "EN1-1A",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Povoação",
+            "short_name": "Povoação",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Povoação",
+            "short_name": "Povoação",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Povoação",
+            "short_name": "Povoação",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "EN1-1A 6, Povoação, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.7482564,
+            "lng": -25.2449982
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.74965128029149,
+              "lng": -25.2437676197085
+            },
+            "southwest": {
+              "lat": 37.7469533197085,
+              "lng": -25.2464655802915
+            }
+          }
+        },
+        "place_id": "ChIJr0s8eTkfXQsRKpD5I4wJW88",
+        "plus_code": {
+          "compound_code": "PQX4+82 Povoação, Portugal",
+          "global_code": "899PPQX4+82"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

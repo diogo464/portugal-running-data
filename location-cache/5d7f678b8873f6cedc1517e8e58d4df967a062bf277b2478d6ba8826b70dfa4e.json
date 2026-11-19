@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "coutos de viseu, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Coutos de Viseu",
+            "short_name": "Coutos de Viseu",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Couto de Baixo",
+            "short_name": "Couto de Baixo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Coutos de Viseu, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6932757,
+              "lng": -7.9887994
+            },
+            "southwest": {
+              "lat": 40.6415644,
+              "lng": -8.0498791
+            }
+          },
+          "location": {
+            "lat": 40.6580426,
+            "lng": -8.0097712
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6932757,
+              "lng": -7.9887994
+            },
+            "southwest": {
+              "lat": 40.6415644,
+              "lng": -8.0498791
+            }
+          }
+        },
+        "place_id": "ChIJDc2bafQ4Iw0RWvt36gr68ms",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

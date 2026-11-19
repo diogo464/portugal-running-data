@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de futebol da graça do divor, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "34",
+            "short_name": "34",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua de Évora",
+            "short_name": "R. de Évora",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Nossa Senhora da Graça do Divor",
+            "short_name": "Nossa Sra. da Graça do Divor",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nossa Senhora da Graça do Divor",
+            "short_name": "Nossa Sra. da Graça do Divor",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Évora",
+            "short_name": "Évora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. de Évora 34, Nossa Sra. da Graça do Divor, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6566981,
+            "lng": -7.9873517
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6581566802915,
+              "lng": -7.986142569708497
+            },
+            "southwest": {
+              "lat": 38.6554587197085,
+              "lng": -7.988840530291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJb-X8ROnoGQ0RNQHvIXif5P0",
+        "plus_code": {
+          "compound_code": "M247+M3 Nossa Senhora da Graça do Divor, Portugal",
+          "global_code": "8CCJM247+M3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

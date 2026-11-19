@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "monte da franqueira, barcelos",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "F9W3+HC",
+            "short_name": "F9W3+HC",
+            "types": [
+              "plus_code"
+            ]
+          },
+          {
+            "long_name": "Gilmonde",
+            "short_name": "Gilmonde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gilmonde",
+            "short_name": "Gilmonde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "F9W3+HC, Gilmonde, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.4964322,
+            "lng": -8.6464035
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4976825802915,
+              "lng": -8.644983569708499
+            },
+            "southwest": {
+              "lat": 41.4949846197085,
+              "lng": -8.647681530291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJFSuuhKNRJA0RcWGQLG3KoT4",
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

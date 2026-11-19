@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vilares, baião, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vilares",
+            "short_name": "Vilares",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Baião",
+            "short_name": "Baião",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Campelo e Ovil",
+            "short_name": "União das freguesias de Campelo e Ovil",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Baião",
+            "short_name": "Baião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vilares, Baião, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1621123,
+            "lng": -8.0206641
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.16346128029149,
+              "lng": -8.019315119708498
+            },
+            "southwest": {
+              "lat": 41.16076331970849,
+              "lng": -8.022013080291503
+            }
+          }
+        },
+        "place_id": "ChIJcdaOyjS7JA0RLXU4NNQ3m4w",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

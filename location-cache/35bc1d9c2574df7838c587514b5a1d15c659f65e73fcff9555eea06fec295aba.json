@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pampilhosa da serra, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pampilhosa da Serra",
+            "short_name": "Pampilhosa da Serra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pampilhosa da Serra",
+            "short_name": "Pampilhosa da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pampilhosa da Serra",
+            "short_name": "Pampilhosa da Serra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pampilhosa da Serra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.1235992,
+              "lng": -7.877759999999999
+            },
+            "southwest": {
+              "lat": 39.9771743,
+              "lng": -8.0171437
+            }
+          },
+          "location": {
+            "lat": 40.0463704,
+            "lng": -7.949715499999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1235992,
+              "lng": -7.877759999999999
+            },
+            "southwest": {
+              "lat": 39.9771743,
+              "lng": -8.0171437
+            }
+          }
+        },
+        "place_id": "ChIJAQ_qlwzIIg0RuuzdAXACZjc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

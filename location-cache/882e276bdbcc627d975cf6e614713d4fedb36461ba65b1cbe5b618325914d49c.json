@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça da liberdade, reguengos de monsaraz, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça da Liberdade",
+            "short_name": "Praça da Liberdade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Reguengos de Monsaraz",
+            "short_name": "Reguengos de Monsaraz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Reguengos de Monsaraz",
+            "short_name": "Reguengos de Monsaraz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Reguengos de Monsaraz",
+            "short_name": "Reguengos de Monsaraz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7200-360",
+            "short_name": "7200-360",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça da Liberdade, 7200-360 Reguengos de Monsaraz, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.42475719999999,
+              "lng": -7.5343708
+            },
+            "southwest": {
+              "lat": 38.4239179,
+              "lng": -7.535301700000001
+            }
+          },
+          "location": {
+            "lat": 38.4242086,
+            "lng": -7.5346462
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.4256865302915,
+              "lng": -7.533487269708498
+            },
+            "southwest": {
+              "lat": 38.4229885697085,
+              "lng": -7.536185230291503
+            }
+          }
+        },
+        "place_id": "ChIJCT0T2qRMFw0RXRiXk2SK4yA",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

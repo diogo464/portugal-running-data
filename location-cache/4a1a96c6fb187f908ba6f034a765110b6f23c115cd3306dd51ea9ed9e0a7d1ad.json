@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "request": {
+    "address": "chamusca, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Chamusca",
+            "short_name": "Chamusca",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Chamusca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.46378960000001,
+              "lng": -8.1725994
+            },
+            "southwest": {
+              "lat": 39.0711325,
+              "lng": -8.5805324
+            }
+          },
+          "location": {
+            "lat": 39.3107092,
+            "lng": -8.352656
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.46378960000001,
+              "lng": -8.1725994
+            },
+            "southwest": {
+              "lat": 39.0711325,
+              "lng": -8.5805324
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJadvZrQpcGA0R0DmQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santarém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.5568946
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.899447499999999
+            }
+          },
+          "location": {
+            "lat": 39.2848804,
+            "lng": -8.704075
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.5568946
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.899447499999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJw7IlYcvsGA0RYDqQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

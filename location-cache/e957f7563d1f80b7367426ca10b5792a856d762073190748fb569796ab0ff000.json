@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo jaime baptista da costa, praia de santa cruz, torres vedras, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia de Santa Cruz",
+            "short_name": "Praia de Santa Cruz",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "11",
+            "short_name": "11",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua da Azenha",
+            "short_name": "R. da Azenha",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Silveira",
+            "short_name": "Silveira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Silveira",
+            "short_name": "Silveira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2560-474",
+            "short_name": "2560-474",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia de Santa Cruz, R. da Azenha 11, 2560-474 Silveira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.1338391,
+            "lng": -9.3837833
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1352986302915,
+              "lng": -9.382219869708498
+            },
+            "southwest": {
+              "lat": 39.1326006697085,
+              "lng": -9.384917830291503
+            }
+          }
+        },
+        "place_id": "ChIJafAfq5Y6Hw0R-7PcbR1lHw8",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

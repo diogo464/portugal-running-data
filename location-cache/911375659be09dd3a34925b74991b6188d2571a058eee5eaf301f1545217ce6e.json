@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "franqueira, barcelos",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Nossa Senhora da Franqueira",
+            "short_name": "Av. Nossa Sra. da Franqueira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro)",
+            "short_name": "União das freguesias de Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Nossa Sra. da Franqueira, Barcelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5322567,
+              "lng": -8.6246574
+            },
+            "southwest": {
+              "lat": 41.5300603,
+              "lng": -8.6275783
+            }
+          },
+          "location": {
+            "lat": 41.5307675,
+            "lng": -8.6258327
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5325074802915,
+              "lng": -8.6246574
+            },
+            "southwest": {
+              "lat": 41.5298095197085,
+              "lng": -8.6275783
+            }
+          }
+        },
+        "place_id": "ChIJs4x6szBSJA0RlorQHV5lQZg",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

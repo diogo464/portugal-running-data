@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arrifana, santa maria da feira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arrifana",
+            "short_name": "Arrifana",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arrifana",
+            "short_name": "Arrifana",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Arrifana, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9294016,
+              "lng": -8.4890625
+            },
+            "southwest": {
+              "lat": 40.8928842,
+              "lng": -8.522865399999999
+            }
+          },
+          "location": {
+            "lat": 40.9124851,
+            "lng": -8.4941143
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9294016,
+              "lng": -8.4890625
+            },
+            "southwest": {
+              "lat": 40.8928842,
+              "lng": -8.522865399999999
+            }
+          }
+        },
+        "place_id": "ChIJ5ZxWRNuBIw0Rs-3q5pkqFHM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

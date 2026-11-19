@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "guisande, santa maria da feira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Guisande",
+            "short_name": "Guisande",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guisande",
+            "short_name": "Guisande",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Guisande, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9817965,
+              "lng": -8.4639361
+            },
+            "southwest": {
+              "lat": 40.9565369,
+              "lng": -8.4879299
+            }
+          },
+          "location": {
+            "lat": 40.9695961,
+            "lng": -8.4787202
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9817965,
+              "lng": -8.4639361
+            },
+            "southwest": {
+              "lat": 40.9565369,
+              "lng": -8.4879299
+            }
+          }
+        },
+        "place_id": "ChIJS6FcHQKAJA0Ryk0ZV9GN5Ak",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

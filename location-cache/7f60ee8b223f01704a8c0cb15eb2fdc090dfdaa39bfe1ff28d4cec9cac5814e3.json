@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "armamar, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Armamar",
+            "short_name": "Armamar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Armamar",
+            "short_name": "Armamar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Armamar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1259804,
+              "lng": -7.6271809
+            },
+            "southwest": {
+              "lat": 41.0835315,
+              "lng": -7.7265785
+            }
+          },
+          "location": {
+            "lat": 41.1000712,
+            "lng": -7.681943
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1259804,
+              "lng": -7.6271809
+            },
+            "southwest": {
+              "lat": 41.0835315,
+              "lng": -7.7265785
+            }
+          }
+        },
+        "place_id": "ChIJaZQGsqxWOw0RMCmR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

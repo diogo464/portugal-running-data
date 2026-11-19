@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque de la salette, oliveira de azeméis",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque de La Salette",
+            "short_name": "Parque de La Salette",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "3720",
+            "short_name": "3720",
+            "types": [
+              "subpremise"
+            ]
+          },
+          {
+            "long_name": "179",
+            "short_name": "179",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Dom Manuel Correia Bastos Pina",
+            "short_name": "R. Dom Manuel Correia Bastos Pina",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Azeméis",
+            "short_name": "Oliveira de Azeméis",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madail",
+            "short_name": "União das freguesias de Oliveira de Azeméis, Santiago de Riba-Ul, Ul, Macinhata da Seixa e Madail",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Azeméis",
+            "short_name": "Oliveira de Azeméis",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque de La Salette, R. Dom Manuel Correia Bastos Pina 179 3720, Oliveira de Azeméis, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.8432111,
+            "lng": -8.465797199999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.84455553029149,
+              "lng": -8.464383719708497
+            },
+            "southwest": {
+              "lat": 40.8418575697085,
+              "lng": -8.467081680291502
+            }
+          }
+        },
+        "place_id": "ChIJJzO6wmZ4Iw0Rbq1t7Vi2ARQ",
+        "plus_code": {
+          "compound_code": "RGVM+7M Oliveira de Azeméis, Portugal",
+          "global_code": "8CGHRGVM+7M"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

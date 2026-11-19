@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são joão das lampas, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de São João das Lampas e Terrugem",
+            "short_name": "União das freguesias de São João das Lampas e Terrugem",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de São João das Lampas e Terrugem, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9324321,
+              "lng": -9.329701900000002
+            },
+            "southwest": {
+              "lat": 38.8250695,
+              "lng": -9.4586202
+            }
+          },
+          "location": {
+            "lat": 38.8689085,
+            "lng": -9.400614599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9324321,
+              "lng": -9.329701900000002
+            },
+            "southwest": {
+              "lat": 38.8250695,
+              "lng": -9.4586202
+            }
+          }
+        },
+        "place_id": "ChIJRw8j6ZXZHg0ROjvztAyaLRo",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

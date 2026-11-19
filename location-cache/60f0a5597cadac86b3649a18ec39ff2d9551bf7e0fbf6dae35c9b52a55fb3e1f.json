@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "request": {
+    "address": "serpa, beja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+            "short_name": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Beja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0746209,
+              "lng": -7.8177491
+            },
+            "southwest": {
+              "lat": 37.97009,
+              "lng": -7.959504799999999
+            }
+          },
+          "location": {
+            "lat": 38.0153039,
+            "lng": -7.8627308
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0746209,
+              "lng": -7.8177491
+            },
+            "southwest": {
+              "lat": 37.97009,
+              "lng": -7.959504799999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJh83fpXFzGg0Rk1HM5nDqWmo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Serpa",
+            "short_name": "Serpa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Serpa (Salvador e Santa Maria)",
+            "short_name": "União das freguesias de Serpa (Salvador e Santa Maria)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Serpa",
+            "short_name": "Serpa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Serpa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0079078,
+              "lng": -7.529453299999999
+            },
+            "southwest": {
+              "lat": 37.7459696,
+              "lng": -7.682327799999999
+            }
+          },
+          "location": {
+            "lat": 37.9469642,
+            "lng": -7.602181900000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0079078,
+              "lng": -7.529453299999999
+            },
+            "southwest": {
+              "lat": 37.7459696,
+              "lng": -7.682327799999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJR_VTc2KQEA0REPxXdwNQTKw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

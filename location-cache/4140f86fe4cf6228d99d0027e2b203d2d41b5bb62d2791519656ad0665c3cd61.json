@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia dos moinhos, alcochete",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia dos Moinhos",
+            "short_name": "Praia dos Moinhos",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcochete",
+            "short_name": "Alcochete",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcochete",
+            "short_name": "Alcochete",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcochete",
+            "short_name": "Alcochete",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2890-167",
+            "short_name": "2890-167",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia dos Moinhos, 2890-167 Alcochete, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7479629,
+            "lng": -8.970922500000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.74931188029149,
+              "lng": -8.9695735197085
+            },
+            "southwest": {
+              "lat": 38.74661391970849,
+              "lng": -8.972271480291505
+            }
+          }
+        },
+        "place_id": "ChIJLx2ij0o6GQ0RNfo2-NQuXvs",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

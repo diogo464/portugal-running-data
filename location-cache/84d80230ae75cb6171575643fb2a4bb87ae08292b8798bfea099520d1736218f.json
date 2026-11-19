@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ilha terceira, açores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ilha Terceira",
+            "short_name": "Ilha Terceira",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ilha Terceira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8031709,
+              "lng": -27.0415699
+            },
+            "southwest": {
+              "lat": 38.6389865,
+              "lng": -27.3794525
+            }
+          },
+          "location": {
+            "lat": 38.7216415,
+            "lng": -27.2205771
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8031709,
+              "lng": -27.0415699
+            },
+            "southwest": {
+              "lat": 38.6389865,
+              "lng": -27.3794525
+            }
+          }
+        },
+        "place_id": "ChIJZzBXYfh4RgsRRyNWL-7loXA",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão acr santa cita, tomar, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Cita",
+            "short_name": "Santa Cita",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Tomar",
+            "short_name": "Tomar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Asseiceira",
+            "short_name": "Asseiceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tomar",
+            "short_name": "Tomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Cita, Tomar, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.5399397,
+            "lng": -8.3872039
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5412886802915,
+              "lng": -8.385854919708496
+            },
+            "southwest": {
+              "lat": 39.5385907197085,
+              "lng": -8.3885528802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJbf4NP2F7GA0Rj66sMWJV4iA",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

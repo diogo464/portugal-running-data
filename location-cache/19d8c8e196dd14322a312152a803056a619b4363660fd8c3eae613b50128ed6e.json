@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "request": {
+    "address": "’t zand (partida) / grote markt (meta), bruges, bélgica, be",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Markt",
+            "short_name": "Markt",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Brugge",
+            "short_name": "Brugge",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "West-Vlaanderen",
+            "short_name": "WV",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vlaanderen",
+            "short_name": "Vlaanderen",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bélgica",
+            "short_name": "BE",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8000",
+            "short_name": "8000",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Markt, 8000 Brugge, Bélgica",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 51.2092178,
+              "lng": 3.2249772
+            },
+            "southwest": {
+              "lat": 51.2082283,
+              "lng": 3.223627
+            }
+          },
+          "location": {
+            "lat": 51.208619,
+            "lng": 3.223992
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 51.2100720302915,
+              "lng": 3.225651080291502
+            },
+            "southwest": {
+              "lat": 51.2073740697085,
+              "lng": 3.222953119708498
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ3X8JDNBQw0cRboJw-O2qc6o",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "'t Zand",
+            "short_name": "'t Zand",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Brugge",
+            "short_name": "Brugge",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "West-Vlaanderen",
+            "short_name": "WV",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vlaanderen",
+            "short_name": "Vlaanderen",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bélgica",
+            "short_name": "BE",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8000",
+            "short_name": "8000",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "'t Zand, 8000 Brugge, Bélgica",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 51.2061192,
+              "lng": 3.2198031
+            },
+            "southwest": {
+              "lat": 51.20393490000001,
+              "lng": 3.2176957
+            }
+          },
+          "location": {
+            "lat": 51.2049128,
+            "lng": 3.2182644
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 51.2063915302915,
+              "lng": 3.220135130291502
+            },
+            "southwest": {
+              "lat": 51.20369356970851,
+              "lng": 3.217437169708498
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ47q-2NtQw0cRSYyiEx4z5m8",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

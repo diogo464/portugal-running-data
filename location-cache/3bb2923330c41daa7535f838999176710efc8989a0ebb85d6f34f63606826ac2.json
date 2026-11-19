@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque ribeirinho do oriente, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Ribeirinho Oriente",
+            "short_name": "Parque Ribeirinho Oriente",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "1950",
+            "short_name": "1950",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Cintura do Porto",
+            "short_name": "R. Cintura do Porto",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Marvila",
+            "short_name": "Marvila",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Ribeirinho Oriente, R. Cintura do Porto 1950, Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7457891,
+            "lng": -9.0970474
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7471438802915,
+              "lng": -9.096014969708497
+            },
+            "southwest": {
+              "lat": 38.7444459197085,
+              "lng": -9.098712930291502
+            }
+          }
+        },
+        "place_id": "ChIJy9uha7oxGQ0RzwNnrTPRdUc",
+        "plus_code": {
+          "compound_code": "PWW3+85 Lisboa, Portugal",
+          "global_code": "8CCGPWW3+85"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

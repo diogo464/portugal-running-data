@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lagoa, ilha de são miguel",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lagoa",
+            "short_name": "Lagoa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lagoa",
+            "short_name": "Lagoa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lagoa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.7582298,
+              "lng": -25.5506802
+            },
+            "southwest": {
+              "lat": 37.7403134,
+              "lng": -25.6008482
+            }
+          },
+          "location": {
+            "lat": 37.7451278,
+            "lng": -25.5856094
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.7582298,
+              "lng": -25.5506802
+            },
+            "southwest": {
+              "lat": 37.7403134,
+              "lng": -25.6008482
+            }
+          }
+        },
+        "place_id": "ChIJlXOBZucpXQsRYD-Q5L3rAAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "veneza, itália, it",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Veneza",
+            "short_name": "Veneza",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Veneza",
+            "short_name": "Veneza",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Veneza",
+            "short_name": "VE",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vêneto",
+            "short_name": "Vêneto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Veneza, Itália",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 45.5779746,
+              "lng": 12.5966574
+            },
+            "southwest": {
+              "lat": 45.23111189999999,
+              "lng": 12.1780083
+            }
+          },
+          "location": {
+            "lat": 45.440379,
+            "lng": 12.3159547
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 45.657498,
+              "lng": 12.5966574
+            },
+            "southwest": {
+              "lat": 45.23111189999999,
+              "lng": 12.1780083
+            }
+          }
+        },
+        "place_id": "ChIJiT3W8dqxfkcRLxCSvfDGo3s",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

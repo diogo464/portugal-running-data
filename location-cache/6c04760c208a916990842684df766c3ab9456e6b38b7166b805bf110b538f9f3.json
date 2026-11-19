@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sever do vouga, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sever do Vouga",
+            "short_name": "Sever do Vouga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sever do Vouga",
+            "short_name": "Sever do Vouga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sever do Vouga",
+            "short_name": "Sever do Vouga",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sever do Vouga, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7456164,
+              "lng": -8.3402376
+            },
+            "southwest": {
+              "lat": 40.7198001,
+              "lng": -8.414353
+            }
+          },
+          "location": {
+            "lat": 40.7334189,
+            "lng": -8.371767199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7456164,
+              "lng": -8.3402376
+            },
+            "southwest": {
+              "lat": 40.7198001,
+              "lng": -8.414353
+            }
+          }
+        },
+        "place_id": "ChIJ-W7fQOFzIw0R9pog2vp-7Iw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

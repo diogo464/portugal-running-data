@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lajes, seia",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lajes",
+            "short_name": "Lajes",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lajes",
+            "short_name": "Lajes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seia",
+            "short_name": "Seia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lajes, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4900414,
+              "lng": -7.6967382
+            },
+            "southwest": {
+              "lat": 40.4718448,
+              "lng": -7.741494999999999
+            }
+          },
+          "location": {
+            "lat": 40.48433199999999,
+            "lng": -7.7185755
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4900414,
+              "lng": -7.6967382
+            },
+            "southwest": {
+              "lat": 40.4718448,
+              "lng": -7.741494999999999
+            }
+          }
+        },
+        "place_id": "ChIJ36mDOMfTPA0Rpqe4-7ezsPs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

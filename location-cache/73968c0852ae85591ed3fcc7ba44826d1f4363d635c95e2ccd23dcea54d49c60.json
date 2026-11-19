@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "oliveira de frades",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Oliveira de Frades",
+            "short_name": "Oliveira de Frades",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Frades",
+            "short_name": "Oliveira de Frades",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Frades",
+            "short_name": "Oliveira de Frades",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Oliveira de Frades, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7522527,
+              "lng": -8.1623954
+            },
+            "southwest": {
+              "lat": 40.6937427,
+              "lng": -8.2683076
+            }
+          },
+          "location": {
+            "lat": 40.7322554,
+            "lng": -8.1737805
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7522527,
+              "lng": -8.1623954
+            },
+            "southwest": {
+              "lat": 40.6937427,
+              "lng": -8.2683076
+            }
+          }
+        },
+        "place_id": "ChIJQ5eXLolrIw0RsE9NHm8equk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

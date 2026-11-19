@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sabugosa, tondela",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sabugosa",
+            "short_name": "Sabugosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sabugosa",
+            "short_name": "Sabugosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sabugosa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5813485,
+              "lng": -8.0024307
+            },
+            "southwest": {
+              "lat": 40.5510493,
+              "lng": -8.050430799999999
+            }
+          },
+          "location": {
+            "lat": 40.57184,
+            "lng": -8.028603799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5813485,
+              "lng": -8.0024307
+            },
+            "southwest": {
+              "lat": 40.5510493,
+              "lng": -8.050430799999999
+            }
+          }
+        },
+        "place_id": "ChIJ474G6ZY7Iw0Rd1_2ey_6AKQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

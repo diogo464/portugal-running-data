@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "requeixo, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Requeixo",
+            "short_name": "Requeixo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Requeixo",
+            "short_name": "Requeixo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Requeixo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6036187,
+              "lng": -8.5209648
+            },
+            "southwest": {
+              "lat": 40.5660615,
+              "lng": -8.5794459
+            }
+          },
+          "location": {
+            "lat": 40.592261,
+            "lng": -8.530385599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6036187,
+              "lng": -8.5209648
+            },
+            "southwest": {
+              "lat": 40.5660615,
+              "lng": -8.5794459
+            }
+          }
+        },
+        "place_id": "ChIJTbkJJR2hIw0R4enUI-iaI1o",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

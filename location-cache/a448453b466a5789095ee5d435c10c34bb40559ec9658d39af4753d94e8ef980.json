@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "golpilheira, batalha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Batalha",
+            "short_name": "Batalha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Batalha",
+            "short_name": "Batalha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Batalha",
+            "short_name": "Batalha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Batalha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6871331,
+              "lng": -8.7911051
+            },
+            "southwest": {
+              "lat": 39.6277872,
+              "lng": -8.8737993
+            }
+          },
+          "location": {
+            "lat": 39.6583864,
+            "lng": -8.8241787
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6871331,
+              "lng": -8.7911051
+            },
+            "southwest": {
+              "lat": 39.6277872,
+              "lng": -8.8737993
+            }
+          }
+        },
+        "place_id": "ChIJSwEqzE11Ig0R7Ru_-mMeckA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Golpilheira",
+            "short_name": "Golpilheira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Batalha",
+            "short_name": "Batalha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Golpilheira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6955291,
+              "lng": -8.7958783
+            },
+            "southwest": {
+              "lat": 39.6663459,
+              "lng": -8.8387312
+            }
+          },
+          "location": {
+            "lat": 39.6866217,
+            "lng": -8.81874
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6955291,
+              "lng": -8.7958783
+            },
+            "southwest": {
+              "lat": 39.6663459,
+              "lng": -8.8387312
+            }
+          }
+        },
+        "place_id": "ChIJwyIMwSN1Ig0RgNeQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

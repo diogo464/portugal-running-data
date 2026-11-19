@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santa cruz das flores, ilha das flores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Cruz das Flores",
+            "short_name": "Santa Cruz das Flores",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Flores",
+            "short_name": "Flores",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Cruz das Flores, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4642942,
+              "lng": -31.12461089999999
+            },
+            "southwest": {
+              "lat": 39.4471301,
+              "lng": -31.1415624
+            }
+          },
+          "location": {
+            "lat": 39.453672,
+            "lng": -31.1275738
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4642942,
+              "lng": -31.12461089999999
+            },
+            "southwest": {
+              "lat": 39.4471301,
+              "lng": -31.1415624
+            }
+          }
+        },
+        "place_id": "ChIJN4mG6zokMgsRcNGdRmokQMs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "complexo aquático de santarém, jardim de cima, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "2",
+            "short_name": "2",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Professor Américo Marinho",
+            "short_name": "R. Prof. Américo Marinho",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União de freguesias da cidade de Santarém",
+            "short_name": "União de freguesias da cidade de Santarém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2005-444",
+            "short_name": "2005-444",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Prof. Américo Marinho 2, 2005-444 Santarém, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.26037549999999,
+            "lng": -8.6809205
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2621349302915,
+              "lng": -8.679697469708497
+            },
+            "southwest": {
+              "lat": 39.2594369697085,
+              "lng": -8.682395430291502
+            }
+          }
+        },
+        "place_id": "ChIJx_t3IOrtGA0RsErTY52Q0QE",
+        "plus_code": {
+          "compound_code": "7869+5J Santarém, Portugal",
+          "global_code": "8CFH7869+5J"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

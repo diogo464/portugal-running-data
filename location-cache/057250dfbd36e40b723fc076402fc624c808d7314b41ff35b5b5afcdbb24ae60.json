@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pinhal novo, palmela",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pinhal Novo",
+            "short_name": "Pinhal Novo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pinhal Novo",
+            "short_name": "Pinhal Novo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Palmela",
+            "short_name": "Palmela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pinhal Novo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.67909179999999,
+              "lng": -8.8392983
+            },
+            "southwest": {
+              "lat": 38.6012551,
+              "lng": -8.9541039
+            }
+          },
+          "location": {
+            "lat": 38.6318721,
+            "lng": -8.915093299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.67909179999999,
+              "lng": -8.8392983
+            },
+            "southwest": {
+              "lat": 38.6012551,
+              "lng": -8.9541039
+            }
+          }
+        },
+        "place_id": "ChIJY03CWJhAGQ0RIAmR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "chicago, estados unidos da américa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Chicago",
+            "short_name": "Chicago",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Condado de Cook",
+            "short_name": "Condado de Cook",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Illinois",
+            "short_name": "IL",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estados Unidos",
+            "short_name": "US",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Chicago, Illinois, EUA",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.0231351,
+              "lng": -87.52366099999999
+            },
+            "southwest": {
+              "lat": 41.644286,
+              "lng": -87.940097
+            }
+          },
+          "location": {
+            "lat": 41.88325,
+            "lng": -87.6323879
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 42.0231351,
+              "lng": -87.52366099999999
+            },
+            "southwest": {
+              "lat": 41.644286,
+              "lng": -87.940097
+            }
+          }
+        },
+        "place_id": "ChIJ7cv00DwsDogRAMDACa2m4K8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

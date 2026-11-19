@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santos (partida) à torre de belém (meta), lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Av. Brasília",
+            "short_name": "Av. Brasília",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Belém",
+            "short_name": "Belém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1400-038",
+            "short_name": "1400-038",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Brasília, 1400-038 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6915837,
+            "lng": -9.215977299999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6937684302915,
+              "lng": -9.2136408
+            },
+            "southwest": {
+              "lat": 38.6910704697085,
+              "lng": -9.2181237
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJS5zCw0LLHg0RP1FSz63cAjA",
+        "plus_code": {
+          "compound_code": "MQRM+JJ Lisboa, Portugal",
+          "global_code": "8CCGMQRM+JJ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

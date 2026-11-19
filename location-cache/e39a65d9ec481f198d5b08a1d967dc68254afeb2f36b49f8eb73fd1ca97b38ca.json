@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "auch, frança",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Auch",
+            "short_name": "Auch",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gers",
+            "short_name": "Gers",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Occitânia",
+            "short_name": "Occitânia",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "França",
+            "short_name": "FR",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "32000",
+            "short_name": "32000",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "32000 Auch, França",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 43.7077014,
+              "lng": 0.647019
+            },
+            "southwest": {
+              "lat": 43.6174192,
+              "lng": 0.4860864999999999
+            }
+          },
+          "location": {
+            "lat": 43.646577,
+            "lng": 0.5917408
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 43.7077014,
+              "lng": 0.647019
+            },
+            "southwest": {
+              "lat": 43.6174192,
+              "lng": 0.4860864999999999
+            }
+          }
+        },
+        "place_id": "ChIJb2B8aLmCqRIRPtHmOsWPgSM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

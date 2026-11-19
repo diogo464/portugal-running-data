@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "request": {
+    "address": "póvoa da galega, mafra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Póvoa da Galega",
+            "short_name": "Póvoa da Galega",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Serreira",
+            "short_name": "Serreira",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Milharado",
+            "short_name": "Milharado",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Milharado",
+            "short_name": "Milharado",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2665-357",
+            "short_name": "2665-357",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Póvoa da Galega, Serreira, 2665-357 Milharado, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.9337089,
+            "lng": -9.2021077
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9350578802915,
+              "lng": -9.200758719708498
+            },
+            "southwest": {
+              "lat": 38.9323599197085,
+              "lng": -9.2034566802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJx1bdyznVHg0RiEcxa1s48Yk",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mafra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.0041906,
+              "lng": -9.2657419
+            },
+            "southwest": {
+              "lat": 38.9244546,
+              "lng": -9.3907621
+            }
+          },
+          "location": {
+            "lat": 38.9443106,
+            "lng": -9.3320856
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0041906,
+              "lng": -9.2657419
+            },
+            "southwest": {
+              "lat": 38.9244546,
+              "lng": -9.3907621
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ5aAHEzQoHw0RQOCQ5L3rAAU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

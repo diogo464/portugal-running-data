@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parada de ester, castro daire",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parada de Ester",
+            "short_name": "Parada de Ester",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Parada de Ester",
+            "short_name": "Parada de Ester",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parada de Ester, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9793505,
+              "lng": -8.0056165
+            },
+            "southwest": {
+              "lat": 40.916335,
+              "lng": -8.1067602
+            }
+          },
+          "location": {
+            "lat": 40.9304969,
+            "lng": -8.0537908
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9793505,
+              "lng": -8.0056165
+            },
+            "southwest": {
+              "lat": 40.916335,
+              "lng": -8.1067602
+            }
+          }
+        },
+        "place_id": "ChIJC2R-9LBeIw0RlLoenLvn7lk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "espinho, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Espinho",
+            "short_name": "Espinho",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espinho",
+            "short_name": "Espinho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espinho",
+            "short_name": "Espinho",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Espinho, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.02576639999999,
+              "lng": -8.5936229
+            },
+            "southwest": {
+              "lat": 40.9647782,
+              "lng": -8.653119199999999
+            }
+          },
+          "location": {
+            "lat": 41.0071914,
+            "lng": -8.641033199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.02576639999999,
+              "lng": -8.5936229
+            },
+            "southwest": {
+              "lat": 40.9647782,
+              "lng": -8.653119199999999
+            }
+          }
+        },
+        "place_id": "ChIJm6gxzcd5JA0R-APg9bIvyHM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

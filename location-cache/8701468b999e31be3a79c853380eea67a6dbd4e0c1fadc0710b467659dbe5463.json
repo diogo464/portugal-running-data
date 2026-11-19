@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia de sendim da serra, alfândega da fé, bragança, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sendim da Serra",
+            "short_name": "Sendim da Serra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Ferradosa e Sendim da Serra",
+            "short_name": "União das freguesias de Ferradosa e Sendim da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alfândega da Fé",
+            "short_name": "Alfândega da Fé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sendim da Serra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.29723329999999,
+            "lng": -6.980563
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.29853223029149,
+              "lng": -6.979286319708497
+            },
+            "southwest": {
+              "lat": 41.29583426970849,
+              "lng": -6.981984280291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ__-_gsObOw0RE3GCy_FE4Ps",
+        "plus_code": {
+          "compound_code": "72W9+VQ Sendim da Serra, Portugal",
+          "global_code": "8CHM72W9+VQ"
+        },
+        "types": [
+          "city_hall",
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

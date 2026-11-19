@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "request": {
+    "address": "blackheath (partida) / the mall (meta), londres, inglaterra, gb",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Blackheath",
+            "short_name": "Blackheath",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Londres",
+            "short_name": "Londres",
+            "types": [
+              "postal_town"
+            ]
+          },
+          {
+            "long_name": "Grande Londres",
+            "short_name": "Grande Londres",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Inglaterra",
+            "short_name": "Inglaterra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Reino Unido",
+            "short_name": "GB",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Blackheath, Londres, Reino Unido",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 51.474022,
+              "lng": 0.0197453
+            },
+            "southwest": {
+              "lat": 51.4567281,
+              "lng": -0.0135667
+            }
+          },
+          "location": {
+            "lat": 51.4658393,
+            "lng": 0.0090338
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 51.474022,
+              "lng": 0.0197453
+            },
+            "southwest": {
+              "lat": 51.4567281,
+              "lng": -0.0135667
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJh2zxHs2p2EcRR7lN1VqPvVk",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "The Mall",
+            "short_name": "The Mall",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "London",
+            "short_name": "London",
+            "types": [
+              "postal_town"
+            ]
+          },
+          {
+            "long_name": "Greater London",
+            "short_name": "Greater London",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "England",
+            "short_name": "England",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Reino Unido",
+            "short_name": "GB",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "The Mall, London, Reino Unido",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 51.5077112,
+              "lng": -0.1276943
+            },
+            "southwest": {
+              "lat": 51.5017844,
+              "lng": -0.1401685
+            }
+          },
+          "location": {
+            "lat": 51.5044759,
+            "lng": -0.1341761
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 51.5077112,
+              "lng": -0.1276943
+            },
+            "southwest": {
+              "lat": 51.5017844,
+              "lng": -0.1401685
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ1SnFptAEdkgRCQABqtg50Cw",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jardim municipal de castro daire, viseu, castro daire, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Doutor Lacerda Pinto",
+            "short_name": "R. Dr. Lacerda Pinto",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3600-187",
+            "short_name": "3600-187",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Dr. Lacerda Pinto 1, 3600-187 Castro Daire, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.8986704,
+            "lng": -7.934254599999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9000178302915,
+              "lng": -7.932851269708497
+            },
+            "southwest": {
+              "lat": 40.8973198697085,
+              "lng": -7.9355492302915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJL6fUGQBRIw0RH8NVIaW_VaM",
+        "plus_code": {
+          "compound_code": "V3X8+F7 Castro Daire, Portugal",
+          "global_code": "8CGJV3X8+F7"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

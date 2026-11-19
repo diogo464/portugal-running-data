@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia das paredes, pataias",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia das Paredes",
+            "short_name": "Praia das Paredes",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praia das Paredes, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.706975,
+              "lng": -9.049202
+            },
+            "southwest": {
+              "lat": 39.698213,
+              "lng": -9.052499899999999
+            }
+          },
+          "location": {
+            "lat": 39.7021155,
+            "lng": -9.050544
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.706975,
+              "lng": -9.0489184
+            },
+            "southwest": {
+              "lat": 39.698213,
+              "lng": -9.052499899999999
+            }
+          }
+        },
+        "place_id": "ChIJSUmblVsGIg0RmZF1JNcozNs",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

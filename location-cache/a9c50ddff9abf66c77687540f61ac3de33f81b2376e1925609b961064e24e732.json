@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ericeira, mafra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ericeira",
+            "short_name": "Ericeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ericeira",
+            "short_name": "Ericeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ericeira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.99038640000001,
+              "lng": -9.374818699999999
+            },
+            "southwest": {
+              "lat": 38.9503876,
+              "lng": -9.423311199999999
+            }
+          },
+          "location": {
+            "lat": 38.9664933,
+            "lng": -9.417616899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.99038640000001,
+              "lng": -9.374818699999999
+            },
+            "southwest": {
+              "lat": 38.9503876,
+              "lng": -9.423311199999999
+            }
+          }
+        },
+        "place_id": "ChIJtXkReZ8nHw0Re8H0_DHnyf0",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ermida de nossa senhora da piedade, lalim, lamego, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lalim",
+            "short_name": "Lalim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lalim",
+            "short_name": "Lalim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lamego",
+            "short_name": "Lamego",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lalim, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.0367532,
+            "lng": -7.8202881
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0380694802915,
+              "lng": -7.818596919708498
+            },
+            "southwest": {
+              "lat": 41.03537151970851,
+              "lng": -7.821294880291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJaVjnWdOrJA0RjF3RiC9QeyU",
+        "plus_code": {
+          "compound_code": "25PH+PV Lalim, Portugal",
+          "global_code": "8CHJ25PH+PV"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

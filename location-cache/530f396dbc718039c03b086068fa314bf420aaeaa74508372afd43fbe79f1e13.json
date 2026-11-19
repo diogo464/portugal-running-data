@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tromsø, noruega, no",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tromsø",
+            "short_name": "Tromsø",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Troms",
+            "short_name": "Troms",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Noruega",
+            "short_name": "NO",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tromsø, Noruega",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 69.71495709999999,
+              "lng": 19.0877596
+            },
+            "southwest": {
+              "lat": 69.61553959999999,
+              "lng": 18.8911066
+            }
+          },
+          "location": {
+            "lat": 69.6492047,
+            "lng": 18.9553238
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 69.71495709999999,
+              "lng": 19.0877596
+            },
+            "southwest": {
+              "lat": 69.61553959999999,
+              "lng": 18.8911066
+            }
+          }
+        },
+        "place_id": "ChIJ_XE7bFLExEUR075ujoXKPQI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alter do chão, portalegre",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alter do Chão",
+            "short_name": "Alter do Chão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alter do Chão",
+            "short_name": "Alter do Chão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alter do Chão",
+            "short_name": "Alter do Chão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alter do Chão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2073832,
+              "lng": -7.6483549
+            },
+            "southwest": {
+              "lat": 39.1894398,
+              "lng": -7.669187300000001
+            }
+          },
+          "location": {
+            "lat": 39.1988668,
+            "lng": -7.658245200000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2073832,
+              "lng": -7.6483549
+            },
+            "southwest": {
+              "lat": 39.1894398,
+              "lng": -7.669187300000001
+            }
+          }
+        },
+        "place_id": "ChIJFScF3KuFFw0RQVSJ86fQhgI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "request": {
+    "address": "bombeiros voluntários de penacova, penacova, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Associação Humanitária dos Bombeiros Voluntários de Penacova",
+            "short_name": "Associação Humanitária dos Bombeiros Voluntários de Penacova",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida João Antonio Gomes",
+            "short_name": "Av. João Antonio Gomes",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Penacova",
+            "short_name": "Penacova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penacova",
+            "short_name": "Penacova",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penacova",
+            "short_name": "Penacova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3360-205",
+            "short_name": "3360-205",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Associação Humanitária dos Bombeiros Voluntários de Penacova, Av. João Antonio Gomes 1, 3360-205 Penacova, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2683222,
+            "lng": -8.2832606
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.26960508029151,
+              "lng": -8.281803269708497
+            },
+            "southwest": {
+              "lat": 40.26690711970851,
+              "lng": -8.284501230291502
+            }
+          }
+        },
+        "place_id": "ChIJUVh2omjjIg0RubXQO0lrc1c",
+        "plus_code": {
+          "compound_code": "7P98+8M Penacova, Portugal",
+          "global_code": "8CGH7P98+8M"
+        },
+        "types": [
+          "establishment",
+          "fire_station",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

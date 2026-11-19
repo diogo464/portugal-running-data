@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ajuda, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ajuda",
+            "short_name": "Ajuda",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ajuda, Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7247692,
+              "lng": -9.186131999999999
+            },
+            "southwest": {
+              "lat": 38.7004206,
+              "lng": -9.2100843
+            }
+          },
+          "location": {
+            "lat": 38.71131159999999,
+            "lng": -9.1982123
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7247692,
+              "lng": -9.186131999999999
+            },
+            "southwest": {
+              "lat": 38.7004206,
+              "lng": -9.2100843
+            }
+          }
+        },
+        "place_id": "ChIJe0Gq36jMHg0RoECQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

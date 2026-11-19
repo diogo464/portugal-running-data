@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila boa, castro daire",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Boa",
+            "short_name": "Vila Boa",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mões",
+            "short_name": "Mões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Boa, Castro Daire, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.86965800000001,
+            "lng": -7.903202199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.87100698029151,
+              "lng": -7.901853219708497
+            },
+            "southwest": {
+              "lat": 40.86830901970851,
+              "lng": -7.904551180291501
+            }
+          }
+        },
+        "place_id": "ChIJ87ESdLhRIw0RlV9XgguVRnI",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila chã, fornos de algodres",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Chã",
+            "short_name": "Vila Chã",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Cortiçô e Vila Chã",
+            "short_name": "União das Freguesias de Cortiçô e Vila Chã",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fornos de Algodres",
+            "short_name": "Fornos de Algodres",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Chã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6723134,
+              "lng": -7.4682946
+            },
+            "southwest": {
+              "lat": 40.6462865,
+              "lng": -7.496899900000001
+            }
+          },
+          "location": {
+            "lat": 40.6635605,
+            "lng": -7.4787104
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6723134,
+              "lng": -7.4682946
+            },
+            "southwest": {
+              "lat": 40.6462865,
+              "lng": -7.496899900000001
+            }
+          }
+        },
+        "place_id": "ChIJg26C8QnBPA0RkMmQ5L3rAAU",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

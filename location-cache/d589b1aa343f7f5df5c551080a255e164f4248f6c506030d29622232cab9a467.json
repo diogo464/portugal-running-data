@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "folgosinho, guarda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Folgosinho",
+            "short_name": "Folgosinho",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Folgosinho",
+            "short_name": "Folgosinho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gouveia",
+            "short_name": "Gouveia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Folgosinho, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5161915,
+              "lng": -7.506900399999998
+            },
+            "southwest": {
+              "lat": 40.4993036,
+              "lng": -7.5294614
+            }
+          },
+          "location": {
+            "lat": 40.5100066,
+            "lng": -7.5139536
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5161915,
+              "lng": -7.506900399999998
+            },
+            "southwest": {
+              "lat": 40.4993036,
+              "lng": -7.5294614
+            }
+          }
+        },
+        "place_id": "ChIJXRNNKn3cPA0RGE8w4CXU7WE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Folgosinho",
+            "short_name": "Folgosinho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gouveia",
+            "short_name": "Gouveia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Folgosinho, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.548499,
+              "lng": -7.434258600000001
+            },
+            "southwest": {
+              "lat": 40.4427802,
+              "lng": -7.539117300000001
+            }
+          },
+          "location": {
+            "lat": 40.4832511,
+            "lng": -7.4922407
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.548499,
+              "lng": -7.434258600000001
+            },
+            "southwest": {
+              "lat": 40.4427802,
+              "lng": -7.539117300000001
+            }
+          }
+        },
+        "place_id": "ChIJqzBNNkncPA0RAMqQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

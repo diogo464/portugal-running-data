@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "montemor-o-novo, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Montemor-o-Novo",
+            "short_name": "Montemor-o-Novo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Montemor-o-Novo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.869109,
+              "lng": -8.0290764
+            },
+            "southwest": {
+              "lat": 38.4368449,
+              "lng": -8.5827095
+            }
+          },
+          "location": {
+            "lat": 38.6538084,
+            "lng": -8.265058
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.869109,
+              "lng": -8.0290764
+            },
+            "southwest": {
+              "lat": 38.4368449,
+              "lng": -8.5827095
+            }
+          }
+        },
+        "place_id": "ChIJo7g7FSyUGQ0RrY-uS4YsnOI",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

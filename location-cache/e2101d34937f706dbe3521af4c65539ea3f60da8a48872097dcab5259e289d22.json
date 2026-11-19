@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mercado municipal de santa maria da feira, santa maria da feira, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "7",
+            "short_name": "7",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Descobrimentos",
+            "short_name": "R. Descobrimentos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo",
+            "short_name": "União das freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4520-161",
+            "short_name": "4520-161",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Descobrimentos 7, 4520-161 Santa Maria da Feira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.924674,
+            "lng": -8.5441031
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9260020302915,
+              "lng": -8.542467269708496
+            },
+            "southwest": {
+              "lat": 40.9233040697085,
+              "lng": -8.5451652302915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJYdGWBQCBIw0RWJWpR4XpaVU",
+        "plus_code": {
+          "compound_code": "WFF4+V9 Santa Maria da Feira, Portugal",
+          "global_code": "8CGHWFF4+V9"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "store"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "salão paroquial de fátima, ourém, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Padre Manuel António Henriques",
+            "short_name": "R. Padre Manuel António Henriques",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Fátima",
+            "short_name": "Fátima",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fátima",
+            "short_name": "Fátima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2495-564",
+            "short_name": "2495-564",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Padre Manuel António Henriques, 2495-564 Fátima, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.6177579,
+            "lng": -8.6514618
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6190392802915,
+              "lng": -8.650203219708498
+            },
+            "southwest": {
+              "lat": 39.6163413197085,
+              "lng": -8.652901180291503
+            }
+          }
+        },
+        "place_id": "ChIJKe0ZAwCDGA0RXQimCDm2hZg",
+        "plus_code": {
+          "compound_code": "J89X+4C Fátima, Portugal",
+          "global_code": "8CFHJ89X+4C"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

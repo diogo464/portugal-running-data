@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "oeiras, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias",
+            "short_name": "União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Oeiras, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.71345669999999,
+              "lng": -9.2961131
+            },
+            "southwest": {
+              "lat": 38.6731469,
+              "lng": -9.3296765
+            }
+          },
+          "location": {
+            "lat": 38.69686069999999,
+            "lng": -9.314601399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.71345669999999,
+              "lng": -9.2961131
+            },
+            "southwest": {
+              "lat": 38.6731469,
+              "lng": -9.3296765
+            }
+          }
+        },
+        "place_id": "ChIJEYNl2y3JHg0R9zyZw3xCJ6A",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Oeiras, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7519504,
+              "lng": -9.2112112
+            },
+            "southwest": {
+              "lat": 38.6731469,
+              "lng": -9.3296765
+            }
+          },
+          "location": {
+            "lat": 38.713609,
+            "lng": -9.2674713
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7519504,
+              "lng": -9.2112112
+            },
+            "southwest": {
+              "lat": 38.6731469,
+              "lng": -9.3296765
+            }
+          }
+        },
+        "place_id": "ChIJgeDldDLJHg0Rm2GxQbOEc9E",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

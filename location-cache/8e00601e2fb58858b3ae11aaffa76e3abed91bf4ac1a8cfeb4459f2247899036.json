@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "request": {
+    "address": "barrosas, faro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Faro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.0738998,
+              "lng": -7.8093544
+            },
+            "southwest": {
+              "lat": 36.9617104,
+              "lng": -8.0004686
+            }
+          },
+          "location": {
+            "lat": 37.0164626,
+            "lng": -7.9351983
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0738998,
+              "lng": -7.8093544
+            },
+            "southwest": {
+              "lat": 36.9617104,
+              "lng": -8.0004686
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJp_qQIudSBQ0RWv9KSdTCc40",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Barrosas",
+            "short_name": "Barrosas",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Felgueiras",
+            "short_name": "Felgueiras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Idães",
+            "short_name": "Idães",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Felgueiras",
+            "short_name": "Felgueiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Barrosas, Felgueiras, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.3269742,
+            "lng": -8.268124799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.32832318029149,
+              "lng": -8.266775819708498
+            },
+            "southwest": {
+              "lat": 41.3256252197085,
+              "lng": -8.2694737802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJbQhh-R7tJA0RUsg5Zy74eMw",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

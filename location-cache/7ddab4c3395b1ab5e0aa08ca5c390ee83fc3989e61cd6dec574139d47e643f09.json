@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "request": {
+    "address": "museu nacional ferroviário (rua ferreira de mesquita), entroncamento, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "A",
+            "short_name": "A",
+            "types": [
+              "subpremise"
+            ]
+          },
+          {
+            "long_name": "Rua Engenheiro",
+            "short_name": "Rua Engenheiro",
+            "types": [
+              "establishment",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Ferreira de Mesquita",
+            "short_name": "R. Ferreira de Mesquita",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Entroncamento",
+            "short_name": "Entroncamento",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nossa Senhora de Fátima",
+            "short_name": "Nossa Sra. de Fátima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Entroncamento",
+            "short_name": "Entroncamento",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2330-152",
+            "short_name": "2330-152",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Rua Engenheiro, R. Ferreira de Mesquita 1 A, 2330-152 Entroncamento, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.4642212,
+            "lng": -8.4743059
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4656801302915,
+              "lng": -8.472938019708497
+            },
+            "southwest": {
+              "lat": 39.4629821697085,
+              "lng": -8.475635980291502
+            }
+          }
+        },
+        "place_id": "ChIJh6q0mHxiGA0RydFffBdiuYI",
+        "plus_code": {
+          "compound_code": "FG7G+M7 Entroncamento, Portugal",
+          "global_code": "8CFHFG7G+M7"
+        },
+        "types": [
+          "establishment",
+          "museum",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

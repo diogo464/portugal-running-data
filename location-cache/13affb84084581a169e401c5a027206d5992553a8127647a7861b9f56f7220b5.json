@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio do restelo, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praceta Torres do Restelo",
+            "short_name": "Praceta Torres do Restelo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Belém",
+            "short_name": "Belém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1449-015",
+            "short_name": "1449-015",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praceta Torres do Restelo, 1449-015 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7024591,
+            "lng": -9.2078559
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.70394698029151,
+              "lng": -9.205910269708498
+            },
+            "southwest": {
+              "lat": 38.70124901970851,
+              "lng": -9.208608230291503
+            }
+          }
+        },
+        "place_id": "ChIJX08Wnl7LHg0RcmDstdWuk4Q",
+        "plus_code": {
+          "compound_code": "PQ2R+XV Lisboa, Portugal",
+          "global_code": "8CCGPQ2R+XV"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

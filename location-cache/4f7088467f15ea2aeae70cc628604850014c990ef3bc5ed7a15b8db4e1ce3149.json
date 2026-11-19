@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "baião, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Baião",
+            "short_name": "Baião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Baião, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2489775,
+              "lng": -7.875579300000001
+            },
+            "southwest": {
+              "lat": 41.0895849,
+              "lng": -8.1154663
+            }
+          },
+          "location": {
+            "lat": 41.1447349,
+            "lng": -7.981084500000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2489775,
+              "lng": -7.875579300000001
+            },
+            "southwest": {
+              "lat": 41.0895849,
+              "lng": -8.1154663
+            }
+          }
+        },
+        "place_id": "ChIJv3EQZNG6JA0RcDiQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

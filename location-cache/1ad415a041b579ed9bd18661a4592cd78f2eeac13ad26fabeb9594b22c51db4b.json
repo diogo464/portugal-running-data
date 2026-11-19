@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sanxenxo, espanha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sanxenxo",
+            "short_name": "Sanxenxo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sanxenxo",
+            "short_name": "Sanxenxo",
+            "types": [
+              "administrative_area_level_4",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pontevedra",
+            "short_name": "PO",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sanxenxo, Pontevedra, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.4127296,
+              "lng": -8.7917369
+            },
+            "southwest": {
+              "lat": 42.3960154,
+              "lng": -8.8247448
+            }
+          },
+          "location": {
+            "lat": 42.4033003,
+            "lng": -8.811359099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 42.4127296,
+              "lng": -8.7917369
+            },
+            "southwest": {
+              "lat": 42.3960154,
+              "lng": -8.8247448
+            }
+          }
+        },
+        "place_id": "ChIJBTKZXkloLw0Rb3el2Yb2jlY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Sanxenxo",
+            "short_name": "Sanxenxo",
+            "types": [
+              "administrative_area_level_4",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pontevedra",
+            "short_name": "PO",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sanxenxo, Pontevedra, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.4661007,
+              "lng": -8.7579166
+            },
+            "southwest": {
+              "lat": 42.38427360000001,
+              "lng": -8.881823599999999
+            }
+          },
+          "location": {
+            "lat": 42.416489,
+            "lng": -8.8252502
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 42.4661007,
+              "lng": -8.7579166
+            },
+            "southwest": {
+              "lat": 42.38427360000001,
+              "lng": -8.881823599999999
+            }
+          }
+        },
+        "place_id": "ChIJk2oOaU5oLw0RZNwrzMUOYf4",
+        "types": [
+          "administrative_area_level_4",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

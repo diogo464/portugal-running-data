@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alcântara, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alcântara",
+            "short_name": "Alcântara",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alcântara, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7255612,
+              "lng": -9.173674499999999
+            },
+            "southwest": {
+              "lat": 38.6915661,
+              "lng": -9.1941466
+            }
+          },
+          "location": {
+            "lat": 38.7059957,
+            "lng": -9.1827535
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7255612,
+              "lng": -9.173674499999999
+            },
+            "southwest": {
+              "lat": 38.6915661,
+              "lng": -9.1941466
+            }
+          }
+        },
+        "place_id": "ChIJ1U0oc1YzGQ0RsECQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

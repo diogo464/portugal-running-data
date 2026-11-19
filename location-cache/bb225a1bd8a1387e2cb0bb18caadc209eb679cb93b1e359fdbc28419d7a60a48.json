@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila boim, elvas",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Boim",
+            "short_name": "Vila Boim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Boim",
+            "short_name": "Vila Boim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Elvas",
+            "short_name": "Elvas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Boim, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8883245,
+              "lng": -7.256858
+            },
+            "southwest": {
+              "lat": 38.8275865,
+              "lng": -7.3217966
+            }
+          },
+          "location": {
+            "lat": 38.8610732,
+            "lng": -7.276630699999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8883245,
+              "lng": -7.256858
+            },
+            "southwest": {
+              "lat": 38.8275865,
+              "lng": -7.3217966
+            }
+          }
+        },
+        "place_id": "ChIJ0-PEsLwQFw0R4tjLgkDODTg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

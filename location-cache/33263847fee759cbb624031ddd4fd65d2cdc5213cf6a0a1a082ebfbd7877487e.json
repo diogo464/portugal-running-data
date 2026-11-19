@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alfouvés, rio maior",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alfouvés",
+            "short_name": "Alfouvés",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Azambujeira e Malaqueijo",
+            "short_name": "União das freguesias de Azambujeira e Malaqueijo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2040-053",
+            "short_name": "2040-053",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Alfouvés, 2040-053 Rio Maior, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.2794291,
+            "lng": -8.8141226
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2807780802915,
+              "lng": -8.812773619708498
+            },
+            "southwest": {
+              "lat": 39.27808011970851,
+              "lng": -8.815471580291502
+            }
+          }
+        },
+        "place_id": "ChIJqWiDlorqGA0Rj-OYojVyz8I",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

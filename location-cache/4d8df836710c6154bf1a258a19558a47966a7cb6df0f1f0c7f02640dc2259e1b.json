@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "monção, viana do castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Monção",
+            "short_name": "Monção",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Monção e Troviscoso",
+            "short_name": "União das freguesias de Monção e Troviscoso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Monção",
+            "short_name": "Monção",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Monção, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.0819064,
+              "lng": -8.469132
+            },
+            "southwest": {
+              "lat": 42.0587959,
+              "lng": -8.4962349
+            }
+          },
+          "location": {
+            "lat": 42.0768602,
+            "lng": -8.480910999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 42.0819064,
+              "lng": -8.469132
+            },
+            "southwest": {
+              "lat": 42.0587959,
+              "lng": -8.4962349
+            }
+          }
+        },
+        "place_id": "ChIJd-EaWft3JQ0RpVKUcLAc5-E",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

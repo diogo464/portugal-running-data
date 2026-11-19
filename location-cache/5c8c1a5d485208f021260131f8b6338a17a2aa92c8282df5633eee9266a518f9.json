@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vale de amoreira, manteigas",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vale de Amoreira",
+            "short_name": "Vale de Amoreira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Manteigas",
+            "short_name": "Manteigas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vale de Amoreira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4615616,
+              "lng": -7.4188507
+            },
+            "southwest": {
+              "lat": 40.3867327,
+              "lng": -7.461636399999999
+            }
+          },
+          "location": {
+            "lat": 40.4159296,
+            "lng": -7.442659999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4615616,
+              "lng": -7.4188507
+            },
+            "southwest": {
+              "lat": 40.3867327,
+              "lng": -7.461636399999999
+            }
+          }
+        },
+        "place_id": "ChIJ1xcXONjfPA0RELuQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

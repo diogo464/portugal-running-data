@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "casal de esporão, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Casal de Esporão",
+            "short_name": "Casal de Esporão",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Pedro de France",
+            "short_name": "São Pedro de France",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Casal de Esporão, Viseu, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7240624,
+            "lng": -7.7727036
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7254113802915,
+              "lng": -7.771354619708498
+            },
+            "southwest": {
+              "lat": 40.72271341970851,
+              "lng": -7.774052580291501
+            }
+          }
+        },
+        "place_id": "ChIJQewZQzq1PA0Rx3nkGNjADP4",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

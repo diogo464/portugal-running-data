@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "canedo, santa maria da feira, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Canedo",
+            "short_name": "Canedo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Canedo, Vale e Vila Maior",
+            "short_name": "União das freguesias de Canedo, Vale e Vila Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Canedo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0534612,
+              "lng": -8.3888524
+            },
+            "southwest": {
+              "lat": 40.9849434,
+              "lng": -8.492580499999999
+            }
+          },
+          "location": {
+            "lat": 41.010538,
+            "lng": -8.461603499999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0534612,
+              "lng": -8.3888524
+            },
+            "southwest": {
+              "lat": 40.9849434,
+              "lng": -8.492580499999999
+            }
+          }
+        },
+        "place_id": "ChIJkwEJ2F-AJA0Rvgk7Wfvmg6Y",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "instalações da volkswagen autoeuropa, palmela, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Quinta da Marquesa",
+            "short_name": "Quinta da Marquesa",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Quinta do Anjo",
+            "short_name": "Q.ta do Anjo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Quinta do Anjo",
+            "short_name": "Quinta do Anjo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Palmela",
+            "short_name": "Palmela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2954-024",
+            "short_name": "2954-024",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Quinta da Marquesa, 2954-024 Q.ta do Anjo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.5833457,
+            "lng": -8.992562
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.5847283302915,
+              "lng": -8.991223019708496
+            },
+            "southwest": {
+              "lat": 38.5820303697085,
+              "lng": -8.9939209802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJWy5FvUBGGQ0Rd8xFQzOOWjo",
+        "plus_code": {
+          "compound_code": "H2M4+8X Quinta do Anjo, Portugal",
+          "global_code": "8CCHH2M4+8X"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

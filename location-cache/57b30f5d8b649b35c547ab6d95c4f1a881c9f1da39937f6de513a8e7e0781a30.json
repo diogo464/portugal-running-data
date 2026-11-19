@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "oliveira do bairro, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Oliveira do Bairro",
+            "short_name": "Oliveira do Bairro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira do Bairro",
+            "short_name": "Oliveira do Bairro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira do Bairro",
+            "short_name": "Oliveira do Bairro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Oliveira do Bairro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5378311,
+              "lng": -8.4592092
+            },
+            "southwest": {
+              "lat": 40.4891176,
+              "lng": -8.5508788
+            }
+          },
+          "location": {
+            "lat": 40.5170209,
+            "lng": -8.498208
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5378311,
+              "lng": -8.4592092
+            },
+            "southwest": {
+              "lat": 40.4891176,
+              "lng": -8.5508788
+            }
+          }
+        },
+        "place_id": "ChIJCWgTmpenIw0R1FXxqisqhj4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

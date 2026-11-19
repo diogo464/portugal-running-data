@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "benfeita, arganil",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Benfeita",
+            "short_name": "Benfeita",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Benfeita",
+            "short_name": "Benfeita",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arganil",
+            "short_name": "Arganil",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Benfeita, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2359498,
+              "lng": -7.9419206
+            },
+            "southwest": {
+              "lat": 40.2276815,
+              "lng": -7.949751699999999
+            }
+          },
+          "location": {
+            "lat": 40.2317447,
+            "lng": -7.945789599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2359498,
+              "lng": -7.9419206
+            },
+            "southwest": {
+              "lat": 40.2276815,
+              "lng": -7.949751699999999
+            }
+          }
+        },
+        "place_id": "ChIJpw7GB2XQIg0RPBf2MECZX7E",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Benfeita",
+            "short_name": "Benfeita",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arganil",
+            "short_name": "Arganil",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Benfeita, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2498909,
+              "lng": -7.9060134
+            },
+            "southwest": {
+              "lat": 40.1996755,
+              "lng": -7.973886199999999
+            }
+          },
+          "location": {
+            "lat": 40.2317446,
+            "lng": -7.945789599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2498909,
+              "lng": -7.9060134
+            },
+            "southwest": {
+              "lat": 40.1996755,
+              "lng": -7.973886199999999
+            }
+          }
+        },
+        "place_id": "ChIJ85N-IWbQIg0RbKbdcizlNzE",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

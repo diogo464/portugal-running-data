@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "nadadouro, caldas da rainha, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Nadadouro",
+            "short_name": "Nadadouro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nadadouro",
+            "short_name": "Nadadouro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caldas da Rainha",
+            "short_name": "Caldas da Rainha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Nadadouro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4380821,
+              "lng": -9.164252099999999
+            },
+            "southwest": {
+              "lat": 39.39881829999999,
+              "lng": -9.2193162
+            }
+          },
+          "location": {
+            "lat": 39.4191785,
+            "lng": -9.188948
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4380821,
+              "lng": -9.164252099999999
+            },
+            "southwest": {
+              "lat": 39.39881829999999,
+              "lng": -9.2193162
+            }
+          }
+        },
+        "place_id": "ChIJ3ctMO9OyGA0RZLF4HMvsjkA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

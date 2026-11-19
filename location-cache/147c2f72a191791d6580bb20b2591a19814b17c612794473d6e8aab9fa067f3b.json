@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "videmonte, guarda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Videmonte",
+            "short_name": "Videmonte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Videmonte",
+            "short_name": "Videmonte",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guarda",
+            "short_name": "Guarda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6300-245",
+            "short_name": "6300-245",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "6300-245 Videmonte, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.51451,
+            "lng": -7.3926668
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5158589802915,
+              "lng": -7.391317819708497
+            },
+            "southwest": {
+              "lat": 40.51316101970851,
+              "lng": -7.394015780291502
+            }
+          }
+        },
+        "place_id": "ChIJwbYA0f3mPA0RikGcE---miA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

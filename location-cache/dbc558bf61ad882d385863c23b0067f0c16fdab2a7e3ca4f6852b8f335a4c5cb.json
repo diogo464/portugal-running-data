@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "marinha das ondas, figueira da foz",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Marinha das Ondas",
+            "short_name": "M.nha das Ondas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Marinha das Ondas",
+            "short_name": "M.nha das Ondas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "M.nha das Ondas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.062774,
+              "lng": -8.7857498
+            },
+            "southwest": {
+              "lat": 40.0125586,
+              "lng": -8.8949329
+            }
+          },
+          "location": {
+            "lat": 40.0421687,
+            "lng": -8.8473024
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.062774,
+              "lng": -8.7857498
+            },
+            "southwest": {
+              "lat": 40.0125586,
+              "lng": -8.8949329
+            }
+          }
+        },
+        "place_id": "ChIJQzTcCVw_Ig0RkKaQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

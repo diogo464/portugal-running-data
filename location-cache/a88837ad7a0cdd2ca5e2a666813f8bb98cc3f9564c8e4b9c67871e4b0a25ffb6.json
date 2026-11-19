@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão multiusos dos bombeiros voluntários (av. do porto de pesca), peniche, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2520-208",
+            "short_name": "2520-208",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "2520-208 Peniche, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.3576195,
+            "lng": -9.375552599999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.35888628029149,
+              "lng": -9.374154219708496
+            },
+            "southwest": {
+              "lat": 39.35618831970849,
+              "lng": -9.3768521802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJSYfiUABFHw0Ri42AKLb_kzA",
+        "plus_code": {
+          "compound_code": "9J5F+2Q Peniche, Portugal",
+          "global_code": "8CFG9J5F+2Q"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

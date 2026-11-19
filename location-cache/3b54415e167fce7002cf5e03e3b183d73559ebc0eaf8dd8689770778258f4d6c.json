@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lomba, ilha das flores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lomba",
+            "short_name": "Lomba",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lajes das Flores",
+            "short_name": "Lajes das Flores",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lomba, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.438416,
+              "lng": -31.1466284
+            },
+            "southwest": {
+              "lat": 39.3956746,
+              "lng": -31.20944
+            }
+          },
+          "location": {
+            "lat": 39.4014003,
+            "lng": -31.15522
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.438416,
+              "lng": -31.1466284
+            },
+            "southwest": {
+              "lat": 39.3956746,
+              "lng": -31.20944
+            }
+          }
+        },
+        "place_id": "ChIJuT55dUkhMgsRooTs1-NDJLk",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "porto de recreio de machico, ilha da madeira, machico, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Calheta",
+            "short_name": "Calheta",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Calheta",
+            "short_name": "Calheta",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Calheta",
+            "short_name": "Calheta",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "9370-135",
+            "short_name": "9370-135",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "9370-135 Calheta, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 32.7181511,
+            "lng": -17.1711045
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 32.7195303802915,
+              "lng": -17.1697389197085
+            },
+            "southwest": {
+              "lat": 32.7168324197085,
+              "lng": -17.1724368802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJn24S5xJRYAwRrd1_VDkmfA0",
+        "types": [
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Machico",
+            "short_name": "Machico",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Machico",
+            "short_name": "Machico",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Machico, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.7442205,
+              "lng": -16.7553925
+            },
+            "southwest": {
+              "lat": 32.71331300000001,
+              "lng": -16.8273921
+            }
+          },
+          "location": {
+            "lat": 32.7290634,
+            "lng": -16.7745121
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.7442205,
+              "lng": -16.7553925
+            },
+            "southwest": {
+              "lat": 32.71331300000001,
+              "lng": -16.8273921
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJNWG5TApjYAwRsip0tQK8Kos",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

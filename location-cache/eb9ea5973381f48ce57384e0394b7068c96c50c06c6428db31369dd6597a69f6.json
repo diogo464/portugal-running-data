@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão multiusos de arruda dos vinhos, arruda dos vinhos, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arruda dos Vinhos",
+            "short_name": "Arruda dos Vinhos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arruda dos Vinhos",
+            "short_name": "Arruda dos Vinhos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arruda dos Vinhos",
+            "short_name": "Arruda dos Vinhos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2630-162",
+            "short_name": "2630-162",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "2630-162 Arruda dos Vinhos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.9901771,
+            "lng": -9.077295300000001
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9916354302915,
+              "lng": -9.075653419708498
+            },
+            "southwest": {
+              "lat": 38.9889374697085,
+              "lng": -9.078351380291503
+            }
+          }
+        },
+        "place_id": "ChIJIZQWU0DWGA0RUEhds5URQTU",
+        "plus_code": {
+          "compound_code": "XWRF+33 Arruda dos Vinhos, Portugal",
+          "global_code": "8CCGXWRF+33"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

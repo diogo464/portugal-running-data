@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia da falesia, albufeira, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia da Falésia",
+            "short_name": "Praia da Falésia",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Rua Claus Hollmann",
+            "short_name": "R. Claus Hollmann",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Olhos de Água",
+            "short_name": "Olhos de Água",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albufeira e Olhos de Água",
+            "short_name": "Albufeira e Olhos de Água",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albufeira",
+            "short_name": "Albufeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8200-593",
+            "short_name": "8200-593",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia da Falésia, R. Claus Hollmann, 8200-593 Olhos de Água, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.0834031,
+            "lng": -8.1591346
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.08505328029149,
+              "lng": -8.157772369708496
+            },
+            "southwest": {
+              "lat": 37.08235531970849,
+              "lng": -8.160470330291501
+            }
+          }
+        },
+        "place_id": "ChIJiYXV4j7KGg0RENHFjWyFwc8",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

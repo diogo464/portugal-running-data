@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alqueidão da serra, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alqueidão da Serra",
+            "short_name": "Alqueidão da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alqueidão da Serra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6283639,
+              "lng": -8.7156029
+            },
+            "southwest": {
+              "lat": 39.563249,
+              "lng": -8.798904499999999
+            }
+          },
+          "location": {
+            "lat": 39.616726,
+            "lng": -8.7824046
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6283639,
+              "lng": -8.7156029
+            },
+            "southwest": {
+              "lat": 39.563249,
+              "lng": -8.798904499999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJOdxxi1qeGA0RxPWCXlpQRPg",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Leiria, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9654263,
+              "lng": -8.6233352
+            },
+            "southwest": {
+              "lat": 39.6368745,
+              "lng": -8.968165899999999
+            }
+          },
+          "location": {
+            "lat": 39.7709532,
+            "lng": -8.7921836
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9654263,
+              "lng": -8.6233352
+            },
+            "southwest": {
+              "lat": 39.6368745,
+              "lng": -8.968165899999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJP4BUVo9yIg0RADaQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

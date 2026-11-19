@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão multiusos de rio maior (recinto da frimor), rio maior, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rio Maior, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.3403806,
+            "lng": -8.9314182
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.34174438029149,
+              "lng": -8.929978869708497
+            },
+            "southwest": {
+              "lat": 39.3390464197085,
+              "lng": -8.932676830291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ-7vL4BG5GA0Ry1IhZGkqLuQ",
+        "plus_code": {
+          "compound_code": "83R9+5C Rio Maior, Portugal",
+          "global_code": "8CFH83R9+5C"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "shopping_mall"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

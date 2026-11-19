@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ponte 25 de abril (portagem / pragal) – meta em belém, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça da Portagem",
+            "short_name": "Praça da Portagem",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Almada",
+            "short_name": "Almada",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas",
+            "short_name": "União das freguesias de Almada, Cova da Piedade, Pragal e Cacilhas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almada",
+            "short_name": "Almada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2805-030",
+            "short_name": "2805-030",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça da Portagem, 2805-030 Almada, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6759632,
+            "lng": -9.1739873
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.67731218029149,
+              "lng": -9.172638319708499
+            },
+            "southwest": {
+              "lat": 38.6746142197085,
+              "lng": -9.175336280291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ2XM-jts0GQ0R2vbV9Lpi7FM",
+        "plus_code": {
+          "compound_code": "MRGG+9C Almada, Portugal",
+          "global_code": "8CCGMRGG+9C"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

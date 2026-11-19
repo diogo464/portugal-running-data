@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "milheirós de poiares, santa maria da feira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Milheiros de Poiares",
+            "short_name": "Milheiros de Poiares",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Milheirós de Poiares",
+            "short_name": "Milheirós de Poiares",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3700-738",
+            "short_name": "3700-738",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Milheiros de Poiares, 3700-738 Santa Maria da Feira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.9224008,
+            "lng": -8.4688158
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9237497802915,
+              "lng": -8.467466819708497
+            },
+            "southwest": {
+              "lat": 40.9210518197085,
+              "lng": -8.470164780291501
+            }
+          }
+        },
+        "place_id": "ChIJCfHfc3F_Iw0RVTrry3cYqSE",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

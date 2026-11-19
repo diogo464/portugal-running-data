@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "macinhata do vouga, águeda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Macinhata do Vouga",
+            "short_name": "Macinhata do Vouga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Macinhata do Vouga, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6942905,
+              "lng": -8.3729367
+            },
+            "southwest": {
+              "lat": 40.6351406,
+              "lng": -8.4811774
+            }
+          },
+          "location": {
+            "lat": 40.6521444,
+            "lng": -8.458072500000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6942905,
+              "lng": -8.3729367
+            },
+            "southwest": {
+              "lat": 40.6351406,
+              "lng": -8.4811774
+            }
+          }
+        },
+        "place_id": "ChIJUxX098N0Iw0R0FmQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Macinhata do Vouga",
+            "short_name": "Macinhata do Vouga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Macinhata do Vouga",
+            "short_name": "Macinhata do Vouga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Macinhata do Vouga, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.6521444,
+            "lng": -8.458072500000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6534933802915,
+              "lng": -8.4567235197085
+            },
+            "southwest": {
+              "lat": 40.6507954197085,
+              "lng": -8.459421480291505
+            }
+          }
+        },
+        "place_id": "ChIJjxo8jzJ1Iw0RwIxnD7axsbc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

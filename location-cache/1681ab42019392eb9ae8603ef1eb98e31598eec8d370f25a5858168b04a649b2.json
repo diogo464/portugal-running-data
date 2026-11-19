@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque de nossa senhora dos milagres, são joão da madeira, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque de Nossa Senhora dos Milagres",
+            "short_name": "Parque de Nossa Sra. dos Milagres",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São João da Madeira",
+            "short_name": "São João da Madeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João da Madeira",
+            "short_name": "São João da Madeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João da Madeira",
+            "short_name": "São João da Madeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque de Nossa Sra. dos Milagres, São João da Madeira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.8896734,
+              "lng": -8.4852755
+            },
+            "southwest": {
+              "lat": 40.8880246,
+              "lng": -8.4873335
+            }
+          },
+          "location": {
+            "lat": 40.8891007,
+            "lng": -8.4864941
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8901979802915,
+              "lng": -8.484955519708498
+            },
+            "southwest": {
+              "lat": 40.8875000197085,
+              "lng": -8.4876534802915
+            }
+          }
+        },
+        "place_id": "ChIJ4SaAmv-BIw0Rnz3V9muNY28",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

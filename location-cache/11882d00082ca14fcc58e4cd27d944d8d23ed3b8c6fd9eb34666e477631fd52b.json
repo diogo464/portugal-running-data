@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo desportivo marques veloso, são pedro do sul, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "CM1224",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Carvalhais",
+            "short_name": "Carvalhais",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Carvalhais e Candal",
+            "short_name": "União das freguesias de Carvalhais e Candal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Pedro do Sul",
+            "short_name": "São Pedro do Sul",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3660",
+            "short_name": "3660",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "CM1224, 3660 Carvalhais, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.78717,
+            "lng": -8.1117232
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.78843508029149,
+              "lng": -8.110636169708497
+            },
+            "southwest": {
+              "lat": 40.7857371197085,
+              "lng": -8.113334130291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJwbMHZglDIw0RGbCErh30dhg",
+        "plus_code": {
+          "compound_code": "QVPQ+V8 Carvalhais, Portugal",
+          "global_code": "8CGHQVPQ+V8"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fontinha, águeda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fontinha",
+            "short_name": "Fontinha",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Trofa, Segadães e Lamas do Vouga",
+            "short_name": "União das freguesias de Trofa, Segadães e Lamas do Vouga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fontinha, Águeda, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.6044866,
+            "lng": -8.499241
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6058355802915,
+              "lng": -8.497892019708496
+            },
+            "southwest": {
+              "lat": 40.60313761970851,
+              "lng": -8.500589980291501
+            }
+          }
+        },
+        "place_id": "ChIJo908womgIw0RMz5Iesf0YFM",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

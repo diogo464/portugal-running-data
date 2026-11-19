@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia do meco, sesimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia do Meco",
+            "short_name": "Praia do Meco",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "EM561",
+            "short_name": "EM561",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sesimbra (Castelo)",
+            "short_name": "Sesimbra (Castelo)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sesimbra",
+            "short_name": "Sesimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praia do Meco, EM561, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.4891115,
+            "lng": -9.1838424
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.4891115,
+              "lng": -9.1760368
+            },
+            "southwest": {
+              "lat": 38.4833656,
+              "lng": -9.1838424
+            }
+          }
+        },
+        "place_id": "ChIJM7z1hDFNGQ0RNf1W32BKekM",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

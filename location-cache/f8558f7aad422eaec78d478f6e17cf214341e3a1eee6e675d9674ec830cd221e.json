@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arcos de valdevez, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arcos de Valdevez",
+            "short_name": "Arcos de Valdevez",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arcos de Valdevez",
+            "short_name": "Arcos de Valdevez",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Arcos de Valdevez, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.8569175,
+              "lng": -8.388854799999999
+            },
+            "southwest": {
+              "lat": 41.833793,
+              "lng": -8.4281104
+            }
+          },
+          "location": {
+            "lat": 41.8458289,
+            "lng": -8.419221300000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8569175,
+              "lng": -8.388854799999999
+            },
+            "southwest": {
+              "lat": 41.833793,
+              "lng": -8.4281104
+            }
+          }
+        },
+        "place_id": "ChIJ1_xGolAJJQ0RU5yLJPgiDi4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

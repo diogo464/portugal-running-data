@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ponta delgada, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ponta Delgada",
+            "short_name": "Ponta Delgada",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Miguel",
+            "short_name": "São Miguel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ponta Delgada, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.7572799,
+              "lng": -25.6432217
+            },
+            "southwest": {
+              "lat": 37.732431,
+              "lng": -25.7138777
+            }
+          },
+          "location": {
+            "lat": 37.7394207,
+            "lng": -25.6686725
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.7572799,
+              "lng": -25.6432217
+            },
+            "southwest": {
+              "lat": 37.732431,
+              "lng": -25.7138777
+            }
+          }
+        },
+        "place_id": "ChIJlw6wdswqQwsRFsRvTvKAVXY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

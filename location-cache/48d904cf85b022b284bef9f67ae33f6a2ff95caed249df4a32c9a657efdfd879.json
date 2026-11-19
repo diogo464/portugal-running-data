@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque do rio (avenida de lourosa), santa maria da feira, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Lourosa",
+            "short_name": "Av. Lourosa",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Lourosa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9919938,
+              "lng": -8.539144
+            },
+            "southwest": {
+              "lat": 40.9775261,
+              "lng": -8.5652343
+            }
+          },
+          "location": {
+            "lat": 40.9810275,
+            "lng": -8.550881
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9919938,
+              "lng": -8.539144
+            },
+            "southwest": {
+              "lat": 40.9775261,
+              "lng": -8.5652343
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJfQ3CmT9_JA0RwKIJtqujsqI",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

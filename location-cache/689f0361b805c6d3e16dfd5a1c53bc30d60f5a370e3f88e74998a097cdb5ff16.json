@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "viena, áustria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Viena",
+            "short_name": "Viena",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vienna",
+            "short_name": "Vienna",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viena",
+            "short_name": "Viena",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Áustria",
+            "short_name": "AT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Viena, Áustria",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 48.322563,
+              "lng": 16.5774545
+            },
+            "southwest": {
+              "lat": 48.1179032,
+              "lng": 16.1818304
+            }
+          },
+          "location": {
+            "lat": 48.20806959999999,
+            "lng": 16.3713095
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 48.322563,
+              "lng": 16.5774545
+            },
+            "southwest": {
+              "lat": 48.1179032,
+              "lng": 16.1818304
+            }
+          }
+        },
+        "place_id": "ChIJn8o2UZ4HbUcRRluiUYrlwv0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "matosinhos, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Matosinhos",
+            "short_name": "Matosinhos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Matosinhos e Leça da Palmeira",
+            "short_name": "União das Freguesias de Matosinhos e Leça da Palmeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Matosinhos",
+            "short_name": "Matosinhos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Matosinhos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1957375,
+              "lng": -8.6644609
+            },
+            "southwest": {
+              "lat": 41.17149,
+              "lng": -8.7057392
+            }
+          },
+          "location": {
+            "lat": 41.182863,
+            "lng": -8.688951
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1957375,
+              "lng": -8.6644609
+            },
+            "southwest": {
+              "lat": 41.17149,
+              "lng": -8.7057392
+            }
+          }
+        },
+        "place_id": "ChIJi0gLpZ1oJA0R0DiQ5L3rAAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

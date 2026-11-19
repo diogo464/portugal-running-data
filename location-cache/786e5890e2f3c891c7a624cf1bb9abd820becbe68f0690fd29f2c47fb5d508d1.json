@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "montemor-o-velho, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Montemor-o-Velho",
+            "short_name": "Montemor-o-Velho",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Montemor-o-Velho e Gatões",
+            "short_name": "União das freguesias de Montemor-o-Velho e Gatões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montemor-o-Velho",
+            "short_name": "Montemor-o-Velho",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Montemor-o-Velho, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2247152,
+              "lng": -8.6170083
+            },
+            "southwest": {
+              "lat": 40.1490812,
+              "lng": -8.7112239
+            }
+          },
+          "location": {
+            "lat": 40.1778313,
+            "lng": -8.6812291
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2247152,
+              "lng": -8.6170083
+            },
+            "southwest": {
+              "lat": 40.1490812,
+              "lng": -8.7112239
+            }
+          }
+        },
+        "place_id": "ChIJJXc86jJOIg0RId6vdwipsas",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

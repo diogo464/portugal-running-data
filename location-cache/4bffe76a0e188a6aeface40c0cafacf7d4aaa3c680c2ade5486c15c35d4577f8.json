@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede do gcdr bairrense, ourém, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "nº 140",
+            "short_name": "nº 140",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Beco do Clube",
+            "short_name": "Beco do Clube",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nossa Senhora das Misericórdias",
+            "short_name": "Nossa Senhora das Misericórdias",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2490-223",
+            "short_name": "2490-223",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Beco do Clube nº 140, 2490-223 Ourém, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.57547780000001,
+            "lng": -8.5887313
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.57671353029151,
+              "lng": -8.587450269708498
+            },
+            "southwest": {
+              "lat": 39.57401556970851,
+              "lng": -8.5901482302915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJhTy4HAyEGA0Ro7ynjw69Bi0",
+        "plus_code": {
+          "compound_code": "HCG6+5G Ourém, Portugal",
+          "global_code": "8CFHHCG6+5G"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

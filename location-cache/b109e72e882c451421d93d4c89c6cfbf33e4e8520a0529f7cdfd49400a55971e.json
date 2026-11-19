@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila ruiva, guarda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Ruiva",
+            "short_name": "Vila Ruiva",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fornos de Algodres",
+            "short_name": "Fornos de Algodres",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Juncais, Vila Ruiva e Vila Soeiro do Chão",
+            "short_name": "União das Freguesias de Juncais, Vila Ruiva e Vila Soeiro do Chão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fornos de Algodres",
+            "short_name": "Fornos de Algodres",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Ruiva, Fornos de Algodres, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.5696296,
+            "lng": -7.5151947
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5709785802915,
+              "lng": -7.513845719708498
+            },
+            "southwest": {
+              "lat": 40.5682806197085,
+              "lng": -7.516543680291502
+            }
+          }
+        },
+        "place_id": "ChIJrc2zwlzDPA0RQSrLPnOMzf8",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

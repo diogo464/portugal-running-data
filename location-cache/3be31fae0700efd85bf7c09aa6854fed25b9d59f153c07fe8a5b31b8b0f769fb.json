@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "baltar, paredes",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Baltar",
+            "short_name": "Baltar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Baltar",
+            "short_name": "Baltar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Baltar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2065202,
+              "lng": -8.3665618
+            },
+            "southwest": {
+              "lat": 41.1707223,
+              "lng": -8.4095813
+            }
+          },
+          "location": {
+            "lat": 41.1927238,
+            "lng": -8.3882625
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2065202,
+              "lng": -8.3665618
+            },
+            "southwest": {
+              "lat": 41.1707223,
+              "lng": -8.4095813
+            }
+          }
+        },
+        "place_id": "ChIJ-feuA8-OJA0R0POQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Baltar",
+            "short_name": "Baltar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Baltar",
+            "short_name": "Baltar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Baltar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2065202,
+              "lng": -8.366562199999999
+            },
+            "southwest": {
+              "lat": 41.1707223,
+              "lng": -8.4095813
+            }
+          },
+          "location": {
+            "lat": 41.1927182,
+            "lng": -8.3882792
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2065202,
+              "lng": -8.366562199999999
+            },
+            "southwest": {
+              "lat": 41.1707223,
+              "lng": -8.4095813
+            }
+          }
+        },
+        "place_id": "ChIJyemBnNuOJA0RyKH6EH3zM4g",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

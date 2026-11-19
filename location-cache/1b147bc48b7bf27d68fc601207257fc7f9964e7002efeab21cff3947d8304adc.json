@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arouca, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arouca",
+            "short_name": "Arouca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arouca",
+            "short_name": "Arouca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arouca",
+            "short_name": "Arouca",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Arouca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9505397,
+              "lng": -8.2143892
+            },
+            "southwest": {
+              "lat": 40.9156415,
+              "lng": -8.2636947
+            }
+          },
+          "location": {
+            "lat": 40.9312766,
+            "lng": -8.237704899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9505397,
+              "lng": -8.2143892
+            },
+            "southwest": {
+              "lat": 40.9156415,
+              "lng": -8.2636947
+            }
+          }
+        },
+        "place_id": "ChIJS0RQwMdjIw0RB3J692DS57o",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

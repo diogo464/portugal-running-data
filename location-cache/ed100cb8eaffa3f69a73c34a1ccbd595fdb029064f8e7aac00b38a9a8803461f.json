@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são miguel do rio torto, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de São Miguel do Rio Torto e Rossio ao Sul do Tejo",
+            "short_name": "União das freguesias de São Miguel do Rio Torto e Rossio ao Sul do Tejo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Abrantes",
+            "short_name": "Abrantes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de São Miguel do Rio Torto e Rossio ao Sul do Tejo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4562106,
+              "lng": -8.1499644
+            },
+            "southwest": {
+              "lat": 39.3622754,
+              "lng": -8.261593099999999
+            }
+          },
+          "location": {
+            "lat": 39.4270098,
+            "lng": -8.2102658
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4562106,
+              "lng": -8.1499644
+            },
+            "southwest": {
+              "lat": 39.3622754,
+              "lng": -8.261593099999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJL8w3qYxrGA0Rpv81hTUKBg8",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santarém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.5568946
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.899447499999999
+            }
+          },
+          "location": {
+            "lat": 39.2848804,
+            "lng": -8.704075
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.5568946
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.899447499999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJw7IlYcvsGA0RYDqQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

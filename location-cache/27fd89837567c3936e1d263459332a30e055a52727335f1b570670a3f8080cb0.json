@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "canas de senhorim, nelas, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Canas de Senhorim",
+            "short_name": "Canas de Senhorim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nelas",
+            "short_name": "Nelas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Canas de Senhorim, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5320527,
+              "lng": -7.862940000000001
+            },
+            "southwest": {
+              "lat": 40.4691621,
+              "lng": -7.939032399999999
+            }
+          },
+          "location": {
+            "lat": 40.5016208,
+            "lng": -7.8993756
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5320527,
+              "lng": -7.862940000000001
+            },
+            "southwest": {
+              "lat": 40.4691621,
+              "lng": -7.939032399999999
+            }
+          }
+        },
+        "place_id": "ChIJHyGQ4EMuIw0RoDGR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

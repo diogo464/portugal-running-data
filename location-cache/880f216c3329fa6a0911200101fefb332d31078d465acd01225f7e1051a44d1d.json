@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "request": {
+    "address": "bradfield park (harbour bridge) / sydney opera house, sidney, austrália, au",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Bradfield Park",
+            "short_name": "Bradfield Park",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Alfred Street South",
+            "short_name": "Alfred St S",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Milsons Point",
+            "short_name": "Milsons Point",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "North Sydney Council",
+            "short_name": "North Sydney",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "New South Wales",
+            "short_name": "NSW",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Austrália",
+            "short_name": "AU",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2061",
+            "short_name": "2061",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Bradfield Park, Alfred St S, Milsons Point NSW 2061, Austrália",
+        "geometry": {
+          "location": {
+            "lat": -33.84832000000001,
+            "lng": 151.2121812
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": -33.8471406697085,
+              "lng": 151.2140485302915
+            },
+            "southwest": {
+              "lat": -33.8498386302915,
+              "lng": 151.2113505697085
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJbXkvgIquEmsR8Ofx-Wh9AQ8",
+        "plus_code": {
+          "compound_code": "5626+MV Milsons Point NSW, Austrália",
+          "global_code": "4RRH5626+MV"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Ponte da Baía de Sydney",
+            "short_name": "Ponte da Baía de Sydney",
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Sydney Harbour Bridge",
+            "short_name": "Sydney Hbr Brg",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sydney",
+            "short_name": "Sydney",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sydney Harbour Area",
+            "short_name": "Sydney Harbour Area",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "New South Wales",
+            "short_name": "NSW",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Austrália",
+            "short_name": "AU",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ponte da Baía de Sydney, Sydney Hbr Brg, Sydney NSW, Austrália",
+        "geometry": {
+          "location": {
+            "lat": -33.8523063,
+            "lng": 151.2107871
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": -33.8455065,
+              "lng": 151.2126123
+            },
+            "southwest": {
+              "lat": -33.8594565,
+              "lng": 151.2061592
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ49XqJV2uEmsRPsTAF7eOlGg",
+        "plus_code": {
+          "compound_code": "46X6+38 Cidade de Sydney Nova Gales do Sul, Austrália",
+          "global_code": "4RRH46X6+38"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Bennelong Point",
+            "short_name": "Bennelong Point",
+            "types": [
+              "subpremise"
+            ]
+          },
+          {
+            "long_name": "Sydney",
+            "short_name": "Sydney",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "City of Sydney",
+            "short_name": "City of Sydney",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "New South Wales",
+            "short_name": "NSW",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Austrália",
+            "short_name": "AU",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2000",
+            "short_name": "2000",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Bennelong Point, Sydney NSW 2000, Austrália",
+        "geometry": {
+          "location": {
+            "lat": -33.8567844,
+            "lng": 151.2152967
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": -33.85646721970851,
+              "lng": 151.2157862302915
+            },
+            "southwest": {
+              "lat": -33.85916518029151,
+              "lng": 151.2130882697085
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ3S-JXmauEmsRUcIaWtf4MzE",
+        "plus_code": {
+          "compound_code": "46V8+74 Cidade de Sydney Nova Gales do Sul, Austrália",
+          "global_code": "4RRH46V8+74"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

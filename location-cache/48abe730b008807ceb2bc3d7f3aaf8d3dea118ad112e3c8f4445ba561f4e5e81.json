@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro comunitário de santa catarina, alcácer do sal, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Catarina",
+            "short_name": "Santa Catarina",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alcácer do Sal (Santa Maria do Castelo e Santiago) e Santa Susana",
+            "short_name": "União das freguesias de Alcácer do Sal (Santa Maria do Castelo e Santiago) e Santa Susana",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcácer do Sal",
+            "short_name": "Alcácer do Sal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Catarina, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.396869,
+            "lng": -8.4302689
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.39821798029149,
+              "lng": -8.428919919708497
+            },
+            "southwest": {
+              "lat": 38.3955200197085,
+              "lng": -8.431617880291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJQVpzpwSBGQ0RZ-VZokpqNgs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

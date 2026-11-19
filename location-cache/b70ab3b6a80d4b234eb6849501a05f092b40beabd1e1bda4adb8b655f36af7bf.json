@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "buarcos, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Buarcos",
+            "short_name": "Buarcos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Buarcos",
+            "short_name": "Buarcos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Buarcos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2009616,
+              "lng": -8.850667399999999
+            },
+            "southwest": {
+              "lat": 40.1552077,
+              "lng": -8.9092437
+            }
+          },
+          "location": {
+            "lat": 40.1681559,
+            "lng": -8.8814631
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2009616,
+              "lng": -8.850667399999999
+            },
+            "southwest": {
+              "lat": 40.1552077,
+              "lng": -8.9092437
+            }
+          }
+        },
+        "place_id": "ChIJQ_vf0K43Ig0REZ0zjq_MsGM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

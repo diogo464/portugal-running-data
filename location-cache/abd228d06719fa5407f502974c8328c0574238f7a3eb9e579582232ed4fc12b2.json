@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "viana do alentejo, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Viana do Alentejo",
+            "short_name": "Viana do Alentejo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Alentejo",
+            "short_name": "Viana do Alentejo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Alentejo",
+            "short_name": "Viana do Alentejo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Viana do Alentejo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.3843423,
+              "lng": -7.908556000000001
+            },
+            "southwest": {
+              "lat": 38.2995108,
+              "lng": -8.111488999999999
+            }
+          },
+          "location": {
+            "lat": 38.3341493,
+            "lng": -8.0038406
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.3843423,
+              "lng": -7.908556000000001
+            },
+            "southwest": {
+              "lat": 38.2995108,
+              "lng": -8.111488999999999
+            }
+          }
+        },
+        "place_id": "ChIJ5eStrQEdGg0ReJzgnpAtxqM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

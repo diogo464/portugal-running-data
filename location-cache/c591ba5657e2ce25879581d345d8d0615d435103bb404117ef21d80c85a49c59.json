@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aljezur, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Aljezur",
+            "short_name": "Aljezur",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aljezur",
+            "short_name": "Aljezur",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aljezur",
+            "short_name": "Aljezur",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Aljezur, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.3501375,
+              "lng": -8.784701
+            },
+            "southwest": {
+              "lat": 37.2823245,
+              "lng": -8.8787191
+            }
+          },
+          "location": {
+            "lat": 37.3165392,
+            "lng": -8.799053599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.3501375,
+              "lng": -8.784701
+            },
+            "southwest": {
+              "lat": 37.2823245,
+              "lng": -8.8787191
+            }
+          }
+        },
+        "place_id": "ChIJw4QJoFMVGw0Rxg_DN39zeBA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Aljezur",
+            "short_name": "Aljezur",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Aljezur, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.4429479,
+              "lng": -8.6741453
+            },
+            "southwest": {
+              "lat": 37.1494691,
+              "lng": -8.9187093
+            }
+          },
+          "location": {
+            "lat": 37.2887782,
+            "lng": -8.814226399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.4429479,
+              "lng": -8.6741453
+            },
+            "southwest": {
+              "lat": 37.1494691,
+              "lng": -8.9187093
+            }
+          }
+        },
+        "place_id": "ChIJ1YFJM30VGw0RODvcls8YNUA",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

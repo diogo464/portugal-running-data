@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mosteirô, santa maria da feira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mosteirô",
+            "short_name": "Mosteirô",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União de freguesias de São Miguel de Souto e Mosteirô",
+            "short_name": "União de freguesias de São Miguel de Souto e Mosteirô",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mosteirô, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9057414,
+              "lng": -8.5120861
+            },
+            "southwest": {
+              "lat": 40.88943630000001,
+              "lng": -8.5446153
+            }
+          },
+          "location": {
+            "lat": 40.9003851,
+            "lng": -8.526725899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9057414,
+              "lng": -8.5120861
+            },
+            "southwest": {
+              "lat": 40.88943630000001,
+              "lng": -8.5446153
+            }
+          }
+        },
+        "place_id": "ChIJDQScgZ2BIw0RMHKCRYtiWYw",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

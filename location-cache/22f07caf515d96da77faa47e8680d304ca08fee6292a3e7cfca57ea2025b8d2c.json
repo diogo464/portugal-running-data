@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tábua, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tábua",
+            "short_name": "Tábua",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tábua",
+            "short_name": "Tábua",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tábua",
+            "short_name": "Tábua",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tábua, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3886337,
+              "lng": -7.9791699
+            },
+            "southwest": {
+              "lat": 40.33590640000001,
+              "lng": -8.066957
+            }
+          },
+          "location": {
+            "lat": 40.3656384,
+            "lng": -8.0356087
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3886337,
+              "lng": -7.9791699
+            },
+            "southwest": {
+              "lat": 40.33590640000001,
+              "lng": -8.066957
+            }
+          }
+        },
+        "place_id": "ChIJPToE-V0nIw0R4K2Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

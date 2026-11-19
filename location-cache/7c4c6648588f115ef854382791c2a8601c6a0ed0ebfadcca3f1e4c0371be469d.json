@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ansiães, amarante, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ansiães",
+            "short_name": "Ansiães",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amarante",
+            "short_name": "Amarante",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ansiães, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2871787,
+              "lng": -7.8940469
+            },
+            "southwest": {
+              "lat": 41.2216488,
+              "lng": -7.9673242
+            }
+          },
+          "location": {
+            "lat": 41.2505318,
+            "lng": -7.9562064
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2871787,
+              "lng": -7.8940469
+            },
+            "southwest": {
+              "lat": 41.2216488,
+              "lng": -7.9673242
+            }
+          }
+        },
+        "place_id": "ChIJOQ7vDzq3JA0RwOeQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

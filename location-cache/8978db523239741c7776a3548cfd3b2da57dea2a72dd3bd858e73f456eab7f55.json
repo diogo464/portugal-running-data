@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida vasco da gama, sines, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Vasco da Gama",
+            "short_name": "Av. Vasco da Gama",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sines",
+            "short_name": "Sines",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sines",
+            "short_name": "Sines",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sines",
+            "short_name": "Sines",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Vasco da Gama, Sines, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.9556885,
+              "lng": -8.8610882
+            },
+            "southwest": {
+              "lat": 37.9493258,
+              "lng": -8.8748765
+            }
+          },
+          "location": {
+            "lat": 37.954368,
+            "lng": -8.8678836
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.9556885,
+              "lng": -8.8610882
+            },
+            "southwest": {
+              "lat": 37.9493258,
+              "lng": -8.8748765
+            }
+          }
+        },
+        "place_id": "ChIJjVSWdxGVGw0Rgc7ZucBCFQU",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

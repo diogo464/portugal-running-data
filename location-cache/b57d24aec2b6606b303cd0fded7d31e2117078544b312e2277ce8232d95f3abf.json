@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "boticas, vila real",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Boticas",
+            "short_name": "Boticas",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Boticas",
+            "short_name": "Boticas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Boticas e Granja",
+            "short_name": "Boticas e Granja",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Boticas",
+            "short_name": "Boticas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Boticas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.725325,
+              "lng": -7.637162
+            },
+            "southwest": {
+              "lat": 41.6683788,
+              "lng": -7.691407600000001
+            }
+          },
+          "location": {
+            "lat": 41.6984124,
+            "lng": -7.6710889
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.725325,
+              "lng": -7.637162
+            },
+            "southwest": {
+              "lat": 41.6683788,
+              "lng": -7.691407600000001
+            }
+          }
+        },
+        "place_id": "ChIJjzftG1rWOg0RwBuR5L3rAAU",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

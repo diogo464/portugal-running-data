@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "request": {
+    "address": "regimento de cavalaria nº 6 (rc6), rua do regimento de infantaria 8, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua do Regimento de Infantaria 8",
+            "short_name": "R. do Regimento de Infantaria 8",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga (São Vicente)",
+            "short_name": "Braga (São Vicente)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Regimento de Infantaria 8, Braga, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.5623495,
+            "lng": -8.4143435
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5644324802915,
+              "lng": -8.412854919708495
+            },
+            "southwest": {
+              "lat": 41.5617345197085,
+              "lng": -8.4155528802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJz1nvkIz-JA0Rsh8zdYvOa0E",
+        "plus_code": {
+          "compound_code": "HH6P+W7 Braga, Portugal",
+          "global_code": "8CHHHH6P+W7"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

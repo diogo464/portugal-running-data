@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "freamunde, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Freamunde",
+            "short_name": "Freamunde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Freamunde",
+            "short_name": "Freamunde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paços de Ferreira",
+            "short_name": "Paços de Ferreira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Freamunde, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.302082,
+              "lng": -8.3230874
+            },
+            "southwest": {
+              "lat": 41.2749497,
+              "lng": -8.3565908
+            }
+          },
+          "location": {
+            "lat": 41.2865608,
+            "lng": -8.338962
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.302082,
+              "lng": -8.3230874
+            },
+            "southwest": {
+              "lat": 41.2749497,
+              "lng": -8.3565908
+            }
+          }
+        },
+        "place_id": "ChIJc5FCLSWNJA0Rs83ZSvLmnnY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

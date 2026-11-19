@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ataíja de cima, aljubarrota",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ataija de Cima",
+            "short_name": "Ataija de Cima",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aljubarrota",
+            "short_name": "Aljubarrota",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ataija de Cima, Alcobaça, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.55371179999999,
+            "lng": -8.9046658
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.55506078029149,
+              "lng": -8.903316819708497
+            },
+            "southwest": {
+              "lat": 39.5523628197085,
+              "lng": -8.906014780291502
+            }
+          }
+        },
+        "place_id": "ChIJbbuF5-CjGA0RGyNAzs4rA2o",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "associação académica de santa cruz, arcozelo das maias, oliveira de frades, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Principal",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Santa Cruz",
+            "short_name": "Santa Cruz",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arcozelo das Maias",
+            "short_name": "Arcozelo das Maias",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Frades",
+            "short_name": "Oliveira de Frades",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3680-023",
+            "short_name": "3680-023",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Rua Principal, Santa Cruz, 3680-023, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7378131,
+            "lng": -8.2541756
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.73911433029149,
+              "lng": -8.252918869708497
+            },
+            "southwest": {
+              "lat": 40.73641636970849,
+              "lng": -8.255616830291501
+            }
+          }
+        },
+        "place_id": "ChIJp1g8YC9sIw0RFehzxhXD67Y",
+        "plus_code": {
+          "compound_code": "PPQW+48 Oliveira de Frades, Portugal",
+          "global_code": "8CGHPPQW+48"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

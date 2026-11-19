@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "request": {
+    "address": "covões, cantanhede",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Covões",
+            "short_name": "Covões",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Covões e Camarneira",
+            "short_name": "União das freguesias de Covões e Camarneira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cantanhede",
+            "short_name": "Cantanhede",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3060-284",
+            "short_name": "3060-284",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "3060-284 Covões, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.430089,
+            "lng": -8.609366099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.43143798029149,
+              "lng": -8.608017119708498
+            },
+            "southwest": {
+              "lat": 40.42874001970849,
+              "lng": -8.610715080291502
+            }
+          }
+        },
+        "place_id": "ChIJfbMQrf6uIw0RyWWPTfnTh5c",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Covões e Camarneira",
+            "short_name": "União das freguesias de Covões e Camarneira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cantanhede",
+            "short_name": "Cantanhede",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Covões e Camarneira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.48558269999999,
+              "lng": -8.5710738
+            },
+            "southwest": {
+              "lat": 40.3946729,
+              "lng": -8.633535499999999
+            }
+          },
+          "location": {
+            "lat": 40.430089,
+            "lng": -8.609366099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.48558269999999,
+              "lng": -8.5710738
+            },
+            "southwest": {
+              "lat": 40.3946729,
+              "lng": -8.633535499999999
+            }
+          }
+        },
+        "place_id": "ChIJb-IGy_6uIw0RDddkNhfTwHc",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

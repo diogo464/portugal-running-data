@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "gavião, portalegre, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Gavião",
+            "short_name": "Gavião",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Gavião e Atalaia",
+            "short_name": "União das freguesias de Gavião e Atalaia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gavião",
+            "short_name": "Gavião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Gavião, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4914678,
+              "lng": -7.8773739
+            },
+            "southwest": {
+              "lat": 39.4182785,
+              "lng": -8.0088943
+            }
+          },
+          "location": {
+            "lat": 39.46528,
+            "lng": -7.935946899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4914678,
+              "lng": -7.8773739
+            },
+            "southwest": {
+              "lat": 39.4182785,
+              "lng": -8.0088943
+            }
+          }
+        },
+        "place_id": "ChIJ53naffEZGA0RXZ9MzI2Nups",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

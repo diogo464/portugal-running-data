@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "bilbau, espanha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Bilbao",
+            "short_name": "Bilbao",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Biscaia",
+            "short_name": "BI",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "País Basco",
+            "short_name": "PV",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Bilbao, Biscaia, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 43.2891284,
+              "lng": -2.8943451
+            },
+            "southwest": {
+              "lat": 43.2381997,
+              "lng": -2.9771084
+            }
+          },
+          "location": {
+            "lat": 43.2633799,
+            "lng": -2.9348121
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 43.2891284,
+              "lng": -2.8943451
+            },
+            "southwest": {
+              "lat": 43.2381997,
+              "lng": -2.9771084
+            }
+          }
+        },
+        "place_id": "ChIJuYlLZidOTg0RRaaVHsSsNGU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

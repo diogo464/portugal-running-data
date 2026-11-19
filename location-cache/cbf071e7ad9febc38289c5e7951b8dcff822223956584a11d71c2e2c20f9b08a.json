@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua da sofia (partida) e praça 8 de maio (meta), coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua da Sofia",
+            "short_name": "Rua da Sofia",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Baixa Citadina",
+            "short_name": "Baixa Citadina",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+            "short_name": "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rua da Sofia, Baixa Citadina, Coimbra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2149516,
+              "lng": -8.4290463
+            },
+            "southwest": {
+              "lat": 40.2112935,
+              "lng": -8.4324737
+            }
+          },
+          "location": {
+            "lat": 40.2130956,
+            "lng": -8.430764
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2149516,
+              "lng": -8.4290463
+            },
+            "southwest": {
+              "lat": 40.2112935,
+              "lng": -8.4324737
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJC0OwCgX5Ig0RjRnyR1lADyo",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Praça 8 de Maio",
+            "short_name": "Praça 8 de Maio",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+            "short_name": "União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praça 8 de Maio, Coimbra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.211521,
+              "lng": -8.4290463
+            },
+            "southwest": {
+              "lat": 40.2105689,
+              "lng": -8.4296461
+            }
+          },
+          "location": {
+            "lat": 40.211032,
+            "lng": -8.4291283
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2123939302915,
+              "lng": -8.427997219708496
+            },
+            "southwest": {
+              "lat": 40.2096959697085,
+              "lng": -8.430695180291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJJ-ljVg_5Ig0Rd2Era9yudPI",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

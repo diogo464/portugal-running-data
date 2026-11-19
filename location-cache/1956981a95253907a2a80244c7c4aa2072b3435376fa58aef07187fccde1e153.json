@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "bajouca, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Bajouca",
+            "short_name": "Bajouca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bajouca",
+            "short_name": "Bajouca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Bajouca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9150855,
+              "lng": -8.7549349
+            },
+            "southwest": {
+              "lat": 39.8714512,
+              "lng": -8.8055376
+            }
+          },
+          "location": {
+            "lat": 39.8896745,
+            "lng": -8.7756556
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9150855,
+              "lng": -8.7549349
+            },
+            "southwest": {
+              "lat": 39.8714512,
+              "lng": -8.8055376
+            }
+          }
+        },
+        "place_id": "ChIJ05FyTYFrIg0Rhl9dqLmGL-k",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Bajouca",
+            "short_name": "Bajouca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bajouca",
+            "short_name": "Bajouca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Bajouca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9150855,
+              "lng": -8.7549349
+            },
+            "southwest": {
+              "lat": 39.8714512,
+              "lng": -8.8055376
+            }
+          },
+          "location": {
+            "lat": 39.8983205,
+            "lng": -8.7868064
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9150855,
+              "lng": -8.7549349
+            },
+            "southwest": {
+              "lat": 39.8714512,
+              "lng": -8.8055376
+            }
+          }
+        },
+        "place_id": "ChIJjz-xk3dsIg0RAMGQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

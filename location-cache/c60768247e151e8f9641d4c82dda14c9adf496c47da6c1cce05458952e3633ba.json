@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cscd de alforzemel, alforzemel, almoster, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alforgemel",
+            "short_name": "Alforgemel",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almoster",
+            "short_name": "Almoster",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alforgemel, Santarém, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.2384636,
+            "lng": -8.833218
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2398125802915,
+              "lng": -8.831869019708499
+            },
+            "southwest": {
+              "lat": 39.2371146197085,
+              "lng": -8.834566980291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJMzTuIQHqGA0RwM1_T8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

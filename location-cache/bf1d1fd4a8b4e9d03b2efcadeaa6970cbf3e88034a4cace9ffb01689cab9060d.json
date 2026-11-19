@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rio mau, penafiel",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rio Mau",
+            "short_name": "Rio Mau",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rio Mau, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.08254,
+              "lng": -8.346189899999999
+            },
+            "southwest": {
+              "lat": 41.0448067,
+              "lng": -8.380305600000002
+            }
+          },
+          "location": {
+            "lat": 41.0530542,
+            "lng": -8.3674684
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.08254,
+              "lng": -8.346189899999999
+            },
+            "southwest": {
+              "lat": 41.0448067,
+              "lng": -8.380305600000002
+            }
+          }
+        },
+        "place_id": "ChIJS_ay_XmEJA0RgPeQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rio Mau",
+            "short_name": "Rio Mau",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Mau",
+            "short_name": "Rio Mau",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rio Mau, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.0530542,
+            "lng": -8.3674684
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0544031802915,
+              "lng": -8.366119419708497
+            },
+            "southwest": {
+              "lat": 41.0517052197085,
+              "lng": -8.368817380291501
+            }
+          }
+        },
+        "place_id": "ChIJbToVOYmDJA0RQtcmn0SwnGQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

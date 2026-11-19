@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "óbidos, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Óbidos",
+            "short_name": "Óbidos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria, São Pedro e Sobral da Lagoa",
+            "short_name": "Santa Maria, São Pedro e Sobral da Lagoa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Município do Óbidos",
+            "short_name": "Município do Óbidos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Óbidos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4048989,
+              "lng": -9.124568499999999
+            },
+            "southwest": {
+              "lat": 39.3319929,
+              "lng": -9.2069695
+            }
+          },
+          "location": {
+            "lat": 39.3572399,
+            "lng": -9.1578614
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4048989,
+              "lng": -9.124568499999999
+            },
+            "southwest": {
+              "lat": 39.3319929,
+              "lng": -9.2069695
+            }
+          }
+        },
+        "place_id": "ChIJxd4e7560GA0RsztNs4piChc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

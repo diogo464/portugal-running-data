@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "freixianda, ourém, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Freixianda",
+            "short_name": "Freixianda",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Freixianda, Ribeira do Fárrio e Formigais",
+            "short_name": "União das freguesias de Freixianda, Ribeira do Fárrio e Formigais",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Freixianda, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8385566,
+              "lng": -8.450368
+            },
+            "southwest": {
+              "lat": 39.7224795,
+              "lng": -8.5089015
+            }
+          },
+          "location": {
+            "lat": 39.7600151,
+            "lng": -8.4591425
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8385566,
+              "lng": -8.450368
+            },
+            "southwest": {
+              "lat": 39.7224795,
+              "lng": -8.5089015
+            }
+          }
+        },
+        "place_id": "ChIJnawGZzmHIg0RiVPb5qiYIqY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

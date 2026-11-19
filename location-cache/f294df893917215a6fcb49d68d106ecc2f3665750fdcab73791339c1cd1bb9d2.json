@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova de cerveira, vila nova de castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Largo de São Sebastião",
+            "short_name": "Largo de São Sebastião",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Cerveira",
+            "short_name": "Vila Nova de Cerveira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vila Nova de Cerveira e Lovelhe",
+            "short_name": "União das freguesias de Vila Nova de Cerveira e Lovelhe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Cerveira",
+            "short_name": "Vila Nova de Cerveira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4920-264",
+            "short_name": "4920-264",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo de São Sebastião 1, 4920-264 Vila Nova de Cerveira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.9403171,
+            "lng": -8.744597500000001
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.9417170302915,
+              "lng": -8.742966469708499
+            },
+            "southwest": {
+              "lat": 41.93901906970851,
+              "lng": -8.745664430291503
+            }
+          }
+        },
+        "place_id": "ChIJC6WvUX6WJQ0ReDY7XAdkLHU",
+        "plus_code": {
+          "compound_code": "W7R4+45 Vila Nova de Cerveira, Portugal",
+          "global_code": "8CHHW7R4+45"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

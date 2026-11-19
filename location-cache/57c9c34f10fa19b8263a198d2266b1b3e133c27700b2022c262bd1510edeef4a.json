@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rio tinto, gondomar, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rio Tinto",
+            "short_name": "Rio Tinto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Tinto",
+            "short_name": "Rio Tinto",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gondomar",
+            "short_name": "Gondomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rio Tinto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.197625,
+              "lng": -8.5357323
+            },
+            "southwest": {
+              "lat": 41.1563463,
+              "lng": -8.5832974
+            }
+          },
+          "location": {
+            "lat": 41.1736409,
+            "lng": -8.555323399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.197625,
+              "lng": -8.5357323
+            },
+            "southwest": {
+              "lat": 41.1563463,
+              "lng": -8.5832974
+            }
+          }
+        },
+        "place_id": "ChIJURMvMpNjJA0RdB0UUt2CNWo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "request": {
+    "address": "carapelhos, mira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4627393,
+              "lng": -8.687094499999999
+            },
+            "southwest": {
+              "lat": 40.3710037,
+              "lng": -8.785450599999999
+            }
+          },
+          "location": {
+            "lat": 40.4287977,
+            "lng": -8.738126099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4627393,
+              "lng": -8.687094499999999
+            },
+            "southwest": {
+              "lat": 40.3710037,
+              "lng": -8.785450599999999
+            }
+          }
+        },
+        "place_id": "ChIJ48CixzGxIw0RZxIi4ZpGt9g",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Carapelhos",
+            "short_name": "Carapelhos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Carapelhos",
+            "short_name": "Carapelhos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3070-617",
+            "short_name": "3070-617",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "3070-617 Carapelhos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.4400187,
+            "lng": -8.6902986
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.44136768029149,
+              "lng": -8.688949619708497
+            },
+            "southwest": {
+              "lat": 40.4386697197085,
+              "lng": -8.691647580291502
+            }
+          }
+        },
+        "place_id": "ChIJ20QLgkWwIw0RANpHWEVF_qM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

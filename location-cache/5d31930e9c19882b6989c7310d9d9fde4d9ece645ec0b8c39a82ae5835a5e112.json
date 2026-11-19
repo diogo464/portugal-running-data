@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "bombarral, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Bombarral",
+            "short_name": "Bombarral",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias do Bombarral e Vale Covo",
+            "short_name": "União das freguesias do Bombarral e Vale Covo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bombarral",
+            "short_name": "Bombarral",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Bombarral, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2864125,
+              "lng": -9.1225429
+            },
+            "southwest": {
+              "lat": 39.2115258,
+              "lng": -9.191390499999999
+            }
+          },
+          "location": {
+            "lat": 39.2680991,
+            "lng": -9.158511299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2864125,
+              "lng": -9.1225429
+            },
+            "southwest": {
+              "lat": 39.2115258,
+              "lng": -9.191390499999999
+            }
+          }
+        },
+        "place_id": "ChIJ0Sp4VB3LGA0RkNeQ5L3rAAU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alenquer, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alenquer",
+            "short_name": "Alenquer",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alenquer, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.1887145,
+              "lng": -8.918676
+            },
+            "southwest": {
+              "lat": 39.0007162,
+              "lng": -9.1638915
+            }
+          },
+          "location": {
+            "lat": 39.0927696,
+            "lng": -9.0571089
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1887145,
+              "lng": -8.918676
+            },
+            "southwest": {
+              "lat": 39.0007162,
+              "lng": -9.1638915
+            }
+          }
+        },
+        "place_id": "ChIJq5CWW1_QGA0RgDaQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

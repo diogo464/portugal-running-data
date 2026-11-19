@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cardiff castle / civic centre, cardiff, reino unido, gb",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castle St",
+            "short_name": "Castle St",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Cardiff",
+            "short_name": "Cardiff",
+            "types": [
+              "postal_town"
+            ]
+          },
+          {
+            "long_name": "Cardiff",
+            "short_name": "Cardiff",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Wales",
+            "short_name": "Wales",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Reino Unido",
+            "short_name": "GB",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "CF10 3RB",
+            "short_name": "CF10 3RB",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Castle St, Cardiff CF10 3RB, Reino Unido",
+        "geometry": {
+          "location": {
+            "lat": 51.4822313,
+            "lng": -3.1811767
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 51.48309338029149,
+              "lng": -3.179611819708498
+            },
+            "southwest": {
+              "lat": 51.48039541970849,
+              "lng": -3.182309780291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ2bdx468cbkgRc2a8GS-hBUQ",
+        "plus_code": {
+          "compound_code": "FRJ9+VG Cardiff, Reino Unido",
+          "global_code": "9C3RFRJ9+VG"
+        },
+        "types": [
+          "establishment",
+          "museum",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Cathays Park",
+            "short_name": "Cathays Park",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cardiff",
+            "short_name": "Cardiff",
+            "types": [
+              "postal_town"
+            ]
+          },
+          {
+            "long_name": "Cardiff",
+            "short_name": "Cardiff",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Wales",
+            "short_name": "Wales",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Reino Unido",
+            "short_name": "GB",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cathays Park, Cardiff, Reino Unido",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 51.4895471,
+              "lng": -3.1755208
+            },
+            "southwest": {
+              "lat": 51.4837747,
+              "lng": -3.1852198
+            }
+          },
+          "location": {
+            "lat": 51.4871056,
+            "lng": -3.1801579
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 51.4895471,
+              "lng": -3.1755208
+            },
+            "southwest": {
+              "lat": 51.4837747,
+              "lng": -3.1852198
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJYf9mbLscbkgRvSFotZ81fSs",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

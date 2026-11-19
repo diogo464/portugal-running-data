@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "casa do benfica em almodôvar, almodôvar, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Almodôvar",
+            "short_name": "Almodôvar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Almodôvar e Graça dos Padrões",
+            "short_name": "União das freguesias de Almodôvar e Graça dos Padrões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almodôvar",
+            "short_name": "Almodôvar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Almodôvar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.5988486,
+              "lng": -7.943959599999999
+            },
+            "southwest": {
+              "lat": 37.3646518,
+              "lng": -8.1662873
+            }
+          },
+          "location": {
+            "lat": 37.5117888,
+            "lng": -8.0605013
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.5988486,
+              "lng": -7.943959599999999
+            },
+            "southwest": {
+              "lat": 37.3646518,
+              "lng": -8.1662873
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJyau14hWSGg0RD3-uBvGiLUw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

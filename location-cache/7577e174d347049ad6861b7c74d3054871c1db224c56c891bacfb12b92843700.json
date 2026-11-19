@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo maior, portalegre",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Campo Maior",
+            "short_name": "Campo Maior",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Campo Maior, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.1183898,
+              "lng": -6.951130399999999
+            },
+            "southwest": {
+              "lat": 38.9058539,
+              "lng": -7.149356699999999
+            }
+          },
+          "location": {
+            "lat": 39.0441326,
+            "lng": -7.0713572
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1183898,
+              "lng": -6.951130399999999
+            },
+            "southwest": {
+              "lat": 38.9058539,
+              "lng": -7.149356699999999
+            }
+          }
+        },
+        "place_id": "ChIJJah2dMP9Fg0RpNmhiEHDYws",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

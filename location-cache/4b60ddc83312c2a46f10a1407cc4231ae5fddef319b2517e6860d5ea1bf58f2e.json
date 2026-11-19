@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia de cortegaça, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia de Cortegaça",
+            "short_name": "Praia de Cortegaça",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Cortegaça",
+            "short_name": "Cortegaça",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cortegaça",
+            "short_name": "Cortegaça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ovar",
+            "short_name": "Ovar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3885-280",
+            "short_name": "3885-280",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia de Cortegaça, 3885-280 Cortegaça, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.9419814,
+            "lng": -8.6578115
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9433303802915,
+              "lng": -8.656462519708498
+            },
+            "southwest": {
+              "lat": 40.9406324197085,
+              "lng": -8.659160480291503
+            }
+          }
+        },
+        "place_id": "ChIJWy4cSeKHIw0Rakirl0LTOoo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

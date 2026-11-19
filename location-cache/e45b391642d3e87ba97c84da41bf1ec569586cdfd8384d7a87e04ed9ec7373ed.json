@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "request": {
+    "address": "porto de leixões, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Porto de Leixões",
+            "short_name": "Porto de Leixões",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Porto de Leixões, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1827778,
+            "lng": -8.703055599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1841267802915,
+              "lng": -8.701706619708498
+            },
+            "southwest": {
+              "lat": 41.1814288197085,
+              "lng": -8.704404580291502
+            }
+          }
+        },
+        "place_id": "ChIJcwIJDihvJA0RnGFzVbnwFMA",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

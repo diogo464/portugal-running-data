@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santana, madeira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santana",
+            "short_name": "Santana",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santana",
+            "short_name": "Santana",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santana, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.8268071,
+              "lng": -16.8618315
+            },
+            "southwest": {
+              "lat": 32.7803095,
+              "lng": -16.8961206
+            }
+          },
+          "location": {
+            "lat": 32.8051351,
+            "lng": -16.881891
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.8268071,
+              "lng": -16.8618315
+            },
+            "southwest": {
+              "lat": 32.7803095,
+              "lng": -16.8961206
+            }
+          }
+        },
+        "place_id": "ChIJa1Wtk7dnYAwRyc_mGzEhae8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

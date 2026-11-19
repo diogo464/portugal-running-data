@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arados, samora correia",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arados",
+            "short_name": "Arados",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Samora Correia",
+            "short_name": "Samora Correia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Samora Correia",
+            "short_name": "Samora Correia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Benavente",
+            "short_name": "Benavente",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Arados, Samora Correia, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.9002345,
+            "lng": -8.8427346
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.90158348029149,
+              "lng": -8.841385619708497
+            },
+            "southwest": {
+              "lat": 38.8988855197085,
+              "lng": -8.844083580291501
+            }
+          }
+        },
+        "place_id": "ChIJRVrnMAIiGQ0RQOYDvzdYlSA",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

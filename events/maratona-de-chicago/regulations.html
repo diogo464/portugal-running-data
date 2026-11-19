@@ -1,0 +1,1362 @@
+<!doctype html>
+<html class="no-js scroll-smooth motion-reduce:scroll-auto" lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<script>
+	(function () {
+		window.disableHubSpotCookieBanner = true;
+		window._hsq = window._hsq || [];
+		window._hsp = window._hsp || [];
+
+		var SCC_HUBSPOT_ANALYTICS_CATEGORY = 'C0002';
+		var SCC_HUBSPOT_FUNCTIONAL_CATEGORY = 'C0003';
+		var SCC_HUBSPOT_MARKETING_CATEGORY = 'C0004';
+
+		function hasOneTrustCategory(categoryId) {
+			var activeGroups = window.OnetrustActiveGroups || '';
+
+			return activeGroups.indexOf(',' + categoryId + ',') !== -1
+				|| activeGroups.indexOf(categoryId) !== -1;
+		}
+
+		function deleteCookie(name) {
+			var hostnameParts = window.location.hostname.split('.');
+			var domains = [
+				window.location.hostname,
+				'.' + window.location.hostname,
+			];
+
+			if (hostnameParts.length >= 2) {
+				domains.push('.' + hostnameParts.slice(-2).join('.'));
+			}
+
+			domains.forEach(function (domain) {
+				document.cookie = name + '=; Max-Age=0; path=/; domain=' + domain;
+				document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=' + domain;
+			});
+
+			document.cookie = name + '=; Max-Age=0; path=/';
+			document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+		}
+
+		function removeHubSpotTrackingCookies() {
+			[
+				'__hstc',
+				'__hssc',
+				'__hssrc',
+				'hubspotutk',
+			].forEach(deleteCookie);
+		}
+
+		function syncCookieProToHubSpot() {
+			var analyticsConsent = hasOneTrustCategory(SCC_HUBSPOT_ANALYTICS_CATEGORY);
+			var functionalityConsent = hasOneTrustCategory(SCC_HUBSPOT_FUNCTIONAL_CATEGORY);
+			var marketingConsent = hasOneTrustCategory(SCC_HUBSPOT_MARKETING_CATEGORY);
+			var allowHubSpotTracking = marketingConsent;
+
+			window._hsp.push([
+				'setHubSpotConsent',
+				{
+					analytics: analyticsConsent,
+					functionality: functionalityConsent,
+					advertisement: marketingConsent,
+				},
+			]);
+
+			if (allowHubSpotTracking) {
+				window._hsq.push(['doNotTrack', { track: true }]);
+			} else {
+				window._hsq.push(['doNotTrack']);
+				removeHubSpotTrackingCookies();
+			}
+		}
+
+		syncCookieProToHubSpot();
+
+		var existingOptanonWrapper = window.OptanonWrapper;
+
+		window.OptanonWrapper = function () {
+			if (typeof existingOptanonWrapper === 'function') {
+				existingOptanonWrapper();
+			}
+
+			syncCookieProToHubSpot();
+		};
+
+		window.addEventListener('OneTrustGroupsUpdated', function () {
+			syncCookieProToHubSpot();
+		});
+	})();
+</script>
+							<script>
+				(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+				new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+				j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+				'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+				})(window,document,'script','dataLayer',"GTM-MQKQFFX");
+			</script>
+				<meta http-equiv="x-ua-compatible" content="ie=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="application-name" content="Bank of America Chicago Marathon"/>
+		<link rel="pingback" href="https://www.chicagomarathon.com/wp/xmlrpc.php" />
+		<link rel="apple-touch-icon-precomposed" sizes="57x57" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/apple-touch-icon-57x57.png" />
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/apple-touch-icon-114x114.png" />
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/apple-touch-icon-72x72.png" />
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/apple-touch-icon-144x144.png" />
+<link rel="apple-touch-icon-precomposed" sizes="60x60" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/apple-touch-icon-60x60.png" />
+<link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/apple-touch-icon-120x120.png" />
+<link rel="apple-touch-icon-precomposed" sizes="76x76" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/apple-touch-icon-76x76.png" />
+<link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/apple-touch-icon-152x152.png" />
+<link rel="icon" type="image/png" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/favicon-196x196.png" sizes="196x196" />
+<link rel="icon" type="image/png" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/png" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/favicon-32x32.png" sizes="32x32" />
+<link rel="icon" type="image/png" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/favicon-16x16.png" sizes="16x16" />
+<link rel="icon" type="image/png" href="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/favicon-128.png" sizes="128x128" />
+<meta name="application-name" content="Bank of America Chicago Marathon"/>
+<meta name="msapplication-TileColor" content="#FFFFFF" />
+<meta name="msapplication-TileImage" content="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/mstile-144x144.png" />
+<meta name="msapplication-square70x70logo" content="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/mstile-70x70.png" />
+<meta name="msapplication-square150x150logo" content="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/mstile-150x150.png" />
+<meta name="msapplication-wide310x150logo" content="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/mstile-310x150.png" />
+<meta name="msapplication-square310x310logo" content="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/favicons/mstile-310x310.png" />
+<style>
+/*! tailwindcss v3.2.7 | MIT License | https://tailwindcss.com*/*,:after,:before{border:0 solid #e5e7eb;box-sizing:border-box}:after,:before{--tw-content:""}html{-webkit-text-size-adjust:100%;font-feature-settings:normal;font-family:Poppins,sans-serif;line-height:1.5;-moz-tab-size:4;-o-tab-size:4;tab-size:4}body{line-height:inherit;margin:0}hr{border-top-width:1px;color:inherit;height:0}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{border-collapse:collapse;border-color:inherit;text-indent:0}button,input,optgroup,select,textarea{color:inherit;font-family:inherit;font-size:100%;font-weight:inherit;line-height:inherit;margin:0;padding:0}button,select{text-transform:none}[type=button],[type=reset],[type=submit],button{-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{color:#9ca3af;opacity:1}input::placeholder,textarea::placeholder{color:#9ca3af;opacity:1}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{height:auto;max-width:100%}[hidden]{display:none}[multiple],[type=date],[type=datetime-local],[type=email],[type=month],[type=number],[type=password],[type=search],[type=tel],[type=text],[type=time],[type=url],[type=week],select,textarea{--tw-shadow:0 0 #0000;-webkit-appearance:none;-moz-appearance:none;appearance:none;background-color:#fff;border-color:#6b7280;border-radius:0;border-width:1px;font-size:1rem;line-height:1.5rem;padding:.5rem .75rem}[multiple]:focus,[type=date]:focus,[type=datetime-local]:focus,[type=email]:focus,[type=month]:focus,[type=number]:focus,[type=password]:focus,[type=search]:focus,[type=tel]:focus,[type=text]:focus,[type=time]:focus,[type=url]:focus,[type=week]:focus,select:focus,textarea:focus{--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);border-color:#2563eb;box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow);outline:2px solid transparent;outline-offset:2px}input::-moz-placeholder,textarea::-moz-placeholder{color:#6b7280;opacity:1}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em}::-webkit-datetime-edit,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-meridiem-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-year-field{padding-bottom:0;padding-top:0}select{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3E%3C/svg%3E");background-position:right .5rem center;background-repeat:no-repeat;background-size:1.5em 1.5em;padding-right:2.5rem;-webkit-print-color-adjust:exact;print-color-adjust:exact}[multiple]{background-image:none;background-position:0 0;background-repeat:unset;background-size:initial;padding-right:.75rem;-webkit-print-color-adjust:unset;print-color-adjust:unset}[type=checkbox],[type=radio]{--tw-shadow:0 0 #0000;-webkit-appearance:none;-moz-appearance:none;appearance:none;background-color:#fff;background-origin:border-box;border-color:#6b7280;border-width:1px;color:#2563eb;display:inline-block;flex-shrink:0;height:1rem;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-user-select:none;-moz-user-select:none;user-select:none;vertical-align:middle;width:1rem}[type=checkbox]{border-radius:0}[type=radio]{border-radius:100%}[type=checkbox]:focus,[type=radio]:focus{--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow);outline:2px solid transparent;outline-offset:2px}[type=checkbox]:checked,[type=radio]:checked{background-color:currentColor;background-position:50%;background-repeat:no-repeat;background-size:100% 100%;border-color:transparent}[type=checkbox]:checked{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg viewBox='0 0 16 16' fill='%23fff' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12.207 4.793a1 1 0 0 1 0 1.414l-5 5a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L6.5 9.086l4.293-4.293a1 1 0 0 1 1.414 0z'/%3E%3C/svg%3E")}[type=radio]:checked{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg viewBox='0 0 16 16' fill='%23fff' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='8' cy='8' r='3'/%3E%3C/svg%3E")}[type=checkbox]:checked:focus,[type=checkbox]:checked:hover,[type=radio]:checked:focus,[type=radio]:checked:hover{background-color:currentColor;border-color:transparent}[type=checkbox]:indeterminate{background-color:currentColor;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3E%3Cpath stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3E%3C/svg%3E");background-position:50%;background-repeat:no-repeat;background-size:100% 100%;border-color:transparent}[type=checkbox]:indeterminate:focus,[type=checkbox]:indeterminate:hover{background-color:currentColor;border-color:transparent}[type=file]{background:unset;border-color:inherit;border-radius:0;border-width:0;font-size:unset;line-height:inherit;padding:0}[type=file]:focus{outline:1px solid ButtonText;outline:1px auto -webkit-focus-ring-color}*,:after,:before,html{box-sizing:border-box}[x-cloak]{display:none!important}input[type=date],input[type=datetime-local],input[type=email],input[type=month],input[type=number],input[type=password],input[type=search],input[type=tel],input[type=text],input[type=time],input[type=url],input[type=week],select,select[multiple],textarea{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity));border-radius:.25rem;box-sizing:border-box;width:100%}.h1,.h2,.h3,.h4,.h5,.h6,h1,h2,h3,h4,h5,h6{--tw-text-opacity:1;color:rgb(var(--color-secondary)/var(--tw-text-opacity));font-weight:700;letter-spacing:-.025em;line-height:1.25;margin-bottom:1rem;margin-top:0}.h1,h1{font-size:calc(1.375rem + 1.5vw)}@media (min-width:1200px){.h1,h1{font-size:2.5rem;line-height:1.1}}.h2,h2{font-size:calc(1.325rem + .9vw)}@media (min-width:1200px){.h2,h2{font-size:2rem;line-height:2.75rem}}.h3,h3{font-size:calc(1.3rem + .6vw)}@media (min-width:1200px){.h3,h3{font-size:1.78rem;line-height:2.25rem}}.h4,h4{font-size:calc(1.275rem + .3vw)}@media (min-width:1200px){.h4,h4{font-size:1.5rem;line-height:2rem}}.h5,h5{font-size:1.125rem;line-height:1.75rem}@media (min-width:1200px){.h5,h5{font-size:1.25rem;line-height:1.75rem}}.h6,h6{font-size:1rem;line-height:1.5rem}@media (min-width:1200px){.h6,h6{font-size:1.125rem;line-height:1.75rem}}p{font-size:1rem;line-height:1.5rem;margin-bottom:1rem}.lead{font-size:1.125rem!important;line-height:1.75rem!important}@media (min-width:1024px){.lead{font-size:1.25rem!important;line-height:1.75rem!important}}ol ol li{list-style-type:lower-alpha}ol ol ol li{list-style-type:lower-roman}.tagline{--tw-text-opacity:1;color:rgb(var(--color-primary)/var(--tw-text-opacity));font-weight:600;letter-spacing:.1em;text-transform:uppercase}*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: }.container{margin-left:auto;margin-right:auto;padding-left:1rem;padding-right:1rem;width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1200px){.container{max-width:1200px}}@media (min-width:1500px){.container{max-width:1500px}}@media (min-width:1800px){.container{max-width:1800px}}.typography{color:var(--tw-prose-body);max-width:65ch}.typography :where(p):not(:where([class~=not-typography] *)){line-height:1.625rem;margin-bottom:1.25em;margin-top:1.25em}.typography :where([class~=lead]):not(:where([class~=not-typography] *)){color:var(--tw-prose-lead);font-size:1.25em;line-height:1.6;margin-bottom:1.2em;margin-top:1.2em}.typography :where(a):not(:where([class~=not-typography] *)){color:rgb(var(--color-primary));font-weight:500;text-decoration:underline}.typography :where(a):not(:where([class~=not-typography] *)):hover{text-decoration:none}.typography :where(strong):not(:where([class~=not-typography] *)){color:var(--tw-prose-bold);font-weight:600}.typography :where(a strong):not(:where([class~=not-typography] *)){color:inherit}.typography :where(blockquote strong):not(:where([class~=not-typography] *)){color:inherit}.typography :where(thead th strong):not(:where([class~=not-typography] *)){color:inherit}.typography :where(ol):not(:where([class~=not-typography] *)){list-style-type:decimal;margin-bottom:1.25em;margin-top:1.25em;padding-left:1.625em}.typography :where(ol[type=A]):not(:where([class~=not-typography] *)){list-style-type:upper-alpha}.typography :where(ol[type=a]):not(:where([class~=not-typography] *)){list-style-type:lower-alpha}.typography :where(ol[type=A s]):not(:where([class~=not-typography] *)){list-style-type:upper-alpha}.typography :where(ol[type=a s]):not(:where([class~=not-typography] *)){list-style-type:lower-alpha}.typography :where(ol[type=I]):not(:where([class~=not-typography] *)){list-style-type:upper-roman}.typography :where(ol[type=i]):not(:where([class~=not-typography] *)){list-style-type:lower-roman}.typography :where(ol[type=I s]):not(:where([class~=not-typography] *)){list-style-type:upper-roman}.typography :where(ol[type=i s]):not(:where([class~=not-typography] *)){list-style-type:lower-roman}.typography :where(ol[type="1"]):not(:where([class~=not-typography] *)){list-style-type:decimal}.typography :where(ul):not(:where([class~=not-typography] *)){list-style-type:disc;margin-bottom:1.25em;margin-top:1.25em;padding-left:1.625em}.typography :where(ol>li):not(:where([class~=not-typography] *))::marker{color:rgb(var(--color-secondary));font-weight:400}.typography :where(ul>li):not(:where([class~=not-typography] *))::marker{color:rgb(var(--color-secondary))}.typography :where(hr):not(:where([class~=not-typography] *)){border-color:var(--tw-prose-hr);border-top-width:1px;margin-bottom:3em;margin-top:3em}.typography :where(blockquote):not(:where([class~=not-typography] *)){border-left-color:var(--tw-prose-quote-borders);border-left-width:.25rem;color:var(--tw-prose-quotes);font-style:italic;font-weight:500;line-height:1.625rem;margin-bottom:1.6em;margin-top:1.6em;padding-left:1em;quotes:"\201C""\201D""\2018""\2019"}.typography :where(blockquote p:first-of-type):not(:where([class~=not-typography] *)):before{content:open-quote}.typography :where(blockquote p:last-of-type):not(:where([class~=not-typography] *)):after{content:close-quote}.typography :where(h1):not(:where([class~=not-typography] *)){color:var(--tw-prose-headings);font-size:2.25em;font-weight:800;line-height:1.625rem;margin-bottom:.8888889em;margin-top:0}.typography :where(h1 strong):not(:where([class~=not-typography] *)){color:inherit;font-weight:900}.typography :where(h2):not(:where([class~=not-typography] *)){color:var(--tw-prose-headings);font-size:1.5em;font-weight:700;line-height:1.625rem;margin-bottom:1em;margin-top:2em}.typography :where(h2 strong):not(:where([class~=not-typography] *)){color:inherit;font-weight:800}.typography :where(h3):not(:where([class~=not-typography] *)){color:var(--tw-prose-headings);font-size:1.25em;font-weight:600;line-height:1.625rem;margin-bottom:.6em;margin-top:1.6em}.typography :where(h3 strong):not(:where([class~=not-typography] *)){color:inherit;font-weight:700}.typography :where(h4):not(:where([class~=not-typography] *)){color:var(--tw-prose-headings);font-weight:600;line-height:1.625rem;margin-bottom:.5em;margin-top:1.5em}.typography :where(h4 strong):not(:where([class~=not-typography] *)){color:inherit;font-weight:700}.typography :where(img):not(:where([class~=not-typography] *)){margin-bottom:2em;margin-top:2em}.typography :where(figure>*):not(:where([class~=not-typography] *)){margin-bottom:0;margin-top:0}.typography :where(figcaption):not(:where([class~=not-typography] *)){color:var(--tw-prose-captions);font-size:.875em;line-height:1.4285714;margin-top:.8571429em}.typography :where(code):not(:where([class~=not-typography] *)){color:var(--tw-prose-code);font-size:.875em;font-weight:600}.typography :where(code):not(:where([class~=not-typography] *)):before{content:"`"}.typography :where(code):not(:where([class~=not-typography] *)):after{content:"`"}.typography :where(a code):not(:where([class~=not-typography] *)){color:inherit}.typography :where(h1 code):not(:where([class~=not-typography] *)){color:inherit}.typography :where(h2 code):not(:where([class~=not-typography] *)){color:inherit;font-size:.875em}.typography :where(h3 code):not(:where([class~=not-typography] *)){color:inherit;font-size:.9em}.typography :where(h4 code):not(:where([class~=not-typography] *)){color:inherit}.typography :where(blockquote code):not(:where([class~=not-typography] *)){color:inherit}.typography :where(thead th code):not(:where([class~=not-typography] *)){color:inherit}.typography :where(pre):not(:where([class~=not-typography] *)){background-color:var(--tw-prose-pre-bg);border-radius:.375rem;color:var(--tw-prose-pre-code);font-size:.875em;font-weight:400;line-height:1.7142857;margin-bottom:1.7142857em;margin-top:1.7142857em;overflow-x:auto;padding:.8571429em 1.1428571em}.typography :where(pre code):not(:where([class~=not-typography] *)){background-color:transparent;border-radius:0;border-width:0;color:inherit;font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;padding:0}.typography :where(pre code):not(:where([class~=not-typography] *)):before{content:none}.typography :where(pre code):not(:where([class~=not-typography] *)):after{content:none}.typography :where(table):not(:where([class~=not-typography] *)){font-size:.875em;line-height:1.7142857;margin-bottom:2em;margin-top:2em;table-layout:auto;text-align:left;width:100%}.typography :where(thead):not(:where([class~=not-typography] *)){border-bottom-color:var(--tw-prose-th-borders);border-bottom-width:1px}.typography :where(thead th):not(:where([class~=not-typography] *)){color:var(--tw-prose-headings);font-weight:600;padding-bottom:.5714286em;padding-left:.5714286em;padding-right:.5714286em;vertical-align:bottom}.typography :where(tbody tr):not(:where([class~=not-typography] *)){border-bottom-color:var(--tw-prose-td-borders);border-bottom-width:1px}.typography :where(tbody tr:last-child):not(:where([class~=not-typography] *)){border-bottom-width:0}.typography :where(tbody td):not(:where([class~=not-typography] *)){vertical-align:baseline}.typography :where(tfoot):not(:where([class~=not-typography] *)){border-top-color:var(--tw-prose-th-borders);border-top-width:1px}.typography :where(tfoot td):not(:where([class~=not-typography] *)){vertical-align:top}.typography{--tw-prose-body:rgb(var(--color-grey));--tw-prose-headings:rgb(var(--color-secondary));--tw-prose-lead:#4b5563;--tw-prose-links:rgb(var(--color-primary));--tw-prose-bold:#111827;--tw-prose-counters:rgb(var(--color-secondary));--tw-prose-bullets:rgb(var(--color-secondary));--tw-prose-hr:#e5e7eb;--tw-prose-quotes:#111827;--tw-prose-quote-borders:#e5e7eb;--tw-prose-captions:#6b7280;--tw-prose-code:#111827;--tw-prose-pre-code:#e5e7eb;--tw-prose-pre-bg:#1f2937;--tw-prose-th-borders:#d1d5db;--tw-prose-td-borders:#e5e7eb;--tw-prose-invert-body:#d1d5db;--tw-prose-invert-headings:#fff;--tw-prose-invert-lead:#9ca3af;--tw-prose-invert-links:#fff;--tw-prose-invert-bold:#fff;--tw-prose-invert-counters:#9ca3af;--tw-prose-invert-bullets:#4b5563;--tw-prose-invert-hr:#374151;--tw-prose-invert-quotes:#f3f4f6;--tw-prose-invert-quote-borders:#374151;--tw-prose-invert-captions:#9ca3af;--tw-prose-invert-code:#fff;--tw-prose-invert-pre-code:#d1d5db;--tw-prose-invert-pre-bg:rgba(0,0,0,.5);--tw-prose-invert-th-borders:#4b5563;--tw-prose-invert-td-borders:#374151;font-size:1rem;line-height:1.625rem}.typography :where(video):not(:where([class~=not-typography] *)){margin-bottom:2em;margin-top:2em}.typography :where(figure):not(:where([class~=not-typography] *)){margin-bottom:2em;margin-top:2em}.typography :where(li):not(:where([class~=not-typography] *)){line-height:1.625rem;margin-bottom:.5em;margin-top:.5em}.typography :where(ol>li):not(:where([class~=not-typography] *)){padding-left:.375em}.typography :where(ul>li):not(:where([class~=not-typography] *)){padding-left:.375em}.typography :where(.typography>ul>li p):not(:where([class~=not-typography] *)){margin-bottom:.75em;margin-top:.75em}.typography :where(.typography>ul>li>:first-child):not(:where([class~=not-typography] *)){margin-top:1.25em}.typography :where(.typography>ul>li>:last-child):not(:where([class~=not-typography] *)){margin-bottom:1.25em}.typography :where(.typography>ol>li>:first-child):not(:where([class~=not-typography] *)){margin-top:1.25em}.typography :where(.typography>ol>li>:last-child):not(:where([class~=not-typography] *)){margin-bottom:1.25em}.typography :where(ul ul,ul ol,ol ul,ol ol):not(:where([class~=not-typography] *)){margin-bottom:.75em;margin-top:.75em}.typography :where(hr+*):not(:where([class~=not-typography] *)){margin-top:0}.typography :where(h2+*):not(:where([class~=not-typography] *)){margin-top:0}.typography :where(h3+*):not(:where([class~=not-typography] *)){margin-top:0}.typography :where(h4+*):not(:where([class~=not-typography] *)){margin-top:0}.typography :where(thead th:first-child):not(:where([class~=not-typography] *)){padding-left:0}.typography :where(thead th:last-child):not(:where([class~=not-typography] *)){padding-right:0}.typography :where(tbody td,tfoot td):not(:where([class~=not-typography] *)){padding:.5714286em}.typography :where(tbody td:first-child,tfoot td:first-child):not(:where([class~=not-typography] *)){padding-left:0}.typography :where(tbody td:last-child,tfoot td:last-child):not(:where([class~=not-typography] *)){padding-right:0}.typography :where(.typography>:first-child):not(:where([class~=not-typography] *)){margin-top:0}.typography :where(.typography>:last-child):not(:where([class~=not-typography] *)){margin-bottom:0}.typography :where(h1,h2,h3,h4):not(:where([class~=not-typography] *)){margin-bottom:1rem;margin-top:.5rem}.typography :where(h1,.h1):not(:where([class~=not-typography] *)){color:rgb(var(--color-secondary));font-size:1.75rem}@media (min-width:1200px){.typography :where(h1,.h1):not(:where([class~=not-typography] *)){font-size:3rem}}.typography :where(h2,.h2):not(:where([class~=not-typography] *)){color:rgb(var(--color-secondary));font-size:1.5rem}@media (min-width:1200px){.typography :where(h2,.h2):not(:where([class~=not-typography] *)){font-size:2rem}}.typography :where(h3,.h3):not(:where([class~=not-typography] *)){color:rgb(var(--color-secondary));font-size:1.438rem}@media (min-width:1200px){.typography :where(h3,.h3):not(:where([class~=not-typography] *)){font-size:1.75rem}}.typography :where(h4,.h4):not(:where([class~=not-typography] *)){color:rgb(var(--color-secondary));font-size:1.313rem}@media (min-width:1200px){.typography :where(h4,.h4):not(:where([class~=not-typography] *)){font-size:1.5rem}}.typography :where(h5,.h5):not(:where([class~=not-typography] *)){color:rgb(var(--color-secondary));font-size:1.125rem}@media (min-width:1200px){.typography :where(h5,.h5):not(:where([class~=not-typography] *)){font-size:1.25rem}}.typography :where(h6,.h6):not(:where([class~=not-typography] *)){color:rgb(var(--color-secondary));font-size:1rem}@media (min-width:1200px){.typography :where(h6,.h6):not(:where([class~=not-typography] *)){font-size:1.125rem}}.button,button{--tw-border-opacity:1;--tw-bg-opacity:1;--tw-text-opacity:1;background-color:rgb(var(--color-primary)/var(--tw-bg-opacity));border-color:rgb(var(--color-primary)/var(--tw-border-opacity));border-radius:.25rem;border-width:1px;color:rgb(var(--color-white)/var(--tw-text-opacity));display:inline-block;font-size:1rem;font-weight:700;line-height:1.5rem;margin-bottom:1rem;padding:.5rem 1rem;text-decoration-line:none}.button:hover,button:hover{--tw-bg-opacity:1;background-color:rgb(var(--color-primary-dark)/var(--tw-bg-opacity))}.button:active,.button:hover,button:active,button:hover{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.splide{position:relative;visibility:hidden}.splide__slide{display:list-item;width:100%}.splide__list{display:flex}.splide__pagination{align-items:center;display:flex;flex-wrap:wrap;justify-content:center;margin:1rem auto 1.5rem;text-align:center}button.splide__video__play{--tw-bg-opacity:1;background-color:rgb(var(--color-white)/var(--tw-bg-opacity));height:2.5rem!important;margin-bottom:0;opacity:1;width:2.5rem!important}button.splide__video__play:hover{--tw-bg-opacity:1!important;background-color:rgb(var(--color-white)/var(--tw-bg-opacity))!important}@media (min-width:1200px){button.splide__video__play{height:60px!important;width:60px!important}}.ui-loader{--tw-bg-opacity:1;background-color:rgb(229 231 235/var(--tw-bg-opacity));overflow:hidden}.hide{display:none!important}.show{display:flex!important}.header nav.js-main-nav{grid-area:menu}.header nav.js-main-nav ul{display:none;flex-direction:column;list-style:none;min-width:0;width:100%}.header nav.js-main-nav ul li{min-width:0;padding:0;position:relative;width:100%}.header nav.js-main-nav ul li a{align-items:center;display:flex;flex:1 1 auto;justify-content:space-between;width:100%}.header nav.js-main-nav ul li .dropdown-toggle{align-items:center;background:transparent!important;border:none;color:rgb(var(--color-primary)/1);display:flex;height:24px;justify-content:center;justify-items:center;padding:0}.header nav.js-main-nav ul li .dropdown-toggle:hover{box-shadow:none}.header nav.js-main-nav ul li .dropdown-toggle:after{align-items:center;background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNC4xMjEiIGhlaWdodD0iNy44MTEiPjxwYXRoIGQ9Im0xMy4wNjEgMS4wNjEtNiA2LTYtNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA1MmMyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS13aWR0aD0iMS41Ii8+PC9zdmc+);background-position:50%;background-repeat:no-repeat;background-size:100% auto;content:"";display:flex;font-size:1.25rem;height:12px;justify-content:center;transition:transform .3s ease-in-out;width:12px}.header nav.js-main-nav a[aria-expanded=true] .dropdown-toggle:after{transform:rotate(-180deg)}.header nav.js-main-nav.top-link-disclosure-menu li{display:flex;flex-wrap:wrap}.header nav.js-main-nav.top-link-disclosure-menu li button.dropdown-toggle{flex-grow:0;flex-shrink:1}.header nav.js-main-nav .hide{display:none!important}.header nav.js-main-nav .show{display:flex!important;opacity:1}.header nav.js-main-nav .transitioning{display:flex!important;opacity:0}.header nav.js-main-nav .hide,.header nav.js-main-nav .main-menu .dropdown-menu{display:none}.header nav.js-main-nav a:focus-visible,.header nav.js-main-nav a:hover{text-decoration:underline;text-underline-offset:.15em}@media not all and (min-width:1024px){.js-main-nav-wrapper.is-mobile-navigation-open{margin-top:1rem;padding:1rem}.js-main-nav-wrapper.is-mobile-navigation-open .js-main-nav{margin-bottom:1rem}.js-main-nav-wrapper.is-mobile-navigation-open .js-mobile-navigation-content{display:flex}}.sr-only{clip:rect(0,0,0,0);border-width:0;height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;white-space:nowrap;width:1px}.invisible{visibility:hidden}.fixed{position:fixed}.\!absolute{position:absolute!important}.absolute{position:absolute}.relative{position:relative}.inset-0{bottom:0;left:0;right:0;top:0}.bottom-0{bottom:0}.bottom-1{bottom:1rem}.bottom-2{bottom:2rem}.bottom-\[40px\]{bottom:40px}.left-0{left:0}.left-1\/2{left:50%}.right-1{right:1rem}.right-half{right:.5rem}.top-0{top:0}.top-1{top:1rem}.top-1\/2{top:50%}.top-\[45px\]{top:45px}.top-half{top:.5rem}.z-10{z-index:10}.z-\[1\]{z-index:1}.z-\[999\]{z-index:999}.m-3{margin:3rem}.mx-auto{margin-left:auto;margin-right:auto}.my-1{margin-bottom:1rem;margin-top:1rem}.my-2{margin-bottom:2rem;margin-top:2rem}.mb-0{margin-bottom:0}.mb-0\.75{margin-bottom:.75rem}.mb-1{margin-bottom:1rem}.mb-1\.5{margin-bottom:1.5rem}.mb-2{margin-bottom:2rem}.mb-3{margin-bottom:3rem}.mb-half{margin-bottom:.5rem}.mb-qtr{margin-bottom:.25rem}.ml-0{margin-left:0}.ml-0\.75{margin-left:.75rem}.ml-half{margin-left:.5rem}.ml-qtr{margin-left:.25rem}.mr-1{margin-right:1rem}.mr-qtr{margin-right:.25rem}.mt-1{margin-top:1rem}.mt-1\.75{margin-top:1.75rem}.mt-3{margin-top:3rem}.mt-4{margin-top:4rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[3\/2\]{aspect-ratio:3/2}.aspect-\[4\/3\]{aspect-ratio:4/3}.aspect-square{aspect-ratio:1/1}.h-1{height:1rem}.h-1\.5{height:1.5rem}.h-2{height:2rem}.h-\[1\.5em\]{height:1.5em}.h-\[330px\]{height:330px}.h-\[550px\]{height:550px}.h-\[80px\]{height:80px}.h-auto{height:auto}.h-full{height:100%}.max-h-4{max-height:4rem}.max-h-\[80px\]{max-height:80px}.min-h-\[2\.5rem\]{min-height:2.5rem}.min-h-\[330px\]{min-height:330px}.w-1{width:1rem}.w-1\.5{width:1.5rem}.w-1\/2{width:50%}.w-1\/3{width:33.333333%}.w-2{width:2rem}.w-\[1\.5em\]{width:1.5em}.w-\[146px\]{width:146px}.w-\[250px\]{width:250px}.w-\[80px\]{width:80px}.w-\[85\%\]{width:85%}.w-fit{width:-moz-fit-content;width:fit-content}.w-full{width:100%}.min-w-full{min-width:100%}.max-w-\[400px\]{max-width:400px}.max-w-\[800px\]{max-width:800px}.max-w-\[80px\]{max-width:80px}.max-w-full{max-width:100%}.max-w-screen-2xl{max-width:1500px}.max-w-screen-3xl{max-width:1800px}.max-w-screen-lg{max-width:1024px}.max-w-screen-md{max-width:768px}.max-w-screen-xl{max-width:1200px}.shrink-0{flex-shrink:0}.grow{flex-grow:1}.basis-1\/2{flex-basis:50%}.basis-full{flex-basis:100%}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.-translate-y-1\/2{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes spin{to{transform:rotate(1turn)}}.animate-spin{animation:spin 1s linear infinite}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:1rem}.gap-\[0\.5rem\],.gap-half{gap:.5rem}.gap-x-half{-moz-column-gap:.5rem;column-gap:.5rem}.self-center{align-self:center}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.rounded{border-radius:.25rem}.rounded-full{border-radius:9999px}.rounded-none{border-radius:0}.border-0{border-width:0}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-solid{border-style:solid}.\!border-none{border-style:none!important}.border-current{border-color:currentColor}.border-b-border_subtle{--tw-border-opacity:1;border-bottom-color:rgb(var(--color-border-subtle)/var(--tw-border-opacity))}.border-r-transparent{border-right-color:transparent}.\!bg-transparent{background-color:transparent!important}.bg-acent1{--tw-bg-opacity:1;background-color:rgb(var(--color-acent1)/var(--tw-bg-opacity))}.bg-black{--tw-bg-opacity:1;background-color:rgb(var(--color-black)/var(--tw-bg-opacity))}.bg-black\/50{background-color:rgb(var(--color-black)/.5)}.bg-lightgrey{--tw-bg-opacity:1;background-color:rgb(var(--color-lightgrey)/var(--tw-bg-opacity))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(var(--color-primary)/var(--tw-bg-opacity))}.bg-secondary{--tw-bg-opacity:1;background-color:rgb(var(--color-secondary)/var(--tw-bg-opacity))}.bg-secondary\/75{background-color:rgb(var(--color-secondary)/.75)}.bg-transparent{background-color:transparent}.bg-white{--tw-bg-opacity:1;background-color:rgb(var(--color-white)/var(--tw-bg-opacity))}.bg-\[length\:100vw_auto\]{background-size:100vw auto}.bg-\[length\:200vw_auto\]{background-size:200vw auto}.bg-\[position\:left_bottom\]{background-position:0 100%}.bg-\[position\:left_bottom_-45px\]{background-position:left bottom -45px}.bg-no-repeat{background-repeat:no-repeat}.fill-acent2{fill:rgb(var(--color-acent2)/1)}.fill-primary{fill:rgb(var(--color-primary)/1)}.object-cover{-o-object-fit:cover;object-fit:cover}.p-0{padding:0}.p-0\.75{padding:.75rem}.p-1{padding:1rem}.p-1\.5{padding:1.5rem}.p-2{padding:2rem}.p-\[10px\]{padding:10px}.p-\[4px\]{padding:4px}.p-half{padding:.5rem}.px-1{padding-left:1rem;padding-right:1rem}.px-3{padding-left:3rem;padding-right:3rem}.px-qtr{padding-left:.25rem;padding-right:.25rem}.py-0{padding-bottom:0;padding-top:0}.py-0\.75{padding-bottom:.75rem;padding-top:.75rem}.py-1{padding-bottom:1rem;padding-top:1rem}.py-1\.5{padding-bottom:1.5rem;padding-top:1.5rem}.py-3{padding-bottom:3rem;padding-top:3rem}.py-half{padding-bottom:.5rem;padding-top:.5rem}.pb-1{padding-bottom:1rem}.pb-1\.5{padding-bottom:1.5rem}.pl-1{padding-left:1rem}.pr-10{padding-right:10rem}.pr-2{padding-right:2rem}.pt-half{padding-top:.5rem}.text-center{text-align:center}.text-right{text-align:right}.align-\[-0\.125em\]{vertical-align:-.125em}.text-2xs{font-size:.5rem;line-height:.75rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.812rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.687rem;line-height:1rem}.font-bold{font-weight:700}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-6{line-height:1.5rem}.leading-\[1\.2\]{line-height:1.2}.\!text-white{--tw-text-opacity:1!important;color:rgb(var(--color-white)/var(--tw-text-opacity))!important}.text-acent2{--tw-text-opacity:1;color:rgb(var(--color-acent2)/var(--tw-text-opacity))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99/var(--tw-text-opacity))}.text-grey{--tw-text-opacity:1;color:rgb(var(--color-grey)/var(--tw-text-opacity))}.text-primary{--tw-text-opacity:1;color:rgb(var(--color-primary)/var(--tw-text-opacity))}.text-primary-dark{--tw-text-opacity:1;color:rgb(var(--color-primary-dark)/var(--tw-text-opacity))}.text-secondary{--tw-text-opacity:1;color:rgb(var(--color-secondary)/var(--tw-text-opacity))}.text-white{--tw-text-opacity:1;color:rgb(var(--color-white)/var(--tw-text-opacity))}.underline{text-decoration-line:underline}.no-underline{text-decoration-line:none}.opacity-0{opacity:0}.\!shadow-none{--tw-shadow:0 0 #0000!important;--tw-shadow-colored:0 0 #0000!important;box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)!important}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.transition{transition-duration:.15s;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1)}.delay-500{transition-delay:.5s}.duration-300{transition-duration:.3s}.duration-500{transition-duration:.5s}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.absolute-center{--tw-translate-y:-50%;--tw-translate-x:-50%;left:50%}.absolute-center,.vertical-center{position:absolute;top:50%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.vertical-center{--tw-translate-y:-50%}.with-overlay{position:relative;transition-duration:.3s}.with-overlay:before{--tw-bg-opacity:0.5;background-color:rgb(var(--color-black)/var(--tw-bg-opacity));content:var(--tw-content);transition-duration:.15s;transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1)}.absolute-cover,.with-overlay:before{height:100%;left:0;position:absolute;top:0;width:100%}.clearfix{clear:both}.clearfix:after{--tw-content:"";clear:both;content:var(--tw-content);display:table}.js-hidden,.lozad{pointer-events:none}.js-hidden,.js-stagger,.lozad{opacity:0;transition-duration:.15s;transition-duration:.8s;transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);will-change:auto}.js-stagger{--tw-translate-y:-0.75rem}.js-stagger,.js-staggered{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.js-staggered{--tw-translate-y:0;opacity:1}.js-animate,.js-loaded{opacity:1;pointer-events:auto}.js-hidden.hero picture{--tw-scale-x:1.05;--tw-scale-y:1.05;opacity:0;transition-duration:.15s;transition-duration:2s;transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1)}.js-hidden.hero picture,.js-hidden.js-animate.hero picture{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.js-hidden.js-animate.hero picture{--tw-scale-x:1;--tw-scale-y:1;opacity:1}.is-style-regular{margin-left:auto;margin-right:auto;padding-left:1rem;padding-right:1rem;width:100%}@media (min-width:640px){.is-style-regular{max-width:640px}}@media (min-width:768px){.is-style-regular{max-width:768px}}@media (min-width:1024px){.is-style-regular{max-width:1024px}}@media (min-width:1200px){.is-style-regular{max-width:1200px}}@media (min-width:1500px){.is-style-regular{max-width:1500px}}@media (min-width:1800px){.is-style-regular{max-width:1800px}}.is-style-regular{max-width:1024px}.is-style-narrow{margin-left:auto;margin-right:auto;padding-left:1rem;padding-right:1rem;width:100%}@media (min-width:640px){.is-style-narrow{max-width:640px}}@media (min-width:768px){.is-style-narrow{max-width:768px}}@media (min-width:1024px){.is-style-narrow{max-width:1024px}}@media (min-width:1200px){.is-style-narrow{max-width:1200px}}@media (min-width:1500px){.is-style-narrow{max-width:1500px}}@media (min-width:1800px){.is-style-narrow{max-width:1800px}}.is-style-narrow{max-width:768px}.is-style-wide{max-width:75%}.is-style-full{max-width:100%}.wp-block-table td,.wp-block-table th{padding:1rem}@media only screen and (max-width:1024px){.header nav.js-main-nav ul li .dropdown-toggle{align-items:center;background-color:#0052c2!important;border:1px solid #0052c2;color:#fff;display:flex;font-size:10px;height:32px;justify-content:center;width:32px}.header nav.js-main-nav a[aria-expanded=true] .dropdown-toggle{background-color:#fff!important;color:#0052c2}.header nav.js-main-nav ul li .dropdown-toggle:after{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMi43NjkiIGhlaWdodD0iMTIuNzciPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjIuNiI+PHBhdGggZD0iTTYuMzg1IDEuM3YxMC4xNjlNMS4zIDYuMzg1aDEwLjE2OSIvPjwvZz48L3N2Zz4=);content:""}.header nav.js-main-nav a[aria-expanded=true] .dropdown-toggle:after{background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMi43NjkiIGhlaWdodD0iMi42Ij48cGF0aCBkPSJNMS4zIDEuM2gxMC4xNjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwNTJjMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjIuNiIvPjwvc3ZnPg==);content:""}}@media (min-width:768px){.md\:h1{--tw-text-opacity:1;color:rgb(var(--color-secondary)/var(--tw-text-opacity));font-size:calc(1.375rem + 1.5vw);font-weight:700;letter-spacing:-.025em;line-height:1.25;margin-bottom:1rem;margin-top:0}@media (min-width:1200px){.md\:h1{font-size:2.5rem;line-height:1.1}}.typography :where(h1,.md\:h1):not(:where([class~=not-typography] *)){color:rgb(var(--color-secondary));font-size:1.75rem}@media (min-width:1200px){.typography :where(h1,.md\:h1):not(:where([class~=not-typography] *)){font-size:3rem}}}.before\:z-10:before{content:var(--tw-content);z-index:10}.before\:bg-opacity-0:before{--tw-bg-opacity:0;content:var(--tw-content)}.hover\:rotate-90:hover{--tw-rotate:90deg;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-acent1:hover{--tw-bg-opacity:1;background-color:rgb(var(--color-acent1)/var(--tw-bg-opacity))}.hover\:bg-primary:hover{--tw-bg-opacity:1;background-color:rgb(var(--color-primary)/var(--tw-bg-opacity))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(var(--color-white)/var(--tw-bg-opacity))}.hover\:text-primary:hover{--tw-text-opacity:1;color:rgb(var(--color-primary)/var(--tw-text-opacity))}.hover\:shadow-none:hover{--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}@media (prefers-reduced-motion:reduce){@keyframes spin{to{transform:rotate(1turn)}}.motion-reduce\:animate-\[spin_1\.5s_linear_infinite\]{animation:spin 1.5s linear infinite}}@media not all and (min-width:1024px){.max-lg\:invisible{visibility:hidden}.max-lg\:hidden{display:none}}@media (min-width:640px){.sm\:w-\[40\%\]{width:40%}.sm\:max-w-\[36\%\]{max-width:36%}.sm\:gap-x-1{-moz-column-gap:1rem;column-gap:1rem}.sm\:bg-secondary{--tw-bg-opacity:1;background-color:rgb(var(--color-secondary)/var(--tw-bg-opacity))}.sm\:bg-\[length\:100vw_auto\]{background-size:100vw auto}.sm\:bg-\[position\:left_bottom_-40px\]{background-position:left bottom -40px}.sm\:text-left{text-align:left}}@media (min-width:768px){.md\:top-\[30px\]{top:30px}.md\:top-auto{top:auto}.md\:mx-auto{margin-left:auto;margin-right:auto}.md\:w-1\/2{width:50%}.md\:max-w-\[180px\]{max-width:180px}.md\:basis-1\/3{flex-basis:33.333333%}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:gap-x-2{-moz-column-gap:2rem;column-gap:2rem}.md\:space-x-2>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-left:calc(2rem*(1 - var(--tw-space-x-reverse)));margin-right:calc(2rem*var(--tw-space-x-reverse))}}@media (min-width:1024px){.lg\:bottom-2{bottom:2rem}.lg\:right-2{right:2rem}.lg\:mx-auto{margin-left:auto;margin-right:auto}.lg\:mb-0{margin-bottom:0}.lg\:mb-1{margin-bottom:1rem}.lg\:mb-1\.5{margin-bottom:1.5rem}.lg\:mb-half{margin-bottom:.5rem}.lg\:ml-1{margin-left:1rem}.lg\:mr-2{margin-right:2rem}.lg\:mt-0{margin-top:0}.lg\:mt-\[30px\]{margin-top:30px}.lg\:flex{display:flex}.lg\:inline-flex{display:inline-flex}.lg\:hidden{display:none}.lg\:aspect-\[4\/3\]{aspect-ratio:4/3}.lg\:h-5{height:5rem}.lg\:h-\[120px\]{height:120px}.lg\:h-\[60vh\]{height:60vh}.lg\:min-h-\[650px\]{min-height:650px}.lg\:\!w-\[280px\]{width:280px!important}.lg\:w-1\/4{width:25%}.lg\:w-5{width:5rem}.lg\:w-9\/12{width:75%}.lg\:w-\[120px\]{width:120px}.lg\:w-\[250px\]{width:250px}.lg\:shrink{flex-shrink:1}.lg\:grow{flex-grow:1}.lg\:basis-1\/2{flex-basis:50%}.lg\:basis-1\/3{flex-basis:33.333333%}.lg\:basis-1\/4{flex-basis:25%}.lg\:basis-2\/3{flex-basis:66.666667%}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:flex-row{flex-direction:row}.lg\:flex-row-reverse{flex-direction:row-reverse}.lg\:flex-col{flex-direction:column}.lg\:flex-nowrap{flex-wrap:nowrap}.lg\:items-start{align-items:flex-start}.lg\:items-center{align-items:center}.lg\:justify-end{justify-content:flex-end}.lg\:justify-center{justify-content:center}.lg\:gap-x-1{-moz-column-gap:1rem;column-gap:1rem}.lg\:gap-x-2{-moz-column-gap:2rem;column-gap:2rem}.lg\:gap-x-3{-moz-column-gap:3rem;column-gap:3rem}.lg\:gap-y-1{row-gap:1rem}.lg\:border-b-0{border-bottom-width:0}.lg\:bg-primary{--tw-bg-opacity:1;background-color:rgb(var(--color-primary)/var(--tw-bg-opacity))}.lg\:p-0{padding:0}.lg\:p-2{padding:2rem}.lg\:px-0{padding-left:0;padding-right:0}.lg\:px-1{padding-left:1rem;padding-right:1rem}.lg\:px-1\.5{padding-left:1.5rem;padding-right:1.5rem}.lg\:px-2{padding-left:2rem;padding-right:2rem}.lg\:px-3{padding-left:3rem;padding-right:3rem}.lg\:py-2{padding-bottom:2rem;padding-top:2rem}.lg\:py-3{padding-bottom:3rem;padding-top:3rem}.lg\:py-\[70px\]{padding-bottom:70px;padding-top:70px}.lg\:py-qtr{padding-bottom:.25rem;padding-top:.25rem}.lg\:pb-0{padding-bottom:0}.lg\:pb-2{padding-bottom:2rem}.lg\:pb-\[45px\]{padding-bottom:45px}.lg\:pl-2{padding-left:2rem}.lg\:pr-3{padding-right:3rem}.lg\:pt-0{padding-top:0}.lg\:pt-1{padding-top:1rem}.lg\:pt-3{padding-top:3rem}.lg\:pt-half{padding-top:.5rem}.lg\:text-center{text-align:center}.lg\:align-bottom{vertical-align:bottom}.lg\:align-text-bottom{vertical-align:text-bottom}.lg\:text-lg{font-size:1.125rem;line-height:1.75rem}.lg\:text-sm{font-size:.812rem;line-height:1.25rem}.lg\:text-xs{font-size:.687rem;line-height:1rem}.lg\:font-semibold{font-weight:600}.lg\:text-secondary{--tw-text-opacity:1;color:rgb(var(--color-secondary)/var(--tw-text-opacity))}.lg\:text-white{--tw-text-opacity:1;color:rgb(var(--color-white)/var(--tw-text-opacity))}.lg\:transition-opacity{transition-duration:.15s;transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1)}.lg\:duration-100{transition-duration:.1s}.lg\:ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.lg\:absolute-center{--tw-translate-y:-50%;--tw-translate-x:-50%;left:50%;position:absolute;top:50%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}}@media (min-width:1200px){.xl\:not-sr-only{clip:auto;height:auto;margin:0;overflow:visible;padding:0;position:static;white-space:normal;width:auto}.xl\:bottom-\[60px\]{bottom:60px}.xl\:mb-3{margin-bottom:3rem}.xl\:flex{display:flex}.xl\:h-\[180px\]{height:180px}.xl\:h-\[57vh\]{height:57vh}.xl\:h-\[650px\]{height:650px}.xl\:h-\[80vh\]{height:80vh}.xl\:min-h-\[500px\]{min-height:500px}.xl\:min-h-\[650px\]{min-height:650px}.xl\:min-h-\[800px\]{min-height:800px}.xl\:w-9\/12{width:75%}.xl\:w-\[180px\]{width:180px}.xl\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.xl\:gap-1{gap:1rem}.xl\:gap-1\.5{gap:1.5rem}.xl\:gap-2{gap:2rem}.xl\:p-1{padding:1rem}.xl\:px-2{padding-left:2rem;padding-right:2rem}.xl\:py-1{padding-bottom:1rem;padding-top:1rem}.xl\:py-2{padding-bottom:2rem;padding-top:2rem}.xl\:py-\[1\.25rem\]{padding-bottom:1.25rem;padding-top:1.25rem}.xl\:py-\[85px\]{padding-bottom:85px;padding-top:85px}.xl\:text-lg{font-size:1.125rem;line-height:1.75rem}.xl\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:1500px){.\32xl\:aspect-\[16\/7\]{aspect-ratio:16/7}.\32xl\:min-h-\[800px\]{min-height:800px}.\32xl\:w-\[310px\]{width:310px}.\32xl\:max-w-\[32\%\]{max-width:32%}.\32xl\:gap-x-\[40px\]{-moz-column-gap:40px;column-gap:40px}.\32xl\:p-1{padding:1rem}.\32xl\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:1800px){.\33xl\:max-w-\[35\%\]{max-width:35%}}</style>		<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.9 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>EVENT RULES - Bank of America Chicago Marathon</title>
+	<link rel="canonical" href="https://www.chicagomarathon.com/event-info/rules-safety/event-rules/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="EVENT RULES - Bank of America Chicago Marathon" />
+	<meta property="og:url" content="https://www.chicagomarathon.com/event-info/rules-safety/event-rules/" />
+	<meta property="og:site_name" content="Bank of America Chicago Marathon" />
+	<meta property="article:modified_time" content="2026-07-08T13:50:24+00:00" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/www.chicagomarathon.com\/event-info\/rules-safety\/event-rules\/","url":"https:\/\/www.chicagomarathon.com\/event-info\/rules-safety\/event-rules\/","name":"EVENT RULES - Bank of America Chicago Marathon","isPartOf":{"@id":"https:\/\/www.chicagomarathon.com\/#website"},"datePublished":"2025-12-07T15:44:43+00:00","dateModified":"2026-07-08T13:50:24+00:00","breadcrumb":{"@id":"https:\/\/www.chicagomarathon.com\/event-info\/rules-safety\/event-rules\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.chicagomarathon.com\/event-info\/rules-safety\/event-rules\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/www.chicagomarathon.com\/event-info\/rules-safety\/event-rules\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.chicagomarathon.com\/"},{"@type":"ListItem","position":2,"name":"EVENT INFO","item":"https:\/\/www.chicagomarathon.com\/event-info\/"},{"@type":"ListItem","position":3,"name":"RULES &#038; SAFETY","item":"https:\/\/www.chicagomarathon.com\/event-info\/rules-safety\/"},{"@type":"ListItem","position":4,"name":"EVENT RULES"}]},{"@type":"WebSite","@id":"https:\/\/www.chicagomarathon.com\/#website","url":"https:\/\/www.chicagomarathon.com\/","name":"Bank of America Chicago Marathon","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.chicagomarathon.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.chicagomarathon.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.chicagomarathon.com%2Fevent-info%2Frules-safety%2Fevent-rules%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.chicagomarathon.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.chicagomarathon.com%2Fevent-info%2Frules-safety%2Fevent-rules%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 1200px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='site-styles-css' href='https://www.chicagomarathon.com/app/themes/chicagomarathon/dist/main.css?ver=1.04' media='all' />
+<style id="css-themes-inline-css">
+/* 
+- Only accepts RGB values
+- Use the following format: --color-primary: 255 255 255;
+- To add a new theme, copy the following code and add paste it below and don't forget to replace the values with your own:
+
+    [data-color-theme='theme-name'] {
+        --color-primary: 60 64 218;
+        --color-secondary: 38 38 48;
+        --color-accent: 231 79 74;
+    } 
+
+/* Theme CSS Defaults */
+:root,
+[data-color-theme='default']  {
+    --color-primary: 0 82 194;
+    --color-primary-light: 0 142 111;
+    --color-primary-dark: 0 82 194;
+
+    --color-secondary: 1 33 105;
+    --color-secondary-light: 85 85 85;
+    --color-secondary-dark: 0 0 0;
+
+    --color-acent1: 245 250 255;
+    --color-acent2: 219 234 255;
+    
+    --color-lightgrey: 249 249 249;
+    --color-upper-lightgrey: 230 230 230;
+    --color-medium-grey: 183 183 183;
+    --color-grey: 82 82 82;
+    --color-readable-grey: 108 115 129;
+    --color-border-subtle: 238 238 238;
+    --color-border-muted: 221 221 221;
+    --color-focus-ring: 15 23 42;
+
+    --color-warning: 255 174 0;
+    --color-danger: 227 36 0;
+    --color-error-text: 139 0 0;
+    --color-success: 58 219 117;
+
+    --color-black: 0 0 0;
+    --color-white: 255 255 255;
+
+    --upper-lightgrey: var(--color-upper-lightgrey);
+    --medium-lightgrey: var(--color-medium-grey);
+    --readable-grey: var(--color-readable-grey);
+
+}
+
+/*# sourceURL=css-themes-inline-css */
+</style>
+<link rel="https://api.w.org/" href="https://www.chicagomarathon.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.chicagomarathon.com/wp-json/wp/v2/pages/724" /><link rel='shortlink' href='https://www.chicagomarathon.com/?p=724' />
+</head>
+	<body class="wp-singular page-template-default page page-id-724 page-child parent-pageid-79 wp-theme-chicagomarathon js-scroll-animate"      x-data="headerState()"
+      x-init="init()"
+      @keydown.escape="searchOpen = false;">
+        <div id="top-content" tabindex="-1">
+        <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50
+           focus:rounded focus:bg-white focus:px-4 focus:py-3 focus:text-black
+           focus:shadow focus:outline-none focus:ring-2 focus:ring-black">Skip to main content</a>
+        </div>
+        
+    <div 
+        class="js-hidden announcement-bar delay-500 alpine-js flex flex-col md:flex-row justify-center lg:items-center relative block bg-lightgrey pr-2 pl-1 lg:pr-3 lg:pl-2 py-1"
+        x-data="announcementData()"
+        x-show="open"
+    >
+                    <div class="flex items-start lg:items-center">
+                <img src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/info.svg" class="mr-qtr" alt="Information" width="18" height="18" />
+                <p class="text-xs lg:text-sm lg:text-center mb-0 px-qtr">The application window for the 2027 Bank of America Chicago Marathon is closed. Entries are available through the                                     <a class="text-primary font-semibold underline" href="https://www.chicagomarathon.com/apply/charity-program/charity-index/" target="_self">official Charity Program.</a>
+                            </p>
+            </div>
+        
+        
+
+        <button 
+            x-on:click="open = ! open"
+            class="absolute  top-half right-1 md:top-auto p-[4px] mb-0 !bg-transparent !border-none !shadow-none transition duration-500 ease-in-out hover:rotate-90"
+        >
+            <i class="fill-primary">
+                <svg aria-hidden="true" viewBox="0 0 20 20" width="12" height="12">
+                    <path d="M11.469,10l7.08-7.08c0.406-0.406,0.406-1.064,0-1.469c-0.406-0.406-1.063-0.406-1.469,0L10,8.53l-7.081-7.08
+                    c-0.406-0.406-1.064-0.406-1.469,0c-0.406,0.406-0.406,1.063,0,1.469L8.531,10L1.45,17.081c-0.406,0.406-0.406,1.064,0,1.469
+                    c0.203,0.203,0.469,0.304,0.735,0.304c0.266,0,0.531-0.101,0.735-0.304L10,11.469l7.08,7.081c0.203,0.203,0.469,0.304,0.735,0.304
+                    c0.267,0,0.532-0.101,0.735-0.304c0.406-0.406,0.406-1.064,0-1.469L11.469,10z"></path>
+                </svg>
+                <span class="sr-only">Close Announcement</span>
+            </i>
+        </button>
+
+    </div>
+
+
+<header
+    class="js-hidden header border-b z-10 relative py-1.5 lg:pt-0 lg:pb-0"
+    x-data="headerState()"
+>
+    <div class="header-top hidden lg:flex flex-wrap justify-end gap-half px-3">
+                    <button
+                type="button"
+                @click="toggleSearch($event)"
+                class="alpine-js search-toggle inline-flex items-center justify-center gap-x-half min-h-[2.5rem] mb-0 rounded-none font-normal border-0 bg-acent1 active mb-0 text-primary text-sm hover:bg-acent1 hover:shadow-none"
+                :aria-expanded="searchOpen.toString()"
+                aria-controls="site-search-panel"
+                aria-haspopup="dialog"
+            >
+                Search
+                <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-1 h-1">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"></path>
+                </svg>
+            </button>
+        
+            </div>
+
+    <div class="flex flex-col lg:flex-row lg:px-3">
+        <div class="lg:shrink flex items-center lg:items-start justify-between mb-0 px-1 lg:px-0">
+            <div class="logo-box w-[146px] lg:w-[250px] 2xl:w-[310px]">
+                                    <a href="https://www.chicagomarathon.com" class="lg:w-5 lg:h-5">
+                        <img src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/logo.svg" alt="Bank of America Chicago Marathon" class="max-w-full max-h-4" />
+                    </a>
+                
+                                    <div class="text-primary text-right text-2xs lg:text-xs">October 10, 2027</div>
+                            </div>
+
+            <div class="action flex items-center gap-1">
+                                    <button
+                        type="button"
+                        @click="toggleSearch($event)"
+                        class="search-toggle p-0 bg-transparent border-0 active lg:hidden mb-0 hover:bg-white text-primary"
+                        :aria-expanded="searchOpen.toString()"
+                        aria-controls="site-search-panel"
+                        aria-haspopup="dialog"
+                        aria-label="Search"
+                    >
+                        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke-width="1.7" stroke="currentColor" class="w-1.5 h-1.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                        </svg>
+                    </button>
+                
+                
+                <button
+                    id="menu-toggle"
+                    class="menu-toggle p-0 bg-transparent border-0 lg:hidden mb-0 hover:bg-white text-primary"
+                    type="button"
+                    disabled
+                    aria-label="Main menu"
+                    aria-expanded="false"
+                    aria-controls="primary-menu"
+                >
+                    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 18.5 8.75" class="w-1.5 h-1.5">
+                        <path d="M3.75,9h16.5M3.75,15.75h16.5"
+                            transform="translate(-2.75 -8)"
+                            fill="none"
+                            stroke="#0052c2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2" />
+                    </svg>
+                    <span class="sr-only">Menu</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="lg:grow lg:flex lg:justify-end lg:mt-[30px]">
+            <div
+     class="js-main-nav-wrapper relative lg:mt-0 lg:flex lg:mb-0 rounded lg:p-0">
+
+    <div class="flex flex-col lg:flex-row">
+
+        <nav aria-label="main-navigation"
+             class="js-main-nav lg:mb-0">
+
+            
+                            <ul
+                                id="primary-menu"
+                                x-ref="mainMenu"
+                                class="menu main-menu hidden flex-col lg:flex lg:flex-row justify-end lg:gap-x-2 2xl:gap-x-[40px] lg:gap-y-1">
+                                <li id="menu-item-85" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor menu-item-has-children menu-item menu-item-85 dropdown flex flex-wrap justify-between items-center"><a href="#menu-event-info-85" id="menu-button-event-info-85" aria-haspopup="true" aria-expanded="false" aria-controls="menu-event-info-85" role="button" class="menu-link py-1 lg:px-0 lg:pb-[45px] lg:pt-half flex lg:text-lg 2xl:text-xl text-grey lg:text-secondary lg:font-semibold border-b border-b-border_subtle lg:border-b-0 hover:text-primary menu-toggle-link">EVENT INFO<span class="dropdown-toggle mb-0 ml-half lg:hidden" aria-hidden="true"></span></a>
+<ul id="menu-event-info-85" class="dropdown-menu lg:bg-primary lg:p-2 pl-1 lg:!w-[280px] lg:transition-opacity lg:duration-100 lg:ease-in-out w-full hide">
+	<li id="menu-item-300" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-300 link text"><a href="https://www.chicagomarathon.com/event-info/participant-information/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">PARTICIPANT INFORMATION</a></li>
+	<li id="menu-item-422" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-422 link text"><a href="https://www.chicagomarathon.com/event-info/spectator-info/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">SPECTATOR INFORMATION</a></li>
+	<li id="menu-item-423" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-423 link text"><a href="https://www.chicagomarathon.com/event-info/volunteer-info/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">VOLUNTEER INFORMATION</a></li>
+	<li id="menu-item-424" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-424 link text"><a href="https://www.chicagomarathon.com/event-info/race-weekend-events/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">RACE WEEKEND EVENTS</a></li>
+	<li id="menu-item-425" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-425 link text"><a href="https://www.chicagomarathon.com/event-info/transportation-parking/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">TRANSPORTATION &amp; PARKING</a></li>
+	<li id="menu-item-87" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-87 link text"><a href="https://www.chicagomarathon.com/event-info/marathon-store/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">MARATHON STORE</a></li>
+	<li id="menu-item-93" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-93 link text"><a href="https://www.chicagomarathon.com/event-info/event-faqs/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">EVENT FAQS</a></li>
+	<li id="menu-item-86" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor menu-item menu-item-86 link text"><a href="https://www.chicagomarathon.com/event-info/rules-safety/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">RULES &#038; SAFETY</a></li>
+</ul>
+</li>
+<li id="menu-item-1138" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item menu-item-1138 dropdown flex flex-wrap justify-between items-center"><a href="#menu-results-1138" id="menu-button-results-1138" aria-haspopup="true" aria-expanded="false" aria-controls="menu-results-1138" role="button" class="menu-link py-1 lg:px-0 lg:pb-[45px] lg:pt-half flex lg:text-lg 2xl:text-xl text-grey lg:text-secondary lg:font-semibold border-b border-b-border_subtle lg:border-b-0 hover:text-primary menu-toggle-link">RESULTS<span class="dropdown-toggle mb-0 ml-half lg:hidden" aria-hidden="true"></span></a>
+<ul id="menu-results-1138" class="dropdown-menu lg:bg-primary lg:p-2 pl-1 lg:!w-[280px] lg:transition-opacity lg:duration-100 lg:ease-in-out w-full hide">
+	<li id="menu-item-426" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-426 link text"><a href="https://www.chicagomarathon.com/results/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">RESULTS</a></li>
+</ul>
+</li>
+<li id="menu-item-1162" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item menu-item-1162 dropdown flex flex-wrap justify-between items-center"><a href="#menu-apply-1162" id="menu-button-apply-1162" aria-haspopup="true" aria-expanded="false" aria-controls="menu-apply-1162" role="button" class="menu-link py-1 lg:px-0 lg:pb-[45px] lg:pt-half flex lg:text-lg 2xl:text-xl text-grey lg:text-secondary lg:font-semibold border-b border-b-border_subtle lg:border-b-0 hover:text-primary menu-toggle-link">APPLY<span class="dropdown-toggle mb-0 ml-half lg:hidden" aria-hidden="true"></span></a>
+<ul id="menu-apply-1162" class="dropdown-menu lg:bg-primary lg:p-2 pl-1 lg:!w-[280px] lg:transition-opacity lg:duration-100 lg:ease-in-out w-full hide">
+	<li id="menu-item-427" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-427 link text"><a href="https://www.chicagomarathon.com/apply/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">APPLY</a></li>
+	<li id="menu-item-429" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-429 link text"><a href="https://www.chicagomarathon.com/apply/charity-program/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">CHARITY PROGRAM</a></li>
+	<li id="menu-item-430" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-430 link text"><a href="https://www.chicagomarathon.com/apply/tour-program/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">TOUR PROGRAM</a></li>
+	<li id="menu-item-431" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-431 link text"><a href="https://www.chicagomarathon.com/apply/chicago-distance-series/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">CHICAGO DISTANCE SERIES</a></li>
+	<li id="menu-item-432" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-432 link text"><a href="https://www.chicagomarathon.com/apply/cancellation-by-you-or-by-us/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">CANCELLATION (BY YOU OR BY US)</a></li>
+</ul>
+</li>
+<li id="menu-item-1667" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item menu-item-1667 dropdown flex flex-wrap justify-between items-center"><a href="#menu-about-1667" id="menu-button-about-1667" aria-haspopup="true" aria-expanded="false" aria-controls="menu-about-1667" role="button" class="menu-link py-1 lg:px-0 lg:pb-[45px] lg:pt-half flex lg:text-lg 2xl:text-xl text-grey lg:text-secondary lg:font-semibold border-b border-b-border_subtle lg:border-b-0 hover:text-primary menu-toggle-link">ABOUT<span class="dropdown-toggle mb-0 ml-half lg:hidden" aria-hidden="true"></span></a>
+<ul id="menu-about-1667" class="dropdown-menu lg:bg-primary lg:p-2 pl-1 lg:!w-[280px] lg:transition-opacity lg:duration-100 lg:ease-in-out w-full hide">
+	<li id="menu-item-1669" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-1669 link text"><a href="https://www.chicagomarathon.com/about/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">ABOUT THE EVENT</a></li>
+	<li id="menu-item-1670" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-1670 link text"><a href="https://www.chicagomarathon.com/about/abbott-world-marathon-majors/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">ABBOTT WORLD MARATHON MAJORS</a></li>
+	<li id="menu-item-1671" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-1671 link text"><a href="https://www.chicagomarathon.com/about/sustainability-and-social-impact/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">SUSTAINABILITY AND SOCIAL IMPACT</a></li>
+	<li id="menu-item-1672" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-1672 link text"><a href="https://www.chicagomarathon.com/about/sponsors/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">SPONSORS</a></li>
+	<li id="menu-item-1673" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-1673 link text"><a href="https://www.chicagomarathon.com/about/marketing-opportunities/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">MARKETING OPPORTUNITIES</a></li>
+	<li id="menu-item-1674" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-1674 link text"><a href="https://www.chicagomarathon.com/about/press/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">PRESS</a></li>
+	<li id="menu-item-1675" class="menu-item menu-item-type-post_type menu-item-object-page menu-item menu-item-1675 link text"><a href="https://www.chicagomarathon.com/about/contact-us/" class="menu-link py-1 lg:py-qtr text-grey lg:text-white lg:text-sm flex border-b border-b-border_subtle lg:border-b-0">CONTACT US</a></li>
+</ul>
+</li>
+
+                            </ul>
+        </nav>
+
+        <div
+             class="js-mobile-navigation-content hidden items-center lg:flex">
+
+            
+        </div>
+    </div>
+
+        <div
+        class="js-mobile-navigation-content mb-1 hidden flex-col lg:flex lg:flex-row lg:justify-end gap-half lg:gap-x-1 lg:mb-half"
+    >
+            </div>
+</div>
+        </div>
+
+                    
+<style>
+input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+}
+
+input[type="search"]::-webkit-search-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+}
+</style>
+
+<div
+    class="overflow-auto bg-black/50 transition ease-in-out duration-300"
+    :class="searchOpen ? 'fixed inset-0 z-10 flex items-center justify-center' : 'invisible opacity-0'"
+    x-show="searchOpen"
+    x-cloak
+    @click="closeSearch()"
+></div>
+
+<div
+    id="site-search-panel"
+    x-trap.noscroll="searchOpen"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Site search"
+    class="w-full  top-0  left-0 fixed p-1 xl:py-2 bg-white shadow-2xl z-10 transition ease-in-out duration-300"
+    :class="searchOpen ? '' : 'invisible opacity-0'"
+    tabindex="-1"
+    x-show="searchOpen"
+    x-cloak
+    @keydown.escape.window="closeSearch()"
+    x-init="$watch('searchOpen', value => { if (value) { $nextTick(() => $refs.searchInput && $refs.searchInput.focus()); } })"
+>
+    <div class="flex items-center">
+        <form
+            id="searchform-1"
+            role="search"
+            aria-label="Site search"             method="get"
+            class="flex md:mx-auto w-[85%] xl:w-9/12 justify-center items-center"
+            action="https://www.chicagomarathon.com/"
+            x-data="{
+                q: ''
+            }"
+        >
+            <label class="grow relative">
+                <span class="sr-only">
+                    Search for:                </span>
+
+                <input
+                                        type="search"
+                    class="xl:p-1 xl:text-lg pr-10"
+                    placeholder="Enter keywords &hellip;"
+                    name="s"
+                    x-model="q"
+                    x-ref="searchInput"
+                />
+
+                <button
+                    type="button"
+                    class="absolute right-half top-1/2 -translate-y-1/2 p-1 !bg-transparent !border-none"
+                    x-show="q && q.length"
+                    x-cloak
+                    aria-label="Clear search"
+                    @click="q = ''; $nextTick(() => $refs.searchInput.focus())"
+                >
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false">
+                        <path d="M11.469,10l7.08-7.08c0.406-0.406,0.406-1.064,0-1.469c-0.406-0.406-1.063-0.406-1.469,0L10,8.53l-7.081-7.08
+                        c-0.406-0.406-1.064-0.406-1.469,0c-0.406,0.406-0.406,1.063,0,1.469L8.531,10L1.45,17.081c-0.406-0.406-1.064-0.406,0,1.469
+                        c0.203,0.203,0.469,0.304,0.735,0.304c0.266,0,0.531-0.101,0.735-0.304L10,11.469l7.08,7.081c0.203,0.203,0.469,0.304,0.735,0.304
+                        c0.267,0,0.532-0.101,0.735-0.304c0.406-0.406,0.406-1.064,0-1.469L11.469,10z"></path>
+                    </svg>
+                </button>
+            </label>
+
+            <input
+                type="submit"
+                class="button mb-0 ml-qtr secondary input-group-button xl:px-2 xl:py-1 xl:text-lg margin-0 shrink-0"
+                value="Search"
+            />
+        </form>
+
+        <button
+            type="button"
+            @click="closeSearch()"
+            aria-label="Close search"
+            class="absolute top-50 right-1 md:top-auto p-[4px] mb-0 !bg-transparent !border-none !shadow-none transition duration-500 ease-in-out hover:rotate-90"
+        >
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false">
+                <path d="M11.469,10l7.08-7.08c0.406-0.406,0.406-1.064,0-1.469c-0.406-0.406-1.063-0.406-1.469,0L10,8.53l-7.081-7.08
+                c-0.406-0.406-1.064-0.406-1.469,0c-0.406,0.406-0.406,1.063,0,1.469L8.531,10L1.45,17.081c-0.406-0.406-1.064-0.406,0,1.469
+                c0.203,0.203,0.469,0.304,0.735,0.304c0.266,0,0.531-0.101,0.735-0.304L10,11.469l7.08,7.081c0.203,0.203,0.469,0.304,0.735,0.304
+                c0.267,0,0.532-0.101,0.735-0.304c0.406-0.406,0.406-1.064,0-1.469L11.469,10z"></path>
+            </svg>
+        </button>
+    </div>
+</div>            </div>
+</header>
+
+<main id="main" tabindex="-1" class="">
+
+    
+
+    
+        
+            
+                            <div class="container max-w-screen-xl">
+                    <h1 class="mt-4">
+                        EVENT RULES                    </h1>
+                </div>
+            
+            
+<section id="introduction-block_d7ed4cde0ee1fdcd7f202d2fe6960340" class="js-hidden block-introduction clearfix  mb-2 xl:mb-3 ">
+    <div class="container  container max-w-screen-md       text-center  ">
+                    <h2 class="h3 js-stagger">
+                EVENT RULES APPLICABLE TO ALL PARTICIPANTS             </h2>
+        
+        
+        <div class="js-stagger typography typography-starts-at-h3 mb-1.5 max-w-full">
+            <p>The following Event rules are intended to help produce and direct a large scale Event, to ensure the safety of all participants, to meet the requirements of local government permits and any applicable governmental orders or restrictions and to be compliant with applicable USA Track &amp; Field (USATF) and World Athletics regulations for participant performance records and Event liability.</p>
+        </div>
+
+        <div class="js-stagger mb-1">
+                        </div>
+    </div>
+</section>
+
+
+
+<section id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae" class="block-accordion-tabs alpine-js  mb-2 xl:mb-3  ">
+    <div class="container  container max-w-screen-xl ">
+
+        
+        
+            
+                <!-- Default Mode (Accordion) -->
+                <ul class="mb-[1.5rem]">
+                                            <li
+                            x-data="{ expanded: true }"
+                            class="border-b border-gray-200"
+                        >
+                                                        <h2 class="text-base lg:text-lg mb-0 text-secondary">
+                                <a
+                                    id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-0"
+                                    href="#"                                    x-on:click.prevent="expanded = !expanded"
+                                    x-on:keydown.enter.prevent="expanded = !expanded"
+                                    x-on:keydown.space.prevent="expanded = !expanded"
+                                    class="flex justify-between items-center relative cursor-pointer py-1 xl:py-[1.25rem] group"
+                                    aria-controls="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-0"
+                                    x-bind:aria-expanded="expanded ? 'true' : 'false'"
+                                    role="button"
+                                    tabindex="0"
+                                >
+                                    <span >
+                                        Participation                                    </span>
+
+                                    <span class="h-[1.25rem] w-[1.25rem] absolute right-half" aria-hidden="true">
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" height="20" width="20" x-show="!expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" />
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" width="20" height="20" x-show="expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" />
+                                    </span>
+                                </a>
+                            </h2>
+
+                            <div
+                                id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-0"
+                                x-collapse
+                                x-show="expanded"
+                                x-cloak
+                                role="region"
+                                aria-labelledby="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-0"
+                                x-bind:aria-hidden="expanded ? 'false' : 'true'"
+                            >
+                                <div class="typography max-w-full pt-half lg:pt-1 pb-1.5 lg:pb-2 pr-2 [&#038;_h1]:text-3xl [&#038;_h1]:leading-tight [&#038;_h2]:text-lg [&#038;_h2]:leading-tight [&#038;_h3]:text-base [&#038;_h4]:text-[0.9rem] [&#038;_h5]:text-[0.8rem] [&#038;_h6]:text-[0.7rem] [&#038;_h1]:normal-case [&#038;_h2]:normal-case [&#038;_h3]:normal-case [&#038;_h4]:normal-case [&#038;_h5]:normal-case [&#038;_h6]:normal-case">
+                                    <ul>
+<li>Registrants must be capable of completing the full distance, start line to finish line, within the Event time requirement of 6 hours and 30 minutes.</li>
+<li>To register, you must be 16 years of age or older on Event day. Registrants under 18 years of age must have the registration form completed by a parent or legal guardian permitting participation.</li>
+<li>Each participant must read and agree to/sign an Event waiver before participating in the Event. A parent or legal guardian must complete the registration form and agree to/sign the Event waiver for registrants under 18 years of age.</li>
+<li>The Event time requirement and age minimum apply to all forms of entry and Event participation.</li>
+<li>Any participant seeking accommodation in respect of a disability must submit a written request to the Para Athletics Coordinator at <a href="mailto:para.athletics@chicagomarathon.com">para.athletics@chicagomarathon.com</a>.</li>
+<li>Participant Event number bibs are specific personal identifiers and may not be exchanged, transferred or sold to any other person.</li>
+<li>The sale, trade and/or transfer of Event entries/Event number bibs is strictly prohibited and will result in the disqualification and/or banning of any individuals involved from future events.</li>
+<li>Registration closure is determined and announced when event participation reaches the established participant capacity.</li>
+<li>Capacity is subject to change at the discretion of Event and government officials. In the event that capacity is reduced after registration is complete, Event organizers will inform participants of their accommodation options.</li>
+<li>All Event entry fees, and ancillary purchases are non-refundable and non-transferable.
+<ul>
+<li><strong><em>Participant Cancellation</em></strong>
+<ul>
+<li>Participants have the option to pay an additional service fee for a 100% refund of the registration fee and additional products paid by the participant at the time of registration purchase if a participant cannot attend for one of the reasons listed in the <a class="boa-modal-open" href="https://static.sandbox.helloteak.com/policy/16f8c5a8-29fd-4fc9-a0d4-54070fbaf937/coverage/1acac8e4a8f44c59803b2eb2a87a0088.pdf" data-open="standard-notice">Terms &amp; Conditions</a>.</li>
+<li>Participants may cancel their entry at any time through their participant account. While all Event fees (entry, ancillary products, etc.) are non-refundable, except as set forth above, and will not be applied to future participation, participants who cancel their entry will have access to a guaranteed entry for the next Event. Please note, this opportunity is not available to participants who received a guaranteed entry for the Event through the charity or tour group applications.</li>
+</ul>
+</li>
+<li><strong><em>Event Cancellation</em></strong>
+<ul>
+<li>The Event may be postponed, ended early or cancelled altogether by an Event official or governmental official for circumstances beyond the Event’s reasonable control, including, without limitation, war, epidemic, civil or political unrest, terrorism or inclement weather conditions. In such circumstance, Event officials will outline refund or deferment options in our <a href="https://www.chicagomarathon.com/apply/cancellation-by-you-or-by-us/">Event policies</a>.</li>
+<li>In the event of cancellation of the Event, the Event will have no responsibility for any costs incurred by the Participant as a result of cancellation including any travel, accommodation or other costs or expenses and the Event will have no liability or responsibility to the Participant.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+                                </div>
+                            </div>
+                        </li>
+                                                                    <li
+                            x-data="{ expanded: false }"
+                            class="border-b border-gray-200"
+                        >
+                                                        <h2 class="text-base lg:text-lg mb-0 text-secondary">
+                                <a
+                                    id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-1"
+                                    href="#"                                    x-on:click.prevent="expanded = !expanded"
+                                    x-on:keydown.enter.prevent="expanded = !expanded"
+                                    x-on:keydown.space.prevent="expanded = !expanded"
+                                    class="flex justify-between items-center relative cursor-pointer py-1 xl:py-[1.25rem] group"
+                                    aria-controls="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-1"
+                                    x-bind:aria-expanded="expanded ? 'true' : 'false'"
+                                    role="button"
+                                    tabindex="0"
+                                >
+                                    <span >
+                                        Packet (bib number) pick-up                                    </span>
+
+                                    <span class="h-[1.25rem] w-[1.25rem] absolute right-half" aria-hidden="true">
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" height="20" width="20" x-show="!expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" />
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" width="20" height="20" x-show="expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" />
+                                    </span>
+                                </a>
+                            </h2>
+
+                            <div
+                                id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-1"
+                                x-collapse
+                                x-show="expanded"
+                                x-cloak
+                                role="region"
+                                aria-labelledby="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-1"
+                                x-bind:aria-hidden="expanded ? 'false' : 'true'"
+                            >
+                                <div class="typography max-w-full pt-half lg:pt-1 pb-1.5 lg:pb-2 pr-2 [&#038;_h1]:text-3xl [&#038;_h1]:leading-tight [&#038;_h2]:text-lg [&#038;_h2]:leading-tight [&#038;_h3]:text-base [&#038;_h4]:text-[0.9rem] [&#038;_h5]:text-[0.8rem] [&#038;_h6]:text-[0.7rem] [&#038;_h1]:normal-case [&#038;_h2]:normal-case [&#038;_h3]:normal-case [&#038;_h4]:normal-case [&#038;_h5]:normal-case [&#038;_h6]:normal-case">
+                                    <ul>
+<li>Participants must pick up their own packets at the Abbott Health &amp; Fitness Expo during identified hours. No exceptions.</li>
+<li>Participants must provide photo identification upon picking up their packets to verify their identity as the registrant to whom the bib number is assigned.</li>
+<li>Participants are responsible for verifying that the timing device attached to their assigned bib number is worn correctly during the race.</li>
+<li>Event attendees must adhere to city, state and other public health guidelines and orders. Event attendees who are sick should not attend the Event. This includes Event Attendees who:
+<ul>
+<li>Have a suspected or diagnosed/confirmed infectious illness</li>
+<li>Are exhibiting symptoms of infectious illness such as: cough, fever, chills, muscle pain, shortness of breath or difficulty breathing, or sore throat</li>
+<li>Have had exposure to a suspected or confirmed infectious illness within 10 days of performing contracted onsite event site work</li>
+</ul>
+</li>
+</ul>
+                                </div>
+                            </div>
+                        </li>
+                                                                    <li
+                            x-data="{ expanded: false }"
+                            class="border-b border-gray-200"
+                        >
+                                                        <h2 class="text-base lg:text-lg mb-0 text-secondary">
+                                <a
+                                    id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-2"
+                                    href="#"                                    x-on:click.prevent="expanded = !expanded"
+                                    x-on:keydown.enter.prevent="expanded = !expanded"
+                                    x-on:keydown.space.prevent="expanded = !expanded"
+                                    class="flex justify-between items-center relative cursor-pointer py-1 xl:py-[1.25rem] group"
+                                    aria-controls="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-2"
+                                    x-bind:aria-expanded="expanded ? 'true' : 'false'"
+                                    role="button"
+                                    tabindex="0"
+                                >
+                                    <span >
+                                        Event day                                    </span>
+
+                                    <span class="h-[1.25rem] w-[1.25rem] absolute right-half" aria-hidden="true">
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" height="20" width="20" x-show="!expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" />
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" width="20" height="20" x-show="expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" />
+                                    </span>
+                                </a>
+                            </h2>
+
+                            <div
+                                id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-2"
+                                x-collapse
+                                x-show="expanded"
+                                x-cloak
+                                role="region"
+                                aria-labelledby="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-2"
+                                x-bind:aria-hidden="expanded ? 'false' : 'true'"
+                            >
+                                <div class="typography max-w-full pt-half lg:pt-1 pb-1.5 lg:pb-2 pr-2 [&#038;_h1]:text-3xl [&#038;_h1]:leading-tight [&#038;_h2]:text-lg [&#038;_h2]:leading-tight [&#038;_h3]:text-base [&#038;_h4]:text-[0.9rem] [&#038;_h5]:text-[0.8rem] [&#038;_h6]:text-[0.7rem] [&#038;_h1]:normal-case [&#038;_h2]:normal-case [&#038;_h3]:normal-case [&#038;_h4]:normal-case [&#038;_h5]:normal-case [&#038;_h6]:normal-case">
+                                    <ul>
+<li>Participants must follow instructions as given from all Event officials including race staff, volunteers, medical personnel, fire and police officials, security officers and city officials throughout the duration of the Event.</li>
+<li>Event attendees must adhere to city, state and other public health guidelines and orders. Event attendees who are sick should not attend the Event. This includes Event Attendees who:
+<ul>
+<li>Have a suspected or diagnosed/confirmed infectious illness</li>
+<li>Are exhibiting symptoms of infectious illness such as: cough, fever, chills, muscle pain, shortness of breath or difficulty breathing, or sore throat</li>
+<li>Have had exposure to a suspected or confirmed infectious illness within 10 days of performing contracted onsite event site work</li>
+</ul>
+</li>
+<li>All participants are expected to conduct themselves in a professional and courteous manner during their participation in the Event. This means, for example, alcohol consumption, urinating or defecating in public except in designated toilet facilities, participant obstruction anywhere on or near the course shall be strictly prohibited unless facilitated by the Event. Anyone violating this rule of conduct shall be disqualified from the Event and will be asked to leave the course.</li>
+<li>All participants will be provided with a personally assigned Event bib number, which must be conspicuously worn on the front (and back when applicable) of their running attire throughout the duration of the Event. The Event bib number is to be worn as issued. No participant shall be permitted to participate in the Event without their appropriate bib number.</li>
+<li>The use of music devices is permitted during the race; however, in keeping with USATF rules for championship races, participants competing for overall awards or prize money may not use music or communication devices during the Event. The use of cell phones, cameras or similar devices by participants while in the Event is discouraged, and Event officials reserve the right to disqualify any participant using such devices who pose a safety hazard on the course.</li>
+<li>The use of selfie-sticks and any camera mount or rig by participants while in the Event is prohibited.</li>
+<li>The use of video devices, computers, drones, unmanned aerial devices, or any similar devices are not permitted on or near the race course.</li>
+<li>The use of wheeled devices by participants or any other person authorized to be on the race course shall be strictly limited to: (a) authorized and registered wheelchair, handcycle and duo team participants and (b) authorized course marshals on bicycles.</li>
+<li>Baby joggers, baby strollers, skateboards, rollerblades, unauthorized bicycles or any other wheeled devices are not permitted on the race course. Motorized devices of any kind are prohibited.</li>
+<li>Additional prohibited items on the race course route include, but are not limited to: large bags (backpacks, suitcases and rolling bags), hard-sided coolers, costumes covering the full face (except face coverings if mandated by governmental order), any non-forming bulky outfits extending beyond the perimeter of the body, props and non-running equipment, including flagpoles and sticks, pets/animals (except service animals that are trained to perform specific work or tasks for a person with a disability), alcoholic beverages, illegal substances, chairs, weapons, remote-controlled aircrafts and drones and any type of hydration backpack. For the avoidance of doubt, fuel belts and hand-held water bottles are allowed.</li>
+<li>Participants must begin the Event during the official recognized start times.</li>
+<li>The Event has a course time limit of 6 hours and 30 minutes. The official end vehicle will start following the last starter and maintain a 15-minute per mile pace along the racecourse.</li>
+<li>Participants must maintain a 15-minute per mile pace (approximately) or faster and complete the full marathon distance—start line to finish line—within the Event time requirement. Participants outside of the time limit may not be recorded or published as official finishers or be allowed to complete the full marathon distance and will not receive full on-course support from aid stations and traffic safety personnel.</li>
+<li>Participants are advised for health reasons, and to protect the safety of other competitors, not to consume alcohol while running. They must abide by all City of Chicago alcohol use rules and regulations. Event reserves the right to disqualify any runner who poses a risk to themselves or others</li>
+</ul>
+                                </div>
+                            </div>
+                        </li>
+                                                                    <li
+                            x-data="{ expanded: false }"
+                            class="border-b border-gray-200"
+                        >
+                                                        <h2 class="text-base lg:text-lg mb-0 text-secondary">
+                                <a
+                                    id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-3"
+                                    href="#"                                    x-on:click.prevent="expanded = !expanded"
+                                    x-on:keydown.enter.prevent="expanded = !expanded"
+                                    x-on:keydown.space.prevent="expanded = !expanded"
+                                    class="flex justify-between items-center relative cursor-pointer py-1 xl:py-[1.25rem] group"
+                                    aria-controls="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-3"
+                                    x-bind:aria-expanded="expanded ? 'true' : 'false'"
+                                    role="button"
+                                    tabindex="0"
+                                >
+                                    <span >
+                                        The start                                    </span>
+
+                                    <span class="h-[1.25rem] w-[1.25rem] absolute right-half" aria-hidden="true">
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" height="20" width="20" x-show="!expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" />
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" width="20" height="20" x-show="expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" />
+                                    </span>
+                                </a>
+                            </h2>
+
+                            <div
+                                id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-3"
+                                x-collapse
+                                x-show="expanded"
+                                x-cloak
+                                role="region"
+                                aria-labelledby="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-3"
+                                x-bind:aria-hidden="expanded ? 'false' : 'true'"
+                            >
+                                <div class="typography max-w-full pt-half lg:pt-1 pb-1.5 lg:pb-2 pr-2 [&#038;_h1]:text-3xl [&#038;_h1]:leading-tight [&#038;_h2]:text-lg [&#038;_h2]:leading-tight [&#038;_h3]:text-base [&#038;_h4]:text-[0.9rem] [&#038;_h5]:text-[0.8rem] [&#038;_h6]:text-[0.7rem] [&#038;_h1]:normal-case [&#038;_h2]:normal-case [&#038;_h3]:normal-case [&#038;_h4]:normal-case [&#038;_h5]:normal-case [&#038;_h6]:normal-case">
+                                    <ul>
+<li>Participants will be assigned to designated “start corrals” in accordance with time qualifying standards established each year by the Event management. Assignments will be based on verification of qualifying performances submitted or performed by participants or the performance indicated at the point of registration.</li>
+<li>Participants will be notified of their start corral assignments by e-mail on their Packet Pick-up ticket.</li>
+<li>All participants are responsible for knowing their designated start time and check-in method for their start corral. All participants must be present at the appointed time to receive instructions and to participate in the official start of the race.</li>
+<li>Participants shall assemble for the race in their assigned start corral prior to closing of their corral and the race start. Any participant attempting to enter a start corral to which they are not assigned will be required to start after all other participants have crossed the start line.</li>
+<li>All participants must enter their start corral at the designated entry points. Any person who climbs the fence or otherwise enters improperly will be disqualified from the Event.</li>
+<li>All participants must be positioned behind the official start line prior to the start of the race.</li>
+</ul>
+                                </div>
+                            </div>
+                        </li>
+                                                                    <li
+                            x-data="{ expanded: false }"
+                            class="border-b border-gray-200"
+                        >
+                                                        <h2 class="text-base lg:text-lg mb-0 text-secondary">
+                                <a
+                                    id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-4"
+                                    href="#"                                    x-on:click.prevent="expanded = !expanded"
+                                    x-on:keydown.enter.prevent="expanded = !expanded"
+                                    x-on:keydown.space.prevent="expanded = !expanded"
+                                    class="flex justify-between items-center relative cursor-pointer py-1 xl:py-[1.25rem] group"
+                                    aria-controls="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-4"
+                                    x-bind:aria-expanded="expanded ? 'true' : 'false'"
+                                    role="button"
+                                    tabindex="0"
+                                >
+                                    <span >
+                                        Course monitoring                                    </span>
+
+                                    <span class="h-[1.25rem] w-[1.25rem] absolute right-half" aria-hidden="true">
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" height="20" width="20" x-show="!expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" />
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" width="20" height="20" x-show="expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" />
+                                    </span>
+                                </a>
+                            </h2>
+
+                            <div
+                                id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-4"
+                                x-collapse
+                                x-show="expanded"
+                                x-cloak
+                                role="region"
+                                aria-labelledby="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-4"
+                                x-bind:aria-hidden="expanded ? 'false' : 'true'"
+                            >
+                                <div class="typography max-w-full pt-half lg:pt-1 pb-1.5 lg:pb-2 pr-2 [&#038;_h1]:text-3xl [&#038;_h1]:leading-tight [&#038;_h2]:text-lg [&#038;_h2]:leading-tight [&#038;_h3]:text-base [&#038;_h4]:text-[0.9rem] [&#038;_h5]:text-[0.8rem] [&#038;_h6]:text-[0.7rem] [&#038;_h1]:normal-case [&#038;_h2]:normal-case [&#038;_h3]:normal-case [&#038;_h4]:normal-case [&#038;_h5]:normal-case [&#038;_h6]:normal-case">
+                                    <ul>
+<li>Any participant who refuses to obey the directions of Event officials, including fire and police officials, city officials or course marshals, or who conducts themselves in an unsportsmanlike manner, or who is offensive by action or language to officials, volunteers, participants or spectators, may be disqualified from the Event and from future participation at the discretion of race officials.</li>
+<li>No participant, after leaving the race course, will be allowed to rejoin the race either for the purpose of gaining a place or to pace or to assist another participant.</li>
+<li>Any participant who has been found by a course marshal, Event official or surveillance equipment to have gained an unfair advantage by intentionally shortening the route of the race (“cutting the course”) will be disqualified from the Event and from future participation at the discretion of Event officials.</li>
+<li>A participant who has received any assistance whatsoever from any other person may be disqualified from the Event. “Assistance” includes, without limitation, the conveying of advice, information or direct or indirect help to a participant by any means, including technical communication devices. It also includes pacing by persons not officially participating in the Event. It does not include participation of officially designated Guide Runners, officially designated Support Runners, or contracted pacesetters in the race, provided such pacesetters start in the Event.</li>
+<li>Any person participating in the Event without a current official Event bib number or timing device officially assigned to them is subject to removal and disqualification from future Events.</li>
+<li>No persons are authorized to be on the race course unless they are registered participants or authorized Event staff. Therefore, no person shall be allowed to accompany a participant if they are not registered in the Event, nor shall any participant be allowed, without the permission of the Event management, to receive assistance or refreshment from anyone during the progress of the Event. Any person not properly displaying an official Event bib number will be directed to leave the race course.</li>
+<li>A hands-on medical examination during the progress of an Event by officially designated medical personnel is not considered assistance and will not result in disqualification if the participant is deemed medically fit to continue in the race.</li>
+</ul>
+                                </div>
+                            </div>
+                        </li>
+                                                                    <li
+                            x-data="{ expanded: false }"
+                            class="border-b border-gray-200"
+                        >
+                                                        <h2 class="text-base lg:text-lg mb-0 text-secondary">
+                                <a
+                                    id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-5"
+                                    href="#"                                    x-on:click.prevent="expanded = !expanded"
+                                    x-on:keydown.enter.prevent="expanded = !expanded"
+                                    x-on:keydown.space.prevent="expanded = !expanded"
+                                    class="flex justify-between items-center relative cursor-pointer py-1 xl:py-[1.25rem] group"
+                                    aria-controls="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-5"
+                                    x-bind:aria-expanded="expanded ? 'true' : 'false'"
+                                    role="button"
+                                    tabindex="0"
+                                >
+                                    <span >
+                                        Participant safety                                    </span>
+
+                                    <span class="h-[1.25rem] w-[1.25rem] absolute right-half" aria-hidden="true">
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" height="20" width="20" x-show="!expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" />
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" width="20" height="20" x-show="expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" />
+                                    </span>
+                                </a>
+                            </h2>
+
+                            <div
+                                id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-5"
+                                x-collapse
+                                x-show="expanded"
+                                x-cloak
+                                role="region"
+                                aria-labelledby="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-5"
+                                x-bind:aria-hidden="expanded ? 'false' : 'true'"
+                            >
+                                <div class="typography max-w-full pt-half lg:pt-1 pb-1.5 lg:pb-2 pr-2 [&#038;_h1]:text-3xl [&#038;_h1]:leading-tight [&#038;_h2]:text-lg [&#038;_h2]:leading-tight [&#038;_h3]:text-base [&#038;_h4]:text-[0.9rem] [&#038;_h5]:text-[0.8rem] [&#038;_h6]:text-[0.7rem] [&#038;_h1]:normal-case [&#038;_h2]:normal-case [&#038;_h3]:normal-case [&#038;_h4]:normal-case [&#038;_h5]:normal-case [&#038;_h6]:normal-case">
+                                    <ul>
+<li>The use of video devices and computers or similar devices by participants while in the Event is prohibited. The use of wheeled devices by participants or any other person authorized to be on the course is strictly limited to: (a) authorized and registered wheelchair, handcycle and duo team participants and (b) authorized course marshals on bicycles. Baby joggers, baby strollers, skateboards, rollerblades, unauthorized bicycles or any other wheeled devices will not be permitted. Motorized devices of any kind are prohibited.</li>
+<li>Participants are responsible for their recognition and understanding of Event signage and symbols relating to participant maps, facilities and directions.</li>
+<li>Medical personnel authorized by the Event to do so may examine any participant who appears in distress. If, in the sole opinion of authorized medical personnel, it is in the best interest of the participant’s health and welfare, medical personnel may remove a participant from the Event.</li>
+<li>Participants must retire at once from the race if ordered to do so by a member of the Event’s official staff, official medical staff or any governmental authority, including fire and police officials.</li>
+<li>Participants are responsible and assume liability for any and all medical expenses incurred as a result of training for and/or participation in the Event, including but not limited to ambulance transport, hospital stays, physician and pharmaceutical goods and services.</li>
+<li>Event officials reserve the right to delay, cancel or suspend the race due to inclement weather or other conditions or governmental orders or directives in accordance with Emergency Protocol on severe emergencies and/or inclement weather.</li>
+<li>Participants should familiarize themselves with the Event Alert System (EAS) and adjust their Event plans accordingly.</li>
+</ul>
+                                </div>
+                            </div>
+                        </li>
+                                                                    <li
+                            x-data="{ expanded: false }"
+                            class="border-b border-gray-200"
+                        >
+                                                        <h2 class="text-base lg:text-lg mb-0 text-secondary">
+                                <a
+                                    id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-6"
+                                    href="#"                                    x-on:click.prevent="expanded = !expanded"
+                                    x-on:keydown.enter.prevent="expanded = !expanded"
+                                    x-on:keydown.space.prevent="expanded = !expanded"
+                                    class="flex justify-between items-center relative cursor-pointer py-1 xl:py-[1.25rem] group"
+                                    aria-controls="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-6"
+                                    x-bind:aria-expanded="expanded ? 'true' : 'false'"
+                                    role="button"
+                                    tabindex="0"
+                                >
+                                    <span >
+                                        Result timing                                    </span>
+
+                                    <span class="h-[1.25rem] w-[1.25rem] absolute right-half" aria-hidden="true">
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" height="20" width="20" x-show="!expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" />
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" width="20" height="20" x-show="expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" />
+                                    </span>
+                                </a>
+                            </h2>
+
+                            <div
+                                id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-6"
+                                x-collapse
+                                x-show="expanded"
+                                x-cloak
+                                role="region"
+                                aria-labelledby="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-6"
+                                x-bind:aria-hidden="expanded ? 'false' : 'true'"
+                            >
+                                <div class="typography max-w-full pt-half lg:pt-1 pb-1.5 lg:pb-2 pr-2 [&#038;_h1]:text-3xl [&#038;_h1]:leading-tight [&#038;_h2]:text-lg [&#038;_h2]:leading-tight [&#038;_h3]:text-base [&#038;_h4]:text-[0.9rem] [&#038;_h5]:text-[0.8rem] [&#038;_h6]:text-[0.7rem] [&#038;_h1]:normal-case [&#038;_h2]:normal-case [&#038;_h3]:normal-case [&#038;_h4]:normal-case [&#038;_h5]:normal-case [&#038;_h6]:normal-case">
+                                    <ul>
+<li>All participants are assigned a timing device prior to the Event which is attached to their bib.</li>
+<li>Participants are responsible for the proper use and application of their assigned timing device. Instructions on proper use and application of the timing device are provided on the packet and the Event website.</li>
+<li>Clock time (gun time) is the official time for designated participants competing in the professional race (wheelchair and open divisions). Official times will be recorded from the start of the race by the air horn to the point where participants cross the finish line. Times will be rounded to the next highest second. Net times will not be used for any purpose regarding designated participants competing in the professional race (wheelchair and open divisions).</li>
+<li>Official times for all other participants will be the electronic timing device time (net time) from when the participant crosses the start line to the point where the participant crosses the finish line.</li>
+<li>Participants must wear their assigned timing device, which is permanently attached to their bib number, continuously from start line to finish line to receive an accurate finish time.</li>
+<li>Participant net times that exceed the Event time requirement (6 hours, 30 minutes) may not be recognized as official finishers.</li>
+</ul>
+                                </div>
+                            </div>
+                        </li>
+                                                                    <li
+                            x-data="{ expanded: false }"
+                            class="border-b border-gray-200"
+                        >
+                                                        <h2 class="text-base lg:text-lg mb-0 text-secondary">
+                                <a
+                                    id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-7"
+                                    href="#"                                    x-on:click.prevent="expanded = !expanded"
+                                    x-on:keydown.enter.prevent="expanded = !expanded"
+                                    x-on:keydown.space.prevent="expanded = !expanded"
+                                    class="flex justify-between items-center relative cursor-pointer py-1 xl:py-[1.25rem] group"
+                                    aria-controls="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-7"
+                                    x-bind:aria-expanded="expanded ? 'true' : 'false'"
+                                    role="button"
+                                    tabindex="0"
+                                >
+                                    <span >
+                                        Timing disqualification                                    </span>
+
+                                    <span class="h-[1.25rem] w-[1.25rem] absolute right-half" aria-hidden="true">
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" height="20" width="20" x-show="!expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" />
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" width="20" height="20" x-show="expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" />
+                                    </span>
+                                </a>
+                            </h2>
+
+                            <div
+                                id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-7"
+                                x-collapse
+                                x-show="expanded"
+                                x-cloak
+                                role="region"
+                                aria-labelledby="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-7"
+                                x-bind:aria-hidden="expanded ? 'false' : 'true'"
+                            >
+                                <div class="typography max-w-full pt-half lg:pt-1 pb-1.5 lg:pb-2 pr-2 [&#038;_h1]:text-3xl [&#038;_h1]:leading-tight [&#038;_h2]:text-lg [&#038;_h2]:leading-tight [&#038;_h3]:text-base [&#038;_h4]:text-[0.9rem] [&#038;_h5]:text-[0.8rem] [&#038;_h6]:text-[0.7rem] [&#038;_h1]:normal-case [&#038;_h2]:normal-case [&#038;_h3]:normal-case [&#038;_h4]:normal-case [&#038;_h5]:normal-case [&#038;_h6]:normal-case">
+                                    <ul>
+<li>Participants found to be wearing two or more Event-issued electronic timing devices during the race will be disqualified and their results will not be recorded.</li>
+<li>Participants with missing or irregular split times at official timing checkpoints will be reviewed and may be disqualified.</li>
+<li>All finish times are reviewed before times are deemed official. Participants will be given the opportunity to appeal unofficial finish times before the finish times are made official. Appeals must be submitted within fourteen (14) days of event day.</li>
+<li>Participants must begin the Event during the official recognized start time in order to register an official finish time.</li>
+</ul>
+                                </div>
+                            </div>
+                        </li>
+                                                                    <li
+                            x-data="{ expanded: false }"
+                            class="border-b border-gray-200"
+                        >
+                                                        <h2 class="text-base lg:text-lg mb-0 text-secondary">
+                                <a
+                                    id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-8"
+                                    href="#"                                    x-on:click.prevent="expanded = !expanded"
+                                    x-on:keydown.enter.prevent="expanded = !expanded"
+                                    x-on:keydown.space.prevent="expanded = !expanded"
+                                    class="flex justify-between items-center relative cursor-pointer py-1 xl:py-[1.25rem] group"
+                                    aria-controls="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-8"
+                                    x-bind:aria-expanded="expanded ? 'true' : 'false'"
+                                    role="button"
+                                    tabindex="0"
+                                >
+                                    <span >
+                                        Prize money and awards                                    </span>
+
+                                    <span class="h-[1.25rem] w-[1.25rem] absolute right-half" aria-hidden="true">
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" height="20" width="20" x-show="!expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" />
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" width="20" height="20" x-show="expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" />
+                                    </span>
+                                </a>
+                            </h2>
+
+                            <div
+                                id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-8"
+                                x-collapse
+                                x-show="expanded"
+                                x-cloak
+                                role="region"
+                                aria-labelledby="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-8"
+                                x-bind:aria-hidden="expanded ? 'false' : 'true'"
+                            >
+                                <div class="typography max-w-full pt-half lg:pt-1 pb-1.5 lg:pb-2 pr-2 [&#038;_h1]:text-3xl [&#038;_h1]:leading-tight [&#038;_h2]:text-lg [&#038;_h2]:leading-tight [&#038;_h3]:text-base [&#038;_h4]:text-[0.9rem] [&#038;_h5]:text-[0.8rem] [&#038;_h6]:text-[0.7rem] [&#038;_h1]:normal-case [&#038;_h2]:normal-case [&#038;_h3]:normal-case [&#038;_h4]:normal-case [&#038;_h5]:normal-case [&#038;_h6]:normal-case">
+                                    <ul>
+<li>In accordance with World Athletics and USATF sanctions, participants are subject to anti-doping rules. An anti-doping rule violation occurring during or in connection with the Event may lead to disqualification of the participant’s individual results, including forfeiture of all awards, points and prizes, including monetary prizes and may be required to return any such awards as may have been made.</li>
+<li>All finish times and placements are reviewed and deemed official before cash awards are distributed.</li>
+<li>Any U.S. citizen or resident alien who qualifies for prize money may be required to pay taxes on the gross amount. W-9 forms with a Social Security Number or Tax ID and signature are required by the United States Internal Revenue Service (IRS).</li>
+<li>Any non-resident alien who qualifies for prize money may be subject to Income Tax withholding, which will be deducted from the prize money as required by the United States IRS.</li>
+<li>The age of a participant on the day of the race determines his or her Masters classification. If age verification is requested, a government-issued photo ID will be an acceptable proof of age.</li>
+<li>The top overall men and women finishers in the professional race will be determined by official clock (gun) times recorded from the start, determined by the air horn, of the first wave of the Event in which they are participating to the point where they cross the finish line.</li>
+<li>Age group awards, if offered, are based on one’s age on race day.</li>
+<li>Age group awards, if offered, are based on official net time.</li>
+<li>Participants may compete in the gender category with which they identify without any need for disclosure of information or other requirements. Age group participants who finish in the top three in their age group are eligible to receive awards, and in keeping with applicable USATF rules, participants who qualify for such age group awards may be required after the race to provide a copy of a government-issued photo ID to verify age and gender information, and may be required to supply additional information in keeping with USATF rules.</li>
+<li>Participants who qualify for prize money or other awards will be required after the race to provide a copy of a government-issued photo ID to verify age and gender information in keeping with applicable USATF rules and may be required to supply additional information in keeping with USATF rules as well as complying with IRS requirements for tax withholding and reporting.</li>
+</ul>
+                                </div>
+                            </div>
+                        </li>
+                                                                    <li
+                            x-data="{ expanded: false }"
+                            class="border-b border-gray-200"
+                        >
+                                                        <h2 class="text-base lg:text-lg mb-0 text-secondary">
+                                <a
+                                    id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-9"
+                                    href="#"                                    x-on:click.prevent="expanded = !expanded"
+                                    x-on:keydown.enter.prevent="expanded = !expanded"
+                                    x-on:keydown.space.prevent="expanded = !expanded"
+                                    class="flex justify-between items-center relative cursor-pointer py-1 xl:py-[1.25rem] group"
+                                    aria-controls="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-9"
+                                    x-bind:aria-expanded="expanded ? 'true' : 'false'"
+                                    role="button"
+                                    tabindex="0"
+                                >
+                                    <span >
+                                        Exceptions                                    </span>
+
+                                    <span class="h-[1.25rem] w-[1.25rem] absolute right-half" aria-hidden="true">
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" height="20" width="20" x-show="!expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" />
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" width="20" height="20" x-show="expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" />
+                                    </span>
+                                </a>
+                            </h2>
+
+                            <div
+                                id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-9"
+                                x-collapse
+                                x-show="expanded"
+                                x-cloak
+                                role="region"
+                                aria-labelledby="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-9"
+                                x-bind:aria-hidden="expanded ? 'false' : 'true'"
+                            >
+                                <div class="typography max-w-full pt-half lg:pt-1 pb-1.5 lg:pb-2 pr-2 [&#038;_h1]:text-3xl [&#038;_h1]:leading-tight [&#038;_h2]:text-lg [&#038;_h2]:leading-tight [&#038;_h3]:text-base [&#038;_h4]:text-[0.9rem] [&#038;_h5]:text-[0.8rem] [&#038;_h6]:text-[0.7rem] [&#038;_h1]:normal-case [&#038;_h2]:normal-case [&#038;_h3]:normal-case [&#038;_h4]:normal-case [&#038;_h5]:normal-case [&#038;_h6]:normal-case">
+                                    <ul>
+<li>Any individual requesting a waiver of any of these rules must submit a written request no less than 30 days prior to the Event date specifying the nature of and reasons for the request.</li>
+</ul>
+                                </div>
+                            </div>
+                        </li>
+                                                                    <li
+                            x-data="{ expanded: false }"
+                            class="border-b border-gray-200"
+                        >
+                                                        <h2 class="text-base lg:text-lg mb-0 text-secondary">
+                                <a
+                                    id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-10"
+                                    href="#"                                    x-on:click.prevent="expanded = !expanded"
+                                    x-on:keydown.enter.prevent="expanded = !expanded"
+                                    x-on:keydown.space.prevent="expanded = !expanded"
+                                    class="flex justify-between items-center relative cursor-pointer py-1 xl:py-[1.25rem] group"
+                                    aria-controls="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-10"
+                                    x-bind:aria-expanded="expanded ? 'true' : 'false'"
+                                    role="button"
+                                    tabindex="0"
+                                >
+                                    <span >
+                                        Amendments / reservations / acknowledgements                                    </span>
+
+                                    <span class="h-[1.25rem] w-[1.25rem] absolute right-half" aria-hidden="true">
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" height="20" width="20" x-show="!expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-plus.svg" />
+                                        <img decoding="async" class="lozad" alt="" aria-hidden="true" width="20" height="20" x-show="expanded" data-src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/icons/icon-minus.svg" />
+                                    </span>
+                                </a>
+                            </h2>
+
+                            <div
+                                id="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-collapse-10"
+                                x-collapse
+                                x-show="expanded"
+                                x-cloak
+                                role="region"
+                                aria-labelledby="accordion-tabs-block_5acc4b5255c28a688770d3ef255534ae-accordion-trigger-10"
+                                x-bind:aria-hidden="expanded ? 'false' : 'true'"
+                            >
+                                <div class="typography max-w-full pt-half lg:pt-1 pb-1.5 lg:pb-2 pr-2 [&#038;_h1]:text-3xl [&#038;_h1]:leading-tight [&#038;_h2]:text-lg [&#038;_h2]:leading-tight [&#038;_h3]:text-base [&#038;_h4]:text-[0.9rem] [&#038;_h5]:text-[0.8rem] [&#038;_h6]:text-[0.7rem] [&#038;_h1]:normal-case [&#038;_h2]:normal-case [&#038;_h3]:normal-case [&#038;_h4]:normal-case [&#038;_h5]:normal-case [&#038;_h6]:normal-case">
+                                    <ul>
+<li>Event officials reserve the right to modify, supplement or waive all or part of the Event rules.</li>
+<li>Participants shall be bound by any modification or supplement of the Event rules published prior to the Event.</li>
+<li>Failure to follow these Event rules, as may be amended, will result in immediate disqualification, loss of prizes and removal from official results.</li>
+</ul>
+<p>The Bank of America Chicago Marathon follows, and participants are subject to, the rules specified by USATF and World Athletics. Please visit <a href="http://www.usatf.org/Home.aspx">usatf.org</a> and <a href="https://worldathletics.org/">worldathletics.org</a> for additional information concerning the rules mandated by the governing bodies of the sport.</p>
+                                </div>
+                            </div>
+                        </li>
+                                                            </ul>
+
+            
+        
+        
+    </div>
+</section>
+
+
+
+<section id="separator-block_d8888e2a46fdc70273713a6140f45a8d" class="js-hidden block-separator  mb-2 xl:mb-3 ">
+    <div class="container  container max-w-screen-xl  mb-5">
+        <div class="flex items-center mt-5 mb-1 js-stagger">
+            <div class="w-[90px] h-[5px] bg-primary"></div>
+            <div class="flex-1 h-[1px] bg-gray-300"></div>
+        </div>
+
+                    <div class="flex justify-end mt-0 mb-5 pr-half">
+                <a
+                    class="group inline-flex items-center text-sm font-semibold gap-1 text-primary hover:underline"
+                    href="#top-content"
+                    x-data="{
+                        backToTop() {
+                            var target = document.getElementById('top-content');
+
+                            if (!target) {
+                                return;
+                            }
+
+                            target.scrollIntoView({ block: 'start' });
+
+                            setTimeout(function () {
+                                target.focus({ preventScroll: true });
+                            }, 0);
+                        }
+                    }"
+                    @click.prevent="backToTop()"
+                >
+                    Back to top
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" class="block align-middle">
+                        <path aria-hidden="true" class="fill-primary group-hover:fill-secondary transition-colors duration-200" data-name="Path 1032" d="M12,2.25A9.75,9.75,0,1,0,21.75,12,9.75,9.75,0,0,0,12,2.25Zm.53,5.47a.75.75,0,0,0-1.06,0l-3,3a.75.75,0,1,0,1.06,1.06l1.72-1.72v5.69a.75.75,0,0,0,1.5,0V10.06l1.72,1.72a.75.75,0,1,0,1.06-1.06l-3-3Z" transform="translate(-2.25 -2.25)" fill-rule="evenodd" />
+                    </svg>
+                </a>
+            </div>
+            </div>
+</section>
+                <aside
+        class="container max-w-screen-xl"
+        aria-labelledby="sponsor-ads-heading"
+    >
+        <a class="sr-only focus:not-sr-only" href="#after-sponsor-ads">
+            Skip sponsor advertisements
+        </a>
+
+        <h2 id="sponsor-ads-heading" class="sr-only">
+            Sponsor Advertisements
+        </h2>
+
+        <ul class="inline-block text-center list-none">
+            <li class="inline-block pr-1">
+                <!-- Event Info Zone 1 [async] -->
+                <script type="text/javascript">if (!window.AdButler){(function(){var s = document.createElement("script"); s.async = true; s.type = "text/javascript"; s.src = 'https://servedbyadbutler.com/app.js'; var n = document.getElementsByTagName("script")[0]; n.parentNode.insertBefore(s, n);}());}</script>
+                <script type="text/javascript">
+                    var AdButler = AdButler || {};
+                    AdButler.ads = AdButler.ads || [];
+                    var abkw = window.abkw || '';
+                    var plc153929 = window.plc153929 || 0;
+                    document.write('<'+'div id="placement_153929_'+plc153929+'"></'+'div>');
+                    AdButler.ads.push({handler: function(opt){ AdButler.register(163418, 153929, [160,160], 'placement_153929_'+opt.place, opt); }, opt: { place: plc153929++, keywords: abkw, domain: 'servedbyadbutler.com', click: 'CLICK_MACRO_PLACEHOLDER' }});
+                </script>
+            </li>
+
+            <li class="inline-block pr-1">
+                <!-- Event Info Zone 2 [async] -->
+                <script type="text/javascript">
+                    var AdButler = AdButler || {};
+                    AdButler.ads = AdButler.ads || [];
+                    var abkw = window.abkw || '';
+                    var plc153958 = window.plc153958 || 0;
+                    document.write('<'+'div id="placement_153958_'+plc153958+'"></'+'div>');
+                    AdButler.ads.push({handler: function(opt){ AdButler.register(163418, 153958, [160,160], 'placement_153958_'+opt.place, opt); }, opt: { place: plc153958++, keywords: abkw, domain: 'servedbyadbutler.com', click: 'CLICK_MACRO_PLACEHOLDER' }});
+                </script>
+            </li>
+
+            <li class="inline-block pr-1">
+                <!-- Event Info Zone 3 [async] -->
+                <script type="text/javascript">
+                    var AdButler = AdButler || {};
+                    AdButler.ads = AdButler.ads || [];
+                    var abkw = window.abkw || '';
+                    var plc153959 = window.plc153959 || 0;
+                    document.write('<'+'div id="placement_153959_'+plc153959+'"></'+'div>');
+                    AdButler.ads.push({handler: function(opt){ AdButler.register(163418, 153959, [160,160], 'placement_153959_'+opt.place, opt); }, opt: { place: plc153959++, keywords: abkw, domain: 'servedbyadbutler.com', click: 'CLICK_MACRO_PLACEHOLDER' }});
+                </script>
+            </li>
+        </ul>
+
+        <div class="max-w-[520px]">
+            <p class="mt-1 mb-3 text-xs text-grey">
+                Clicking on sponsor ads will take you to a third party website. Chicago Event Management's privacy policy and level of security do not apply to their site as they may have their own privacy policy and security practices.
+            </p>
+        </div>
+    </aside>
+
+    <div id="after-sponsor-ads" tabindex="-1"></div>
+        
+    
+</main>
+
+<footer class="js-hidden footer">
+    <div class="newsletter-container bg-white overflow-hidden">
+    <div class="container px-0 max-w-screen-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-5">
+            <div class="swoosh lg:col-span-2 flex flex-col justify-top px-1 py-3 lg:p-4 lg:pl-0">
+                <h2 class="font-bold px-1 text-white mb-1.5 lg:mb-[2.25rem]">
+                    Stay in touch with the Bank of America Chicago Marathon
+                </h2>
+                <p class="text-white px-1">
+                    Get all the latest news, tips, and inspiration you need sent straight to your inbox
+                </p>
+            </div>
+            <div class="hubspot-form-wrapper lg:col-span-3 bg-blue-600 px-1 py-2 lg:p-4 lg:pr-0">
+                <div class="text-white text-sm px-1">Asterisks (*) indicate required fields.</div>
+                <div class="h-full flex px-1 items-center">
+                    <script src="https://js.hsforms.net/forms/embed/developer/8465436.js" defer></script>
+                    <div id="hubspot-form" class="hs-form-html w-full hs-tailwind-links [&_a]:underline [&_a]:underline-offset-2 hover:[&_a]:no-underline" data-region="na1" data-form-id="2c642a0a-9db5-4b80-b9c9-01e61da17c4c" data-portal-id="8465436"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>    <div class="js-stagger p-2 lg:pt-3">
+            <ul class="text-center">
+        
+            
+                            <li class="inline-block m-1 lg:m-2">
+                                            <a class="inline-block" href="https://www.bankofamerica.com/" target="_blank">
+                    
+                        <img
+                            class="js-stagger inline-block max-w-[200px] max-h-[50px] lg:max-w-[250px] lg:max-h-[80px] h-auto w-auto lozad"
+                            src="https://cdn.chicagomarathon.com/app/uploads/2025/07/24120527/Bank-of-America-Emblem-250x141.png"
+                            data-src="https://cdn.chicagomarathon.com/app/uploads/2025/07/24120527/Bank-of-America-Emblem-250x141.png"
+                            alt="Bank of America logo"
+                        />
+
+                    </a>                </li>
+            
+        
+            
+            
+        
+            
+                            <li class="inline-block m-1 lg:m-2">
+                                            <a class="inline-block" href="https://www.worldmarathonmajors.com/" target="_blank">
+                    
+                        <img
+                            class="js-stagger inline-block max-w-[200px] max-h-[50px] lg:max-w-[250px] lg:max-h-[80px] h-auto w-auto lozad"
+                            src="https://cdn.chicagomarathon.com/app/uploads/2025/12/24120516/ABBOTTWMM_STACKED_BLUE_RGB-250x149.png"
+                            data-src="https://cdn.chicagomarathon.com/app/uploads/2025/12/24120516/ABBOTTWMM_STACKED_BLUE_RGB-250x149.png"
+                            alt="Abbott World Marathon Majors logo"
+                        />
+
+                    </a>                </li>
+            
+            </ul>
+
+        <div class="container">
+
+            <div class="max-w-[800px] mx-auto">
+
+                
+                
+                <div class="js-stagger text-center m-3">
+                                                                                                </div>
+
+                			<ul class="js-stagger flex flex-wrap justify-center space-x-1 mt-3 mb-3">
+									<li class="text-center">
+						<a href="https://www.facebook.com/ChicagoMarathon/" class="margin-right-0 bg-secondary rounded-full p-half inline-block ease-initial hover:bg-primary" target="_blank" rel="noopener noreferrer">
+						<i class="icon-svg">
+							<svg aria-hidden="true" width="30" height="30" viewBox="0 0 20 20" class="w-2 h-2">
+								<path class="fill-white" fill="none" d="M11.344,5.71c0-0.73,0.074-1.122,1.199-1.122h1.502V1.871h-2.404c-2.886,0-3.903,1.36-3.903,3.646v1.765h-1.8V10h1.8v8.128h3.601V10h2.403l0.32-2.718h-2.724L11.344,5.71z"></path>
+							</svg><span class="sr-only">Like us on Facebook</span>
+						</i>
+					</a>
+				</li>
+												<li class="text-center">
+						<a href="https://www.instagram.com/chimarathon/" class="margin-right-0 bg-secondary rounded-full p-half inline-block ease-initial hover:bg-primary" target="_blank" rel="noopener noreferrer">
+						<i class="icon-svg">
+						<svg x="0px" y="0px" aria-hidden="true" viewBox="0 0 56.7 56.7" enable-background="new 0 0 56.7 56.7" class="w-2 h-2">
+							<g>
+								<path  class="fill-white" fill="none" d="M28.2,16.7c-7,0-12.8,5.7-12.8,12.8s5.7,12.8,12.8,12.8S41,36.5,41,29.5S35.2,16.7,28.2,16.7z M28.2,37.7
+									c-4.5,0-8.2-3.7-8.2-8.2s3.7-8.2,8.2-8.2s8.2,3.7,8.2,8.2S32.7,37.7,28.2,37.7z"/>
+								<circle   class="fill-white" cx="41.5" cy="16.4" r="2.9"/>
+								<path  class="fill-white" fill="none" d="M49,8.9c-2.6-2.7-6.3-4.1-10.5-4.1H17.9c-8.7,0-14.5,5.8-14.5,14.5v20.5c0,4.3,1.4,8,4.2,10.7c2.7,2.6,6.3,3.9,10.4,3.9
+									h20.4c4.3,0,7.9-1.4,10.5-3.9c2.7-2.6,4.1-6.3,4.1-10.6V19.3C53,15.1,51.6,11.5,49,8.9z M48.6,39.9c0,3.1-1.1,5.6-2.9,7.3
+									s-4.3,2.6-7.3,2.6H18c-3,0-5.5-0.9-7.3-2.6C8.9,45.4,8,42.9,8,39.8V19.3c0-3,0.9-5.5,2.7-7.3c1.7-1.7,4.3-2.6,7.3-2.6h20.6
+									c3,0,5.5,0.9,7.3,2.7c1.7,1.8,2.7,4.3,2.7,7.2V39.9L48.6,39.9z"/>
+							</g>
+							</svg><span class="sr-only">Follow us on Instagram</span>
+						</i>
+					</a>
+				</li>
+												<li class="text-center">
+						<a href="https://www.tiktok.com/@chicagomarathon" class="margin-right-0 bg-secondary rounded-full p-half inline-block ease-initial hover:bg-primary" target="_blank" rel="noopener noreferrer">
+						<i class="icon-svg">
+							<svg aria-hidden="true" width="30" height="30" viewBox="0 0 512 512" class="w-2 h-2">
+								<path class="fill-white" fill="none" d="M412.19,118.66a109.27,109.27,0,0,1-9.45-5.5,132.87,132.87,0,0,1-24.27-20.62c-18.1-20.71-24.86-41.72-27.35-56.43h.1C349.14,23.9,350,16,350.13,16H267.69V334.78c0,4.28,0,8.51-.18,12.69,0,.52-.05,1-.08,1.56,0,.23,0,.47-.05.71,0,.06,0,.12,0,.18a70,70,0,0,1-35.22,55.56,68.8,68.8,0,0,1-34.11,9c-38.41,0-69.54-31.32-69.54-70s31.13-70,69.54-70a68.9,68.9,0,0,1,21.41,3.39l.1-83.94a153.14,153.14,0,0,0-118,34.52,161.79,161.79,0,0,0-35.3,43.53c-3.48,6-16.61,30.11-18.2,69.24-1,22.21,5.67,45.22,8.85,54.73v.2c2,5.6,9.75,24.71,22.38,40.82A167.53,167.53,0,0,0,115,470.66v-.2l.2.2C155.11,497.78,199.36,496,199.36,496c7.66-.31,33.32,0,62.46-13.81,32.32-15.31,50.72-38.12,50.72-38.12a158.46,158.46,0,0,0,27.64-45.93c7.46-19.61,9.95-43.13,9.95-52.53V176.49c1,.6,14.32,9.41,14.32,9.41s19.19,12.3,49.13,20.31c21.48,5.7,50.42,6.9,50.42,6.9V131.27C453.86,132.37,433.27,129.17,412.19,118.66Z"/>
+							</svg><span class="sr-only">Follow us on TikTok</span>
+						</i>
+					</a>
+				</li>
+																<li class="text-center">
+						<a href="https://www.youtube.com/@ChicagoDistanceSeries" class="margin-right-0 bg-secondary rounded-full p-half inline-block ease-initial hover:bg-primary" target="_blank" rel="noopener noreferrer">
+						<i class="icon-svg">
+							<svg aria-hidden="true" width="30" height="30" viewBox="0 0 1792 1792" class="w-2 h-2">
+								<path class="fill-white" fill="none" d="M711 1128l484-250-484-253v503zm185-862q168 0 324.5 4.5t229.5 9.5l73 4q1 0 17 1.5t23 3 23.5 4.5 28.5 8 28 13 31 19.5 29 26.5q6 6 15.5 18.5t29 58.5 26.5 101q8 64 12.5 136.5t5.5 113.5v176q1 145-18 290-7 55-25 99.5t-32 61.5l-14 17q-14 15-29 26.5t-31 19-28 12.5-28.5 8-24 4.5-23 3-16.5 1.5q-251 19-627 19-207-2-359.5-6.5t-200.5-7.5l-49-4-36-4q-36-5-54.5-10t-51-21-56.5-41q-6-6-15.5-18.5t-29-58.5-26.5-101q-8-64-12.5-136.5t-5.5-113.5v-176q-1-145 18-290 7-55 25-99.5t32-61.5l14-17q14-15 29-26.5t31-19.5 28-13 28.5-8 23.5-4.5 23-3 17-1.5q251-18 627-18z"/>
+							</svg><span class="sr-only">Subscribe to our channel on YouTube</span>
+						</i>
+					</a>
+				</li>
+					</ul>
+
+                <p class="js-stagger text-center text-gray-600 leading-6 mb-3">
+                                         <a href="https://www.chicagomarathon.com/about/privacy-notice/" target="" class="font-semibold text-primary underline">Privacy notice</a>                </p>
+
+                
+            </div>
+        </div>
+    </div>
+</footer>        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;1,400;1,600&display=swap&subset=latin" rel="stylesheet" media="print" onload="this.media='all'">
+        <noscript>
+            <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;1,400;1,600&display=swap&subset=latin" rel="stylesheet">
+        </noscript>
+        <div
+    x-show="$store.interstitial.open"
+    x-trap.noscroll="$store.interstitial.open"
+    x-cloak
+    id="standard-notice"
+    class="js-interstitial alpine-js fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-80 px-1"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="interstitial-title"
+    aria-describedby="interstitial-desc"
+    tabindex="-1"
+    @keydown.escape.window="$store.interstitial.close()"
+>
+    <div class="bg-white max-w-[600px] w-full p-2 rounded shadow-lg">
+        <div class="boa-modal-title mb-2">
+            <img
+                src="https://www.chicagomarathon.com/app/themes/chicagomarathon/images/logo.svg"
+                alt="Bank of America Chicago Marathon"
+                width="155"
+                height="29"
+            />
+        </div>
+
+        <div class="boa-modal-content">
+            <h2 id="interstitial-title" class="h5 text-primary" tabindex="-1">
+                You are now leaving the Bank of America Chicago Marathon website
+            </h2>
+
+            <p id="interstitial-desc" class="mb-2 text-base">
+                By clicking <strong>Continue</strong>, you will be taken to a third party website. Chicago Event Management's privacy policy and level of security do not apply to their site as they may have their own privacy policy and security practices. You can click the <strong>Cancel</strong> button to return to the previous page, or you can use the back button on your browser after you leave.
+            </p>
+
+            <a
+                :href="$store.interstitial.href"
+                class="standard-continue button mb-0"
+            >
+                Continue
+            </a>
+
+            <button
+                type="button"
+                class="boa-modal-close button secondary mb-0"
+                @click="$store.interstitial.close()"
+            >
+                Cancel
+            </button>
+        </div>
+    </div>
+</div>
+                <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp/wp-*.php","/wp/wp-admin/*","/app/uploads/*","/app/*","/app/plugins/*","/app/themes/chicagomarathon/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="module" id="site-js" src="https://www.chicagomarathon.com/app/themes/chicagomarathon/dist/build/build.js?ver=1787862948"></script>
+	</body>
+</html>

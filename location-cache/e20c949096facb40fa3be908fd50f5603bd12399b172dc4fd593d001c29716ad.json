@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia de porto novo, maceira, torres vedras, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "9",
+            "short_name": "9",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Duque de Wellington",
+            "short_name": "R. Duque de Wellington",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Maceira",
+            "short_name": "Maceira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de A dos Cunhados e Maceira",
+            "short_name": "União das freguesias de A dos Cunhados e Maceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Duque de Wellington 9, Maceira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.1779077,
+            "lng": -9.356354399999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1790482302915,
+              "lng": -9.354654369708497
+            },
+            "southwest": {
+              "lat": 39.1763502697085,
+              "lng": -9.357352330291501
+            }
+          }
+        },
+        "place_id": "ChIJd0YEraQwHw0RLyZ46KRAHZo",
+        "plus_code": {
+          "compound_code": "5JHV+5F Maceira, Portugal",
+          "global_code": "8CFG5JHV+5F"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cabrela, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cabrela",
+            "short_name": "Cabrela",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cabrela",
+            "short_name": "Cabrela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montemor-o-Novo",
+            "short_name": "Montemor-o-Novo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cabrela, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.5994256,
+            "lng": -8.460667899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.60077458029149,
+              "lng": -8.459318919708497
+            },
+            "southwest": {
+              "lat": 38.59807661970849,
+              "lng": -8.4620168802915
+            }
+          }
+        },
+        "place_id": "ChIJjYK1FHWeGQ0RfW80EVLjafs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Cabrela",
+            "short_name": "Cabrela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montemor-o-Novo",
+            "short_name": "Montemor-o-Novo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cabrela, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6490661,
+              "lng": -8.3691204
+            },
+            "southwest": {
+              "lat": 38.5111551,
+              "lng": -8.5827095
+            }
+          },
+          "location": {
+            "lat": 38.5994256,
+            "lng": -8.460667899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6490661,
+              "lng": -8.3691204
+            },
+            "southwest": {
+              "lat": 38.5111551,
+              "lng": -8.5827095
+            }
+          }
+        },
+        "place_id": "ChIJJROeffGdGQ0RILCQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

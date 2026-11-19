@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "edifício da câmara municipal de vila real de santo antónio, vila real de santo antónio, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "22",
+            "short_name": "22",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Praça do Marquês de Pombal",
+            "short_name": "Praça do Marquês de Pombal",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8900-231",
+            "short_name": "8900-231",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça do Marquês de Pombal 22, 8900-231 Vila Real de Santo António, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.1946912,
+            "lng": -7.4150734
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1964424802915,
+              "lng": -7.413913619708497
+            },
+            "southwest": {
+              "lat": 37.1937445197085,
+              "lng": -7.416611580291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJpzWfP_UiEA0R0O2pJdp85G4",
+        "plus_code": {
+          "compound_code": "5HVM+VX Vila Real de Santo António, Portugal",
+          "global_code": "8C9J5HVM+VX"
+        },
+        "types": [
+          "city_hall",
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

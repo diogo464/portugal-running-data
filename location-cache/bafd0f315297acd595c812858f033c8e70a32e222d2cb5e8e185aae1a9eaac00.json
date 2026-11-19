@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila da ponte, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila da Ponte",
+            "short_name": "Vila da Ponte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila da Ponte",
+            "short_name": "Vila da Ponte",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sernancelhe",
+            "short_name": "Sernancelhe",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila da Ponte, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.9176168,
+            "lng": -7.510652599999998
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9176542802915,
+              "lng": -7.510652599999998
+            },
+            "southwest": {
+              "lat": 40.9149563197085,
+              "lng": -7.515092899999999
+            }
+          }
+        },
+        "place_id": "ChIJQ5dwpZ2jPA0RybVZq8BNQ0o",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

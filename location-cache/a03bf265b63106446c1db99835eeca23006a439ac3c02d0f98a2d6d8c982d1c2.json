@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rebordosa, paredes",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rebordosa",
+            "short_name": "Rebordosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rebordosa",
+            "short_name": "Rebordosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rebordosa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2326436,
+              "lng": -8.3836873
+            },
+            "southwest": {
+              "lat": 41.19887569999999,
+              "lng": -8.446830100000001
+            }
+          },
+          "location": {
+            "lat": 41.2156589,
+            "lng": -8.4168006
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2326436,
+              "lng": -8.3836873
+            },
+            "southwest": {
+              "lat": 41.19887569999999,
+              "lng": -8.446830100000001
+            }
+          }
+        },
+        "place_id": "ChIJGwYZh-aLJA0R2F85cVZsJAA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rebordosa",
+            "short_name": "Rebordosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rebordosa",
+            "short_name": "Rebordosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rebordosa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2326436,
+              "lng": -8.3836873
+            },
+            "southwest": {
+              "lat": 41.19887569999999,
+              "lng": -8.446830100000001
+            }
+          },
+          "location": {
+            "lat": 41.2211483,
+            "lng": -8.4133812
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2326436,
+              "lng": -8.3836873
+            },
+            "southwest": {
+              "lat": 41.19887569999999,
+              "lng": -8.446830100000001
+            }
+          }
+        },
+        "place_id": "ChIJfRUN-eOLJA0RwPSQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

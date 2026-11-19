@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "48ª meia maratona de são joão das lampas, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São João das Lampas",
+            "short_name": "São João das Lampas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de São João das Lampas e Terrugem",
+            "short_name": "União das freguesias de São João das Lampas e Terrugem",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São João das Lampas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9324321,
+              "lng": -9.3637593
+            },
+            "southwest": {
+              "lat": 38.8311077,
+              "lng": -9.4586202
+            }
+          },
+          "location": {
+            "lat": 38.8744196,
+            "lng": -9.3986994
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9324321,
+              "lng": -9.3637593
+            },
+            "southwest": {
+              "lat": 38.8311077,
+              "lng": -9.4586202
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ07q93ZDZHg0RkM6eED0yKNE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque das figuras, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua João Brito Vargas",
+            "short_name": "Rua João Brito Vargas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Faro (Sé e São Pedro)",
+            "short_name": "União das freguesias de Faro (Sé e São Pedro)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8005-518",
+            "short_name": "8005-518",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Rua João Brito Vargas, 8005-518 Faro, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.0253205,
+            "lng": -7.9448743
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0266034302915,
+              "lng": -7.943582469708497
+            },
+            "southwest": {
+              "lat": 37.0239054697085,
+              "lng": -7.946280430291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJe6YoaLFSBQ0RBzB8rGYlSzM",
+        "plus_code": {
+          "compound_code": "23G4+43 Faro, Portugal",
+          "global_code": "8C9J23G4+43"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Faro (Sé e São Pedro)",
+            "short_name": "União das freguesias de Faro (Sé e São Pedro)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Faro, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.0259514,
+            "lng": -7.9426098
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.02730958029149,
+              "lng": -7.941223419708498
+            },
+            "southwest": {
+              "lat": 37.0246116197085,
+              "lng": -7.943921380291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ2doCqrZSBQ0RrUs2PR2i43A",
+        "plus_code": {
+          "compound_code": "23G4+9X Faro, Portugal",
+          "global_code": "8C9J23G4+9X"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

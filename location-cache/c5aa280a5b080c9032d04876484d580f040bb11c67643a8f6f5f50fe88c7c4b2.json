@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo de são joão, alcochete, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo de São João",
+            "short_name": "Largo de São João",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Alcochete",
+            "short_name": "Alcochete",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcochete",
+            "short_name": "Alcochete",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcochete",
+            "short_name": "Alcochete",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo de São João, Alcochete, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7561607,
+              "lng": -8.9603317
+            },
+            "southwest": {
+              "lat": 38.7557497,
+              "lng": -8.961453299999999
+            }
+          },
+          "location": {
+            "lat": 38.7559461,
+            "lng": -8.9608149
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7573041802915,
+              "lng": -8.959543519708497
+            },
+            "southwest": {
+              "lat": 38.7546062197085,
+              "lng": -8.962241480291501
+            }
+          }
+        },
+        "place_id": "ChIJUVq6qbE7GQ0R_BseLO4QeFM",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

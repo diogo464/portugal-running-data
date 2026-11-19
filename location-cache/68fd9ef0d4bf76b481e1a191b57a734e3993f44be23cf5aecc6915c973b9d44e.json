@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "anadia, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Anadia",
+            "short_name": "Anadia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Anadia, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5125262,
+              "lng": -8.3114948
+            },
+            "southwest": {
+              "lat": 40.3953598,
+              "lng": -8.57982
+            }
+          },
+          "location": {
+            "lat": 40.46671569999999,
+            "lng": -8.4622987
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5125262,
+              "lng": -8.3114948
+            },
+            "southwest": {
+              "lat": 40.3953598,
+              "lng": -8.57982
+            }
+          }
+        },
+        "place_id": "ChIJd5cbkPwGIw0RhOKTExI3OYc",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

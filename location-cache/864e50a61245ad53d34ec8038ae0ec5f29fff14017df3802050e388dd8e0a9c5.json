@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fajãzinha, ilha das flores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fajãzinha",
+            "short_name": "Fajãzinha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fajãzinha",
+            "short_name": "Fajãzinha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Flores",
+            "short_name": "Flores",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fajãzinha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4359444,
+              "lng": -31.2490225
+            },
+            "southwest": {
+              "lat": 39.4313536,
+              "lng": -31.2569833
+            }
+          },
+          "location": {
+            "lat": 39.4335369,
+            "lng": -31.2526216
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4359444,
+              "lng": -31.2490225
+            },
+            "southwest": {
+              "lat": 39.4313536,
+              "lng": -31.2569833
+            }
+          }
+        },
+        "place_id": "ChIJgUlxl24iMgsRziqUhLleEuc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "request": {
+    "address": "almograve, beja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+            "short_name": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Beja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0746209,
+              "lng": -7.8177491
+            },
+            "southwest": {
+              "lat": 37.97009,
+              "lng": -7.959504799999999
+            }
+          },
+          "location": {
+            "lat": 38.0153039,
+            "lng": -7.8627308
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0746209,
+              "lng": -7.8177491
+            },
+            "southwest": {
+              "lat": 37.97009,
+              "lng": -7.959504799999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJh83fpXFzGg0Rk1HM5nDqWmo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Almograve",
+            "short_name": "Almograve",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nascedios",
+            "short_name": "Nascedios",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Longueira/almograve",
+            "short_name": "Longueira/almograve",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Odemira",
+            "short_name": "Odemira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7630-174",
+            "short_name": "7630-174",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Almograve, 7630-174 Nascedios, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.6533689,
+            "lng": -8.793957899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.65471788029149,
+              "lng": -8.792608919708497
+            },
+            "southwest": {
+              "lat": 37.65201991970849,
+              "lng": -8.795306880291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ1X7GTn6gGw0REireG9dP9iQ",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mondim de bastos vila real, mondim de basto, vila real",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mondim de Basto",
+            "short_name": "Mondim de Basto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Cristóvão de Mondim de Basto",
+            "short_name": "São Cristóvão de Mondim de Basto",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mondim de Basto",
+            "short_name": "Mondim de Basto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mondim de Basto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.430901,
+              "lng": -7.919267899999999
+            },
+            "southwest": {
+              "lat": 41.3763977,
+              "lng": -7.981148399999999
+            }
+          },
+          "location": {
+            "lat": 41.4112348,
+            "lng": -7.9526065
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.430901,
+              "lng": -7.919267899999999
+            },
+            "southwest": {
+              "lat": 41.3763977,
+              "lng": -7.981148399999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJi84o9K3IJA0RMN3mozsbSdo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

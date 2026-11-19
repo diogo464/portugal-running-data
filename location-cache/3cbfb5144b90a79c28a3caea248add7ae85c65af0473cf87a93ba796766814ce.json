@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça rodrigues lobo, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça Rodrigues Lobo",
+            "short_name": "Praça Rodrigues Lobo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "short_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2400-146",
+            "short_name": "2400-146",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça Rodrigues Lobo, 2400-146 Leiria, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7448676,
+              "lng": -8.8075957
+            },
+            "southwest": {
+              "lat": 39.7441687,
+              "lng": -8.8084568
+            }
+          },
+          "location": {
+            "lat": 39.7446752,
+            "lng": -8.8078431
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.74586713029149,
+              "lng": -8.806677269708498
+            },
+            "southwest": {
+              "lat": 39.74316916970849,
+              "lng": -8.809375230291502
+            }
+          }
+        },
+        "place_id": "ChIJN_xFG2xzIg0RjP0jhatgdnY",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

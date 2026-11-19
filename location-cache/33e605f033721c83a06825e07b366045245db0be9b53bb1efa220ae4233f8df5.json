@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "request": {
+    "address": "abrantes, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Abrantes",
+            "short_name": "Abrantes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Abrantes, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6464937,
+              "lng": -7.939457600000001
+            },
+            "southwest": {
+              "lat": 39.2333136,
+              "lng": -8.3555669
+            }
+          },
+          "location": {
+            "lat": 39.4055933,
+            "lng": -8.1775638
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6464937,
+              "lng": -7.939457600000001
+            },
+            "southwest": {
+              "lat": 39.2333136,
+              "lng": -8.3555669
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJXZ_f31prGA0RcDmQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

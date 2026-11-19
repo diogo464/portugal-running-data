@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro escolar da serra d'aire, pedrógão, torres novas, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Serra de Aire",
+            "short_name": "Serra de Aire",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Pedrógão",
+            "short_name": "Pedrógão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pedrógão",
+            "short_name": "Pedrógão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Novas",
+            "short_name": "Torres Novas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Serra de Aire, Pedrógão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.5344444,
+            "lng": -8.6288889
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.53579338029149,
+              "lng": -8.627539919708497
+            },
+            "southwest": {
+              "lat": 39.53309541970849,
+              "lng": -8.630237880291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJU4hx5ByFGA0ReoxIr6_3WDA",
+        "plus_code": {
+          "compound_code": "G9MC+QC Pedrógão, Portugal",
+          "global_code": "8CFHG9MC+QC"
+        },
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

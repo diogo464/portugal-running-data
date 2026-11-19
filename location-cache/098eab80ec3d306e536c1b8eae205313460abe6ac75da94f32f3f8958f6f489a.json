@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "venecia, valência",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Venecia",
+            "short_name": "Venecia",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Grao de Gandía",
+            "short_name": "Grao de Gandía",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Gandia",
+            "short_name": "Gandia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valencia",
+            "short_name": "V",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Comunidad Valenciana",
+            "short_name": "VC",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Venecia, Grao de Gandía, Gandia, Valencia, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9938518,
+              "lng": -0.1526909
+            },
+            "southwest": {
+              "lat": 38.9864571,
+              "lng": -0.1649083
+            }
+          },
+          "location": {
+            "lat": 38.9908255,
+            "lng": -0.1594471
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9938518,
+              "lng": -0.1526909
+            },
+            "southwest": {
+              "lat": 38.9864571,
+              "lng": -0.1649083
+            }
+          }
+        },
+        "place_id": "ChIJGy3hf6jCYQ0R4j0qgOJzNTU",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

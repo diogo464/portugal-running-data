@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida ramos pinto, vila nova de gaia, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida de Ramos Pinto",
+            "short_name": "Av. de Ramos Pinto",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Gaia",
+            "short_name": "Vila Nova de Gaia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santa Marinha e São Pedro da Afurada",
+            "short_name": "União das freguesias de Santa M.nha e São Pedro da Afurada",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Gaia",
+            "short_name": "Vila Nova de Gaia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. de Ramos Pinto, Vila Nova de Gaia, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.13763609999999,
+              "lng": -8.615036700000001
+            },
+            "southwest": {
+              "lat": 41.1367252,
+              "lng": -8.619846899999999
+            }
+          },
+          "location": {
+            "lat": 41.1369165,
+            "lng": -8.6173777
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.13852963029149,
+              "lng": -8.615036700000001
+            },
+            "southwest": {
+              "lat": 41.1358316697085,
+              "lng": -8.619846899999999
+            }
+          }
+        },
+        "place_id": "ChIJscICQiBlJA0RDIufyAvWG40",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua d. afonso henriques, arouca, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Dom Afonso Henriques",
+            "short_name": "R. Dom Afonso Henriques",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Arouca",
+            "short_name": "Arouca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Arouca e Burgo",
+            "short_name": "União das freguesias de Arouca e Burgo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arouca",
+            "short_name": "Arouca",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Dom Afonso Henriques, Arouca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9278021,
+              "lng": -8.2488159
+            },
+            "southwest": {
+              "lat": 40.926005,
+              "lng": -8.249157799999999
+            }
+          },
+          "location": {
+            "lat": 40.9268515,
+            "lng": -8.2489229
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.92825253029149,
+              "lng": -8.247637869708496
+            },
+            "southwest": {
+              "lat": 40.9255545697085,
+              "lng": -8.250335830291501
+            }
+          }
+        },
+        "place_id": "ChIJ_1Ok2b1jIw0RCzOJHz9oZxE",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

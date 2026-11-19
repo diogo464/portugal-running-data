@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo do chafariz, alfama",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo do Chafariz de Dentro",
+            "short_name": "Largo do Chafariz de Dentro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Alfama",
+            "short_name": "Alfama",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria Maior",
+            "short_name": "Santa Maria Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1100-139",
+            "short_name": "1100-139",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo do Chafariz de Dentro, Alfama, 1100-139 Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.711429,
+              "lng": -9.1275862
+            },
+            "southwest": {
+              "lat": 38.710996,
+              "lng": -9.1281698
+            }
+          },
+          "location": {
+            "lat": 38.7112266,
+            "lng": -9.1278692
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7125614802915,
+              "lng": -9.1265290197085
+            },
+            "southwest": {
+              "lat": 38.7098635197085,
+              "lng": -9.129226980291504
+            }
+          }
+        },
+        "place_id": "ChIJDbsQMXQ0GQ0RSUCgE2EyxB0",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

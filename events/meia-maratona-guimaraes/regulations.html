@@ -1,0 +1,576 @@
+<!DOCTYPE html><br />
+<b>Warning</b>:  session_start(): Cannot start session when headers already sent in <b>/home/meiamaratonacida/public_html/header.php</b> on line <b>1</b><br />
+<html class="no-js" lang="pt">
+
+<head>
+    <!-- Meta Data -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>A meia maratona cidade berço</title>
+    <meta name="description" content="A Meia Maratona Cidade Berço é um evento que se vai realizar no dia de 5 de outubro em Guimarães.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/media/fabicon.png">
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/vendor/font-awesome.css">
+    <link rel="stylesheet" href="assets/css/vendor/slick.css">
+    <link rel="stylesheet" href="assets/css/vendor/slick-theme.css">
+    <link rel="stylesheet" href="assets/css/vendor/sal.css">
+    <link rel="stylesheet" href="assets/css/vendor/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/vendor/green-audio-player.min.css">
+    <link rel="stylesheet" href="assets/css/vendor/odometer-theme-default.css">
+    <script src="sweetalert/sweetalert2.min.js"></script>
+    <link rel="stylesheet" href="sweetalert/sweetalert2.min.css">
+    <!--<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.1.3/assets/owl.carousel.min.css'>-->
+    <!-- Site Stylesheet -->
+    <link rel="stylesheet" href="assets/css/app.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+        
+    <style>
+        .hover_branco_a a:hover{
+            color:white !important;
+        }
+        .brevemente_novo_azul a{
+            border:1px solid #00526f;
+            color: #00526f;
+            padding:10px 20px;
+            border-radius:40px;
+        }
+        .brevemente_novo_azul a:hover{
+            background:#00526f;
+            color:white;
+        }
+        
+        .brevemente_novo_verde a{
+            border:1px solid #9aff86;
+            color: #9aff86;
+            padding:10px 20px;
+            border-radius:40px;
+        }
+        .brevemente_novo_verde a:hover{
+            background:#9aff86;
+            color:#00526f !important;
+        }
+        .project-grid.project-style-2{
+            margin-bottom:0 !important;
+        }
+        .btn-verde-fill-verde:hover{
+            color: #00526f !important;
+        }
+    </style>
+</head>
+
+<body class="sticky-header">
+    <!--[if lte IE 9]>
+    <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+  	<![endif]-->
+    <a href="#main-wrapper" id="backto-top" class="back-to-top">
+        <i class="far fa-angle-double-up"></i>
+    </a>
+
+    <!-- Preloader Start Here -->
+    <div id="preloader"></div>
+    <!-- Preloader End Here -->
+
+    <div id="main-wrapper" class="main-wrapper">
+
+        <!--=====================================-->
+        <!--=        Header Area Start       	=-->
+        <!--=====================================-->
+        <header class="header axil-header header-style-2">
+            <div id="axil-sticky-placeholder"></div>
+            <div class="axil-mainmenu">
+                <div class="container-fluid">
+                    <div class="header-navbar">
+                        <div class="header-logo">
+                            <a href="home"><img class="light-version-logo" src="assets/media/logo.svg" alt="logo"></a>
+                            <a href="home"><img class="dark-version-logo" src="assets/media/logo.svg" alt="logo"></a>
+                        </div>
+                        <div class="header-main-nav">
+                            <!-- Start Mainmanu Nav -->
+                            <nav class="mainmenu-nav" id="mobilemenu-popup">
+                                <div class="d-block d-lg-none">
+                                    <div class="mobile-nav-header">
+                                        <div class="mobile-nav-logo">
+                                            <a href="home">
+                                                <img class="light-mode" src="assets/media/logo.svg" alt="Site Logo">
+                                                <img class="dark-mode" src="assets/media/logo.svg" alt="Site Logo">
+                                            </a>
+                                        </div>
+                                        <button class="mobile-menu-close" data-bs-dismiss="offcanvas"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </div>
+                                <ul class="mainmenu">
+                                    <li class="menu-item-has-children">
+                                        <a href="javascript:void(0);">A Meia Maratona</a>
+                                        <ul class="axil-submenu">
+                                            <li><a href="maratona">A Meia Maratona</a></li>
+                                            <li><a href="informacoes#levantamento">Levantamento de Kits</a></li>
+                                            <li><a href="informacoes#balnearios">Balneários</a></li>
+                                            <li><a href="informacoes#abestecimentos" >Abastecimentos</a></li>
+                                            <li><a href="maratona/premios">Prémios</a></li>
+                                            <li><a href="regulamento-meia-maratona">Regulamento</a></li>
+                                        </ul>
+                                    </li>
+                                    <!--<li><a href="regulamento-caminhada-apcg">XIV Caminhada APCG</a></li>-->
+                                    <li><a href="https://beta.fpacompeticoes.pt/inscriptions/6444?index" target="_blank">Inscrições</a></li>
+                                    <li><a href="percursos">Percursos</a></li>
+                                    <li><a href="#contatos">Contactos</a></li>
+                                </ul>
+                            </nav>
+                            <!-- End Mainmanu Nav -->
+                        </div>
+                        <div class="header-action">
+                            <ul class="list-unstyled">
+                                
+                                <li class="mobile-menu-btn sidemenu-btn d-lg-none d-block">
+                                    <button class="btn-wrap btn-dark" data-bs-toggle="offcanvas" data-bs-target="#mobilemenu-popup">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+<div class="c-layout-page">
+
+<!--=====================================-->
+<div class="breadcrum-area breadcrumb-banner" style="background-color:#c2fab8">
+    <div class="container">
+        <div class="row">
+            <div class="section-heading heading-left col-xl-7 col-lg-7" data-sal="slide-right" data-sal-duration="1000" data-sal-delay="300"> 
+                <h2 class="title2">Regulamento <br>da Meia Maratona<br>Cidade Berço</h2>
+            </div>
+            <div class="col-xl-5 col-lg-5" data-sal="slide-up" data-sal-duration="1000" data-sal-delay="400">
+                <img src="assets/media/Novo_banner_regulamento.webp" alt="maratona" width="400">
+            </div>
+        </div>
+    </div>
+</div>
+<!--=====================================-->
+
+<!--=====================================-->
+<section class="section-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-4">
+            </div>
+
+            <div class="col-xl-8">
+                <div class="mb--90">
+
+                    <h4 class="mb--20">1) Organização</h4>
+                    <p>
+                        A Câmara Municipal de Guimarães em colaboração com a Tempo Livre e a Associação de Atletismo de Braga, organizará no dia <b>5 de outubro de 2026</b> a Meia Maratona Cidade Berço que integra ainda a Mini Maratona (10km), a Corrida de 5 Km, Caminhada Solidária (5Km) e a Run Kids.
+                        <br><br>
+                        Serão quatro as provas englobadas no evento:
+                        <br>
+                        • Meia-maratona (21km);<br>
+                        • Mini Maratona (10km);<br>
+                        • Corrida 5 Km;<br>
+                        • Caminhada (5km);<br>
+                        • Run kids;
+                    </p>
+
+                    <h4 class="mb--20">2) Horários</h4>
+                    <p>
+                        Partida da Meia-maratona, Mini Maratona 10km e Corrida 5km - 10:00<br>
+                        Partida da Caminhada - 10:10<br>
+                        Partida da Run Kids – 12h
+                    </p>
+
+                    <h4 class="mb--20">3) Percursos</h4>
+                    <p>
+                        As provas terão partida no Campo de São Mamede.
+                    </p>
+
+                    <h4 class="mb--20">4) Inscrições</h4>
+                    <p>
+                        As inscrições são realizadas online no website: <a href="https://fpacompeticoes.pt/" target="_blank">FPACOMPETICOES.PT</a><br>
+                        <b>As inscrições terminam às 24h do dia 27 de setembro de 2026.</b>
+                        <br><br>
+
+                        Meia Maratona (21Km):<br>
+                        ● Até 13 de setembro – 14 €<br>
+                        ● A partir de 14 de setembro – 19€
+                        <br><br>
+
+                        Mini Maratona (10 Km):<br>
+                        ● Até 13 de setembro – 11,50€<br>
+                        ● A partir de 14 de setembro – 16,50€
+                        <br><br>
+
+                        Corrida de 5 Km:<br>
+                        ● Até 13 de setembro – 11,50€<br>
+                        ● A partir de 14 de setembro – 16,50€
+                        <br><br>
+
+                        Caminhada:<br>
+                        ● 6€
+                        
+                        <br><br>
+                        
+                        Run Kids:<br>
+                        ● 2,50€
+                        
+                        <br>
+                        
+                        A Run Kids é destinada a jovens atletas dos escalões de Benjamins (Sub-12), nascidos em 2014 e em diante, não tendo caráter competitivo.
+                    </p>
+
+                    <h4 class="mb--20">5) Kit de participante</h4>
+                    <p>
+                        Todos os participantes terão direito a um kit de participante composto por uma t-shirt e mais alguns brindes, sendo entregues em local e horário a anunciar oportunamente.
+                    </p>
+
+                    <h4 class="mb--20">6) Classificações</h4>
+                    <p>
+                        A Caminhada não tem classificações.<br>
+                        A Meia Maratona terá classificações por gênero e por escalões.<br>
+                        A Mini Maratona (10km) e a Corrida de 5 KM terão classificações gerais, masculinos e femininos.
+                        <br><br>
+                        <b>A organização desclassificará todos os atletas que efetuem nas seguintes situações:</b>
+                        <br><br>
+                        Utilizem mais do que um dorsal ou chip;<br>
+                        Utilizem um chip de outro atleta;<br>
+                        Não cumpram o percurso na totalidade;<br>
+                        Não respeitem as indicações dos elementos da organização do evento.<br>
+                        Incorram em alguma infração prevista no regulamento geral de competições da FPA
+                        <br><br>
+                        Os resultados poderão ser consultados online na plataforma FPA Competições: <a href="https://fpacompeticoes.pt/" target="_blank">FPACOMPETICOES.PT</a>
+                    </p>
+
+                    <h4 class="mb--20">7) Escalões e Troféus:</h4>
+                    <p>
+                        Na Meia-maratona serão atribuídos troféus aos primeiros 3 classificados dos seguintes escalões (para efeitos de idade, considera-se a idade no dia da prova):
+                        <br><br>
+                        • Geral M/F<br>
+                        • Seniores M/F (atletas com menos de 40 anos);<br>
+                        • Veteranos I M/F (40 a 44 anos de idade);<br>
+                        • Veteranos II M/F (45 a 49 anos de idade);<br>
+                        • Veteranos III M/F (50 a 54 anos de idade);<br>
+                        • Veteranos IV M/F (55 a 59 anos de idade);<br>
+                        • Veteranos V M/F (60 a 64 anos de idade);<br>
+                        • Veteranos VI M/F (65 a 69 anos de idade);<br>
+                        • Veteranos VII M/F (70 anos de idade ou mais);
+                        <br><br>
+                        Nas corridas de 5 e 10km apenas serão atribuídos troféus aos primeiros 3 classificados de ambos os géneros da classificação geral.
+                        <br><br>
+                        <b>Nota:</b> Serão atribuídos vales de compras no valor total de 2000€ da Decathlon qua acumulam com os prémios anunciados, os quais serão atribuídos pelos diversos escalões e diferentes competições.
+                    </p>
+
+                    <h4 class="mb--20">8) Prémios Monetários:</h4>
+
+                    <p class="mb--10">Meia-maratona</p>
+                    <p class="mb--10"><b>Geral Individual (Masculina e Feminina)</b></p>
+                    <table class="regulamentacao_apcg">
+                        <tr><td>1º</td><td>600 €</td></tr>
+                        <tr><td>2º</td><td>500 €</td></tr>
+                        <tr><td>3º</td><td>300 €</td></tr>
+                        <tr><td>4º</td><td>250 €</td></tr>
+                        <tr><td>5º</td><td>150 €</td></tr>
+                        <tr><td>6º</td><td>100 €</td></tr>
+                        <tr><td>7º</td><td>75 €</td></tr>
+                        <tr><td>8º</td><td>50 €</td></tr>
+                    </table>
+
+                    <p class="mb--10">Classificação Coletiva Meia-maratona</p>
+                    <table class="regulamentacao_apcg">
+                        <tr><td>1º</td><td>600 €</td></tr>
+                        <tr><td>2º</td><td>480 €</td></tr>
+                        <tr><td>3º</td><td>360 €</td></tr>
+                        <tr><td>4º</td><td>300 €</td></tr>
+                        <tr><td>5º</td><td>240 €</td></tr>
+                    </table>
+
+                    <p class="mb--10">Mini-Maratona (10km):</p>
+                    <p class="mb--10"><b>Geral Individual (Masculina e Feminina)</b></p>
+                    <table class="regulamentacao_apcg">
+                        <tr><td>1º</td><td>250 €</td></tr>
+                        <tr><td>2º</td><td>150 €</td></tr>
+                        <tr><td>3º</td><td>100 €</td></tr>
+                        <tr><td>4º</td><td>75 €</td></tr>
+                        <tr><td>5º</td><td>50 €</td></tr>
+                    </table>
+
+                    <p>
+                        <b>NOTA:</b> os prémios monetários devem ser reclamados até 30 dias depois da competição, não havendo lugar a mais pagamentos depois dessa data.
+                    </p>
+
+                    <br><br>
+
+                    <h4 class="mb--20">9) Classificações Coletivas</h4>
+                    <p>
+                        Será apurada uma classificação coletiva na Meia Maratona, sendo elaborada com base na soma dos tempos dos primeiros 6 classificados de cada equipa (independentemente de escalão e género), vencendo a equipa que somar menor tempo total. Em caso de empate, vence a equipa que tiver o melhor 6º elemento classificado. A Mini Maratona (10km) e a Corrida de 5 Km não têm classificações coletivas
+                    </p>
+
+                    <h4 class="mb--20">10) Júri</h4>
+                    <p>
+                        O júri da prova é da responsabilidade do Conselho de Arbitragem da Associação de Atletismo de Braga.
+                    </p>
+
+                    <h4 class="mb--20">11) Seguro</h4>
+                    <p>
+                        A organização da competição fará um seguro desportivo nominal a todos os participantes não federados de acordo com o regime jurídico de seguros desportivos obrigatórios – decreto lei nº10/2009.<br>
+                        Em caso de sinistro o atleta deverá contactar a organização do evento para que esta diligencie o encaminhamento para a seguradora. Para dar início a um processo é necessário que o atleta seja atendido pela equipa que faz o acompanhamento médico durante o evento, sem prejuízo de o atleta ser mais tarde encaminhado para outra unidade de emergência médica. É reservada à seguradora a averiguação dos factos apresentados e respetiva atuação em conformidade no diferimento ou não do pedido de ativação do seguro.
+                    </p>
+
+                    <h4 class="mb--20">12) Direitos de imagem</h4>
+                    <p>
+                        O participante, ao proceder à inscrição nesta competição, autoriza a cedência, de forma gratuita e incondicional, dos direitos de utilização da sua imagem captada em fotografias/imagens que terão lugar durante o evento autorizando a sua reprodução em peças comunicacionais da competição.
+                    </p>
+
+                    <h4 class="mb--20">13) Casos omissos</h4>
+                    <p>
+                        Serão resolvidos de acordo com o Regulamento Geral de Competições da FPA.
+                    </p>
+
+                    <h4 class="mb--20">14) Contacto de E-Mail da Meia Maratona Cidade Berço</h4>
+                    <p>
+                        <a href="mailto:mmcidadeberco@gmail.com">mmcidadeberco@gmail.com</a>
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--=====================================-->
+</div>
+
+
+<style>
+    @media (max-width: 767px) {
+
+    .footer-main .row > div {
+        width: 100%;
+    }
+
+    .footer-main .footer-widget {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .footer-main .footer-widget .widget-title {
+        text-align: center;
+    }
+
+    .footer-main .footer-menu-link {
+        text-align: center;
+    }
+
+    .footer-main .footer-menu-link ul {
+        text-align: center;
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .footer-main .footer-menu-link li {
+        text-align: center;
+    }
+
+    .footer-main .footer-menu-link p {
+        text-align: center;
+    }
+
+    .footer-bottom {
+        text-align: center;
+    }
+
+    .footer-copyright {
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .footer-bottom-link {
+        text-align: center;
+    }
+
+    .footer-bottom-link ul {
+        justify-content: center;
+        text-align: center;
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .footer-bottom-link ul li {
+        text-align: center;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .call-to-action-area {
+        margin-top: 60px !important;
+        margin-bottom: 30px !important;
+    }
+
+    .call-to-action-area .call-to-action {
+        margin-bottom: 0 !important;
+        padding-bottom: 0 !important;
+    }
+
+    .call-to-action-area + .section {
+        padding-top: 20px !important;
+    }
+
+    .call-to-action-area + .section .container {
+        padding-top: 0 !important;
+    }
+
+    .call-to-action-area + .section .row {
+        margin-top: 0 !important;
+    }
+}
+</style>
+
+<!--=====================================-->
+        <footer class="footer-area" id="contatos">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-social-link text-center">
+                        <ul class="list-unstyled text-center">
+                            <li><a href="https://www.facebook.com/Meia-Maratona-Cidade-Ber%C3%A7o-104680079006900/" target="_Blank" data-sal="slide-up" data-sal-duration="500" data-sal-delay="100"><i class="fab">
+                            <img src="assets/media/facebook_redesocial.png" width="55">
+                            </i></a></li>
+                            <li><a href="https://www.instagram.com/meiamaratonacidadeberco/" target="_blank" data-sal="slide-up" data-sal-duration="500" data-sal-delay="200"><i class="fab">
+                            <img src="assets/media/instagram_redesocial.png" width="55">
+                            </i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-main">
+                    <div class="row">
+                        <div class="col-xl-12" data-sal="slide-left" data-sal-duration="800" data-sal-delay="100">
+                            <div class="row">
+                                <div class="col-sm-5">
+                                    <div class="footer-widget">
+                                        <h4 class="widget-title">As provas</h4>
+                                        <div class="footer-menu-link">
+                                            <ul class="list-unstyled">
+                                                <li><a href="maratona">A meia maratona</a></li>
+                                                <li><a href="percursos">Os percursos</a></li>
+                                                <li><a class="/maratona/premios">Os prémios</a></li>
+                                                <li><a href="/regulamento-meia-maratona">Regulamento</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-3">
+                                    <div class="footer-widget">
+                                        <h4 class="widget-title">Inscrições</h4>
+                                        <div class="footer-menu-link">
+                                            <ul class="list-unstyled">
+                                                <li><a href="https://beta.fpacompeticoes.pt/inscriptions/6444?index" target="_blank">21 Km</a></li>
+                                                <li><a href="https://beta.fpacompeticoes.pt/inscriptions/6444?index" target="_blank">10Km</a></li>
+                                                <li><a href="https://beta.fpacompeticoes.pt/inscriptions/6444?index" target="_blank">5Km</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-3">
+                                    <div class="footer-widget">
+                                        <h4 class="widget-title">Contactos</h4>
+                                        <div class="footer-menu-link">
+                                            <p style="margin-bottom:0px">Esclarece todas as tuas dúvidas através do formulário ou do email.</p>
+                                            <p><a href="mailto:mmcidadeberco@gmail.com"><b>mmcidadeberco@gmail.com</b></a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom" data-sal="slide-up" data-sal-duration="500" data-sal-delay="100">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <div class="footer-copyright">
+                                <span class="copyright-text">© Meia Maratona 2026. Todos os Direitos Reservados.</span>
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+                            <div class="footer-bottom-link">
+                                <ul class="list-unstyled">
+                                    <li><a href="https://www.cm-guimaraes.pt/politica-de-privacidade-e-seguranca-93" target="_blank">Política de Privacidade</a></li>
+                                    <li><a href="https://www.comunicadigital.pt" target="_blank">Design and Coding: <b>ComunicaDigital</b></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+
+
+        <!--=====================================-->
+        <!--=       Offcanvas Menu Area       	=-->
+        <!--=====================================-->
+        <div class="offcanvas offcanvas-end header-offcanvasmenu" tabindex="-1" id="offcanvasMenuRight">
+            <div class="offcanvas-header">
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <h4>Para aceder à sua inscrição</h4>
+                <form action="inscricao" class="side-nav-search-form menu_inscricao" method="POST">
+                    <div class="form-group">
+                        <input type="text" class="search-field" name="codigo" placeholder="Código...">
+                        <input type="text" class="search-field" name="pin" placeholder="Pin...">
+                        <button type="submit" class="axil-btn btn-fill-primary btn-primary" name="submit-btn">Ver inscrição</button>
+                    </div>
+                </form>
+                <div class="row ">
+                    <div class="col-lg-7 col-xl-6">
+                        <div class="contact-info-wrap">
+                            <div class="contact-inner">
+                                <h4 class="title">Redes Sociais</h4>
+                                <div class="contact-social-share">
+                                    <ul class="social-share list-unstyled">
+                                        <li><a href="https://www.facebook.com/Meia-Maratona-Cidade-Ber%C3%A7o-104680079006900/" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li><a href="https://www.instagram.com/meiamaratonacidadeberco/" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- partial 
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.2/jquery.min.js'></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.1.3/owl.carousel.min.js'></script>
+    <script  src="assets/js/carousel.js"></script>-->
+    
+    <script src="assets/js/geral.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Jquery Js -->
+        <script src="assets/js/vendor/jquery-3.6.0.min.js"></script>
+        <script src="assets/js/vendor/bootstrap.min.js"></script>
+    <script src="assets/js/vendor/isotope.pkgd.min.js"></script>
+    <script src="assets/js/vendor/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/vendor/odometer.min.js"></script>
+    <script src="assets/js/vendor/jquery-appear.js"></script>
+    <script src="assets/js/vendor/slick.min.js"></script>
+    <script src="assets/js/vendor/sal.js"></script>
+    <script src="assets/js/vendor/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/vendor/js.cookie.js"></script>
+    <script src="assets/js/vendor/jquery.style.switcher.js"></script>
+    <script src="assets/js/vendor/jquery.countdown.min.js"></script>
+    <script src="assets/js/vendor/tilt.js"></script>
+    <script src="assets/js/vendor/green-audio-player.min.js"></script>
+    <script src="assets/js/vendor/jquery.nav.js"></script>
+
+    <!-- Site Scripts -->
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

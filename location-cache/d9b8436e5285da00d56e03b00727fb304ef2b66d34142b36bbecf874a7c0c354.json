@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cascais, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cascais",
+            "short_name": "Cascais",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cascais, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7689927,
+              "lng": -9.308073199999999
+            },
+            "southwest": {
+              "lat": 38.6758858,
+              "lng": -9.486554199999999
+            }
+          },
+          "location": {
+            "lat": 38.72370009999999,
+            "lng": -9.400614599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7689927,
+              "lng": -9.308073199999999
+            },
+            "southwest": {
+              "lat": 38.6758858,
+              "lng": -9.486554199999999
+            }
+          }
+        },
+        "place_id": "ChIJKeN1nC7EHg0RA7J6iWYQ6QA",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alpiarça, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União de freguesias da cidade de Santarém",
+            "short_name": "União de freguesias da cidade de Santarém",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santarém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2869109,
+              "lng": -8.6244768
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.7494918
+            }
+          },
+          "location": {
+            "lat": 39.2366618,
+            "lng": -8.686011900000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2869109,
+              "lng": -8.6244768
+            },
+            "southwest": {
+              "lat": 39.1687465,
+              "lng": -8.7494918
+            }
+          }
+        },
+        "place_id": "ChIJm9eOSHLuGA0Rkp3ZqNatBvQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "request": {
+    "address": "caminha, viana do castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Caminho do Bairro",
+            "short_name": "Caminho do Bairro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Chafé",
+            "short_name": "Chafé",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Caminho do Bairro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.6492343,
+              "lng": -8.7745366
+            },
+            "southwest": {
+              "lat": 41.6485676,
+              "lng": -8.776171999999999
+            }
+          },
+          "location": {
+            "lat": 41.6488481,
+            "lng": -8.775359
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.65024993029149,
+              "lng": -8.774005319708497
+            },
+            "southwest": {
+              "lat": 41.6475519697085,
+              "lng": -8.776703280291501
+            }
+          }
+        },
+        "place_id": "ChIJbY35ATy0JQ0RhczXUUoj6ts",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Caminho do Doutor",
+            "short_name": "Caminho do Dr.",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Perre",
+            "short_name": "Perre",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Perre",
+            "short_name": "Perre",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Caminho do Dr., Perre, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7198326,
+              "lng": -8.7787543
+            },
+            "southwest": {
+              "lat": 41.718127,
+              "lng": -8.7801315
+            }
+          },
+          "location": {
+            "lat": 41.7188684,
+            "lng": -8.7794688
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7203287802915,
+              "lng": -8.778093919708496
+            },
+            "southwest": {
+              "lat": 41.7176308197085,
+              "lng": -8.7807918802915
+            }
+          }
+        },
+        "place_id": "ChIJJzn6PhK3JQ0RC8IVfvkwS3w",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Caminho dos Santos",
+            "short_name": "Caminho dos Santos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Carvoeiro",
+            "short_name": "Carvoeiro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Barroselas e Carvoeiro",
+            "short_name": "União das freguesias de Barroselas e Carvoeiro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Caminho dos Santos, Carvoeiro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.6796237,
+              "lng": -8.662293199999999
+            },
+            "southwest": {
+              "lat": 41.6785728,
+              "lng": -8.6634105
+            }
+          },
+          "location": {
+            "lat": 41.6792082,
+            "lng": -8.662987
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.6804472302915,
+              "lng": -8.661502869708498
+            },
+            "southwest": {
+              "lat": 41.6777492697085,
+              "lng": -8.664200830291502
+            }
+          }
+        },
+        "place_id": "ChIJa9-PTvyxJQ0RXZiBNcRS7EQ",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Caminho da Sra. do Norte",
+            "short_name": "Caminho da Sra. do Norte",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Deão",
+            "short_name": "Deão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Geraz do Lima (Santa Maria, Santa Leocádia e Moreira) e Deão",
+            "short_name": "União das freguesias de Geraz do Lima (Santa Maria, Santa Leocádia e Moreira) e Deão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Caminho da Sra. do Norte, Deão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7070818,
+              "lng": -8.6923807
+            },
+            "southwest": {
+              "lat": 41.69996920000001,
+              "lng": -8.6971958
+            }
+          },
+          "location": {
+            "lat": 41.7040936,
+            "lng": -8.6931661
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7070818,
+              "lng": -8.6923807
+            },
+            "southwest": {
+              "lat": 41.69996920000001,
+              "lng": -8.6971958
+            }
+          }
+        },
+        "place_id": "ChIJ4XCpb66xJQ0RmOART-4wWw8",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

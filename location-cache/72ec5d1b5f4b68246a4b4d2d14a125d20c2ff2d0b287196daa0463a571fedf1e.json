@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de jogos 1º de maio - inatel, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque de Jogos 1º de Maio",
+            "short_name": "Parque de Jogos 1º de Maio",
+            "types": [
+              "establishment",
+              "gym",
+              "health",
+              "park",
+              "point_of_interest",
+              "stadium"
+            ]
+          },
+          {
+            "long_name": "Avenida Rio de Janeiro",
+            "short_name": "Av. Rio de Janeiro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alvalade",
+            "short_name": "Alvalade",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1700-330",
+            "short_name": "1700-330",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque de Jogos 1º de Maio, Av. Rio de Janeiro, 1700-330 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7512651,
+            "lng": -9.1384676
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7527446302915,
+              "lng": -9.136693319708497
+            },
+            "southwest": {
+              "lat": 38.7500466697085,
+              "lng": -9.139391280291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ20hDa6wzGQ0R3-GJpbFtWdg",
+        "plus_code": {
+          "compound_code": "QV26+GJ Lisboa, Portugal",
+          "global_code": "8CCGQV26+GJ"
+        },
+        "types": [
+          "establishment",
+          "gym",
+          "health",
+          "park",
+          "point_of_interest",
+          "stadium"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Rio de Janeiro",
+            "short_name": "Av. Rio de Janeiro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alvalade",
+            "short_name": "Alvalade",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1700-329",
+            "short_name": "1700-329",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Rio de Janeiro, 1700-329 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.751975,
+            "lng": -9.1381365
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.75318548029151,
+              "lng": -9.136527269708498
+            },
+            "southwest": {
+              "lat": 38.75048751970851,
+              "lng": -9.139225230291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJvTfBAQAzGQ0R6zLTQdbPr-U",
+        "plus_code": {
+          "compound_code": "QV26+QP Lisboa, Portugal",
+          "global_code": "8CCGQV26+QP"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "request": {
+    "address": "seia, serra da estrela, guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Seia-Covilha, Centro",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Parque Natural da Serra da Estrela",
+            "short_name": "Parque Natural da Serra da Estrela",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Seia",
+            "short_name": "Seia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Natural da Serra da Estrela, Seia-Covilha, Centro, Seia, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.333333,
+            "lng": -7.633332999999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3356503302915,
+              "lng": -7.6286231
+            },
+            "southwest": {
+              "lat": 40.3329523697085,
+              "lng": -7.633332999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ6TvBCSnZPA0Rs3pGiJZ9qAg",
+        "plus_code": {
+          "compound_code": "89M8+8M Seia, Portugal",
+          "global_code": "8CGJ89M8+8M"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

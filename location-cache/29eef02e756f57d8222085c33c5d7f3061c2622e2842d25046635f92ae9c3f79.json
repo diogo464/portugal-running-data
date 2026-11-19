@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "moledo, castro daire",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Moledo",
+            "short_name": "Moledo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Moledo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.8548415,
+              "lng": -7.811081600000001
+            },
+            "southwest": {
+              "lat": 40.7867224,
+              "lng": -7.944989099999999
+            }
+          },
+          "location": {
+            "lat": 40.8286339,
+            "lng": -7.871254500000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8548415,
+              "lng": -7.811081600000001
+            },
+            "southwest": {
+              "lat": 40.7867224,
+              "lng": -7.944989099999999
+            }
+          }
+        },
+        "place_id": "ChIJLcVGdOdNIw0RqpcW3t-l-68",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

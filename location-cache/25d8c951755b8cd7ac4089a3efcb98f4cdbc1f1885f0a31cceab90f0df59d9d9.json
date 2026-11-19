@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "abragão, penafiel",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Abragão",
+            "short_name": "Abragão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Abragão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1834424,
+              "lng": -8.1914524
+            },
+            "southwest": {
+              "lat": 41.1449645,
+              "lng": -8.238465999999999
+            }
+          },
+          "location": {
+            "lat": 41.1577476,
+            "lng": -8.2222555
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1834424,
+              "lng": -8.1914524
+            },
+            "southwest": {
+              "lat": 41.1449645,
+              "lng": -8.238465999999999
+            }
+          }
+        },
+        "place_id": "ChIJ5XHJ26iQJA0RzzRIm0klq1w",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Abragão",
+            "short_name": "Abragão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Abragão",
+            "short_name": "Abragão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Abragão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1577476,
+            "lng": -8.2222555
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1590965802915,
+              "lng": -8.220906519708496
+            },
+            "southwest": {
+              "lat": 41.1563986197085,
+              "lng": -8.2236044802915
+            }
+          }
+        },
+        "place_id": "ChIJdWJcp7KQJA0RsEotwqZcfPg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

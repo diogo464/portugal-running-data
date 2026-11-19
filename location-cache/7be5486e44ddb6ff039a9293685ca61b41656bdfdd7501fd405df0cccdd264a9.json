@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro social e paroquial nossa senhora das neves, relva, ponta delgada, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Nossa Senhora das Neves",
+            "short_name": "R. Nossa Sra. das Neves",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Relva",
+            "short_name": "Relva",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Relva",
+            "short_name": "Relva",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponta Delgada",
+            "short_name": "Ponta Delgada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Nossa Sra. das Neves, Relva, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.7544456,
+              "lng": -25.7221997
+            },
+            "southwest": {
+              "lat": 37.7535055,
+              "lng": -25.7231244
+            }
+          },
+          "location": {
+            "lat": 37.7541333,
+            "lng": -25.7225495
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.7553245302915,
+              "lng": -25.7213130697085
+            },
+            "southwest": {
+              "lat": 37.7526265697085,
+              "lng": -25.7240110302915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJG686-7ErQwsRiXeXcQQ9Q2A",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "49",
+            "short_name": "49",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "EN1-1A",
+            "short_name": "EN1-1A",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Relva",
+            "short_name": "Relva",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Relva",
+            "short_name": "Relva",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponta Delgada",
+            "short_name": "Ponta Delgada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "EN1-1A 49, Relva, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.7534445,
+            "lng": -25.7214118
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.7548065802915,
+              "lng": -25.7201578697085
+            },
+            "southwest": {
+              "lat": 37.7521086197085,
+              "lng": -25.7228558302915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJBQBwN64rQwsR51o_uAwF6vA",
+        "plus_code": {
+          "compound_code": "Q73H+9C Relva, Portugal",
+          "global_code": "899PQ73H+9C"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

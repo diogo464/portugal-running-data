@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alandroal, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alandroal",
+            "short_name": "Alandroal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alandroal (Nossa Senhora da Conceição), São Brás dos Matos (Mina do Bugalho) e Juromenha (Nossa Senhora do Loreto)",
+            "short_name": "União das freguesias de Alandroal (Nossa Sra. da Conceição), São Brás dos Matos (Mina do Bugalho) e Juromenha (Nossa Sra. do Loreto)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alandroal",
+            "short_name": "Alandroal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alandroal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.71280700000001,
+              "lng": -7.393191
+            },
+            "southwest": {
+              "lat": 38.6874018,
+              "lng": -7.4154019
+            }
+          },
+          "location": {
+            "lat": 38.7021331,
+            "lng": -7.4036488
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.71280700000001,
+              "lng": -7.393191
+            },
+            "southwest": {
+              "lat": 38.6874018,
+              "lng": -7.4154019
+            }
+          }
+        },
+        "place_id": "ChIJ0YLcwRo_Fw0RIvDvc7BGgEM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cesar, oliveira de azeméis",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cesar",
+            "short_name": "Cesar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Azeméis",
+            "short_name": "Oliveira de Azeméis",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cesar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9329285,
+              "lng": -8.429307999999999
+            },
+            "southwest": {
+              "lat": 40.8981359,
+              "lng": -8.4576113
+            }
+          },
+          "location": {
+            "lat": 40.917926,
+            "lng": -8.4385884
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9329285,
+              "lng": -8.429307999999999
+            },
+            "southwest": {
+              "lat": 40.8981359,
+              "lng": -8.4576113
+            }
+          }
+        },
+        "place_id": "ChIJT49XDuR-Iw0Ru1pIH-tNDOw",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

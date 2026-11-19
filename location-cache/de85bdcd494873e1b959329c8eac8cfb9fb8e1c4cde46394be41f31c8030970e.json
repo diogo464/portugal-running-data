@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aeródromo militar de tancos, vila nova de barquinha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Aeroporto do Tejo . Constância (LPTN)",
+            "short_name": "Aeroporto do Tejo . Constância (LPTN)",
+            "types": [
+              "airport",
+              "establishment",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "3",
+            "short_name": "3",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Estrada Nacional",
+            "short_name": "Estrada Nacional",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Constância",
+            "short_name": "Constância",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Praia do Ribatejo",
+            "short_name": "Praia do Ribatejo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova da Barquinha",
+            "short_name": "Vila Nova da Barquinha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2250-025",
+            "short_name": "2250-025",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Aeroporto do Tejo . Constância (LPTN), Estrada Nacional 3, 2250-025 Constância, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.4767969,
+            "lng": -8.374754099999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4788376802915,
+              "lng": -8.373803969708499
+            },
+            "southwest": {
+              "lat": 39.4761397197085,
+              "lng": -8.376501930291504
+            }
+          }
+        },
+        "place_id": "ChIJN6AZFVllGA0RCFjlTKwKroM",
+        "plus_code": {
+          "compound_code": "FJGG+P3 Constância, Portugal",
+          "global_code": "8CFHFJGG+P3"
+        },
+        "types": [
+          "airport",
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

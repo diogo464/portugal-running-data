@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "granja, castro daire",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Granja",
+            "short_name": "Granja",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mões",
+            "short_name": "Mões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Granja, Castro Daire, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.8954616,
+            "lng": -7.8757343
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.89681058029149,
+              "lng": -7.874385319708497
+            },
+            "southwest": {
+              "lat": 40.8941126197085,
+              "lng": -7.877083280291502
+            }
+          }
+        },
+        "place_id": "ChIJA3B_kX5RIw0RBYkMFEKNUm0",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ansião, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ansião",
+            "short_name": "Ansião",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ansião",
+            "short_name": "Ansião",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ansião",
+            "short_name": "Ansião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ansião, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9461336,
+              "lng": -8.4087848
+            },
+            "southwest": {
+              "lat": 39.8905356,
+              "lng": -8.471392699999999
+            }
+          },
+          "location": {
+            "lat": 39.9107177,
+            "lng": -8.438509999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9461336,
+              "lng": -8.4087848
+            },
+            "southwest": {
+              "lat": 39.8905356,
+              "lng": -8.471392699999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ9-O7yX-JIg0RXbcyD_14pJQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

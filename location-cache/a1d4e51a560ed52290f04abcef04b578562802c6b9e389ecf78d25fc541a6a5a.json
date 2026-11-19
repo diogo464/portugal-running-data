@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castanheira de pera, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Leiria, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.798205,
+              "lng": -8.7350657
+            },
+            "southwest": {
+              "lat": 39.70991799999999,
+              "lng": -8.8768517
+            }
+          },
+          "location": {
+            "lat": 39.74953310000001,
+            "lng": -8.807682999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.798205,
+              "lng": -8.7350657
+            },
+            "southwest": {
+              "lat": 39.70991799999999,
+              "lng": -8.8768517
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJubLJNBVzIg0RbDzUOSeDr00",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Castanheira de Pêra",
+            "short_name": "Castanheira de Pêra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Castanheira de Pêra e Coentral",
+            "short_name": "União das freguesias de Castanheira de Pêra e Coentral",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castanheira de Pêra",
+            "short_name": "Castanheira de Pêra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castanheira de Pêra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.062257,
+              "lng": -8.1654847
+            },
+            "southwest": {
+              "lat": 39.9459469,
+              "lng": -8.2414562
+            }
+          },
+          "location": {
+            "lat": 40.0058478,
+            "lng": -8.2125382
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.062257,
+              "lng": -8.1654847
+            },
+            "southwest": {
+              "lat": 39.9459469,
+              "lng": -8.2414562
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJhxtNhLmUIg0R2yQXb_ZKUBY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Castanheira de Pêra",
+            "short_name": "Castanheira de Pêra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Castanheira de Pêra e Coentral",
+            "short_name": "União das freguesias de Castanheira de Pêra e Coentral",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castanheira de Pêra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.0897359,
+              "lng": -8.1426313
+            },
+            "southwest": {
+              "lat": 39.9459469,
+              "lng": -8.2414562
+            }
+          },
+          "location": {
+            "lat": 40.0296597,
+            "lng": -8.1884949
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.0897359,
+              "lng": -8.1426313
+            },
+            "southwest": {
+              "lat": 39.9459469,
+              "lng": -8.2414562
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJZVx8kbuUIg0RqFDKKgLhWhE",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

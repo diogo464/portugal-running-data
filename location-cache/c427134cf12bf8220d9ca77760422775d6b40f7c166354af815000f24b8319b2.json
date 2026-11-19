@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo do rossio, fajãzinha, ilha das flores, lajes das flores, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo do Rossio",
+            "short_name": "Largo do Rossio",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Fajãzinha",
+            "short_name": "Fajãzinha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fajãzinha",
+            "short_name": "Fajãzinha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lajes das Flores",
+            "short_name": "Lajes das Flores",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo do Rossio, Fajãzinha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4335171,
+              "lng": -31.2540523
+            },
+            "southwest": {
+              "lat": 39.43304759999999,
+              "lng": -31.2546001
+            }
+          },
+          "location": {
+            "lat": 39.4331984,
+            "lng": -31.2543955
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4346313302915,
+              "lng": -31.2529772197085
+            },
+            "southwest": {
+              "lat": 39.4319333697085,
+              "lng": -31.2556751802915
+            }
+          }
+        },
+        "place_id": "ChIJ85Lty3MiMgsRltixDFApH-c",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

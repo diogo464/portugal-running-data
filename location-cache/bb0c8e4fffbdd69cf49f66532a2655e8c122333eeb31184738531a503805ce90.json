@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo 1º de maio, penha garcia, idanha-a-nova, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo 1º de Maio",
+            "short_name": "Largo 1º de Maio",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Penha Garcia",
+            "short_name": "Penha Garcia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penha Garcia",
+            "short_name": "Penha Garcia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Idanha-a-Nova",
+            "short_name": "Idanha-a-Nova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo 1º de Maio, Penha Garcia, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.0380794,
+              "lng": -7.0192676
+            },
+            "southwest": {
+              "lat": 40.0370021,
+              "lng": -7.020947199999999
+            }
+          },
+          "location": {
+            "lat": 40.0375536,
+            "lng": -7.0200411
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.0388897302915,
+              "lng": -7.018758419708498
+            },
+            "southwest": {
+              "lat": 40.0361917697085,
+              "lng": -7.021456380291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJuSKHxseePQ0RRt-lb3Z-T6Q",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castelo Branco, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          },
+          "location": {
+            "lat": 39.8197117,
+            "lng": -7.4964662
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ23-QlShcPQ0RQB67VSpqcBw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

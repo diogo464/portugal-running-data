@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "trofa, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Trofa",
+            "short_name": "Trofa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Trofa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3478578,
+              "lng": -8.5061754
+            },
+            "southwest": {
+              "lat": 41.2572502,
+              "lng": -8.6344883
+            }
+          },
+          "location": {
+            "lat": 41.3125528,
+            "lng": -8.5611142
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3478578,
+              "lng": -8.5061754
+            },
+            "southwest": {
+              "lat": 41.2572502,
+              "lng": -8.6344883
+            }
+          }
+        },
+        "place_id": "ChIJvQRfvXZeJA0REEWQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

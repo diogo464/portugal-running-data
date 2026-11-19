@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aljustreil, beja, aljustrel",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Aljustrel",
+            "short_name": "Aljustrel",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Aljustrel e Rio de Moinhos",
+            "short_name": "União das freguesias de Aljustrel e Rio de Moinhos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aljustrel",
+            "short_name": "Aljustrel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Aljustrel, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.8975712,
+              "lng": -8.1424267
+            },
+            "southwest": {
+              "lat": 37.8480458,
+              "lng": -8.1907085
+            }
+          },
+          "location": {
+            "lat": 37.8760582,
+            "lng": -8.1649833
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.8975712,
+              "lng": -8.1424267
+            },
+            "southwest": {
+              "lat": 37.8480458,
+              "lng": -8.1907085
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ0yWVecVCGg0RG2Pnv6T_SfM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

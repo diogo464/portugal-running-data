@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cernache, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cernache",
+            "short_name": "Cernache",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cernache",
+            "short_name": "Cernache",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cernache, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.1584965,
+              "lng": -8.426478
+            },
+            "southwest": {
+              "lat": 40.1131348,
+              "lng": -8.497256
+            }
+          },
+          "location": {
+            "lat": 40.1385501,
+            "lng": -8.471199499999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1584965,
+              "lng": -8.426478
+            },
+            "southwest": {
+              "lat": 40.1131348,
+              "lng": -8.497256
+            }
+          }
+        },
+        "place_id": "ChIJ09vVGsP3Ig0RY7uWHRqrOFI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Cernache",
+            "short_name": "Cernache",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cernache",
+            "short_name": "Cernache",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cernache, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.1584965,
+              "lng": -8.426478
+            },
+            "southwest": {
+              "lat": 40.1131348,
+              "lng": -8.497256
+            }
+          },
+          "location": {
+            "lat": 40.1385678,
+            "lng": -8.4712342
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1584965,
+              "lng": -8.426478
+            },
+            "southwest": {
+              "lat": 40.1131348,
+              "lng": -8.497256
+            }
+          }
+        },
+        "place_id": "ChIJl-HJp7j3Ig0RgFSQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

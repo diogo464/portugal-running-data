@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio da praia de matosinhos, praia de matosinhos, matosinhos, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Matosinhos",
+            "short_name": "Matosinhos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Matosinhos e Leça da Palmeira",
+            "short_name": "União das Freguesias de Matosinhos e Leça da Palmeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Matosinhos",
+            "short_name": "Matosinhos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4450-208",
+            "short_name": "4450-208",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "4450-208 Matosinhos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1774626,
+            "lng": -8.692431599999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1782604802915,
+              "lng": -8.690395869708496
+            },
+            "southwest": {
+              "lat": 41.1755625197085,
+              "lng": -8.6930938302915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJwTyLEgBvJA0RNJ8gFf0s8TE",
+        "plus_code": {
+          "compound_code": "58G5+X2 Matosinhos, Portugal",
+          "global_code": "8CHH58G5+X2"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Praia de Matosinhos",
+            "short_name": "Praia de Matosinhos",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Avenida General Norton de Matos",
+            "short_name": "Av. Gen. Norton de Matos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Matosinhos",
+            "short_name": "Matosinhos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Matosinhos e Leça da Palmeira",
+            "short_name": "União das Freguesias de Matosinhos e Leça da Palmeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Matosinhos",
+            "short_name": "Matosinhos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4450-208",
+            "short_name": "4450-208",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia de Matosinhos, Av. Gen. Norton de Matos, 4450-208 Matosinhos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1763702,
+            "lng": -8.6926763
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1797699,
+              "lng": -8.691884619708498
+            },
+            "southwest": {
+              "lat": 41.1763702,
+              "lng": -8.694582580291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ2d-8zjxvJA0RP2Ac4rtI_FM",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

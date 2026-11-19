@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tóquio, japão",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tóquio",
+            "short_name": "Tóquio",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Japão",
+            "short_name": "JP",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tóquio, Japão",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 35.8984074,
+              "lng": 153.9867945
+            },
+            "southwest": {
+              "lat": 20.4231216,
+              "lng": 136.0696826
+            }
+          },
+          "location": {
+            "lat": 35.6764225,
+            "lng": 139.650027
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 36.4408483,
+              "lng": 141.2405144
+            },
+            "southwest": {
+              "lat": 34.5776326,
+              "lng": 138.2991098
+            }
+          }
+        },
+        "place_id": "ChIJ51cu8IcbXWARiRtXIothAS4",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

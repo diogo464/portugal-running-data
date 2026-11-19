@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque eduardo sétimo, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Eduardo VII",
+            "short_name": "Parque Eduardo VII",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Avenidas Novas",
+            "short_name": "Avenidas Novas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1070-051",
+            "short_name": "1070-051",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Eduardo VII, 1070-051 Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.72957359999999,
+              "lng": -9.1490745
+            },
+            "southwest": {
+              "lat": 38.7251923,
+              "lng": -9.1566855
+            }
+          },
+          "location": {
+            "lat": 38.7267017,
+            "lng": -9.1540483
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.72957359999999,
+              "lng": -9.1490745
+            },
+            "southwest": {
+              "lat": 38.7251923,
+              "lng": -9.1566855
+            }
+          }
+        },
+        "place_id": "ChIJ9URKb3EzGQ0RdS9ECoVzGS0",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

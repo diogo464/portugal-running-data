@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castro verde, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castro Verde",
+            "short_name": "Castro Verde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Castro Verde e Casével",
+            "short_name": "União das freguesias de Castro Verde e Casével",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Verde",
+            "short_name": "Castro Verde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castro Verde, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.8273965,
+              "lng": -7.965946499999999
+            },
+            "southwest": {
+              "lat": 37.6073573,
+              "lng": -8.202878499999999
+            }
+          },
+          "location": {
+            "lat": 37.6991315,
+            "lng": -8.085826299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.8273965,
+              "lng": -7.965946499999999
+            },
+            "southwest": {
+              "lat": 37.6073573,
+              "lng": -8.202878499999999
+            }
+          }
+        },
+        "place_id": "ChIJMSZ-sdBhGg0RhC1KnWezgi4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

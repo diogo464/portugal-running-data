@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lardosa, castelo branco",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lardosa",
+            "short_name": "Lardosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lardosa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.0193935,
+              "lng": -7.378981
+            },
+            "southwest": {
+              "lat": 39.9492485,
+              "lng": -7.489874599999999
+            }
+          },
+          "location": {
+            "lat": 39.9882374,
+            "lng": -7.443744099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.0193935,
+              "lng": -7.378981
+            },
+            "southwest": {
+              "lat": 39.9492485,
+              "lng": -7.489874599999999
+            }
+          }
+        },
+        "place_id": "ChIJxcUYdfdpPQ0R08hcyiwrRGc",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

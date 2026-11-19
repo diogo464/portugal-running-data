@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "redondo, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Redondo",
+            "short_name": "Redondo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Redondo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7551281,
+              "lng": -7.4890868
+            },
+            "southwest": {
+              "lat": 38.4755274,
+              "lng": -7.7256702
+            }
+          },
+          "location": {
+            "lat": 38.63714239999999,
+            "lng": -7.589737200000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7551281,
+              "lng": -7.4890868
+            },
+            "southwest": {
+              "lat": 38.4755274,
+              "lng": -7.7256702
+            }
+          }
+        },
+        "place_id": "ChIJ1ZOXfRREFw0RSH_Gs5BnUJc",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

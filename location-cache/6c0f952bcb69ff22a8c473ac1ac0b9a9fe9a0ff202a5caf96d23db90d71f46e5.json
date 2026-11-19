@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "corrida 5km feira da luz carnide, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Carnide",
+            "short_name": "Carnide",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Carnide, Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7804098,
+              "lng": -9.1741341
+            },
+            "southwest": {
+              "lat": 38.7524297,
+              "lng": -9.2007019
+            }
+          },
+          "location": {
+            "lat": 38.7641133,
+            "lng": -9.1871364
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7804098,
+              "lng": -9.1741341
+            },
+            "southwest": {
+              "lat": 38.7524297,
+              "lng": -9.2007019
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ5_HWdMwyGQ0RUEGQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

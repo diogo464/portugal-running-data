@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mortágua, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mortágua",
+            "short_name": "Mortágua",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mortágua",
+            "short_name": "Mortágua",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mortágua",
+            "short_name": "Mortágua",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mortágua, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4043481,
+              "lng": -8.1651698
+            },
+            "southwest": {
+              "lat": 40.34796619999999,
+              "lng": -8.2649723
+            }
+          },
+          "location": {
+            "lat": 40.3971448,
+            "lng": -8.2309134
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4043481,
+              "lng": -8.1651698
+            },
+            "southwest": {
+              "lat": 40.34796619999999,
+              "lng": -8.2649723
+            }
+          }
+        },
+        "place_id": "ChIJh-w3SSMcIw0R3KA8OV7XRb8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

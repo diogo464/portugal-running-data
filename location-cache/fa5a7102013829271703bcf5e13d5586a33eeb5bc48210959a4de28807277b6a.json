@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova de poiares, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova de Poiares",
+            "short_name": "Vila Nova de Poiares",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Poiares",
+            "short_name": "Vila Nova de Poiares",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova de Poiares, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2539064,
+              "lng": -8.218857900000001
+            },
+            "southwest": {
+              "lat": 40.1760437,
+              "lng": -8.3403133
+            }
+          },
+          "location": {
+            "lat": 40.2113531,
+            "lng": -8.2588045
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2539064,
+              "lng": -8.218857900000001
+            },
+            "southwest": {
+              "lat": 40.1760437,
+              "lng": -8.3403133
+            }
+          }
+        },
+        "place_id": "ChIJI6K0NQPlIg0Ri5NIyy0_s74",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

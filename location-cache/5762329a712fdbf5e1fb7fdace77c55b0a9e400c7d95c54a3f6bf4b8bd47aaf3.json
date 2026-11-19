@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mourão, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mourão",
+            "short_name": "Mourão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mourão",
+            "short_name": "Mourão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mourão",
+            "short_name": "Mourão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mourão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.44035239999999,
+              "lng": -7.1710729
+            },
+            "southwest": {
+              "lat": 38.2809157,
+              "lng": -7.3901588
+            }
+          },
+          "location": {
+            "lat": 38.3637216,
+            "lng": -7.286867999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.44035239999999,
+              "lng": -7.1710729
+            },
+            "southwest": {
+              "lat": 38.2809157,
+              "lng": -7.3901588
+            }
+          }
+        },
+        "place_id": "ChIJ899veOzNEA0RILGQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Mourão",
+            "short_name": "Mourão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mourão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.44035239999999,
+              "lng": -7.106776
+            },
+            "southwest": {
+              "lat": 38.1546502,
+              "lng": -7.430580600000001
+            }
+          },
+          "location": {
+            "lat": 38.3637216,
+            "lng": -7.286867999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.44035239999999,
+              "lng": -7.106776
+            },
+            "southwest": {
+              "lat": 38.1546502,
+              "lng": -7.430580600000001
+            }
+          }
+        },
+        "place_id": "ChIJtVnHXWLMEA0R30A9MEGLHrc",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

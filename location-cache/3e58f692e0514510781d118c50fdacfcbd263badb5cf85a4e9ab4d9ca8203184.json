@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "capela de são gonçalo, monte córdova, santo tirso, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua São Gonçalo",
+            "short_name": "R. São Gonçalo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Monte Córdova",
+            "short_name": "Monte Córdova",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santo Tirso",
+            "short_name": "Santo Tirso",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. São Gonçalo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3081124,
+              "lng": -8.4276754
+            },
+            "southwest": {
+              "lat": 41.3073683,
+              "lng": -8.431445499999999
+            }
+          },
+          "location": {
+            "lat": 41.3079044,
+            "lng": -8.4294945
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3090893302915,
+              "lng": -8.4276754
+            },
+            "southwest": {
+              "lat": 41.3063913697085,
+              "lng": -8.431445499999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJjdJZUsP0JA0RIIID2PXview",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

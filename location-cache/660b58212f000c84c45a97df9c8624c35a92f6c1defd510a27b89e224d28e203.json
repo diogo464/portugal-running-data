@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "montijo, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Montijo",
+            "short_name": "Montijo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Montijo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.845423,
+              "lng": -8.4909721
+            },
+            "southwest": {
+              "lat": 38.6446896,
+              "lng": -9.049840699999999
+            }
+          },
+          "location": {
+            "lat": 38.7275547,
+            "lng": -8.6820636
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.845423,
+              "lng": -8.4909721
+            },
+            "southwest": {
+              "lat": 38.6446896,
+              "lng": -9.049840699999999
+            }
+          }
+        },
+        "place_id": "ChIJJbSHs70NGQ0Rk_9q9JHRbTc",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

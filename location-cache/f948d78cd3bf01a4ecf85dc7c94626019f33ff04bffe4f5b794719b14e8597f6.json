@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pázmány péter sétány (elte campus), budapeste, hungria, hu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "1/C",
+            "short_name": "1/C",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Pázmány Péter sétány",
+            "short_name": "Pázmány Péter stny.",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "XI. kerület",
+            "short_name": "XI. kerület",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Budapest",
+            "short_name": "Budapest",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Hungria",
+            "short_name": "HU",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1117",
+            "short_name": "1117",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Budapest, Pázmány Péter stny. 1/C, 1117 Hungria",
+        "geometry": {
+          "location": {
+            "lat": 47.4741969,
+            "lng": 19.0618137
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 47.47568148029149,
+              "lng": 19.0635719302915
+            },
+            "southwest": {
+              "lat": 47.47298351970849,
+              "lng": 19.0608739697085
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ14GqYardQUcR7BzjtJjYPc0",
+        "plus_code": {
+          "compound_code": "F3F6+MP Budapeste, Hungria",
+          "global_code": "8FVXF3F6+MP"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "university"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

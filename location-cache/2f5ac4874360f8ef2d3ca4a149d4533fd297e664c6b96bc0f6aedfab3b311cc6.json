@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "request": {
+    "address": "penhas da saúde, em frente ao hotel luna serra da estrela, covilhã, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castelo Branco, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          },
+          "location": {
+            "lat": 39.8197117,
+            "lng": -7.4964662
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ23-QlShcPQ0RQB67VSpqcBw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Estrada Nacional 339",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Penhas da Saúde",
+            "short_name": "Penhas da Saúde",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Covilhã",
+            "short_name": "Covilhã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cortes do Meio",
+            "short_name": "Cortes do Meio",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Covilhã",
+            "short_name": "Covilhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6200-073",
+            "short_name": "6200-073",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Estrada Nacional 339, Penhas da Saúde, 6200-073 Covilhã, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.3074169,
+            "lng": -7.548799799999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3086860802915,
+              "lng": -7.547417819708497
+            },
+            "southwest": {
+              "lat": 40.3059881197085,
+              "lng": -7.550115780291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJMeIjgCAkPQ0RjiCEY_OGqPg",
+        "plus_code": {
+          "compound_code": "8F42+XF Covilhã, Portugal",
+          "global_code": "8CGJ8F42+XF"
+        },
+        "types": [
+          "establishment",
+          "food",
+          "lodging",
+          "point_of_interest",
+          "restaurant"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

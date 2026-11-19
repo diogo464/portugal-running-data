@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "keil do amaral, monsanto, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alameda Keil do Amaral",
+            "short_name": "Alameda Keil do Amaral",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alameda Keil do Amaral, Lisboa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7220284,
+              "lng": -9.1864442
+            },
+            "southwest": {
+              "lat": 38.7172716,
+              "lng": -9.198904599999999
+            }
+          },
+          "location": {
+            "lat": 38.720369,
+            "lng": -9.1927109
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7220284,
+              "lng": -9.1864442
+            },
+            "southwest": {
+              "lat": 38.7172716,
+              "lng": -9.198904599999999
+            }
+          }
+        },
+        "place_id": "ChIJ66VUZrLMHg0RVgXkK0mo09U",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

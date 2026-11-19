@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "macedo de cavaleiros, bragança",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Macedo de Cavaleiros",
+            "short_name": "Macedo de Cavaleiros",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Macedo de Cavaleiros, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7113425,
+              "lng": -6.6585613
+            },
+            "southwest": {
+              "lat": 41.4036894,
+              "lng": -7.129556699999999
+            }
+          },
+          "location": {
+            "lat": 41.5153524,
+            "lng": -6.877992600000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7113425,
+              "lng": -6.6585613
+            },
+            "southwest": {
+              "lat": 41.4036894,
+              "lng": -7.129556699999999
+            }
+          }
+        },
+        "place_id": "ChIJZzYf1HClOw0RYbjHEWstelE",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "câmara municipal de armamar, armamar, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça da República",
+            "short_name": "Praça da República",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Armamar",
+            "short_name": "Armamar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Armamar",
+            "short_name": "Armamar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Armamar",
+            "short_name": "Armamar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5110-127",
+            "short_name": "5110-127",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça da República, 5110-127 Armamar, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.10959829999999,
+            "lng": -7.6922837
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1108812802915,
+              "lng": -7.690991519708499
+            },
+            "southwest": {
+              "lat": 41.1081833197085,
+              "lng": -7.693689480291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJc_4cV1FROw0RhBB1VWVvgCs",
+        "plus_code": {
+          "compound_code": "4855+R3 Armamar, Portugal",
+          "global_code": "8CHJ4855+R3"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

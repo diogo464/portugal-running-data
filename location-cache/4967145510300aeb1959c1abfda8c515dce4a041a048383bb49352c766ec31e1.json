@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "telhadela, albergaria-a-velha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Telhadela",
+            "short_name": "Telhadela",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Albergaria-a-Velha",
+            "short_name": "Albergaria-a-Velha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ribeira de Fráguas",
+            "short_name": "Ribeira de Fráguas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albergaria-a-Velha",
+            "short_name": "Albergaria-a-Velha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Telhadela, Albergaria-a-Velha, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7615963,
+            "lng": -8.449004799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7629452802915,
+              "lng": -8.447655819708496
+            },
+            "southwest": {
+              "lat": 40.7602473197085,
+              "lng": -8.4503537802915
+            }
+          }
+        },
+        "place_id": "ChIJCX6_JFF2Iw0RQWxbT8MBlYo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

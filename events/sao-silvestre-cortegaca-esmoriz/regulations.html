@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=72307e9c-34a2-44b0-ad79-8ffd791a4305
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5.ª Corrida S. Silvestre Esmoriz · Cortegaça — 05 DEZ 2026 | Regulamento</title>
+<meta name="description" content="Regulamento e programa oficial da 5.ª Corrida S. Silvestre Esmoriz-Cortegaça. 5 de dezembro de 2026. 10 km, 5 km, Desafio Duplo 10+5, Caminhada 4,5 km e Corrida Pequenada.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --preto:#0a0705;
+  --carvao:#141010;
+  --carvao2:#1d1715;
+  --kraft:#d8c1a0;
+  --kraft-esc:#b89a72;
+  --ouro:#f0b53c;
+  --ouro-esc:#a9741a;
+  --ouro-claro:#ffe6a8;
+  --sangue:#a8180f;
+  --vermelho:#e0261a;
+  --gengibre:#c9803e;
+  --gengibre-claro:#e8ac68;
+  --creme:#f4ece0;
+  --display:"Haettenschweiler","Arial Narrow Bold","Impact","Anton","Arial Black",system-ui,sans-serif;
+  --texto:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--preto);color:var(--creme);font-family:var(--texto);line-height:1.62;
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E");
+}
+::selection{background:var(--ouro);color:#1a1206}
+section[id],div[id]{scroll-margin-top:84px}
+
+/* ---------- TIPOGRAFIA DE CARTAZ ---------- */
+.tit{
+  font-family:var(--display);font-weight:400;text-transform:uppercase;
+  letter-spacing:-.005em;line-height:.9;font-stretch:condensed;
+}
+h2.tit{font-size:clamp(2.4rem,7.4vw,4.9rem)}
+.tit .ouro{
+  background:linear-gradient(178deg,#fff4d6 4%,var(--ouro) 42%,#c98a19 78%,#ffe9b5 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.rot{
+  display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--ouro);margin-bottom:.85rem;position:relative;padding-left:2.6rem;
+}
+.rot::before{content:"";position:absolute;left:0;top:.62em;width:2rem;height:2px;background:var(--ouro)}
+.lead{max-width:640px;color:#cfc3b4;font-size:1.02rem;margin-top:.9rem}
+
+/* ---------- NEVE / BRASAS ---------- */
+#part{position:fixed;inset:0;pointer-events:none;z-index:4}
+
+/* ---------- TOPO ---------- */
+.topo{
+  position:fixed;top:0;left:0;right:0;z-index:80;transform:translateY(-110%);
+  transition:transform .4s cubic-bezier(.2,.8,.2,1);
+  background:rgba(10,7,5,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(240,181,60,.28);
+}
+.topo.on{transform:none}
+.topo-in{max-width:1200px;margin:0 auto;padding:.55rem 1.1rem;display:flex;align-items:center;gap:1rem}
+.topo-marca{font-family:var(--display);font-size:1.05rem;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.topo-marca i{font-style:normal;color:var(--ouro)}
+.topo nav{margin-left:auto;display:flex;gap:.1rem;flex-wrap:wrap}
+.topo nav a{
+  text-decoration:none;color:#e6dbcd;font-size:.7rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+  padding:.45rem .68rem;transition:.2s;border-bottom:2px solid transparent;
+}
+.topo nav a:hover{color:var(--ouro);border-color:var(--ouro)}
+.prog{height:3px;background:linear-gradient(90deg,var(--sangue),var(--ouro) 60%,var(--ouro-claro));width:0}
+
+/* medidor lateral */
+.medidor{
+  position:fixed;right:16px;bottom:16px;z-index:79;width:58px;height:58px;display:grid;place-items:center;
+  cursor:pointer;opacity:0;transform:translateY(14px) scale(.7);transition:.45s cubic-bezier(.2,.8,.2,1);
+}
+.medidor.on{opacity:1;transform:none}
+.medidor svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.medidor .aro{fill:none;stroke:rgba(240,181,60,.18);stroke-width:4}
+.medidor .fio{fill:none;stroke:var(--ouro);stroke-width:4;stroke-linecap:round;stroke-dasharray:163;stroke-dashoffset:163}
+.medidor b{color:var(--ouro);display:grid;place-items:center}
+.medidor b svg{width:24px;height:24px}
+.medidor i{
+  position:absolute;bottom:-7px;left:50%;transform:translateX(-50%);font-style:normal;font-size:.58rem;
+  font-weight:800;background:var(--preto);border:1px solid var(--ouro-esc);color:var(--ouro);
+  padding:1px 6px;border-radius:2px;letter-spacing:.06em;
+}
+
+/* ---------- MOLDURA KRAFT ---------- */
+.kraft-topo,.kraft-baixo{
+  height:26px;background:
+    linear-gradient(90deg,#e6d3b6,#cbb08a 30%,#e0cbab 62%,#c4a682);
+  position:relative;z-index:5;
+}
+.kraft-topo{clip-path:polygon(0 0,100% 0,100% 62%,96% 100%,92% 55%,87% 92%,82% 52%,77% 96%,71% 58%,66% 100%,60% 60%,55% 95%,49% 55%,44% 98%,38% 58%,33% 92%,27% 54%,22% 100%,17% 60%,11% 94%,6% 56%,0 100%)}
+.kraft-baixo{clip-path:polygon(0 100%,100% 100%,100% 38%,95% 0,90% 45%,85% 4%,79% 42%,74% 0,68% 40%,63% 5%,57% 45%,52% 2%,46% 42%,41% 0,35% 46%,30% 6%,24% 44%,19% 0,13% 40%,8% 6%,0 44%)}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;z-index:3;min-height:100svh;display:grid;place-items:center;
+  padding:4rem 1.1rem 3rem;text-align:center;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-2;
+  background:
+    radial-gradient(760px 460px at 50% 16%,rgba(168,24,15,.5),transparent 66%),
+    radial-gradient(1000px 700px at 50% 78%,rgba(240,181,60,.14),transparent 70%),
+    radial-gradient(600px 400px at 88% 10%,rgba(240,181,60,.1),transparent 70%),
+    var(--preto);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:-1;opacity:.5;
+  background:repeating-conic-gradient(from 0deg at 50% 20%,rgba(255,255,255,.035) 0deg 3deg,transparent 3deg 12deg);
+  mask-image:radial-gradient(520px 520px at 50% 20%,#000,transparent 72%);
+  -webkit-mask-image:radial-gradient(520px 520px at 50% 20%,#000,transparent 72%);
+}
+.hero-in{position:relative;max-width:1000px;width:100%}
+.faixa-cima{
+  display:inline-flex;align-items:center;gap:.8rem;font-family:var(--display);text-transform:uppercase;
+  font-size:clamp(.95rem,3vw,1.5rem);letter-spacing:.16em;color:var(--ouro);margin-bottom:.4rem;
+}
+.faixa-cima span{height:1px;width:clamp(20px,7vw,70px);background:var(--ouro);opacity:.6}
+.h-num{
+  font-family:var(--display);font-size:clamp(4.6rem,20vw,15rem);line-height:.76;text-transform:uppercase;
+  letter-spacing:-.01em;
+  background:linear-gradient(176deg,#fffaf0 6%,#f6ddb0 30%,var(--ouro) 58%,#a06d12 82%,#ffeec2 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 10px 24px rgba(0,0,0,.85));
+  transform:scaleY(1.06);
+}
+.h-num small{font-size:.4em;vertical-align:.72em;letter-spacing:0;text-decoration:none}
+.h-sub{
+  font-family:var(--display);font-size:clamp(1.6rem,7vw,4.6rem);line-height:.9;text-transform:uppercase;
+  color:#fff;text-shadow:0 6px 18px rgba(0,0,0,.8);transform:scaleY(1.05);margin-top:.1em;
+}
+.h-data{
+  margin-top:1.4rem;display:inline-flex;align-items:center;gap:.9rem;flex-wrap:wrap;justify-content:center;
+}
+.chapa{
+  font-family:var(--display);text-transform:uppercase;font-size:clamp(1.15rem,4vw,2rem);
+  border:3px solid var(--ouro);color:var(--ouro);padding:.15em .6em;letter-spacing:.05em;
+  box-shadow:0 0 0 3px rgba(240,181,60,.14),0 14px 30px -14px #000;transform:rotate(-1.2deg);
+}
+.chapa.cheia{background:var(--ouro);color:#1a1206;border-color:var(--ouro);transform:rotate(1.4deg)}
+.h-lema{
+  margin-top:1.5rem;font-family:var(--display);text-transform:uppercase;letter-spacing:.02em;
+  font-size:clamp(1rem,3.4vw,1.7rem);color:#efe3d2;
+}
+.h-lema em{font-style:normal;color:var(--vermelho)}
+
+.relogio{margin-top:2.2rem;display:flex;gap:.42rem;justify-content:center;flex-wrap:wrap}
+.rq{
+  min-width:76px;padding:.6rem .5rem .45rem;background:linear-gradient(180deg,#1c1512,#100c0a);
+  border:1px solid rgba(240,181,60,.3);position:relative;
+}
+.rq::after{content:"";position:absolute;inset:3px;border:1px solid rgba(240,181,60,.12);pointer-events:none}
+.rq b{display:block;font-family:var(--display);font-size:2.05rem;line-height:1;color:var(--ouro);font-variant-numeric:tabular-nums}
+.rq small{display:block;font-size:.56rem;letter-spacing:.22em;text-transform:uppercase;opacity:.6;margin-top:.3rem}
+.desce{margin-top:2rem;color:var(--ouro);opacity:.6;display:grid;place-items:center;animation:bal 2.2s ease-in-out infinite}
+@keyframes bal{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+
+/* ---------- SECÇÕES ---------- */
+main{position:relative;z-index:3}
+.faixa{position:relative;background:var(--preto)}
+.faixa.alt{background:linear-gradient(180deg,#100c0a,#181210 60%,#100c0a)}
+.faixa.sangue{background:linear-gradient(180deg,#1a0a08,#2a0c08 55%,#160807)}
+.sec{max-width:1160px;margin:0 auto;padding:5rem 1.2rem}
+.rev{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.8,.2,1)}
+.rev.vis{opacity:1;transform:none}
+
+/* ---------- PROGRAMA ---------- */
+.horario{margin-top:2.6rem;border-top:1px solid rgba(240,181,60,.22)}
+.hlinha{
+  display:grid;grid-template-columns:56px 128px 1fr;gap:1rem;align-items:center;
+  padding:1.15rem .4rem;border-bottom:1px solid rgba(240,181,60,.15);transition:.25s;position:relative;
+}
+.hlinha:hover{background:rgba(240,181,60,.055);padding-left:1rem}
+.hlinha .fig{display:grid;place-items:center;color:var(--ouro)}
+.hlinha .fig svg{width:27px;height:27px}
+.ico{display:block}
+.hlinha .hr{
+  font-family:var(--display);font-size:1.85rem;color:var(--ouro);letter-spacing:.02em;
+  display:flex;align-items:baseline;gap:.35rem;
+}
+.hlinha .hr svg{width:15px;height:15px;opacity:.7;flex:0 0 auto}
+.hlinha h3{font-family:var(--display);font-size:1.45rem;text-transform:uppercase;letter-spacing:.02em;color:#fff}
+.hlinha p{font-size:.88rem;color:#b9ada0;margin-top:.15rem}
+.marca{
+  display:inline-block;font-size:.6rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;
+  padding:.15rem .5rem;margin-left:.5rem;vertical-align:.18em;border:1px solid;
+}
+.marca.crono{color:var(--ouro);border-color:rgba(240,181,60,.5)}
+.marca.livre{color:#9fd6b4;border-color:rgba(159,214,180,.4)}
+.marca.novo{color:#fff;background:var(--sangue);border-color:var(--sangue)}
+
+/* ---------- BEM ALIMENTAR ---------- */
+.solid{
+  margin-top:2.4rem;display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:center;
+  border:2px solid var(--sangue);background:linear-gradient(120deg,rgba(168,24,15,.22),rgba(168,24,15,.05));
+  padding:1.5rem 1.6rem;position:relative;
+}
+.solid::before{
+  content:"OBRIGATÓRIO";position:absolute;top:-11px;left:18px;background:var(--sangue);color:#fff;
+  font-size:.6rem;font-weight:900;letter-spacing:.2em;padding:.18rem .6rem;
+}
+.solid .em{color:var(--sangue);display:grid;place-items:center}
+.solid .em svg{width:44px;height:44px;color:#e0261a}
+.solid h3{font-family:var(--display);font-size:1.5rem;text-transform:uppercase;color:#fff}
+.solid p{font-size:.93rem;color:#e3d4c6;margin-top:.2rem}
+
+/* ---------- PROVAS ---------- */
+.provas{display:grid;grid-template-columns:repeat(auto-fit,minmax(216px,1fr));gap:1rem;margin-top:2.4rem}
+.pv{
+  position:relative;padding:1.7rem 1.25rem 1.4rem;background:linear-gradient(180deg,#1a1412,#0e0a09);
+  border:1px solid rgba(240,181,60,.22);transition:.35s;overflow:hidden;
+}
+.pv::after{
+  content:"";position:absolute;top:0;left:0;width:34px;height:34px;
+  border-top:2px solid var(--ouro);border-left:2px solid var(--ouro);opacity:.75;
+}
+.pv:hover{transform:translateY(-6px);border-color:var(--ouro);box-shadow:0 24px 44px -22px #000}
+.pv .dist{font-family:var(--display);font-size:2.6rem;line-height:.95;color:var(--ouro);margin-bottom:.15rem}
+.pv .nm{font-family:var(--display);font-size:1.2rem;text-transform:uppercase;color:#fff;letter-spacing:.03em}
+.pv p{font-size:.85rem;color:#b3a698;margin-top:.55rem}
+.pv .fita{position:absolute;top:1rem;right:-1px;background:var(--sangue);color:#fff;font-size:.55rem;font-weight:900;letter-spacing:.14em;padding:.2rem .55rem}
+
+/* ---------- PÓDIO ---------- */
+.podio{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;align-items:end;max-width:660px;margin:2.6rem auto 0}
+.dg{
+  text-align:center;padding:1.4rem .6rem 1.2rem;position:relative;
+  border:1px solid rgba(240,181,60,.3);background:linear-gradient(180deg,#1c1512,#0d0908);
+  transform-origin:bottom;transform:scaleY(.4);opacity:0;
+  transition:transform .7s cubic-bezier(.2,.9,.25,1),opacity .5s;
+}
+.vis .dg{transform:none;opacity:1}
+.vis .dg.b{transition-delay:.09s}.vis .dg.c{transition-delay:.18s}
+.dg.a{min-height:236px;border-color:var(--ouro);background:linear-gradient(180deg,#2a1f10,#120c07);box-shadow:0 0 44px -14px rgba(240,181,60,.5)}
+.dg.b{min-height:204px}.dg.c{min-height:186px}
+.dg .lg{font-family:var(--display);font-size:1.5rem;color:#7d7167}
+.dg.a .lg{color:var(--ouro)}
+.dg .vl{font-family:var(--display);font-size:2.7rem;line-height:1;color:#fff;margin-top:.1rem}
+.dg.a .vl{color:var(--ouro-claro)}
+.dg .vlh{font-size:.7rem;color:#7d7167;text-decoration:line-through}
+.dg .sb{display:inline-block;margin-top:.4rem;font-size:.6rem;font-weight:900;letter-spacing:.1em;background:#1c5a3a;color:#c9f2dc;padding:.14rem .45rem}
+.dg .tf{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:#a2968a;margin-top:.5rem}
+
+.escaloes{display:grid;grid-template-columns:repeat(auto-fit,minmax(186px,1fr));gap:.5rem;margin-top:1rem}
+.esc{border:1px solid rgba(240,181,60,.18);padding:.7rem .85rem;background:rgba(255,255,255,.02)}
+.esc b{font-family:var(--display);font-size:1.15rem;color:var(--ouro);letter-spacing:.04em}
+.esc span{display:block;font-size:.74rem;color:#9d9186}
+.avisos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.7rem;margin-top:1.8rem}
+.avisos div{border-left:3px solid var(--ouro);padding:.7rem 1rem;background:rgba(255,255,255,.025);font-size:.86rem;color:#c4b8ab}
+
+/* ---------- BILHETES / PREÇOS ---------- */
+.abas{display:flex;gap:.35rem;flex-wrap:wrap;margin:2.2rem 0 1.6rem}
+.aba{
+  font-family:var(--display);font-size:1.05rem;text-transform:uppercase;letter-spacing:.05em;
+  background:transparent;color:#b3a698;border:1px solid rgba(240,181,60,.28);
+  padding:.42rem 1.05rem;cursor:pointer;transition:.22s;
+}
+.aba:hover{color:var(--ouro);border-color:var(--ouro)}
+.aba.on{background:var(--ouro);color:#160f05;border-color:var(--ouro)}
+.painel{display:none}
+.painel.on{display:block;animation:sobe .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes sobe{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.bilhetes{display:grid;grid-template-columns:repeat(auto-fit,minmax(228px,1fr));gap:1rem}
+.bt{
+  position:relative;background:linear-gradient(180deg,#1b1512,#0f0b09);border:1px solid rgba(240,181,60,.25);
+  padding:1.5rem 1.3rem;transition:.3s;
+}
+.bt:hover{transform:translateY(-5px);border-color:var(--ouro)}
+.bt.top{border-color:var(--ouro);box-shadow:0 0 40px -16px rgba(240,181,60,.7)}
+.bt .fs{font-size:.62rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:var(--ouro)}
+.bt .pr{font-family:var(--display);font-size:3.2rem;line-height:.95;color:#fff;margin:.25rem 0 .1rem}
+.bt .pr sup{font-size:.34em;vertical-align:.9em;color:var(--ouro)}
+.bt .dt{font-size:.78rem;color:#9d9186;font-weight:700;letter-spacing:.03em}
+.bt ul{list-style:none;margin-top:.95rem;padding-top:.85rem;border-top:1px dashed rgba(240,181,60,.25)}
+.bt li{font-size:.83rem;color:#c0b4a7;padding:.18rem 0;display:flex;gap:.5rem}
+.bt li::before{content:"›";color:var(--ouro);font-weight:900}
+.bt .selo-top{position:absolute;top:-10px;right:12px;background:var(--sangue);color:#fff;font-size:.55rem;font-weight:900;letter-spacing:.16em;padding:.18rem .55rem}
+.bt.free{background:linear-gradient(150deg,#123a26,#0a1f14);border-color:#2f7d54}
+.bt.free .fs,.bt.free .pr sup{color:#8fe3b6}
+.bt.free li::before{color:#8fe3b6}
+
+.extra{
+  margin-top:1.8rem;display:grid;grid-template-columns:auto 1fr auto;gap:1.3rem;align-items:center;
+  border:1px dashed var(--ouro);padding:1.3rem 1.5rem;background:rgba(240,181,60,.06);
+}
+.extra .em{display:grid;place-items:center;color:var(--ouro)}
+.extra .em svg{width:38px;height:38px}
+.extra h4{font-family:var(--display);font-size:1.35rem;text-transform:uppercase;color:var(--ouro)}
+.extra p{font-size:.88rem;color:#c8bcaf}
+.extra .valores{display:flex;gap:.6rem;flex-wrap:wrap}
+.extra .valores span{
+  font-family:var(--display);font-size:1.5rem;color:#fff;border:1px solid rgba(240,181,60,.45);
+  padding:.15rem .75rem;white-space:nowrap;
+}
+.extra .valores span i{font-style:normal;font-size:.62rem;letter-spacing:.12em;color:var(--ouro);display:block;font-family:var(--texto);font-weight:800}
+
+/* ---------- MEDALHA ---------- */
+.medalha-grelha{display:grid;grid-template-columns:1.05fr 1fr;gap:3rem;align-items:center}
+.palco{
+  position:relative;display:grid;place-items:center;min-height:520px;perspective:1200px;
+}
+.palco::before{
+  content:"";position:absolute;width:78%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(240,181,60,.32),rgba(168,24,15,.16) 42%,transparent 70%);
+  filter:blur(14px);animation:pulsa 5s ease-in-out infinite;
+}
+@keyframes pulsa{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.09);opacity:1}}
+.palco::after{
+  content:"";position:absolute;bottom:6%;width:52%;height:26px;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(0,0,0,.75),transparent 70%);filter:blur(7px);
+}
+#medalha2d{
+  width:min(430px,84vw);animation:flutua 6.5s ease-in-out infinite;
+  will-change:transform;cursor:pointer;
+}
+@keyframes flutua{0%,100%{transform:translateY(0) rotateZ(-1.2deg)}50%{transform:translateY(-16px) rotateZ(1.2deg)}}
+.faisca{position:absolute;pointer-events:none;color:var(--ouro);animation:faz 1.15s ease-out forwards}
+.faisca svg{width:22px;height:22px}
+@keyframes faz{to{transform:translate(var(--dx),-120px) rotate(var(--rt)) scale(.4);opacity:0}}
+
+.med-lista{list-style:none;margin-top:1.6rem}
+.med-lista li{display:flex;gap:1.05rem;padding:1rem 0;border-bottom:1px solid rgba(240,181,60,.16)}
+.med-lista li:last-child{border:none}
+.med-lista .ic{
+  flex:0 0 42px;height:42px;display:grid;place-items:center;color:var(--ouro);
+  border:1px solid rgba(240,181,60,.35);background:rgba(240,181,60,.08);
+}
+.med-lista .ic svg{width:21px;height:21px}
+.med-lista b{display:block;font-family:var(--display);font-size:1.18rem;text-transform:uppercase;color:#fff;letter-spacing:.03em}
+.med-lista p{font-size:.87rem;color:#b5a99c}
+
+/* ---------- REGULAMENTO ---------- */
+.reg{margin-top:2.4rem;border-top:1px solid rgba(240,181,60,.2)}
+.it{border-bottom:1px solid rgba(240,181,60,.15)}
+.cab{
+  width:100%;background:none;border:none;color:inherit;font-family:inherit;cursor:pointer;text-align:left;
+  display:flex;gap:1rem;align-items:center;padding:1.05rem .3rem;transition:.2s;
+}
+.cab:hover{background:rgba(240,181,60,.05);padding-left:.9rem}
+.cab .nu{font-family:var(--display);font-size:1.15rem;color:var(--ouro);flex:0 0 34px;opacity:.85}
+.cab .tt{font-family:var(--display);font-size:1.16rem;text-transform:uppercase;letter-spacing:.02em;flex:1;color:#f1e7da}
+.cab .sn{color:var(--ouro);font-size:1.3rem;line-height:1;transition:transform .3s}
+.cab.on .sn{transform:rotate(135deg)}
+.cab.on .tt{color:var(--ouro)}
+.cp{max-height:0;overflow:hidden;transition:max-height .38s cubic-bezier(.2,.8,.2,1)}
+.cp div{padding:0 .4rem 1.25rem 3.2rem;color:#bcb0a3;font-size:.92rem}
+
+/* ---------- FINAL ---------- */
+.cta{
+  display:inline-flex;align-items:center;gap:.7rem;font-family:var(--display);font-size:1.5rem;
+  text-transform:uppercase;letter-spacing:.05em;text-decoration:none;
+  background:var(--sangue);color:#fff;padding:.75rem 2.2rem;margin-top:1.8rem;
+  border:1px solid rgba(255,255,255,.25);box-shadow:0 18px 36px -18px rgba(224,38,26,.9);transition:.28s;
+}
+.cta:hover{background:var(--vermelho);transform:translateY(-3px)}
+footer{position:relative;z-index:3;background:var(--preto);text-align:center;padding:3.4rem 1.2rem 3rem}
+footer .lm{font-family:var(--display);font-size:clamp(1.4rem,4.6vw,2.4rem);text-transform:uppercase;color:#fff}
+footer .lm em{font-style:normal;color:var(--ouro)}
+footer .info{color:#8d8175;font-size:.82rem;margin-top:.7rem}
+.parceiros{
+  margin-top:2rem;display:flex;flex-wrap:wrap;gap:1.6rem;justify-content:center;align-items:center;
+  padding-top:1.6rem;border-top:1px solid rgba(240,181,60,.16);
+}
+.parceiros div{text-align:center}
+.parceiros small{display:block;font-size:.54rem;letter-spacing:.2em;text-transform:uppercase;color:#6f655b}
+.parceiros b{font-family:var(--display);font-size:1.05rem;text-transform:uppercase;color:#d9cec1;letter-spacing:.04em}
+
+@media(max-width:1080px){
+  .topo-marca{font-size:.88rem}
+  .topo-marca .opc{display:none}
+  .topo nav a{font-size:.62rem;padding:.4rem .42rem;letter-spacing:.1em}
+}
+@media(max-width:880px){
+  .medalha-grelha{grid-template-columns:1fr;gap:2rem}
+  .palco{min-height:400px}
+  .topo nav{display:none}
+  .hlinha{grid-template-columns:40px 1fr;row-gap:.2rem}
+  .hlinha .fig{grid-row:span 2;font-size:1.4rem}
+  .extra{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .sec{padding:3.6rem 1.1rem}
+}
+@media(max-width:560px){
+  .topo-marca{
+    font-size:.82rem;line-height:1.15;white-space:normal;letter-spacing:.02em;
+    max-width:100%;overflow:hidden;
+  }
+  .topo-in{padding:.5rem .9rem}
+  .medidor{width:46px;height:46px;right:10px;bottom:10px;opacity:.92}
+  .medidor b svg{width:19px;height:19px}
+  .medidor i{font-size:.5rem}
+  .medidor .aro,.medidor .fio{stroke-width:5}
+  .h-sub{font-size:clamp(1.5rem,8.6vw,3rem)}
+  .chapa{font-size:1.05rem}
+  .rq{min-width:66px}
+  .rq b{font-size:1.7rem}
+}
+
+@media print{
+  body{background:#fff;color:#111}
+  body::before,#part,.topo,.medidor,.desce,.cta,.palco::before,.palco::after{display:none!important}
+  .hero{min-height:auto;padding:1rem 0}
+  .hero::before,.hero::after{display:none}
+  .h-num,.tit .ouro{-webkit-text-fill-color:#111;color:#111}
+  .faixa,.faixa.alt,.faixa.sangue,footer{background:#fff!important}
+  .sec{padding:1.2rem 0;page-break-inside:avoid}
+  .rev{opacity:1!important;transform:none!important}
+  .dg{transform:none!important;opacity:1!important;border-color:#999!important;background:#fff!important}
+  .painel{display:block!important}.abas{display:none}
+  .cp{max-height:none!important}
+  .pv,.bt,.esc,.hlinha,.solid,.extra{background:#fff!important;border-color:#bbb!important;color:#111!important}
+  .pv p,.bt li,.hlinha p,.cp div,.esc span{color:#333!important}
+  h3,.tit,.hlinha h3,.bt .pr,.med-lista b{color:#111!important}
+  .lead,.solid p,.avisos div,.hlinha p,.cp div,.esc span,.med-lista p,.bt li,
+  .pv p,.extra p,footer .info,.parceiros b,.parceiros small{color:#333!important}
+  .marca.livre{color:#1c5a3a!important;border-color:#1c5a3a!important}
+  .marca.crono{color:#8a5a00!important;border-color:#8a5a00!important}
+  .rot,.rot::before{color:#8a5a00!important;background:#8a5a00}
+  .rot{background:none!important}
+  .hlinha .hr,.pv .dist,.bt .fs,.cab .nu,.cab .tt{color:#8a5a00!important}
+  .fig svg,.med-lista .ic svg,.extra .em svg{color:#8a5a00!important}
+  .solid .em svg{color:#a8180f!important}
+  .med-lista .ic,.solid,.extra{border-color:#bbb!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<g id="ip" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></g>
+<symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 2.5 6.8 10h3.1L5.2 16.3h5.6V21h2.4v-4.7h5.6L14.1 10h3.1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="i-run" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="15.6" cy="4.4" r="2.2"/><path d="M14.2 7.4 11 12.6"/><path d="M11 12.6l1.4 4.4-2.4 4.6"/><path d="M11 12.6 7.2 15l-1.6 4.4"/><path d="M13.4 8.8l4.2 2 1.6-2.6"/><path d="M12.9 9.4 9 8.4 6.8 10.6"/></g></symbol>
+<symbol id="i-walk" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.2" cy="4.2" r="2.2"/><path d="M12.6 7v6.4"/><path d="M12.6 13.4 14.4 17l.8 4.2"/><path d="M12.6 13.4 9.8 16.8l-.6 4.4"/><path d="M12.2 8.6l2.8 3"/><path d="M12.2 9.2 9.2 12"/></g></symbol>
+<symbol id="i-double" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5.5 11 12l-6.5 6.5"/><path d="M12.5 5.5 19 12l-6.5 6.5"/></g></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3h9v5.5a4.5 4.5 0 0 1-9 0z"/><path d="M7.5 4.5H4.8v1.2a3.2 3.2 0 0 0 3 3.2"/><path d="M16.5 4.5h2.7v1.2a3.2 3.2 0 0 1-3 3.2"/><path d="M12 13v4"/><path d="M8.6 21h6.8l-.9-4H9.5z"/></g></symbol>
+<symbol id="i-medal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8.4 2.5 11 9"/><path d="M15.6 2.5 13 9"/><circle cx="12" cy="15" r="6"/><path d="M12 12.4l1.1 2.2 2.4.3-1.8 1.7.5 2.4-2.2-1.2-2.2 1.2.5-2.4-1.8-1.7 2.4-.3z"/></g></symbol>
+<symbol id="i-saco" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5.6 7.5h12.8l-1.1 13H6.7z"/><path d="M9 7.5V5.6a3 3 0 0 1 6 0v1.9"/><path d="M12 17.4c-1.6-1.2-2.8-2-2.8-3.2a1.5 1.5 0 0 1 2.8-.8 1.5 1.5 0 0 1 2.8.8c0 1.2-1.2 2-2.8 3.2z"/></g></symbol>
+<symbol id="i-lista" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3.5H6.8A1.8 1.8 0 0 0 5 5.3v14A1.8 1.8 0 0 0 6.8 21h10.4a1.8 1.8 0 0 0 1.8-1.8v-14a1.8 1.8 0 0 0-1.8-1.8h-1.7"/><rect x="8.5" y="2" width="7" height="3.4" rx="1.2"/><path d="M8.6 11h6.8M8.6 15h4.6"/></g></symbol>
+<symbol id="i-dorsal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M7.5 10h9M7.5 14h5"/><path d="M3.5 9h17"/></g></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10.2" r="2.6"/></g></symbol>
+<symbol id="i-relogio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.2V12l3.2 2"/></g></symbol>
+<symbol id="i-floco" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17"/><path d="M12 6l-2.4-2.4M12 6l2.4-2.4M12 18l-2.4 2.4M12 18l2.4 2.4"/></g></symbol>
+</defs></svg>
+
+<canvas id="part"></canvas>
+
+<div class="topo" id="topo">
+  <div class="topo-in">
+    <div class="topo-marca">5.ª<span class="opc"> CORRIDA</span> S. SILVESTRE <i>ESMORIZ · CORTEGAÇA</i></div>
+    <nav>
+      <a href="#programa">Programa</a>
+      <a href="#provas">Provas</a>
+      <a href="#premios">Prémios</a>
+      <a href="#inscricoes">Inscrições</a>
+      <a href="#medalha">Medalha</a>
+      <a href="#regulamento">Regulamento</a>
+    </nav>
+  </div>
+  <div class="prog" id="prog"></div>
+</div>
+
+<div class="medidor" id="medidor" title="Carrega para nevar">
+  <svg viewBox="0 0 58 58"><circle class="aro" cx="29" cy="29" r="26"/><circle class="fio" id="fio" cx="29" cy="29" r="26"/></svg>
+  <b><svg class="ico" viewBox="0 0 24 24"><use href="#i-medal"/></svg></b><i id="pct">0%</i>
+</div>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="faixa-cima"><span></span> Esmoriz · Cortegaça <span></span></div>
+    <div class="h-num">5<small>ª</small></div>
+    <div class="h-sub">Corrida S. Silvestre</div>
+    <div class="h-data">
+      <div class="chapa">05 DEZ. 2026</div>
+      <div class="chapa cheia">Inédito</div>
+    </div>
+    <div class="h-lema">Mais que uma corrida, <em>uma tradição!</em></div>
+    <div class="relogio" id="relogio">
+      <div class="rq"><b id="d">--</b><small>dias</small></div>
+      <div class="rq"><b id="h">--</b><small>horas</small></div>
+      <div class="rq"><b id="m">--</b><small>min</small></div>
+      <div class="rq"><b id="s">--</b><small>seg</small></div>
+    </div>
+    <div class="desce" aria-hidden="true"><svg viewBox="0 0 24 24" style="width:26px;height:26px"><path d="M5 8.5 12 16l7-7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  </div>
+</header>
+
+<div class="kraft-topo"></div>
+
+<main>
+
+<!-- PROGRAMA -->
+<div class="faixa alt">
+  <section class="sec" id="programa">
+    <span class="rot rev">Sábado, 5 de dezembro de 2026</span>
+    <h2 class="tit rev">O dia <span class="ouro">hora a hora</span></h2>
+    <p class="lead rev">A Academia de Boxe Victor Sá organiza a 5.ª Corrida S. Silvestre Esmoriz–Cortegaça. Partida e meta em Esmoriz: tudo acontece no mesmo palco, do primeiro tiro de partida à entrega de prémios.</p>
+
+    <div class="horario rev">
+      <div class="hlinha">
+        <div class="fig"><svg class="ico" viewBox="0 0 24 24"><use href="#i-tree"/></svg></div>
+        <div class="hr"><svg class="ico" viewBox="0 0 24 24"><use href="#i-relogio"/></svg>16:30</div>
+        <div>
+          <h3>Corrida Pequenada — 400 m <span class="marca livre">Sem tempos</span><span class="marca novo">Bem alimentar</span></h3>
+          <p>Prova das crianças, até aos 11 anos à data da prova. Inscrição gratuita mediante entrega de um bem alimentar.</p>
+        </div>
+      </div>
+      <div class="hlinha">
+        <div class="fig"><svg class="ico" viewBox="0 0 24 24"><use href="#i-run"/></svg></div>
+        <div class="hr"><svg class="ico" viewBox="0 0 24 24"><use href="#i-relogio"/></svg>17:00</div>
+        <div>
+          <h3>Corrida 5 km <span class="marca crono">Cronometrada</span></h3>
+          <p>Seniores M/F e Veteranos I a V, masculinos e femininos. Passados 35 minutos, todos os participantes ainda em prova são automaticamente desclassificados.</p>
+        </div>
+      </div>
+      <div class="hlinha">
+        <div class="fig"><svg class="ico" viewBox="0 0 24 24"><use href="#i-run"/></svg></div>
+        <div class="hr"><svg class="ico" viewBox="0 0 24 24"><use href="#i-relogio"/></svg>17:45</div>
+        <div>
+          <h3>Corrida 10 km <span class="marca crono">Cronometrada</span></h3>
+          <p>Seniores M/F e Veteranos I a V, masculinos e femininos. A prova rainha do dia, com percurso por Esmoriz e Cortegaça e chegada à zona de festa.</p>
+        </div>
+      </div>
+      <div class="hlinha">
+        <div class="fig"><svg class="ico" viewBox="0 0 24 24"><use href="#i-double"/></svg></div>
+        <div class="hr"><svg class="ico" viewBox="0 0 24 24"><use href="#i-relogio"/></svg>17:45</div>
+        <div>
+          <h3>Desafio Duplo 10+5 km <span class="marca crono">Cronometrada</span></h3>
+          <p>Corre os 5 km às 17:00 e, a seguir, os 10 km às 17:45. Duas distâncias, o mesmo dorsal e uma medalha só para quem completa as duas.</p>
+        </div>
+      </div>
+      <div class="hlinha">
+        <div class="fig"><svg class="ico" viewBox="0 0 24 24"><use href="#i-walk"/></svg></div>
+        <div class="hr"><svg class="ico" viewBox="0 0 24 24"><use href="#i-relogio"/></svg>17:45</div>
+        <div>
+          <h3>Caminhada 4,5 km <span class="marca livre">Todas as idades</span></h3>
+          <p>Sem controlo de tempos. Para famílias, grupos de amigos e para quem quer viver o ambiente sem pressa.</p>
+        </div>
+      </div>
+      <div class="hlinha">
+        <div class="fig"><svg class="ico" viewBox="0 0 24 24"><use href="#i-trophy"/></svg></div>
+        <div class="hr"><svg class="ico" viewBox="0 0 24 24"><use href="#i-relogio"/></svg>19:00</div>
+        <div>
+          <h3>Entrega de prémios <span class="marca livre">Horário estimado</span></h3>
+          <p>Os três primeiros da geral absoluta masculina e feminina devem estar presentes na cerimónia assim que a mesma for publicitada.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="solid rev">
+      <div class="em"><svg class="ico" viewBox="0 0 24 24"><use href="#i-saco"/></svg></div>
+      <div>
+        <h3>Corrida Pequenada: um bem alimentar por criança</h3>
+        <p>A inscrição na Pequenada é gratuita, mas <b>obrigatoriamente</b> acompanhada da entrega de um bem alimentar não perecível no secretariado, no ato de levantamento do dorsal. Tudo o que for recolhido reverte para apoio social na comunidade. Sem bem alimentar, não há dorsal.</p>
+      </div>
+    </div>
+
+    <div class="provas rev" style="margin-top:2.6rem">
+      <div class="pv">
+        <div class="nm" style="color:var(--ouro);font-size:.85rem;letter-spacing:.18em">Secretariado</div>
+        <div class="dist" style="font-size:1.6rem;color:#fff;margin-top:.4rem">Sexta, 4 dez.</div>
+        <p>Junta de Freguesia de Cortegaça · Largo 25 de Setembro, 3885-211 Cortegaça<br>Das 17:00 às 21:00</p>
+      </div>
+      <div class="pv">
+        <div class="nm" style="color:var(--ouro);font-size:.85rem;letter-spacing:.18em">Secretariado</div>
+        <div class="dist" style="font-size:1.6rem;color:#fff;margin-top:.4rem">Sábado, 5 dez.</div>
+        <p>Junto à partida, em Esmoriz<br>Das 10:00 às 13:00 e das 14:00 às 15:00 (entrega de dorsais)</p>
+      </div>
+      <div class="pv">
+        <div class="nm" style="color:var(--ouro);font-size:.85rem;letter-spacing:.18em">Partida e meta</div>
+        <div class="dist" style="font-size:1.6rem;color:#fff;margin-top:.4rem">Esmoriz</div>
+        <p>Apresenta-te 20 minutos antes da tua prova, no local de partida, com o dorsal já colocado no peito.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PROVAS -->
+<div class="faixa">
+  <section class="sec" id="provas">
+    <span class="rot rev">As provas</span>
+    <h2 class="tit rev">Escolhe <span class="ouro">o teu Natal</span></h2>
+    <p class="lead rev">Cinco maneiras de entrar na festa. Compete a sério, arrasta a família inteira ou faz as duas distâncias no mesmo dia.</p>
+    <div class="provas">
+      <div class="pv rev"><div class="dist">10 km</div><div class="nm">Corrida</div><p>A prova principal, cronometrada. Os únicos prémios monetários do dia estão aqui.</p></div>
+      <div class="pv rev"><div class="dist">5 km</div><div class="nm">Corrida</div><p>Mais acessível, igualmente cronometrada. Ideal para estrear-se ou para bater tempos.</p></div>
+      <div class="pv rev"><div class="fita">Desafio</div><div class="dist">10+5</div><div class="nm">Desafio Duplo</div><p>Corre os 5 km e depois os 10 km. Para quem quer o dia todo em pernas.</p></div>
+      <div class="pv rev"><div class="dist">4,5 km</div><div class="nm">Caminhada</div><p>Todas as idades, sem tempos. A modalidade das famílias e dos grupos de amigos.</p></div>
+      <div class="pv rev"><div class="fita">Grátis</div><div class="dist">400 m</div><div class="nm">Pequenada</div><p>Até aos 11 anos. Inscrição gratuita com entrega obrigatória de um bem alimentar.</p></div>
+    </div>
+  </section>
+</div>
+
+<!-- PRÉMIOS -->
+<div class="faixa sangue">
+  <section class="sec" id="premios">
+    <span class="rot rev">Prémios · 10 km geral absoluto</span>
+    <h2 class="tit rev">Este ano <span class="ouro">vale mais</span></h2>
+    <p class="lead rev">Os prémios monetários da geral absoluta sobem em toda a linha face a 2025. Valores iguais na geral masculina e na geral feminina.</p>
+
+    <div class="podio rev">
+      <div class="dg b"><div class="lg">2.º</div><div class="vl">100 €</div><div class="vlh">75 €</div><div class="sb">+25 €</div><div class="tf">+ troféu</div></div>
+      <div class="dg a"><div class="lg">1.º</div><div class="vl">150 €</div><div class="vlh">125 €</div><div class="sb">+25 €</div><div class="tf">+ troféu</div></div>
+      <div class="dg c"><div class="lg">3.º</div><div class="vl">60 €</div><div class="vlh">50 €</div><div class="sb">+10 €</div><div class="tf">+ troféu</div></div>
+    </div>
+
+    <h3 class="tit rev" style="font-size:1.6rem;margin-top:3rem">Troféus por escalão <span class="ouro">— 10 km · 1.º, 2.º e 3.º de cada</span></h3>
+    <div class="escaloes rev">
+      <div class="esc"><b>M40</b><span>40 a 44 anos</span></div>
+      <div class="esc"><b>M45</b><span>45 a 49 anos</span></div>
+      <div class="esc"><b>M50</b><span>50 a 54 anos</span></div>
+      <div class="esc"><b>M55</b><span>55 a 59 anos</span></div>
+      <div class="esc"><b>M60</b><span>60 anos ou mais</span></div>
+      <div class="esc"><b>F40</b><span>40 a 44 anos</span></div>
+      <div class="esc"><b>F45</b><span>45 a 49 anos</span></div>
+      <div class="esc"><b>F50</b><span>50 a 54 anos</span></div>
+      <div class="esc"><b>F55</b><span>55 a 59 anos</span></div>
+      <div class="esc"><b>F60</b><span>60 anos ou mais</span></div>
+    </div>
+    <p class="lead rev" style="font-size:.88rem;margin-top:1rem">Troféus atribuídos na corrida de 10 km. Sénior M/F: 18 a 39 anos. Dez escalões de veteranos, cinco masculinos e cinco femininos. Pequenada: escalão único até aos 11 anos à data da prova. Caminhada: masculinos e femininos, todas as idades.</p>
+
+    <div class="avisos rev">
+      <div>Os prémios não são acumuláveis. Vencendo na Geral e na Categoria, é pago apenas o de maior valor.</div>
+      <div>Os prémios devem ser reclamados no prazo máximo de 30 dias úteis após a prova.</div>
+      <div>O atleta inscreve-se com a data de nascimento e fica no respetivo escalão, não podendo correr noutro.</div>
+    </div>
+  </section>
+</div>
+
+<!-- INSCRIÇÕES -->
+<div class="faixa alt">
+  <section class="sec" id="inscricoes">
+    <span class="rot rev">Inscrições · Lap2go</span>
+    <h2 class="tit rev">Quem chega cedo <span class="ouro">paga menos</span></h2>
+    <p class="lead rev">Abrem em breve e fecham a 30 de novembro de 2026 — exceto a Corrida Pequenada, gratuita, que aceita inscrições até 4 de dezembro. Clubes e associações inscrevem-se pela mesma plataforma.</p>
+
+    <div class="abas rev" id="abas">
+      <button class="aba on" data-alvo="t10">10 km</button>
+      <button class="aba" data-alvo="t5">5 km</button>
+      <button class="aba" data-alvo="td">Desafio Duplo</button>
+      <button class="aba" data-alvo="tc">Caminhada</button>
+      <button class="aba" data-alvo="tp">Pequenada</button>
+    </div>
+
+    <div class="painel on" id="t10"><div class="bilhetes">
+      <div class="bt top"><div class="selo-top">Melhor preço</div><div class="fs">Fase promocional</div><div class="pr">13<sup>€</sup></div><div class="dt">Abre em breve · até 30/09/2026</div><ul><li>Dorsal com chip</li><li>Saco mochila</li><li>T-shirt técnica</li><li>Medalha oficial</li><li>Abastecimentos e ofertas</li></ul></div>
+      <div class="bt"><div class="fs">1.ª fase</div><div class="pr">17<sup>€</sup></div><div class="dt">01/10 a 31/10/2026</div><ul><li>Dorsal com chip</li><li>Saco mochila</li><li>T-shirt técnica</li><li>Medalha oficial</li><li>Abastecimentos e ofertas</li></ul></div>
+      <div class="bt"><div class="fs">2.ª fase</div><div class="pr">22<sup>€</sup></div><div class="dt">01/11 a 30/11/2026</div><ul><li>Dorsal com chip</li><li>Saco mochila</li><li>T-shirt técnica</li><li>Medalha oficial</li><li>Abastecimentos e ofertas</li></ul></div>
+    </div></div>
+
+    <div class="painel" id="t5"><div class="bilhetes">
+      <div class="bt top"><div class="selo-top">Melhor preço</div><div class="fs">Fase promocional</div><div class="pr">11<sup>€</sup></div><div class="dt">Abre em breve · até 30/09/2026</div><ul><li>Dorsal com chip</li><li>Saco mochila</li><li>T-shirt técnica</li><li>Medalha oficial</li><li>Abastecimentos e ofertas</li></ul></div>
+      <div class="bt"><div class="fs">1.ª fase</div><div class="pr">14<sup>€</sup></div><div class="dt">01/10 a 31/10/2026</div><ul><li>Dorsal com chip</li><li>Saco mochila</li><li>T-shirt técnica</li><li>Medalha oficial</li><li>Abastecimentos e ofertas</li></ul></div>
+      <div class="bt"><div class="fs">2.ª fase</div><div class="pr">19<sup>€</sup></div><div class="dt">01/11 a 30/11/2026</div><ul><li>Dorsal com chip</li><li>Saco mochila</li><li>T-shirt técnica</li><li>Medalha oficial</li><li>Abastecimentos e ofertas</li></ul></div>
+    </div></div>
+
+    <div class="painel" id="td"><div class="bilhetes">
+      <div class="bt top"><div class="selo-top">Melhor preço</div><div class="fs">Fase promocional</div><div class="pr">22<sup>€</sup></div><div class="dt">Abre em breve · até 30/09/2026</div><ul><li>Acesso às duas provas</li><li>Dorsal com chip</li><li>Saco mochila e t-shirt técnica</li><li>Medalha do Desafio Duplo</li><li>Abastecimentos e ofertas</li></ul></div>
+      <div class="bt"><div class="fs">1.ª fase</div><div class="pr">27<sup>€</sup></div><div class="dt">01/10 a 31/10/2026</div><ul><li>Acesso às duas provas</li><li>Dorsal com chip</li><li>Saco mochila e t-shirt técnica</li><li>Medalha do Desafio Duplo</li><li>Abastecimentos e ofertas</li></ul></div>
+      <div class="bt"><div class="fs">2.ª fase</div><div class="pr">37<sup>€</sup></div><div class="dt">01/11 a 30/11/2026</div><ul><li>Acesso às duas provas</li><li>Dorsal com chip</li><li>Saco mochila e t-shirt técnica</li><li>Medalha do Desafio Duplo</li><li>Abastecimentos e ofertas</li></ul></div>
+    </div></div>
+
+    <div class="painel" id="tc"><div class="bilhetes">
+      <div class="bt top"><div class="selo-top">Melhor preço</div><div class="fs">1.ª fase</div><div class="pr">8<sup>€</sup></div><div class="dt">Abre em breve · até 30/09/2026</div><ul><li>Dorsal</li><li>Saco</li><li>T-shirt técnica</li><li>Medalha à parte (ver abaixo)</li></ul></div>
+      <div class="bt"><div class="fs">2.ª fase</div><div class="pr">10<sup>€</sup></div><div class="dt">01/10 a 30/11/2026</div><ul><li>Dorsal</li><li>Saco</li><li>T-shirt técnica</li><li>Medalha à parte (ver abaixo)</li></ul></div>
+    </div></div>
+
+    <div class="painel" id="tp"><div class="bilhetes">
+      <div class="bt free"><div class="fs">Fase única</div><div class="pr">Grátis</div><div class="dt">Abre em breve · até 04/12/2026</div><ul><li>Entrega obrigatória de um bem alimentar</li><li>Dorsal</li><li>Medalha de participação</li><li>Categoria única · 400 m</li><li>Limitado a 150 inscrições</li></ul></div>
+    </div></div>
+
+    <div class="extra rev">
+      <div class="em"><svg class="ico" viewBox="0 0 24 24"><use href="#i-medal"/></svg></div>
+      <div>
+        <h4>Medalhas à parte</h4>
+        <p>Podes comprar medalha extra no ato de inscrição — para quem caminha, para quem quer levar a peça para casa ou para completar a coleção.</p>
+      </div>
+      <div class="valores">
+        <span>5 €<i>uma medalha</i></span>
+        <span>8 €<i>as duas</i></span>
+      </div>
+    </div>
+
+    <p class="lead rev" style="font-style:italic;font-size:.88rem;margin-top:1.4rem">As inscrições podem ser canceladas, no entanto não haverá lugar à devolução do valor pago.</p>
+  </section>
+</div>
+
+<!-- MEDALHA -->
+<div class="faixa" id="medalha">
+  <section class="sec">
+    <div class="medalha-grelha">
+      <div class="palco rev">
+        <div id="medalha2d">
+          <svg viewBox="0 0 470 660" xmlns="http://www.w3.org/2000/svg" aria-label="Medalha 2026: boneco de gengibre com bengala doce">
+            <defs>
+              <linearGradient id="gOuro" x1="0" y1="0" x2="0.3" y2="1">
+                <stop offset="0%" stop-color="#ffe9ae"/><stop offset="38%" stop-color="#eab13c"/>
+                <stop offset="70%" stop-color="#b9821d"/><stop offset="100%" stop-color="#f4d07a"/>
+              </linearGradient>
+              <linearGradient id="gBiscoito" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#d59053"/><stop offset="55%" stop-color="#c07c3e"/>
+                <stop offset="100%" stop-color="#a76329"/>
+              </linearGradient>
+              <linearGradient id="gFita" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#8d120c"/><stop offset="30%" stop-color="#c9201a"/>
+                <stop offset="70%" stop-color="#b91a14"/><stop offset="100%" stop-color="#8d120c"/>
+              </linearGradient>
+              <pattern id="pRiscas" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+                <rect width="34" height="34" fill="#fdf8f2"/>
+                <rect width="16" height="34" fill="#d5241c"/>
+              </pattern>
+              <filter id="fSombra" x="-25%" y="-25%" width="150%" height="150%">
+                <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000" flood-opacity=".55"/>
+              </filter>
+            </defs>
+
+            <!-- FITA -->
+            <g filter="url(#fSombra)">
+              <path d="M170 6 h130 l-15 120 h-100 z" fill="url(#gFita)"/>
+              <text x="235" y="52" text-anchor="middle" font-family="Impact,Haettenschweiler,Arial Black,sans-serif" font-size="31" fill="#f0b53c">5ª</text>
+              <text x="235" y="76" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="13" fill="#f7dda2" letter-spacing="1">CORRIDA</text>
+              <text x="235" y="93" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="11.5" fill="#f7dda2">S. SILVESTRE</text>
+              <text x="235" y="116" text-anchor="middle" font-family="Impact,Haettenschweiler,Arial Black,sans-serif" font-size="22" fill="#f0b53c" letter-spacing="1">2026</text>
+              <circle cx="203" cy="136" r="14" fill="none" stroke="url(#gOuro)" stroke-width="9"/>
+              <circle cx="267" cy="136" r="14" fill="none" stroke="url(#gOuro)" stroke-width="9"/>
+            </g>
+
+            <!-- BONECO DE GENGIBRE (2D achatado) -->
+            <g filter="url(#fSombra)">
+              <!-- contorno dourado -->
+              <g stroke="url(#gOuro)" stroke-width="21" stroke-linejoin="round" fill="#c07c3e">
+                <circle cx="235" cy="226" r="74"/>
+                <rect x="176" y="288" width="118" height="200" rx="48"/>
+                <rect x="80" y="304" width="122" height="58" rx="29" transform="rotate(-15 141 333)"/>
+                <rect x="268" y="304" width="122" height="58" rx="29" transform="rotate(15 329 333)"/>
+                <rect x="174" y="446" width="60" height="156" rx="30" transform="rotate(-7 204 524)"/>
+                <rect x="238" y="446" width="60" height="156" rx="30" transform="rotate(7 268 524)"/>
+              </g>
+              <!-- massa por cima, sem traço, para tapar costuras -->
+              <g fill="url(#gBiscoito)">
+                <circle cx="235" cy="226" r="74"/>
+                <rect x="176" y="288" width="118" height="200" rx="48"/>
+                <rect x="80" y="304" width="122" height="58" rx="29" transform="rotate(-15 141 333)"/>
+                <rect x="268" y="304" width="122" height="58" rx="29" transform="rotate(15 329 333)"/>
+                <rect x="174" y="446" width="60" height="156" rx="30" transform="rotate(-7 204 524)"/>
+                <rect x="238" y="446" width="60" height="156" rx="30" transform="rotate(7 268 524)"/>
+              </g>
+
+              <!-- pintas de biscoito -->
+              <g fill="#8f5320" opacity=".5">
+                <circle cx="205" cy="330" r="5"/><circle cx="268" cy="316" r="4"/>
+                <circle cx="252" cy="462" r="5"/><circle cx="196" cy="404" r="4"/>
+                <circle cx="120" cy="330" r="4.5"/><circle cx="352" cy="336" r="4.5"/>
+                <circle cx="197" cy="530" r="4.5"/><circle cx="276" cy="546" r="4"/>
+                <circle cx="212" cy="188" r="4"/><circle cx="266" cy="262" r="3.5"/>
+              </g>
+
+              <!-- CARA -->
+              <path d="M194 199 q17 -15 36 -3" stroke="#f8f2e6" stroke-width="10" fill="none" stroke-linecap="round"/>
+              <path d="M241 196 q19 -12 36 3" stroke="#f8f2e6" stroke-width="10" fill="none" stroke-linecap="round"/>
+              <circle cx="209" cy="226" r="15" fill="#241708"/>
+              <circle cx="261" cy="226" r="15" fill="#241708"/>
+              <circle cx="214" cy="221" r="5" fill="#fff"/>
+              <circle cx="266" cy="221" r="5" fill="#fff"/>
+              <path d="M196 256 q39 46 78 0 q-39 20 -78 0 z" fill="#e0261a" stroke="#a3140e" stroke-width="4" stroke-linejoin="round"/>
+
+              <!-- BOTÕES -->
+              <circle cx="235" cy="360" r="14" fill="#4a2b13"/>
+              <circle cx="235" cy="418" r="14" fill="#4a2b13"/>
+
+              <!-- GLACÊ -->
+              <path d="M102 330 q11 -12 22 0 t22 0 t22 0" stroke="#f8f2e6" stroke-width="8" fill="none" stroke-linecap="round"/>
+              <path d="M306 340 q11 -12 22 0 t22 0" stroke="#f8f2e6" stroke-width="8" fill="none" stroke-linecap="round"/>
+              <path d="M177 566 q12 -13 24 0 t24 0" stroke="#f8f2e6" stroke-width="8" fill="none" stroke-linecap="round"/>
+              <path d="M247 570 q12 -13 24 0 t24 0" stroke="#f8f2e6" stroke-width="8" fill="none" stroke-linecap="round"/>
+            </g>
+
+            <!-- BENGALA DOCE -->
+            <g filter="url(#fSombra)">
+              <path d="M336 600 L352 396 q4 -44 44 -44 q40 0 38 44 q-2 32 -32 34"
+                    fill="none" stroke="#e8dcd0" stroke-width="48" stroke-linecap="round"/>
+              <path d="M336 600 L352 396 q4 -44 44 -44 q40 0 38 44 q-2 32 -32 34"
+                    fill="none" stroke="url(#pRiscas)" stroke-width="44" stroke-linecap="round"/>
+            </g>
+            <!-- mão a segurar -->
+            <g filter="url(#fSombra)">
+              <ellipse cx="370" cy="356" rx="36" ry="31" fill="url(#gBiscoito)" stroke="url(#gOuro)" stroke-width="10" transform="rotate(16 370 356)"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div>
+        <span class="rot rev">A nova medalha da edição</span>
+        <h2 class="tit rev">O gengibre <span class="ouro">e a bengala doce</span></h2>
+        <p class="lead rev">Todos os anos a medalha muda — é essa a graça. Em 2026 é um boneco de gengibre com a bengala doce ao ombro, contornado a dourado e com a fita da 5.ª edição. Quem já tem as anteriores em casa sabe o que isto quer dizer: falta-te esta.</p>
+        <ul class="med-lista rev">
+          <li><div class="ic"><svg class="ico" viewBox="0 0 24 24"><use href="#i-run"/></svg></div><div><b>Corrida 5 km e 10 km</b><p>Medalha oficial da edição incluída na inscrição.</p></div></li>
+          <li><div class="ic"><svg class="ico" viewBox="0 0 24 24"><use href="#i-double"/></svg></div><div><b>Desafio Duplo 10+5</b><p>Medalha própria do Desafio Duplo, exclusiva de quem completa as duas distâncias no mesmo dia.</p></div></li>
+          <li><div class="ic"><svg class="ico" viewBox="0 0 24 24"><use href="#i-walk"/></svg></div><div><b>Caminhada</b><p>Medalha não incluída na inscrição — pode ser comprada à parte.</p></div></li>
+          <li><div class="ic"><svg class="ico" viewBox="0 0 24 24"><use href="#i-medal"/></svg></div><div><b>Comprar à parte</b><p><b>5 €</b> uma medalha · <b>8 €</b> as duas. Aquisição feita no ato de inscrição.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- REGULAMENTO -->
+<div class="faixa alt">
+  <section class="sec" id="regulamento">
+    <span class="rot rev">Regulamento oficial 2026</span>
+    <h2 class="tit rev">As regras, <span class="ouro">sem letras pequeninas</span></h2>
+    <p class="lead rev">Toca em cada ponto para abrir. Ao inscrever-se, o participante declara conhecer e aceitar integralmente este regulamento.</p>
+
+    <div class="reg rev" id="reg">
+      <div class="it"><button class="cab"><span class="nu">01</span><span class="tt">Escalões e inscrição por data de nascimento</span><span class="sn">+</span></button><div class="cp"><div>O atleta deve inscrever-se com a data de nascimento, sendo inserido no respetivo escalão, não podendo correr noutro. Sénior M/F: 18 a 39 anos. F40/M40 (Veteranos I): 40 a 44 anos. F45/M45 (Veteranos II): 45 a 49 anos. F50/M50 (Veteranos III): 50 a 54 anos. F55/M55 (Veteranos IV): 55 a 59 anos. F60/M60 (Veteranos V): 60 anos ou mais. Corrida Pequenada: escalão único até aos 11 anos à data da prova.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">02</span><span class="tt">Corrida Pequenada: bem alimentar obrigatório</span><span class="sn">+</span></button><div class="cp"><div>A inscrição na Corrida Pequenada é gratuita e limitada a 150 participantes, estando sujeita à entrega obrigatória de um bem alimentar não perecível no secretariado, no momento do levantamento do dorsal. O dorsal só é entregue mediante essa entrega. Os bens recolhidos revertem integralmente para apoio social na comunidade.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">03</span><span class="tt">Medalhas e aquisição à parte</span><span class="sn">+</span></button><div class="cp"><div>As inscrições nas corridas de 5 km, 10 km e Desafio Duplo incluem medalha oficial da edição. A Corrida Pequenada inclui medalha de participação. A Caminhada não inclui medalha. É possível adquirir medalha à parte no ato de inscrição: 5 € uma medalha ou 8 € as duas medalhas.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">04</span><span class="tt">Prémios não acumuláveis</span><span class="sn">+</span></button><div class="cp"><div>Os prémios não são acumuláveis. Caso um atleta seja vencedor de prémio na Geral e na Categoria, apenas será pago o prémio de maior valor. Os prémios deverão ser reclamados no prazo máximo de 30 dias úteis.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">05</span><span class="tt">Quem pode participar</span><span class="sn">+</span></button><div class="cp"><div>Nestas provas podem participar atletas inscritos em qualquer Associação do País.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">06</span><span class="tt">Clubes e associações</span><span class="sn">+</span></button><div class="cp"><div>Todos os Clubes/Associações interessados em participar nestas provas têm de efetuar a inscrição na plataforma Lap2go.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">07</span><span class="tt">Seguro desportivo</span><span class="sn">+</span></button><div class="cp"><div>A organização tem um seguro desportivo a favor dos participantes não federados, nos termos do Decreto-Lei n.º 146/93, de 26 de abril. O seguro de provas desportivas cobre os riscos de morte ou invalidez permanente e despesas de tratamento na respetiva apólice.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">08</span><span class="tt">Segurança e trânsito</span><span class="sn">+</span></button><div class="cp"><div>Haverá força da ordem pública (GNR), assim como voluntários, para disciplinar o trânsito no decorrer das provas.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">09</span><span class="tt">Distribuição de dorsais</span><span class="sn">+</span></button><div class="cp"><div>A distribuição dos dorsais será feita até às 15:00 do dia 5 de dezembro de 2026, no secretariado da prova. Os atletas deverão munir-se dos respetivos alfinetes para a sua colocação.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">10</span><span class="tt">Responsabilidade dos atletas não federados</span><span class="sn">+</span></button><div class="cp"><div>Os atletas não federados serão responsáveis pela sua participação, caso tenham alguma contraindicação médica que os impeça da prática desportiva.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">11</span><span class="tt">Limites de responsabilidade</span><span class="sn">+</span></button><div class="cp"><div>Não é da responsabilidade da organização, bem como de qualquer entidade oficial e particular que lhe preste apoio ou colaboração, qualquer acidente com atletas, técnicos e demais apoiantes, nas viagens de acesso e regresso ao longo da prova, em ações de apoio por pessoas estranhas à organização.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">12</span><span class="tt">Atletas estrangeiros</span><span class="sn">+</span></button><div class="cp"><div>A participação de atletas estrangeiros só será possível a convite da organização e até ao limite da data fixada para as inscrições; será ainda obrigatória a apresentação da Declaração de Autorização de participação em provas no nosso País.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">13</span><span class="tt">Conduta em prova e desclassificações</span><span class="sn">+</span></button><div class="cp"><div>Os atletas que prejudiquem intencionalmente os seus adversários com empurrões ou obstruções serão imediatamente desclassificados, bem como os que durante a sua prova sejam acompanhados pelo seu Técnico ou Dirigente. Na prova de 5 km, decorridos 35 minutos, todos os participantes ainda em prova serão automaticamente desclassificados.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">14</span><span class="tt">Fiscais de percurso e juízes</span><span class="sn">+</span></button><div class="cp"><div>Compete aos fiscais de percurso e aos juízes de partida e chegada anotarem e desclassificarem os atletas infratores.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">15</span><span class="tt">Júri da prova</span><span class="sn">+</span></button><div class="cp"><div>O júri da prova será da inteira responsabilidade do Conselho de Arbitragem da Associação de Atletismo de Aveiro. Estará presente nesta prova um Delegado/Técnico da mesma Associação.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">16</span><span class="tt">Reclamações e protestos</span><span class="sn">+</span></button><div class="cp"><div>Quaisquer reclamações ou protestos têm de ser apresentados por escrito, obrigatoriamente em papel timbrado do Clube, ao júri da prova, até 20 minutos após o termo da mesma, juntamente com a quantia de 100,00 €, a qual será devolvida se o protesto for considerado procedente.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">17</span><span class="tt">Identificação</span><span class="sn">+</span></button><div class="cp"><div>Os atletas deverão ser portadores da sua licença desportiva ou bilhete de identidade/cartão de cidadão, para o caso de dúvida na idade.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">18</span><span class="tt">Apresentação à partida</span><span class="sn">+</span></button><div class="cp"><div>Os atletas deverão apresentar-se 20 minutos antes das respetivas provas, no local de partida, com o dorsal colocado na camisola (peito).</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">19</span><span class="tt">Prémios individuais e cerimónia</span><span class="sn">+</span></button><div class="cp"><div>Haverá prémios para as classificações individuais. Reserva-se o caso de entrega de prémios utilitários, monetários e outros pela organização. Os três primeiros atletas da classificação geral absoluta masculina e feminina deverão estar presentes na cerimónia de entrega de prémios logo que as mesmas sejam publicitadas.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">20</span><span class="tt">Cancelamentos</span><span class="sn">+</span></button><div class="cp"><div>As inscrições podem ser canceladas, no entanto não haverá lugar à devolução do valor pago.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">21</span><span class="tt">Direitos de imagem</span><span class="sn">+</span></button><div class="cp"><div>Ao inscrever-se, o participante autoriza a captação de imagens e vídeos durante o evento e a sua utilização pela organização e parceiros para fins de divulgação da prova, sem contrapartida financeira.</div></div></div>
+      <div class="it"><button class="cab"><span class="nu">22</span><span class="tt">Casos omissos</span><span class="sn">+</span></button><div class="cp"><div>Todos os casos omissos neste regulamento serão apreciados pela organização e julgados pelo júri, com base no regulamento da F.P.A. e da Comissão Nacional de Estrada e Corta-mato (CNEC).</div></div></div>
+    </div>
+
+    <p class="lead rev" style="font-size:.85rem;margin-top:1.4rem">Entende-se por «sem carácter competitivo» uma atividade que promove a prática de hábitos de vida saudável, sem controlo de tempos. Entende-se por «com carácter competitivo» uma atividade desportiva com tempos cronometrados.</p>
+  </section>
+</div>
+
+<!-- FINAL -->
+<div class="faixa sangue">
+  <section class="sec" style="text-align:center">
+    <span class="rot rev" style="padding-left:0">05 DEZ. 2026</span>
+    <h2 class="tit rev">Esmoriz <span class="ouro">espera-te</span></h2>
+    <p class="lead rev" style="margin:.9rem auto 0">Inscrições a abrir em breve na plataforma Lap2go, com encerramento a 30 de novembro de 2026.</p>
+    <a class="cta rev" href="https://www.lap2go.com" target="_blank" rel="noopener">Inscrever agora →</a>
+  </section>
+</div>
+
+</main>
+
+<div class="kraft-baixo"></div>
+
+<footer>
+  <div class="lm">Mais que uma corrida, <em>uma tradição!</em></div>
+  <div class="info">5.ª Corrida S. Silvestre Esmoriz · Cortegaça — 5 de dezembro de 2026</div>
+  <div class="parceiros">
+    <div><small>Organização</small><b>Academia de Boxe Victor Sá</b></div>
+    <div><small>Apoio</small><b>Câmara Municipal de Ovar</b></div>
+    <div><small>Apoio</small><b>Junta de Freguesia de Esmoriz</b></div>
+    <div><small>Apoio</small><b>Junta de Freguesia de Cortegaça</b></div>
+    <div><small>Arbitragem</small><b>A. A. Aveiro</b></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- PARTÍCULAS: neve + poeira dourada ---- */
+  var cv=document.getElementById('part'),cx=cv.getContext('2d'),ps=[],ex=[];
+  function dim(){cv.width=innerWidth;cv.height=innerHeight;}
+  dim();addEventListener('resize',dim);
+  var N=Math.min(110,Math.round(innerWidth/13));
+  for(var i=0;i<N;i++)ps.push({
+    x:Math.random()*cv.width,y:Math.random()*cv.height,r:Math.random()*2.2+.6,
+    v:Math.random()*.55+.18,o:Math.random()*.45+.15,f:Math.random()*6.28,
+    ouro:Math.random()<.32
+  });
+  function anima(){
+    cx.clearRect(0,0,cv.width,cv.height);
+    for(var i=0;i<ps.length;i++){
+      var p=ps[i];p.y+=p.v;p.f+=.011;p.x+=Math.sin(p.f)*.42;
+      if(p.y>cv.height+6){p.y=-6;p.x=Math.random()*cv.width;}
+      cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);
+      cx.fillStyle=(p.ouro?'rgba(240,181,60,':'rgba(255,255,255,')+p.o+')';cx.fill();
+    }
+    for(var j=ex.length-1;j>=0;j--){
+      var e=ex[j];e.y+=e.v;e.x+=e.h;e.v+=.055;e.a-=.011;
+      if(e.a<=0){ex.splice(j,1);continue;}
+      cx.beginPath();cx.arc(e.x,e.y,e.r,0,6.283);
+      cx.fillStyle=(e.ouro?'rgba(240,181,60,':'rgba(255,255,255,')+e.a+')';cx.fill();
+    }
+    requestAnimationFrame(anima);
+  }
+  anima();
+  function rajada(){
+    for(var i=0;i<95;i++)ex.push({x:Math.random()*cv.width,y:-Math.random()*240,r:Math.random()*3+1,
+      v:Math.random()*2+.9,h:(Math.random()-.5)*1.3,a:1,ouro:Math.random()<.4});
+  }
+
+  /* ---- CONTAGEM ---- */
+  var alvo=new Date(2026,11,5,16,30,0).getTime(),
+      el={d:document.getElementById('d'),h:document.getElementById('h'),m:document.getElementById('m'),s:document.getElementById('s')};
+  function p2(n){return n<10?'0'+n:''+n;}
+  function tic(){
+    var t=alvo-Date.now();
+    if(t<=0){document.getElementById('relogio').innerHTML='<div class="rq" style="min-width:auto;padding:1rem 2rem"><b style="font-size:1.5rem">É HOJE</b></div>';return;}
+    el.d.textContent=Math.floor(t/864e5);
+    el.h.textContent=p2(Math.floor(t/36e5)%24);
+    el.m.textContent=p2(Math.floor(t/6e4)%60);
+    el.s.textContent=p2(Math.floor(t/1e3)%60);
+    setTimeout(tic,1000);
+  }
+  tic();
+
+  /* ---- REVELAR ---- */
+  var io=new IntersectionObserver(function(en){
+    en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}});
+  },{threshold:.1,rootMargin:'0px 0px -50px 0px'});
+  var rv=document.querySelectorAll('.rev,.podio');
+  for(var k=0;k<rv.length;k++){rv[k].style.transitionDelay=(k%4)*65+'ms';io.observe(rv[k]);}
+
+  /* ---- TOPO / PROGRESSO ---- */
+  var topo=document.getElementById('topo'),prog=document.getElementById('prog'),
+      md=document.getElementById('medidor'),fio=document.getElementById('fio'),pct=document.getElementById('pct');
+  function sc(){
+    var y=scrollY,alt=document.body.scrollHeight-innerHeight,p=alt>0?Math.min(1,y/alt):0;
+    prog.style.width=(p*100)+'%';
+    topo.classList.toggle('on',y>innerHeight*.62);
+    md.classList.toggle('on',y>innerHeight*.62);
+    fio.style.strokeDashoffset=163-163*p;
+    pct.textContent=Math.round(p*100)+'%';
+  }
+  addEventListener('scroll',sc,{passive:true});sc();
+  md.addEventListener('click',rajada);
+
+  /* ---- ABAS ---- */
+  document.querySelectorAll('.aba').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.aba').forEach(function(x){x.classList.remove('on');});
+      document.querySelectorAll('.painel').forEach(function(x){x.classList.remove('on');});
+      this.classList.add('on');
+      document.getElementById(this.getAttribute('data-alvo')).classList.add('on');
+    });
+  });
+
+  /* ---- ACORDEÃO ---- */
+  document.querySelectorAll('.cab').forEach(function(c){
+    c.addEventListener('click',function(){
+      var cp=this.nextElementSibling,aberto=this.classList.contains('on');
+      document.querySelectorAll('.cab.on').forEach(function(o){o.classList.remove('on');o.nextElementSibling.style.maxHeight=null;});
+      if(!aberto){this.classList.add('on');cp.style.maxHeight=cp.scrollHeight+'px';}
+    });
+  });
+
+  /* ---- MEDALHA 3D: paralaxe + brilho ---- */
+  var med=document.getElementById('medalha2d'),palco=med.parentNode,ax=0,ay=0,tx=0,ty=0;
+  function aplica(){
+    ax+=(tx-ax)*.08;ay+=(ty-ay)*.08;
+    med.style.transform='translate('+ax+'px,'+ay+'px) rotate('+(ax*.16)+'deg)';
+    requestAnimationFrame(aplica);
+  }
+  function mexe(e){
+    var r=palco.getBoundingClientRect(),
+        cxp=(e.clientX-r.left)/r.width-.5,cyp=(e.clientY-r.top)/r.height-.5;
+    tx=cxp*26;ty=cyp*16;
+  }
+  palco.addEventListener('mousemove',function(e){med.style.animation='none';mexe(e);});
+  palco.addEventListener('mouseleave',function(){tx=0;ty=0;setTimeout(function(){med.style.animation='';},420);});
+  palco.addEventListener('touchmove',function(e){
+    if(e.touches[0]){med.style.animation='none';mexe(e.touches[0]);}
+  },{passive:true});
+  aplica();
+
+  med.addEventListener('click',function(){
+    rajada();
+    for(var i=0;i<8;i++){
+      var s=document.createElement('span');
+      s.className='faisca';
+      s.innerHTML='<svg viewBox="0 0 24 24"><use href="#i-floco"/></svg>';
+      s.style.left=(38+Math.random()*24)+'%';s.style.top='42%';
+      s.style.setProperty('--dx',((Math.random()-.5)*240)+'px');
+      s.style.setProperty('--rt',((Math.random()-.5)*160)+'deg');
+      palco.appendChild(s);
+      (function(n){setTimeout(function(){n.remove();},1200);})(s);
+    }
+  });
+
+})();
+</script>
+</body>
+</html>

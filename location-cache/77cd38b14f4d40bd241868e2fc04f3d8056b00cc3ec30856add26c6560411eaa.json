@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rio meão, santa maria da feira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rio Meão",
+            "short_name": "Rio Meão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Meão",
+            "short_name": "Rio Meão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rio Meão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9701345,
+              "lng": -8.5632722
+            },
+            "southwest": {
+              "lat": 40.9388872,
+              "lng": -8.6043111
+            }
+          },
+          "location": {
+            "lat": 40.9585644,
+            "lng": -8.5871015
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9701345,
+              "lng": -8.5632722
+            },
+            "southwest": {
+              "lat": 40.9388872,
+              "lng": -8.6043111
+            }
+          }
+        },
+        "place_id": "ChIJI-WAm6d4JA0Riyv--FdaDZs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

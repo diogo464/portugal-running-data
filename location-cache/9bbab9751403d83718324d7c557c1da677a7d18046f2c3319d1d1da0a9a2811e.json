@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vale venteiro, tomar",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vale Venteiro",
+            "short_name": "Vale Venteiro",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tomar",
+            "short_name": "Tomar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Além da Ribeira e Pedreira",
+            "short_name": "União das freguesias de Além da Ribeira e Pedreira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tomar",
+            "short_name": "Tomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vale Venteiro, Tomar, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.66908069999999,
+            "lng": -8.406117799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.67042968029149,
+              "lng": -8.404768819708497
+            },
+            "southwest": {
+              "lat": 39.66773171970849,
+              "lng": -8.407466780291502
+            }
+          }
+        },
+        "place_id": "ChIJ44EOYFB_GA0RXtlU8WKUp1A",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

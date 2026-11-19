@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia da manta rota (zona poente), vila real de santo antónio, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Real de Santo António, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.2133148,
+              "lng": -7.3933048
+            },
+            "southwest": {
+              "lat": 37.1630753,
+              "lng": -7.444549899999999
+            }
+          },
+          "location": {
+            "lat": 37.1937766,
+            "lng": -7.420787899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.2133148,
+              "lng": -7.3933048
+            },
+            "southwest": {
+              "lat": 37.1630753,
+              "lng": -7.444549899999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJNXz7_GMiEA0Rmh8-yQAVANw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Praia da Manta Rota",
+            "short_name": "Praia da Manta Rota",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Rua da Praia da Manta Rota",
+            "short_name": "R. da Praia da Manta Rota",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Cacela",
+            "short_name": "Vila Nova de Cacela",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Cacela",
+            "short_name": "Vila Nova de Cacela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8900-065",
+            "short_name": "8900-065",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia da Manta Rota, R. da Praia da Manta Rota, 8900-065 Vila Nova de Cacela, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.163189,
+            "lng": -7.518810999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1657160302915,
+              "lng": -7.517514919708497
+            },
+            "southwest": {
+              "lat": 37.1630180697085,
+              "lng": -7.520212880291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ-YG0010ZEA0Rbixu_nXK4No",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Faro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.0738998,
+              "lng": -7.8093544
+            },
+            "southwest": {
+              "lat": 36.9617104,
+              "lng": -8.0004686
+            }
+          },
+          "location": {
+            "lat": 37.0164626,
+            "lng": -7.9351983
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0738998,
+              "lng": -7.8093544
+            },
+            "southwest": {
+              "lat": 36.9617104,
+              "lng": -8.0004686
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJp_qQIudSBQ0RWv9KSdTCc40",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

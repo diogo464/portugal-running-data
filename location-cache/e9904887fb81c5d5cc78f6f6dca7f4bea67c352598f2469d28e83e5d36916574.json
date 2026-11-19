@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "amadora, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Amadora",
+            "short_name": "Amadora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amadora",
+            "short_name": "Amadora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Amadora, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7969901,
+              "lng": -9.197828
+            },
+            "southwest": {
+              "lat": 38.7219931,
+              "lng": -9.265283499999999
+            }
+          },
+          "location": {
+            "lat": 38.7577603,
+            "lng": -9.224547399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7969901,
+              "lng": -9.197828
+            },
+            "southwest": {
+              "lat": 38.7219931,
+              "lng": -9.265283499999999
+            }
+          }
+        },
+        "place_id": "ChIJCdTnmgjNHg0Rvt33fIdAeq8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

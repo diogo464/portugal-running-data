@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lugar do faial (estádio cidade de barcelos), barcelos, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Boa",
+            "short_name": "Vila Boa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro)",
+            "short_name": "União das freguesias de Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Boa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.5511628,
+            "lng": -8.6230127
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5525583802915,
+              "lng": -8.621221519708497
+            },
+            "southwest": {
+              "lat": 41.5498604197085,
+              "lng": -8.623919480291502
+            }
+          }
+        },
+        "place_id": "ChIJZ7ZeNlFSJA0RJH5yQqJR_nI",
+        "plus_code": {
+          "compound_code": "H92G+FQ Vila Boa, Portugal",
+          "global_code": "8CHHH92G+FQ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

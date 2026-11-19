@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano do parchal, lagoa, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Urbano do Parchal",
+            "short_name": "Parque Urbano do Parchal",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Rua Rio Arade",
+            "short_name": "R. Rio Arade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Parchal",
+            "short_name": "Parchal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Estômbar e Parchal",
+            "short_name": "União das freguesias de Estômbar e Parchal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lagoa",
+            "short_name": "Lagoa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8400-658",
+            "short_name": "8400-658",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Urbano do Parchal, R. Rio Arade, 8400-658 Parchal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.13359500000001,
+            "lng": -8.5186563
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1347142302915,
+              "lng": -8.517564069708497
+            },
+            "southwest": {
+              "lat": 37.1320162697085,
+              "lng": -8.520262030291502
+            }
+          }
+        },
+        "place_id": "ChIJc7_JWAApGw0Ri5QvNohhCGU",
+        "plus_code": {
+          "compound_code": "4FMJ+CG Parchal, Portugal",
+          "global_code": "8C9H4FMJ+CG"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

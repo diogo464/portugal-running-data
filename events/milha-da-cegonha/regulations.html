@@ -1,0 +1,723 @@
+
+
+
+<!DOCTYPE html>
+
+<html lang="pt-pt">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>
+	Associação de Atletismo de Lisboa
+</title><link href="/Content/style?v=I10FCpDKxbsNQDByrPKXjy9IU21-rdaNz8UUm6d5r8k1" rel="stylesheet"/>
+<link href="/Content/styleSite?v=axWiJAc5EJ6jHkY7x0o2CmN0ZW4Kd7t4TWazfhGosus1" rel="stylesheet"/>
+<link href="/Content/flags/styleCalendario?v=mvIz6khzvJl7L6Yvc2uCw3NIPM1ZAU2M7Q6pb16_gBU1" rel="stylesheet"/>
+<link id="link1" rel="apple-touch-icon" sizes="57x57" href="/images/ico/460/apple-icon-57x57.png" /><link id="link2" rel="apple-touch-icon" sizes="60x60" href="/images/ico/460/apple-icon-60x60.png" /><link id="link3" rel="apple-touch-icon" sizes="72x72" href="/images/ico/460/apple-icon-72x72.png" /><link id="link4" rel="apple-touch-icon" sizes="76x76" href="/images/ico/460/apple-icon-76x76.png" /><link id="link5" rel="apple-touch-icon" sizes="114x114" href="/images/ico/460/apple-icon-114x114.png" /><link id="link6" rel="apple-touch-icon" sizes="120x120" href="/images/ico/460/apple-icon-120x120.png" /><link id="link7" rel="apple-touch-icon" sizes="144x144" href="/images/ico/460/apple-icon-144x144.png" /><link id="link8" rel="apple-touch-icon" sizes="152x152" href="/images/ico/460/apple-icon-152x152.png" /><link id="link9" rel="apple-touch-icon" sizes="180x180" href="/images/ico/460/apple-icon-180x180.png" /><link id="link10" rel="icon" type="image/png" sizes="192x192" href="/images/ico/460/android-icon-192x192.png" /><link id="link11" rel="icon" type="image/png" sizes="32x32" href="/images/ico/460/favicon-32x32.png" /><link id="link12" rel="icon" type="image/png" sizes="96x96" href="/images/ico/460/favicon-96x96.png" /><link id="link13" rel="icon" type="image/png" sizes="16x16" href="/images/ico/460/favicon-16x16.png" /><link id="link14" rel="manifest" href="/images/ico/460/manifest.json" /><meta name="msapplication-TileColor" content="#ffffff" /><meta id="link15" name="msapplication-TileImage" content="/images/ico/460/ms-icon-144x144.png" /><meta name="theme-color" content="#ffffff" /><link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" />
+    
+
+    <style>
+        /* HEARBEAT */
+        .heartbeat {
+            position: absolute;
+            display: none;
+            margin: 5px;
+            color: red;
+            right: 0;
+            top: 0;
+        }
+
+        .page-header {
+            min-height: 600px;
+        }
+    </style>
+
+
+</head>
+<body>
+    <form method="post" action="./884" id="ctl01">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+
+<script src="/bundles/MsAjaxJs?v=D6VN0fHlwFSIWjbVzi6mZyE9Ls-4LNrSSYVGRU46XF81" type="text/javascript"></script>
+<script src="../Scripts/jquery-3.6.0.min.js" type="text/javascript"></script>
+<script src="../Scripts/bootstrap.min.js" type="text/javascript"></script>
+<script src="/bundles/WebFormsJs?v=qRrIi_buMjqcPrN7RT-Vjwg0pl4JHXfgR8EZj0km-ZU1" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="F375F734" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="OnyBqySBOyVKkcCYkqBFpc7N2MxXAJtsPOjcNV7e+6bc087kMACi7h9inGgCwaeplQZV98tbOayugZGJSnjbPhDx0IOQfoTP5bSmGtU8iZuH6xZzanFsyMX0u0sI/ra/D55l+Wxkz62IjXki7UihQxIX2v1/aI6DG6dd5aBptqPwI09LpF9ynhVaG30etACl8zr/Sld6CSigflxelRnZk0DBZBPS6qhpQwmbRk4TxUc=" />
+        
+
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-inverse navbar-fixed-top">
+            <div class="container-fluid">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target=".navbar-collapse" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a href="/" title="Página inicial">
+                        <img id="Logo_img_logo" title="Página inicial" class="img-responsive" src="../Images/logos/460.png" height="52" width="57" />
+
+
+                    </a>
+                </div>
+
+
+                <div class="navbar-collapse collapse">
+                    <div id="Menu_div_menu"><ul class="nav navbar-nav navbar">
+	<li>
+		<a href="#" class="dropdown-toggle" data-toggle="dropdown">Eventos<b class="caret"></b></a>
+		<ul class="dropdown-menu multi-level">
+			<li><a href=/Competicoes title="Inscrever em Provas">Inscrições Provas AAL</a></li>
+			<li><a href=/Resultados title="Resultado de Eventos">Resultados Provas AAL</a></li>
+			<li class="divider"></li>
+			<li><a href= "https://competicoes.aalisboa.com.pt/calendarioAnual"   title="Calendário de Eventos resumido">Calendário Resumido</a></li>
+		</ul>
+	</li>
+      <li><a href=/circuitos title="Circuitos e Troféus AAL">Circuitos e Troféus </a></li>
+      <li>
+	<a href="#" class="dropdown-toggle" title="Inscrições em Formações" data-toggle="dropdown">Formação AAL<b class="caret"></b></a>
+                <ul class="dropdown-menu multi-level">
+			<li><a href=/InscricoesOut/460/925 title="Formação">Planeamento do Treino de Atletismo</a></li>
+			<li><a href=/InscricoesOut/460/928 title="Formação">Condição Fisica, O Treino da Força </a></li>
+			<li><a href=/InscricoesOut/460/923 title="Formação">Ética Desportiva, Desporto Limpo e Prevenção de Dopagem </a></li>
+			<li><a href=/InscricoesOut/460/926 title="Formação">O Treino da Velocidade</a></li>
+			<li><a href=/InscricoesOut/460/927 title="Formação">O Treino das Estafetas</a></li>
+			<li><a href=/InscricoesOut/460/924 title="Formação">Nutrição </a></li>
+                        <li><a href=/InscricoesOut/460/939 title="Formação">Treino de Salto em Altura</a></li>
+                        <li><a href=/InscricoesOut/460/940 title="Formação">Análise técnica dos lançamentos de peso </a></li>
+		</ul>
+       </li>
+	<li>
+		<a href="#" class="dropdown-toggle" data-toggle="dropdown">Filiados<b class="caret"></b></a>
+		<ul class="dropdown-menu multi-level">
+			<li><a href=/Pages/Filiados/ title="Novo Registo">Novo Registo</a></li>
+		</ul>
+	</li>
+	
+</ul></div>
+
+
+
+
+
+
+
+                    
+                            <ul class="nav navbar-nav navbar-right" style="padding-right: 50px">
+                                <li><a href="../Account/Login"><i class="fa fa-sign-in fa-2x text-primary"></i><span class="text-primary" style="font-size: 15px">LOGIN</span> </a></li>
+                            </ul>
+                        
+
+                </div>
+
+                <!-- Collect the nav links, forms, and other content for toggling -->
+
+                <!-- /.navbar-collapse -->
+            </div>
+            <!-- /.container-fluid -->
+        </nav>
+        <div class="heartbeat">&hearts;</div>
+        <style id="hmlCss" type="text/css"></style>
+
+        
+    
+
+
+
+
+        <div class="container-fluid" id="principal_container">
+            <div class="row">
+                
+                
+            </div>
+            <div class="page-header">
+
+                
+                
+
+                
+    <input type="hidden" name="ctl00$MainContent$h_nome_evento" id="MainContent_h_nome_evento" />
+    <div class="container">
+        
+        
+        
+    </div>
+    <div class="row">
+
+        
+        
+<div class="pull-left">
+    <a id="MainContent_BotaoVoltar_btnVoltarGeral" title="Voltar" class="btn btn-outline btn-primary" data-tooltip="true" data-container="body" data-placement="top" href="javascript:__doPostBack(&#39;ctl00$MainContent$BotaoVoltar$btnVoltarGeral&#39;,&#39;&#39;)"><span class="fa fa-2x fa-arrow-left"></span> Voltar</a>
+</div>
+
+        
+        
+    </div>
+    
+    
+
+    <input type="hidden" name="ctl00$MainContent$EventoDetalhe$h_evento_cod" id="MainContent_EventoDetalhe_h_evento_cod" value="884" />
+<input type="hidden" name="ctl00$MainContent$EventoDetalhe$h_evento_nome" id="MainContent_EventoDetalhe_h_evento_nome" value="3ª Milha da Cegonha (1ª CDM)" />
+<div id="MainContent_EventoDetalhe_div_panel_imagem" class="panel panel-info" data-tooltip="true">
+    <style>
+        .event-card {
+    border: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,.12);
+    background: #fff;
+}
+
+.event-card > .panel-heading {
+    border: 0;
+}
+
+.event-card-header {
+    padding: 20px 24px;
+    background: linear-gradient(135deg, #337ab7, #245580);
+}
+
+.event-title h3,
+.event-title h4 {
+    margin: 0;
+    color: #fff;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: left;
+}
+
+.event-card-body {
+    padding: 24px;
+}
+
+.event-main-row {
+    display: flex;
+    align-items: stretch;
+}
+
+.event-image-box {
+    background: #f5f7fa;
+    border-radius: 10px;
+    padding: 8px;
+    border: 1px solid #e6e9ee;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.7);
+}
+
+.event-image {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.event-info-list {
+    margin-top: 2px;
+}
+
+.event-info-item {
+    display: table;
+    width: 100%;
+    padding: 13px 0;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.event-info-item:last-child {
+    border-bottom: 0;
+}
+
+.event-info-icon {
+    display: table-cell;
+    width: 52px;
+    vertical-align: top;
+}
+
+.event-info-icon i {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #eef6fc;
+    color: #337ab7;
+    text-align: center;
+    line-height: 38px;
+    font-size: 18px;
+}
+
+.event-info-text {
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.event-info-label {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: #8a96a3;
+    margin-bottom: 2px;
+}
+
+.event-info-text strong,
+.event-info-text h4 {
+    display: block !important;
+    margin: 0;
+    color: #333;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.event-info-highlight {
+    margin-top: 8px;
+    padding: 14px;
+    background: #f7fbff;
+    border: 1px solid #d9edf7;
+    border-radius: 8px;
+}
+
+.event-obs {
+    margin-top: 22px;
+    padding: 15px 18px;
+    background: #fff9e8;
+    border-left: 5px solid #f0ad4e;
+    border-radius: 6px;
+    color: #6b5d35;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.event-obs i {
+    margin-right: 8px;
+    color: #f0ad4e;
+}
+
+.event-actions-row {
+    margin-top: 24px;
+}
+
+.event-actions-panel {
+    border: 1px solid #d9edf7;
+    border-radius: 10px;
+    box-shadow: none;
+    margin-bottom: 0;
+}
+
+.event-actions-title {
+    margin: 0 0 18px 0;
+    font-size: 26px;
+    font-weight: 700;
+    color: #245580;
+}
+
+.event-buttons {
+    margin-bottom: 0;
+    border: 0;
+    background: transparent;
+}
+
+.event-buttons > li > a {
+    border-radius: 8px !important;
+    margin: 4px;
+    border: 1px solid #e1e6ea;
+    background: #fff;
+    color: #337ab7;
+    font-weight: 600;
+    transition: all .15s ease-in-out;
+}
+
+.event-buttons > li > a:hover,
+.event-buttons > li.active > a,
+.event-buttons > li.active > a:hover {
+    background: #337ab7;
+    color: #fff;
+    border-color: #337ab7;
+}
+
+.event-documents {
+    margin-top: 20px;
+}
+
+.event-footer {
+    background: #f8f9fb;
+    border-top: 1px solid #e6e9ee;
+    padding: 14px 24px;
+}
+
+.event-footer i {
+    color: #337ab7;
+    margin-right: 8px;
+}
+
+.event-footer a {
+    font-weight: 600;
+}
+
+
+/* Mobile */
+@media (max-width: 767px) {
+
+    .event-card {
+        border-radius: 8px;
+        box-shadow: 0 4px 14px rgba(0,0,0,.10);
+    }
+
+    .event-card-header {
+        padding: 16px;
+    }
+
+    .event-title h3,
+    .event-title h4 {
+        font-size: 21px;
+        text-align: center;
+    }
+
+    .event-card-body {
+        padding: 16px;
+    }
+
+    .event-main-row {
+        display: block;
+    }
+
+    .event-info-item {
+        padding: 12px 0;
+    }
+
+    .event-info-icon {
+        width: 46px;
+    }
+
+    .event-info-icon i {
+        width: 34px;
+        height: 34px;
+        line-height: 34px;
+        font-size: 16px;
+    }
+
+    .event-info-text strong,
+    .event-info-text h4 {
+        font-size: 16px;
+    }
+
+    .event-actions-title {
+        font-size: 22px;
+    }
+
+    .event-buttons.nav-justified > li {
+        display: block;
+        width: 100%;
+    }
+
+    .event-buttons > li > a {
+        margin: 5px 0;
+        text-align: left;
+        padding: 12px 14px;
+    }
+}
+    </style>
+    <div class="event-card-header panel-heading">
+        <div class="event-title">
+            <h3 id="MainContent_EventoDetalhe_span_nome">3ª Milha da Cegonha (1ª CDM)</h3>
+        </div>
+    </div>
+
+    <div class="panel-body event-card-body">
+
+        <div class="row event-main-row">
+
+            <!-- Imagem -->
+            <div class="col-lg-5 col-md-5 hidden-sm hidden-xs pull-right">
+                <div class="event-image-box">
+                    <img id="MainContent_EventoDetalhe_imgFoto" class="img-responsive event-image" src="/General/Download.ashx?8MguR75bGMkQbeANswdLI8cCAqpN4rTt" />
+                </div>
+            </div>
+
+            <!-- Informação principal -->
+            <div class="col-lg-7 col-md-7 col-sm-12 col-xs-12">
+
+                <div class="event-info-list">
+
+                    <div class="event-info-item">
+                        <div class="event-info-icon">
+                            <i class="fa fa-calendar"></i>
+                        </div>
+                        <div class="event-info-text">
+                            <span class="event-info-label">Data</span>
+                            <strong id="MainContent_EventoDetalhe_span_data">11-10-2026</strong>
+                        </div>
+                    </div>
+
+                    <div class="event-info-item">
+                        <div class="event-info-icon">
+                            <i class="fa fa-clock-o"></i>
+                        </div>
+                        <div class="event-info-text">
+                            <span class="event-info-label">Hora</span>
+                            <strong id="MainContent_EventoDetalhe_span_hora">Início às 09:30</strong>
+                        </div>
+                    </div>
+
+                    <div class="event-info-item">
+                        <div class="event-info-icon">
+                            <i class="fa fa-sitemap"></i>
+                        </div>
+                        <div class="event-info-text">
+                            <span class="event-info-label">Organização</span>
+                            <strong id="MainContent_EventoDetalhe_span_organizacao">Associação Atletismo Lisboa</strong>
+                        </div>
+                    </div>
+
+                    <div class="event-info-item">
+                        <div class="event-info-icon">
+                            <i class="fa fa-location-arrow"></i>
+                        </div>
+                        <div class="event-info-text">
+                            <span class="event-info-label">Local</span>
+                            <strong id="MainContent_EventoDetalhe_span_localidade">Lourinhã</strong>
+                        </div>
+                    </div>
+
+                    <div class="event-info-item ">
+                        <div class="event-info-icon">
+                            <i class="fa fa-thumbs-up"></i>
+                        </div>
+                        <div class="event-info-text">
+                            <span class="event-info-label">Informação</span>
+                            <strong id="MainContent_EventoDetalhe_span_info"></strong>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Observações -->
+        
+
+        <!-- Botões -->
+        <div id="MainContent_EventoDetalhe_div_botoes" class="row event-actions-row">
+            <div class="col-xs-12">
+
+                <div id="MainContent_EventoDetalhe_div_painel" class="event-actions-panel panel panel-info">
+                    <div class="panel-body">
+
+                        <h2 id="MainContent_EventoDetalhe_h1_titulo" class="event-actions-title text-center"></h2>
+
+                        <ul class="nav nav-pills nav-justified thumbnail setup-panel event-buttons">
+                            <li id="MainContent_EventoDetalhe_BotaoBig_0_li">
+    <a id="MainContent_EventoDetalhe_BotaoBig_0_LinkButton" href="javascript:__doPostBack(&#39;ctl00$MainContent$EventoDetalhe$BotaoBig_0$LinkButton&#39;,&#39;&#39;)"><i id="MainContent_EventoDetalhe_BotaoBig_0_i" class="fa fa-2x fa-calendar-o text-success"></i><h4 id="MainContent_EventoDetalhe_BotaoBig_0_h" class="list-group-item-heading">Resultados/Classificações</h4><p id="MainContent_EventoDetalhe_BotaoBig_0_p" class="list-group-item-text">Resultados e Classificações (Direto)</p></a>
+</li>
+
+                            
+                            
+                            <li id="MainContent_EventoDetalhe_BotaoBig_3_li">
+    <a id="MainContent_EventoDetalhe_BotaoBig_3_LinkButton" href="javascript:__doPostBack(&#39;ctl00$MainContent$EventoDetalhe$BotaoBig_3$LinkButton&#39;,&#39;&#39;)"><i id="MainContent_EventoDetalhe_BotaoBig_3_i" class="fa fa-2x fa-file-pdf-o i_top_right text-success"></i><h4 id="MainContent_EventoDetalhe_BotaoBig_3_h" class="list-group-item-heading">Regulamento</h4><p id="MainContent_EventoDetalhe_BotaoBig_3_p" class="list-group-item-text">Regulamentos e Notas</p></a>
+</li>
+
+                            
+                            
+                            
+                            
+                            
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="event-documents">
+            
+
+        </div>
+
+    </div>
+
+    <div class="panel-footer event-footer">
+        
+    </div>
+
+</div>
+
+
+    
+    
+    <div class="container">
+        
+    </div>
+    
+
+
+            </div>
+        </div>
+        
+        
+
+        <div class="container-fluid">
+            <div class="row">
+                
+<style>
+.footer-socialicon {
+	border: solid 1px;
+	border-color: #9CA1A6;
+    color: #fff;
+    font-size: 25px;
+    height: 40px;
+	width: 40px;
+    padding-top: 5px;
+    text-align: center;
+}
+    
+a.footer-socialicon {
+	color: #777;
+	text-decoration: none;
+}
+
+.footer-socialicon:hover {
+	color: #ffffff;
+	background-color: #40A6E7;
+}
+
+#subfooter {
+	padding-top: 40px;
+	padding-bottom: 40px;
+	background-color: #2098D1;
+	color: #ffffff;
+}
+
+#footer {
+	color: #ffffff;
+	background-color: #34393F;
+	padding-top: 40px;
+	padding-bottom: 30px;
+}
+#footer a {
+	color: #fff;
+}
+
+
+
+</style>
+<div class="content-body">
+    <div id="Footer_footer" class="container text-center">
+    </div>
+</div>
+
+            </div>
+        </div>
+
+        <footer id="footer" class="footer">
+            <div class="container-fluid">
+                
+<div class="row">
+    <div class="col-md-4">
+        <p>Portugal</p>
+        <p><a href="mailto:lisboa@fpatletismo.org" id="Social_a_ref" style="color: #4BAFD3;">lisboa@fpatletismo.org</a></p>
+    </div>
+    <div class="col-md-4">
+       
+    </div>
+    <div class="col-md-4">
+        <p>
+            <a href="mailto:lisboa@fpatletismo.org" id="Social_a_link" class="fa fa-envelope footer-socialicon" target="_top"></a>
+            
+        </p>
+    </div>
+
+</div>
+
+            </div>
+        </footer>
+
+        <div class="col-lg-offset-11">
+            <span id="top-link-block" class="hidden">
+                <a href="#top" class="well well-sm" onclick="$('html,body').animate({scrollTop:0},'slow');return false;">
+                    <i class="glyphicon glyphicon-chevron-up" title="Ir para o Topo da Página"></i>&nbsp Topo
+                </a>
+            </span>
+        </div>
+
+        
+
+    <script type="text/javascript">
+        function showModal() {
+            $("#help").modal('show');
+        }
+    </script>
+
+
+    
+<script>$('#MainContent_filtroepoca_ddl_filtro').select2({minimumResultsForSearch: 6,placeholder: "Selecione a época desportiva",allowClear: true,language: {noResults: function(params) { return "Sem dados para o critério selecionado";}}});</script><script>function showPleaseWait(){var modalLoading = '<div class="modal" id="pleaseWaitDialog" data-backdrop="static" data-keyboard="false role="dialog"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h4 class="modal-title"><i class="fa fa-gear fa-spin"></i>&nbsp;&nbsp;  Por favor aguarde...&nbsp;<i class="fa fa-gear fa-spin"></i></h4></div><div class="modal-body"><div class="progress"><div class="progress-bar progress-bar-success progress-bar-striped active" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" style="width: 100%; height: 40px"></div></div></div></div></div></div>';$(document.body).append(modalLoading);$("#pleaseWaitDialog").modal("show");}function hidePleaseWait(){$("#pleaseWaitDialog").modal("hide");}</script><script>$('#MainContent_listaMovimentos_Form_DropDownListMetodoEnvio_drp').select2({minimumResultsForSearch: 6,placeholder: "Método de envio",allowClear: true,language: {noResults: function(params) { return "Sem dados para o critério selecionado";}}});</script><script>$('#MainContent_listaAtletas_filtroClube_ddl_clube').select2({minimumResultsForSearch: 6,placeholder: "Escolha a equipa/clube",allowClear: true,language: {noResults: function(params) { return "Sem dados para o critério selecionado";}}});</script><script>function showPleaseWait(){var modalLoading = '<div class="modal" id="pleaseWaitDialog" data-backdrop="static" data-keyboard="false role="dialog"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h4 class="modal-title"><i class="fa fa-gear fa-spin"></i>&nbsp;&nbsp;  Por favor aguarde...&nbsp;<i class="fa fa-gear fa-spin"></i></h4></div><div class="modal-body"><div class="progress"><div class="progress-bar progress-bar-success progress-bar-striped active" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" style="width: 100%; height: 40px"></div></div></div></div></div></div>';$(document.body).append(modalLoading);$("#pleaseWaitDialog").modal("show");}function hidePleaseWait(){$("#pleaseWaitDialog").modal("hide");}</script></form>
+
+    <script>
+
+        //$.fn.datepicker.defaults.format = "dd-mm-yyyy";
+        // $.fn.datepicker.todayHighlight = true;
+
+        $(function () { $("[data-tooltip='true']").tooltip(); });
+
+
+        window.onload = function () {
+            setInterval("KeepSessionAlive()", 60000)
+        }
+
+        function KeepSessionAlive() {
+            url = "/General/SessionHeartbeat.ashx?";
+            var xmlHttp = new XMLHttpRequest();
+            xmlHttp.open("GET", url, true);
+            xmlHttp.send();
+        }
+
+        if (($(window).height() + 100) < $(document).height()) {
+            $('#top-link-block').removeClass('hidden').affix({
+                // how far to scroll down before link "slides" into view
+                offset: { top: 100 }
+            });
+        }
+
+
+        var confirmed = false;
+
+        function ShowConfirm(controlID, msg) {
+            if (confirmed) { return true; }
+
+            bootbox.confirm(msg, function (result) {
+                if (result) {
+                    if (controlID != null) {
+                        var controlToClick = document.getElementById(controlID);
+                        if (controlToClick != null) {
+                            confirmed = true;
+                            controlToClick.click();
+                            confirmed = false;
+                        }
+                    }
+                }
+
+            });
+
+            return false;
+
+        }
+
+        $(document).ready(function () {
+            $('.navbar a.dropdown-toggle').on('click', function (e) {
+                var $el = $(this);
+                var $parent = $(this).offsetParent(".dropdown-menu");
+                $(this).parent("li").toggleClass('open');
+
+                if (!$parent.parent().hasClass('nav')) {
+                    $el.next().css({ "top": $el[0].offsetTop, "left": $parent.outerWidth() - 4 });
+                }
+
+                $('.nav li.open').not($(this).parents("li")).removeClass("open");
+
+                return false;
+            });
+        });
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio olímpico de amesterdão, amesterdão, países baixos, nl",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "2",
+            "short_name": "2",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Olympisch Stadion",
+            "short_name": "Olympisch Stadion",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Amsterdam-Zuid",
+            "short_name": "Amsterdam-Zuid",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Amsterdam",
+            "short_name": "Amsterdam",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amsterdam",
+            "short_name": "Amsterdam",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Noord-Holland",
+            "short_name": "NH",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Países Baixos",
+            "short_name": "NL",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1076 DE",
+            "short_name": "1076 DE",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Olympisch Stadion 2, 1076 DE Amsterdam, Países Baixos",
+        "geometry": {
+          "location": {
+            "lat": 52.343694,
+            "lng": 4.8552526
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 52.34516868029149,
+              "lng": 4.856532830291503
+            },
+            "southwest": {
+              "lat": 52.3424707197085,
+              "lng": 4.853834869708498
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJha2vCfnhxUcRr2T5EylS8QE",
+        "plus_code": {
+          "compound_code": "8VV4+F4 Amsterdã, Países Baixos",
+          "global_code": "9F468VV4+F4"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

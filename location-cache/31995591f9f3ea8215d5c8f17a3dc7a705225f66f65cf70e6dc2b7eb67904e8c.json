@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mythenquai / lago de zurique, zurique, suíça, ch",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mythenquai",
+            "short_name": "Mythenquai",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Zürich",
+            "short_name": "Zürich",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Zürich",
+            "short_name": "Zürich",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Zürich",
+            "short_name": "ZH",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Suíça",
+            "short_name": "CH",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8002",
+            "short_name": "8002",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Mythenquai, 8002 Zürich, Suíça",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 47.3547682,
+              "lng": 8.536135699999999
+            },
+            "southwest": {
+              "lat": 47.3527365,
+              "lng": 8.5357921
+            }
+          },
+          "location": {
+            "lat": 47.353905,
+            "lng": 8.535954
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 47.3552371302915,
+              "lng": 8.5369462802915
+            },
+            "southwest": {
+              "lat": 47.3525391697085,
+              "lng": 8.534248319708498
+            }
+          }
+        },
+        "place_id": "ChIJcWRKcuIJkEcRfYPAgGErdSs",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

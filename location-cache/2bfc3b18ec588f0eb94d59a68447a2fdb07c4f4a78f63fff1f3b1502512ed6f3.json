@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vilamoura, faro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vilamoura",
+            "short_name": "Vilamoura",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Quarteira",
+            "short_name": "Quarteira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Quarteira",
+            "short_name": "Quarteira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vilamoura, Quarteira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1169253,
+              "lng": -8.0975931
+            },
+            "southwest": {
+              "lat": 37.07504,
+              "lng": -8.1511376
+            }
+          },
+          "location": {
+            "lat": 37.0902287,
+            "lng": -8.1173454
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1169253,
+              "lng": -8.0975931
+            },
+            "southwest": {
+              "lat": 37.07504,
+              "lng": -8.1511376
+            }
+          }
+        },
+        "place_id": "ChIJdT1s0Om1Gg0RgFiAT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

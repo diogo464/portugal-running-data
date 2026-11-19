@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo da igreja paroquial de dem / praça da república, caminha, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "EM526",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Dem",
+            "short_name": "Dem",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caminha",
+            "short_name": "Caminha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "EM526, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.8405132,
+            "lng": -8.7712221
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8418199302915,
+              "lng": -8.769939119708498
+            },
+            "southwest": {
+              "lat": 41.8391219697085,
+              "lng": -8.772637080291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJBwv2iMu_JQ0RKztsDMGGaNk",
+        "plus_code": {
+          "compound_code": "R6RH+6G Dem, Portugal",
+          "global_code": "8CHHR6RH+6G"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "13",
+            "short_name": "13",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Praça da República",
+            "short_name": "Praça da República",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Praia de Âncora",
+            "short_name": "Vila Praia de Âncora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Praia de Âncora",
+            "short_name": "Vila Praia de Âncora",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caminha",
+            "short_name": "Caminha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4910-547",
+            "short_name": "4910-547",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça da República 13, 4910-547 Vila Praia de Âncora, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.8135866,
+            "lng": -8.8624487
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.81491098029149,
+              "lng": -8.861085219708498
+            },
+            "southwest": {
+              "lat": 41.81221301970849,
+              "lng": -8.863783180291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ-1rf7cjHJQ0Rxt4cyKaNHkA",
+        "plus_code": {
+          "compound_code": "R47Q+C2 Vila Praia de Âncora, Portugal",
+          "global_code": "8CHHR47Q+C2"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

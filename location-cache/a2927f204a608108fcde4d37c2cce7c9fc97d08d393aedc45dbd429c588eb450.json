@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rebordelo, vinhais",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rebordelo",
+            "short_name": "Rebordelo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vinhais",
+            "short_name": "Vinhais",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rebordelo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7788867,
+              "lng": -7.1147512
+            },
+            "southwest": {
+              "lat": 41.719026,
+              "lng": -7.188677199999999
+            }
+          },
+          "location": {
+            "lat": 41.7517596,
+            "lng": -7.1520926
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7788867,
+              "lng": -7.1147512
+            },
+            "southwest": {
+              "lat": 41.719026,
+              "lng": -7.188677199999999
+            }
+          }
+        },
+        "place_id": "ChIJEWKSDYv-Og0RT0FF-PPPfS0",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo vieira caldas, caneças",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo Vieira Caldas",
+            "short_name": "Largo Vieira Caldas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Caneças",
+            "short_name": "Caneças",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Ramada e Caneças",
+            "short_name": "União das freguesias de Ramada e Caneças",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Odivelas",
+            "short_name": "Odivelas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Vieira Caldas, Caneças, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8137097,
+              "lng": -9.226947599999999
+            },
+            "southwest": {
+              "lat": 38.8123857,
+              "lng": -9.229025199999999
+            }
+          },
+          "location": {
+            "lat": 38.813034,
+            "lng": -9.2280388
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8143966802915,
+              "lng": -9.226637419708496
+            },
+            "southwest": {
+              "lat": 38.8116987197085,
+              "lng": -9.2293353802915
+            }
+          }
+        },
+        "place_id": "ChIJM7xLg_PSHg0RfZH-xNlhmKs",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

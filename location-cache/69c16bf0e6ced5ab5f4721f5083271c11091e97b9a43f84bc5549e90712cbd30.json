@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santa cruz, ilha da madeira, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Cruz",
+            "short_name": "Santa Cruz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Cruz, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.719544,
+              "lng": -16.7612828
+            },
+            "southwest": {
+              "lat": 32.6865008,
+              "lng": -16.8093047
+            }
+          },
+          "location": {
+            "lat": 32.6892815,
+            "lng": -16.7907398
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.719544,
+              "lng": -16.7612828
+            },
+            "southwest": {
+              "lat": 32.6865008,
+              "lng": -16.8093047
+            }
+          }
+        },
+        "place_id": "ChIJIysABEpiYAwRZv1jDMr4YpE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

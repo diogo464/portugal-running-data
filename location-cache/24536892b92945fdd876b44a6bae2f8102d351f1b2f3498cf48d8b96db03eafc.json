@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santiago de subarrifana, penafiel",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santiago de Subarrifana",
+            "short_name": "Santiago de Subarrifana",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago de Subarrifana",
+            "short_name": "Santiago de Subarrifana",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santiago de Subarrifana, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2220723,
+              "lng": -8.292315799999999
+            },
+            "southwest": {
+              "lat": 41.2093534,
+              "lng": -8.3154877
+            }
+          },
+          "location": {
+            "lat": 41.2162177,
+            "lng": -8.3020503
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2220723,
+              "lng": -8.292315799999999
+            },
+            "southwest": {
+              "lat": 41.2093534,
+              "lng": -8.3154877
+            }
+          }
+        },
+        "place_id": "ChIJu6GPXfCRJA0RKctn5WXjzfk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

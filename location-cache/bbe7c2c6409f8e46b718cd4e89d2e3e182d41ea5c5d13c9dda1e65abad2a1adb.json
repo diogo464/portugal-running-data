@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "amesterdão, países baixos",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Amsterdã",
+            "short_name": "Amsterdã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amsterdã",
+            "short_name": "Amsterdã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Holanda do Norte",
+            "short_name": "NH",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Países Baixos",
+            "short_name": "NL",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Amsterdã, Países Baixos",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 52.4311573,
+              "lng": 5.0791619
+            },
+            "southwest": {
+              "lat": 52.278174,
+              "lng": 4.7287589
+            }
+          },
+          "location": {
+            "lat": 52.3675734,
+            "lng": 4.9041389
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 52.4624825,
+              "lng": 5.0791619
+            },
+            "southwest": {
+              "lat": 52.278174,
+              "lng": 4.586594799999999
+            }
+          }
+        },
+        "place_id": "ChIJVXealLU_xkcRja_At0z9AGY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alhandra, vila franca de xira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alhandra",
+            "short_name": "Alhandra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alhandra, São João dos Montes e Calhandriz",
+            "short_name": "União das freguesias de Alhandra, São João dos Montes e Calhandriz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca de Xira",
+            "short_name": "Vila Franca de Xira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alhandra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9384828,
+              "lng": -8.9999433
+            },
+            "southwest": {
+              "lat": 38.9127903,
+              "lng": -9.019935499999999
+            }
+          },
+          "location": {
+            "lat": 38.9273718,
+            "lng": -9.009136999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9384828,
+              "lng": -8.9999433
+            },
+            "southwest": {
+              "lat": 38.9127903,
+              "lng": -9.019935499999999
+            }
+          }
+        },
+        "place_id": "ChIJq7tauSsmGQ0R7bNe6HwBpOU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

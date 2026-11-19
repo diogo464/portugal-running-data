@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "moita, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Moita",
+            "short_name": "Moita",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Moita, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.696867,
+              "lng": -8.9448131
+            },
+            "southwest": {
+              "lat": 38.6012146,
+              "lng": -9.0506251
+            }
+          },
+          "location": {
+            "lat": 38.65128600000001,
+            "lng": -9.0018424
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.696867,
+              "lng": -8.9448131
+            },
+            "southwest": {
+              "lat": 38.6012146,
+              "lng": -9.0506251
+            }
+          }
+        },
+        "place_id": "ChIJUziVexA4GQ0RVSZEp7lVZPc",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

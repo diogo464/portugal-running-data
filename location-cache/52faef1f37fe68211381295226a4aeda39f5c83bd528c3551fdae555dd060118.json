@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "elvas, portalegre, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Elvas",
+            "short_name": "Elvas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Elvas",
+            "short_name": "Elvas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Elvas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9992939,
+              "lng": -7.032858
+            },
+            "southwest": {
+              "lat": 38.8326656,
+              "lng": -7.2027375
+            }
+          },
+          "location": {
+            "lat": 38.8802788,
+            "lng": -7.1636637
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9992939,
+              "lng": -7.032858
+            },
+            "southwest": {
+              "lat": 38.8326656,
+              "lng": -7.2027375
+            }
+          }
+        },
+        "place_id": "ChIJ857MAg4dFw0Ryi_z1DAuCr0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

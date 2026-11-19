@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são brás de alportel, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Brás de Alportel",
+            "short_name": "São Brás de Alportel",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Brás de Alportel",
+            "short_name": "São Brás de Alportel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Brás de Alportel",
+            "short_name": "São Brás de Alportel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Brás de Alportel, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1595936,
+              "lng": -7.875406600000001
+            },
+            "southwest": {
+              "lat": 37.1464614,
+              "lng": -7.901965400000001
+            }
+          },
+          "location": {
+            "lat": 37.152576,
+            "lng": -7.889052299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1595936,
+              "lng": -7.875406600000001
+            },
+            "southwest": {
+              "lat": 37.1464614,
+              "lng": -7.901965400000001
+            }
+          }
+        },
+        "place_id": "ChIJ7VmYUNuuGg0RAncYTvOHbW4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lousa, loures",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lousa",
+            "short_name": "Lousa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lousa",
+            "short_name": "Lousa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lousa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9167932,
+              "lng": -9.1847997
+            },
+            "southwest": {
+              "lat": 38.8666338,
+              "lng": -9.234756400000002
+            }
+          },
+          "location": {
+            "lat": 38.8896044,
+            "lng": -9.2063205
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9167932,
+              "lng": -9.1847997
+            },
+            "southwest": {
+              "lat": 38.8666338,
+              "lng": -9.234756400000002
+            }
+          }
+        },
+        "place_id": "ChIJtyHxTb7UHg0RQEaQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

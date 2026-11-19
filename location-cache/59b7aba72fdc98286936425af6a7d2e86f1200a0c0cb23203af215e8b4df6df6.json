@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "quartel dos bombeiros voluntários, sernancelhe, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sernancelhe",
+            "short_name": "Sernancelhe",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Sernancelhe e Sarzeda",
+            "short_name": "União das freguesias de Sernancelhe e Sarzeda",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sernancelhe",
+            "short_name": "Sernancelhe",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sernancelhe, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.926292,
+              "lng": -7.461710399999999
+            },
+            "southwest": {
+              "lat": 40.8338495,
+              "lng": -7.514976600000001
+            }
+          },
+          "location": {
+            "lat": 40.8998417,
+            "lng": -7.4900188
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.926292,
+              "lng": -7.461710399999999
+            },
+            "southwest": {
+              "lat": 40.8338495,
+              "lng": -7.514976600000001
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJu8Bj8iyjPA0REm8aH_dSL2I",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

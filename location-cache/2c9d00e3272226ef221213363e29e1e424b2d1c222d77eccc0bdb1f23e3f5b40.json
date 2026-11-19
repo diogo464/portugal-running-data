@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tocha, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tocha",
+            "short_name": "Tocha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tocha",
+            "short_name": "Tocha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cantanhede",
+            "short_name": "Cantanhede",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tocha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3889406,
+              "lng": -8.7196112
+            },
+            "southwest": {
+              "lat": 40.29104969999999,
+              "lng": -8.846326399999999
+            }
+          },
+          "location": {
+            "lat": 40.3147448,
+            "lng": -8.75415
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3889406,
+              "lng": -8.7196112
+            },
+            "southwest": {
+              "lat": 40.29104969999999,
+              "lng": -8.846326399999999
+            }
+          }
+        },
+        "place_id": "ChIJpbD6Qqa0Iw0R93H8W6Cw7Tg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

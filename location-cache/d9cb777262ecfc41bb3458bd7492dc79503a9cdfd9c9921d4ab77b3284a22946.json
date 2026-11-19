@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro desportivo nacional do jamor, oeiras, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça da Maratona",
+            "short_name": "Praça da Maratona",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Cruz Quebrada",
+            "short_name": "Cruz Quebrada",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "short_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1495-751",
+            "short_name": "1495-751",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça da Maratona, 1495-751 Cruz Quebrada, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.703912,
+            "lng": -9.2569885
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7053787802915,
+              "lng": -9.255710119708498
+            },
+            "southwest": {
+              "lat": 38.7026808197085,
+              "lng": -9.258408080291503
+            }
+          }
+        },
+        "place_id": "ChIJF8qtG4TLHg0RWiQVodR6Sb4",
+        "plus_code": {
+          "compound_code": "PP3V+H6 Cruz Quebrada, Portugal",
+          "global_code": "8CCGPP3V+H6"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

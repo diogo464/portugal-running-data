@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de golfe do aqueduto, paredes, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Campo de Golfe do Aqueduto",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Cova de Carros",
+            "short_name": "Vila Cova de Carros",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4580-630",
+            "short_name": "4580-630",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Campo de Golfe do Aqueduto, 4580-630 Vila Cova de Carros, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.2132345,
+            "lng": -8.368808099999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2145744802915,
+              "lng": -8.367437519708497
+            },
+            "southwest": {
+              "lat": 41.2118765197085,
+              "lng": -8.370135480291502
+            }
+          }
+        },
+        "place_id": "ChIJ575lvZ6OJA0Rmns-uph7OKo",
+        "plus_code": {
+          "compound_code": "6J7J+7F Vila Cova de Carros, Portugal",
+          "global_code": "8CHH6J7J+7F"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

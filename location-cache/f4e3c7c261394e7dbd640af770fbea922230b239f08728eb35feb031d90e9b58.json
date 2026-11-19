@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "marco de canaveses (porto), pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Marco de Canaveses",
+            "short_name": "Marco de Canaveses",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Marco",
+            "short_name": "Marco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Marco de Canaveses",
+            "short_name": "Marco de Canaveses",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Marco de Canaveses, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2004463,
+              "lng": -8.1268371
+            },
+            "southwest": {
+              "lat": 41.1587966,
+              "lng": -8.1840929
+            }
+          },
+          "location": {
+            "lat": 41.1855038,
+            "lng": -8.149687
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2004463,
+              "lng": -8.1268371
+            },
+            "southwest": {
+              "lat": 41.1587966,
+              "lng": -8.1840929
+            }
+          }
+        },
+        "place_id": "ChIJ7ypaz8eXJA0RbwX7y1jzJV0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

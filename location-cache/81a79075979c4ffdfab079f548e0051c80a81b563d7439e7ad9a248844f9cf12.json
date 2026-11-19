@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "request": {
+    "address": "herdade do freixo do meio, foros de vale figueira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Foros de Vale de Figueira",
+            "short_name": "Foros de Vale de Figueira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montemor-o-Novo",
+            "short_name": "Montemor-o-Novo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Foros de Vale de Figueira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7025065,
+            "lng": -8.325387899999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7039169802915,
+              "lng": -8.324201069708497
+            },
+            "southwest": {
+              "lat": 38.7012190197085,
+              "lng": -8.326899030291502
+            }
+          }
+        },
+        "place_id": "ChIJlW5O_ZSiGQ0RXAb6Sf_GH0E",
+        "plus_code": {
+          "compound_code": "PM3F+2R Foros de Vale Figueira, Portugal",
+          "global_code": "8CCHPM3F+2R"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

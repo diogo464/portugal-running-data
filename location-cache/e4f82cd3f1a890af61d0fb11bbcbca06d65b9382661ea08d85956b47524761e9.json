@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cabeço de vida, fontreira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fronteira",
+            "short_name": "Fronteira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fronteira",
+            "short_name": "Fronteira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fronteira",
+            "short_name": "Fronteira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Fronteira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.073491,
+              "lng": -7.6269634
+            },
+            "southwest": {
+              "lat": 39.041449,
+              "lng": -7.668383700000001
+            }
+          },
+          "location": {
+            "lat": 39.05599730000001,
+            "lng": -7.647754000000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.073491,
+              "lng": -7.6269634
+            },
+            "southwest": {
+              "lat": 39.041449,
+              "lng": -7.668383700000001
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJI20GCmV4Fw0RxAAD2AhhslM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

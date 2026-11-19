@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "milão, itália",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Milão",
+            "short_name": "Milão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Milão",
+            "short_name": "MI",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lombardia",
+            "short_name": "Lombardia",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Milão, Itália",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 45.53597329999999,
+              "lng": 9.2779051
+            },
+            "southwest": {
+              "lat": 45.3871031,
+              "lng": 9.0410827
+            }
+          },
+          "location": {
+            "lat": 45.4637384,
+            "lng": 9.1885446
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 45.53597329999999,
+              "lng": 9.2779051
+            },
+            "southwest": {
+              "lat": 45.3871031,
+              "lng": 9.0410827
+            }
+          }
+        },
+        "place_id": "ChIJPaOhy0zBhkcRkBp7bVbeMKY",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

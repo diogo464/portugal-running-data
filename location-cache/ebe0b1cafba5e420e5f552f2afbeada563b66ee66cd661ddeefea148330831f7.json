@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "gafanha da boa hora, vagos",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Gafanha da Boa Hora",
+            "short_name": "Gafanha da Boa Hora",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vagos",
+            "short_name": "Vagos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Gafanha da Boa Hora, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5829284,
+              "lng": -8.7270135
+            },
+            "southwest": {
+              "lat": 40.4773899,
+              "lng": -8.7840288
+            }
+          },
+          "location": {
+            "lat": 40.5487334,
+            "lng": -8.7572031
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5829284,
+              "lng": -8.7270135
+            },
+            "southwest": {
+              "lat": 40.4773899,
+              "lng": -8.7840288
+            }
+          }
+        },
+        "place_id": "ChIJv4puQVK5Iw0R-akxMK3uFR4",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

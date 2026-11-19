@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "request": {
+    "address": "torres novas, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Torres Novas",
+            "short_name": "Torres Novas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Torres Novas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6321069,
+              "lng": -8.450787499999999
+            },
+            "southwest": {
+              "lat": 39.3971375,
+              "lng": -8.673322299999999
+            }
+          },
+          "location": {
+            "lat": 39.5226697,
+            "lng": -8.550128299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6321069,
+              "lng": -8.450787499999999
+            },
+            "southwest": {
+              "lat": 39.3971375,
+              "lng": -8.673322299999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJtzNBOg6GGA0RkDqQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

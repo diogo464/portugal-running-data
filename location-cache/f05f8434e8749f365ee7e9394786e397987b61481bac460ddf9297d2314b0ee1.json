@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo rainha d. amélia, sintra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rainha D. Amélia",
+            "short_name": "Rainha D. Amélia",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+            "short_name": "União das freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rainha D. Amélia, Sintra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8334299,
+              "lng": -9.391853099999999
+            },
+            "southwest": {
+              "lat": 38.8329299,
+              "lng": -9.392980699999999
+            }
+          },
+          "location": {
+            "lat": 38.8330786,
+            "lng": -9.3922034
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.83452888029149,
+              "lng": -9.391067919708497
+            },
+            "southwest": {
+              "lat": 38.83183091970849,
+              "lng": -9.393765880291502
+            }
+          }
+        },
+        "place_id": "ChIJqfgW1UPaHg0RcuqrYjMiZy8",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

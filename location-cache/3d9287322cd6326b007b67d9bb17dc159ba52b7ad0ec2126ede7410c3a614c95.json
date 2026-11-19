@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "afife, viana do castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Afife",
+            "short_name": "Afife",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Afife, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7960436,
+              "lng": -8.8114531
+            },
+            "southwest": {
+              "lat": 41.7593079,
+              "lng": -8.8774236
+            }
+          },
+          "location": {
+            "lat": 41.7793772,
+            "lng": -8.861042099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7960436,
+              "lng": -8.8114531
+            },
+            "southwest": {
+              "lat": 41.7593079,
+              "lng": -8.8774236
+            }
+          }
+        },
+        "place_id": "ChIJKZYXTQnHJQ0RiboF5ndVNe4",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Afife",
+            "short_name": "Afife",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Afife",
+            "short_name": "Afife",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Afife, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.7793772,
+            "lng": -8.861042099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7807261802915,
+              "lng": -8.859693119708496
+            },
+            "southwest": {
+              "lat": 41.7780282197085,
+              "lng": -8.8623910802915
+            }
+          }
+        },
+        "place_id": "ChIJdca6CgvHJQ0RBXumAGo1nv4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

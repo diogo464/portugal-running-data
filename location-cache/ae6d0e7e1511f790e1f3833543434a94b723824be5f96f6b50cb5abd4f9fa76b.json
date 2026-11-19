@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "carvalhal, grândola",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Carvalhal",
+            "short_name": "Carvalhal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Grândola",
+            "short_name": "Grândola",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Carvalhal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.5053434,
+              "lng": -8.7037274
+            },
+            "southwest": {
+              "lat": 38.2338612,
+              "lng": -8.9128674
+            }
+          },
+          "location": {
+            "lat": 38.304655,
+            "lng": -8.769717499999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.5053434,
+              "lng": -8.7037274
+            },
+            "southwest": {
+              "lat": 38.2338612,
+              "lng": -8.9128674
+            }
+          }
+        },
+        "place_id": "ChIJUc25MopgGQ0REAiR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

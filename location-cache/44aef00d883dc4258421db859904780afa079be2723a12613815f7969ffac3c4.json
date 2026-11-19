@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "bárrio, alcobaça",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Bárrio",
+            "short_name": "Bárrio",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Bárrio, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.5780037,
+              "lng": -8.9889188
+            },
+            "southwest": {
+              "lat": 39.5190084,
+              "lng": -9.0683486
+            }
+          },
+          "location": {
+            "lat": 39.561667,
+            "lng": -9.0185348
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5780037,
+              "lng": -8.9889188
+            },
+            "southwest": {
+              "lat": 39.5190084,
+              "lng": -9.0683486
+            }
+          }
+        },
+        "place_id": "ChIJxxZEtKWoGA0RPPouOtIPwzs",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

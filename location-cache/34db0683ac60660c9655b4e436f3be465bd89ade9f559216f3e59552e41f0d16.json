@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova de santo andré, santiago do cacém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santo André",
+            "short_name": "Santo André",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santo André, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.1225414,
+              "lng": -8.7202804
+            },
+            "southwest": {
+              "lat": 38.0086501,
+              "lng": -8.825614999999999
+            }
+          },
+          "location": {
+            "lat": 38.0588998,
+            "lng": -8.7844006
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1225414,
+              "lng": -8.7202804
+            },
+            "southwest": {
+              "lat": 38.0086501,
+              "lng": -8.825614999999999
+            }
+          }
+        },
+        "place_id": "ChIJOaStqgzBGw0RQmlpM10FV_w",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

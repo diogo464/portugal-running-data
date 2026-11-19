@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cambra, vouzela, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Cambra e Carvalhal de Vermilhas",
+            "short_name": "União das freguesias de Cambra e Carvalhal de Vermilhas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vouzela",
+            "short_name": "Vouzela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Cambra e Carvalhal de Vermilhas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7033879,
+              "lng": -8.122325499999999
+            },
+            "southwest": {
+              "lat": 40.6390496,
+              "lng": -8.1978963
+            }
+          },
+          "location": {
+            "lat": 40.6854893,
+            "lng": -8.1550801
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7033879,
+              "lng": -8.122325499999999
+            },
+            "southwest": {
+              "lat": 40.6390496,
+              "lng": -8.1978963
+            }
+          }
+        },
+        "place_id": "ChIJ53g96MtqIw0RgD2R5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

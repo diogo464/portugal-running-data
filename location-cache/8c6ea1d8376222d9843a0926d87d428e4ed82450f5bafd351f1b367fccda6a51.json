@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cantão de valais, suíça",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Valais",
+            "short_name": "VS",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Suíça",
+            "short_name": "CH",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Valais, Suíça",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 46.65404720000001,
+              "lng": 8.4785187
+            },
+            "southwest": {
+              "lat": 45.85827,
+              "lng": 6.7705725
+            }
+          },
+          "location": {
+            "lat": 46.1904614,
+            "lng": 7.5449226
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 46.65404720000001,
+              "lng": 8.4785187
+            },
+            "southwest": {
+              "lat": 45.85827,
+              "lng": 6.7705725
+            }
+          }
+        },
+        "place_id": "ChIJF5p_6psij0cRYNgYQIj_AAE",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

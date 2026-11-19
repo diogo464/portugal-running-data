@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="">
+	<meta name="author" content="Habil Interactive">
+	<title>Corrida Dom Dinis 2026</title>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Condensed:300,300i,400,400i,700,700i|Open+Sans:400,600,600i,700,700i" />
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" />
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" />
+	<link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css" />
+	<!-- <link rel="stylesheet" href="/site/templates/scripts/owl-carousel/owl.carousel.css"> -->
+	<link rel="stylesheet" href="/site/templates/styles/style.css" />
+	<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+	<!--[if lt IE 9]>
+	<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+	<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+	<script src='/site/modules/EmailObfuscation/emo.min.js'></script>
+</head>
+<body class="event">
+<nav class="navbar navbar-fixed-top" role="navigation" id="event-top">
+	<div class="container">
+		<!-- Brand and toggle get grouped for better mobile display -->
+		<div id="event-title"><h1><a href="/eventos/corrida-dom-dinis-2026/">Corrida Dom Dinis 2026</a></h1></div>
+		<div class="navbar-header">
+			<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#top-navigation">
+				<span class="sr-only">Toggle navigation</span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+			</button>
+						<div class="by"><span class="by-text">BY</span><img src="/site/templates/images/logo-wetiming-white.png" width="50px" alt="WeTiming" class="wetiming-little-logo" /></div>
+			<style>
+				@media (min-width: 767px) {
+					.event-menu-mobile {
+						display: none;
+					}
+				}
+				.event-menu-mobile {
+					float:right;
+					width: 17rem;
+				}
+				.event-menu-mobile > .current {
+					font-family: "Roboto Condensed", sans-serif;
+					font-weight: 300;
+					font-size: 20px;
+					color: #cde9ff;
+					padding-top: 0px;
+					padding-bottom: 0px;
+					padding-left: 25px;
+					padding-right: 20px;
+					text-transform: none;
+				}
+				.event-menu-mobile > .current > div {
+					display: inline-block;
+				}
+				.event-menu-mobile > .current > i {
+					float: right;
+					line-height: 28px;
+				}
+				.event-menu-mobile.closed > .options {
+					display: none;
+				}
+				.event-menu-mobile > .options {
+					position: absolute;
+					z-index: 99;
+					background-color: #1074c0;
+					padding: 10px;
+				}
+				.event-menu-mobile > .options > a {
+					display: block;
+					font-family: "Roboto Condensed", sans-serif;
+					font-weight: 300;
+					font-size: 20px;
+					color: #cde9ff;
+					padding-top: 11px;
+					padding-bottom: 11px;
+					padding-left: 15px;
+					padding-right: 15px;
+					text-transform: none;
+					text-decoration: none;
+					line-height: 21px;
+					-webkit-transition: all 0.3s ease-out;
+					-moz-transition: all 0.3s ease-out;
+					-ms-transition: all 0.3s ease-out;
+					-o-transition: all 0.3s ease-out;
+					transition: all 0.3s ease-out;
+				}
+				.event-menu-mobile > .options > a:hover {
+					color: #eee;
+					background-color: rgba(255, 255, 255, 0.2);
+				}
+				.main-content h4 {
+					margin-bottom: 15px;
+				}
+			</style>
+			<div id="event-menu-mobile" class="navbar-nav event-menu-mobile closed">
+				<div class="current">
+					<div id='event-menu-mobile-text'>
+						O Evento					</div>
+					<i id="event-menu-mobile-icon" class="fa fa-chevron-down" aria-hidden="true"></i>
+				</div>
+				<div id="event-menu-options" class="options">
+					<a href="/eventos/corrida-dom-dinis-2026/percursos/">Percursos</a><a href="https://corridadomdinis2026.admeus.org/" target="_blank">Inscreva-se já!</a>				</div>
+			</div>
+			<script type='text/javascript' src='/wire/modules/Jquery/JqueryCore/jquery-1.11.1.js'></script>
+			<script>
+				$(document).ready(function() {
+
+					var container = document.getElementById('event-menu-mobile');
+					var text = document.getElementById('event-menu-mobile-text');
+					var icon = document.getElementById('event-menu-mobile-icon');
+					var open = false;
+
+					icon.addEventListener("click", toggleFilter);
+					text.addEventListener("click", toggleFilter);
+
+					function toggleFilter() {
+						if (open==true) {
+							container.classList.replace("open", "closed");
+							icon.classList.replace("fa-chevron-up", "fa-chevron-down");
+							open = false;
+						} else {
+							container.classList.replace("closed", "open");
+							icon.classList.replace("fa-chevron-down", "fa-chevron-up");
+							open = true;
+						}
+					}
+				});
+			</script>
+		</div>
+		<!-- Collect the nav links, forms, and other content for toggling -->
+		<style>
+			#event-top {
+				background-color: #1074c0;
+			}
+			body.event {
+				padding-top: 98px;
+			}
+			.main-content > h4 {
+				margin-bottom: 0;
+			}
+			#event-top ul.navbar-nav li a {
+				font-family: "Roboto Condensed", sans-serif;
+				font-weight: 300;
+				font-size: 20px;
+				color: #cde9ff;
+				padding-top: 16px;
+				padding-bottom: 16px;
+				padding-left: 15px;
+				padding-right: 15px;
+				text-transform: none;
+			}
+		</style>
+		<div class="collapse navbar-collapse" id="top-navigation">
+						<ul class="nav navbar-nav navbar-right main-menu">
+				<li class=""><a href="/"><span class="nav-label">Início</span></a></li><li class=" active"><a href="/eventos/"><span class="nav-label">Eventos</span></a></li><li><a href="/resultados/"><span class="nav-label">Resultados</span></a></li><li><a href="/servicos/"><span class="nav-label">Sobre nós</span></a></li><li class=""><a href="https://werun.pt/atletas-werun/"><span class="nav-label">Atletas We Run</span></a></li><li><a href="/contactos/"><span class="nav-label">Contactos</span></a></li><li class=""><a href="https://werun.pt/parceiros/"><span class="nav-label">Parceiros</span></a></li>				<li><a href="https://www.facebook.com/WeRun.pt" target="_blank"><i class="fa fa-facebook"></i></a></li>
+		<li><a href="https://www.instagram.com/werun.pt" target="_blank"><i class="fa fa-instagram"></i></a></li>			</ul>
+					</div>
+		<!-- /.navbar-collapse -->
+	</div>
+	<!-- /.container -->
+</nav>
+<style>
+	.event-cover .container .event-button .button .btn-action {
+		color: white;
+		background-color: #1074c0;
+		/*border: 1px solid #1074c0;*/
+		-webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    letter-spacing: normal;
+    text-weight: 700;
+    /*color: #eee;*/
+    font-weight: 400;
+	}
+	.panel .panel-heading {
+		background-color: white;
+		border: none;
+		color: #1074c0;
+		border: 1px solid #1074c0;
+		-moz-border-radius: 1rem;
+		-webkit-border-radius: 1rem;
+		border-radius: 1rem;
+		background-clip: padding-box;
+	}
+	.panel .panel-body {
+    background-color: white;
+	}
+	.reservation-button .btn-action {
+		color: white;
+		background-color: #1074c0;
+		/*border: 1px solid #1074c0;*/
+		-webkit-box-shadow: none;
+    -moz-box-shadow: none;
+    box-shadow: none;
+    letter-spacing: normal;
+    font-weight: 300;
+	}
+	.nav.event-menu {
+		display: none;
+	}
+	.navbar-header > .event-menu {
+		display: none;
+	}
+	.navbar-header > .event-menu > li{
+		display: inline;
+	}
+	.navbar-fixed-bottom .navbar-collapse, .navbar-fixed-top .navbar-collapse {
+    max-height: 400px;
+	}
+	@media (max-width: 1200px) {
+		.event-cover {
+			height: 400px;
+		}
+	}
+	@media (min-width: 768px) and (max-width: 992px) {
+		.event-cover {
+			height: 380px;
+		}
+		.col-md-4.poster {
+			width: 40%;
+			float: left;
+		}
+		.col-md-3.event-menu {
+			width: 30%;
+			float: right;
+		}
+		.col-md-9 {
+			width: 70%;
+		}
+	}
+	@media (max-width: 767px) {
+		body.event {
+			padding-top: 96px;
+		}
+		/*.nav.main-menu {
+			display: table-cell; vertical-align: top;
+			width: 60%;
+		}
+		.nav.event-menu {
+			display: table-cell; vertical-align: top;
+			width: 50%;
+		}*/
+		.navbar-header > .by {
+			display: inline-block;
+		}
+		.navbar-header > .event-menu {
+			display: inline-block;
+			float:right;
+			margin-top:12px;
+			margin-right:2px;
+		}
+		.navbar-header > .event-menu a {
+			text-decoration: none;
+		}
+		.event-cover {
+			height: 380px;
+		}
+		.col-md-4.poster {
+			width: 40%;
+			float: left;
+		}
+		.col-md-3.event-menu {
+			display: none;
+		}
+	}
+	@media (max-width: 750px) {
+		.event-cover {
+			height: 350px;
+		}
+	}
+	@media (max-width: 700px) {
+		.event-cover {
+			height: 330px;
+		}
+		.col-md-4.poster {
+			width: 300px;
+			float: left;
+		}
+	}
+	#event-action {
+		z-index: 100;
+	}
+</style>
+<div class="event-cover" style="background-image: url('/site/assets/files/6735/banner_corrida_dom_dinis_2026-1.1920x430.png');">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-4 poster">
+				<div class="event-poster">
+					<img src="/site/assets/files/6735/46917a7a-4b72-414b-9d43-c71090c45042-1.600x850.png" class="img-responsive" />
+				</div>
+			</div>
+			<div class="col-md-5">
+			</div>
+			<div class="col-md-3 event-menu">
+				<div class="event-button" id="event-action">
+											<div class="event-date">
+							<div class="day">22</div>
+							<div class="month">Nov</div>
+						</div>
+										<div class="local">Odivelas</div>
+					<div class="button"><a href="/eventos/corrida-dom-dinis-2026/" class="btn btn-lg btn-action btn-block">O Evento</a></div>
+					<div class="button"><a href="/eventos/corrida-dom-dinis-2026/percursos/" class="btn btn-lg btn-action btn-block">Percursos</a></div>					<div class="button">
+						<a href="https://corridadomdinis2026.admeus.org/" target="_blank" class="btn btn-lg btn-action btn-block">INSCREVA-SE JÁ!</a>					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="container event-content main-content">
+	<div class="row">
+		<div class="col-md-9">
+			<p>.</p>
+
+<p>A Câmara Municipal de Odivelas, com a colaboração do Centro de Marcha e Corrida de Odivelas e dos Bombeiros Voluntários de Odivelas, promove no próximo dia 22 de Novembro de 2026, pelas 09h30, a prova de atletismo Corrida Dom Dinis, inserida nas comemorações do 28º aniversário do município de Odivelas. É uma prova de atletismo em circuito de estrada na distância de 10 km e que inclui uma Caminhada de 4 km e a Corridinha do Dinis.</p>
+
+<p>A prova destina-se a participantes de todas as idades e de ambos os sexos, estando limitada a 1500 participantes.</p>
+
+<h3><a href="https://werun.pt/site/assets/files/6735/guia_do_atleta_-_corrida_dom_dinis_2026.pdf">GUIA DO ATLETA</a></h3>
+
+<h3><a href="https://werun.pt/site/assets/files/6735/listagem_de_inscricoes_pdf_corrida_dom_dinis_-_guia.pdf">LISTAGEM DE INSCRITOS</a></h3>
+
+<p><strong>Todos os participantes na Corrida Dom Dinis poderão visitar o Mosteiro de Odivelas, entre as 9h00 e as 13h00, do dia 22 de novembro, gratuitamente.</strong></p>
+
+<p><img alt="" src="/site/assets/files/6735/mosteiro_dom_dinis.900x0-is.jpg" width="900" /></p>						<div class="organization">
+							<h2>Organização</h2>
+							Este evento é organizado por <strong>Câmara Municipal de Odivelas</strong><br />
+															Contacto: <span id="emo_email_1" class="emo_email">Enable JavaScript to view protected content.</span><br />
+														Sistemas de cronometragem: <a href="https://werun.pt/servicos/" target="_blank">WeTiming</a>
+						</div>
+														<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788088588-2843-1" href="#1788088588-2843-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">1. Prova - Data / Hora / Local</h3>
+								</div>
+							</a>
+							<div id="1788088588-2843-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Dia 22 de Novembro de 2026 – 09h30 – Mosteiro de São Dinis e São Bernardo - Largo Dom Dinis, 2675-368 Odivelas.</p>
+
+<p>Programa:</p>
+
+<p>07:30 - Secretariado</p>
+
+<p>09:30 - Partida Corridinha do Dinis</p>
+
+<p>10:00 - Partida Corrida 10km</p>
+
+<p>10:20 - Partida Caminhada 4km</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788088653-2536-1" href="#1788088653-2536-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">2. Distâncias</h3>
+								</div>
+							</a>
+							<div id="1788088653-2536-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Corrida de juniores, seniores e veteranos (masculinos e femininos) - 10 km</p>
+
+<p>Caminhada  - 4 km</p>
+
+<p>Bambis - (até 6 anos) - 150 metros</p>
+
+<p>Benjamins A - (7 aos 9 anos) - 500 metros </p>
+
+<p>Benjamins B - (10 aos 11 anos) - 500 metros </p>
+
+<p>Infantis - (12 aos 13 anos) - 1000 metros </p>
+
+<p>Iniciados - (14 aos 15 anos) - 1500 metros </p>
+
+<p>Juvenis - (16 aos 17 anos) - 2000 metros </p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788088694-1034-1" href="#1788088694-1034-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">3. Abastecimento</h3>
+								</div>
+							</a>
+							<div id="1788088694-1034-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Abastecimento líquido aos 5 km (aproximadamente) na corrida e no final para todos os participantes.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788088720-3254-1" href="#1788088720-3254-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">4. Preço de inscrição</h3>
+								</div>
+							</a>
+							<div id="1788088720-3254-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Corrida 10km – 5€ </p>
+
+<p>Caminhada 4km - 3€</p>
+
+<p>Corridinha do Dinis - Gratuita</p>
+
+<p>T-Shirt do Evento - 7€</p>
+
+<p><strong>Data Limite de Inscrição - 16 de Novembro</strong>        </p>
+
+<p><img alt="" src="/site/assets/files/6735/t-shirt_dom_dinis.450x0-is.png" width="450" /></p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089231-8929-1" href="#1788089231-8929-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">5. Métodos de Inscrição</h3>
+								</div>
+							</a>
+							<div id="1788089231-8929-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Online, através do site Oficial Werun.pt sendo o pagamento efetuado através de referência de pagamento.</p>
+
+<p><strong>Limite de Participantes</strong></p>
+
+<p> O evento está limitado à participação máxima de 1500 participantes.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089288-5642-1" href="#1788089288-5642-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">6. Kit do Atleta</h3>
+								</div>
+							</a>
+							<div id="1788089288-5642-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>O kit atleta, é composto por dorsal e medalha de participação para os atletas dos 10km e Corridinha do Dinis.</p>
+
+<p>Estará disponível no site da prova um diploma eletrónico de participação para todos os participantes dos 10km.</p>
+
+<p><strong>Entrega do kit de atleta - local / data/ hora</strong></p>
+
+<ul>
+	<li>
+	<p>O Kit de atleta será entregue na véspera do evento, <strong>sábado dia 21 de Novembro  na Decatlhon de Loures, Centro Comercial Continente Loures das 11h às 17h00 </strong><a href="https://maps.app.goo.gl/nzmycbzpGL4Uqo1q6">Localização</a> </p>
+	</li>
+	<li>
+	<p>Através da confirmação de inscrição recebida na caixa de e-mail após o pagamento. Em caso de recolha do kit do atleta em nome de outro participante, pode ocorrer desde que seja apresentado o comprovativo de inscrição;  </p>
+	</li>
+	<li>
+	<p>A We Run agradece que o levantamento do dorsal seja efectuado nos dias e locais estipulados para o efeito. Caso não seja possível o atleta deverá solicitar a entrega do dorsal no dia da prova entre as 7h00 e as 8h30, através do e-mail <span id="emo_email_2" class="emo_email">Enable JavaScript to view protected content.</span> .</p>
+	</li>
+</ul></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089423-4679-1" href="#1788089423-4679-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">7. Obrigatoriedade dos participantes</h3>
+								</div>
+							</a>
+							<div id="1788089423-4679-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>É obrigatório a utilização do respetivo dorsal, colocado no peito, bem como do chip na corrida de 10 km.</p>
+
+<p>A Organização desqualificará todos os atletas que:</p>
+
+<p>   - Não tenham o dorsal devidamente colocado;</p>
+
+<p>   - Utilizem o dorsal de outro atleta;</p>
+
+<p>   - Dobrem ou manipulem a publicidade do dorsal.</p>
+
+<p>Os atletas que não tenham o dorsal colocado, não serão autorizados a circular no percurso e não terão acesso aos brindes.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089462-7316-1" href="#1788089462-7316-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">8. Prémios</h3>
+								</div>
+							</a>
+							<div id="1788089462-7316-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Vencedores da corrida de 10 km:</p>
+
+<p>     - Serão atribuídos prémios aos 3 primeiros classificados da geral masculina e feminina;</p>
+
+<p>     - Serão atribuídas medalhas aos 3 primeiros classificados de cada escalão.</p>
+
+<p><strong>Escalões etários</strong></p>
+
+<p>Corrida de 10km: Masculinos e Femininos: juniores e seniores (18/34 anos); Veteranos l (35/39 anos); Veteranos ll (40/44 anos); Veteranos lll (45/49 anos); Veteranos lV (50/54 anos); Veteranos V (55/59 anos); Veteranos Vl (+ 60 anos).</p>
+
+<p>Nota: De acordo com os regulamentos da Federação Portuguesa de Atletismo, Não poderão participar na prova de 10 km indivíduos com idades inferiores às estabelecidas.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089522-5325-1" href="#1788089522-5325-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">9. Comportamentos antidesportivos</h3>
+								</div>
+							</a>
+							<div id="1788089522-5325-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Serão desclassificados ou convidados a abandonar a prova, pela Organização, aqueles que:</p>
+
+<p>     - Apresentem mau estado físico;</p>
+
+<p>     - Não apresentem o dorsal bem visível no peito;</p>
+
+<p>     - Não tenham o chip colocado corretamente;</p>
+
+<p>     - Não cumpram o percurso na totalidade;</p>
+
+<p>     - Não respeitem as indicações da Organização;</p>
+
+<p>     - Manifestem comportamento antidesportivo.</p>
+
+<p>De igual modo, as autoridades de segurança obrigarão a abandonar o percurso, aqueles que se deslocarem de bicicleta, patins ou outro meio locomotor.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089565-0046-1" href="#1788089565-0046-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">10. Assistência médica no percurso</h3>
+								</div>
+							</a>
+							<div id="1788089565-0046-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>A Organização da prova disponibilizará aos participantes apoio médico durante a partida, percurso e meta.</p>
+
+<p>Caso haja necessidade de continuidade do atendimento médico de emergência, este será efetuado no serviço nacional de saúde, sob a responsabilidade do mesmo.</p>
+
+<p>A equipa médica terá autoridade para retirar de qualquer uma das provas, atletas que não se revelem aptos a participar ou que tenham recebido cuidados médicos vitais durante a prova.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089595-8486-1" href="#1788089595-8486-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">11. Reclamações</h3>
+								</div>
+							</a>
+							<div id="1788089595-8486-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>As reclamações deverão ser efetuadas de acordo com a normativa da International Association of Athletics Federations (IAAF) e da Federação Portuguesa de Atletismo (FPA), juntando 50 euros à reclamação. Este valor ficará depositado até que se resolva a reclamação apresentada, demorando o tempo necessário para comprovar e consultar os dados apresentados. O valor será restituído se a reclamação for justificada.</p>
+
+<p>Qualquer reclamação terá de ser apresentada por escrito em papel timbrado da Organização no local do evento.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089626-2283-1" href="#1788089626-2283-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">12. Condições de participação</h3>
+								</div>
+							</a>
+							<div id="1788089626-2283-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>A concentração dos atletas far-se-á nos 15 minutos anteriores ao horário previsto, segundo as instruções da Organização;</p>
+
+<p>Durante a corrida e no final haverá postos de abastecimento com água, bem como posto de assistência médica para qualquer emergência;</p>
+
+<p>A Organização garante a todos os concorrentes que levem o seu dorsal e chip devidamente colocado na região abdominal, a atribuição de classificação e tempo, através de um sistema de cronometragem que opera em RFID.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089656-9417-1" href="#1788089656-9417-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">13. Seguro desportivo</h3>
+								</div>
+							</a>
+							<div id="1788089656-9417-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>Todos os participantes, devidamente inscritos, estão cobertos por uma apólice de seguro.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089684-8836-1" href="#1788089684-8836-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">14. Cedência dos direitos de imagem</h3>
+								</div>
+							</a>
+							<div id="1788089684-8836-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>O participante, ao proceder à inscrição, autoriza a cedência, de forma gratuita e incondicional, os direitos de utilização da sua imagem, autorizando a sua reprodução em peças comunicacionais de apoio.</p>
+
+<p>Evento sujeito a recolha de imagens e divulgação nos diversos suportes de comunicação da CMO.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089714-0388-1" href="#1788089714-0388-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">15. Cancelamento da inscrição</h3>
+								</div>
+							</a>
+							<div id="1788089714-0388-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>A Organização não aceita a devolução do valor da inscrição.</p></div>
+							</div>
+						</div>
+											<div class="panel panel-primary">
+							<a data-toggle="collapse" data-parent="#1788089741-3951-1" href="#1788089741-3951-1" class="collapsed">
+								<div class="panel-heading">
+									<span class="pull-left clickable"></span>
+									<h3 class="panel-title">16. Politica de cancelamento da prova</h3>
+								</div>
+							</a>
+							<div id="1788089741-3951-1" class="panel-collapse collapse">
+								<div class="panel-body"><p>O cancelamento da prova pode ocorrer devido a fatores externos à Organização, nomeadamente: catástrofes naturais, greves, manifestações, impossibilidade de usar as vias de circulação de trânsito, impossibilidade de usar telecomunicações, restrições do governo, nova legislação.</p>
+
+<p>Nestes casos, a Organização reserva-se no direito de nos 30 dias seguintes à data prevista para a realização da prova, emitir um parecer acerca das ações a serem tomadas resultantes da gravidade do cancelamento.</p></div>
+							</div>
+						</div>
+												<div class="event-reservation">
+					<a name="reservation"></a>
+														<div class="text-center reservation-button"><a href="https://corridadomdinis2026.admeus.org/" target="_blank" class="btn btn-lg btn-action">INSCREVA-SE JÁ!</a></div>
+												</div>
+					</div>
+		<div class="col-md-3">
+		</div>
+	</div>
+</div>
+<div class="partners">
+	<div class="container text-center">
+					<h3>Apoios</h3>
+			<div class="logos">
+				<div class="supporter"><img src="http://werun.pt/site/assets/files/6735/autocambota_logo.100x0.png" /></div><div class="supporter"><img src="http://werun.pt/site/assets/files/6735/5_png_logo_hospital_da_luz.100x0.png" /></div><div class="supporter"><img src="http://werun.pt/site/assets/files/6735/decathlon.100x0.png" /></div>			</div>
+			</div>
+</div>
+<footer>
+			<style>
+			footer .footer-body h4:first-child {
+				color: white;
+			}
+		</style>
+		<div class="container footer-body">
+			<div class="row">
+				<div class="col-md-4">
+					<h4>Contactos</h4>
+Praceta da Quintinha, Nº 5a <br />2620-161 Odivelas<br />
+<span id="emo_email_3" class="emo_email">Enable JavaScript to view protected content.</span><br />
+TL (+351) <b>218 228 784</b><small> (chamada para a rede fixa nacional)</small><br />
+TM (+351) <b>963 704 536</b><small> (chamada para a rede móvel nacional)</small><br />				</div>
+				<div class="col-md-8">
+					<div id="form-newsletter">
+    <link href="https://em.marketmail.pt/css/embedded.css" rel="stylesheet" type="text/css">
+    <style>
+        .subscribe-embedded-form {
+            color: #333;
+            background-color: transparent!important;
+            padding: 0;
+            margin-left:0;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+        .subscribe-embedded-form label {
+            color: #555!important;
+        }
+        .subscribe-embedded-form label.error {
+            color: white !important;
+            margin-top: 6px !important;
+            margin-bottom: 5px !important;
+            margin-left: 0px !important;
+            text-align: left;
+            padding-left: 0px !important;
+        }
+        .subscribe-embedded-form .checkbox label {
+            position: absolute;
+            margin-top: 0 !important;
+            padding-left: 25px;
+            color:rgba(255, 255, 255, 0.5) !important;
+        }
+        .subscribe-embedded-form .checkbox label input {
+            position: absolute;
+            top: 1px;
+            left: 25px;
+        }
+        .subscribe-embedded-form .checkbox label label.error {
+            position: absolute;
+            left: 5px;
+            color: white !important;
+        }
+    </style>
+    <div class="subscribe-embedded-form">
+        <form action="https://em.marketmail.pt/lists/5b06a32672741/embedded-form-subscribe-captcha" method="POST" class="form-validate-jqueryz">
+            <div style="margin-bottom:20px; display:inline-block; width: calc(100% - 100px);" class="form-group control-text">
+                <input id="EMAIL" placeholder="E-mail *" value="" type="text" name="EMAIL" class="form-control required email " >
+            </div>
+            <div style="display:inline-block; float:right;" class="form-button">
+                <button class="btn btn-primary">Subscrever</button>
+            </div>
+            <div style="margin-bottom:0; display:inline-block; width:48%;" class="form-group control-text">
+                <input id="FIRST_NAME" placeholder="Nome" value="" type="text" name="FIRST_NAME" class="form-control " >
+            </div>
+            <div style="margin-bottom:0; display:inline-block; width:48%; float:right"  class="form-group control-text">
+                <input id="LAST_NAME" placeholder="Apelido" value="" type="text" name="LAST_NAME" class="form-control " ></div>
+            <div class="form-group control-checkboxes">
+                <div class="checkboxes-container">
+                    <div class="checkbox">
+                        <label>
+                            Aceito as Condições de Utilização e Política de Confidencialidade<span style="margin:2px; padding:0px; background-color:transparent">*</span>
+                            <input type="checkbox" id="RPGD[]" name="RPGD[]" value="1" class="styled">
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+    <link href="https://em.marketmail.pt/assets/css/icons/icomoon/styles.css" rel="stylesheet" type="text/css">
+    <link href="https://em.marketmail.pt/assets/css/components.css" rel="stylesheet" type="text/css">
+    <link href="https://em.marketmail.pt/css/app.css?v=3.0.18-rc5" rel="stylesheet" type="text/css">
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/core/libraries/jquery.min.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/forms/validation/validate.min.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/pickers/pickadate/picker.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/pickers/pickadate/picker.date.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/forms/styling/uniform.min.js"></script>
+    <script type="text/javascript" src="https://em.marketmail.pt/assets/js/plugins/pickers/anytime.min.js"></script>
+    <script>
+    var DATATABLE_TRANSLATE_URL = 'https://em.marketmail.pt/datatable_locale';
+    var JVALIDATE_TRANSLATE_URL = 'https://em.marketmail.pt/jquery_validate_locale';
+    var APP_URL = 'https://em.marketmail.pt';
+    var LANG_OK = 'OK';
+    var LANG_DELETE_VALIDATE = 'Pff introduza o texto exactamente como ele é mostrado para confirmar a eliminação.';
+    var LANG_DATE_FORMAT = 'yyyy-mm-dd';
+    var LANG_ANY_DATETIME_FORMAT = '%Z-%m-%d, %H:%i';
+    var LANG_J_DATE_FORMAT = 'yyyy-mm-dd';
+    var CSRF_TOKEN = "lUwiQla3VadHwbtmvmD1I9UDfDpqQDgWLzqWom4x";
+    </script>
+    <script>
+      $.noConflict();jQuery( document ).ready(function( $ ) {
+        $(".subscribe-embedded-form form").validate({rules:{"RPGD[]": {required: true}, 
+                                                            EMAIL: {required: true,email: true,remote: "https://em.marketmail.pt/lists/5b06a32672741/check-email" }},
+                                                     messages: {"RPGD[]": "Este campo é necessário.",
+                                                                "EMAIL": "Este campo é necessário." }});
+        $('.pickadate').pickadate({format: LANG_J_DATE_FORMAT, selectYears: 100});
+        if ($(".pickadatetime").length) {
+            $(".pickadatetime").AnyTime_picker({format: LANG_ANY_DATETIME_FORMAT});
+        }});
+    </script>
+</div>
+				</div>
+			</div>
+		</div>
+		<style>
+		.copyright > .container > ul {
+			display: inline;
+		}
+		.copyright > .container > ul > li {
+			display: inline;
+			margin-left: 1em;
+		}
+	</style>
+	<div class="copyright">
+		<div class="container text-center">
+			&copy; 2026 - We Run			<ul class="list-unstyled page-list">
+	<li><a href="/termos-e-condicoes/">Termos&nbsp;e&nbsp;Condições</a></li>
+	<li><a href="/resolucao-alternativa-de-litigios/">Resolução&nbsp;Alternativa&nbsp;de&nbsp;Litígios</li>
+	<li><a href="/politica-de-confidencialidade/">Política&nbsp;de&nbsp;Confidencialidade</li>
+</ul>
+		</div>
+	</div>
+</footer>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
+<!-- <script src="/site/templates/scripts/owl-carousel/owl.carousel.min.js"></script> -->
+<script src="/site/templates/scripts/main.js"></script>
+<script src="/site/templates/scripts/ajax-forms.js"></script>
+<script src="/site/templates/scripts/signup/signup.js"></script>
+	<script type="text/javascript" src="//www.bol.pt/scripts/jquery.bol.iframe-1.2.0.js?v=10"></script>
+	<script type="text/javascript">
+		$(document).ready(function () {
+			var opcoes = {
+				url: 'https://corridadomdinis2026.admeus.org/',
+				width: '100%',
+				heightDefault: '720px'
+			};
+			$(".iframeBilheteiraOnline").bol_iFrame(opcoes).addClass("Sucesso");
+		});
+	</script>
+	<div id="eu_cookie" >
+		Este site utiliza cookies para melhorar a sua experiência de navegação. <a href="/termos-e-condicoes/">Saiba mais...</a>&nbsp;&nbsp;&nbsp;<a href="#" id="remove_eu_cookie" class="cookie-button">Concordo</a>
+	</div>
+	<script type="text/javascript">
+
+		function SetCookie(c_name, value, expiredays) {
+			var exdate = new Date();
+			exdate.setDate(exdate.getDate() + expiredays);
+			document.cookie = c_name + "=" + escape(value) + ";path=/" + ((expiredays==null) ? "" : ";expires=" + exdate.toGMTString());
+		}
+
+		if(document.cookie.indexOf("eu_cookie") === -1) {
+			$("#eu_cookie").show();
+			$('.navbar-fixed-top').css('margin-top', $('#eu_cookie').outerHeight(true));
+			$('body').css('margin-top', $('#eu_cookie').outerHeight(true));
+		}
+
+		$(window).resize(function() {
+			$('.navbar-fixed-top').css('margin-top', $('#eu_cookie').outerHeight(true));
+			$('body').css('margin-top', $('#eu_cookie').outerHeight(true));
+		});
+
+		$("#remove_eu_cookie").click(function() {
+			SetCookie('eu_cookie_apt','eu_cookie_apt', 365 * 3);
+			$("#eu_cookie").hide();
+			$('body').animate({'margin-top': 0}, 300);
+			$('.navbar-fixed-top').animate({'margin-top': 0}, 300);
+		});
+
+	</script>
+
+<!-- emo -->
+<script>
+ var emo_addr = new Array();
+ emo_addr[0] = "XLxIs2io0n3fSwrUFD1d6GYajgeZc7KWJm9zqP5HByAvQEbTu.OplNCk+th8RMV4";
+ emo_addr[1] = "UisJjC.mckSM05GEZNMPZY2yZx0JeonPgzl9ZY2yZoDTr57Pc52QFo7PcHGbfHLl0ztHganmZsLkganNZ9tu7IuTjd+X";
+ emo_addr[2] = "UisJjC.mckSM05GEZNMPZY2yZx0JeonPgzl9ZY2yZoDTr5Pbg5MX7CGO7Y+bcoF9U5Pbg5MX7CGO7Y+bcoFRfCsV";
+ emo_addr[3] = emo_addr[2];
+ addLoadEvent(emo_replace());
+</script>
+
+</body>
+</html>

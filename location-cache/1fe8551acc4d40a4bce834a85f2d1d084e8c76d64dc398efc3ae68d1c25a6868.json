@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila franca das naves, guarda, trancoso, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Trancoso",
+            "short_name": "Trancoso",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Trancoso (São Pedro e Santa Maria) e Souto Maior",
+            "short_name": "União das freguesias de Trancoso (São Pedro e Santa Maria) e Souto Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Trancoso",
+            "short_name": "Trancoso",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Trancoso, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7907394,
+              "lng": -7.3425503
+            },
+            "southwest": {
+              "lat": 40.7595962,
+              "lng": -7.3627875
+            }
+          },
+          "location": {
+            "lat": 40.7787604,
+            "lng": -7.3491442
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7907394,
+              "lng": -7.3425503
+            },
+            "southwest": {
+              "lat": 40.7595962,
+              "lng": -7.3627875
+            }
+          }
+        },
+        "place_id": "ChIJ_V9t8IuTPA0REdqgpe56zA0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

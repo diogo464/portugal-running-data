@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "request": {
+    "address": "costa nova, ílhavo, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia da Costa Nova",
+            "short_name": "Praia da Costa Nova",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "17",
+            "short_name": "17",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua da Quinta do Cravo",
+            "short_name": "R. da Quinta do Cravo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Gafanha da Encarnação",
+            "short_name": "Gafanha da Encarnação",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gafanha da Encarnação",
+            "short_name": "Gafanha da Encarnação",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ílhavo",
+            "short_name": "Ílhavo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praia da Costa Nova, R. da Quinta do Cravo 17, Gafanha da Encarnação, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.61747099999999,
+            "lng": -8.753421
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.61925503029149,
+              "lng": -8.751496069708498
+            },
+            "southwest": {
+              "lat": 40.61655706970849,
+              "lng": -8.754194030291503
+            }
+          }
+        },
+        "place_id": "ChIJt9ZzCQa-Iw0RtpaBpaKNGKs",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

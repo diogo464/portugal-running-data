@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pista de atletismo de altura, avenida 24 de junho, castro marim, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Faro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.0738998,
+              "lng": -7.8093544
+            },
+            "southwest": {
+              "lat": 36.9617104,
+              "lng": -8.0004686
+            }
+          },
+          "location": {
+            "lat": 37.0164626,
+            "lng": -7.9351983
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0738998,
+              "lng": -7.8093544
+            },
+            "southwest": {
+              "lat": 36.9617104,
+              "lng": -8.0004686
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJp_qQIudSBQ0RWv9KSdTCc40",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida 24 de Junho",
+            "short_name": "Av. 24 de Junho",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Altura",
+            "short_name": "Altura",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Altura",
+            "short_name": "Altura",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Marim",
+            "short_name": "Castro Marim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. 24 de Junho, Altura, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1818739,
+              "lng": -7.4922407
+            },
+            "southwest": {
+              "lat": 37.1705333,
+              "lng": -7.5084806
+            }
+          },
+          "location": {
+            "lat": 37.1734011,
+            "lng": -7.5000934
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1818739,
+              "lng": -7.4922407
+            },
+            "southwest": {
+              "lat": 37.1705333,
+              "lng": -7.5084806
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJVTUpkRIZEA0Rnfp7U_SO7x4",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

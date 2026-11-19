@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castelões, vila nova de famalicão",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castelões",
+            "short_name": "Castelões",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelões",
+            "short_name": "Castelões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castelões, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4210721,
+              "lng": -8.4144271
+            },
+            "southwest": {
+              "lat": 41.4030048,
+              "lng": -8.4455107
+            }
+          },
+          "location": {
+            "lat": 41.4114125,
+            "lng": -8.4291501
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4210721,
+              "lng": -8.4144271
+            },
+            "southwest": {
+              "lat": 41.4030048,
+              "lng": -8.4455107
+            }
+          }
+        },
+        "place_id": "ChIJzc55suL2JA0RlO_-H4TZVoc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lordelo, paredes",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lordelo",
+            "short_name": "Lordelo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lordelo",
+            "short_name": "Lordelo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lordelo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2571696,
+              "lng": -8.396277399999999
+            },
+            "southwest": {
+              "lat": 41.2212916,
+              "lng": -8.4505538
+            }
+          },
+          "location": {
+            "lat": 41.2343167,
+            "lng": -8.4102508
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2571696,
+              "lng": -8.396277399999999
+            },
+            "southwest": {
+              "lat": 41.2212916,
+              "lng": -8.4505538
+            }
+          }
+        },
+        "place_id": "ChIJbxFLN5aLJA0RcPSQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Lordelo",
+            "short_name": "Lordelo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lordelo",
+            "short_name": "Lordelo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lordelo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2571696,
+              "lng": -8.396277399999999
+            },
+            "southwest": {
+              "lat": 41.2212916,
+              "lng": -8.4505538
+            }
+          },
+          "location": {
+            "lat": 41.2379674,
+            "lng": -8.4239055
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2571696,
+              "lng": -8.396277399999999
+            },
+            "southwest": {
+              "lat": 41.2212916,
+              "lng": -8.4505538
+            }
+          }
+        },
+        "place_id": "ChIJ2eDwKZOLJA0RJOFo2ZNJGAM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

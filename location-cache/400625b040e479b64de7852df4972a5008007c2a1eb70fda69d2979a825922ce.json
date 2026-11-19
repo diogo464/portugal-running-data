@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "museu engenho de sebolido (igreja matriz), sebolido, penafiel, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "S/N",
+            "short_name": "S/N",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida da Igreja",
+            "short_name": "Av. da Igreja",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sebolido",
+            "short_name": "Sebolido",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4575-542",
+            "short_name": "4575-542",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. da Igreja S/N, 4575-542, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.05003,
+            "lng": -8.3451919
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0513916802915,
+              "lng": -8.343915119708498
+            },
+            "southwest": {
+              "lat": 41.0486937197085,
+              "lng": -8.346613080291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJEWLFBp2DJA0RDCh5wsvG3qU",
+        "plus_code": {
+          "compound_code": "3M23+2W Sebolido, Portugal",
+          "global_code": "8CHH3M23+2W"
+        },
+        "types": [
+          "establishment",
+          "museum",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lemenhe, vila nova de famalicão, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lemenhe",
+            "short_name": "Lemenhe",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lemenhe",
+            "short_name": "Lemenhe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lemenhe, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.458287,
+              "lng": -8.5119157
+            },
+            "southwest": {
+              "lat": 41.4414032,
+              "lng": -8.5471299
+            }
+          },
+          "location": {
+            "lat": 41.4530119,
+            "lng": -8.5322628
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.458287,
+              "lng": -8.5119157
+            },
+            "southwest": {
+              "lat": 41.4414032,
+              "lng": -8.5471299
+            }
+          }
+        },
+        "place_id": "ChIJyevjwXlXJA0RUiK_HhBhETE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

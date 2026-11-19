@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "évora monte, estremoz",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Évora Monte",
+            "short_name": "Évora Monte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Évora Monte (Santa Maria)",
+            "short_name": "Évora Monte (Santa Maria)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estremoz",
+            "short_name": "Estremoz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Évora Monte, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7982874,
+              "lng": -7.634029399999999
+            },
+            "southwest": {
+              "lat": 38.6848644,
+              "lng": -7.7999053
+            }
+          },
+          "location": {
+            "lat": 38.7652741,
+            "lng": -7.715974399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7982874,
+              "lng": -7.634029399999999
+            },
+            "southwest": {
+              "lat": 38.6848644,
+              "lng": -7.7999053
+            }
+          }
+        },
+        "place_id": "ChIJpehU795gFw0R7e8tjGiABoY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

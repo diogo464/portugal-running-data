@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pista de corta-mato das açoteias, albufeira, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "3RRQ+W6",
+            "short_name": "3RRQ+W6",
+            "types": [
+              "plus_code"
+            ]
+          },
+          {
+            "long_name": "Albufeira",
+            "short_name": "Albufeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albufeira e Olhos de Água",
+            "short_name": "Albufeira e Olhos de Água",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albufeira",
+            "short_name": "Albufeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8200-593",
+            "short_name": "8200-593",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "3RRQ+W6, 8200-593 Albufeira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.0923133,
+            "lng": -8.1619922
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0936929802915,
+              "lng": -8.160497119708497
+            },
+            "southwest": {
+              "lat": 37.0909950197085,
+              "lng": -8.163195080291501
+            }
+          }
+        },
+        "place_id": "ChIJW9q7WYXLGg0RCBt7bRUFDCc",
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

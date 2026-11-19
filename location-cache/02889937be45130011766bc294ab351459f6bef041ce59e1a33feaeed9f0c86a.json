@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vagos, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vagos",
+            "short_name": "Vagos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vagos e Santo António",
+            "short_name": "União das freguesias de Vagos e Santo António",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vagos",
+            "short_name": "Vagos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vagos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.57813609999999,
+              "lng": -8.6704993
+            },
+            "southwest": {
+              "lat": 40.5274104,
+              "lng": -8.7273861
+            }
+          },
+          "location": {
+            "lat": 40.5552822,
+            "lng": -8.6814272
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.57813609999999,
+              "lng": -8.6704993
+            },
+            "southwest": {
+              "lat": 40.5274104,
+              "lng": -8.7273861
+            }
+          }
+        },
+        "place_id": "ChIJW0BRtIC8Iw0Ru8Q5lLu_xTk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

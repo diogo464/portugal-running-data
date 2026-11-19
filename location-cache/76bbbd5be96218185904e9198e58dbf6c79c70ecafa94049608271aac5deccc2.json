@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "barcelona, espanha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Barcelona",
+            "short_name": "Barcelona",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelona",
+            "short_name": "B",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Catalunha",
+            "short_name": "CT",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Barcelona, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4682976,
+              "lng": 2.2280451
+            },
+            "southwest": {
+              "lat": 41.3170385,
+              "lng": 2.052333
+            }
+          },
+          "location": {
+            "lat": 41.3874374,
+            "lng": 2.1686496
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4682976,
+              "lng": 2.2280451
+            },
+            "southwest": {
+              "lat": 41.3170385,
+              "lng": 2.052333
+            }
+          }
+        },
+        "place_id": "ChIJ5TCOcRaYpBIRCmZHTz37sEQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

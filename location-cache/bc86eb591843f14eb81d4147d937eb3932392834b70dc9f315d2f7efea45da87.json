@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque b.b. king (junto à exposição permanente fernão magalhães), sabrosa, vila real, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "B.B.King Parque",
+            "short_name": "B.B.King Parque",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "45",
+            "short_name": "45",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua do Bairro",
+            "short_name": "R. do Bairro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sabrosa",
+            "short_name": "Sabrosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sabrosa",
+            "short_name": "Sabrosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sabrosa",
+            "short_name": "Sabrosa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5060-327",
+            "short_name": "5060-327",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "B.B.King Parque, R. do Bairro 45, 5060-327 Sabrosa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.26627089999999,
+            "lng": -7.5805381
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.26735308029149,
+              "lng": -7.579607319708498
+            },
+            "southwest": {
+              "lat": 41.26465511970849,
+              "lng": -7.582305280291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ5_VBxdtFOw0Ry4F5C9eq4v8",
+        "plus_code": {
+          "compound_code": "7C89+GQ Sabrosa, Portugal",
+          "global_code": "8CHJ7C89+GQ"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

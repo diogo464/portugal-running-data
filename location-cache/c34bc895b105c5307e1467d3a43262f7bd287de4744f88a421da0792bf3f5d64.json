@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano do rio ul, são joão da madeira, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque Urbano do Rio Ul",
+            "short_name": "Parque Urbano do Rio Ul",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Avenida do Vale",
+            "short_name": "Av. do Vale",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São João da Madeira",
+            "short_name": "São João da Madeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João da Madeira",
+            "short_name": "São João da Madeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João da Madeira",
+            "short_name": "São João da Madeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque Urbano do Rio Ul, Av. do Vale, São João da Madeira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.90097979999999,
+            "lng": -8.4834724
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.90236763029149,
+              "lng": -8.482249169708497
+            },
+            "southwest": {
+              "lat": 40.8996696697085,
+              "lng": -8.484947130291502
+            }
+          }
+        },
+        "place_id": "ChIJ4Rlg2Vd_Iw0RjF2DQX6SytA",
+        "plus_code": {
+          "compound_code": "WG28+9J São João da Madeira, Portugal",
+          "global_code": "8CGHWG28+9J"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

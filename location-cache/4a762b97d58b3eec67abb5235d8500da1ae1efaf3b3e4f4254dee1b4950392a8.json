@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pegões velhos, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santo Isidro de Pegões",
+            "short_name": "Santo Isidro de Pegões",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Pegões",
+            "short_name": "União das freguesias de Pegões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montijo",
+            "short_name": "Montijo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santo Isidro de Pegões, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7219666,
+              "lng": -8.612752
+            },
+            "southwest": {
+              "lat": 38.6475594,
+              "lng": -8.782314699999999
+            }
+          },
+          "location": {
+            "lat": 38.684751,
+            "lng": -8.6650562
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7219666,
+              "lng": -8.612752
+            },
+            "southwest": {
+              "lat": 38.6475594,
+              "lng": -8.782314699999999
+            }
+          }
+        },
+        "place_id": "ChIJs_E1BaASGQ0R7Mc6YRu-dao",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

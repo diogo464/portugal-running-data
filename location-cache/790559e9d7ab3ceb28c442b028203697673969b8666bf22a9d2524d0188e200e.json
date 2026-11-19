@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque keil do amaral, monsanto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estacionamento Parque de Merendas da Alameda Keil do Amaral",
+            "short_name": "Estacionamento Parque de Merendas da Alameda Keil do Amaral",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Estrada Montes Claros",
+            "short_name": "Estr. Montes Claros",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcântara",
+            "short_name": "Alcântara",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Estacionamento Parque de Merendas da Alameda Keil do Amaral, Estr. Montes Claros, Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7234287,
+            "lng": -9.1878321
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7247718802915,
+              "lng": -9.186385269708497
+            },
+            "southwest": {
+              "lat": 38.7220739197085,
+              "lng": -9.189083230291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ_YxVoxIzGQ0Rm_n3AY50Y38",
+        "plus_code": {
+          "compound_code": "PRF6+9V Lisboa, Portugal",
+          "global_code": "8CCGPRF6+9V"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

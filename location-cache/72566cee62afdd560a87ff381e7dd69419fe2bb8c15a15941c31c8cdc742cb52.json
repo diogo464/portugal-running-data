@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "benquerenças, castelo branco",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Benquerenças",
+            "short_name": "Benquerenças",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Benquerenças, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8548747,
+              "lng": -7.507728299999998
+            },
+            "southwest": {
+              "lat": 39.744148,
+              "lng": -7.620583099999998
+            }
+          },
+          "location": {
+            "lat": 39.7922707,
+            "lng": -7.582816800000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8548747,
+              "lng": -7.507728299999998
+            },
+            "southwest": {
+              "lat": 39.744148,
+              "lng": -7.620583099999998
+            }
+          }
+        },
+        "place_id": "ChIJZ6KNV3RZPQ0RoJmQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

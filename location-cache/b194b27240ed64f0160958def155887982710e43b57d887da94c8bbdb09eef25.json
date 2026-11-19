@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "caranguejeira, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Caranguejeira",
+            "short_name": "Caranguejeira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caranguejeira",
+            "short_name": "Caranguejeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Caranguejeira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7811038,
+              "lng": -8.6641829
+            },
+            "southwest": {
+              "lat": 39.7088987,
+              "lng": -8.738023
+            }
+          },
+          "location": {
+            "lat": 39.74776629999999,
+            "lng": -8.693068499999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7811038,
+              "lng": -8.6641829
+            },
+            "southwest": {
+              "lat": 39.7088987,
+              "lng": -8.738023
+            }
+          }
+        },
+        "place_id": "ChIJW5jZ2ihxIg0R_KRaHx6ZXKU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

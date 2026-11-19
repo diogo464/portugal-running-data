@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ponte de são pedro, porto de mós, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós - São João Baptista e São Pedro",
+            "short_name": "Porto de Mós - São João Baptista e São Pedro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Porto de Mós, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6340596,
+              "lng": -8.817369
+            },
+            "southwest": {
+              "lat": 39.5712589,
+              "lng": -8.862008699999999
+            }
+          },
+          "location": {
+            "lat": 39.5997244,
+            "lng": -8.829996
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6340596,
+              "lng": -8.817369
+            },
+            "southwest": {
+              "lat": 39.5712589,
+              "lng": -8.862008699999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJFXQaxSygGA0RgNyQ5L3rAAU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

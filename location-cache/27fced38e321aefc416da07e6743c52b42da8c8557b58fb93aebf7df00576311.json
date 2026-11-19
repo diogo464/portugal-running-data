@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "magoito, sintra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Magoito",
+            "short_name": "Magoito",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João das Lampas",
+            "short_name": "São João das Lampas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de São João das Lampas e Terrugem",
+            "short_name": "União das freguesias de São João das Lampas e Terrugem",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2705-559",
+            "short_name": "2705-559",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Magoito, 2705-559 São João das Lampas, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.8696394,
+            "lng": -9.4308087
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.87098838029149,
+              "lng": -9.429459719708497
+            },
+            "southwest": {
+              "lat": 38.86829041970849,
+              "lng": -9.432157680291501
+            }
+          }
+        },
+        "place_id": "ChIJgQHiBWnZHg0RFjw2uXCw67I",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

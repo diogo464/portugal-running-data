@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "reigoso, oliveira de frades",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Destriz e Reigoso",
+            "short_name": "União das freguesias de Destriz e Reigoso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Frades",
+            "short_name": "Oliveira de Frades",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Destriz e Reigoso, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7066119,
+              "lng": -8.2417076
+            },
+            "southwest": {
+              "lat": 40.6303819,
+              "lng": -8.2989525
+            }
+          },
+          "location": {
+            "lat": 40.6720724,
+            "lng": -8.2760021
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7066119,
+              "lng": -8.2417076
+            },
+            "southwest": {
+              "lat": 40.6303819,
+              "lng": -8.2989525
+            }
+          }
+        },
+        "place_id": "ChIJebulSyltIw0R3RV6rM_b1bk",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

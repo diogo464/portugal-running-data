@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "complexo desportivo de sousel, portalegre, sousel, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sousel",
+            "short_name": "Sousel",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sousel",
+            "short_name": "Sousel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sousel",
+            "short_name": "Sousel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7470-210",
+            "short_name": "7470-210",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "7470-210 Sousel, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.9551747,
+            "lng": -7.670948099999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9567917802915,
+              "lng": -7.669721719708497
+            },
+            "southwest": {
+              "lat": 38.9540938197085,
+              "lng": -7.672419680291502
+            }
+          }
+        },
+        "place_id": "ChIJSzD7WLt7Fw0RfNuty8878Fc",
+        "plus_code": {
+          "compound_code": "X84H+3J Sousel, Portugal",
+          "global_code": "8CCJX84H+3J"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

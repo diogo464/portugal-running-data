@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "resende, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Resende",
+            "short_name": "Resende",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Resende, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.15050830000001,
+              "lng": -7.850346
+            },
+            "southwest": {
+              "lat": 40.99929789999999,
+              "lng": -8.0275705
+            }
+          },
+          "location": {
+            "lat": 41.0676876,
+            "lng": -7.9374948
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.15050830000001,
+              "lng": -7.850346
+            },
+            "southwest": {
+              "lat": 40.99929789999999,
+              "lng": -8.0275705
+            }
+          }
+        },
+        "place_id": "ChIJ8aKGXfWlJA0RPTBvU-PWr2M",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

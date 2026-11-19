@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "polje de minde / mira de aire, minde, alcanena, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Polje de Minde",
+            "short_name": "Polje de Minde",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Minde",
+            "short_name": "Minde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Minde",
+            "short_name": "Minde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcanena",
+            "short_name": "Alcanena",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Polje de Minde, Minde, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.5247837,
+            "lng": -8.7018612
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5250230802915,
+              "lng": -8.701181919708498
+            },
+            "southwest": {
+              "lat": 39.5223251197085,
+              "lng": -8.703879880291503
+            }
+          }
+        },
+        "place_id": "ChIJO4BiZFaaGA0RGd7PLI0nGAM",
+        "plus_code": {
+          "compound_code": "G7FX+W7 Minde, Portugal",
+          "global_code": "8CFHG7FX+W7"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

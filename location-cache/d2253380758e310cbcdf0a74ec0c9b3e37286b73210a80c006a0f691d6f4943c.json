@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "base aérea nº 6 do montijo, montijo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua da Base Aérea N 6",
+            "short_name": "R. da Base Aérea N 6",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Montijo",
+            "short_name": "Montijo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Montijo e Afonsoeiro",
+            "short_name": "União das freguesias de Montijo e Afonsoeiro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montijo",
+            "short_name": "Montijo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. da Base Aérea N 6, Montijo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.72371690000003,
+              "lng": -9.006702100000002
+            },
+            "southwest": {
+              "lat": 38.70391519999997,
+              "lng": -9.0199397
+            }
+          },
+          "location": {
+            "lat": 38.7157207,
+            "lng": -9.0076331
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.72371690000003,
+              "lng": -9.006702100000002
+            },
+            "southwest": {
+              "lat": 38.70391519999997,
+              "lng": -9.0199397
+            }
+          }
+        },
+        "place_id": "EihSLiBkYSBCYXNlIEHDqXJlYSBOIDYsIE1vbnRpam8sIFBvcnR1Z2FsIi4qLAoUChIJVT0Dp6owGQ0RsU8wJQYDm0cSFAoSCdctwDrrORkNEQbkG9GnlMxC",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

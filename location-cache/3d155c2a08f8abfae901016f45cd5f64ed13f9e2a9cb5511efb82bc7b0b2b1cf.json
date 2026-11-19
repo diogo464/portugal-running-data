@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pegões, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pegões",
+            "short_name": "Pegões",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Pegões",
+            "short_name": "União das freguesias de Pegões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montijo",
+            "short_name": "Montijo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pegões, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7161918,
+              "lng": -8.5662136
+            },
+            "southwest": {
+              "lat": 38.6447467,
+              "lng": -8.6309267
+            }
+          },
+          "location": {
+            "lat": 38.6868701,
+            "lng": -8.5995773
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7161918,
+              "lng": -8.5662136
+            },
+            "southwest": {
+              "lat": 38.6447467,
+              "lng": -8.6309267
+            }
+          }
+        },
+        "place_id": "ChIJqQ4QCtkMGQ0R03IE9PV2qbw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "request": {
+    "address": "copenhaga, dinamarca",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Copenhague",
+            "short_name": "Copenhague",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Dinamarca",
+            "short_name": "DK",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Copenhague, Dinamarca",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 55.7327129,
+              "lng": 12.6507182
+            },
+            "southwest": {
+              "lat": 55.615497,
+              "lng": 12.452976
+            }
+          },
+          "location": {
+            "lat": 55.6760968,
+            "lng": 12.5683371
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 55.7327129,
+              "lng": 12.6507182
+            },
+            "southwest": {
+              "lat": 55.615497,
+              "lng": 12.452976
+            }
+          }
+        },
+        "place_id": "ChIJIz2AXDxTUkYRuGeU5t1-3QQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mascotelos, guimarães",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mascotelos",
+            "short_name": "Mascotelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Candoso São Tiago e Mascotelos",
+            "short_name": "União das freguesias de Candoso São Tiago e Mascotelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mascotelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4318192,
+              "lng": -8.301571899999999
+            },
+            "southwest": {
+              "lat": 41.4193547,
+              "lng": -8.3183366
+            }
+          },
+          "location": {
+            "lat": 41.4271689,
+            "lng": -8.3112517
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4318192,
+              "lng": -8.301571899999999
+            },
+            "southwest": {
+              "lat": 41.4193547,
+              "lng": -8.3183366
+            }
+          }
+        },
+        "place_id": "ChIJIZudfizwJA0REbDjg7yS7gQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

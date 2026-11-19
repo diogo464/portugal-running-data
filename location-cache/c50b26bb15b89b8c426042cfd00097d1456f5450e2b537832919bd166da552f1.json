@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estaleiro ramos &#038; ramos, reigoso, oliveira de frades, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Reigoso",
+            "short_name": "Reigoso",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Destriz e Reigoso",
+            "short_name": "União das freguesias de Destriz e Reigoso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Frades",
+            "short_name": "Oliveira de Frades",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Reigoso, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.6951024,
+            "lng": -8.2576796
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6965872802915,
+              "lng": -8.256403019708497
+            },
+            "southwest": {
+              "lat": 40.6938893197085,
+              "lng": -8.259100980291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJm2_EFvtsIw0RZpeu-LHV8e4",
+        "plus_code": {
+          "compound_code": "MPWR+2W Reigoso, Portugal",
+          "global_code": "8CGHMPWR+2W"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

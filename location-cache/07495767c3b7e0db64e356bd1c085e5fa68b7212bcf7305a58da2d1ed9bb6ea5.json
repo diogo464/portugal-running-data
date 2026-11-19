@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santuário de nossa senhora dos prazeres, rio de moinhos, sátão, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "26",
+            "short_name": "26",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Nossa Senhora dos Prazeres",
+            "short_name": "R. Nossa Sra. dos Prazeres",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Rio de Moinhos",
+            "short_name": "Rio de Moinhos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sátão",
+            "short_name": "Sátão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "14",
+            "short_name": "14",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Nossa Sra. dos Prazeres 26, 14, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7079676,
+            "lng": -7.692360099999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7093221302915,
+              "lng": -7.691014969708498
+            },
+            "southwest": {
+              "lat": 40.7066241697085,
+              "lng": -7.693712930291501
+            }
+          }
+        },
+        "place_id": "ChIJNZ3uVwC3PA0RNOqWKG1ZQB4",
+        "plus_code": {
+          "compound_code": "P855+53 Penalva do Castelo, Portugal",
+          "global_code": "8CGJP855+53"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

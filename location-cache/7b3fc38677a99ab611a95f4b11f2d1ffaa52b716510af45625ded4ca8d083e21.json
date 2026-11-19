@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "porto salvo, oeiras",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Porto Salvo",
+            "short_name": "Porto Salvo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto Salvo",
+            "short_name": "Porto Salvo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Porto Salvo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7511119,
+              "lng": -9.2827896
+            },
+            "southwest": {
+              "lat": 38.7077464,
+              "lng": -9.3230442
+            }
+          },
+          "location": {
+            "lat": 38.7226954,
+            "lng": -9.3027803
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7511119,
+              "lng": -9.2827896
+            },
+            "southwest": {
+              "lat": 38.7077464,
+              "lng": -9.3230442
+            }
+          }
+        },
+        "place_id": "ChIJ9QQaFsHOHg0ROav_i9VD3V4",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

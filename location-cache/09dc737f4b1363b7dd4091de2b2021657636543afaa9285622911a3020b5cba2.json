@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tapada nacional de mafra, mafra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Portão do",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Tapada Nacional de Mafra",
+            "short_name": "Tapada Nacional de Mafra",
+            "types": [
+              "establishment",
+              "lodging",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Codeçal",
+            "short_name": "Codeçal",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2640-602",
+            "short_name": "2640-602",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Tapada Nacional de Mafra, Portão do, Codeçal, 2640-602 Mafra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.9645903,
+            "lng": -9.3026697
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9660289802915,
+              "lng": -9.301292019708498
+            },
+            "southwest": {
+              "lat": 38.9633310197085,
+              "lng": -9.303989980291501
+            }
+          }
+        },
+        "place_id": "ChIJ7fcPbuopHw0RylVlhThekE8",
+        "plus_code": {
+          "compound_code": "XM7W+RW Mafra, Portugal",
+          "global_code": "8CCGXM7W+RW"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

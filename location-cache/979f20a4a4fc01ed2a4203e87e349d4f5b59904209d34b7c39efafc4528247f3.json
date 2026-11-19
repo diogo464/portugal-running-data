@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque desportivo de oliveira do bairro, rua dos colégios, oliveira do bairro, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Colégios",
+            "short_name": "R. Colégios",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Oliveira do Bairro",
+            "short_name": "Oliveira do Bairro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira do Bairro",
+            "short_name": "Oliveira do Bairro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira do Bairro",
+            "short_name": "Oliveira do Bairro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3770-221",
+            "short_name": "3770-221",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Colégios, 3770-221 Oliveira do Bairro, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.5067463,
+            "lng": -8.483142599999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5081379302915,
+              "lng": -8.481770369708498
+            },
+            "southwest": {
+              "lat": 40.5054399697085,
+              "lng": -8.484468330291502
+            }
+          }
+        },
+        "place_id": "ChIJ1-SvoJ6nIw0RvGKzm1vsU4w",
+        "plus_code": {
+          "compound_code": "GG48+MP Oliveira do Bairro, Portugal",
+          "global_code": "8CGHGG48+MP"
+        },
+        "types": [
+          "establishment",
+          "gym",
+          "health",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

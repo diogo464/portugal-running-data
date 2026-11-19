@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "oleiros, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua dos Oleiros",
+            "short_name": "R. dos Oleiros",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6000-206",
+            "short_name": "6000-206",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. dos Oleiros, 6000-206 Castelo Branco, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8268816,
+              "lng": -7.4930865
+            },
+            "southwest": {
+              "lat": 39.8257578,
+              "lng": -7.495623699999999
+            }
+          },
+          "location": {
+            "lat": 39.8263101,
+            "lng": -7.4945238
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8276686802915,
+              "lng": -7.493006119708498
+            },
+            "southwest": {
+              "lat": 39.8249707197085,
+              "lng": -7.495704080291502
+            }
+          }
+        },
+        "place_id": "ChIJXUYweCZcPQ0R04wz7AmpNUo",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

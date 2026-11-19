@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "águeda, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Águeda e Borralha",
+            "short_name": "União das freguesias de Águeda e Borralha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Águeda, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6156838,
+              "lng": -8.372604400000002
+            },
+            "southwest": {
+              "lat": 40.5507954,
+              "lng": -8.4657676
+            }
+          },
+          "location": {
+            "lat": 40.5762594,
+            "lng": -8.449049
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6156838,
+              "lng": -8.372604400000002
+            },
+            "southwest": {
+              "lat": 40.5507954,
+              "lng": -8.4657676
+            }
+          }
+        },
+        "place_id": "ChIJYyaa4skLIw0RUFmQ5L3rAAU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

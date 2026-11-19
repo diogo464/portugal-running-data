@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "samonde, viana do castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Samonde",
+            "short_name": "Samonde",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madorra",
+            "short_name": "Madorra",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Santa Marta de Portuzelo",
+            "short_name": "Santa Marta de Portuzelo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Marta de Portuzelo",
+            "short_name": "Santa Marta de Portuzelo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4925-176",
+            "short_name": "4925-176",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Samonde, Madorra, 4925-176 Santa Marta de Portuzelo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.7222575,
+            "lng": -8.7585933
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.72360648029149,
+              "lng": -8.757244319708498
+            },
+            "southwest": {
+              "lat": 41.72090851970849,
+              "lng": -8.759942280291503
+            }
+          }
+        },
+        "place_id": "ChIJVX_0hDe3JQ0RBjbvdLV7vr0",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

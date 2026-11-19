@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ribamar, lourinhã",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ribamar",
+            "short_name": "Ribamar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ribamar",
+            "short_name": "Ribamar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lourinhã",
+            "short_name": "Lourinhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ribamar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2248238,
+              "lng": -9.3195997
+            },
+            "southwest": {
+              "lat": 39.1898795,
+              "lng": -9.3516072
+            }
+          },
+          "location": {
+            "lat": 39.2027189,
+            "lng": -9.3286351
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2248238,
+              "lng": -9.3195997
+            },
+            "southwest": {
+              "lat": 39.1898795,
+              "lng": -9.3516072
+            }
+          }
+        },
+        "place_id": "ChIJyfFGby03Hw0RTCZ2DmNYrcw",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

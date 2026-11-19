@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "louriçal, pombal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Louriçal",
+            "short_name": "Louriçal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pombal",
+            "short_name": "Pombal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Louriçal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.0411584,
+              "lng": -8.695731799999999
+            },
+            "southwest": {
+              "lat": 39.9642955,
+              "lng": -8.8004634
+            }
+          },
+          "location": {
+            "lat": 40.0023156,
+            "lng": -8.736787399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.0411584,
+              "lng": -8.695731799999999
+            },
+            "southwest": {
+              "lat": 39.9642955,
+              "lng": -8.8004634
+            }
+          }
+        },
+        "place_id": "ChIJccyo8CBCIg0RENuQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

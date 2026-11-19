@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "esmolfe, penalva do castelo, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Esmolfe",
+            "short_name": "Esmolfe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penalva do Castelo",
+            "short_name": "Penalva do Castelo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penalva do Castelo",
+            "short_name": "Penalva do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Esmolfe, Penalva do Castelo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7060821,
+              "lng": -7.642045599999999
+            },
+            "southwest": {
+              "lat": 40.6651511,
+              "lng": -7.6976814
+            }
+          },
+          "location": {
+            "lat": 40.6887505,
+            "lng": -7.6710889
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7060821,
+              "lng": -7.642045599999999
+            },
+            "southwest": {
+              "lat": 40.6651511,
+              "lng": -7.6976814
+            }
+          }
+        },
+        "place_id": "ChIJATHZqcfJPA0REDOR5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

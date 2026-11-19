@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "branca, albergaria-a-velha",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Branca",
+            "short_name": "Branca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albergaria-a-Velha",
+            "short_name": "Albergaria-a-Velha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Branca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.77709,
+              "lng": -8.4526361
+            },
+            "southwest": {
+              "lat": 40.7167304,
+              "lng": -8.531646799999999
+            }
+          },
+          "location": {
+            "lat": 40.765891,
+            "lng": -8.4744877
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.77709,
+              "lng": -8.4526361
+            },
+            "southwest": {
+              "lat": 40.7167304,
+              "lng": -8.531646799999999
+            }
+          }
+        },
+        "place_id": "ChIJaUQzJix2Iw0RcchjJ4H2L7Y",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia da saúde, costa da caparica",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia da Saúde",
+            "short_name": "Praia da Saúde",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Costa de Caparica",
+            "short_name": "Costa de Caparica",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Costa da Caparica",
+            "short_name": "Costa da Caparica",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almada",
+            "short_name": "Almada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2825-412",
+            "short_name": "2825-412",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia da Saúde, 2825-412 Costa de Caparica, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.629683,
+            "lng": -9.228274599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6315506802915,
+              "lng": -9.226085069708498
+            },
+            "southwest": {
+              "lat": 38.6288527197085,
+              "lng": -9.228783030291503
+            }
+          }
+        },
+        "place_id": "ChIJOYsoIYTKHg0RrtLxrCfjzCs",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

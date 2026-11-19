@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mangualde, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mangualde",
+            "short_name": "Mangualde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Mangualde, Mesquitela e Cunha Alta",
+            "short_name": "União das freguesias de Mangualde, Mesquitela e Cunha Alta",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mangualde",
+            "short_name": "Mangualde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mangualde, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6502621,
+              "lng": -7.713591399999999
+            },
+            "southwest": {
+              "lat": 40.5765411,
+              "lng": -7.8108981
+            }
+          },
+          "location": {
+            "lat": 40.604979,
+            "lng": -7.762452099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6502621,
+              "lng": -7.713591399999999
+            },
+            "southwest": {
+              "lat": 40.5765411,
+              "lng": -7.8108981
+            }
+          }
+        },
+        "place_id": "ChIJ5zOMGKLMPA0R5D-dqKKLCuI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

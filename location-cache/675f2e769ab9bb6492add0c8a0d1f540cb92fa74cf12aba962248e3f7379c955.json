@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mozelos, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mozelos",
+            "short_name": "Mozelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mozelos",
+            "short_name": "Mozelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mozelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0140834,
+              "lng": -8.5382961
+            },
+            "southwest": {
+              "lat": 40.9814486,
+              "lng": -8.585704
+            }
+          },
+          "location": {
+            "lat": 40.9953015,
+            "lng": -8.568315799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0140834,
+              "lng": -8.5382961
+            },
+            "southwest": {
+              "lat": 40.9814486,
+              "lng": -8.585704
+            }
+          }
+        },
+        "place_id": "ChIJH2BaKjB_JA0R-KWQeHaxqzg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Mozelos",
+            "short_name": "Mozelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mozelos",
+            "short_name": "Mozelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mozelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0140836,
+              "lng": -8.5382961
+            },
+            "southwest": {
+              "lat": 40.9814486,
+              "lng": -8.585704
+            }
+          },
+          "location": {
+            "lat": 40.9925607,
+            "lng": -8.5636571
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0140836,
+              "lng": -8.5382961
+            },
+            "southwest": {
+              "lat": 40.9814486,
+              "lng": -8.585704
+            }
+          }
+        },
+        "place_id": "ChIJz9gDUCh_JA0RUF-Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

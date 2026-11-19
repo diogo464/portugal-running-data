@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aguçadoura, póvoa de varzim",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Aguçadoura",
+            "short_name": "Aguçadoura",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Aguçadoura e Navais",
+            "short_name": "União das freguesias de Aguçadoura e Navais",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Póvoa de Varzim",
+            "short_name": "Póvoa de Varzim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Aguçadoura, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4420088,
+              "lng": -8.767473
+            },
+            "southwest": {
+              "lat": 41.4155288,
+              "lng": -8.7890062
+            }
+          },
+          "location": {
+            "lat": 41.4302293,
+            "lng": -8.7768836
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4420088,
+              "lng": -8.767473
+            },
+            "southwest": {
+              "lat": 41.4155288,
+              "lng": -8.7890062
+            }
+          }
+        },
+        "place_id": "ChIJx5GEm5tIJA0R9stA0xIjA44",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

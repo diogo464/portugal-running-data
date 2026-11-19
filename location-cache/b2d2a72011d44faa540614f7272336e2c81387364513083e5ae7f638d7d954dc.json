@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vale das almas (freguesia de montenegro), faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vale das Almas",
+            "short_name": "Vale das Almas",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "EM527",
+            "short_name": "EM527",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montenegro",
+            "short_name": "Montenegro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vale das Almas, EM527 1, Faro, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.0228623,
+            "lng": -7.976965
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 37.02415398029149,
+              "lng": -7.975090719708499
+            },
+            "southwest": {
+              "lat": 37.02145601970849,
+              "lng": -7.977788680291503
+            }
+          }
+        },
+        "place_id": "ChIJV2-RMQBNBQ0R8vXHBHkYKA4",
+        "plus_code": {
+          "compound_code": "22FF+46 Faro, Portugal",
+          "global_code": "8C9J22FF+46"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

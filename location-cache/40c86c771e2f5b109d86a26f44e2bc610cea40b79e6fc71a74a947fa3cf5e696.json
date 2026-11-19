@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo do terreiro, granja nova, tarouca, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo do Terreiro",
+            "short_name": "Largo do Terreiro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São João de Tarouca",
+            "short_name": "São João de Tarouca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tarouca",
+            "short_name": "Tarouca",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo do Terreiro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9946359,
+              "lng": -7.746763
+            },
+            "southwest": {
+              "lat": 40.9943959,
+              "lng": -7.74758
+            }
+          },
+          "location": {
+            "lat": 40.9945858,
+            "lng": -7.7472207
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.99586488029151,
+              "lng": -7.745822519708498
+            },
+            "southwest": {
+              "lat": 40.99316691970851,
+              "lng": -7.748520480291503
+            }
+          }
+        },
+        "place_id": "ChIJG5qhTPGqPA0RtZKwZsDb1O0",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

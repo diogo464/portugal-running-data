@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "passeig de gràcia, barcelona, espanha, es",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Passeig de Gràcia",
+            "short_name": "Pg. de Gràcia",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Barcelona",
+            "short_name": "Barcelona",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelona",
+            "short_name": "B",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Catalunya",
+            "short_name": "CT",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espanha",
+            "short_name": "ES",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pg. de Gràcia, Barcelona, Espanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3985715,
+              "lng": 2.1708139
+            },
+            "southwest": {
+              "lat": 41.3870522,
+              "lng": 2.1573033
+            }
+          },
+          "location": {
+            "lat": 41.3880412,
+            "lng": 2.170273
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3985715,
+              "lng": 2.1708139
+            },
+            "southwest": {
+              "lat": 41.3870522,
+              "lng": 2.1573033
+            }
+          }
+        },
+        "place_id": "ChIJndwa25KipBIRpoPDdwnSQow",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

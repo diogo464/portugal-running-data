@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede da associação recreativa de carcavelos de lousa (arcl), loures, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Carcavelos",
+            "short_name": "Carcavelos",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lousa",
+            "short_name": "Lousa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lousa",
+            "short_name": "Lousa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loures",
+            "short_name": "Loures",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Carcavelos, Lousa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.8845032,
+            "lng": -9.2238077
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8858521802915,
+              "lng": -9.222458719708499
+            },
+            "southwest": {
+              "lat": 38.8831542197085,
+              "lng": -9.225156680291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ-4Qu3Y_UHg0Ro6OKVMbb8_s",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

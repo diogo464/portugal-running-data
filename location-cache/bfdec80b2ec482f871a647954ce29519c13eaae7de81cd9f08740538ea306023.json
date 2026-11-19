@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "s. joão de lourosa, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São João de Lourosa",
+            "short_name": "São João de Lourosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João de Lourosa",
+            "short_name": "São João de Lourosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São João de Lourosa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6446564,
+              "lng": -7.863579499999999
+            },
+            "southwest": {
+              "lat": 40.5855656,
+              "lng": -7.9494032
+            }
+          },
+          "location": {
+            "lat": 40.6134218,
+            "lng": -7.9055623
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6446564,
+              "lng": -7.863579499999999
+            },
+            "southwest": {
+              "lat": 40.5855656,
+              "lng": -7.9494032
+            }
+          }
+        },
+        "place_id": "ChIJacvZE8w2Iw0RtmskxWvsNEM",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lourinhã, peniche",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Peniche, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4210646,
+              "lng": -9.3576298
+            },
+            "southwest": {
+              "lat": 39.3480666,
+              "lng": -9.517028999999999
+            }
+          },
+          "location": {
+            "lat": 39.3603291,
+            "lng": -9.387622
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4210646,
+              "lng": -9.3576298
+            },
+            "southwest": {
+              "lat": 39.3480666,
+              "lng": -9.517028999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJRaEFmMRFHw0R82uVoJb1yiY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Lourinhã",
+            "short_name": "Lourinhã",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lourinhã",
+            "short_name": "Lourinhã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Lourinhã e Atalaia",
+            "short_name": "União das freguesias de Lourinhã e Atalaia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lourinhã",
+            "short_name": "Lourinhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lourinhã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.292896,
+              "lng": -9.2437153
+            },
+            "southwest": {
+              "lat": 39.2141883,
+              "lng": -9.3430049
+            }
+          },
+          "location": {
+            "lat": 39.2497523,
+            "lng": -9.2896468
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.292896,
+              "lng": -9.2437153
+            },
+            "southwest": {
+              "lat": 39.2141883,
+              "lng": -9.3430049
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJa0u98242Hw0REN-Q5L3rAAU",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

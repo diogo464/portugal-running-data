@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aveiras de cima, azambuja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Aveiras de Cima",
+            "short_name": "Aveiras de Cima",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiras de Cima",
+            "short_name": "Aveiras de Cima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Azambuja",
+            "short_name": "Azambuja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Aveiras de Cima, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.1753376,
+              "lng": -8.872823499999999
+            },
+            "southwest": {
+              "lat": 39.119707,
+              "lng": -8.9708388
+            }
+          },
+          "location": {
+            "lat": 39.1375675,
+            "lng": -8.8990273
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1753376,
+              "lng": -8.872823499999999
+            },
+            "southwest": {
+              "lat": 39.119707,
+              "lng": -8.9708388
+            }
+          }
+        },
+        "place_id": "ChIJqzNm8sjcGA0RX5r7KfgFOlk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

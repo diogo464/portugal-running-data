@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "perelhal, barcelos",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Perelhal",
+            "short_name": "Perelhal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Perelhal",
+            "short_name": "Perelhal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Perelhal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5410021,
+              "lng": -8.6786996
+            },
+            "southwest": {
+              "lat": 41.5086131,
+              "lng": -8.7221382
+            }
+          },
+          "location": {
+            "lat": 41.5318938,
+            "lng": -8.693990699999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5410021,
+              "lng": -8.6786996
+            },
+            "southwest": {
+              "lat": 41.5086131,
+              "lng": -8.7221382
+            }
+          }
+        },
+        "place_id": "ChIJtSPvDMhNJA0R3SR2jDNBrUE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Perelhal",
+            "short_name": "Perelhal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Perelhal",
+            "short_name": "Perelhal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Perelhal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5410021,
+              "lng": -8.6786996
+            },
+            "southwest": {
+              "lat": 41.5086131,
+              "lng": -8.7221382
+            }
+          },
+          "location": {
+            "lat": 41.5318724,
+            "lng": -8.6939738
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5410021,
+              "lng": -8.6786996
+            },
+            "southwest": {
+              "lat": 41.5086131,
+              "lng": -8.7221382
+            }
+          }
+        },
+        "place_id": "ChIJa6rshDRMJA0RcG-Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

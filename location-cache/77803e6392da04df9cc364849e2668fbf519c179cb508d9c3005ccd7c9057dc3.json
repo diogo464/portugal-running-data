@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "barosa, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Barosa",
+            "short_name": "Barosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barosa",
+            "short_name": "Barosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Barosa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7780936,
+              "lng": -8.823161299999999
+            },
+            "southwest": {
+              "lat": 39.7375753,
+              "lng": -8.8768517
+            }
+          },
+          "location": {
+            "lat": 39.7572278,
+            "lng": -8.8439587
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7780936,
+              "lng": -8.823161299999999
+            },
+            "southwest": {
+              "lat": 39.7375753,
+              "lng": -8.8768517
+            }
+          }
+        },
+        "place_id": "ChIJiTXy0NEMIg0ROJXYWMT0S_A",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

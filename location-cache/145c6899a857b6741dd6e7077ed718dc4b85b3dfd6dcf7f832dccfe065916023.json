@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ribeirão, vila nova de famalicão, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ribeirão",
+            "short_name": "Ribeirão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ribeirão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3789684,
+              "lng": -8.5351818
+            },
+            "southwest": {
+              "lat": 41.3443308,
+              "lng": -8.5868019
+            }
+          },
+          "location": {
+            "lat": 41.3578025,
+            "lng": -8.5673733
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3789684,
+              "lng": -8.5351818
+            },
+            "southwest": {
+              "lat": 41.3443308,
+              "lng": -8.5868019
+            }
+          }
+        },
+        "place_id": "ChIJcR71TaxeJA0RQvosnZzGNJ4",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Ribeirão",
+            "short_name": "Ribeirão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ribeirão",
+            "short_name": "Ribeirão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ribeirão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3789684,
+              "lng": -8.5334297
+            },
+            "southwest": {
+              "lat": 41.3443308,
+              "lng": -8.5868019
+            }
+          },
+          "location": {
+            "lat": 41.3569535,
+            "lng": -8.5666077
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3789684,
+              "lng": -8.5334297
+            },
+            "southwest": {
+              "lat": 41.3443308,
+              "lng": -8.5868019
+            }
+          }
+        },
+        "place_id": "ChIJ7eUM7qteJA0RsWFy-XzLIg0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

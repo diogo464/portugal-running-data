@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cais da régua, peso da régua, vila real, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Peso da Régua",
+            "short_name": "Peso da Régua",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Peso da Régua e Godim",
+            "short_name": "União das freguesias de Peso da Régua e Godim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peso da Régua",
+            "short_name": "Peso da Régua",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5050-226",
+            "short_name": "5050-226",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "5050-226 Peso da Régua, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1606089,
+            "lng": -7.789887999999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1616940802915,
+              "lng": -7.787909869708498
+            },
+            "southwest": {
+              "lat": 41.1589961197085,
+              "lng": -7.790607830291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJAUFA0kutJA0RhxaRSn0Qazo",
+        "plus_code": {
+          "compound_code": "5666+62 Peso da Régua, Portugal",
+          "global_code": "8CHJ5666+62"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

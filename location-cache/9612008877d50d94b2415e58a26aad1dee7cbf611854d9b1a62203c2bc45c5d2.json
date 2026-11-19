@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "granja, vila franca de xira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Granja",
+            "short_name": "Granja",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Vialonga",
+            "short_name": "Vialonga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vialonga",
+            "short_name": "Vialonga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Franca de Xira",
+            "short_name": "Vila Franca de Xira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2625-607",
+            "short_name": "2625-607",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Granja, 2625-607 Vialonga, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.8582431,
+            "lng": -9.105268599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8595920802915,
+              "lng": -9.103919619708496
+            },
+            "southwest": {
+              "lat": 38.8568941197085,
+              "lng": -9.1066175802915
+            }
+          }
+        },
+        "place_id": "ChIJD5YZvCEsGQ0RIPqAT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estocolmo, suécia",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estocolmo",
+            "short_name": "Estocolmo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estocolmo",
+            "short_name": "Estocolmo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Suécia",
+            "short_name": "SE",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Estocolmo, Suécia",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 59.3758437,
+              "lng": 18.1961109
+            },
+            "southwest": {
+              "lat": 59.23189850000001,
+              "lng": 17.9761995
+            }
+          },
+          "location": {
+            "lat": 59.3327036,
+            "lng": 18.0656255
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 59.4025889,
+              "lng": 18.1961109
+            },
+            "southwest": {
+              "lat": 59.23189850000001,
+              "lng": 17.8987837
+            }
+          }
+        },
+        "place_id": "ChIJywtkGTF2X0YRZnedZ9MnDag",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

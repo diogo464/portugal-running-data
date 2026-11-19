@@ -1,0 +1,581 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SincTime | 7&#186; Trail dos Moinhos – 11&#186; Caminhando </title>
+
+
+    <!-- GOOGLE FONT -->
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Dosis:400,300,600,700' rel='stylesheet' type='text/css'>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin="" />
+
+    <link href="/Content/css?v=LNukoZhA6p-2URGFoWLZfnWUALKfzW_eYTB5FuW95_U1" rel="stylesheet"/>
+
+    <!-- Icons -->
+    <link rel="shortcut icon" href="/favicon.png">
+
+    
+
+
+    
+
+</head>
+<body class="body-wrapper version3">
+
+    <div class="main-wrapper">
+        <!-- HEADER -->
+        <header id="pageTop" class="header-wrapper">
+            <!-- COLOR BAR -->
+            <div class="container-fluid color-bar top-fixed clearfix">
+                <div class="row">
+                    <div class="col-sm-1 col-xs-2 bg-color-1">fix bar</div>
+                    <div class="col-sm-1 col-xs-2 bg-color-2">fix bar</div>
+                    <div class="col-sm-1 col-xs-2 bg-color-3">fix bar</div>
+                    <div class="col-sm-1 col-xs-2 bg-color-4">fix bar</div>
+                    <div class="col-sm-1 col-xs-2 bg-color-5">fix bar</div>
+                    <div class="col-sm-1 col-xs-2 bg-color-6">fix bar</div>
+                    <div class="col-sm-1 bg-color-1 hidden-xs">fix bar</div>
+                    <div class="col-sm-1 bg-color-2 hidden-xs">fix bar</div>
+                    <div class="col-sm-1 bg-color-3 hidden-xs">fix bar</div>
+                    <div class="col-sm-1 bg-color-4 hidden-xs">fix bar</div>
+                    <div class="col-sm-1 bg-color-5 hidden-xs">fix bar</div>
+                    <div class="col-sm-1 bg-color-6 hidden-xs">fix bar</div>
+                </div>
+            </div>
+            <!-- TOP INFO BAR -->
+            <div class="top-info-bar bg-color-7 hidden-xs">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-7">
+                            <ul class="list-inline topList">
+                                <li class="slogan">Sincroniza! &#201; o timing certo!</li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-5">
+                            <ul class="list-inline functionList">
+                                
+                                
+
+                                    <li class="Login">
+                                        <i class="fa fa-unlock-alt bg-color-5" aria-hidden="true"></i>
+                                        <a href="/conta/entrar" id="loginLink">Entrar</a><span>ou</span><a href="/conta/registar" id="registerLink">Criar conta</a>
+                                    </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- NAVBAR -->
+            <nav id="menuBar" class="navbar navbar-default lightHeader navbar-secondary version3" role="navigation">
+                <div class="container">
+                    <!-- Brand and toggle get grouped for better mobile display -->
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                        <a class="navbar-brand" href="/home"><img src="/Content/Theme/logo.png" alt="logo"></a>
+                    </div>
+                    <!-- Collect the nav links, forms, and other content for toggling -->
+                    <div class="collapse navbar-collapse navbar-ex1-collapse">
+                        <ul class="nav navbar-nav navbar-right">
+                            <li class="active color-1">
+                                <a href="/home" role="button">
+                                    <i class="fa fa-home bg-color-1" aria-hidden="true"></i> <span>Home</span>
+                                </a>
+                            </li>
+                            <li class="color-3" role="button">
+                                <a href="/quemsomos" role="button">
+                                    <i class="fa fa-pencil-square-o bg-color-3" aria-hidden="true"></i> <span>Quem somos</span>
+                                </a>
+                            </li>
+
+                            <li class="dropdown singleDrop color-4">
+                                <a href="javascript:void(0)" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                    <i class="fa fa-pencil-square-o bg-color-4" aria-hidden="true"></i>
+                                    <span>Eventos</span>
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-right">
+                                    <li class=""><a href="/proximos-eventos">Pr&#243;ximos eventos</a></li>
+                                    <li class=""><a href="/eventos-terminados">Eventos terminados</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="color-6">
+                                <a href="/contactos" role="button">
+                                    <i class="fa fa-list-ul  bg-color-6" aria-hidden="true"></i> <span>Contactos</span>
+                                </a>
+                            </li>
+
+                            <li class="login dropdown singleDrop color-5">
+                                <a href="javascript:void(0)" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                    <i class="fa fa-unlock-alt bg-color-5" aria-hidden="true"></i>
+                                    <span>Conta</span>
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-right">
+                                        <li class=""><a href="/conta/entrar">Entrar</a></li>
+                                        <li class=""><a href="/conta/registar">Criar conta</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        
+
+        <!-- MESSAGE WHITE SECTION -->
+
+        <!-- PAGE TITLE SECTION-->
+            <section class="pageTitleSection">
+                <div class="container">
+                    <div class="pageTitleInfo">
+                        <h2>7&#186; Trail dos Moinhos – 11&#186; Caminhando</h2>
+                    </div>
+                </div>
+            </section>
+
+        
+
+
+<!-- MAIN SECTION -->
+<section class="mainContent full-width clearfix">
+    <div class="container">
+        <div class="row small-gutter">
+            <div class="col-md-3 col-sm-4 col-xs-12 pull-left event-image-top">
+                <div class="panel panel-default eventSidebar"><img Class="img-responsive" src="/storage/images/eventos/a113/adfd/72e8/4aa6/a179/4865/e698/7d49.jpg?width=1024&amp;height=1024&amp;mode=max&amp;bgcolor=ffffff" /> </div>
+            </div>
+            <div class="col-md-3 col-sm-4 col-xs-12 pull-left aside-top">
+                <aside>
+                    <div class="panel panel-default eventSidebar">
+                        <div class="panel-heading bg-color-1 border-color-1">
+                            <h3 class="panel-title">Informa&#231;&#245;es do evento</h3>
+                        </div>
+                        <div class="panel-body">
+                            <ul class="media-list">
+                                <li class="media">
+                                    <div class="media-left iconContent bg-color-2">
+                                        <i class="fa fa-calendar" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="media-body iconContent">
+                                        <h4 class="media-heading color-2">Data</h4>
+                                        <p>27 set 2026 </p>
+                                    </div>
+                                </li>
+
+                                    <li class="media">
+                                        <div class="media-left iconContent bg-color-4">
+                                            <i class="fa fa-calendar" aria-hidden="true"></i>
+                                        </div>
+                                        <div class="media-body iconContent">
+                                            <h4 class="media-heading color-4">Inscri&#231;&#245;es de</h4>
+                                            <p>10 jul 2026 20:00</p>
+                                        </div>
+                                    </li>
+
+                                <li class="media">
+                                    <div class="media-left iconContent bg-color-3">
+                                        <i class="fa fa-clock-o" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="media-body iconContent">
+                                        <h4 class="media-heading color-3">Inscri&#231;&#245;es at&#233;</h4>
+                                        <p>20 set 2026 22:00</p>
+                                    </div>
+                                </li>
+                                <li class="media">
+                                    <div class="media-left iconContent bg-color-5">
+                                        <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="media-body iconContent">
+                                        <h4 class="media-heading color-5">Localiza&#231;&#227;o</h4>
+                                        <p>Latitude: 41.270027 <br /> Longitude: -8.390881</p>
+                                    </div>
+                                </li>
+                                                                                <li>
+                                                    <a href="/evento/527/resultados-live" class="btn btn-primary bg-color-6 btn-block">
+                                                        Resultados
+                                                    </a>
+                                                </li>
+
+
+
+                                    <li><a href="javascript:void(0)" onclick="return redirectAction('/storage/files/eventos/77dc/32c1/072a/46f0/8913/20d3/5176/5be0.pdf', true);" class="btn btn-primary bg-color-4 btn-block">Regulamento</a></li>
+
+                            </ul>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+            <div class="col-md-9 col-sm-8 col-xs-12 block pull-right">
+                <div class="thumbnail thumbnailContent alt">
+                    <div class="caption singleBlog" style="padding-top: 0">
+                        <div class="event-image-content"><img Width="350" src="/storage/images/eventos/a113/adfd/72e8/4aa6/a179/4865/e698/7d49.jpg?width=350&amp;height=350&amp;mode=max&amp;bgcolor=ffffff" /> </div>
+
+                        <p>
+	A s&eacute;tima edi&ccedil;&atilde;o do Trail dos Moinhos e a d&eacute;cima primeira edi&ccedil;&atilde;o do Caminhando ter&atilde;o in&iacute;cio no pr&oacute;ximo dia 27 de Setembro no lugar de Moinhos na freguesia de Fraz&atilde;o, do concelho de Pa&ccedil;os de Ferreira.<br />
+	As tr&ecirc;s provas que comp&otilde;em o evento, ser&atilde;o realizadas pelos belos locais do nosso concelho. Teremos o in&iacute;cio da prova junto &agrave; Associa&ccedil;&atilde;o Recreativa e Cultural de Moinhos e terminar&aacute; no mesmo local. Durante as provas teremos ponto de refor&ccedil;o<br />
+	para todos os nossos atletas, e no final teremos &agrave; vossa espera um almo&ccedil;o volante, para reporem as energias.<br />
+	Estamos a trabalhar para termos um grande evento que ir&aacute; dar a conhecer magn&iacute;ficas paisagens, alguns moinhos ao longo do percurso, s&iacute;tios desconhecidos da nossa freguesia, do nosso concelho. E como n&atilde;o poderia faltar a passagem dentro do est&aacute;dio do Futebol Clube Pa&ccedil;os de Ferreira.<br />
+	Para as provas de trail iremos contar com cronometragem e teremos durante a prova pontos de controle, para apurarmos os grandes vencedores.<br />
+	Defini&ccedil;&atilde;o das categorias individuais<br />
+	o Trail de 17 Km<br />
+	● Pr&eacute;mio aos 3 primeiros classificados da geral (masc./fem.)<br />
+	● Pr&eacute;mio aos 3 primeiros classificados de cada escal&atilde;o (masc./fem.)<br />
+	o S&eacute;niores &ndash; at&eacute; 39 anos<br />
+	o Veteranos M40<br />
+	o Veteranos M50<br />
+	o Veteranos M60<br />
+	<br />
+	● Pr&eacute;mio &aacute;s 3 primeiras equipas classificados (Os primeiros 3 atletas de cada equipa a chegar<br />
+	fecham os lugares do p&oacute;dio)<br />
+	o Trail de 11 Km<br />
+	● Pr&eacute;mio aos 3 primeiros classificados da geral (masc./fem.)<br />
+	o Trail &lsquo;s + Caminhada<br />
+	● Pr&eacute;mio para a equipa mais numerosa<br />
+	Contamos com a vossa presen&ccedil;a para tornar este evento mais especial e &uacute;nico</p>
+<p>
+	<strong>Contactos da Organiza&ccedil;&atilde;o para apoio ao participante</strong></p>
+<p>
+	<strong>WebSite:</strong> https://www.traildosmoinhos.pt</p>
+<p>
+	<strong>Email:</strong>&nbsp;<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="324640535b5e565d415f5d5b5c5a5d411c54405348535d72555f535b5e1c515d5f">[email&#160;protected]</a></p>
+<p>
+	<strong>FaceBook :</strong>&nbsp;https://www.facebook.com/traildosmoinhos.frazao</p>
+<p>
+	<strong>Instagram:</strong>&nbsp;https://www.instagram.com/traildosmoinhosfrazao</p>
+<p>
+	&nbsp;</p>
+
+                        <h4 class="color-1">Provas</h4>
+                            <h5><strong><i class="fa fa-check" aria-hidden="true"></i> Trail 17km</strong></h5>
+                            <div class="singleBlog" style="padding: 0px 25px">
+                                
+                                27 set 2026 09:00<br />
+
+                                    <p>
+                                        <div class="color-5"> Pre&#231;os</div><br />
+                                            <ul>
+                                                    
+                                                        <li class="">
+                                                            <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                            13,00&euro; se pagar at&#233; 20 set 2026
+                                                        </li>
+                                                    
+                                            </ul>
+
+                                    </p>
+
+                                        <p>
+                                            <div class="color-5"> Items</div><br />
+                                            <ul>
+                                                    <li class="evento-item">
+                                                        <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                        <div class="evento-item-texto">T-Shirt</div> <div class="evento-item-preco">Oferta</div>
+                                                    </li>
+                                            </ul>
+                                        </p>
+
+
+                                <p>
+                                    <div class="color-5"> Escal&#245;es</div><br />
+                                    <ul>
+                                            <li>
+                                                <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                SENIOR MASC (Masculino Dos 16 aos 39 anos )
+                                            </li>
+                                            <li>
+                                                <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                SENIOR FEM (Feminino Dos 16 aos 39 anos )
+                                            </li>
+                                            <li>
+                                                <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                M40 MASC (Masculino Dos 40 aos 49 anos )
+                                            </li>
+                                            <li>
+                                                <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                M40 FEM (Feminino Dos 40 aos 49 anos )
+                                            </li>
+                                            <li>
+                                                <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                M50 MASC (Masculino Dos 50 aos 59 anos )
+                                            </li>
+                                            <li>
+                                                <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                M50 FEM (Feminino Dos 50 aos 59 anos )
+                                            </li>
+                                            <li>
+                                                <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                M60 MASC (Masculino Dos 60 aos 90 anos )
+                                            </li>
+                                            <li>
+                                                <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                M60 FEM (Feminino Dos 60 aos 90 anos )
+                                            </li>
+                                    </ul>
+                                </p>
+                            </div>
+                            <h5><strong><i class="fa fa-check" aria-hidden="true"></i> Trail 11km</strong></h5>
+                            <div class="singleBlog" style="padding: 0px 25px">
+                                
+                                27 set 2026 09:10<br />
+
+                                    <p>
+                                        <div class="color-5"> Pre&#231;os</div><br />
+                                            <ul>
+                                                    
+                                                        <li class="">
+                                                            <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                            11,00&euro; se pagar at&#233; 20 set 2026
+                                                        </li>
+                                                    
+                                            </ul>
+
+                                    </p>
+
+                                        <p>
+                                            <div class="color-5"> Items</div><br />
+                                            <ul>
+                                                    <li class="evento-item">
+                                                        <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                        <div class="evento-item-texto">T-Shirt</div> <div class="evento-item-preco">Oferta</div>
+                                                    </li>
+                                            </ul>
+                                        </p>
+
+
+                                <p>
+                                    <div class="color-5"> Escal&#245;es</div><br />
+                                    <ul>
+                                            <li>
+                                                <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                GERAL MASC (Masculino Dos 16 aos 90 anos )
+                                            </li>
+                                            <li>
+                                                <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                GERAL FEM (Feminino Dos 16 aos 90 anos )
+                                            </li>
+                                    </ul>
+                                </p>
+                            </div>
+                            <h5><strong><i class="fa fa-check" aria-hidden="true"></i> Caminhada 9k</strong></h5>
+                            <div class="singleBlog" style="padding: 0px 25px">
+                                
+                                27 set 2026 09:20<br />
+
+                                    <p>
+                                        <div class="color-5"> Pre&#231;os</div><br />
+                                            <ul>
+                                                    
+                                                        <li class="">
+                                                            <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                            10,00&euro; se pagar at&#233; 20 set 2026
+                                                        </li>
+                                                    
+                                            </ul>
+
+                                    </p>
+
+                                        <p>
+                                            <div class="color-5"> Items</div><br />
+                                            <ul>
+                                                    <li class="evento-item">
+                                                        <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                        <div class="evento-item-texto">T-Shirt</div> <div class="evento-item-preco">Oferta</div>
+                                                    </li>
+                                            </ul>
+                                        </p>
+
+
+                                <p>
+                                    <div class="color-5"> Escal&#245;es</div><br />
+                                    <ul>
+                                            <li>
+                                                <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                                Caminhada N&#227;o Cronometrada (Ambos Dos 2 aos 90 anos )
+                                            </li>
+                                    </ul>
+                                </p>
+                            </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="row small-gutter">
+            <div class="col-xs-12">
+                <div class="mapArea">
+                    <div id="map"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+        <!-- FOOTER -->
+        <footer>
+            <!-- COLOR BAR -->
+            <div class="container-fluid color-bar clearfix ">
+                <div class="row">
+                    <div class="col-sm-1 col-xs-2 bg-color-1">fix bar</div>
+                    <div class="col-sm-1 col-xs-2 bg-color-2">fix bar</div>
+                    <div class="col-sm-1 col-xs-2 bg-color-3">fix bar</div>
+                    <div class="col-sm-1 col-xs-2 bg-color-4">fix bar</div>
+                    <div class="col-sm-1 col-xs-2 bg-color-5">fix bar</div>
+                    <div class="col-sm-1 col-xs-2 bg-color-6">fix bar</div>
+                    <div class="col-sm-1 bg-color-1 hidden-xs">fix bar</div>
+                    <div class="col-sm-1 bg-color-2 hidden-xs">fix bar</div>
+                    <div class="col-sm-1 bg-color-3 hidden-xs">fix bar</div>
+                    <div class="col-sm-1 bg-color-4 hidden-xs">fix bar</div>
+                    <div class="col-sm-1 bg-color-5 hidden-xs">fix bar</div>
+                    <div class="col-sm-1 bg-color-6 hidden-xs">fix bar</div>
+                </div>
+            </div>
+            <!-- COPY RIGHT -->
+            <div class="copyRight clearfix">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-5 col-sm-push-7 col-xs-12">
+                            <ul class="list-inline">
+                                <li><a href="https://www.facebook.com/sinctime.pt/" target="_blank" class="bg-color-1"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                                
+                            </ul>
+                        </div>
+                        <div class="col-sm-7 col-sm-pull-5 col-xs-12">
+                            <div class="copyRightText">
+                                    <a href="/termos-politica-privacidade">Termos e Condi&#231;&#245;es / Pol&#237;tica de Privacidade</a><br />
+                                    &#169;2026 Copyright SincTime.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div class="scrolling">
+        <a href="#pageTop" class="backToTop hidden-xs" id="backToTop"><i class="fa fa-arrow-up" aria-hidden="true"></i></a>
+    </div>
+
+
+
+    <!-- LOGIN MODAL -->
+    <div class="modal fade customModal" id="loginModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="panel panel-default formPanel">
+                    <div class="panel-heading bg-color-1 border-color-1">
+                        <h3 class="panel-title">Login</h3>
+                    </div>
+                    <div class="panel-body">
+                        <form action="#" method="POST" role="form">
+                            <div class="form-group formField">
+                                <input type="text" class="form-control" placeholder="User name">
+                            </div>
+                            <div class="form-group formField">
+                                <input type="password" class="form-control" placeholder="Password">
+                            </div>
+                            <div class="form-group formField">
+                                <input type="submit" class="btn btn-primary btn-block bg-color-3 border-color-3" value="Log in">
+                            </div>
+                            <div class="form-group formField">
+                                <p class="help-block"><a href="#">Forgot password?</a></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- CREATE ACCOUNT MODAL -->
+    <div class="modal fade customModal" id="createAccount" tabindex="-1" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="panel panel-default formPanel">
+                    <div class="panel-heading bg-color-1 border-color-1">
+                        <h3 class="panel-title">Create  an account</h3>
+                    </div>
+                    <div class="panel-body">
+                        <form action="#" method="POST" role="form">
+                            <div class="form-group formField">
+                                <input type="text" class="form-control" placeholder="Name">
+                            </div>
+                            <div class="form-group formField">
+                                <input type="text" class="form-control" placeholder="User name">
+                            </div>
+                            <div class="form-group formField">
+                                <input type="text" class="form-control" placeholder="Phone">
+                            </div>
+                            <div class="form-group formField">
+                                <input type="password" class="form-control" placeholder="Password">
+                            </div>
+                            <div class="form-group formField">
+                                <input type="password" class="form-control" placeholder="Re-Password">
+                            </div>
+                            <div class="form-group formField">
+                                <input type="submit" class="btn btn-primary btn-block bg-color-3 border-color-3" value="Register">
+                            </div>
+                            <div class="form-group formField">
+                                <p class="help-block">Allready have an account? <a href="#">Log in</a></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/bundles/js?v=dv4edzVCI2zkLVUyV5kEvH4VoxFjc-NGhorQn50_lac1"></script>
+
+    
+
+
+    <script type="text/javascript">var deleteRecordQuestion='Deseja eliminar o registo seleccionado?';var executionErrors='Ocorreram os seguintes erros:';;var estimatedTimeTitle='Mudar tempo estimado';var estimatedTimeLabel='Tempo estimado';var proofUrlLabel='Link do comprovativo';var proofUrlHelp='Indique o endereço (http:// ou https://) de um certificado que comprove o tempo indicado.';var proofUrlInvalid='O link do comprovativo não é válido. Use um endereço http:// ou https://.';var estimatedTimeChanged='Tempo estimado alterado com sucesso.';var selectItemText='-- Selecionar --';var actionCancelText='Cancelar';var actionSaveText='Gravar';;var actionsTitle='Ações';var changeAthleteText='Mudar atleta';var changeTeamText='Mudar equipa';var changeCompetitionText='Mudar prova';var changeEstimatedTimeText='Mudar tempo estimado';;var addItemText='Adicionar item';var currentItemsLabel='Items já na inscrição';var itemLabel='Item';var quantityLabel='Quantidade';var sizeLabel='Tamanho';var itemRequiredText='Escolha o item a adicionar.';var itemSizeRequiredText='Indique o tamanho do item.';var itemQuantityInvalidText='A quantidade tem de ser maior do que zero.';var itemAddedText='Item adicionado com sucesso.';var itemsNoneText='Esta prova não tem items disponíveis.';var offerText='Oferta';;var changeItemsText='Alterar items';var editItemSizeText='Alterar tamanho';var itemSizeChangedText='Tamanho alterado com sucesso.';var subscriptionNoItemsText='A inscrição ainda não tem items.';var actionCloseText='Fechar';var editText='Editar';</script>
+
+    
+    
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+    <script type="text/javascript">
+        
+
+        $(document).ready(function () {
+
+            var valLatitudeTemp = 41.270027;
+            var valLongitudeTemp = -8.390881;
+
+            if (valLatitudeTemp != 0 || valLongitudeTemp != 0) {
+                var latlng = L.latLng(valLatitudeTemp, valLongitudeTemp);
+
+                var osmUrl = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
+                var osmAttrib = 'Map data © <a href="https://openstreetmap.org">OpenStreetMap</a> contributors';
+
+                var elementBlock = document.getElementById("map");
+                mapC = L.map(elementBlock);
+                mapC.setView(latlng, 14);
+
+                L.tileLayer(osmUrl, { minZoom: 8, maxZoom: 17, attribution: osmAttrib }).addTo(mapC);
+
+                marker = L.marker(latlng, { draggable: 'true' }).addTo(mapC);
+            }
+        });
+    </script>
+
+
+</body>
+</html>

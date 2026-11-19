@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de futebol de casais de revelhos, abrantes, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Casais de Revelhos",
+            "short_name": "Casais de Revelhos",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Abrantes",
+            "short_name": "Abrantes",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Abrantes (São Vicente e São João) e Alferrarede",
+            "short_name": "União das freguesias de Abrantes (São Vicente e São João) e Alferrarede",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Abrantes",
+            "short_name": "Abrantes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2200-473",
+            "short_name": "2200-473",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Casais de Revelhos, 2200-473 Abrantes, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.5041068,
+            "lng": -8.1801395
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.50545578029149,
+              "lng": -8.178790519708498
+            },
+            "southwest": {
+              "lat": 39.5027578197085,
+              "lng": -8.181488480291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJjaatj6BtGA0RvdggIvYvLuQ",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

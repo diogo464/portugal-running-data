@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "instituto superior técnico taguspark, oeiras",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Professor Doutor Cavaco Silva",
+            "short_name": "Av. Prof. Dr. Cavaco Silva",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto Salvo",
+            "short_name": "Porto Salvo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto Salvo",
+            "short_name": "Porto Salvo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2744-016",
+            "short_name": "2744-016",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Prof. Dr. Cavaco Silva, 2744-016 Porto Salvo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7370274,
+            "lng": -9.3026572
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7384645802915,
+              "lng": -9.301173219708499
+            },
+            "southwest": {
+              "lat": 38.7357666197085,
+              "lng": -9.303871180291502
+            }
+          }
+        },
+        "place_id": "ChIJP9iBr7DPHg0RjG0a1G6GYlY",
+        "plus_code": {
+          "compound_code": "PMPW+RW Porto Salvo, Portugal",
+          "global_code": "8CCGPMPW+RW"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "university"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

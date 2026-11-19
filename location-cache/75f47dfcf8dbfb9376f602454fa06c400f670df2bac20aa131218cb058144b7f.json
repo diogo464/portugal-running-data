@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova da rainha, azambuja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova da Rainha",
+            "short_name": "Vila Nova da Rainha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova da Rainha",
+            "short_name": "Vila Nova da Rainha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Azambuja",
+            "short_name": "Azambuja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova da Rainha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.0749351,
+              "lng": -8.8782334
+            },
+            "southwest": {
+              "lat": 39.0061361,
+              "lng": -8.9606556
+            }
+          },
+          "location": {
+            "lat": 39.0364981,
+            "lng": -8.9343276
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0749351,
+              "lng": -8.8782334
+            },
+            "southwest": {
+              "lat": 39.0061361,
+              "lng": -8.9606556
+            }
+          }
+        },
+        "place_id": "ChIJlYCmplLZGA0RsKsq4O7W9bQ",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova da Rainha",
+            "short_name": "Vila Nova da Rainha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova da Rainha",
+            "short_name": "Vila Nova da Rainha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Azambuja",
+            "short_name": "Azambuja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova da Rainha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.0749351,
+              "lng": -8.8782334
+            },
+            "southwest": {
+              "lat": 39.006104,
+              "lng": -8.9606642
+            }
+          },
+          "location": {
+            "lat": 39.0505079,
+            "lng": -8.935573699999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0749351,
+              "lng": -8.8782334
+            },
+            "southwest": {
+              "lat": 39.006104,
+              "lng": -8.9606642
+            }
+          }
+        },
+        "place_id": "ChIJbzfwajfZGA0RzdU3maR53mE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

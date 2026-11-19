@@ -33,7 +33,7 @@
       "answer": "O evento é promovido pela Câmara Municipal de Odivelas no âmbito do 28º aniversário do município, contando com a colaboração técnica do Centro de Marcha e Corrida de Odivelas e dos Bombeiros Voluntários de Odivelas."
     }
   ],
-  "short_description": "A Corrida Dom Dinis 2026 realiza-se a 22 de novembro em Odivelas, Lisboa. Prova de 10 km, Caminhada de 4 km e Corridinha jovem. Consulta guia e inscrições!",
+  "short_description": "Resultados oficiais, classificações e percurso da Corrida Dom Dinis 2026. Consulta todos os tempos dos atletas finalistas, pódios e informação oficial da prova!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corrida-dom-dinis.webp",
   "images": [
     "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corrida-dom-dinis.webp"
@@ -110,5 +110,9 @@
         }
       ]
     }
-  ]
+  ],
+  "coordinates": {
+    "latitude": 38.7912851,
+    "longitude": -9.182402399999999
+  }
 }

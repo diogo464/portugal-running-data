@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ladeira da nazaré, nazaré, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ladeira do Sítio",
+            "short_name": "Ladeira do Sítio",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Nazaré",
+            "short_name": "Nazaré",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2450-257",
+            "short_name": "2450-257",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Ladeira do Sítio, 2450-257 Nazaré, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.6045903,
+            "lng": -9.0726421
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.60626123029149,
+              "lng": -9.071549519708498
+            },
+            "southwest": {
+              "lat": 39.60356326970849,
+              "lng": -9.074247480291502
+            }
+          }
+        },
+        "place_id": "ChIJDXk3NGupGA0ROBDEnDR6gyg",
+        "plus_code": {
+          "compound_code": "JW3G+RW Nazaré, Portugal",
+          "global_code": "8CFGJW3G+RW"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

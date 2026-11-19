@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estoi, faro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estói",
+            "short_name": "Estói",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Conceição e Estoi",
+            "short_name": "União das freguesias de Conceição e Estoi",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Estói, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1344015,
+              "lng": -7.8288216
+            },
+            "southwest": {
+              "lat": 37.0669776,
+              "lng": -7.936272000000001
+            }
+          },
+          "location": {
+            "lat": 37.0942972,
+            "lng": -7.8948772
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1344015,
+              "lng": -7.8288216
+            },
+            "southwest": {
+              "lat": 37.0669776,
+              "lng": -7.936272000000001
+            }
+          }
+        },
+        "place_id": "ChIJszBq6UGsGg0R8RDPR4D0InY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

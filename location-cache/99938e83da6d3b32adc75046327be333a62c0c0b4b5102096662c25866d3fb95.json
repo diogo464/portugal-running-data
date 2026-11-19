@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pederneira, serra de tomar",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pederneira",
+            "short_name": "Pederneira",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tomar",
+            "short_name": "Tomar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Serra e Junceira",
+            "short_name": "União das freguesias de Serra e Junceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tomar",
+            "short_name": "Tomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pederneira, Tomar, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.5950742,
+            "lng": -8.2745983
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5964231802915,
+              "lng": -8.273249319708498
+            },
+            "southwest": {
+              "lat": 39.5937252197085,
+              "lng": -8.275947280291502
+            }
+          }
+        },
+        "place_id": "ChIJS8Iwa9BwGA0Rws_JllLLXvI",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

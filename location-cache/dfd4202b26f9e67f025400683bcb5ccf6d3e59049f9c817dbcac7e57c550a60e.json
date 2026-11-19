@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque de estacionamento do ipo porto, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque de Estacionamento",
+            "short_name": "Parque de Estacionamento",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bonfim",
+            "short_name": "Bonfim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque de Estacionamento, Porto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1628282,
+              "lng": -8.5943819
+            },
+            "southwest": {
+              "lat": 41.1543341,
+              "lng": -8.596571599999999
+            }
+          },
+          "location": {
+            "lat": 41.1624371,
+            "lng": -8.5964117
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1628282,
+              "lng": -8.594127769708498
+            },
+            "southwest": {
+              "lat": 41.1543341,
+              "lng": -8.596825730291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJKZGXrV9kJA0ROMU2mt-iVBY",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "IPO",
+            "short_name": "IPO",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paranhos",
+            "short_name": "Paranhos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "IPO, Porto, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1846015,
+              "lng": -8.6036995
+            },
+            "southwest": {
+              "lat": 41.1814814,
+              "lng": -8.6078219
+            }
+          },
+          "location": {
+            "lat": 41.1830614,
+            "lng": -8.6054002
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1846015,
+              "lng": -8.6036995
+            },
+            "southwest": {
+              "lat": 41.1814814,
+              "lng": -8.6078219
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJEcjbZTdkJA0RwZ6tPF_ermU",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

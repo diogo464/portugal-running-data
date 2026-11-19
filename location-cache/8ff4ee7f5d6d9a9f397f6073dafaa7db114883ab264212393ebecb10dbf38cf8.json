@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santuário de nossa senhora do sameiro, braga",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "44",
+            "short_name": "44",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida Nossa Senhora do Sameiro",
+            "short_name": "Av. Nossa Sra. do Sameiro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espinho",
+            "short_name": "Espinho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4715-616",
+            "short_name": "4715-616",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Nossa Sra. do Sameiro 44, 4715-616 Braga, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.5418253,
+            "lng": -8.369813599999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5428916302915,
+              "lng": -8.3687136197085
+            },
+            "southwest": {
+              "lat": 41.5401936697085,
+              "lng": -8.371411580291504
+            }
+          }
+        },
+        "place_id": "ChIJK6mi3XP8JA0RLbrAi8EgRDo",
+        "plus_code": {
+          "compound_code": "GJRJ+P3 Braga, Portugal",
+          "global_code": "8CHHGJRJ+P3"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

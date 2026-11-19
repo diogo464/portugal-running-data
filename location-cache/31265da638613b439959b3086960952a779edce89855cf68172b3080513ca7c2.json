@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rapoula do côa, sabugal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rapoula do Côa",
+            "short_name": "Rapoula do Côa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sabugal",
+            "short_name": "Sabugal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rapoula do Côa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.446542,
+              "lng": -7.0226548
+            },
+            "southwest": {
+              "lat": 40.412245,
+              "lng": -7.0651598
+            }
+          },
+          "location": {
+            "lat": 40.4354607,
+            "lng": -7.044467099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.446542,
+              "lng": -7.0226548
+            },
+            "southwest": {
+              "lat": 40.412245,
+              "lng": -7.0651598
+            }
+          }
+        },
+        "place_id": "ChIJ-_9slNBUPA0RgM-Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

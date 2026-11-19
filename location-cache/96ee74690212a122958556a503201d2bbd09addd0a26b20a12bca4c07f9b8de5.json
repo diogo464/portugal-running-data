@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila flor, bragança",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Flor",
+            "short_name": "Vila Flor",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vila Flor e Nabo",
+            "short_name": "União das freguesias de Vila Flor e Nabo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Flor",
+            "short_name": "Vila Flor",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Flor, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3138583,
+              "lng": -7.1414123
+            },
+            "southwest": {
+              "lat": 41.2995464,
+              "lng": -7.1714533
+            }
+          },
+          "location": {
+            "lat": 41.3088419,
+            "lng": -7.1540415
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3138583,
+              "lng": -7.1414123
+            },
+            "southwest": {
+              "lat": 41.2995464,
+              "lng": -7.1714533
+            }
+          }
+        },
+        "place_id": "ChIJO53qbCN0Ow0RruWxU4bPP_4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Flor",
+            "short_name": "Vila Flor",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Flor, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4127057,
+              "lng": -7.0326322
+            },
+            "southwest": {
+              "lat": 41.2279154,
+              "lng": -7.298174799999999
+            }
+          },
+          "location": {
+            "lat": 41.31888560000001,
+            "lng": -7.1574784
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4127057,
+              "lng": -7.0326322
+            },
+            "southwest": {
+              "lat": 41.2279154,
+              "lng": -7.298174799999999
+            }
+          }
+        },
+        "place_id": "ChIJq3OnZSN0Ow0RcVq_qDdp_mI",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "igreja da bajouca e pista de atletismo (campo das pedras), leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "3",
+            "short_name": "3",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua dos Voluntários 25 de Novembro",
+            "short_name": "R. dos Voluntários 25 de Novembro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Bajouca",
+            "short_name": "Bajouca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bajouca",
+            "short_name": "Bajouca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2425-212",
+            "short_name": "2425-212",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. dos Voluntários 25 de Novembro 3, 2425-212 Bajouca, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.899458,
+            "lng": -8.7871382
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9007518302915,
+              "lng": -8.785810619708498
+            },
+            "southwest": {
+              "lat": 39.89805386970851,
+              "lng": -8.788508580291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJj_PN54NrIg0RKHYaRJ7RXvE",
+        "plus_code": {
+          "compound_code": "V6X7+Q4 Bajouca, Portugal",
+          "global_code": "8CFHV6X7+Q4"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

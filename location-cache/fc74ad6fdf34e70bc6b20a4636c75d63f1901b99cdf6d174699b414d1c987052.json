@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campo de futebol do pinheiro grande – cabeças, pinheiro grande, chamusca, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cabeças",
+            "short_name": "Cabeças",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Chamusca",
+            "short_name": "Chamusca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias da Chamusca e Pinheiro Grande",
+            "short_name": "União das freguesias da Chamusca e Pinheiro Grande",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Chamusca",
+            "short_name": "Chamusca",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cabeças, Chamusca, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.3957861,
+            "lng": -8.4290461
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.39713508029149,
+              "lng": -8.4276971197085
+            },
+            "southwest": {
+              "lat": 39.39443711970849,
+              "lng": -8.430395080291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJF9Z_0RphGA0R1iMKq_wIUGc",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

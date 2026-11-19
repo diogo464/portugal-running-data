@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "asseiceira, rio maior",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Asseiceira",
+            "short_name": "Asseiceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Asseiceira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.312703,
+              "lng": -8.9127283
+            },
+            "southwest": {
+              "lat": 39.2676851,
+              "lng": -8.9844853
+            }
+          },
+          "location": {
+            "lat": 39.2941776,
+            "lng": -8.9336282
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.312703,
+              "lng": -8.9127283
+            },
+            "southwest": {
+              "lat": 39.2676851,
+              "lng": -8.9844853
+            }
+          }
+        },
+        "place_id": "ChIJcQrtEEzHGA0RuUJdSmsKNQQ",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

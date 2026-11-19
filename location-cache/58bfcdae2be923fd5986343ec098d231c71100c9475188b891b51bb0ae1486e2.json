@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "calheta, madeira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estreito da Calheta",
+            "short_name": "Estreito da Calheta",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Estreito da Calheta",
+            "short_name": "Estreito da Calheta",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Estreito da Calheta, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.7553503,
+              "lng": -17.1729207
+            },
+            "southwest": {
+              "lat": 32.7232202,
+              "lng": -17.2001584
+            }
+          },
+          "location": {
+            "lat": 32.7331781,
+            "lng": -17.1928035
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.7553503,
+              "lng": -17.1729207
+            },
+            "southwest": {
+              "lat": 32.7232202,
+              "lng": -17.2001584
+            }
+          }
+        },
+        "place_id": "ChIJrWR7uIVRYAwRPWwB6gaJt0U",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

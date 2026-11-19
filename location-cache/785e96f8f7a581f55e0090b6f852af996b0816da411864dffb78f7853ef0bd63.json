@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mogadouro, bragança",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mogadouro",
+            "short_name": "Mogadouro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mogadouro",
+            "short_name": "Mogadouro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mogadouro",
+            "short_name": "Mogadouro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mogadouro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3641861,
+              "lng": -6.6447218
+            },
+            "southwest": {
+              "lat": 41.2912645,
+              "lng": -6.780000299999999
+            }
+          },
+          "location": {
+            "lat": 41.3426456,
+            "lng": -6.7099863
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3641861,
+              "lng": -6.6447218
+            },
+            "southwest": {
+              "lat": 41.2912645,
+              "lng": -6.780000299999999
+            }
+          }
+        },
+        "place_id": "ChIJg7_is3XrOw0RR5OW4oe2DwQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

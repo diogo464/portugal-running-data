@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "esposende, braga",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Esposende",
+            "short_name": "Esposende",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Esposende, Marinhas e Gandra",
+            "short_name": "União das freguesias de Esposende, Marinhas e Gandra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Esposende",
+            "short_name": "Esposende",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Esposende, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5419224,
+              "lng": -8.7690647
+            },
+            "southwest": {
+              "lat": 41.5245471,
+              "lng": -8.789285099999999
+            }
+          },
+          "location": {
+            "lat": 41.5323512,
+            "lng": -8.7830801
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5419224,
+              "lng": -8.7690647
+            },
+            "southwest": {
+              "lat": 41.5245471,
+              "lng": -8.789285099999999
+            }
+          }
+        },
+        "place_id": "ChIJJ7JQobpLJA0R0tFXlIaLB6Y",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

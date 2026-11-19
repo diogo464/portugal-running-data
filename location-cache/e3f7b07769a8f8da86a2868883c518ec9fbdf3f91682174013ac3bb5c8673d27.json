@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova do campo, santo tirso",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova do Campo",
+            "short_name": "Vila Nova do Campo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santo Tirso",
+            "short_name": "Santo Tirso",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova do Campo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3695825,
+              "lng": -8.32824
+            },
+            "southwest": {
+              "lat": 41.3336937,
+              "lng": -8.3832855
+            }
+          },
+          "location": {
+            "lat": 41.3524242,
+            "lng": -8.358134399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3695825,
+              "lng": -8.32824
+            },
+            "southwest": {
+              "lat": 41.3336937,
+              "lng": -8.3832855
+            }
+          }
+        },
+        "place_id": "ChIJW2lRmbPzJA0R6b-kzd5wg5o",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

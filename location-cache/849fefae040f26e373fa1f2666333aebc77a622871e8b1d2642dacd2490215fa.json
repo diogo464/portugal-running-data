@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "serrazes, são pedro do sul, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Serrazes",
+            "short_name": "Serrazes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Pedro do Sul",
+            "short_name": "São Pedro do Sul",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Serrazes, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7688818,
+              "lng": -8.0968021
+            },
+            "southwest": {
+              "lat": 40.7292203,
+              "lng": -8.152652699999999
+            }
+          },
+          "location": {
+            "lat": 40.7458567,
+            "lng": -8.1174348
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7688818,
+              "lng": -8.0968021
+            },
+            "southwest": {
+              "lat": 40.7292203,
+              "lng": -8.152652699999999
+            }
+          }
+        },
+        "place_id": "ChIJEZZF6_ZBIw0RJ6zm4Ml_a_Q",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "caparrosinha, tondela",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Caparrosinha",
+            "short_name": "Caparrosinha",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caparrosa",
+            "short_name": "Caparrosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3465-103",
+            "short_name": "3465-103",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Caparrosinha, 3465-103 Tondela, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.6091011,
+            "lng": -8.0815824
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6104500802915,
+              "lng": -8.080233419708497
+            },
+            "southwest": {
+              "lat": 40.6077521197085,
+              "lng": -8.082931380291502
+            }
+          }
+        },
+        "place_id": "ChIJz8m1Zo4-Iw0RD0Bq7JzJLio",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

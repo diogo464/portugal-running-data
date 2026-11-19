@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "request": {
+    "address": "salão paroquial de vermoim, vila nova de famalicão, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vermoim",
+            "short_name": "Vermoim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vermoim",
+            "short_name": "Vermoim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vermoim, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.4173193,
+            "lng": -8.4446656
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4187267802915,
+              "lng": -8.443391419708497
+            },
+            "southwest": {
+              "lat": 41.4160288197085,
+              "lng": -8.446089380291502
+            }
+          }
+        },
+        "place_id": "ChIJTZcsPKn3JA0RVGvwoJ-9vEY",
+        "plus_code": {
+          "compound_code": "CH84+W4 Vermoim, Portugal",
+          "global_code": "8CHHCH84+W4"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

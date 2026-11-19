@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "montalegre, vila real",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Montalegre",
+            "short_name": "Montalegre",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Montalegre e Padroso",
+            "short_name": "União das freguesias de Montalegre e Padroso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montalegre",
+            "short_name": "Montalegre",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Montalegre, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.8568868,
+              "lng": -7.7532209
+            },
+            "southwest": {
+              "lat": 41.789704,
+              "lng": -7.830244499999999
+            }
+          },
+          "location": {
+            "lat": 41.82663,
+            "lng": -7.7878704
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8568868,
+              "lng": -7.7532209
+            },
+            "southwest": {
+              "lat": 41.789704,
+              "lng": -7.830244499999999
+            }
+          }
+        },
+        "place_id": "ChIJS4oCDrMyJQ0R7FhAPWlYh4g",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

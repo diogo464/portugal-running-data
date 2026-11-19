@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santa catarina da fonte do bispo, tavira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tavira",
+            "short_name": "Tavira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tavira",
+            "short_name": "Tavira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tavira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1629396,
+              "lng": -7.569614000000001
+            },
+            "southwest": {
+              "lat": 37.0958797,
+              "lng": -7.7004597
+            }
+          },
+          "location": {
+            "lat": 37.1335906,
+            "lng": -7.643001899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1629396,
+              "lng": -7.569614000000001
+            },
+            "southwest": {
+              "lat": 37.0958797,
+              "lng": -7.7004597
+            }
+          }
+        },
+        "place_id": "ChIJJWaO0HwDEA0RRd0tOcUDRdQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

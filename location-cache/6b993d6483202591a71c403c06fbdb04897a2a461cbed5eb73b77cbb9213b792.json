@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "madalena do pico, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Madalena",
+            "short_name": "Madalena",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madalena",
+            "short_name": "Madalena",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Madalena, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.5454132,
+              "lng": -28.503574
+            },
+            "southwest": {
+              "lat": 38.5183315,
+              "lng": -28.5375022
+            }
+          },
+          "location": {
+            "lat": 38.5328274,
+            "lng": -28.5293417
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.5454132,
+              "lng": -28.503574
+            },
+            "southwest": {
+              "lat": 38.5183315,
+              "lng": -28.5375022
+            }
+          }
+        },
+        "place_id": "ChIJsbrUqKiNRwsRoGPUahW8yrM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

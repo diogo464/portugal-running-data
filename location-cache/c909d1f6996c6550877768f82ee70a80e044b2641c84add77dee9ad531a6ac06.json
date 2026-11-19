@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "request": {
+    "address": "monte redondo, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Monte Redondo e Carreira",
+            "short_name": "União das freguesias de Monte Redondo e Carreira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Monte Redondo e Carreira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.939022,
+              "lng": -8.780097699999999
+            },
+            "southwest": {
+              "lat": 39.852108,
+              "lng": -8.8919293
+            }
+          },
+          "location": {
+            "lat": 39.8956145,
+            "lng": -8.8319754
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.939022,
+              "lng": -8.780097699999999
+            },
+            "southwest": {
+              "lat": 39.852108,
+              "lng": -8.8919293
+            }
+          }
+        },
+        "place_id": "ChIJa4GH9k1rIg0RgMCQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Monte Redondo",
+            "short_name": "Monte Redondo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Monte Redondo e Carreira",
+            "short_name": "União das freguesias de Monte Redondo e Carreira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2425-617",
+            "short_name": "2425-617",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "2425-617 Monte Redondo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.8956145,
+            "lng": -8.8319754
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8969612302915,
+              "lng": -8.830628719708498
+            },
+            "southwest": {
+              "lat": 39.8942632697085,
+              "lng": -8.833326680291501
+            }
+          }
+        },
+        "place_id": "ChIJU_F49VNrIg0RiUNvCB87p-U",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

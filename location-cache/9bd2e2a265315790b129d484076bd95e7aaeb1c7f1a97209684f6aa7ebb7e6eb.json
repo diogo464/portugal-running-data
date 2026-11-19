@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "request": {
+    "address": "porto moniz (praia da laje / seixal), porto moniz, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia da Laje",
+            "short_name": "Praia da Laje",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Rua do Porto da Lage",
+            "short_name": "R. do Porto da Lage",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto Moniz",
+            "short_name": "Porto Moniz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "9270-728",
+            "short_name": "9270-728",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia da Laje, R. do Porto da Lage, 9270-728 Seixal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 32.8263334,
+            "lng": -17.113885
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.8276429802915,
+              "lng": -17.1130985697085
+            },
+            "southwest": {
+              "lat": 32.8249450197085,
+              "lng": -17.1157965302915
+            }
+          }
+        },
+        "place_id": "ChIJY1RPWp1PYAwRCVd09Opc8t4",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

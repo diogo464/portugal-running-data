@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque do pisão, carvalhais, são pedro do sul, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pisão",
+            "short_name": "Pisão",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Pedro do Sul",
+            "short_name": "São Pedro do Sul",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Carvalhais e Candal",
+            "short_name": "União das freguesias de Carvalhais e Candal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Pedro do Sul",
+            "short_name": "São Pedro do Sul",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pisão, São Pedro do Sul, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.7915284,
+            "lng": -8.1247553
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.79287738029149,
+              "lng": -8.123406319708497
+            },
+            "southwest": {
+              "lat": 40.7901794197085,
+              "lng": -8.126104280291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJWVG6G31CIw0RJDTg4DSBoZY",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

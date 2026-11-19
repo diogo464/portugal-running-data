@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque do cerejal, góis",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cerejal",
+            "short_name": "Cerejal",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Góis",
+            "short_name": "Góis",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova do Ceira",
+            "short_name": "Vila Nova do Ceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Góis",
+            "short_name": "Góis",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cerejal, Góis, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.178401,
+            "lng": -8.1569772
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1797499802915,
+              "lng": -8.155628219708497
+            },
+            "southwest": {
+              "lat": 40.1770520197085,
+              "lng": -8.158326180291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJz6G3QXPoIg0Rgz9haseJaz4",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

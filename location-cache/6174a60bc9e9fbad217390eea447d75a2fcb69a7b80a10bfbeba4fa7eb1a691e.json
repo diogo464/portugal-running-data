@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "request": {
+    "address": "torre vasco da gama, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "21.01",
+            "short_name": "21.01",
+            "types": [
+              "subpremise"
+            ]
+          },
+          {
+            "long_name": "2",
+            "short_name": "2",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Cais das Naus",
+            "short_name": "R. Cais das Naus",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Parque das Nações",
+            "short_name": "Parque das Nações",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1990-173",
+            "short_name": "1990-173",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Cais das Naus 2 21.01, 1990-173 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.77494069999999,
+            "lng": -9.0914524
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.77634028029149,
+              "lng": -9.0905405197085
+            },
+            "southwest": {
+              "lat": 38.77364231970849,
+              "lng": -9.093238480291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJR3lB3Y0xGQ0R2xzPBwc2pFc",
+        "plus_code": {
+          "compound_code": "QWF5+XC Lisboa, Portugal",
+          "global_code": "8CCGQWF5+XC"
+        },
+        "types": [
+          "bar",
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

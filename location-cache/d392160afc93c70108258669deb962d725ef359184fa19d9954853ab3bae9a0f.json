@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "barreira, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Barreira",
+            "short_name": "Barreira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "short_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Barreira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7284285,
+              "lng": -8.7872449
+            },
+            "southwest": {
+              "lat": 39.6744944,
+              "lng": -8.8282603
+            }
+          },
+          "location": {
+            "lat": 39.6946912,
+            "lng": -8.803203
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7284285,
+              "lng": -8.7872449
+            },
+            "southwest": {
+              "lat": 39.6744944,
+              "lng": -8.8282603
+            }
+          }
+        },
+        "place_id": "ChIJD4gGzPl0Ig0R183oCWbAyc0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

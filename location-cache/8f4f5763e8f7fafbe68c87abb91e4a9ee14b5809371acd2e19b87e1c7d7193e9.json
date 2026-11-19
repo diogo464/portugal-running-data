@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua do arco de baúlhe, cabeceiras de basto, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua do Arco de Baúlhe",
+            "short_name": "R. do Arco de Baúlhe",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Arco de Baúlhe",
+            "short_name": "Arco de Baúlhe",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Arco de Baúlhe e Vila Nune",
+            "short_name": "União das freguesias de Arco de Baúlhe e Vila Nune",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cabeceiras de Basto",
+            "short_name": "Cabeceiras de Basto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Arco de Baúlhe, Arco de Baúlhe, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4868283,
+              "lng": -7.9604783
+            },
+            "southwest": {
+              "lat": 41.4851553,
+              "lng": -7.961499899999999
+            }
+          },
+          "location": {
+            "lat": 41.4859292,
+            "lng": -7.9606831
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4873407802915,
+              "lng": -7.959640119708498
+            },
+            "southwest": {
+              "lat": 41.4846428197085,
+              "lng": -7.962338080291503
+            }
+          }
+        },
+        "place_id": "ChIJuTw3yKraJA0RpuOv8NNHjfE",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

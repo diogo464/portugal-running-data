@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cadaval, vila real",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cadaval",
+            "short_name": "Cadaval",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vale de Cunho",
+            "short_name": "Vale de Cunho",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Murça",
+            "short_name": "Murça",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fiolhoso",
+            "short_name": "Fiolhoso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Murça",
+            "short_name": "Murça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5090-051",
+            "short_name": "5090-051",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Cadaval, Vale de Cunho, 5090-051 Murça, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.3956206,
+            "lng": -7.482978399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3969695802915,
+              "lng": -7.481629419708497
+            },
+            "southwest": {
+              "lat": 41.3942716197085,
+              "lng": -7.484327380291501
+            }
+          }
+        },
+        "place_id": "ChIJuVGNXgA_Ow0RTsMgsl5Y9cg",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Cadaval",
+            "short_name": "Cadaval",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ribeira de Pena",
+            "short_name": "Ribeira de Pena",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Cerva e Limões",
+            "short_name": "União das freguesias de Cerva e Limões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ribeira de Pena",
+            "short_name": "Ribeira de Pena",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cadaval, Ribeira de Pena, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.4557642,
+            "lng": -7.8421961
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4571131802915,
+              "lng": -7.840847119708497
+            },
+            "southwest": {
+              "lat": 41.4544152197085,
+              "lng": -7.843545080291502
+            }
+          }
+        },
+        "place_id": "ChIJE7oa_rLNJA0RAwiKTEynIMk",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Cadaval",
+            "short_name": "Cadaval",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ribeira de Pena",
+            "short_name": "Ribeira de Pena",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Cerva e Limões",
+            "short_name": "União das freguesias de Cerva e Limões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ribeira de Pena",
+            "short_name": "Ribeira de Pena",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cadaval, Ribeira de Pena, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.440112,
+            "lng": -7.8166002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4414609802915,
+              "lng": -7.815251219708498
+            },
+            "southwest": {
+              "lat": 41.4387630197085,
+              "lng": -7.817949180291502
+            }
+          }
+        },
+        "place_id": "ChIJb2Yk4e3MJA0RPL7XTytNziU",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

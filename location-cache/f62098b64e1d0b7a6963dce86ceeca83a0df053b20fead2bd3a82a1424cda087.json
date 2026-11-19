@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "loriga, seia",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Loriga",
+            "short_name": "Loriga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loriga",
+            "short_name": "Loriga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seia",
+            "short_name": "Seia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Loriga, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.357835,
+              "lng": -7.5953048
+            },
+            "southwest": {
+              "lat": 40.28310219999999,
+              "lng": -7.7369975
+            }
+          },
+          "location": {
+            "lat": 40.3285113,
+            "lng": -7.6873706
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.357835,
+              "lng": -7.5953048
+            },
+            "southwest": {
+              "lat": 40.28310219999999,
+              "lng": -7.7369975
+            }
+          }
+        },
+        "place_id": "ChIJO5hQJGQpPQ0Ree7RYaGYErk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

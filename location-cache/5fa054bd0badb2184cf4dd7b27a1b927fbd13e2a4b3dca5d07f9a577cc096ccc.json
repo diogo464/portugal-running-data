@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "chafé, viana do castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Chafé",
+            "short_name": "Chafé",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Chafé, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.657918,
+              "lng": -8.7711182
+            },
+            "southwest": {
+              "lat": 41.6327136,
+              "lng": -8.8264034
+            }
+          },
+          "location": {
+            "lat": 41.6491903,
+            "lng": -8.7830055
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.657918,
+              "lng": -8.7711182
+            },
+            "southwest": {
+              "lat": 41.6327136,
+              "lng": -8.8264034
+            }
+          }
+        },
+        "place_id": "ChIJEcileTC0JQ0RWqET8P9aZOo",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede do cpr de a-do-barbas, maceira, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "A do Barbas",
+            "short_name": "A do Barbas",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Maceira",
+            "short_name": "Maceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2405-001",
+            "short_name": "2405-001",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "A do Barbas, 2405-001 Leiria, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.6737907,
+            "lng": -8.9209556
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.67513968029149,
+              "lng": -8.919606619708498
+            },
+            "southwest": {
+              "lat": 39.67244171970849,
+              "lng": -8.9223045802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ_XZ0YywKIg0RYHyAT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

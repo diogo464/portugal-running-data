@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia fluvial do reconquinho, penacova, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "N2",
+            "short_name": "N2",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Penacova",
+            "short_name": "Penacova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penacova",
+            "short_name": "Penacova",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penacova",
+            "short_name": "Penacova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "N2, Penacova, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2667598,
+            "lng": -8.2790819
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.26810358029149,
+              "lng": -8.277691869708498
+            },
+            "southwest": {
+              "lat": 40.26540561970849,
+              "lng": -8.280389830291503
+            }
+          }
+        },
+        "place_id": "ChIJu1t6wVYdIw0RMz4mkuYwWuI",
+        "plus_code": {
+          "compound_code": "7P8C+P9 Penacova, Portugal",
+          "global_code": "8CGH7P8C+P9"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

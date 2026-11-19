@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "valongo do vouga, águeda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Valongo do Vouga",
+            "short_name": "Valongo do Vouga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Valongo do Vouga, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.669223,
+              "lng": -8.3525017
+            },
+            "southwest": {
+              "lat": 40.5938974,
+              "lng": -8.4617319
+            }
+          },
+          "location": {
+            "lat": 40.6307411,
+            "lng": -8.4352895
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.669223,
+              "lng": -8.3525017
+            },
+            "southwest": {
+              "lat": 40.5938974,
+              "lng": -8.4617319
+            }
+          }
+        },
+        "place_id": "ChIJA_lEk-YKIw0RsMxKKSo0rf4",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Valongo do Vouga",
+            "short_name": "Valongo do Vouga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo do Vouga",
+            "short_name": "Valongo do Vouga",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Valongo do Vouga, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.669223,
+              "lng": -8.3525017
+            },
+            "southwest": {
+              "lat": 40.5938974,
+              "lng": -8.4601153
+            }
+          },
+          "location": {
+            "lat": 40.630718,
+            "lng": -8.435259199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.669223,
+              "lng": -8.3525017
+            },
+            "southwest": {
+              "lat": 40.5938974,
+              "lng": -8.4601153
+            }
+          }
+        },
+        "place_id": "ChIJT5HHbhkLIw0RsifXAteFPk4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

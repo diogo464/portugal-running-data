@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "paço de sousa, penafiel",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Paço de Sousa",
+            "short_name": "Paço de Sousa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Paço de Sousa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1795336,
+              "lng": -8.3225793
+            },
+            "southwest": {
+              "lat": 41.1458404,
+              "lng": -8.3779188
+            }
+          },
+          "location": {
+            "lat": 41.1663369,
+            "lng": -8.3437242
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1795336,
+              "lng": -8.3225793
+            },
+            "southwest": {
+              "lat": 41.1458404,
+              "lng": -8.3779188
+            }
+          }
+        },
+        "place_id": "ChIJ577CubyPJA0RgPaQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Paço de Sousa",
+            "short_name": "Paço de Sousa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paço de Sousa",
+            "short_name": "Paço de Sousa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penafiel",
+            "short_name": "Penafiel",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Paço de Sousa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1663369,
+            "lng": -8.3437242
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1676858802915,
+              "lng": -8.342375219708499
+            },
+            "southwest": {
+              "lat": 41.1649879197085,
+              "lng": -8.345073180291502
+            }
+          }
+        },
+        "place_id": "ChIJvfjO4qSPJA0RViUIQ_lMi4o",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

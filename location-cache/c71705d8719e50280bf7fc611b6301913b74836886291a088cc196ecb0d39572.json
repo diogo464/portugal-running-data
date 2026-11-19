@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "grândola, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Grândola",
+            "short_name": "Grândola",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Grândola e Santa Margarida da Serra",
+            "short_name": "União das freguesias de Grândola e Santa Margarida da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Grândola",
+            "short_name": "Grândola",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Grândola, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.3021816,
+              "lng": -8.3798101
+            },
+            "southwest": {
+              "lat": 38.0497737,
+              "lng": -8.725520699999999
+            }
+          },
+          "location": {
+            "lat": 38.1770597,
+            "lng": -8.5669509
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.3021816,
+              "lng": -8.3798101
+            },
+            "southwest": {
+              "lat": 38.0497737,
+              "lng": -8.725520699999999
+            }
+          }
+        },
+        "place_id": "ChIJ7a3mGwHSGw0RZ3mbOGVyFZg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

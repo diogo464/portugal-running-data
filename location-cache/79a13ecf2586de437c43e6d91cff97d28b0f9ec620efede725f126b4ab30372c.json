@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santo estêvão, benavente",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santo Estêvão",
+            "short_name": "Santo Estêvão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santo Estevão",
+            "short_name": "Santo Estevão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Benavente",
+            "short_name": "Benavente",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santo Estêvão, Santo Estevão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.921746,
+              "lng": -8.659122199999999
+            },
+            "southwest": {
+              "lat": 38.8216251,
+              "lng": -8.7937695
+            }
+          },
+          "location": {
+            "lat": 38.88084509999999,
+            "lng": -8.715083100000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.921746,
+              "lng": -8.659122199999999
+            },
+            "southwest": {
+              "lat": 38.8216251,
+              "lng": -8.7937695
+            }
+          }
+        },
+        "place_id": "ChIJLTjdoMobGQ0R0P6Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Santo Estevão",
+            "short_name": "Santo Estevão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santo Estêvão",
+            "short_name": "Santo Estêvão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Benavente",
+            "short_name": "Benavente",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santo Estevão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.921746,
+              "lng": -8.659122199999999
+            },
+            "southwest": {
+              "lat": 38.8216251,
+              "lng": -8.7937695
+            }
+          },
+          "location": {
+            "lat": 38.88084509999999,
+            "lng": -8.715083100000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.921746,
+              "lng": -8.659122199999999
+            },
+            "southwest": {
+              "lat": 38.8216251,
+              "lng": -8.7937695
+            }
+          }
+        },
+        "place_id": "ChIJj6h2USgaGQ0RPADXI33oI3o",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

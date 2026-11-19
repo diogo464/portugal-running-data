@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fábrica da pólvora de barcarena, oeiras, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Fábrica da Pólvora de Barcarena",
+            "short_name": "Fábrica da Pólvora de Barcarena",
+            "types": [
+              "establishment",
+              "museum",
+              "park",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Jardim Quatro Elementos da Natureza",
+            "short_name": "Jardim Quatro Elementos da Natureza",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "1",
+            "short_name": "1",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Estrada Cacém",
+            "short_name": "Estr. Cacém",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Barcarena",
+            "short_name": "Barcarena",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcarena",
+            "short_name": "Barcarena",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2730-036",
+            "short_name": "2730-036",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Fábrica da Pólvora de Barcarena, Jardim Quatro Elementos da Natureza, Estr. Cacém 1, 2730-036 Barcarena, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7401235,
+            "lng": -9.2841837
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.74140038029149,
+              "lng": -9.282932169708499
+            },
+            "southwest": {
+              "lat": 38.7387024197085,
+              "lng": -9.285630130291503
+            }
+          }
+        },
+        "place_id": "ChIJHRJJuIDOHg0RE1HbG9-uLcU",
+        "plus_code": {
+          "compound_code": "PPR8+28 Barcarena, Portugal",
+          "global_code": "8CCGPPR8+28"
+        },
+        "types": [
+          "establishment",
+          "museum",
+          "park",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

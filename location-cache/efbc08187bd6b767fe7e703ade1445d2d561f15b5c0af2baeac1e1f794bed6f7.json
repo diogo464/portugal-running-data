@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova de monsarros, anadia, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova de Monsarros",
+            "short_name": "Vila Nova de Monsarros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Anadia",
+            "short_name": "Anadia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova de Monsarros, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4350826,
+              "lng": -8.338051199999999
+            },
+            "southwest": {
+              "lat": 40.3953598,
+              "lng": -8.4449291
+            }
+          },
+          "location": {
+            "lat": 40.4092995,
+            "lng": -8.397875299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4350826,
+              "lng": -8.338051199999999
+            },
+            "southwest": {
+              "lat": 40.3953598,
+              "lng": -8.4449291
+            }
+          }
+        },
+        "place_id": "ChIJU2YovFIBIw0RdIdUWwnPJYs",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cais de tancos, vila nova da barquinha, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida e Cais de Tancos",
+            "short_name": "Av. e Cais de Tancos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Tancos",
+            "short_name": "Tancos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tancos",
+            "short_name": "Tancos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova da Barquinha",
+            "short_name": "Vila Nova da Barquinha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2260-325",
+            "short_name": "2260-325",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. e Cais de Tancos, 2260-325 Tancos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.4586915,
+            "lng": -8.3985643
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4600253802915,
+              "lng": -8.397254469708498
+            },
+            "southwest": {
+              "lat": 39.4573274197085,
+              "lng": -8.399952430291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJg1ccuhhjGA0RJZPlbirPnQY",
+        "plus_code": {
+          "compound_code": "FJ52+FH Tancos, Portugal",
+          "global_code": "8CFHFJ52+FH"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

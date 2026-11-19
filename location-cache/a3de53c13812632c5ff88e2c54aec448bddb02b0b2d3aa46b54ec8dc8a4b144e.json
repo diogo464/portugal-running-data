@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "monte real, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Monte Real",
+            "short_name": "Monte Real",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Monte Real e Carvide",
+            "short_name": "União das freguesias de Monte Real e Carvide",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Monte Real, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8639924,
+              "lng": -8.8522188
+            },
+            "southwest": {
+              "lat": 39.8127366,
+              "lng": -8.9015127
+            }
+          },
+          "location": {
+            "lat": 39.8412644,
+            "lng": -8.8748765
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8639924,
+              "lng": -8.8522188
+            },
+            "southwest": {
+              "lat": 39.8127366,
+              "lng": -8.9015127
+            }
+          }
+        },
+        "place_id": "ChIJI2Uyoh4TIg0R3HO3kXPgobM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

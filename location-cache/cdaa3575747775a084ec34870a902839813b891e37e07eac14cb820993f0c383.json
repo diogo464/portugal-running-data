@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "funchal, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Funchal",
+            "short_name": "Funchal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Funchal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.6871381,
+              "lng": -16.882095
+            },
+            "southwest": {
+              "lat": 32.63294520000001,
+              "lng": -16.9672461
+            }
+          },
+          "location": {
+            "lat": 32.6506129,
+            "lng": -16.9082357
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.6871381,
+              "lng": -16.882095
+            },
+            "southwest": {
+              "lat": 32.63294520000001,
+              "lng": -16.9672461
+            }
+          }
+        },
+        "place_id": "ChIJq4sfUMNfYAwROaHNFSxN2P8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

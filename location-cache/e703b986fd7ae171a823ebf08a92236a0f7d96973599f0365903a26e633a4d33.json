@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lajes das flores, açores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lajes das Flores",
+            "short_name": "Lajes das Flores",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Flores",
+            "short_name": "Flores",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lajes das Flores, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.3860599,
+              "lng": -31.1650587
+            },
+            "southwest": {
+              "lat": 39.3746488,
+              "lng": -31.1902714
+            }
+          },
+          "location": {
+            "lat": 39.3782624,
+            "lng": -31.1781975
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3860599,
+              "lng": -31.1650587
+            },
+            "southwest": {
+              "lat": 39.3746488,
+              "lng": -31.1902714
+            }
+          }
+        },
+        "place_id": "ChIJwdj33NAjMgsRAD-Q5L3rAAQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "casal vasco, santo antónio da ribeira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santo António da Ribeira",
+            "short_name": "Santo António da Ribeira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Casal Vasco",
+            "short_name": "Casal Vasco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Fornos de Algodres",
+            "short_name": "Fornos de Algodres",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santo António da Ribeira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.61913120000002,
+              "lng": -7.563668300000001
+            },
+            "southwest": {
+              "lat": 40.61747499999998,
+              "lng": -7.5651253
+            }
+          },
+          "location": {
+            "lat": 40.6186392,
+            "lng": -7.564705
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.61965208029149,
+              "lng": -7.563047819708497
+            },
+            "southwest": {
+              "lat": 40.6169541197085,
+              "lng": -7.565745780291501
+            }
+          }
+        },
+        "place_id": "EiNTYW50byBBbnTDs25pbyBkYSBSaWJlaXJhLCBQb3J0dWdhbCIuKiwKFAoSCY1Nx7AzxDwNEQJra2xJTS52EhQKEgm1D_tFkMY8DRHQyJDkvesABQ",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

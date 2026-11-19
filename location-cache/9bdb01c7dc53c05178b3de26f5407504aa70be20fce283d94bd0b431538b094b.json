@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arraiolos, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arraiolos",
+            "short_name": "Arraiolos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arraiolos",
+            "short_name": "Arraiolos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arraiolos",
+            "short_name": "Arraiolos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Arraiolos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7384035,
+              "lng": -7.967717399999999
+            },
+            "southwest": {
+              "lat": 38.7080174,
+              "lng": -8.0077854
+            }
+          },
+          "location": {
+            "lat": 38.7232208,
+            "lng": -7.9867614
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7384035,
+              "lng": -7.967717399999999
+            },
+            "southwest": {
+              "lat": 38.7080174,
+              "lng": -8.0077854
+            }
+          }
+        },
+        "place_id": "ChIJd8c89JnCGQ0RqmMmhp9yq08",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

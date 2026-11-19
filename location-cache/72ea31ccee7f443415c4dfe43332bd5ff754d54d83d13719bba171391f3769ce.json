@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "caldas de são jorge, santa maria da feira, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Caldas de São Jorge",
+            "short_name": "Caldas de São Jorge",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caldas de São Jorge",
+            "short_name": "Caldas de São Jorge",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Caldas de São Jorge, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9785082,
+              "lng": -8.4855017
+            },
+            "southwest": {
+              "lat": 40.9466357,
+              "lng": -8.5179904
+            }
+          },
+          "location": {
+            "lat": 40.9680906,
+            "lng": -8.5010683
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9785082,
+              "lng": -8.4855017
+            },
+            "southwest": {
+              "lat": 40.9466357,
+              "lng": -8.5179904
+            }
+          }
+        },
+        "place_id": "ChIJwTW6ZvZ_JA0RQNdVVo-mNpU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

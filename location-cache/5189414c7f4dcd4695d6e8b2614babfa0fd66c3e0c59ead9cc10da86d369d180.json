@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são marcos da serra, silves",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Marcos da Serra",
+            "short_name": "São Marcos da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Silves",
+            "short_name": "Silves",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Marcos da Serra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.4393903,
+              "lng": -8.2445957
+            },
+            "southwest": {
+              "lat": 37.29621059999999,
+              "lng": -8.454543
+            }
+          },
+          "location": {
+            "lat": 37.3621883,
+            "lng": -8.3778281
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.4393903,
+              "lng": -8.2445957
+            },
+            "southwest": {
+              "lat": 37.29621059999999,
+              "lng": -8.454543
+            }
+          }
+        },
+        "place_id": "ChIJpy54mg7nGg0RYLaQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

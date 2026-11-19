@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro cultural de vila nova da barquinha, largo 1.º de dezembro, vila nova da barquinha, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova da Barquinha",
+            "short_name": "Vila Nova da Barquinha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova da Barquinha",
+            "short_name": "Vila Nova da Barquinha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova da Barquinha",
+            "short_name": "Vila Nova da Barquinha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2260-432",
+            "short_name": "2260-432",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova da Barquinha, 2260-432 Vila Nova da Barquinha, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.4578044,
+            "lng": -8.432517899999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4592607302915,
+              "lng": -8.431200519708497
+            },
+            "southwest": {
+              "lat": 39.4565627697085,
+              "lng": -8.433898480291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJLeZG-xJjGA0Rh9V0eKI9G-M",
+        "plus_code": {
+          "compound_code": "FH58+4X Vila Nova da Barquinha, Portugal",
+          "global_code": "8CFHFH58+4X"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

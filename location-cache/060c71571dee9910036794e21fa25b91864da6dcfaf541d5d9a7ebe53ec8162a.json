@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "request": {
+    "address": "farol da ponta das lajes (meta), lajes das flores, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lajes das Flores",
+            "short_name": "Lajes das Flores",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lajes das Flores",
+            "short_name": "Lajes das Flores",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lajes das Flores",
+            "short_name": "Lajes das Flores",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Lajes das Flores, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.3756109,
+            "lng": -31.1764748
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3771465802915,
+              "lng": -31.1751705197085
+            },
+            "southwest": {
+              "lat": 39.3744486197085,
+              "lng": -31.1778684802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ4aFIzNAhMgsR0271M9dVSLw",
+        "plus_code": {
+          "compound_code": "9RGF+6C Lajes das Flores, Portugal",
+          "global_code": "89FC9RGF+6C"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

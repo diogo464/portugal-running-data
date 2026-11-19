@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alva, castro daire",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alva",
+            "short_name": "Alva",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alva",
+            "short_name": "Alva",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castro Daire",
+            "short_name": "Castro Daire",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alva, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.8836162,
+              "lng": -7.9322987
+            },
+            "southwest": {
+              "lat": 40.8392038,
+              "lng": -7.999370099999999
+            }
+          },
+          "location": {
+            "lat": 40.8527238,
+            "lng": -7.9670121
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8836162,
+              "lng": -7.9322987
+            },
+            "southwest": {
+              "lat": 40.8392038,
+              "lng": -7.999370099999999
+            }
+          }
+        },
+        "place_id": "ChIJ8X6JA69aIw0RZxfMgsf7i70",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

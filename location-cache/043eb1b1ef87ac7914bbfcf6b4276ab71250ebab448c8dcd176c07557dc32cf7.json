@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "idanha-a-nova, castelo branco",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castelo Branco, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          },
+          "location": {
+            "lat": 39.8197117,
+            "lng": -7.4964662
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          }
+        },
+        "place_id": "ChIJ23-QlShcPQ0RQB67VSpqcBw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

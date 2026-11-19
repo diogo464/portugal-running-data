@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "campia, vouzela",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Campia",
+            "short_name": "Campia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vouzela",
+            "short_name": "Vouzela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Campia, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6992898,
+              "lng": -8.1940374
+            },
+            "southwest": {
+              "lat": 40.6184859,
+              "lng": -8.2742784
+            }
+          },
+          "location": {
+            "lat": 40.6695059,
+            "lng": -8.2140176
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6992898,
+              "lng": -8.1940374
+            },
+            "southwest": {
+              "lat": 40.6184859,
+              "lng": -8.2742784
+            }
+          }
+        },
+        "place_id": "ChIJ2SSMeU4TIw0RkD2R5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

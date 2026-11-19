@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio do dragão, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Porta 1, Piso 3",
+            "short_name": "Porta 1, Piso 3",
+            "types": [
+              "subpremise"
+            ]
+          },
+          {
+            "long_name": "Entrada Poente",
+            "short_name": "Entrada Poente",
+            "types": [
+              "establishment",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Via Futebol Clube do Porto",
+            "short_name": "Via Futebol Clube do Porto",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Campanhã",
+            "short_name": "Campanhã",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4350-415",
+            "short_name": "4350-415",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Entrada Poente, Via Futebol Clube do Porto Porta 1, Piso 3, 4350-415 Porto, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.16177,
+            "lng": -8.583591
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1630031802915,
+              "lng": -8.581911
+            },
+            "southwest": {
+              "lat": 41.1603052197085,
+              "lng": -8.585263399999999
+            }
+          }
+        },
+        "place_id": "ChIJ9wuiogJlJA0R6Mv2QNXI1xo",
+        "plus_code": {
+          "compound_code": "5C68+PH Porto, Portugal",
+          "global_code": "8CHH5C68+PH"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

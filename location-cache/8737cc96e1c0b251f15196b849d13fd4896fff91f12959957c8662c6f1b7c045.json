@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alameda cardeal cerejeira (parque eduardo vii), lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alameda Cardeal Cerejeira & Parque Eduardo VII",
+            "short_name": "Alameda Cardeal Cerejeira & Parque Eduardo VII",
+            "types": [
+              "intersection"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Avenidas Novas",
+            "short_name": "Avenidas Novas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1070-051",
+            "short_name": "1070-051",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Alameda Cardeal Cerejeira & Parque Eduardo VII, 1070-051 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7295086,
+            "lng": -9.156654099999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7308575802915,
+              "lng": -9.155305119708496
+            },
+            "southwest": {
+              "lat": 38.7281596197085,
+              "lng": -9.1580030802915
+            }
+          }
+        },
+        "place_id": "EklBbGFtZWRhIENhcmRlYWwgQ2VyZWplaXJhICYgUGFycXVlIEVkdWFyZG8gVklJLCAxMDcwLTA1MSBMaXNib2EsIFBvcnR1Z2FsImYiZAoUChIJwwj5d3IzGQ0RfDOTQ9WgcrYSFAoSCcMI-XdyMxkNEXwzk0PVoHK2GhQKEgkdFtH1cjMZDRFGsdqvTUh8TRoUChIJ9URKb3EzGQ0RdS9ECoVzGS0iCg1upxUXFTPOivo",
+        "types": [
+          "intersection"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

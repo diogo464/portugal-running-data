@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque de lazer de gondifelos, vila nova de famalicão, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "r/c",
+            "short_name": "r/c",
+            "types": [
+              "subpremise"
+            ]
+          },
+          {
+            "long_name": "martinscar.lda@gmail.com",
+            "short_name": "martinscar.lda@gmail.com",
+            "types": [
+              "establishment",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "2446",
+            "short_name": "2446",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida de São Félix",
+            "short_name": "Av. de São Félix",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Gondifelos",
+            "short_name": "Gondifelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Gondifelos, Cavalões e Outiz",
+            "short_name": "União das freguesias de Gondifelos, Cavalões e Outiz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4760-512",
+            "short_name": "4760-512",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "martinscar.lda@gmail.com, Av. de São Félix 2446 r/c, 4760-512 Gondifelos, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.4223673,
+            "lng": -8.6108734
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.42364473029149,
+              "lng": -8.609570619708498
+            },
+            "southwest": {
+              "lat": 41.42094676970849,
+              "lng": -8.612268580291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJheyeiWZaJA0R4UaM45JGt2M",
+        "plus_code": {
+          "compound_code": "C9CQ+WM Gondifelos, Portugal",
+          "global_code": "8CHHC9CQ+WM"
+        },
+        "types": [
+          "car_dealer",
+          "establishment",
+          "point_of_interest",
+          "store"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

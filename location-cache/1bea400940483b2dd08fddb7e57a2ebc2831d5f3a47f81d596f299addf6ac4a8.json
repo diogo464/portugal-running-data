@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vilarinho de cima, paredes",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vilarinho de Cima",
+            "short_name": "Vilarinho de Cima",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Gandra",
+            "short_name": "Gandra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gandra",
+            "short_name": "Gandra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vilarinho de Cima, Gandra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1826437,
+            "lng": -8.4381033
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1839926802915,
+              "lng": -8.436754319708498
+            },
+            "southwest": {
+              "lat": 41.1812947197085,
+              "lng": -8.439452280291503
+            }
+          }
+        },
+        "place_id": "ChIJfTGY5aeJJA0RYEqAT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

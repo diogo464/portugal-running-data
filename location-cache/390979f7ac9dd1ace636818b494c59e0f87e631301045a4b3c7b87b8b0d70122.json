@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "valongo, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Valongo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2427342,
+              "lng": -8.4676999
+            },
+            "southwest": {
+              "lat": 41.14076439999999,
+              "lng": -8.5294666
+            }
+          },
+          "location": {
+            "lat": 41.1934558,
+            "lng": -8.5012261
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2427342,
+              "lng": -8.4676999
+            },
+            "southwest": {
+              "lat": 41.14076439999999,
+              "lng": -8.5294666
+            }
+          }
+        },
+        "place_id": "ChIJ9ZZgkhdiJA0REPqQ5L3rAAU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Valongo",
+            "short_name": "Valongo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Valongo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2690246,
+              "lng": -8.439995200000002
+            },
+            "southwest": {
+              "lat": 41.14076439999999,
+              "lng": -8.5707272
+            }
+          },
+          "location": {
+            "lat": 41.1977783,
+            "lng": -8.495222799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2690246,
+              "lng": -8.439995200000002
+            },
+            "southwest": {
+              "lat": 41.14076439999999,
+              "lng": -8.5707272
+            }
+          }
+        },
+        "place_id": "ChIJJ49ZXhFiJA0RjPcWlM0SYcg",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

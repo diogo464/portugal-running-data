@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "arcas, macedo de cavaleiros",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Arcas",
+            "short_name": "Arcas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Macedo de Cavaleiros",
+            "short_name": "Macedo de Cavaleiros",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Arcas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.6666207,
+              "lng": -6.999915499999999
+            },
+            "southwest": {
+              "lat": 41.61400099999999,
+              "lng": -7.1055611
+            }
+          },
+          "location": {
+            "lat": 41.6394324,
+            "lng": -7.044467099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.6666207,
+              "lng": -6.999915499999999
+            },
+            "southwest": {
+              "lat": 41.61400099999999,
+              "lng": -7.1055611
+            }
+          }
+        },
+        "place_id": "ChIJHZyLMTSqOw0RkIyQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

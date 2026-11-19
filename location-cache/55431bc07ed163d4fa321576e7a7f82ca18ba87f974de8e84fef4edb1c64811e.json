@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavilhão dos bombeiros voluntários de rebordosa (rua da estrada velha, 14-34), rebordosa, paredes, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "327",
+            "short_name": "327",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Avenida Bombeiros Voluntários",
+            "short_name": "Av. Bombeiros Voluntários",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Rebordosa",
+            "short_name": "Rebordosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rebordosa",
+            "short_name": "Rebordosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4585-359",
+            "short_name": "4585-359",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Bombeiros Voluntários 327, 4585-359 Rebordosa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.2174217,
+            "lng": -8.4127463
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2187720802915,
+              "lng": -8.411547969708497
+            },
+            "southwest": {
+              "lat": 41.2160741197085,
+              "lng": -8.414245930291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJXxTHF-WLJA0RN8HrwpcuvWQ",
+        "plus_code": {
+          "compound_code": "6H8P+XW Rebordosa, Portugal",
+          "global_code": "8CHH6H8P+XW"
+        },
+        "types": [
+          "establishment",
+          "fire_station",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "14",
+            "short_name": "14",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua da Estrada Velha",
+            "short_name": "R. da Estrada Velha",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Rebordosa",
+            "short_name": "Rebordosa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rebordosa",
+            "short_name": "Rebordosa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paredes",
+            "short_name": "Paredes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4585-340",
+            "short_name": "4585-340",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. da Estrada Velha 14, 4585-340 Rebordosa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2181016,
+              "lng": -8.411845699999999
+            },
+            "southwest": {
+              "lat": 41.2180712,
+              "lng": -8.4119198
+            }
+          },
+          "location": {
+            "lat": 41.2180864,
+            "lng": -8.4118827
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.21943623029149,
+              "lng": -8.410495269708496
+            },
+            "southwest": {
+              "lat": 41.21673826970849,
+              "lng": -8.413193230291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJMe0u7OOLJA0Rvz4BREbvBC4",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

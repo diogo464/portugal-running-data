@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque urbano murça, vila real",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Murça",
+            "short_name": "Murça",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Murça",
+            "short_name": "Murça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Murça",
+            "short_name": "Murça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Murça, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4311877,
+              "lng": -7.4257994
+            },
+            "southwest": {
+              "lat": 41.3866069,
+              "lng": -7.484303199999999
+            }
+          },
+          "location": {
+            "lat": 41.410051,
+            "lng": -7.4489531
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4311877,
+              "lng": -7.4257994
+            },
+            "southwest": {
+              "lat": 41.3866069,
+              "lng": -7.484303199999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJr0EOtTs-Ow0Rnb4PKOVANME",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

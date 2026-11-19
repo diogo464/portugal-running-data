@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "albergaria-a-velha, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Albergaria-a-Velha",
+            "short_name": "Albergaria-a-Velha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albergaria-a-Velha e Valmaior",
+            "short_name": "Albergaria-a-Velha e Valmaior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Albergaria-a-Velha",
+            "short_name": "Albergaria-a-Velha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Albergaria-a-Velha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7208087,
+              "lng": -8.468403799999999
+            },
+            "southwest": {
+              "lat": 40.6554587,
+              "lng": -8.537196
+            }
+          },
+          "location": {
+            "lat": 40.6897102,
+            "lng": -8.4813861
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7208087,
+              "lng": -8.468403799999999
+            },
+            "southwest": {
+              "lat": 40.6554587,
+              "lng": -8.537196
+            }
+          }
+        },
+        "place_id": "ChIJjzrBdDOeIw0R7NUmtS8KH1k",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "av. dr. joaquim borges, gouveia, guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Doutor Joaquim Borges",
+            "short_name": "Av. Dr. Joaquim Borges",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Tazem",
+            "short_name": "Vila Nova de Tazem",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Tazem",
+            "short_name": "Vila Nova de Tazem",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gouveia",
+            "short_name": "Gouveia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "6290-632",
+            "short_name": "6290-632",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Dr. Joaquim Borges, 6290-632 Vila Nova de Tazem, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5041271,
+              "lng": -7.701111199999999
+            },
+            "southwest": {
+              "lat": 40.5032574,
+              "lng": -7.702298799999999
+            }
+          },
+          "location": {
+            "lat": 40.5036961,
+            "lng": -7.7017382
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5050412302915,
+              "lng": -7.700356019708498
+            },
+            "southwest": {
+              "lat": 40.5023432697085,
+              "lng": -7.703053980291503
+            }
+          }
+        },
+        "place_id": "ChIJx8zrxyvSPA0RhQOEw_7RGRk",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "melgaço, viana do castelo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Melgaço",
+            "short_name": "Melgaço",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Melgaço, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.1543111,
+              "lng": -8.082765
+            },
+            "southwest": {
+              "lat": 41.9236003,
+              "lng": -8.3423331
+            }
+          },
+          "location": {
+            "lat": 42.0418571,
+            "lng": -8.1994276
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 42.1543111,
+              "lng": -8.082765
+            },
+            "southwest": {
+              "lat": 41.9236003,
+              "lng": -8.3423331
+            }
+          }
+        },
+        "place_id": "ChIJRXYBY5llJQ0RsX5AZVMC_jM",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

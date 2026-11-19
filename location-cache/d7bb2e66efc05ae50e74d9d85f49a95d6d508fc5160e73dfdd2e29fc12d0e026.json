@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "carvalhal, figueira da foz, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Carvalhal",
+            "short_name": "Carvalhal",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alhadas",
+            "short_name": "Alhadas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3090-404",
+            "short_name": "3090-404",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Carvalhal, 3090-404 Figueira da Foz, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.1732106,
+            "lng": -8.774422999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.17455958029149,
+              "lng": -8.773074019708496
+            },
+            "southwest": {
+              "lat": 40.17186161970849,
+              "lng": -8.7757719802915
+            }
+          }
+        },
+        "place_id": "ChIJZd9cPORIIg0R0D6CT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "minhotães, barcelos",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Minhotães",
+            "short_name": "Minhotães",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Minhotães",
+            "short_name": "Minhotães",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Minhotães, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.44413900000001,
+              "lng": -8.5527756
+            },
+            "southwest": {
+              "lat": 41.4233672,
+              "lng": -8.5897562
+            }
+          },
+          "location": {
+            "lat": 41.4349751,
+            "lng": -8.5712574
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.44413900000001,
+              "lng": -8.5527756
+            },
+            "southwest": {
+              "lat": 41.4233672,
+              "lng": -8.5897562
+            }
+          }
+        },
+        "place_id": "ChIJG9t5vfhZJA0RNznWOZDPkAs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

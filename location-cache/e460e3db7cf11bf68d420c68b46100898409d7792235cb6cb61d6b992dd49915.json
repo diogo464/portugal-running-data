@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede da associação vale grande, pontinha, odivelas, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "205",
+            "short_name": "205",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua São Domingos",
+            "short_name": "R. São Domingos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vale Grande",
+            "short_name": "Vale Grande",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Pontinha e Famões",
+            "short_name": "União das freguesias de Pontinha e Famões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Odivelas",
+            "short_name": "Odivelas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1675-253",
+            "short_name": "1675-253",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. São Domingos 205, 1675-253 Vale Grande, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7889767,
+            "lng": -9.2223739
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7903509802915,
+              "lng": -9.221099319708498
+            },
+            "southwest": {
+              "lat": 38.7876530197085,
+              "lng": -9.223797280291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJnQgBr2LNHg0REms7AXavAq4",
+        "plus_code": {
+          "compound_code": "QQQH+H3 Pontinha, Portugal",
+          "global_code": "8CCGQQQH+H3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "request": {
+    "address": "escola superior agrária de coimbra, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de São Martinho do Bispo e Ribeira de Frades",
+            "short_name": "União das freguesias de São Martinho do Bpo. e Ribeira de Frades",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3045-601",
+            "short_name": "3045-601",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "3045-601 Coimbra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2111112,
+            "lng": -8.452485099999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2125086802915,
+              "lng": -8.451167869708499
+            },
+            "southwest": {
+              "lat": 40.2098107197085,
+              "lng": -8.453865830291504
+            }
+          }
+        },
+        "place_id": "ChIJ20DvbfD4Ig0RdlucZ7us41U",
+        "plus_code": {
+          "compound_code": "6G6X+C2 Coimbra, Portugal",
+          "global_code": "8CGH6G6X+C2"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "university"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

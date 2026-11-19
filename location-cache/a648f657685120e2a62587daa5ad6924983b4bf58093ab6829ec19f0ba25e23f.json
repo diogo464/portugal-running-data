@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "seixo de gatões, montemor-o-velho",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Seixo de Gatões",
+            "short_name": "Seixo de Gatões",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seixo de Gatões",
+            "short_name": "Seixo de Gatões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Montemor-o-Velho",
+            "short_name": "Montemor-o-Velho",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Seixo de Gatões, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2382871,
+            "lng": -8.6844316
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2396360802915,
+              "lng": -8.683082619708498
+            },
+            "southwest": {
+              "lat": 40.2369381197085,
+              "lng": -8.685780580291503
+            }
+          }
+        },
+        "place_id": "ChIJl-nR28JNIg0Rg0ZY-XF5KYk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "request": {
+    "address": "proença-a-nova, proença a nova, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castelo Branco, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          },
+          "location": {
+            "lat": 39.8197117,
+            "lng": -7.4964662
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9093461,
+              "lng": -7.367089999999999
+            },
+            "southwest": {
+              "lat": 39.7136873,
+              "lng": -7.5591241
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ23-QlShcPQ0RQB67VSpqcBw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Proença-a-Nova",
+            "short_name": "Proença-a-Nova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Proença-a-Nova e Peral",
+            "short_name": "União das freguesias de Proença-a-Nova e Peral",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Proença-a-Nova",
+            "short_name": "Proença-a-Nova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Proença-a-Nova, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7565708,
+              "lng": -7.917840599999999
+            },
+            "southwest": {
+              "lat": 39.7417935,
+              "lng": -7.9424828
+            }
+          },
+          "location": {
+            "lat": 39.7494186,
+            "lng": -7.9233898
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7565708,
+              "lng": -7.917840599999999
+            },
+            "southwest": {
+              "lat": 39.7417935,
+              "lng": -7.9424828
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ7_JGOlioIg0R3U5MT_AqYgA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Proença-a-Nova e Peral",
+            "short_name": "União das freguesias de Proença-a-Nova e Peral",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Proença-a-Nova",
+            "short_name": "Proença-a-Nova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Proença-a-Nova e Peral, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8223864,
+              "lng": -7.768009999999999
+            },
+            "southwest": {
+              "lat": 39.6564652,
+              "lng": -8.035753699999999
+            }
+          },
+          "location": {
+            "lat": 39.7494137,
+            "lng": -7.923400999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8223864,
+              "lng": -7.768009999999999
+            },
+            "southwest": {
+              "lat": 39.6564652,
+              "lng": -8.035753699999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ8Xfl6zioIg0RsKGQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

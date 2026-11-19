@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ilha de santa maria, açores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ilha de Santa Maria",
+            "short_name": "Ilha de Santa Maria",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Vila do Porto",
+            "short_name": "Vila do Porto",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ilha de Santa Maria, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.0176216,
+              "lng": -25.0130749
+            },
+            "southwest": {
+              "lat": 36.9276637,
+              "lng": -25.1855523
+            }
+          },
+          "location": {
+            "lat": 36.9788003,
+            "lng": -25.1059054
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0176216,
+              "lng": -25.0130749
+            },
+            "southwest": {
+              "lat": 36.9276637,
+              "lng": -25.1855523
+            }
+          }
+        },
+        "place_id": "ChIJ9_0brr6QZwsRXfHKRfBLyN4",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

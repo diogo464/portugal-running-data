@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são joão da pesqueira, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São João da Pesqueira",
+            "short_name": "São João da Pesqueira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de São João da Pesqueira e Várzea de Trevões",
+            "short_name": "União das freguesias de São João da Pesqueira e Várzea de Trevões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João da Pesqueira",
+            "short_name": "São João da Pesqueira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São João da Pesqueira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1770717,
+              "lng": -7.357819999999999
+            },
+            "southwest": {
+              "lat": 41.1073232,
+              "lng": -7.472361200000001
+            }
+          },
+          "location": {
+            "lat": 41.14773810000001,
+            "lng": -7.405053300000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1770717,
+              "lng": -7.357819999999999
+            },
+            "southwest": {
+              "lat": 41.1073232,
+              "lng": -7.472361200000001
+            }
+          }
+        },
+        "place_id": "ChIJA_8k7BVnOw0RSkSq4yiMBTU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

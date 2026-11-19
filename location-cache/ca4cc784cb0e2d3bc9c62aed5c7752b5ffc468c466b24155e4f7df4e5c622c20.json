@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "freixianda, ourém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Olival",
+            "short_name": "Olival",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ourém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6975717,
+              "lng": -8.523694599999999
+            },
+            "southwest": {
+              "lat": 39.5579794,
+              "lng": -8.6273872
+            }
+          },
+          "location": {
+            "lat": 39.6567985,
+            "lng": -8.5796087
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6975717,
+              "lng": -8.523694599999999
+            },
+            "southwest": {
+              "lat": 39.5579794,
+              "lng": -8.6273872
+            }
+          }
+        },
+        "place_id": "ChIJk1PsECSCGA0RUSQmFjtarzk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sardoal, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sardoal",
+            "short_name": "Sardoal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sardoal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6266039,
+              "lng": -8.0809135
+            },
+            "southwest": {
+              "lat": 39.4973339,
+              "lng": -8.195236999999999
+            }
+          },
+          "location": {
+            "lat": 39.5511009,
+            "lng": -8.1557066
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6266039,
+              "lng": -8.0809135
+            },
+            "southwest": {
+              "lat": 39.4973339,
+              "lng": -8.195236999999999
+            }
+          }
+        },
+        "place_id": "ChIJl9bSvZhyGA0RI2IC5qUy4Ek",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aldeia das dez, oliveira do hospital",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Aldeia das Dez",
+            "short_name": "Aldeia das Dez",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aldeia das Dez",
+            "short_name": "Aldeia das Dez",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira do Hospital",
+            "short_name": "Oliveira do Hospital",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Aldeia das Dez, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3069984,
+              "lng": -7.816655000000001
+            },
+            "southwest": {
+              "lat": 40.2594264,
+              "lng": -7.8905044
+            }
+          },
+          "location": {
+            "lat": 40.2945145,
+            "lng": -7.864944500000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3069984,
+              "lng": -7.816655000000001
+            },
+            "southwest": {
+              "lat": 40.2594264,
+              "lng": -7.8905044
+            }
+          }
+        },
+        "place_id": "ChIJk8dd7gTUIg0RL8YaJxZWMeI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

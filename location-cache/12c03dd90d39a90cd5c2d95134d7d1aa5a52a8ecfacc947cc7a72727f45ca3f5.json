@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "carregal do sal, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Carregal do Sal",
+            "short_name": "Carregal do Sal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Carregal do Sal",
+            "short_name": "Carregal do Sal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Carregal do Sal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.479328,
+              "lng": -7.9031019
+            },
+            "southwest": {
+              "lat": 40.3889415,
+              "lng": -8.0243484
+            }
+          },
+          "location": {
+            "lat": 40.4347784,
+            "lng": -7.9980002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.479328,
+              "lng": -7.9031019
+            },
+            "southwest": {
+              "lat": 40.3889415,
+              "lng": -8.0243484
+            }
+          }
+        },
+        "place_id": "ChIJQwgowQgmIw0RTg_zfFMt4oY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

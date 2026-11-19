@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pastelaria sabores do ameal, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua da Fonte",
+            "short_name": "R. da Fonte",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Ameal",
+            "short_name": "Ameal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Taveiro, Ameal e Arzila",
+            "short_name": "União das freguesias de Taveiro, Ameal e Arzila",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3045-315",
+            "short_name": "3045-315",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. da Fonte, 3045-315 Ameal, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.1901471,
+            "lng": -8.543215300000002
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.19157553029149,
+              "lng": -8.5419196197085
+            },
+            "southwest": {
+              "lat": 40.1888775697085,
+              "lng": -8.544617580291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJNU_ytxtXIg0RCsaTmWkCOTk",
+        "plus_code": {
+          "compound_code": "5FR4+3P Ameal, Portugal",
+          "global_code": "8CGH5FR4+3P"
+        },
+        "types": [
+          "cafe",
+          "establishment",
+          "food",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

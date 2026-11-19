@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tondela, viseu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tondela",
+            "short_name": "Tondela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tondela, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.56664139999999,
+              "lng": -7.9591536
+            },
+            "southwest": {
+              "lat": 40.4530629,
+              "lng": -8.1535421
+            }
+          },
+          "location": {
+            "lat": 40.5170645,
+            "lng": -8.0802569
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.56664139999999,
+              "lng": -7.9591536
+            },
+            "southwest": {
+              "lat": 40.4530629,
+              "lng": -8.1535421
+            }
+          }
+        },
+        "place_id": "ChIJjQFHMEwjIw0R7nuN2OlYxm0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

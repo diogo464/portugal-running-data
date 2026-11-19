@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cucos, torres vedras, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "3QQ3+GP",
+            "short_name": "3QQ3+GP",
+            "types": [
+              "plus_code"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria, São Pedro e Matacães",
+            "short_name": "Santa Maria, São Pedro e Matacães",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Torres Vedras",
+            "short_name": "Torres Vedras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "3QQ3+GP, Torres Vedras, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.0889771,
+            "lng": -9.245514499999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0896005802915,
+              "lng": -9.244779319708496
+            },
+            "southwest": {
+              "lat": 39.0869026197085,
+              "lng": -9.2474772802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJV4NPPJ0tHw0RJnrBv8UgGUw",
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

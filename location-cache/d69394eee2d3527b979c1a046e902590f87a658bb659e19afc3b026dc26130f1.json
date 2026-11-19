@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santo aleixo da restauração, beja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+            "short_name": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Beja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0746209,
+              "lng": -7.8177491
+            },
+            "southwest": {
+              "lat": 37.97009,
+              "lng": -7.959504799999999
+            }
+          },
+          "location": {
+            "lat": 38.0153039,
+            "lng": -7.8627308
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0746209,
+              "lng": -7.8177491
+            },
+            "southwest": {
+              "lat": 37.97009,
+              "lng": -7.959504799999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJh83fpXFzGg0Rk1HM5nDqWmo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Santo Aleixo da Restauração",
+            "short_name": "Santo Aleixo da Restauração",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Safara e Santo Aleixo da Restauração",
+            "short_name": "União das freguesias de Safara e Santo Aleixo da Restauração",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moura",
+            "short_name": "Moura",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santo Aleixo da Restauração, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.1290653,
+              "lng": -6.986829699999999
+            },
+            "southwest": {
+              "lat": 37.9928285,
+              "lng": -7.226427600000001
+            }
+          },
+          "location": {
+            "lat": 38.0683886,
+            "lng": -7.151204
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1290653,
+              "lng": -6.986829699999999
+            },
+            "southwest": {
+              "lat": 37.9928285,
+              "lng": -7.226427600000001
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJPxDgUu_gEA0RnH8yiAm92zU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

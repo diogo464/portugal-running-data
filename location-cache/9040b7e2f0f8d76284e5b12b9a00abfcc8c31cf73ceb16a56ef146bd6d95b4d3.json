@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia da califórnia, sesimbra, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia da Califórnia",
+            "short_name": "Praia da Califórnia",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "2C",
+            "short_name": "2C",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Heliodoro Salgado",
+            "short_name": "Rua Heliodoro Salgado",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Sesimbra",
+            "short_name": "Sesimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sesimbra (Santiago)",
+            "short_name": "Sesimbra (Santiago)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sesimbra",
+            "short_name": "Sesimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2970-736",
+            "short_name": "2970-736",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia da Califórnia, Rua Heliodoro Salgado 2C, 2970-736 Sesimbra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.441411,
+            "lng": -9.0951
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.4432186302915,
+              "lng": -9.0948131
+            },
+            "southwest": {
+              "lat": 38.4405206697085,
+              "lng": -9.0982193
+            }
+          }
+        },
+        "place_id": "ChIJdZjRGoxRGQ0RwifYQYhSEvM",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

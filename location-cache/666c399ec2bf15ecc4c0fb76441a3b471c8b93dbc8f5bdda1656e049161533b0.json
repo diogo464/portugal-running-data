@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tortosendo, covilhã",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tortosendo",
+            "short_name": "Tortosendo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tortosendo",
+            "short_name": "Tortosendo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Covilhã",
+            "short_name": "Covilhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tortosendo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2551355,
+              "lng": -7.4882298
+            },
+            "southwest": {
+              "lat": 40.2123969,
+              "lng": -7.5597428
+            }
+          },
+          "location": {
+            "lat": 40.2383588,
+            "lng": -7.5138947
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2551355,
+              "lng": -7.4882298
+            },
+            "southwest": {
+              "lat": 40.2123969,
+              "lng": -7.5597428
+            }
+          }
+        },
+        "place_id": "ChIJhyP9d6gkPQ0RYHkB1gFhgFM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vale são cosme, vila nova de famalicão",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vale de São Cosme",
+            "short_name": "Vale de São Cosme",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vale (São Cosme), Telhado e Portela",
+            "short_name": "União das freguesias de Vale (São Cosme), Telhado e Portela",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Famalicão",
+            "short_name": "Vila Nova de Famalicão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vale de São Cosme, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4627716,
+              "lng": -8.456773
+            },
+            "southwest": {
+              "lat": 41.4322317,
+              "lng": -8.4946064
+            }
+          },
+          "location": {
+            "lat": 41.45299910000001,
+            "lng": -8.478759
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4627716,
+              "lng": -8.456773
+            },
+            "southwest": {
+              "lat": 41.4322317,
+              "lng": -8.4946064
+            }
+          }
+        },
+        "place_id": "ChIJVaGtIgP4JA0RA5YlEddBSGg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

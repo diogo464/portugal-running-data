@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque de lazer do mirante, canedo",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque de lazer do Mirante",
+            "short_name": "Parque de lazer do Mirante",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Rua do Calvário da Senhora da Piedade",
+            "short_name": "Rua do Calvário da Senhora da Piedade",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Canedo",
+            "short_name": "Canedo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Canedo, Vale e Vila Maior",
+            "short_name": "União das freguesias de Canedo, Vale e Vila Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4525-196",
+            "short_name": "4525-196",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Parque de lazer do Mirante, Rua do Calvário da Senhora da Piedade, 4525-196 Canedo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.0120657,
+            "lng": -8.4607213
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0132034302915,
+              "lng": -8.459488419708498
+            },
+            "southwest": {
+              "lat": 41.0105054697085,
+              "lng": -8.462186380291502
+            }
+          }
+        },
+        "place_id": "ChIJvaaCjv2BJA0RFf8mfzFsCwM",
+        "plus_code": {
+          "compound_code": "2G6Q+RP Canedo, Portugal",
+          "global_code": "8CHH2G6Q+RP"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

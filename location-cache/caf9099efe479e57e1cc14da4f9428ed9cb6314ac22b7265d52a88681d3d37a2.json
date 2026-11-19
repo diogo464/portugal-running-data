@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "reguengo do fetal, batalha, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Reguengo do Fetal",
+            "short_name": "Reguengo do Fetal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Batalha",
+            "short_name": "Batalha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Reguengo do Fetal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6785133,
+              "lng": -8.728676100000001
+            },
+            "southwest": {
+              "lat": 39.6077246,
+              "lng": -8.8016075
+            }
+          },
+          "location": {
+            "lat": 39.6399503,
+            "lng": -8.7631372
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6785133,
+              "lng": -8.728676100000001
+            },
+            "southwest": {
+              "lat": 39.6077246,
+              "lng": -8.8016075
+            }
+          }
+        },
+        "place_id": "ChIJzSB3DxmeGA0ReaSDrszz7jI",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Batalha",
+            "short_name": "Batalha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Batalha",
+            "short_name": "Batalha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Batalha",
+            "short_name": "Batalha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Batalha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.6871331,
+              "lng": -8.7911051
+            },
+            "southwest": {
+              "lat": 39.6277872,
+              "lng": -8.8737993
+            }
+          },
+          "location": {
+            "lat": 39.6583864,
+            "lng": -8.8241787
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6871331,
+              "lng": -8.7911051
+            },
+            "southwest": {
+              "lat": 39.6277872,
+              "lng": -8.8737993
+            }
+          }
+        },
+        "place_id": "ChIJSwEqzE11Ig0R7Ru_-mMeckA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

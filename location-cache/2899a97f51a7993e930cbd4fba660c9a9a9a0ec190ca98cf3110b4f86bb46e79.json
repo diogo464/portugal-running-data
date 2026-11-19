@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "moncarapacho, olhão",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Olhão",
+            "short_name": "Olhão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Olhão",
+            "short_name": "Olhão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Olhão",
+            "short_name": "Olhão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Olhão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.072641,
+              "lng": -7.785793099999999
+            },
+            "southwest": {
+              "lat": 36.9980805,
+              "lng": -7.889767999999999
+            }
+          },
+          "location": {
+            "lat": 37.02731929999999,
+            "lng": -7.839969000000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.072641,
+              "lng": -7.785793099999999
+            },
+            "southwest": {
+              "lat": 36.9980805,
+              "lng": -7.889767999999999
+            }
+          }
+        },
+        "place_id": "ChIJ-zTptzKrGg0RkokFGQYp9BQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

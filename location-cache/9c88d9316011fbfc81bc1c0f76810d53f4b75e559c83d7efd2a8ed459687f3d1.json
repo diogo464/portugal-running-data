@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida do douro, peso da régua, vila real, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida do Douro",
+            "short_name": "Av. do Douro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Peso da Régua",
+            "short_name": "Peso da Régua",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peso da Régua",
+            "short_name": "Peso da Régua",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peso da Régua",
+            "short_name": "Peso da Régua",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. do Douro, Peso da Régua, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.16298310000002,
+              "lng": -7.792060599999998
+            },
+            "southwest": {
+              "lat": 41.16210719999998,
+              "lng": -7.795916400000002
+            }
+          },
+          "location": {
+            "lat": 41.1626931,
+            "lng": -7.7944151
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1638941302915,
+              "lng": -7.792060599999998
+            },
+            "southwest": {
+              "lat": 41.1611961697085,
+              "lng": -7.795916400000002
+            }
+          }
+        },
+        "place_id": "EiZBdi4gZG8gRG91cm8sIFBlc28gZGEgUsOpZ3VhLCBQb3J0dWdhbCIuKiwKFAoSCcPnveVGrSQNEcR5M3S65bm5EhQKEgnpTxB6slI7DRGYvF2WofZBxA",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

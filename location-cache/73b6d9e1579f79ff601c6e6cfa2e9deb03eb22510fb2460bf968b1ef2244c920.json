@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sobral de monte agraço, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sobral de Monte Agraço",
+            "short_name": "Sobral de Monte Agraço",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sobral de Monte Agraço",
+            "short_name": "Sobral de Monte Agraço",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sobral de Monte Agraço",
+            "short_name": "Sobral de Monte Agraço",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sobral de Monte Agraço, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.0348647,
+              "lng": -9.1333848
+            },
+            "southwest": {
+              "lat": 38.9920987,
+              "lng": -9.212433899999999
+            }
+          },
+          "location": {
+            "lat": 39.0188114,
+            "lng": -9.1505771
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.0348647,
+              "lng": -9.1333848
+            },
+            "southwest": {
+              "lat": 38.9920987,
+              "lng": -9.212433899999999
+            }
+          }
+        },
+        "place_id": "ChIJk_WIn__UGA0RJ_JUd-yPiM0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

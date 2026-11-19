@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "peso da régua, vila real",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Peso da Régua",
+            "short_name": "Peso da Régua",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Peso da Régua, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.2420481,
+              "lng": -7.648177500000001
+            },
+            "southwest": {
+              "lat": 41.1414885,
+              "lng": -7.894089699999999
+            }
+          },
+          "location": {
+            "lat": 41.1918437,
+            "lng": -7.730807
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2420481,
+              "lng": -7.648177500000001
+            },
+            "southwest": {
+              "lat": 41.1414885,
+              "lng": -7.894089699999999
+            }
+          }
+        },
+        "place_id": "ChIJQ92mS0RNOw0RoDyQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

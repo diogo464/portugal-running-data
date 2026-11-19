@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castelo de paiva, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castelo de Paiva",
+            "short_name": "Castelo de Paiva",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Sobrado e Bairros",
+            "short_name": "União das freguesias de Sobrado e Bairros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo de Paiva",
+            "short_name": "Castelo de Paiva",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castelo de Paiva, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.0631298,
+              "lng": -8.251903300000002
+            },
+            "southwest": {
+              "lat": 41.025962,
+              "lng": -8.284167199999999
+            }
+          },
+          "location": {
+            "lat": 41.0409444,
+            "lng": -8.2714736
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.0631298,
+              "lng": -8.251903300000002
+            },
+            "southwest": {
+              "lat": 41.025962,
+              "lng": -8.284167199999999
+            }
+          }
+        },
+        "place_id": "ChIJyf9Hv_ScJA0RRQNrDwDJTnQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

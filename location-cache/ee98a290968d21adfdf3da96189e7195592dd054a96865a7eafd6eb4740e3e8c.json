@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ribeira de são joão, rio maior",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ribeira de São João",
+            "short_name": "Ribeira de São João",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ribeira de São João",
+            "short_name": "Ribeira de São João",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ribeira de São João, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.3068065,
+              "lng": -8.8674501
+            },
+            "southwest": {
+              "lat": 39.2710786,
+              "lng": -8.9038605
+            }
+          },
+          "location": {
+            "lat": 39.2861114,
+            "lng": -8.8855424
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3068065,
+              "lng": -8.8674501
+            },
+            "southwest": {
+              "lat": 39.2710786,
+              "lng": -8.9038605
+            }
+          }
+        },
+        "place_id": "ChIJ0bKGrvbAGA0R7drecD6NgtM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

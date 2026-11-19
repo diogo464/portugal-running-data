@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "proença-a-nova, proença a nova",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "União das freguesias de Proença-a-Nova e Peral",
+            "short_name": "União das freguesias de Proença-a-Nova e Peral",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Proença-a-Nova",
+            "short_name": "Proença-a-Nova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "União das freguesias de Proença-a-Nova e Peral, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8223864,
+              "lng": -7.768009999999999
+            },
+            "southwest": {
+              "lat": 39.6564652,
+              "lng": -8.035753699999999
+            }
+          },
+          "location": {
+            "lat": 39.7494137,
+            "lng": -7.923400999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8223864,
+              "lng": -7.768009999999999
+            },
+            "southwest": {
+              "lat": 39.6564652,
+              "lng": -8.035753699999999
+            }
+          }
+        },
+        "place_id": "ChIJ8Xfl6zioIg0RsKGQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

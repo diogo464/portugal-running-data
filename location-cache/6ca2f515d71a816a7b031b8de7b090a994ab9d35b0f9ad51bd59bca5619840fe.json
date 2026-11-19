@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "request": {
+    "address": "porto carvoeiro / rio inha, canedo, santa maria da feira, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rio Inha",
+            "short_name": "Rio Inha",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rio Inha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.038063,
+              "lng": -8.417051599999999
+            },
+            "southwest": {
+              "lat": 40.9829654,
+              "lng": -8.434873
+            }
+          },
+          "location": {
+            "lat": 41.01051423106119,
+            "lng": -8.425962321140467
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.038063,
+              "lng": -8.417051599999999
+            },
+            "southwest": {
+              "lat": 40.9829654,
+              "lng": -8.434873
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJARjmHxqBJA0R3yFTTRRsB0s",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Porto Carvoeiro",
+            "short_name": "Porto Carvoeiro",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Canedo, Vale e Vila Maior",
+            "short_name": "União das freguesias de Canedo, Vale e Vila Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Porto Carvoeiro, Santa Maria da Feira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.0482822,
+            "lng": -8.4468414
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.04963118029149,
+              "lng": -8.445492419708499
+            },
+            "southwest": {
+              "lat": 41.04693321970849,
+              "lng": -8.448190380291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ35bh2dCAJA0RsKaF2ebrNxc",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avis, portalegre",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Portalegre, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.3987425,
+              "lng": -7.231471599999999
+            },
+            "southwest": {
+              "lat": 39.1462359,
+              "lng": -7.5585267
+            }
+          },
+          "location": {
+            "lat": 39.2710635,
+            "lng": -7.4165053
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3987425,
+              "lng": -7.231471599999999
+            },
+            "southwest": {
+              "lat": 39.1462359,
+              "lng": -7.5585267
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJE63z_h-9Fw0RQDiQ5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

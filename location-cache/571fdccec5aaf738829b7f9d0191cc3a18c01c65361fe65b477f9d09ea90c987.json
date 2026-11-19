@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro cultural, óbidos, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo do Centro Cultural",
+            "short_name": "Largo do Centro Cultural",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Óbidos",
+            "short_name": "Óbidos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria, São Pedro e Sobral da Lagoa",
+            "short_name": "Santa Maria, São Pedro e Sobral da Lagoa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Município do Óbidos",
+            "short_name": "Município do Óbidos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo do Centro Cultural, Óbidos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.3812904,
+              "lng": -9.1816855
+            },
+            "southwest": {
+              "lat": 39.3811415,
+              "lng": -9.1826399
+            }
+          },
+          "location": {
+            "lat": 39.381211,
+            "lng": -9.182242
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.38256493029149,
+              "lng": -9.1808137197085
+            },
+            "southwest": {
+              "lat": 39.37986696970849,
+              "lng": -9.183511680291504
+            }
+          }
+        },
+        "place_id": "ChIJAfE90FGzGA0RxKxEuhi6FgU",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

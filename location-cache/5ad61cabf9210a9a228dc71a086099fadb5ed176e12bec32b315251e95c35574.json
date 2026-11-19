@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "gondomar, porto",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Gondomar",
+            "short_name": "Gondomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Gondomar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.20331789999999,
+              "lng": -8.3725708
+            },
+            "southwest": {
+              "lat": 41.0013801,
+              "lng": -8.5841105
+            }
+          },
+          "location": {
+            "lat": 41.1178539,
+            "lng": -8.495222799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.20331789999999,
+              "lng": -8.3725708
+            },
+            "southwest": {
+              "lat": 41.0013801,
+              "lng": -8.5841105
+            }
+          }
+        },
+        "place_id": "ChIJhdKR2yFjJA0RgR0_ubvfd1A",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
