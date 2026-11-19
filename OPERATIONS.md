@@ -92,7 +92,7 @@ In the infrastructure repository:
   runs the new pipeline, and checkpoints completed events plus the paid geocoding
   cache to Git even when a later event fails. A failed run never deploys a calendar.
   The daily CronJob explicitly opts into the redesigned website with
-  `PORTUGAL_RUNNING_BUILD_CALENDAR=1` and `PORTUGAL_RUNNING_CALENDAR_BRANCH=redesign-html-data`.
+  `PORTUGAL_RUNNING_BUILD_CALENDAR=1` and `PORTUGAL_RUNNING_CALENDAR_BRANCH=main`.
   A release requires a complete pass (even a missing event page blocks deployment).
   It builds the exact data commit pushed by that run, then verifies the served
   `events.json` checksum on `prod`. Unset the opt-in or set it to `0` for scraper-only mode.
@@ -190,6 +190,12 @@ The offline pass did not write `lastmod` or imply successful enrichment. The
 New York Marathon qualifier page subsequently downloaded through the existing
 proxy using cookies scoped to same-origin redirects within that single download.
 
+In the release rollout, a separate build-only Kubernetes Job exported the redesigned
+calendar and checked that the built nginx image contained the exact `events.json`
+for all 2,600 checkpoint records. It did not push an image or touch production.
+When calendar `main` advanced to the redesign, the first manual scrape was
+stopped gracefully; it pushed 31 completed updates (151 skipped), checkpoint
+`353e13242`, and deleted its proxy. The final release Job uses calendar `main`.
 A successful complete main-dataset sync has not yet been verified. Strict source
 errors still stop the scraper; do not confuse a successful cleanup/pilot or a
 checkpoint commit with complete acquisition. Before enabling website deployment,
