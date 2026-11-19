@@ -25,7 +25,7 @@ from urllib.request import Request
 import xml.etree.ElementTree as ET
 
 import extract
-from http_client import HttpClient, PROXY_ENV, use_client, validate_url
+from http_client import HttpClient, PROXY_ENV, check_download_status, retry_transfer, retry_transient_downloads, use_client, validate_url
 from missing_resources import ResourceNotFound, known_missing
 
 
@@ -90,8 +90,10 @@ def parse_sitemap(body: bytes, source_url: str) -> list[Event]:
     return events
 
 
+@retry_transfer
 def fetch_document(client, url, limit, content_types):
     with client.open(Request(url), timeout=30) as response:
+        check_download_status(response)
         if response.status == 404:
             raise ResourceNotFound()
         if response.status != 200:
@@ -246,6 +248,7 @@ def event_lock(root):
         os.close(descriptor)
 
 
+@retry_transient_downloads()
 def run(args, client):
     body = fetch_document(client, args.sitemap, MAX_SITEMAP_BYTES, {"application/xml", "text/xml"})
     events = parse_sitemap(body, args.sitemap)

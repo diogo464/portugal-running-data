@@ -1,17 +1,20 @@
-"""Shared HTTP transport: explicit optional proxy, verified TLS, no retries."""
+"""Paced HTTP transport; only the updater opts into bounded download retries."""
 
 from __future__ import annotations
 
 from contextlib import contextmanager
 from contextvars import ContextVar
+from email.utils import parsedate_to_datetime
+from functools import wraps
 import math
 import os
+import sys
 import time
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request
 
 import requests
-from urllib3.exceptions import HTTPError as Urllib3Error
+from urllib3.exceptions import HTTPError as Urllib3Error, ProtocolError, ReadTimeoutError
 
 
 PROXY_ENV = "PORTUGAL_RUNNING_PROXY"
@@ -25,6 +28,75 @@ ACTIVE_CLIENT = ContextVar("portugal_running_http_client", default=None)
 
 class TransportError(OSError):
     """Transport failures deliberately omit URLs and proxy/API credentials."""
+
+
+class TransientTransferError(TransportError):
+    def __init__(self, reason, retry_after=0):
+        super().__init__(reason)
+        self.retry_after = retry_after
+
+
+RETRY_DELAYS = (2, 4, 8)
+MAX_RETRY_AFTER = 120
+TRANSIENT_STATUSES = {408, 429, 500, 502, 503, 504}
+RETRY_DOWNLOADS = ContextVar("retry_downloads", default=False)
+
+
+@contextmanager
+def retry_transient_downloads():
+    token = RETRY_DOWNLOADS.set(True)
+    try:
+        yield
+    finally:
+        RETRY_DOWNLOADS.reset(token)
+
+
+def retry_after_seconds(value):
+    if not value:
+        return 0
+    value = value.strip()
+    if value.isascii() and value.isdigit():
+        return float(value)
+    try:
+        when = parsedate_to_datetime(value)
+        if when.tzinfo is not None:
+            return max(0, when.timestamp() - time.time())
+    except (TypeError, ValueError, OverflowError, OSError):
+        pass
+    return 0
+
+
+def check_download_status(response):
+    if RETRY_DOWNLOADS.get() and response.status in TRANSIENT_STATUSES:
+        raise TransientTransferError(f"HTTP status {response.status}", retry_after_seconds(response.headers.get('Retry-After')))
+
+
+def retry_transfer(transfer):
+    """Replay only the failed GET and its body, never a whole event or a paid lookup."""
+    @wraps(transfer)
+    def wrapped(*args, **kwargs):
+        if not RETRY_DOWNLOADS.get():
+            return transfer(*args, **kwargs)
+        for attempt in range(len(RETRY_DELAYS) + 1):
+            try:
+                return transfer(*args, **kwargs)
+            except TransientTransferError as error:
+                if attempt == len(RETRY_DELAYS):
+                    raise
+                if error.retry_after > MAX_RETRY_AFTER:
+                    raise TransportError(f"{error}; Retry-After exceeds {MAX_RETRY_AFTER}s") from None
+                delay = max(RETRY_DELAYS[attempt], error.retry_after)
+                print(f"Download retry {attempt + 1}/{len(RETRY_DELAYS)} in {delay:g}s ({error})", file=sys.stderr, flush=True)
+                time.sleep(delay)
+    return wrapped
+
+
+def transport_error(stage, error):
+    transient = isinstance(error, (requests.ConnectionError, requests.Timeout, requests.exceptions.ChunkedEncodingError,
+                                   ProtocolError, ReadTimeoutError, ConnectionError, TimeoutError))
+    permanent = isinstance(error, (requests.exceptions.SSLError, requests.exceptions.ProxyError))
+    kind = TransientTransferError if transient and not permanent else TransportError
+    return kind(f"HTTP {stage} failed ({type(error).__name__})")
 
 
 def validate_url(url: str) -> str:
@@ -71,7 +143,7 @@ class Response:
         try:
             return self.response.raw.read(None if size < 0 else size, decode_content=False)
         except (requests.RequestException, Urllib3Error, OSError) as error:
-            raise TransportError(f"HTTP body read failed ({type(error).__name__})") from None
+            raise transport_error("body read", error) from None
 
     def geturl(self):
         return self.response.url
@@ -146,7 +218,7 @@ class HttpClient:
             try:
                 response = self.session.get(url, headers=headers, timeout=timeout, stream=True, allow_redirects=False)
             except requests.RequestException as error:
-                raise TransportError(f"HTTP request failed ({type(error).__name__})") from None
+                raise transport_error("request", error) from None
             if response.status_code not in REDIRECT_STATUSES:
                 return Response(response)
             location = response.headers.get("Location")

@@ -55,8 +55,15 @@ It saves the validated sitemap at `events/sitemap.xml`.
 - Processing stops on other errors; earlier completed events remain updated.
   Sitemap/geocoding failures remain fatal, including HTTP 404: they cannot provide
   the listing/coordinates. Events absent from the sitemap are not deleted.
-- Requests are sequential, at least one second apart (including redirects and
-  requests made by extraction stages), with verified TLS and no automatic retries.
+- Requests are sequential, at least one second apart (including retries and
+  redirects), with verified TLS. The updater retries failed sitemap, page, image
+  and regulation GETs up to **three times**, after **2, 4, and 8 seconds**, on
+  connection loss, timeouts, interrupted reads, or HTTP 408/429/500/502/503/504.
+  A longer valid `Retry-After` takes precedence; over 120 seconds the run stops
+  rather than retrying too soon. Each retry starts the transfer from byte zero.
+  Paid geocoding, standalone commands, 404s, TLS/validation and filesystem
+  failures are not retried. Exhaustion still stops the run without publishing
+  the failed event.
   A per-events-directory lock prevents simultaneous updater runs. Do not run the
   standalone extractors concurrently with an updater.
 

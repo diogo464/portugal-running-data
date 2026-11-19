@@ -17,7 +17,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import unquote, urlsplit, urlunsplit
 from urllib.request import Request
 
-from http_client import open_url as urlopen, run_network_cli
+from http_client import check_download_status, open_url as urlopen, retry_transfer, run_network_cli
 from missing_resources import (
     ResourceNotFound, clear_invalid_pdf, clear_missing, known_missing, record_missing,
 )
@@ -71,6 +71,7 @@ def existing_regulations(directory: Path) -> Path | None:
     return None
 
 
+@retry_transfer
 def download_to_file(url: str, destination: Path) -> tuple[str | None, str]:
     """Download once, with verified TLS, bounded size, and HTTP(S)-only redirects."""
     request = Request(url, headers={
@@ -80,6 +81,7 @@ def download_to_file(url: str, destination: Path) -> tuple[str | None, str]:
     })
     try:
         with urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS, redirect_cookies=True) as response:
+            check_download_status(response)
             if response.status == 404:
                 raise ResourceNotFound()
             if response.status != 200:
