@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mora, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mora",
+            "short_name": "Mora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mora",
+            "short_name": "Mora",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mora",
+            "short_name": "Mora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mora, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9605348,
+              "lng": -8.1297918
+            },
+            "southwest": {
+              "lat": 38.92858469999999,
+              "lng": -8.1897345
+            }
+          },
+          "location": {
+            "lat": 38.9447445,
+            "lng": -8.1653387
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9605348,
+              "lng": -8.1297918
+            },
+            "southwest": {
+              "lat": 38.92858469999999,
+              "lng": -8.1897345
+            }
+          }
+        },
+        "place_id": "ChIJV9R153K2GQ0RJOI2kb5v7H8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

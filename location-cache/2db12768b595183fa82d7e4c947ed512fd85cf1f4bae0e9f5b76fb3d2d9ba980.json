@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede do ccr alqueidão da serra, porto de mós, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alqueidão da Serra",
+            "short_name": "Alqueidão da Serra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alqueidão da Serra",
+            "short_name": "Alqueidão da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto de Mós",
+            "short_name": "Porto de Mós",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2480-013",
+            "short_name": "2480-013",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "2480-013 Alqueidão da Serra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.616726,
+            "lng": -8.7824046
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6180749802915,
+              "lng": -8.781055619708498
+            },
+            "southwest": {
+              "lat": 39.6153770197085,
+              "lng": -8.783753580291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJgUj6alCeGA0REXRBySPUpFM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

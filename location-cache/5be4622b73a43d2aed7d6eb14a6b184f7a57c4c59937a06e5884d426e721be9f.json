@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "request": {
+    "address": "setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Setúbal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.5641093,
+              "lng": -8.7556919
+            },
+            "southwest": {
+              "lat": 38.4832998,
+              "lng": -8.9725114
+            }
+          },
+          "location": {
+            "lat": 38.5260437,
+            "lng": -8.8909328
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.5641093,
+              "lng": -8.7556919
+            },
+            "southwest": {
+              "lat": 38.4832998,
+              "lng": -8.9725114
+            }
+          }
+        },
+        "place_id": "ChIJNXQCq_5CGQ0RVKq1m3Y_8p8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Setúbal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.5807211,
+              "lng": -8.7313912
+            },
+            "southwest": {
+              "lat": 38.4539603,
+              "lng": -9.0556241
+            }
+          },
+          "location": {
+            "lat": 38.5093877,
+            "lng": -8.814226399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.5807211,
+              "lng": -8.7313912
+            },
+            "southwest": {
+              "lat": 38.4539603,
+              "lng": -9.0556241
+            }
+          }
+        },
+        "place_id": "ChIJ8UKW5AdDGQ0Rq4lEQj36vuo",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

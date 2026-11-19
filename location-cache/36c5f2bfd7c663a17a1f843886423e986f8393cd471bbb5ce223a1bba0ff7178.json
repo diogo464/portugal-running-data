@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cheleiros, mafra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cheleiros",
+            "short_name": "Cheleiros",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Igreja Nova e Cheleiros",
+            "short_name": "União das freguesias de Igreja Nova e Cheleiros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mafra",
+            "short_name": "Mafra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cheleiros, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9309378,
+              "lng": -9.311826
+            },
+            "southwest": {
+              "lat": 38.87814669999999,
+              "lng": -9.3879357
+            }
+          },
+          "location": {
+            "lat": 38.905932,
+            "lng": -9.358984
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9309378,
+              "lng": -9.311826
+            },
+            "southwest": {
+              "lat": 38.87814669999999,
+              "lng": -9.3879357
+            }
+          }
+        },
+        "place_id": "ChIJk5scvB7XHg0RsQ429iaC4XI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

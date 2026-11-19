@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "valença, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Valença",
+            "short_name": "Valença",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Valença, Cristelo Covo e Arão",
+            "short_name": "União das freguesias de Valença, Cristelo Covo e Arão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valença",
+            "short_name": "Valença",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Valença, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 42.0405441,
+              "lng": -8.622994
+            },
+            "southwest": {
+              "lat": 42.0197476,
+              "lng": -8.6591633
+            }
+          },
+          "location": {
+            "lat": 42.0269543,
+            "lng": -8.642285
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 42.0405441,
+              "lng": -8.622994
+            },
+            "southwest": {
+              "lat": 42.0197476,
+              "lng": -8.6591633
+            }
+          }
+        },
+        "place_id": "ChIJkwCBc4qaJQ0Rkiw05LDISpg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

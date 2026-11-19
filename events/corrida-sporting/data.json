@@ -46,6 +46,83 @@
   "results_url": "https://www.portugalrunning.com/resultados-corrida-sporting-2026/",
   "regulations_url": "https://www.corridadosporting.pt/site/?local=regulations",
   "modified_at": "2026-11-15T15:52:01+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Sporting 10K (Lotação Esgotada) (10 km)",
+      "date": "2026-11-15",
+      "time": "10:15",
+      "pricing": [
+        {
+          "name": "Até 30 de Setembro — Kit 1 (Sócios / Não Sócios)",
+          "price": "17.00 € / 19.00 € (30/09/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "1 a 15 de Outubro — Kit 1 (Sócios / Não Sócios)",
+          "price": "19.00 € / 21.00 € (15/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "16 de Outubro a 1 de Novembro — Kit 1 (Sócios / Não Sócios)",
+          "price": "21.00 € / 23.00 € (01/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2 a 14 de Novembro — Kit 1 (Sócios / Não Sócios — Esgotado)",
+          "price": "23.00 € / 25.00 € (14/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Família Leonina 4K (Lotação Esgotada) (4 km)",
+      "date": "2026-11-15",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Até 30 de Setembro — Kit 1 (Sócios / Não Sócios)",
+          "price": "13.00 € / 15.00 € (30/09/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "1 a 15 de Outubro — Kit 1 (Sócios / Não Sócios)",
+          "price": "15.00 € / 17.00 € (15/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "16 de Outubro a 1 de Novembro — Kit 1 (Sócios / Não Sócios)",
+          "price": "17.00 € / 19.00 € (01/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2 a 14 de Novembro — Kit 1 (Sócios / Não Sócios — Esgotado)",
+          "price": "19.00 € / 21.00 € (14/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida Jubas — Crianças (Lotação Esgotada) (300m a 1000m)",
+      "date": "2026-11-14",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Inscrição Única — Bambis, Benjamins A/B e Infantis (Esgotado)",
+          "price": "8.00 € (14/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7528175,
     "longitude": -9.1561793

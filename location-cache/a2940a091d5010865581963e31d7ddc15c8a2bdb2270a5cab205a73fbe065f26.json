@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "terrugem, elvas",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Terrugem",
+            "short_name": "Terrugem",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Terrugem",
+            "short_name": "Terrugem",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Elvas",
+            "short_name": "Elvas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Terrugem, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8974432,
+              "lng": -7.3025562
+            },
+            "southwest": {
+              "lat": 38.7978525,
+              "lng": -7.4242326
+            }
+          },
+          "location": {
+            "lat": 38.8431711,
+            "lng": -7.348343499999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8974432,
+              "lng": -7.3025562
+            },
+            "southwest": {
+              "lat": 38.7978525,
+              "lng": -7.4242326
+            }
+          }
+        },
+        "place_id": "ChIJlYJmUFQRFw0RlSt7UJHoDQI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

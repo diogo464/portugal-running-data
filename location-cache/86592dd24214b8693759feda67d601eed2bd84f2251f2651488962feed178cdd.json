@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "request": {
+    "address": "marinha grande, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Estrada da Marinha Grande",
+            "short_name": "Estr. da M.nha Grande",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "short_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Estr. da M.nha Grande, Leiria, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7477637,
+              "lng": -8.818015599999999
+            },
+            "southwest": {
+              "lat": 39.74563149999999,
+              "lng": -8.822494100000002
+            }
+          },
+          "location": {
+            "lat": 39.7468615,
+            "lng": -8.8197271
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7480465802915,
+              "lng": -8.818015599999999
+            },
+            "southwest": {
+              "lat": 39.7453486197085,
+              "lng": -8.822494100000002
+            }
+          }
+        },
+        "place_id": "ChIJSzeA0kBzIg0R2sIPx6FpEJA",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rua da Marinha Grande",
+            "short_name": "R. da M.nha Grande",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. da M.nha Grande, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7464227,
+              "lng": -8.8666032
+            },
+            "southwest": {
+              "lat": 39.7267068,
+              "lng": -8.8817715
+            }
+          },
+          "location": {
+            "lat": 39.7365809,
+            "lng": -8.8743075
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7464227,
+              "lng": -8.8666032
+            },
+            "southwest": {
+              "lat": 39.7267068,
+              "lng": -8.8817715
+            }
+          }
+        },
+        "place_id": "ChIJnddFiYUMIg0RNxrbYIJiJdw",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

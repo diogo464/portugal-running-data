@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cortes, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cortes",
+            "short_name": "Cortes",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "short_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cortes, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7244302,
+              "lng": -8.74963
+            },
+            "southwest": {
+              "lat": 39.6723773,
+              "lng": -8.8004456
+            }
+          },
+          "location": {
+            "lat": 39.7011898,
+            "lng": -8.784624299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7244302,
+              "lng": -8.74963
+            },
+            "southwest": {
+              "lat": 39.6723773,
+              "lng": -8.8004456
+            }
+          }
+        },
+        "place_id": "ChIJ68ThS0h0Ig0RIMCQ5L3rAAU",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

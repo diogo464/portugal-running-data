@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ponta do sol, madeira",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ponta do Sol",
+            "short_name": "Ponta do Sol",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponta do Sol",
+            "short_name": "Ponta do Sol",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponta do Sol",
+            "short_name": "Ponta do Sol",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ponta do Sol, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.7021394,
+              "lng": -17.0778727
+            },
+            "southwest": {
+              "lat": 32.6785593,
+              "lng": -17.1070705
+            }
+          },
+          "location": {
+            "lat": 32.6814913,
+            "lng": -17.1019871
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.7021394,
+              "lng": -17.0778727
+            },
+            "southwest": {
+              "lat": 32.6785593,
+              "lng": -17.1070705
+            }
+          }
+        },
+        "place_id": "ChIJ9ZNr2FhXYAwRXFkpnOOotnU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -18,7 +18,7 @@ import warnings
 
 from PIL import Image, ImageSequence
 
-from http_client import open_url as urlopen
+from http_client import open_url as urlopen, run_network_cli
 from missing_resources import ResourceNotFound, clear_missing, known_missing, record_missing
 
 
@@ -226,4 +226,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(run_network_cli(main))

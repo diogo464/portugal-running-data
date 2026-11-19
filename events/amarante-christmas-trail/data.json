@@ -41,6 +41,92 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/uc?export=download&id=1Kp7cMubktXyv94c5zCpcMHni1uNKsaI6",
   "modified_at": "2026-11-13T18:35:18+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 30 km",
+      "date": "2026-12-20",
+      "time": null,
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "20,00 €",
+          "after": "2026-10-15",
+          "until": "2026-10-20",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "23,00 €",
+          "after": "2026-10-20",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "25,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-13",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Trail Sprint 15 km",
+      "date": "2026-12-20",
+      "time": null,
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "17,00 €",
+          "after": "2026-10-15",
+          "until": "2026-10-20",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "20,00 €",
+          "after": "2026-10-20",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "23,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-13",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 12 km",
+      "date": "2026-12-20",
+      "time": null,
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,00 €",
+          "after": "2026-10-15",
+          "until": "2026-10-20",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13,00 €",
+          "after": "2026-10-20",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "14,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-13",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.2732068,
     "longitude": -8.0822829

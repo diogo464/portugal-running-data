@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "odivelas, lisboa",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Odivelas",
+            "short_name": "Odivelas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Odivelas",
+            "short_name": "Odivelas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Odivelas",
+            "short_name": "Odivelas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Odivelas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8040211,
+              "lng": -9.1665329
+            },
+            "southwest": {
+              "lat": 38.7785793,
+              "lng": -9.197125999999999
+            }
+          },
+          "location": {
+            "lat": 38.7928952,
+            "lng": -9.183161499999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8040211,
+              "lng": -9.1665329
+            },
+            "southwest": {
+              "lat": 38.7785793,
+              "lng": -9.197125999999999
+            }
+          }
+        },
+        "place_id": "ChIJG8CGuqkyGQ0Rk6oQ9_w5PJ4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

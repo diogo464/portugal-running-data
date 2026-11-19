@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mem martins, sintra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mem Martins",
+            "short_name": "Mem Martins",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Algueirão-Mem Martins",
+            "short_name": "Algueirão-Mem Martins",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mem Martins, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.8276763,
+              "lng": -9.3007654
+            },
+            "southwest": {
+              "lat": 38.7949318,
+              "lng": -9.347273999999999
+            }
+          },
+          "location": {
+            "lat": 38.8066296,
+            "lng": -9.3294833
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8276763,
+              "lng": -9.3007654
+            },
+            "southwest": {
+              "lat": 38.7949318,
+              "lng": -9.347273999999999
+            }
+          }
+        },
+        "place_id": "ChIJqb67myLQHg0RI2DKwTZ4Qhg",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "eb 2/3 de briteiros são salvador, guimarães, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Briteiros São Salvador",
+            "short_name": "Briteiros São Salvador",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Salvador Briteiros",
+            "short_name": "Salvador Briteiros",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Salvador",
+            "short_name": "Salvador",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Guimarães",
+            "short_name": "Guimarães",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Briteiros São Salvador, Salvador Briteiros, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.5211599,
+            "lng": -8.3229511
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5225088802915,
+              "lng": -8.321602119708498
+            },
+            "southwest": {
+              "lat": 41.5198109197085,
+              "lng": -8.3243000802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJe9ZHW0H7JA0RKTh-twsiJxw",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

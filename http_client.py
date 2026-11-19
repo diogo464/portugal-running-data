@@ -163,6 +163,14 @@ def use_client(client):
         ACTIVE_CLIENT.reset(token)
 
 
+def run_network_cli(command):
+    """Give a standalone extractor one proxy-aware, rate-limited HTTP session."""
+    if ACTIVE_CLIENT.get() is not None:
+        return command()  # Embedded callers retain their shared pipeline client.
+    with HttpClient(proxy=os.environ.get(PROXY_ENV), interval=1.0) as client, use_client(client):
+        return command()
+
+
 def open_url(request: Request, timeout=30):
     client = ACTIVE_CLIENT.get()
     if client is not None:

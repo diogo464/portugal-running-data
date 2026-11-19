@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia de vilar de nantes, chaves, vila real, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "251",
+            "short_name": "251",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua António de Medeiros",
+            "short_name": "R. António de Medeiros",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vilar de Nantes",
+            "short_name": "Vilar de Nantes",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vilar de Nantes",
+            "short_name": "Vilar de Nantes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Chaves",
+            "short_name": "Chaves",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5400-575",
+            "short_name": "5400-575",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. António de Medeiros 251, 5400-575 Vilar de Nantes, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.70806880000001,
+            "lng": -7.45475
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7094789802915,
+              "lng": -7.453540419708498
+            },
+            "southwest": {
+              "lat": 41.7067810197085,
+              "lng": -7.456238380291502
+            }
+          }
+        },
+        "place_id": "ChIJRy68qsjfOg0RWNJ3t4rkcgg",
+        "plus_code": {
+          "compound_code": "PG5W+64 Vilar de Nantes, Portugal",
+          "global_code": "8CHJPG5W+64"
+        },
+        "types": [
+          "establishment",
+          "local_government_office",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

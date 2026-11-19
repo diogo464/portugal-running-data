@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "figueira da foz",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Figueira da Foz, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2009616,
+              "lng": -8.764426
+            },
+            "southwest": {
+              "lat": 40.1106452,
+              "lng": -8.9092437
+            }
+          },
+          "location": {
+            "lat": 40.1521398,
+            "lng": -8.857583
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2009616,
+              "lng": -8.764426
+            },
+            "southwest": {
+              "lat": 40.1106452,
+              "lng": -8.9092437
+            }
+          }
+        },
+        "place_id": "ChIJQZzvPeA3Ig0R3vSp3Zgijoc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

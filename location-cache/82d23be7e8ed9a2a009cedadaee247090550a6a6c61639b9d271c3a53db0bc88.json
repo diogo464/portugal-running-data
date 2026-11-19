@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avelar, ansião",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avelar",
+            "short_name": "Avelar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Avelar",
+            "short_name": "Avelar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ansião",
+            "short_name": "Ansião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Avelar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9487821,
+              "lng": -8.3347892
+            },
+            "southwest": {
+              "lat": 39.9082332,
+              "lng": -8.3736959
+            }
+          },
+          "location": {
+            "lat": 39.9235957,
+            "lng": -8.3578236
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9487821,
+              "lng": -8.3347892
+            },
+            "southwest": {
+              "lat": 39.9082332,
+              "lng": -8.3736959
+            }
+          }
+        },
+        "place_id": "ChIJU7dsHYCOIg0R8NaQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Avelar",
+            "short_name": "Avelar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Avelar",
+            "short_name": "Avelar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ansião",
+            "short_name": "Ansião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Avelar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9487821,
+              "lng": -8.3347892
+            },
+            "southwest": {
+              "lat": 39.9082332,
+              "lng": -8.3736959
+            }
+          },
+          "location": {
+            "lat": 39.9206273,
+            "lng": -8.358134399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9487821,
+              "lng": -8.3347892
+            },
+            "southwest": {
+              "lat": 39.9082332,
+              "lng": -8.3736959
+            }
+          }
+        },
+        "place_id": "ChIJs2GihoGOIg0R8nnOf_Uq74Y",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

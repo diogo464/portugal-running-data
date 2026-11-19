@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia de quiaios, figueira da foz, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia de Quiaios",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Quiaios",
+            "short_name": "Quiaios",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3080-515",
+            "short_name": "3080-515",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praia de Quiaios, 3080-515 Figueira da Foz, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2163161,
+            "lng": -8.8936938
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2175206302915,
+              "lng": -8.891990419708497
+            },
+            "southwest": {
+              "lat": 40.2148226697085,
+              "lng": -8.894688380291502
+            }
+          }
+        },
+        "place_id": "ChIJIXBs4iU0Ig0RbgyV6j2ru2w",
+        "plus_code": {
+          "compound_code": "6484+GG Figueira da Foz, Portugal",
+          "global_code": "8CGH6484+GG"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

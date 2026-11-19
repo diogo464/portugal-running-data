@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida 25 de abril, almeirim, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida 25 de Abril",
+            "short_name": "Av. 25 de Abril",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Almeirim",
+            "short_name": "Almeirim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almeirim",
+            "short_name": "Almeirim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almeirim",
+            "short_name": "Almeirim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. 25 de Abril, Almeirim, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.2086633,
+              "lng": -8.619846899999999
+            },
+            "southwest": {
+              "lat": 39.2049452,
+              "lng": -8.6243138
+            }
+          },
+          "location": {
+            "lat": 39.2063177,
+            "lng": -8.6223277
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2086633,
+              "lng": -8.619846899999999
+            },
+            "southwest": {
+              "lat": 39.2049452,
+              "lng": -8.6243138
+            }
+          }
+        },
+        "place_id": "ChIJp2gAplPwGA0RCF9g3wzSddw",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

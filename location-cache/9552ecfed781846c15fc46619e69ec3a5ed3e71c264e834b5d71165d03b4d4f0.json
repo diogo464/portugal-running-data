@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "request": {
+    "address": "almodôvar, beja",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Almodôvar",
+            "short_name": "Almodôvar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Almodôvar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.6312659,
+              "lng": -7.8865414
+            },
+            "southwest": {
+              "lat": 37.31893660000001,
+              "lng": -8.2757787
+            }
+          },
+          "location": {
+            "lat": 37.4891809,
+            "lng": -8.090174
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.6312659,
+              "lng": -7.8865414
+            },
+            "southwest": {
+              "lat": 37.31893660000001,
+              "lng": -8.2757787
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ3cxwQKSTGg0RoC6Q5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Beja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.1625867,
+              "lng": -7.6326306
+            },
+            "southwest": {
+              "lat": 37.7764605,
+              "lng": -8.083150999999999
+            }
+          },
+          "location": {
+            "lat": 37.9687786,
+            "lng": -7.872159999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1625867,
+              "lng": -7.6326306
+            },
+            "southwest": {
+              "lat": 37.7764605,
+              "lng": -8.083150999999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJp4xxnIZ0Gg0Rqcpgw4o2rFg",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

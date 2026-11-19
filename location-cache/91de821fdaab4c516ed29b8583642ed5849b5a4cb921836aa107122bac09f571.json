@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo são joão da degola, manta rota, vila real de santo antónio, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real de Santo António",
+            "short_name": "Vila Real de Santo António",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Real de Santo António, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.2133148,
+              "lng": -7.3933048
+            },
+            "southwest": {
+              "lat": 37.1630753,
+              "lng": -7.444549899999999
+            }
+          },
+          "location": {
+            "lat": 37.1937766,
+            "lng": -7.420787899999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.2133148,
+              "lng": -7.3933048
+            },
+            "southwest": {
+              "lat": 37.1630753,
+              "lng": -7.444549899999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJNXz7_GMiEA0Rmh8-yQAVANw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

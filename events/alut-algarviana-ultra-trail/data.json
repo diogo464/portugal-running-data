@@ -42,6 +42,37 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/alut-algarviana-ultra-trail-2026/69c549cf1eae5_Regulamento%20ALUT%202026_v1.pdf",
   "modified_at": "2026-11-11T07:40:47+00:00",
+  "subevents": [
+    {
+      "name": "ALUT Solo 305,6 km",
+      "date": "2026-11-26",
+      "date_end": "2026-11-29",
+      "time": "14:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "400.00 €",
+          "after": "2026-03-26",
+          "until": "2026-06-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "450.00 €",
+          "after": "2026-07-01",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "500.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-12",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 37.4689817,
     "longitude": -7.4735957

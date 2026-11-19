@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "manteigas, guarda",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Manteigas",
+            "short_name": "Manteigas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Manteigas",
+            "short_name": "Manteigas",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Manteigas, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4541163,
+              "lng": -7.486046
+            },
+            "southwest": {
+              "lat": 40.3821734,
+              "lng": -7.5718577
+            }
+          },
+          "location": {
+            "lat": 40.4022206,
+            "lng": -7.538339300000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4541163,
+              "lng": -7.486046
+            },
+            "southwest": {
+              "lat": 40.3821734,
+              "lng": -7.5718577
+            }
+          }
+        },
+        "place_id": "ChIJm1mBj83YPA0Rajntt_psPZ4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

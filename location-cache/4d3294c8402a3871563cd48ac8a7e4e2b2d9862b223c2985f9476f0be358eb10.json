@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "almancil, loulé",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Almancil",
+            "short_name": "Almancil",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Almancil, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1079745,
+              "lng": -7.9647779
+            },
+            "southwest": {
+              "lat": 37.01026969999999,
+              "lng": -8.0747352
+            }
+          },
+          "location": {
+            "lat": 37.0867733,
+            "lng": -8.0302717
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1079745,
+              "lng": -7.9647779
+            },
+            "southwest": {
+              "lat": 37.01026969999999,
+              "lng": -8.0747352
+            }
+          }
+        },
+        "place_id": "ChIJjfMsrhuzGg0RoLSQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

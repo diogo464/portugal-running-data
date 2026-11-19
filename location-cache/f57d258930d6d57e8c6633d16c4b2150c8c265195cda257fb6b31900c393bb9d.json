@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ferro, covilhã",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ferro",
+            "short_name": "Ferro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Covilhã",
+            "short_name": "Covilhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ferro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2702085,
+              "lng": -7.4078192
+            },
+            "southwest": {
+              "lat": 40.2106124,
+              "lng": -7.497043499999999
+            }
+          },
+          "location": {
+            "lat": 40.2348456,
+            "lng": -7.444911100000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2702085,
+              "lng": -7.4078192
+            },
+            "southwest": {
+              "lat": 40.2106124,
+              "lng": -7.497043499999999
+            }
+          }
+        },
+        "place_id": "ChIJ27TymK4iPQ0RI0EcJTI7qA0",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

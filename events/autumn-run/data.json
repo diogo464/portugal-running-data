@@ -38,6 +38,26 @@
   "results_url": "https://acorrer.pt/eventos/101-autumn-run",
   "regulations_url": "https://assets.acorrer.pt/media/10122/6ac50c10a54a0_Regulamento.pdf",
   "modified_at": "2026-11-11T07:42:29+00:00",
+  "subevents": [
+    {
+      "name": "Loop Monverde 10km",
+      "date": "2026-11-14",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Até 31 de Outubro",
+          "price": "15,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "A partir de 1 de Novembro",
+          "price": "20,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.2732068,
     "longitude": -8.0822829

@@ -9,7 +9,7 @@ from urllib.request import Request
 import requests
 from urllib3.exceptions import ProtocolError
 
-from http_client import HttpClient, PROXY_ENV, Response, TransportError, open_url, use_client, validate_proxy
+from http_client import ACTIVE_CLIENT, HttpClient, PROXY_ENV, Response, TransportError, open_url, run_network_cli, use_client, validate_proxy
 
 
 class HttpClientTests(unittest.TestCase):
@@ -131,6 +131,45 @@ class HttpClientTests(unittest.TestCase):
             with open_url(Request(url)) as response:
                 self.assertEqual(response.read(), b"proxied")
         self.assertEqual(self.seen[0][0], url)
+
+    def test_network_cli_shares_proxy_and_paces_requests_including_redirects(self):
+        self.routes["http://origin.invalid/redirect"] = (302, {"Location": "/ok"}, b"")
+        self.routes["http://origin.invalid/ok"] = (200, {}, b"ok")
+
+        def command():
+            client = ACTIVE_CLIENT.get()
+            self.assertEqual(client.proxy, self.base)
+            self.assertEqual(client.interval, 1.0)
+            for path in ("/redirect", "/ok"):
+                with open_url(Request("http://origin.invalid" + path)) as response:
+                    self.assertEqual(response.read(), b"ok")
+            self.assertEqual(client.requests, 3)
+            return 7
+
+        with patch.dict(os.environ, {PROXY_ENV: self.base}):
+            self.assertEqual(run_network_cli(command), 7)
+        self.assertIsNone(ACTIVE_CLIENT.get())
+        self.assertEqual(len(self.seen), 3)
+        for earlier, later in zip(self.seen, self.seen[1:]):
+            self.assertGreaterEqual(later[2] - earlier[2], 0.9)
+
+    def test_network_cli_failure_restores_context_and_closes_session(self):
+        def command():
+            self.assertIsNotNone(ACTIVE_CLIENT.get())
+            raise ValueError("extractor failed")
+
+        with patch("http_client.requests.Session") as session:
+            with self.assertRaisesRegex(ValueError, "extractor failed"):
+                run_network_cli(command)
+            session.return_value.close.assert_called_once()
+        self.assertIsNone(ACTIVE_CLIENT.get())
+
+    def test_network_cli_reuses_existing_pipeline_client(self):
+        with HttpClient(interval=2) as client, use_client(client):
+            with patch("http_client.HttpClient") as create:
+                self.assertEqual(run_network_cli(lambda: ACTIVE_CLIENT.get()), client)
+                create.assert_not_called()
+            self.assertIs(ACTIVE_CLIENT.get(), client)
 
     def test_body_read_errors_are_redacted(self):
         raw = MagicMock()

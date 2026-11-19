@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sesimbra, setúbal",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sesimbra",
+            "short_name": "Sesimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sesimbra (Santiago)",
+            "short_name": "Sesimbra (Santiago)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sesimbra",
+            "short_name": "Sesimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sesimbra, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.453515,
+              "lng": -9.083793499999999
+            },
+            "southwest": {
+              "lat": 38.4374317,
+              "lng": -9.1118705
+            }
+          },
+          "location": {
+            "lat": 38.44421699999999,
+            "lng": -9.1014903
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.453515,
+              "lng": -9.083793499999999
+            },
+            "southwest": {
+              "lat": 38.4374317,
+              "lng": -9.1118705
+            }
+          }
+        },
+        "place_id": "ChIJja9tSotRGQ0RiwZekB3GbdE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

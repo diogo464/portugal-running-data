@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castelo de alcobaça, alcobaça, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "35",
+            "short_name": "35",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua do Castelo",
+            "short_name": "R. do Castelo",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Alcobaça e Vestiaria",
+            "short_name": "União das freguesias de Alcobaça e Vestiaria",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Castelo 35, Alcobaça, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.55040959999999,
+            "lng": -8.982323
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.5518280802915,
+              "lng": -8.981333219708496
+            },
+            "southwest": {
+              "lat": 39.5491301197085,
+              "lng": -8.9840311802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJSXKSYdilGA0Rn-znIsMk0E0",
+        "plus_code": {
+          "compound_code": "H229+53 Alcobaça, Portugal",
+          "global_code": "8CFHH229+53"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

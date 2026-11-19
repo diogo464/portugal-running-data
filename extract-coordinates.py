@@ -16,7 +16,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request
 
-from http_client import open_url as urlopen
+from http_client import open_url as urlopen, run_network_cli
 
 
 API_URL = "https://maps.googleapis.com/maps/api/geocode/json"
@@ -243,4 +243,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(run_network_cli(main))

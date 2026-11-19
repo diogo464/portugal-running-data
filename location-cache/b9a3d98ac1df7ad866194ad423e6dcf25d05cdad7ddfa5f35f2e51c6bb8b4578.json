@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "casal dos claros e coucinheira, leiria",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Casal dos Claros",
+            "short_name": "Casal dos Claros",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Amor",
+            "short_name": "Amor",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amor",
+            "short_name": "Amor",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2400-801",
+            "short_name": "2400-801",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Casal dos Claros, 2400-801 Amor, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.8032008,
+            "lng": -8.8735266
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8045497802915,
+              "lng": -8.872177619708497
+            },
+            "southwest": {
+              "lat": 39.8018518197085,
+              "lng": -8.874875580291501
+            }
+          }
+        },
+        "place_id": "ChIJX9eEyn0NIg0RsozM077rACY",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

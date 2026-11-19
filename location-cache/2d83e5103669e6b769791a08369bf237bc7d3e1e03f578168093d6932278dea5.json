@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "toucinhos, alburitel, ourém, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Toucinhos",
+            "short_name": "Toucinhos",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Alburitel",
+            "short_name": "Alburitel",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alburitel",
+            "short_name": "Alburitel",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Toucinhos, Alburitel, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.6337531,
+            "lng": -8.533283500000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6351020802915,
+              "lng": -8.5319345197085
+            },
+            "southwest": {
+              "lat": 39.6324041197085,
+              "lng": -8.534632480291505
+            }
+          }
+        },
+        "place_id": "ChIJ9xIHi6uBGA0Rcafz52rjSBE",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

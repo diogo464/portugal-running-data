@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "miranda do corvo, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Miranda do Corvo",
+            "short_name": "Miranda do Corvo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Miranda do Corvo",
+            "short_name": "Miranda do Corvo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Miranda do Corvo",
+            "short_name": "Miranda do Corvo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Miranda do Corvo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.1092201,
+              "lng": -8.2838262
+            },
+            "southwest": {
+              "lat": 40.0675338,
+              "lng": -8.342934699999999
+            }
+          },
+          "location": {
+            "lat": 40.09019809999999,
+            "lng": -8.329640099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1092201,
+              "lng": -8.2838262
+            },
+            "southwest": {
+              "lat": 40.0675338,
+              "lng": -8.342934699999999
+            }
+          }
+        },
+        "place_id": "ChIJUYuUnQPyIg0RdUcRSEcvtC0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

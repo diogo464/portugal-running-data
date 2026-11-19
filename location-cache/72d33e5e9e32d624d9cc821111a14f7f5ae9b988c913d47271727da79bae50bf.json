@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "charneca, cascais",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Charneca",
+            "short_name": "Charneca",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cascais",
+            "short_name": "Cascais",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Cascais e Estoril",
+            "short_name": "União das freguesias de Cascais e Estoril",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cascais",
+            "short_name": "Cascais",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Charneca, Cascais, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7346428,
+            "lng": -9.4546456
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.73599178029149,
+              "lng": -9.453296619708496
+            },
+            "southwest": {
+              "lat": 38.73329381970849,
+              "lng": -9.4559945802915
+            }
+          }
+        },
+        "place_id": "ChIJExxKoIbEHg0Rb52AKHYiRGE",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

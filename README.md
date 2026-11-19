@@ -100,7 +100,11 @@ this is not a system-wide VPN or firewall. No cleanup code can run after SIGKILL
 
 All project HTTP calls, including Google geocoding, use the selected proxy and
 keep end-to-end TLS validation. Proxy/API credentials are not printed in transport
-errors. The diagnostic `probe_sitemap.py` remains a separate, direct-only tool.
+errors. The standalone coordinate, image, and regulation CLIs share one HTTP
+client for the entire command, with at least one second between request starts
+(including redirects). Existing coordinates/assets and matching negative-cache
+markers still require no requests. The diagnostic `probe_sitemap.py` remains a
+separate, direct-only tool.
 
 `with-hetzner.py run` implements that lifecycle using `HCLOUD_TOKEN`, loaded from
 `pass` by `.envrc`. Server type and location must be supplied explicitly. It creates

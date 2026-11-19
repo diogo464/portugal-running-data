@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alcanede, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alcanede",
+            "short_name": "Alcanede",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcanede",
+            "short_name": "Alcanede",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alcanede, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.758873999999999
+            },
+            "southwest": {
+              "lat": 39.34735879999999,
+              "lng": -8.8925665
+            }
+          },
+          "location": {
+            "lat": 39.4153425,
+            "lng": -8.8216051
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4830094,
+              "lng": -8.758873999999999
+            },
+            "southwest": {
+              "lat": 39.34735879999999,
+              "lng": -8.8925665
+            }
+          }
+        },
+        "place_id": "ChIJlc6QzhaWGA0RWK5LYRooITk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

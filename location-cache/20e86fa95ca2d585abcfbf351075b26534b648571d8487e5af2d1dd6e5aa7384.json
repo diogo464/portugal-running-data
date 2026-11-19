@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pavia, évora",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pavia",
+            "short_name": "Pavia",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pavia",
+            "short_name": "Pavia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mora",
+            "short_name": "Mora",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pavia, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.9747588,
+              "lng": -7.889787099999999
+            },
+            "southwest": {
+              "lat": 38.8266728,
+              "lng": -8.140185299999999
+            }
+          },
+          "location": {
+            "lat": 38.8993559,
+            "lng": -8.024700500000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.9747588,
+              "lng": -7.889787099999999
+            },
+            "southwest": {
+              "lat": 38.8266728,
+              "lng": -8.140185299999999
+            }
+          }
+        },
+        "place_id": "ChIJC8Z0tRLPGQ0R8LCQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

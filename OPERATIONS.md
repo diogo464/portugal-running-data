@@ -149,6 +149,24 @@ Its VM was deleted; no managed proxy VMs or newly allocated primary IPs remained
 All 50 completion stamps pass the updater's completeness checks. The hourly
 cleanup also ran successfully at 11:17 UTC, independently of the manual check.
 
+A subsequent standalone extractor run explicitly regenerated Sporting and then
+ran all four CLIs against the saved dataset. HTML extraction wrote 105 pages before
+stopping at AXtrail's `09:00 (08:30 Final ITRA NL)` start time; Sporting was processed
+separately. Coordinates completed for all 427 JSON records (106 enriched, 321
+already populated), using 38 cache hits and 68 paid API requests; those responses
+were saved in `location-cache/`. Images completed with 378 downloads. Regulations
+saved 23 documents before stopping at `corrida-sempre-mulher-outubro`, whose linked
+HTML has no readable text; a targeted Sporting run saved its regulations as well.
+Neither failure was bypassed, and no completion stamps were advanced.
+
+During that run, the standalone CLIs were found to create an unpaced client per
+request. They now share a one-second rate-limited client for each whole command,
+with regression tests covering redirects, proxy use, and cleanup on errors.
+The coordinator was paused before regulations while this was corrected; the image
+command had already completed. Rechecks skipped all 427 coordinate records and
+all 499 image outcomes without network access. The existing SSH proxy was used;
+no VM was allocated. The full run was not a successful complete extraction.
+
 A successful complete main-dataset sync has not yet been verified. Strict source
 errors still stop the scraper; do not confuse a successful cleanup/pilot or a
 checkpoint commit with complete acquisition. Before enabling website deployment,

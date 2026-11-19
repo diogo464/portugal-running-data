@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "request": {
+    "address": "paços de brandão, santa maria da feira, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Paços de Brandão",
+            "short_name": "Paços de Brandão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paços de Brandão",
+            "short_name": "Paços de Brandão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Paços de Brandão, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.9739647,
+            "lng": -8.5908427
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.97531368029151,
+              "lng": -8.589493719708498
+            },
+            "southwest": {
+              "lat": 40.97261571970851,
+              "lng": -8.592191680291503
+            }
+          }
+        },
+        "place_id": "ChIJt69Bd5d4JA0RmNoVFSkjCfM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Paços de Brandão",
+            "short_name": "Paços de Brandão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Paços de Brandão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9858936,
+              "lng": -8.5773803
+            },
+            "southwest": {
+              "lat": 40.9635817,
+              "lng": -8.607364
+            }
+          },
+          "location": {
+            "lat": 40.9739647,
+            "lng": -8.5908427
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9858936,
+              "lng": -8.5773803
+            },
+            "southwest": {
+              "lat": 40.9635817,
+              "lng": -8.607364
+            }
+          }
+        },
+        "place_id": "ChIJNb1L45V4JA0RgF-Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo",
+            "short_name": "União das freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria da Feira",
+            "short_name": "Santa Maria da Feira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Maria da Feira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.951358,
+              "lng": -8.5159825
+            },
+            "southwest": {
+              "lat": 40.9121238,
+              "lng": -8.5805785
+            }
+          },
+          "location": {
+            "lat": 40.9257594,
+            "lng": -8.5478589
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.951358,
+              "lng": -8.5159825
+            },
+            "southwest": {
+              "lat": 40.9121238,
+              "lng": -8.5805785
+            }
+          }
+        },
+        "place_id": "ChIJWVRlid2AIw0ROqJ0gQsko44",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

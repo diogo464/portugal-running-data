@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "angra do heroísmo, ilha terceira, açores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Angra do Heroísmo",
+            "short_name": "Angra do Heroísmo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Terceira",
+            "short_name": "Terceira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Angra do Heroísmo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.669006,
+              "lng": -27.2058177
+            },
+            "southwest": {
+              "lat": 38.6499487,
+              "lng": -27.254483
+            }
+          },
+          "location": {
+            "lat": 38.6635375,
+            "lng": -27.2293969
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.669006,
+              "lng": -27.2058177
+            },
+            "southwest": {
+              "lat": 38.6499487,
+              "lng": -27.254483
+            }
+          }
+        },
+        "place_id": "ChIJBTvkER5_RgsRBgaj9bnZ8sY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

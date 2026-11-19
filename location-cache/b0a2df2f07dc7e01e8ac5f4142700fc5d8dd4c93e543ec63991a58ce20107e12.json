@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "querença, loulé",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Querença",
+            "short_name": "Querença",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Querença",
+            "short_name": "Querença",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Querença, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.23607519999999,
+              "lng": -7.9271513
+            },
+            "southwest": {
+              "lat": 37.1722261,
+              "lng": -8.0237173
+            }
+          },
+          "location": {
+            "lat": 37.1990603,
+            "lng": -7.987557799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.23607519999999,
+              "lng": -7.9271513
+            },
+            "southwest": {
+              "lat": 37.1722261,
+              "lng": -8.0237173
+            }
+          }
+        },
+        "place_id": "ChIJCwEe9J26Gg0R3jr6bP-WYv4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

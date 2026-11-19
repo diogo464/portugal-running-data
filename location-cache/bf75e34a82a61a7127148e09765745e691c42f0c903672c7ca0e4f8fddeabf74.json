@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ilha de são miguel, açores",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ilha de São Miguel",
+            "short_name": "Ilha de São Miguel",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ilha de São Miguel, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.910314,
+              "lng": -25.1340474
+            },
+            "southwest": {
+              "lat": 37.703855,
+              "lng": -25.8559015
+            }
+          },
+          "location": {
+            "lat": 37.780411,
+            "lng": -25.4970466
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.910314,
+              "lng": -25.1340474
+            },
+            "southwest": {
+              "lat": 37.703855,
+              "lng": -25.8559015
+            }
+          }
+        },
+        "place_id": "ChIJw5fmUHLXXAsRkDj2wyZvT64",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "póvoa, alcobaça",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Póvoa",
+            "short_name": "Póvoa",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Coz, Alpedriz e Montes",
+            "short_name": "União das freguesias de Coz, Alpedriz e Montes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcobaça",
+            "short_name": "Alcobaça",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2460-398",
+            "short_name": "2460-398",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Póvoa, 2460-398 Alcobaça, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.6015565,
+            "lng": -8.9686959
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.6029054802915,
+              "lng": -8.967346919708499
+            },
+            "southwest": {
+              "lat": 39.6002075197085,
+              "lng": -8.970044880291503
+            }
+          }
+        },
+        "place_id": "ChIJJWungAenGA0RUwVjHgTfJHY",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

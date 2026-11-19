@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pinhôa, lourinhã",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pinhôa",
+            "short_name": "Pinhôa",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moita dos Ferreiros",
+            "short_name": "Moita dos Ferreiros",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moita dos Ferreiros",
+            "short_name": "Moita dos Ferreiros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lourinhã",
+            "short_name": "Lourinhã",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Pinhôa, Moita dos Ferreiros, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.2522761,
+            "lng": -9.2353516
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.2536250802915,
+              "lng": -9.234002619708496
+            },
+            "southwest": {
+              "lat": 39.2509271197085,
+              "lng": -9.236700580291501
+            }
+          }
+        },
+        "place_id": "ChIJuz69Oag1Hw0Rt4VfOE2X25o",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

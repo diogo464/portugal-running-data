@@ -23,7 +23,7 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 from pypdf.errors import PyPdfError
 
-from http_client import open_url as urlopen
+from http_client import open_url as urlopen, run_network_cli
 from missing_resources import (
     ResourceNotFound, clear_invalid_pdf, clear_missing, invalid_pdf_reason,
     known_missing, record_invalid_pdf, record_missing,
@@ -284,4 +284,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(run_network_cli(main))

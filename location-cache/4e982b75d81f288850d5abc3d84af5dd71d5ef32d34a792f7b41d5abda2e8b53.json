@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio municipal da calheta, prazeres, calheta, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Prazeres",
+            "short_name": "Prazeres",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Prazeres",
+            "short_name": "Prazeres",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Prazeres, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.7625116,
+              "lng": -17.1924611
+            },
+            "southwest": {
+              "lat": 32.7357659,
+              "lng": -17.2185451
+            }
+          },
+          "location": {
+            "lat": 32.7510818,
+            "lng": -17.2045841
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.7625116,
+              "lng": -17.1924611
+            },
+            "southwest": {
+              "lat": 32.7357659,
+              "lng": -17.2185451
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJP5NFuBlSYAwRyvFhdS97f04",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "154",
+            "short_name": "154",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Caminho da Corrida Grande",
+            "short_name": "Caminho da Corrida Grande",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Prazeres",
+            "short_name": "Prazeres",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Prazeres",
+            "short_name": "Prazeres",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Calheta",
+            "short_name": "Calheta",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "9370-626",
+            "short_name": "9370-626",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Caminho da Corrida Grande 154, 9370-626 Prazeres, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 32.7523917,
+            "lng": -17.2016595
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 32.75373743029149,
+              "lng": -17.2003826197085
+            },
+            "southwest": {
+              "lat": 32.7510394697085,
+              "lng": -17.20308058029151
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJaRmPd2RTYAwRbtPTiubaoCo",
+        "plus_code": {
+          "compound_code": "QQ2X+X8 Prazeres, Portugal",
+          "global_code": "8C44QQ2X+X8"
+        },
+        "types": [
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

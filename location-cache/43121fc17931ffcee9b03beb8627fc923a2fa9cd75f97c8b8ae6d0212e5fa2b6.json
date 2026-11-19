@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "quarteira, faro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Quarteira",
+            "short_name": "Quarteira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Quarteira",
+            "short_name": "Quarteira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Quarteira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1186831,
+              "lng": -8.048443899999999
+            },
+            "southwest": {
+              "lat": 37.0516001,
+              "lng": -8.1609341
+            }
+          },
+          "location": {
+            "lat": 37.0674462,
+            "lng": -8.0996466
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1186831,
+              "lng": -8.048443899999999
+            },
+            "southwest": {
+              "lat": 37.0516001,
+              "lng": -8.1609341
+            }
+          }
+        },
+        "place_id": "ChIJC60kD6a1Gg0RCTqgrRz4hoQ",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Quarteira",
+            "short_name": "Quarteira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Quarteira",
+            "short_name": "Quarteira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Quarteira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.1186831,
+              "lng": -8.048443899999999
+            },
+            "southwest": {
+              "lat": 37.0516001,
+              "lng": -8.1609341
+            }
+          },
+          "location": {
+            "lat": 37.0674543,
+            "lng": -8.0996497
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.1186831,
+              "lng": -8.048443899999999
+            },
+            "southwest": {
+              "lat": 37.0516001,
+              "lng": -8.1609341
+            }
+          }
+        },
+        "place_id": "ChIJnZ0acaW1Gg0RgQtsUJaiAMU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cantanhede, coimbra",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cantanhede",
+            "short_name": "Cantanhede",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Cantanhede e Pocariça",
+            "short_name": "União das freguesias de Cantanhede e Pocariça",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cantanhede",
+            "short_name": "Cantanhede",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cantanhede, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3830697,
+              "lng": -8.5533038
+            },
+            "southwest": {
+              "lat": 40.3082936,
+              "lng": -8.682979500000002
+            }
+          },
+          "location": {
+            "lat": 40.347032,
+            "lng": -8.5934416
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3830697,
+              "lng": -8.5533038
+            },
+            "southwest": {
+              "lat": 40.3082936,
+              "lng": -8.682979500000002
+            }
+          }
+        },
+        "place_id": "ChIJpe-2ivysIw0RzxtD_MRsCXQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

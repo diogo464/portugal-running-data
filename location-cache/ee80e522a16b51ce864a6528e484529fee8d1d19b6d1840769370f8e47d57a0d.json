@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "tramagal, abrantes",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tramagal",
+            "short_name": "Tramagal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Tramagal",
+            "short_name": "Tramagal",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Abrantes",
+            "short_name": "Abrantes",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tramagal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4753231,
+              "lng": -8.2219053
+            },
+            "southwest": {
+              "lat": 39.4111447,
+              "lng": -8.2972491
+            }
+          },
+          "location": {
+            "lat": 39.4516253,
+            "lng": -8.2541155
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4753231,
+              "lng": -8.2219053
+            },
+            "southwest": {
+              "lat": 39.4111447,
+              "lng": -8.2972491
+            }
+          }
+        },
+        "place_id": "ChIJ017BkchuGA0RY5crHxTQuK4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

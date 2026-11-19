@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mealhada, aveiro",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mealhada",
+            "short_name": "Mealhada",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias da Mealhada, Ventosa do Bairro e Antes",
+            "short_name": "União das freguesias da Mealhada, Ventosa do Bairro e Antes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mealhada",
+            "short_name": "Mealhada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mealhada, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4010051,
+              "lng": -8.421534099999999
+            },
+            "southwest": {
+              "lat": 40.3631428,
+              "lng": -8.463567099999999
+            }
+          },
+          "location": {
+            "lat": 40.3807921,
+            "lng": -8.449581400000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4010051,
+              "lng": -8.421534099999999
+            },
+            "southwest": {
+              "lat": 40.3631428,
+              "lng": -8.463567099999999
+            }
+          }
+        },
+        "place_id": "ChIJR-YCNuIAIw0RTR84g-Gs3OI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Mealhada",
+            "short_name": "Mealhada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mealhada, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.41638,
+              "lng": -8.3537575
+            },
+            "southwest": {
+              "lat": 40.2788093,
+              "lng": -8.5299534
+            }
+          },
+          "location": {
+            "lat": 40.3561855,
+            "lng": -8.4513272
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.41638,
+              "lng": -8.3537575
+            },
+            "southwest": {
+              "lat": 40.2788093,
+              "lng": -8.5299534
+            }
+          }
+        },
+        "place_id": "ChIJxX_CvkoAIw0RAC6Q5L3rAAQ",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

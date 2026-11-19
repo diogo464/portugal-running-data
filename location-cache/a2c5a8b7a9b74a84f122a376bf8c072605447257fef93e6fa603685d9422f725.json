@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "almeirim, santarém",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Almeirim",
+            "short_name": "Almeirim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almeirim",
+            "short_name": "Almeirim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almeirim",
+            "short_name": "Almeirim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Almeirim, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.24398190000001,
+              "lng": -8.5713432
+            },
+            "southwest": {
+              "lat": 39.136996,
+              "lng": -8.6869388
+            }
+          },
+          "location": {
+            "lat": 39.1866664,
+            "lng": -8.638059799999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.24398190000001,
+              "lng": -8.5713432
+            },
+            "southwest": {
+              "lat": 39.136996,
+              "lng": -8.6869388
+            }
+          }
+        },
+        "place_id": "ChIJuSj5P0PwGA0RYP6Q5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
