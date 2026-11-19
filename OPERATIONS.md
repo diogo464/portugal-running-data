@@ -91,8 +91,11 @@ In the infrastructure repository:
 - `kubernetes/jobs/portugal-running.sh` installs Python dependencies into a venv,
   runs the new pipeline, and checkpoints completed events plus the paid geocoding
   cache to Git even when a later event fails. A failed run never deploys a calendar.
-  Website build/deployment is also disabled by default, pending the user's calendar
-  update; explicitly set `PORTUGAL_RUNNING_BUILD_CALENDAR=1` to enable it later.
+  The daily CronJob explicitly opts into the redesigned website with
+  `PORTUGAL_RUNNING_BUILD_CALENDAR=1` and `PORTUGAL_RUNNING_CALENDAR_BRANCH=redesign-html-data`.
+  A release requires a complete pass (even a missing event page blocks deployment).
+  It builds the exact data commit pushed by that run, then verifies the served
+  `events.json` checksum on `prod`. Unset the opt-in or set it to `0` for scraper-only mode.
 - The default VM configuration is `cx23` / `hel1`, configurable through
   `HCLOUD_SERVER_TYPE` / `HCLOUD_LOCATION`. Set `PORTUGAL_RUNNING_SSH_HOST` to use an
   existing verified SSH host instead. Dependency installation and Git require

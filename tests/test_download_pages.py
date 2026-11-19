@@ -60,7 +60,7 @@ class DownloadPagesTests(unittest.TestCase):
         return {str(p.relative_to(self.root)): p.read_bytes() for p in self.root.rglob("*") if p.is_file()}
 
     def args(self, **overrides):
-        values = {"sitemap": SITEMAP, "events_dir": self.root, "cache_dir": self.base / "cache", "event": None, "dry_run": False, "force": False}
+        values = {"sitemap": SITEMAP, "events_dir": self.root, "cache_dir": self.base / "cache", "event": None, "dry_run": False, "force": False, "require_complete": False}
         return SimpleNamespace(**(values | overrides))
 
     def test_sitemap_dates_and_safe_slugs_are_preserved(self):
@@ -361,6 +361,9 @@ class DownloadPagesTests(unittest.TestCase):
         self.assertFalse((self.root / "missing").exists())
         self.assertEqual((self.root / "present" / "lastmod").read_text(), NEW)
         self.assertIn("missing pages 1", output.getvalue())
+        with patch.object(download, "fetch_document", return_value=body), patch.object(download, "build_event", side_effect=build), contextlib.redirect_stdout(io.StringIO()), self.assertRaisesRegex(ValueError, "Cannot release calendar"):
+            download.run(self.args(require_complete=True), MagicMock())
+        self.assertEqual((self.root / "present" / "lastmod").read_text(), NEW)
 
     def test_sitemap_404_is_fatal_and_its_body_is_not_read_or_saved(self):
         response = MagicMock(status=404)

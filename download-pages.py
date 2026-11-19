@@ -284,6 +284,8 @@ def run(args, client):
         print(f"{label}: {event.slug}", flush=True)
     print(f"Updated {updated}; skipped {skipped}; missing pages {not_found}; HTTP requests {client.requests}; "
           f"geocoding cache hits {geocoder.cache_hits}; Google API requests {geocoder.api_requests}.")
+    if args.require_complete and not_found:
+        raise ValueError(f"Cannot release calendar: {not_found} sitemap event page(s) returned 404")
 
 
 def main():
@@ -296,6 +298,7 @@ def main():
     parser.add_argument("--timeout", type=float, default=30.0)
     parser.add_argument("--event", action="append", help="Process only this sitemap slug (repeatable)")
     parser.add_argument("--force", action="store_true", help="Refresh even when lastmod is unchanged")
+    parser.add_argument("--require-complete", action="store_true", help="Fail after the pass if any sitemap event page was missing")
     parser.add_argument("--dry-run", action="store_true", help="Fetch/validate sitemap and show a plan; do not write files")
     args = parser.parse_args()
     if not math.isfinite(args.interval) or args.interval < 1 or not math.isfinite(args.timeout) or args.timeout <= 0:
