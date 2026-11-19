@@ -215,15 +215,18 @@ def parse_pricing_condition(value: str, reference: date | None, *, name: str | N
     condition = normalized(value)
     boundary = re.fullmatch(r"(ate|apos) (.+)", condition)
     date_range = re.fullmatch(r"(.+?) a (.+)", condition)
-    label_boundary = re.fullmatch(r"(ate|apos) (.+)", normalized(name)) if name else None
+    label_core, _ = pricing_label_core(name)
+    label_text = label_core or (normalized(name) if name else "")
+    label_boundary = re.fullmatch(r"(ate|apos) (.+)", label_text)
+    label_range = re.fullmatch(r"(.+?) a (.+)", label_core) if label_core and not label_boundary else None
     if boundary:
         key = "until" if boundary[1] == "ate" else "after"
         result = {key: parse_portuguese_date(boundary[2], reference, deadline=True)}
     elif date_range:
         result = parse_pricing_range(date_range[1], date_range[2], reference)
-    elif label_boundary:
-        # E.g. 'Até 18 de Outubro: ... (18/10/2026)' has an explicit inclusive cutoff.
-        key = "until" if label_boundary[1] == "ate" else "after"
+    elif label_boundary or label_range:
+        # A bare note date repeats the labelled cutoff (or the end of a labelled range).
+        key = "after" if label_boundary and label_boundary[1] == "apos" else "until"
         result = {key: parse_portuguese_date(value, reference, deadline=True)}
     else:
         raise ValueError(f"Unsupported pricing condition: {value!r}")
@@ -234,11 +237,20 @@ def parse_pricing_condition(value: str, reference: date | None, *, name: str | N
         label_date = parse_portuguese_date(label_boundary[2], date.fromisoformat(result[key]), deadline=True)
         if label_date != result[key]:
             raise ValueError(f"Conflicting pricing dates: {name!r} and {value!r}")
+    elif label_range:
+        if "after" in result and not result.get("after_inclusive"):
+            raise ValueError(f"Conflicting pricing cutoff: {name!r} and {value!r}")
+        anchor = date.fromisoformat(result["until"])
+        bounds = parse_pricing_range(label_range[1], label_range[2], anchor)
+        for key in ("after", "until"):
+            if key in result and result[key] != bounds[key]:
+                raise ValueError(f"Conflicting pricing dates: {name!r} and {value!r}")
+        result = bounds
     return result
 
 
 def split_pricing_label(value: str) -> tuple[str | None, str]:
-    """Separate an optional phase label without splitting colons in price notes."""
+    """Separate an optional phase label without splitting note or clock colons."""
     depth = 0
     for index, character in enumerate(value):
         if character == "(":
@@ -246,6 +258,8 @@ def split_pricing_label(value: str) -> tuple[str | None, str]:
         elif character == ")":
             depth -= 1
         elif character == ":" and depth == 0:
+            if re.search(r"\b(?:as|pelas) \d+$", normalized(value[:index])) and re.match(r"\d", value[index + 1:]):
+                continue  # Clock precision in a cutoff label is not the price separator.
             return value[:index].strip(), value[index + 1:].strip()
     return None, value.strip()
 
@@ -294,8 +308,8 @@ def has_calendar_condition(value: str, name: str | None) -> bool:
         return looks_like_calendar_date(re.sub(r"^de\s+", "", start)) or looks_like_calendar_date(end)
     if condition.startswith("a ") and looks_like_calendar_date(condition[2:]):
         return True  # An incomplete explicit range is invalid, not an undated offer.
-    label = re.fullmatch(r"(?:ate|apos) (.+)", normalized(name)) if name else None
-    return bool(label and looks_like_calendar_date(label[1]) and looks_like_calendar_date(condition))
+    label_core, _ = pricing_label_core(name)
+    return bool(label_core and looks_like_calendar_date(condition))
 
 
 def pricing_date_prefix(value: str, *, shared_day: bool = False) -> tuple[str, str]:
@@ -309,9 +323,11 @@ def pricing_date_prefix(value: str, *, shared_day: bool = False) -> tuple[str, s
     suffix = value[match.end():].strip()
     if suffix == "a" or re.match(r"a \d", suffix):
         raise ValueError(f"Incomplete or ambiguous pricing range: {value!r}")
-    clock = re.match(r"(?:as|pelas) (\d{1,2}[:h]\d{2})", suffix)
-    if clock:
-        parse_start_time(clock[1])  # Invalid explicit times must not become opaque notes.
+    if re.fullmatch(r"(?:as|pelas) \d{1,2}", suffix):
+        raise ValueError(f"Incomplete pricing time: {value!r}")
+    for clock in re.finditer(r"\b(?:as|pelas) (\d+(?::\d+|h\d*))", suffix):
+        # Validate hours-only precision too, without publishing an invented time.
+        parse_start_time(clock[1] + "00" if clock[1].endswith("h") else clock[1])
     return match[0], suffix
 
 
@@ -331,6 +347,27 @@ def pricing_condition_core(value: str) -> tuple[str, bool]:
     return day, bool(suffix)
 
 
+def pricing_label_core(name: str | None) -> tuple[str | None, bool]:
+    """Recognize a leading cutoff/range without discarding the full source label."""
+    if not name:
+        return None, False
+    value = normalized(name)
+    cutoff = re.fullmatch(r"(?:ate|apos) (.+)", value)
+    if cutoff:
+        if not looks_like_calendar_date(cutoff[1]):
+            return None, False
+    else:
+        date_range = re.fullmatch(r"(.+?) a (.*)", value)
+        if date_range is None:
+            return None, False
+        start = re.sub(r"^de\s+", "", date_range[1])
+        if not (looks_like_calendar_date(start) or re.fullmatch(r"\d{1,2}", start)):
+            return None, False
+        if not (looks_like_calendar_date(start) or looks_like_calendar_date(date_range[2])):
+            return None, False
+    return pricing_condition_core(value)
+
+
 def parse_pricing_phase(value: str, reference: date | None) -> dict[str, Any]:
     """Parse explicit calendar windows; otherwise retain the entire price/note."""
     trailing_pricing_note(value.strip())  # Validate parentheses in the label too.
@@ -339,21 +376,21 @@ def parse_pricing_phase(value: str, reference: date | None) -> dict[str, Any]:
     price, note = trailing_pricing_note(price_text)
     if not price_text:
         raise ValueError(f"Empty pricing text: {value!r}")
+    label_core, label_has_extra_text = pricing_label_core(name)
     if note is not None and has_calendar_condition(note, name):
         if not price:
             raise ValueError(f"Empty pricing text: {value!r}")
         core, has_extra_text = pricing_condition_core(note)
         condition = parse_pricing_condition(core, reference, name=name)
-        if not has_extra_text:
+        if not has_extra_text and not label_has_extra_text:
             return {"name": name, "price": price, **condition}
         # A day-only boundary cannot express all qualifiers/time precision. Keep all text.
         return {"name": name, "price": price_text, "until": None, "after": None}
-    # Validate a calendar cutoff in the label even when the note is non-temporal.
-    label = re.fullmatch(r"(ate|apos) (.+)", normalized(name)) if name else None
-    if label and looks_like_calendar_date(label[2]):
-        cutoff = parse_portuguese_date(label[2], reference, deadline=True)
-        if note is None:
-            return {"name": name, "price": price_text, "until" if label[1] == "ate" else "after": cutoff}
+    # Validate a labelled calendar window even when the note is non-temporal/absent.
+    if label_core:
+        condition = parse_pricing_condition(label_core, reference)
+        if note is None and not label_has_extra_text:
+            return {"name": name, "price": price_text, **condition}
     return {"name": name, "price": price_text, "until": None, "after": None}
 
 

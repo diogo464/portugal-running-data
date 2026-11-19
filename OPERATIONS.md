@@ -141,7 +141,10 @@ entry-limit annotation now have parser support and regression tests. Independent
 API checks confirmed that run's VM and primary IPv4 were both deleted. A second
 manual run passed that event, skipped the 30 completed records, updated 20 more,
 and pushed another checkpoint. It stopped on Corrida Sporting's pricing label
-`30 de setembro — kit 1 (sócios / não sócios)`, which still needs parser support.
+`30 de setembro — kit 1 (sócios / não sócios)`. Qualified cutoff/range labels now
+have parser support: the saved Sporting page passes with all three subevents and
+nine price phases preserved, alongside regression checks for invalid/conflicting
+dates and times. This fix was verified offline; the live job has not been rerun.
 Its VM was deleted; no managed proxy VMs or newly allocated primary IPs remained.
 All 50 completion stamps pass the updater's completeness checks. The hourly
 cleanup also ran successfully at 11:17 UTC, independently of the manual check.

@@ -114,6 +114,106 @@ class SubeventTests(unittest.TestCase):
             with self.subTest(row=row), self.assertRaisesRegex(ValueError, "Conflicting pricing"):
                 parse_pricing_phase(row, None)
 
+    def test_sporting_fixture_preserves_all_races_and_qualified_prices(self):
+        fixture = Path(__file__).parent / "fixtures/corrida-sporting-subevents.html"
+        races = extract.extract_event(fixture.read_text(encoding="utf-8"))["subevents"]
+        self.assertEqual([r["name"] for r in races], [
+            "Corrida Sporting 10K (Lotação Esgotada) (10 km)",
+            "Caminhada Família Leonina 4K (Lotação Esgotada) (4 km)",
+            "Corrida Jubas — Crianças (Lotação Esgotada) (300m a 1000m)",
+        ])
+        self.assertEqual([r["date"] for r in races], ["2026-11-15", "2026-11-15", "2026-11-14"])
+        self.assertEqual([r["time"] for r in races], ["10:15", "09:15", "16:00"])
+        names = [
+            "Até 30 de Setembro — Kit 1 (Sócios / Não Sócios)",
+            "1 a 15 de Outubro — Kit 1 (Sócios / Não Sócios)",
+            "16 de Outubro a 1 de Novembro — Kit 1 (Sócios / Não Sócios)",
+            "2 a 14 de Novembro — Kit 1 (Sócios / Não Sócios — Esgotado)",
+        ]
+        prices = [
+            ["17.00 € / 19.00 € (30/09/2026)", "19.00 € / 21.00 € (15/10/2026)",
+             "21.00 € / 23.00 € (01/11/2026)", "23.00 € / 25.00 € (14/11/2026)"],
+            ["13.00 € / 15.00 € (30/09/2026)", "15.00 € / 17.00 € (15/10/2026)",
+             "17.00 € / 19.00 € (01/11/2026)", "19.00 € / 21.00 € (14/11/2026)"],
+        ]
+        for race, amounts in zip(races[:2], prices):
+            self.assertEqual(race["pricing"], [
+                {"name": name, "price": price, "until": None, "after": None}
+                for name, price in zip(names, amounts)
+            ])
+        self.assertEqual(races[2]["pricing"], [{
+            "name": "Inscrição Única — Bambis, Benjamins A/B e Infantis (Esgotado)",
+            "price": "8.00 € (14/11/2026)", "until": None, "after": None,
+        }])
+
+    def test_qualified_calendar_labels_keep_all_text_with_null_boundaries(self):
+        for name, price, reference in (
+            ("Até 30 de Setembro — Kit 1 (Sócios / Não Sócios)", "17 € (30/09/2026)", None),
+            ("Após 30 de Setembro — Kit 1", "19 € (após 30/09/2026)", None),
+            ("1 a 15 de Outubro — Kit 1", "19 € (15/10/2026)", None),
+            ("15/12 a 15/01 — Kit 1", "19 € (15/01/2027)", None),
+            ("Até 30/09/2026 — Kit 1", "17 €", None),
+            ("Até 30/09/2026 — Kit 1", "17 € (inclui seguro)", None),
+            ("1 a 15/10/2026 — Kit 1", "19 €", None),
+            ("1 a 15/10/2026 — Kit 1", "19 € (inclui seguro)", None),
+            ("Até 30 de Setembro — Kit 1 às 23:59", "17 € (30/09/2026)", None),
+            ("Até 30 de Setembro (às 23:59) — Kit 1", "17 € (30/09/2026)", None),
+            ("Até 30 de Setembro — Kit 1 às 23h", "17 € (30/09/2026)", None),
+        ):
+            with self.subTest(name=name, price=price):
+                self.assertEqual(parse_pricing_phase(f"{name}: {price}", reference), {
+                    "name": name, "price": price, "until": None, "after": None,
+                })
+
+    def test_plain_range_labels_keep_structured_inclusive_boundaries(self):
+        for price in ("19 €", "19 € (15/10/2026)", "19 € (até 15/10/2026)"):
+            with self.subTest(price=price):
+                self.assertEqual(parse_pricing_phase("1 a 15 de Outubro: " + price, date(2026, 11, 15)), {
+                    "name": "1 a 15 de Outubro", "price": "19 €",
+                    "after": "2026-10-01", "until": "2026-10-15", "after_inclusive": True,
+                })
+        phase = parse_pricing_phase("1 a 15 de Outubro: 19 € (01/10 a 15/10/2026)", None)
+        self.assertEqual(phase["after"], "2026-10-01")
+        self.assertEqual(phase["until"], "2026-10-15")
+
+    def test_qualified_calendar_labels_still_reject_conflicting_conditions(self):
+        for row in (
+            "Até 30 de Setembro — Kit 1: 17 € (29/09/2026)",
+            "Até 30 de Setembro — Kit 1: 17 € (após 30/09/2026)",
+            "Até 30/09/2025 — Kit 1: 17 € (30/09/2026)",
+            "Após 30 de Setembro — Kit 1: 17 € (30/09/2026 a 01/10/2026)",
+            "1 a 15 de Outubro — Kit 1: 19 € (14/10/2026)",
+            "1 a 15 de Outubro — Kit 1: 19 € (02/10/2026 a 15/10/2026)",
+            "1 a 15 de Outubro — Kit 1: 19 € (após 01/10/2026)",
+        ):
+            with self.subTest(row=row), self.assertRaisesRegex(ValueError, "Conflicting pricing"):
+                parse_pricing_phase(row, None)
+
+    def test_qualified_labels_do_not_hide_invalid_dates_times_or_missing_context(self):
+        for label in (
+            "Até 31/02/2026 — Kit 1", "Até 30 de Foo de 2026 — Kit 1",
+            "16 a 15/10/2026 — Kit 1", "31/11/2026 a 01/12/2026 — Kit 1",
+            "Até 30 de Setembro — Kit 1 às 25:00",
+            "Até 30 de Setembro (às 25:00) — Kit 1",
+            "Até 30 de Setembro — Kit 1 às 23:70",
+            "Até 30 de Setembro — Kit 1 às 123:00",
+            "Até 30 de Setembro — Kit 1 às 23:599",
+            "Até 30 de Setembro — Kit 1 às 25h",
+        ):
+            for price in ("17 €", "17 € (inclui seguro)", "17 € (30/09/2026)"):
+                with self.subTest(label=label, price=price), self.assertRaises(ValueError):
+                    parse_pricing_phase(f"{label}: {price}", date(2026, 11, 15))
+        with self.assertRaisesRegex(ValueError, "no year"):
+            parse_pricing_phase("Até 30 de Setembro — Kit 1: 17 €", None)
+        with self.assertRaisesRegex(ValueError, "Empty pricing"):
+            parse_pricing_phase("Até 30 de Setembro — Kit 1: (30/09/2026)", None)
+
+    def test_non_calendar_range_labels_and_price_colons_are_not_dates_or_clocks(self):
+        for name in ("1 a 15 atletas", "Atletas dos 10 a 15 anos", "Fase 1"):
+            self.assertEqual(parse_pricing_phase(f"{name}:10 €", None), {
+                "name": name, "price": "10 €", "until": None, "after": None,
+            })
+
     def test_empty_price_still_raises_but_absent_labels_are_null(self):
         self.assertEqual(parse_pricing_phase(": 16 €", None), {"name": None, "price": "16 €", "until": None, "after": None})
         for row in ("Fase: (até 20/11/2026)", "Fase:", "(até 20/11/2026)"):

@@ -151,9 +151,16 @@ for start dates/times. Unrecognized formats still raise.
   Explicit pairs such as `11 e 13 Dez` also add `dates`, containing exactly those
   two days, not invented intermediate dates. Yearless race ranges use the parent
   event year and can cross New Year; pricing's deadline-year rule does not apply.
-- A date condition with extra qualifiers or clock precision retains the complete
-  price text and null boundaries, instead of discarding that information to fit a
-  day-only cutoff. Its explicit dates/times and label consistency are still checked.
+- A date condition with extra qualifiers or clock precision, including qualifiers
+  in the phase label, retains the complete name and price text with null boundaries.
+  For example, `Até 30 de Setembro — Kit 1 (Sócios / Não Sócios):
+  17.00 € / 19.00 € (30/09/2026)` preserves both member/non-member prices and the
+  parenthesized date; the kit/eligibility conditions are not reduced to a day-only
+  cutoff. Explicit dates/times and label consistency are still checked.
+- A leading calendar range in a label is validated too. A bare note date must
+  agree with its end; explicit note ranges must agree with both endpoints.
+  Unqualified range labels can supply inclusive structured boundaries, while
+  qualified labels retain all text and null boundaries as above.
   Complex schedules, malformed dates/times, and contradictory cutoffs still raise.
 - The CLI stops at the first error. That page’s old JSON remains untouched and
   subsequent pages are not processed; successful earlier writes are retained.
