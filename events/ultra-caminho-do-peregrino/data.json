@@ -7,6 +7,28 @@
   "date_start": "2027-09-03",
   "date_end": "2027-09-03",
   "description": "O Ultra Caminho do Peregrino 2027 (2ª edição) realiza-se entre os dias 3 e 5 de setembro de 2027, com partida oficial às 10:00 de sexta-feira (3 de setembro) em Barcelos (distrito de Braga) e chegada à imponente Catedral de Santiago de Compostela (Espanha). Organizada pela Fundista – Agência de Marketing Desportivo, esta prova de ultra-endurance percorre aproximadamente 188 km a 190 km em regime non-stop e semi-autonomia ao longo do histórico Caminho Português Central, num desafio exclusivo limitado a 40 vagas.\n\nCom partida em Barcelos, cidade de forte identidade jacobeia, o trajeto segue as tradicionais setas amarelas e o track oficial GPS por localidades emblemáticas como Balugães, Ponte de Lima, Rubiães, Valença, O Porriño, Redondela, Pontevedra, Caldas de Reis e Padrón até à meta em Santiago de Compostela. Os atletas dispõem de um tempo limite global de 48 horas (até às 10:00 de domingo, 5 de setembro), com barreiras horárias intermédias às 16 horas de prova em Valença (sábado às 02:00) e às 31 horas em Pontevedra (sábado às 17:00). Podes planear os teus ritmos na nossa Calculadora de Pace e consultar mais desafios de Trail Running em Portugal ou o calendário de corridas em Braga.\n\nA logística de apoio ao atleta inclui postos de abastecimento líquidos e sólidos ao longo do Caminho (com sopa e bebidas quentes), transporte de três sacos de apoio pessoal (drop bags até 3 kg para Valença, Pontevedra e Santiago de Compostela), áreas de banho, descanso, massagens, assistência de enfermagem, monitorização por geolocalizador GPS em tempo real e transporte faseado de regresso de Santiago de Compostela para Barcelos.",
+  "faq": [
+    {
+      "question": "Quando e onde é dada a partida do Ultra Caminho do Peregrino 2027?",
+      "answer": "A partida do Ultra Caminho do Peregrino 2027 realiza-se na sexta-feira, 3 de setembro de 2027, às 10:00, em Barcelos (distrito de Braga). O secretariado funciona nos dias 2 e 3 de setembro (das 08:00 às 09:30 de sexta-feira), seguindo-se o briefing técnico às 09:30."
+    },
+    {
+      "question": "Qual é a distância, o tempo limite e as barreiras horárias da prova?",
+      "answer": "O percurso tem uma extensão aproximada de 188 km a 190 km em formato non-stop até à Catedral de Santiago de Compostela, com um tempo limite global de 48 horas (encerramento no domingo, 5 de setembro, às 10:00). Existem duas barreiras horárias intermédias obrigatórias: Valença às 02:00 de sábado (16 horas de prova) e Pontevedra às 17:00 de sábado (31 horas de prova)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição no Ultra Caminho do Peregrino 2027?",
+      "answer": "As inscrições estão limitadas a 40 vagas (mínimo de 30 atletas, maiores de 18 anos) e decorrem até 31 de julho de 2027 em quatro fases: 1ª Fase (até 20 de setembro de 2026) por 160,00 €; 2ª Fase (21 de setembro a 31 de dezembro de 2026) por 180,00 €; 3ª Fase (1 de janeiro a 31 de maio de 2027) por 210,00 €; e 4ª Fase (1 de junho a 31 de julho de 2027) por 250,00 €, podendo ser solicitado o pagamento em duas prestações."
+    },
+    {
+      "question": "O que está incluído na inscrição e como funcionam os sacos de apoio (drop bags)?",
+      "answer": "A inscrição inclui dorsal, t-shirt, ofertas alusivas ao evento, seguro de acidentes pessoais, medalha e kit finisher, abastecimentos líquidos e sólidos, apoio de enfermagem, banhos, massagens, geolocalizador GPS e transporte faseado de regresso de Santiago de Compostela para Barcelos. Cada atleta recebe ainda três sacos extra (máximo de 3 kg cada) transportados pela organização para Valença, Pontevedra e Santiago de Compostela."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido aos atletas?",
+      "answer": "É obrigatório transportar mochila ou bolsa com reservatório de líquidos de pelo menos 1500 ml e recipiente próprio (não há copos nem garrafas plásticas nos abastecimentos), relógio/aparelho GPS com autonomia para toda a prova (mínimo 10.000 pontos) e baterias de reserva, reserva alimentar mínima recomendada de 1000 kcal, dois sistemas de iluminação com baterias suplentes, manta térmica de sobrevivência, impermeável, apito, telemóvel ligado com som, dorsal visível e o geolocalizador GPS entregue pela organização."
+    }
+  ],
   "short_description": "O Ultra Caminho do Peregrino 2027 realiza-se de 3 a 5 de setembro entre Barcelos e Santiago de Compostela (190 km non-stop). Consulta o guia e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-ultra-caminho-do-peregrino-1.webp",
   "images": [
@@ -38,6 +60,42 @@
   "results_url": null,
   "regulations_url": "https://ucperegrino.pt/?download_id=304",
   "modified_at": "2026-11-11T07:55:59+00:00",
+  "subevents": [
+    {
+      "name": "Ultra Caminho do Peregrino (Barcelos – Santiago de Compostela)",
+      "date": "2027-09-03",
+      "date_end": "2027-09-05",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "160.00 €",
+          "until": "2026-09-20"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "180.00 €",
+          "after": "2026-09-21",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "210.00 €",
+          "after": "2027-01-01",
+          "until": "2027-05-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "250.00 €",
+          "after": "2027-06-01",
+          "until": "2027-07-31",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.5325125,
     "longitude": -8.6189216

@@ -23,8 +23,8 @@ uv run --no-project --with-requirements requirements.txt \
 
 Use `--event SLUG` for a pilot, or `--dry-run` to fetch only the sitemap and print
 a plan. An unchanged completed event is skipped. Fresh builds replace the entire
-event directory only after all required stages finish (recorded asset 404s and
-unreadable PDFs are accepted outcomes). Failed fresh HTML is retained in a
+event directory only after all required stages finish (recorded asset 404s are
+accepted, and regulation contents are saved as-is). Failed fresh HTML is retained in a
 reported temporary snapshot; the old event remains untouched.
 
 ## Ephemeral Hetzner VM — billable
@@ -166,6 +166,26 @@ The coordinator was paused before regulations while this was corrected; the imag
 command had already completed. Rechecks skipped all 427 coordinate records and
 all 499 image outcomes without network access. The existing SSH proxy was used;
 no VM was allocated. The full run was not a successful complete extraction.
+
+The subsequent policy update preserves start times as free text (including
+AXtrail's qualified start), leaving interpretation to consumers. Regulations are
+now archived byte-for-byte, including unreadable HTML and bad PDFs, rather than
+rejected for content. Legacy PDF-rejection markers no longer satisfy completeness
+or suppress a new download. Transport failures, size limits, and image/metadata
+validation remain enforced. AXtrail, Corrida Fim da Europa, and Vortex were
+regenerated with free-text starts. The next regulation pass saved 28 raw documents,
+including the previously unreadable HTML, then stopped on a real connection error
+at `last-man-standing`. Targeted migration saved the remaining three previously
+rejected PDFs. All seven legacy rejection markers are now gone, all 50 existing
+completion stamps remain valid, and no VM was allocated.
+
+The next offline refresh regenerated all 2,599 saved pages after the date,
+pricing, results-only, regulation-link and description fixes. All metadata
+matched an independent re-extraction. Of those pages, 818 had FAQs (4,054
+question/answer pairs); all 428 existing coordinate values were preserved.
+The offline pass did not write `lastmod` or imply successful enrichment. The
+New York Marathon qualifier page subsequently downloaded through the existing
+proxy using cookies scoped to same-origin redirects within that single download.
 
 A successful complete main-dataset sync has not yet been verified. Strict source
 errors still stop the scraper; do not confuse a successful cleanup/pilot or a

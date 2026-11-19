@@ -7,6 +7,32 @@
   "date_start": "2026-11-29",
   "date_end": "2026-11-29",
   "description": "A IV Corrida de Macieira – Lousada 2026 realiza-se no dia 29 de Novembro de 2026 (Domingo), com partida agendada para as 10:00 no Largo de São Gonçalo em Macieira, concelho de Lousada, distrito do Porto. Esta prova de atletismo de estrada reúne corredores e entusiastas num circuito rápido e acolhedor.\n\nO evento conta com a distância oficial de 10 km (10.000 metros), devidamente aferida em piso de asfalto com partida e chegada no Largo de São Gonçalo. A organização assegura postos de abastecimento, controlo de tempos com cronometragem eletrónica, apoio médico ao longo do percurso e lembrança comemorativa a todos os atletas que concluírem a prova.\n\nA realização está a cargo da AMA – Macieira Atletismo, com o apoio da Câmara Municipal de Lousada, da Junta de Freguesia de Macieira e da Associação de Atletismo do Porto, garantindo qualidade técnica e segurança aos participantes.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a IV Corrida de Macieira – Lousada 2026?",
+      "answer": "O evento realiza-se no dia 29 de Novembro de 2026 (Domingo) com partida às 10:00 no Largo de São Gonçalo em Macieira, Lousada."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis na prova?",
+      "answer": "O evento dispõe da prova competitiva de Corrida de 10 km (10.000 metros)."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial em https://www.queroir.pt/evento/iv-corrida-de-macieira-lousada."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A organização técnica e logística está a cargo da AMA – Macieira Atletismo, com o apoio do Município de Lousada."
+    },
+    {
+      "question": "O que inclui a inscrição e que serviços estão disponíveis?",
+      "answer": "A inscrição assegura dorsal oficial, seguro desportivo, abastecimentos ao longo do percurso e na meta, apoio médico e lembrança exclusiva a todos os finalistas."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento oficial detalhado em PDF pode ser consultado através da ligação oficial indicada nesta página."
+    }
+  ],
   "short_description": "A IV Corrida de Macieira - Lousada 2026 realiza-se a 29 de Novembro. Consulta o percurso de 10 km, horários, preços e garante o teu dorsal oficial online!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-de-macieira-lousada.webp",
   "images": [
@@ -39,6 +65,33 @@
   "results_url": null,
   "regulations_url": "https://www.queroir.pt/ficheiros/2021/regulamento-12.pdf",
   "modified_at": "2026-11-11T07:41:05+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-11-29",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "7,50 €",
+          "until": "2026-11-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10,00 €",
+          "after": "2026-11-16",
+          "until": "2026-11-24",
+          "after_inclusive": true
+        },
+        {
+          "name": "No dia",
+          "price": "12,50 € (dia da prova)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.28721600000001,
     "longitude": -8.243039

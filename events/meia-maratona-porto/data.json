@@ -7,6 +7,32 @@
   "date_start": "2027-09-19",
   "date_end": "2027-09-19",
   "description": "A Hyundai Meia Maratona do Porto 2027 realiza-se no domingo, 19 de setembro de 2027, às 09:00, na cidade do Porto. Organizada pela Runporto com o apoio da Câmara Municipal do Porto, da Câmara Municipal de Vila Nova de Gaia e da Federação Portuguesa de Atletismo, a 20ª edição da prova reúne milhares de atletas nacionais e internacionais na distância oficial homologada de 21,097 km.\n\nCom partida e meta instaladas na Avenida de Dom Carlos I (junto ao Passeio Alegre e à Foz do Douro), o percurso desenvolve-se num traçado plano e rápido ao longo das duas margens do rio Douro, passando pela Avenida do Brasil, Ribeira do Porto, tabuleiro inferior da Ponte Luís I, Avenida de Diogo Leite e Avenida de Ramos Pinto em Vila Nova de Gaia, e Avenida Gustavo Eiffel. Para preparares o teu ritmo de prova, podes utilizar a nossa Calculadora de Pace e consultar a Tabela de Paces de Meia Maratona.\n\nOs participantes dispõem de um tempo limite de 3h00 para completar os 21,1 km, contando com postos de abastecimento a cada 5 km segundo as normas da World Athletics, serviço de guarda-roupa junto à partida/chegada, seguro desportivo, t-shirt técnica, medalha de finalista e diploma eletrónico num dos eventos de referência do calendário de corridas no Porto. Podes também recordar os vencedores (Owen Korir Kapkama e Naomi Chepngeno), tempos médios e estatísticas dos 10.040 finalistas nos Resultados Oficiais da Meia Maratona do Porto 2026.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a Hyundai Meia Maratona do Porto 2027?",
+      "answer": "A Hyundai Meia Maratona do Porto 2027 tem data oficial confirmada para o domingo, 19 de setembro de 2027, com partida às 09:00 na Avenida de Dom Carlos I, no Porto."
+    },
+    {
+      "question": "Onde se localizam a partida e a chegada e como é o percurso?",
+      "answer": "A partida e a meta situam-se na Avenida de Dom Carlos I (Passeio Alegre / Foz do Douro). O percurso de 21,097 km é plano e percorre a frente atlântica e ribeirinha do Porto e de Vila Nova de Gaia, atravessando o tabuleiro inferior da Ponte Luís I."
+    },
+    {
+      "question": "Qual é o tempo limite e a idade mínima de participação?",
+      "answer": "A prova de 21,097 km é aberta a atletas federados e não federados com pelo menos 18 anos à data da competição, dispondo de um tempo máximo de duração de 3 horas."
+    },
+    {
+      "question": "Quando abrem as inscrições e sai o regulamento oficial de 2027?",
+      "answer": "A data de 19 de setembro de 2027 já se encontra oficialmente anunciada no portal do evento. O regulamento de 2027 e as fases de preços serão publicados aquando da abertura oficial das inscrições em meiamaratonadoporto.com."
+    },
+    {
+      "question": "Como posso planear o meu ritmo para os 21,1 km no Porto?",
+      "answer": "Podes calcular os teus parciais por quilómetro através da Calculadora de Pace e consultar a Tabela de Paces de Meia Maratona do Portugal Running."
+    },
+    {
+      "question": "Onde posso consultar os resultados e classificações da edição de 2026?",
+      "answer": "Podes consultar os pódios completos, os tempos dos melhores atletas portugueses e o balanço estatístico dos 10.040 finalistas na página dedicada aos Resultados da Meia Maratona do Porto 2026 no Portugal Running."
+    }
+  ],
   "short_description": "Participa na Hyundai Meia Maratona do Porto 2027 a 19 de setembro. Corrida de 21,097 km na Avenida Dom Carlos I e margens do rio Douro. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/hyundai-meia-maratona-do-porto-2026.webp",
   "images": [
@@ -41,6 +67,19 @@
   "results_url": "https://www.portugalrunning.com/resultados-meia-maratona-do-porto-2026/",
   "regulations_url": null,
   "modified_at": "2026-11-11T07:56:04+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona (21,097 km) (21,1 km)",
+      "date": "2027-09-19",
+      "time": "09:00",
+      "pricing": [],
+      "schedule_notes": [
+        "⏱️ Limite: 3h00",
+        "💧 Abastecimentos: A partir do km 5, de 5 em 5 km, e na zona de meta",
+        "🎒 Material Obrigatório: Dorsal oficial visível ao peito com chip eletrónico codificado."
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.1476451,
     "longitude": -8.6720089

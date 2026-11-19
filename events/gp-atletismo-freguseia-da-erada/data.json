@@ -1,0 +1,122 @@
+{
+  "id": 60515,
+  "slug": "gp-atletismo-freguseia-da-erada",
+  "url": "https://www.portugalrunning.com/eventos/gp-atletismo-freguseia-da-erada/",
+  "title": "GP Atletismo Freguesia da Erada 2026",
+  "date": "2026-09-20",
+  "date_start": "2026-09-20",
+  "date_end": null,
+  "description": "O 5º Grande Prémio de Atletismo Freguesia da Erada 2026 realiza-se no domingo, 20 de Setembro de 2026, na encantadora vila da Erada, concelho da Covilhã, distrito de Castelo Branco. O evento é organizado pela Junta de Freguesia da Erada com a colaboração da Câmara Municipal da Covilhã, do Núcleo de Desporto da Filarmónica da Erada, suporte técnico da PTN – Eventos Desportivos e ajuizamento da Associação de Atletismo de Castelo Branco.\n\nCom concentração, partida e meta no Jardim Público da Erada, a jornada desportiva arranca às 09:40 com a PTN One Mile (1,6 km) para escalões jovens, seguida da Corrida da Pequenada Kids (350 m) às 10:00, da Caminhada de 7 km às 10:05 e da Corrida Principal de 9 km às 10:15. O percurso apresenta traçado misto (50% asfalto e 50% terra batida) nas encostas da Serra da Estrela, incluindo almoço convívio e oferta de leitão assado para as duas equipas mais numerosas.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o GP Atletismo Freguesia da Erada 2026?",
+      "answer": "A 5ª edição realiza-se no domingo, 20 de Setembro de 2026, com partidas e chegadas no Jardim Público da Erada, concelho da Covilhã."
+    },
+    {
+      "question": "Qual é o piso e formato da corrida principal?",
+      "answer": "A corrida de 9 km é disputada em piso misto, sendo 50% em asfalto e 50% em caminhos rurais de terra batida pelas encostas da freguesia."
+    },
+    {
+      "question": "O que inclui o valor da taxa de inscrição?",
+      "answer": "A inscrição na prova de 9 km inclui cronometragem por chip, dorsal, seguro, abastecimentos, prémios, lembranças de participação e o tradicional almoço convívio."
+    },
+    {
+      "question": "Existem prémios especiais para equipas?",
+      "answer": "Sim, além dos troféus coletivos para os primeiros lugares, as duas equipas mais numerosas que finalizarem as provas recebem como prémio especial um leitão assado."
+    },
+    {
+      "question": "Estão disponíveis balneários com duches?",
+      "answer": "Sim, todos os atletas têm acesso a balneários com banhos quentes masculinos e femininos nas instalações da Piscina da Erada."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do GP Atletismo Freguesia da Erada 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-gp-atletismo-freguseia-da-erada.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-gp-atletismo-freguseia-da-erada.webp"
+  ],
+  "categories": [
+    "10k",
+    "kids",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10",
+    "kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Junta de Freguesia da Erada / CM Covilhã / AA Castelo Branco",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Erada, Covilhã",
+    "street_address": null,
+    "locality": "Covilhã",
+    "region": "Castelo Branco",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://waitastart.com/gpatletismo-freguesia-da-erada-2026/",
+  "registration_url": null,
+  "results_url": "https://waitastart.com/gpatletismo-freguesia-da-erada-2026/",
+  "regulations_url": "https://waitastart.com/regulamentos/reg_gpa-erada26_v2.pdf",
+  "modified_at": "2026-10-19T11:04:11+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Principal 9K",
+      "date": "2026-09-20",
+      "time": "10:15",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "12.00 € (com almoço convívio e prémios incluídos)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 7K",
+      "date": "2026-09-20",
+      "time": "10:05",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "10.00 € (com almoço convívio)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "PTN One Mile Jovens (1.6K)",
+      "date": "2026-09-20",
+      "time": "09:40",
+      "pricing": [
+        {
+          "name": "Jovens (Inf/Inic/Juv)",
+          "price": "4.00 €",
+          "until": "2026-09-13"
+        }
+      ]
+    },
+    {
+      "name": "Corrida da Pequenada Kids",
+      "date": "2026-09-20",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Benjamins e Pequenada",
+          "price": "0.00 € (inscrição gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

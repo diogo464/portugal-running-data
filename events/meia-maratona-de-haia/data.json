@@ -7,6 +7,32 @@
   "date_start": "2027-03-14",
   "date_end": "2027-03-14",
   "description": "A Meia Maratona de Haia 2027 (51ª edição da histórica NN CPC Loop Den Haag – City-Pier-City Run) realiza-se no domingo, 14 de março de 2027, com partidas e chegadas centradas no Malieveld / Koningskade, em Haia, Países Baixos. Internacionalmente reconhecida pelo seu traçado ultrarrápido entre o centro da cidade e o paredão marítimo de Scheveningen, a prova já foi palco de recordes mundiais e nacionais neerlandeses.\n\nAlém da prova rainha de Meia Maratona (21,1 km), que parte às 11h00 em 6 vagas, o programa de domingo integra a Corrida de 10 km (partida às 15h20 em 4 vagas), a Corrida de 5 km (10h00 em 2 vagas), provas jovens (2,5 km às 08h30 e 1 km às 09h15) e a prova inclusiva NN CPC4ALL (1 km) às 09h45. Na sexta-feira, 12 de março, realiza-se ainda a caminhada noturna City Pier Night Walk (4 km, 7 km e 12 km).\n\nOrganizada pela Stichting Nederland Beweegt, a 51ª edição associa-se à causa solidária da KWF (Dutch Cancer Society) e apresenta uma t-shirt técnica de edição limitada da Brooks inspirada no museu Mauritshuis. O levantamento obrigatório de dorsais individuais decorre na tenda oficial no Malieveld (acesso via Koekamplaan) entre sexta-feira (12 de março) e domingo (14 de março). Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Meia Maratona de Haia 2027 (NN CPC Loop Den Haag)?",
+      "answer": "A 51ª edição da NN CPC Loop Den Haag realiza-se no domingo, 14 de março de 2027, com partida na Koningskade e centro logístico e meta no Malieveld, em Haia, nos Países Baixos."
+    },
+    {
+      "question": "Quais são os horários de partida das diferentes distâncias?",
+      "answer": "No domingo, 14 de março de 2027, o programa arranca às 08h30 com a Jeugdloop 2,5 km, seguida da Jeugdloop 1 km (09h15), NN CPC4ALL 1 km (09h45) e 5 km Run (10h00 e 10h15). A Meia Maratona (21,1 km) parte em 6 vagas entre as 11h00 e as 12h15, e a corrida de 10 km parte em 4 vagas entre as 15h20 e as 16h05."
+    },
+    {
+      "question": "Quanto custa a inscrição na Meia Maratona, 10 km e 5 km?",
+      "answer": "Na Meia Maratona (21,1 km), as inscrições custam 44,00 € (primeiros 1.500), 46,00 € (1.501 a 3.000) e 49,50 € (a partir de 3.001). Nos 10 km os valores são de 31,00 €, 34,00 € e 36,00 €, e nos 5 km são de 23,00 € (primeiros 1.000) e 26,00 €."
+    },
+    {
+      "question": "O que está incluído na inscrição e como obter dorsal personalizado?",
+      "answer": "A inscrição inclui dorsal oficial com cronometragem MyLaps, medalha de finalista, abastecimentos no percurso e na meta e acesso a balneários. Os atletas que se inscrevam até 31 de janeiro de 2027 recebem o dorsal personalizado com o primeiro nome e têm a sua vaga de partida atribuída segundo o tempo previsto."
+    },
+    {
+      "question": "Onde e em que horários posso levantar o dorsal?",
+      "answer": "Os dorsais individuais não são enviados por correio e têm de ser levantados no Malieveld (acesso pela Koekamplaan, em Haia) na sexta-feira, 12 de março (12h00–19h00), no sábado, 13 de março (12h00–17h00), ou no próprio domingo, 14 de março (07h30–15h30)."
+    },
+    {
+      "question": "Como funciona o percurso City-Pier-City em Haia?",
+      "answer": "O percurso da Meia Maratona liga o centro histórico de Haia à costa do Mar do Norte: parte da Koningskade (junto ao Malieveld), atravessa os bairros da cidade e os bosques em direção ao paredão marítimo de Scheveningen (Pier) e regressa para cortar a meta no Malieveld."
+    }
+  ],
   "short_description": "A Meia Maratona de Haia 2027 (NN CPC Loop Den Haag) realiza-se a 14 de março nos Países Baixos. Provas de 21,1 km, 10 km e 5 km. Consulta já o guia oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-de-haia.webp",
   "images": [
@@ -44,6 +70,83 @@
   "results_url": null,
   "regulations_url": "https://nncpcloopdenhaag.nl/en/event-info/",
   "modified_at": "2026-11-11T07:46:58+00:00",
+  "subevents": [
+    {
+      "name": "NN Half Marathon (Meia Maratona 21,1 km)",
+      "date": "2027-03-14",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Tarifa 1 (Primeiros 1.500 inscritos)",
+          "price": "44,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Tarifa 2 (1.501 a 3.000 inscritos)",
+          "price": "46,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Tarifa 3 (3.001 até esgotar)",
+          "price": "49,50 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "10 KM Run",
+      "date": "2027-03-14",
+      "time": "15:20",
+      "pricing": [
+        {
+          "name": "Tarifa 1 (1 a 1.000 inscritos)",
+          "price": "31,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Tarifa 2 (1.001 a 3.000 inscritos)",
+          "price": "34,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Tarifa 3 (3.001 até esgotar)",
+          "price": "36,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "5 KM Run",
+      "date": "2027-03-14",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Tarifa 1 (1 a 1.000 inscritos)",
+          "price": "23,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Tarifa 2 (A partir de 1.001 até esgotar)",
+          "price": "26,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "gro-up Jeugdloop 2,5 km / 1 km & NN CPC4ALL",
+      "date": "2027-03-14",
+      "time": "08:30",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 52.0855869,
     "longitude": 4.3197449

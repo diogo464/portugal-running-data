@@ -1,0 +1,103 @@
+{
+  "id": 51346,
+  "slug": "hygoes",
+  "url": "https://www.portugalrunning.com/eventos/hygoes/",
+  "title": "HYGOES 2026",
+  "date": "2026-09-12",
+  "date_start": "2026-09-12",
+  "date_end": null,
+  "description": "O HYGOES 2026 é a grande competição de simulação oficial de Hyrox e Fitness Racing da região centro de Portugal, disputada na vila histórica de Góis (distrito de Coimbra). O evento combina a corrida de resistência com estações de treino funcional de alta intensidade, testando a capacidade cardiovascular e a força dos atletas.\n\nCom sede no complexo desportivo de Góis, o formato segue a estrutura internacional de 8 segmentos de 1 km de corrida intercalados com 8 exercícios funcionais (SkiErg, Sled Push, Sled Pull, Burpee Broad Jumps, Remo, Farmer Carry, Sandbag Lunges e Wall Balls). A organização disponibiliza cronometragem de precisão, t-shirt técnica oficial, medalha finisher e estrutura de apoio completa.",
+  "faq": [
+    {
+      "question": "Qual é a data, horário e local do HYGOES 2026?",
+      "answer": "O evento realiza-se no sábado, 12 de setembro de 2026, com início das séries competitivas às 09:00 no complexo desportivo de Góis (Coimbra)."
+    },
+    {
+      "question": "Como funciona o formato da competição?",
+      "answer": "Os participantes realizam 1 km de corrida seguido de uma estação de exercício funcional, repetindo a sequência ao longo de 8 rondas completas (8 km de corrida total + 8 exercícios)."
+    },
+    {
+      "question": "Quais são as categorias disponíveis no HYGOES?",
+      "answer": "O evento disponibiliza escalões Individuais Open (Masculino e Feminino), Duplas Masculinas, Duplas Femininas e Duplas Mistas."
+    },
+    {
+      "question": "O que inclui o kit de atleta?",
+      "answer": "Inclui dorsal com chip eletrónico de cronometragem por estação, t-shirt técnica oficial HYGOES, medalha de finalista e abastecimentos isotónicos."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através do portal portimer.pt, com detalhes e dicas de treino no Portugal Running."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações do HYGOES 2026. Vê os tempos dos atletas e o resumo da prova realizada a 2026-09-12!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/hygoes-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/hygoes-2026.webp"
+  ],
+  "categories": [
+    "run"
+  ],
+  "category_slugs": [
+    "corrida",
+    "hyrox"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Clube Desportivo de Góis / Portimer",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Parque de Lazer do Cerejal / Pavilhão Municipal, Góis",
+    "street_address": null,
+    "locality": "Góis",
+    "region": "Coimbra",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.portimer.pt/eventos/hygoes_2026",
+  "registration_url": null,
+  "results_url": "https://www.portimer.pt/eventos/hygoes_2026",
+  "regulations_url": null,
+  "modified_at": "2026-09-13T11:07:32+00:00",
+  "subevents": [
+    {
+      "name": "HYGOES Open Individual (M/F)",
+      "date": "2026-09-12",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "25.00 € (Fase Inicial)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "30.00 € (Fase Final)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "SkiErg, Sled Push/Pull, Burpees, Rowing, Farmer Carry, Sandbag Lunges, Wall Balls"
+      ]
+    },
+    {
+      "name": "HYGOES Duplas (M/F/Mistas)",
+      "date": "2026-09-12",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "50.00 € / dupla (até fecho)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "Trabalho de Equipa em Dupla"
+      ]
+    }
+  ]
+}

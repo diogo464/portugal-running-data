@@ -7,6 +7,28 @@
   "date_start": "2026-11-29",
   "date_end": "2026-11-29",
   "description": "A 42ª Maratona de Florença 2026 (42ª Estra Firenze Marathon) realiza-se no dia 29 de novembro de 2026 (domingo), afirmando-se como a segunda maior maratona de Itália e uma das provas de estrada mais monumentais da Europa. Com partida às 08:30 e chegada solene na majestosa Piazza Duomo, no coração de Florença (capital da Toscana), o evento reúne um limite regulamentar de 13.000 maratonistas num verdadeiro museu a céu aberto.\n\nA par da prova rainha de 42,195 km em asfalto plano e rápido, o fim de semana integra a competitiva 10K Firenze Marathon (10 km homologados pela FIDAL no domingo) e a estafeta solidária 3x7K Fiorentina Charity Run no sábado (28 de novembro). O traçado percorre jóias arquitetónicas do Renascimento como a Piazza della Signoria, a Ponte Vecchio, as margens do Rio Arno e o Parque delle Cascine, com controlos intermédios por chip EvoData a cada 5 km.\n\nOrganizada pelo comité da Estra Firenze Marathon sob a égide da Federação Italiana de Atletismo (FIDAL) e da World Athletics, a competição disponibiliza seis grelhas de partida por tempos homologados, guarda-roupa na Piazza Santa Maria Novella, Marathon Expo na Stazione Leopolda (dias 27 e 28 de novembro), camisola oficial Joma e medalha de finalista. Consulta também o guia completo das principais Maratonas em Portugal e planeia o teu ritmo na nossa Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário de partida da 42ª Maratona de Florença 2026?",
+      "answer": "A 42ª Maratona de Florença realiza-se no domingo, 29 de novembro de 2026, com entrada nas grelhas de partida entre as 07:00 e as 08:00 e tiro de partida às 08:30 na Piazza Duomo."
+    },
+    {
+      "question": "Onde funcionam a partida, a meta, o guarda-roupa e a Marathon Expo?",
+      "answer": "A partida e a meta situam-se na Piazza Duomo, em Florença (Itália), com depósito de sacos na Piazza Santa Maria Novella a partir das 07:00. O levantamento de dorsais decorre na Stazione Leopolda (Viale Fratelli Rosselli) a 27 de novembro (10:00-19:30) e 28 de novembro (09:00-19:30)."
+    },
+    {
+      "question": "Quais são as distâncias e os tempos limite oficiais?",
+      "answer": "O evento principal de 42,195 km tem um tempo limite máximo de 6h00, com barreiras horárias às 3h00 na passagem da Meia Maratona (21,097 km) e às 4h15 aos 30 km. O programa inclui ainda a corrida competitiva de 10 km no domingo e a estafeta 3x7K no sábado."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição na Maratona de Florença 2026?",
+      "answer": "As inscrições para os 42,195 km dividem-se em 5 fases regulamentares: 69 € (até 31/03), 79 € (01/04 a 30/06), 89 € (01/07 a 31/08), 99 € (01/09 a 15/10) e 109 € (16/10 a 20/11/2026, limite de 13.000 inscritos)."
+    },
+    {
+      "question": "Que documentos são exigidos aos atletas estrangeiros para participar?",
+      "answer": "De acordo com as normas da FIDAL, atletas estrangeiros federados numa federação afiliada na World Athletics devem anexar comprovativo de filiação; atletas não federados podem adquirir a Runcard FIDAL com Health Form ou participar no regime turístico-desportivo."
+    }
+  ],
   "short_description": "A 42ª Maratona de Florença 2026 realiza-se a 29 de novembro em Itália. Percursos de 42,195 km e 10 km com partida e meta na Piazza Duomo. Garante o dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/42-maratona-de-florenca-2026.webp",
   "images": [
@@ -44,6 +66,52 @@
   "results_url": null,
   "regulations_url": "https://firenzemarathon.it/en/marathon-regulation/",
   "modified_at": "2026-11-11T07:41:30+00:00",
+  "subevents": [
+    {
+      "name": "42ª Estra Firenze Marathon",
+      "date": "2026-11-29",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "69.00 €",
+          "until": "2026-03-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "79.00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "89.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "99.00 €",
+          "until": "2026-10-15"
+        },
+        {
+          "name": "5ª Fase",
+          "price": "109.00 €",
+          "until": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "name": "10K Firenze Marathon",
+      "date": "2026-11-29",
+      "time": "08:30",
+      "pricing": []
+    },
+    {
+      "name": "3x7K Fiorentina Charity Run",
+      "date": "2026-11-28",
+      "time": "10:00",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 43.7734385,
     "longitude": 11.2565501

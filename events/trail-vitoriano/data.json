@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O Trail Vitoriano 2026 (10ª edição comemorativa) realiza-se no dia 15 de Novembro de 2026 (Domingo), com partidas e chegadas em frente à sede do Vitória Futebol Clube Ermidense, na vila de Ermidas-Sado, concelho de Santiago do Cacém, distrito de Setúbal. O evento percorre caminhos rurais e trilhos florestais de grande beleza pela região alentejana e a envolvente histórica do Lousal.\n\nO programa integra o desafiante Trail Longo de 21 km, o dinâmico Trail Curto de 13 km e uma Caminhada de 13 km aberta a todas as idades, todas com partida simultânea às 09:30 e tempo limite de 3 horas. Os atletas têm direito a dorsal, abastecimentos líquidos e sólidos, cronometragem eletrónica e almoço/convívio típico após a corrida.\n\nA organização está a cargo da Secção de Atletismo do Vitória Futebol Clube Ermidense (VFCE), com o apoio dos Municípios de Santiago do Cacém e Grândola e das Juntas de Freguesia locais. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Vitoriano 2026?",
+      "answer": "A prova realiza-se no domingo, 15 de novembro de 2026, com início às 09:30 em frente à sede do Vitória Futebol Clube Ermidense, em Ermidas-Sado, concelho de Santiago do Cacém, distrito de Setúbal."
+    },
+    {
+      "question": "Quais são as distâncias e percursos do evento?",
+      "answer": "O programa inclui o Trail Longo de 21 km e o Trail Curto de 13 km (ambos competitivos), além de uma Caminhada de 13 km sem fins competitivos, percorrendo caminhos rurais entre Ermidas-Sado e o Lousal."
+    },
+    {
+      "question": "Qual é a duração máxima das provas?",
+      "answer": "Todas as provas têm partida às 09:30 e dispõem de um tempo limite de 3 horas para conclusão, terminando impreterivelmente às 12:30."
+    },
+    {
+      "question": "Quais são as fases de inscrição e preços?",
+      "answer": "Até 30 de setembro os valores são de 16,00 € (21 km), 14,00 € (13 km) e 9,00 € (caminhada). Entre 1 de outubro e 2 de novembro passam para 17,00 €, 15,00 € e 10,00 €, e na última fase para 20,00 €, 18,00 € e 13,00 €."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento oficial completo encontra-se disponível em PDF através do botão de Regulamento Oficial nesta página."
+    }
+  ],
   "short_description": "O Trail Vitoriano 2026 realiza-se a 15 de Novembro em Ermidas-Sado, Setúbal. Provas de 21 km, 13 km e caminhada. Consulta o regulamento e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-vitoriano.webp",
   "images": [
@@ -41,6 +63,86 @@
   "results_url": "https://acorrer.pt/eventos/10-trail-vitoriano",
   "regulations_url": "https://assets.acorrer.pt/media/9898/6a9947c98d5b2_Regulamento.pdf",
   "modified_at": "2026-11-12T06:19:29+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 21 km",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Até 30 de Setembro",
+          "price": "16.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "De 01 de Outubro a 02 de Novembro",
+          "price": "17.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-02",
+          "after_inclusive": true
+        },
+        {
+          "name": "De 03 a 10 de Novembro",
+          "price": "20.00 €",
+          "after": "2026-11-03",
+          "until": "2026-11-10",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 13 km",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Até 30 de Setembro",
+          "price": "14.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "De 01 de Outubro a 02 de Novembro",
+          "price": "15.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-02",
+          "after_inclusive": true
+        },
+        {
+          "name": "De 03 a 10 de Novembro",
+          "price": "18.00 €",
+          "after": "2026-11-03",
+          "until": "2026-11-10",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 13 km",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Até 30 de Setembro",
+          "price": "9.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "De 01 de Outubro a 02 de Novembro",
+          "price": "10.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-02",
+          "after_inclusive": true
+        },
+        {
+          "name": "De 03 a 10 de Novembro",
+          "price": "13.00 €",
+          "after": "2026-11-03",
+          "until": "2026-11-10",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.0066966,
     "longitude": -8.4158951

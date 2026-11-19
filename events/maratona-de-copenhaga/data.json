@@ -7,6 +7,28 @@
   "date_start": "2027-05-09",
   "date_end": "2027-05-09",
   "description": "A Maratona de Copenhaga 2027 (Copenhagen Marathon) realiza-se no domingo, 9 de maio de 2027, com tiro de partida às 09:30 em Copenhaga, Dinamarca. Integrada no prestigiado circuito internacional European Marathon Classics e homologada pela World Athletics, a prova destaca-se pelo seu traçado metropolitano de 42,195 km integralmente plano e veloz, atravessando o centro histórico (Indre By), Østerbro, Christianshavn, Vesterbro, Nørrebro e Frederiksberg.\n\nA partida e a meta (Runners Area, aberta a partir das 07:30, junto às estações de Metro Trianglen, Vibenshus Runddel e Poul Henningsens Plads) dão início a um percurso monumental que passa pelos Lagos de Copenhaga, Palácio de Amalienborg, Igreja de Mármore (Frederiks Kirke), Ponte Dronning Louises, Langebro e frente ribeirinha de Islands Brygge. Ao longo dos 42,195 km existem 12 zonas de abastecimento e energia (aos 3,8 km, 8,1 km, 12,3 km, 16 km, 19,8 km, 21,1 km, 24,3 km, 27,8 km, 32,7 km, 35,3 km, 35,7 km e 38,3 km) com água, bebida isotónica High5, géis energéticos, fruta e Power Zones.\n\nOrganizada pela associação Sparta Atletik & Løb, a edição de 2027 registou uma procura histórica superior a 80 000 candidatos de mais de 160 nacionalidades para 35 000 dorsais, atribuídos pela primeira vez através de sorteio oficial (lotaria), complementado por inscrições via operadores turísticos oficiais e programas solidários (Charity). Todos os participantes dispõem de um tempo limite líquido de 6h00, t-shirt técnica oficial Nike, dorsal personalizado e medalha exclusiva de finalista.\n\nPlaneia os teus ritmos de passagem aos 42,195 km na Tabela de Paces de Corrida e compara todas as datas nacionais e internacionais no Calendário de Maratonas em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a Maratona de Copenhaga 2027?",
+      "answer": "A Maratona de Copenhaga 2027 realiza-se no domingo, 9 de maio de 2027, com partida oficial às 09:30 (CET) por vagas (start groups). A área de partida e Runners Area abre às 07:30 e o encerramento oficial da meta ocorre às 16:00."
+    },
+    {
+      "question": "Qual é o preço de inscrição e como funcionam as vagas para 2027?",
+      "answer": "O valor oficial da inscrição é de 995 DKK acrescido de 20 DKK de taxa administrativa (total de 1 015 DKK, cerca de 136,00 €), com seguro opcional de cancelamento MySafety por 99 DKK (~13,25 €). Após o sorteio geral (lotaria que reuniu 80 937 candidatos para 35 000 lugares), os atletas internacionais podem ainda garantir dorsal através dos Operadores Turísticos Oficiais (Tour Operators) ou dos Parceiros Solidários (Run for Charity) no site oficial."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento do dorsal e kit de atleta?",
+      "answer": "O levantamento do dorsal personalizado, do saco oficial (Race Bag) e da t-shirt técnica Nike realiza-se presencialmente na Copenhagen Marathon Expo, instalada no Forum København (Julius Thomsens Plads 1, 1925 Frederiksberg, junto à estação de Metro Forum das linhas M1 e M2), entre quarta-feira e sábado na semana da prova, mediante apresentação do Start Card digital e documento de identificação com fotografia."
+    },
+    {
+      "question": "Qual é o tempo limite (cut-off) e a idade mínima de participação?",
+      "answer": "De acordo com o regulamento oficial da Sparta Atletik & Løb, o tempo limite líquido para concluir os 42,195 km é de 6h00 a contar do momento em que o atleta cruza a linha de partida. A idade mínima obrigatória no dia da maratona é de 16 anos completos (participantes menores de 18 anos necessitam de consentimento parental)."
+    },
+    {
+      "question": "Como estão organizados os abastecimentos ao longo do percurso?",
+      "answer": "O percurso conta com 10 zonas de abastecimento principal (aos 3,8 km, 8,1 km, 12,3 km, 16 km, 19,8 km, 24,3 km, 27,8 km, 32,7 km, 35,7 km e 38,3 km) equipadas com água, bebida energética High5 Citrus, bananas e géis High5 Aqua (aos 16 km e 27,8 km), além de duas Power Zones especiais aos 21,1 km e 35,3 km."
+    }
+  ],
   "short_description": "A Maratona de Copenhaga 2027 realiza-se a 9 de maio na capital da Dinamarca. Corre os 42,195 km num percurso rápido e plano pela cidade e garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/maratona-de-copenhaga-2027.webp",
   "images": [
@@ -39,6 +61,21 @@
   "results_url": null,
   "regulations_url": "https://copenhagenmarathon.dk/en/",
   "modified_at": "2026-11-11T07:55:12+00:00",
+  "subevents": [
+    {
+      "name": "Maratona de Copenhaga 42,195 km",
+      "date": "2027-05-09",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Lotaria Oficial",
+          "price": "136,00 € (995 DKK + 20 DKK taxa) (Vagas Charity / Tour Operators disponíveis)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 55.6760968,
     "longitude": 12.5683371

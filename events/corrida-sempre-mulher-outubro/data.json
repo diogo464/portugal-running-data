@@ -7,6 +7,28 @@
   "date_start": "2026-10-18",
   "date_end": null,
   "description": "A Corrida Sempre Mulher Lisboa 2026 realiza-se na manhã de domingo, 18 de outubro de 2026, no cenário moderno e ribeirinho do Parque das Nações, em Lisboa. Com partida e chegada instaladas junto às traseiras do Centro Comercial Vasco da Gama, o evento é uma das maiores manifestações de solidariedade e desporto de Portugal, tingindo a capital de cor-de-rosa no apoio à luta contra o cancro da mama.\n\nPromovida pela Associação Portuguesa de Apoio à Mulher com Cancro da Mama (APAMCM) com o apoio da Câmara Municipal de Lisboa, a prova oferece o percurso de 5 km na vertente de Corrida Competitiva (cronometrada e exclusiva para mulheres) e de Caminhada de Lazer (aberta a homens, mulheres e crianças de todas as idades), revertendo a totalidade dos fundos para o apoio e diagnóstico precoce.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Corrida Sempre Mulher Lisboa 2026?",
+      "answer": "A prova realiza-se no domingo, 18 de outubro de 2026, com partida única às 10h30 no Parque das Nações."
+    },
+    {
+      "question": "Onde fica localizado o ponto de partida e chegada?",
+      "answer": "A partida e meta estão instaladas junto às traseiras do Centro Comercial Vasco da Gama, no Parque das Nações, em Lisboa."
+    },
+    {
+      "question": "Os homens podem participar no evento?",
+      "answer": "Sim! Os homens podem participar livremente na Caminhada / Corrida de Lazer de 5 km, sendo a vertente de Corrida Competitiva com chip reservada ao género feminino."
+    },
+    {
+      "question": "Para onde revertem as receitas das inscrições?",
+      "answer": "A receita líquida das inscrições reverte integralmente para a Associação Portuguesa de Apoio à Mulher com Cancro da Mama (APAMCM)."
+    },
+    {
+      "question": "Onde e como posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online no portal oficial do evento (corridasempremulher.com), limitadas a 12.000 participantes."
+    }
+  ],
   "short_description": "Resultados oficiais e classificações da Corrida Sempre Mulher Lisboa 2026 – Edição de Outubro (Parque das Nações). Consulta os tempos dos 5 km e vencedoras!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-sempre-mulher-outubro-2026.webp",
   "images": [
@@ -40,6 +62,54 @@
   "results_url": "https://corridasempremulher.com/",
   "regulations_url": "https://www.cp.pt/passageiros/pt",
   "modified_at": "2026-11-10T22:10:47+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Competitiva Feminina 5 km",
+      "date": "2026-10-18",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "1ª fase",
+          "price": "15.00 €",
+          "until": "2026-10-02"
+        },
+        {
+          "name": "2ª fase",
+          "price": "17.00 €",
+          "until": "2026-10-07"
+        },
+        {
+          "name": "Última fase",
+          "price": "25.00 € (a partir de 08/10)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada / Corrida de Lazer 5 km",
+      "date": "2026-10-18",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "1ª fase",
+          "price": "14.00 €",
+          "until": "2026-10-02"
+        },
+        {
+          "name": "2ª fase",
+          "price": "16.00 €",
+          "until": "2026-10-07"
+        },
+        {
+          "name": "Última fase",
+          "price": "25.00 € (a partir de 08/10)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7222524,
     "longitude": -9.1393366

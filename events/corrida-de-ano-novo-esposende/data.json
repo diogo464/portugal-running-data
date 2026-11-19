@@ -7,6 +7,28 @@
   "date_start": "2027-01-16",
   "date_end": "2027-01-16",
   "description": "A Corrida de Ano Novo Esposende 2027 realiza-se no dia 16 de janeiro de 2027 (sábado), em Esposende, no distrito de Braga, marcando o arranque da época desportiva de estrada no litoral minhoto. Com partida e meta instaladas na central Rua Santa Maria dos Anjos, o evento reúne uma prova competitiva noturna de 10 km e uma Caminhada de 8 km com tiro de partida às 18:00, antecedidas pela Kids Run às 16:00 para os escalões jovens.\n\nDisputado num traçado urbano plano e rápido em asfalto, o percurso de 10 km e a caminhada de 8 km levam-te a correr ao longo da emblemática Avenida Eng.º Eduardo Arantes e Oliveira, acompanhando a frente ribeirinha do estuário do Rio Cávado em direção à Avenida dos Banhos e à Rua do Farol, junto ao histórico Forte de São João Baptista e Farol de Esposende. A Kids Run contempla distâncias adaptadas de 800 metros (Benjamins) e 1.609 metros / 1 milha (Infantis, Iniciados e Juvenis) entre a Rua Santa Maria dos Anjos e a marginal.\n\nOrganizada pela Câmara Municipal de Esposende, em parceria com a Esposende 2000 EM, Esposende Ambiente e clubes locais como a ADE Trail Run, Spin & Run e o Centro Social da Juventude de Mar, a competição dispõe de cronometragem eletrónica por chip, tempo limite de 2h30 (encerramento às 20:30), posto de abastecimento aos 5 km e reforço líquido e sólido na meta. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Qual é a data e os horários de partida da Corrida de Ano Novo Esposende 2027?",
+      "answer": "A prova realiza-se no sábado, 16 de janeiro de 2027, na Rua Santa Maria dos Anjos, em Esposende. A Kids Run parte às 16:00 (abertura do controlo zero às 15:45), enquanto a Corrida de 10 km e a Caminhada de 8 km partem em simultâneo às 18:00 (controlo zero às 17:30)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para os 10 km, Caminhada e Kids Run?",
+      "answer": "Na Corrida de 10 km (limite de 1.700 vagas), a inscrição custa 10,00 € até 5 de janeiro de 2027 e 15,00 € de 6 a 13 de janeiro de 2027. Na Caminhada de 8 km (limite de 500 vagas), o valor é de 4,00 € até 5 de janeiro e 6,00 € de 6 a 13 de janeiro de 2027. A participação na Kids Run é gratuita."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no próprio dia da prova (sábado, 16 de janeiro de 2027), entre as 09:00 e as 17:30, no Posto de Turismo de Esposende, localizado na Avenida Eng.º Eduardo Arantes e Oliveira (em frente às Piscinas Municipais). É necessária a apresentação do QR Code da inscrição e do Cartão de Cidadão."
+    },
+    {
+      "question": "Como é o percurso e onde estão localizados os abastecimentos?",
+      "answer": "Com partida e chegada na Rua Santa Maria dos Anjos, o traçado percorre a Avenida Eng.º Eduardo Arantes e Oliveira (marginal de Esposende), Avenida Rocha Gonçalves, Avenida dos Banhos e Rua do Farol. Existe posto de abastecimento com água ao km 5 e reforço de água e sólidos na meta. O tempo limite máximo é de 2h30 (encerramento às 20:30)."
+    },
+    {
+      "question": "Quem organiza a Corrida de Ano Novo Esposende 2027 e que escalões existem?",
+      "answer": "O evento é organizado pela Câmara Municipal de Esposende com o apoio da Esposende 2000 EM e clubes concelhios. A Corrida de 10 km atribui troféus aos 3 primeiros da geral M/F, às 3 melhores equipas e aos pódios dos escalões Sub-23 (18–22 anos), Seniores (23–39), Vet M/F 40 (40–49), Vet M/F 50 (50–59) e Vet M/F 60 (60+ anos), além de medalha de participação a todos os finalistas."
+    }
+  ],
   "short_description": "A Corrida de Ano Novo Esposende 2027 realiza-se a 16 de janeiro em Esposende. Prova noturna de 10 km, caminhada de 8 km e Kids Run. Garante já a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/corrida-de-ano-novo-esposende-2027.webp",
   "images": [
@@ -43,6 +65,66 @@
   "results_url": null,
   "regulations_url": "https://www.desporto.esposende.pt/op/document/?co=2674&h=1b9f5&file=regulamento.pdf",
   "modified_at": "2026-11-11T07:45:36+00:00",
+  "subevents": [
+    {
+      "name": "Corrida de Ano Novo 10 km",
+      "date": "2027-01-16",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10.00 €",
+          "until": "2027-01-05"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15.00 €",
+          "after": "2027-01-06",
+          "until": "2027-01-13",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h30",
+        "💧 Abastecimentos: Km 5 (Água) e Meta (Água + Sólidos)"
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2027-01-16",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "4.00 €",
+          "until": "2027-01-05"
+        },
+        {
+          "name": "Fase 2",
+          "price": "6.00 €",
+          "after": "2027-01-06",
+          "until": "2027-01-13",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h30",
+        "💧 Abastecimentos: Km 5 (Água) e Meta (Água + Sólidos)"
+      ]
+    },
+    {
+      "name": "Kids Run (Benjamins 800 m | Infantis a Juvenis 1.609 m)",
+      "date": "2027-01-16",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Inscrição Jovem",
+          "price": "Gratuito",
+          "until": "2027-01-13"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.5327416,
     "longitude": -8.7813883

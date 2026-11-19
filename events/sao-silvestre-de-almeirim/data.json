@@ -7,6 +7,28 @@
   "date_start": "2026-12-12",
   "date_end": "2026-12-12",
   "description": "A São Silvestre de Almeirim 2026 (4ª edição) realiza-se na noite de sábado, 12 de dezembro de 2026, com tiro de partida único às 19:30 na Avenida 25 de Abril e chegada na Pista Municipal de Atletismo de Almeirim. O evento integra a Corrida Principal de 10 km (10.000 metros exatos com circuito homologado pela World Athletics, limitado a 600 atletas) e a Mini / Caminhada de 5 km de caráter não competitivo (limitada a 500 participantes e gratuita para menores de 10 anos).\n\nAo correres em Almeirim, no coração da lezíria do Ribatejo (distrito de Santarém), desfrutas de um traçado urbano rápido e plano que percorre duas voltas pelas principais artérias da cidade — passando pelo Parque das Laranjeiras, Largo dos Combatentes da Grande Guerra, Avenida D. João I, Avenida da Liberdade e Estrada da Barreira Branca — antes de cortar a meta na pista municipal (tempo limite de 1h45, com fecho do controlo às 21:15).\n\nOrganizada pela histórica Associação 20 Kms de Almeirim, a prova alia a excelência competitiva à genuína hospitalidade ribatejana: todos os inscritos recebem *t-shirt* técnica, medalha *finisher* da 4ª edição, voucher para uma garrafa de vinho 3 Castas Fiúza & Bright (+15% de desconto em loja), sumo, fruta na meta e, no interior do Pavilhão Alfredo Bento Calado, 1 sandes de porco assado no espeto e 1 bebida (copo de vinho Fiúza, imperial, sumo ou água) ao som de animação musical. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 4ª São Silvestre de Almeirim 2026?",
+      "answer": "A prova realiza-se no sábado, 12 de dezembro de 2026, com partida única às 19:30 na Avenida 25 de Abril e meta instalada na Pista Municipal de Atletismo de Almeirim. O controlo de chegada encerra às 21:15 (tempo limite de 1h45)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para os 10 km e Caminhada?",
+      "answer": "Nos 10 km (limite de 600 atletas): 8,00 € de 15 a 31 de outubro; 10,00 € de 1 a 15 de novembro; 13,00 € de 16 de novembro a 1 de dezembro; e 25,00 € de 2 a 10 de dezembro (sujeito ao stock do kit). Na Mini/Caminhada de 5 km (limite de 500 participantes): 7,00 €, 9,00 €, 12,00 € e 24,00 € nas respetivas fases. Menores de 10 anos têm inscrição gratuita na caminhada."
+    },
+    {
+      "question": "Existem descontos para equipas ou grupos de empresas?",
+      "answer": "Sim. Qualquer equipa ou grupo que reúna 10 inscrições no conjunto das duas provas recebe 1 inscrição gratuita por cada 10 inscritos (10+1, 20+2, 30+3). Existe ainda o Pack Empresas com divulgação nas redes sociais e descontos de 10% (10 inscrições), 15% (20 inscrições) ou 20% (30 ou mais inscrições)."
+    },
+    {
+      "question": "O que inclui o kit de participante e o convívio pós-prova?",
+      "answer": "A inscrição inclui seguro desportivo, t-shirt técnica, medalha finisher da 4ª edição, voucher para levantar 1 garrafa de vinho 3 Castas Fiúza & Bright (+15% de desconto na loja da empresa), sumo Sumol+Compal, peça de fruta na meta e pulseiras para 1 sandes de porco assado no espeto e 1 bebida (copo de vinho Fiúza, imperial, sumo ou água) no convívio musical no pavilhão."
+    },
+    {
+      "question": "Onde e a que horas são entregues os dorsais e kits?",
+      "answer": "O levantamento dos kits e dorsais decorre exclusivamente no dia da prova (sábado, 12 de dezembro de 2026), a partir das 10:00, no Pavilhão Alfredo Bento Calado, em Almeirim. Não são aceites inscrições nem trocas de prova no próprio dia."
+    }
+  ],
   "short_description": "A São Silvestre de Almeirim 2026 realiza-se a 12 de dezembro em Almeirim. Corrida 10 km certificada e Caminhada 5 km. Consulta o guia e garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-de-almeirim.webp",
   "images": [
@@ -43,6 +65,78 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2026/ssalmeirim/Regulamento-ssalmeirim-2026-min.pdf",
   "modified_at": "2026-11-13T18:35:01+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 10 km (Certificada World Athletics)",
+      "date": null,
+      "time": "19:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8,00 €",
+          "after": "2026-10-15",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "13,00 €",
+          "after": "2026-11-16",
+          "until": "2026-12-01",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase Extra (sujeita a stock)",
+          "price": "25,00 €",
+          "after": "2026-12-02",
+          "until": "2026-12-10",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Mini / Caminhada 5 km",
+      "date": null,
+      "time": "19:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "7,00 €",
+          "after": "2026-10-15",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "9,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "12,00 €",
+          "after": "2026-11-16",
+          "until": "2026-12-01",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase Extra (sujeita a stock)",
+          "price": "24,00 €",
+          "after": "2026-12-02",
+          "until": "2026-12-10",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.2063177,
     "longitude": -8.6223277

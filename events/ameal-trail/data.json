@@ -7,6 +7,28 @@
   "date_start": "2027-04-10",
   "date_end": "2027-04-10",
   "description": "O Ameal Trail Meivcore 2027 realiza-se nos dias 10 e 11 de abril de 2027 na aldeia do Ameal (União das Freguesias de Taveiro, Ameal e Arzila), no concelho e distrito de Coimbra. Com partida e chegada no Campo de Futebol do Ameal (Polidesportiva do Ameal), o programa inicia-se no sábado, 10 de abril, às 16:30 com o Ameal Trail Kids e prossegue no domingo, 11 de abril, com as partidas do Trail Curto 17 km às 09:00, do Mini-Trail 11 km às 09:30 e da Caminhada 10 km às 09:40.\n\nInserido nas paisagens florestais do baixo vale do Mondego, junto à reserva natural do Paul de Arzila, o percurso principal de 17,5 km soma 763 m D+ e integra o Circuito Distrital de Trail Running de Coimbra (ADAC), enquanto o Mini-Trail de 11 km apresenta 567 m D+. A prova decorre em regime de semi-autossuficiência (com apito, manta térmica, telemóvel e recipiente mínimo de 250 ml obrigatórios), contando com 2 abastecimentos intermédios nos 17 km e 1 nos 11 km e caminhada, além do abastecimento final.\n\nOrganizado pela ARDA – Associação Recreativa e Desportiva do Ameal em colaboração com a União de Freguesias de Taveiro, Ameal e Arzila e a Câmara Municipal de Coimbra, o evento inclui no valor da inscrição dorsal com chip, t-shirt técnica, seguro, banhos e almoço convívio completo (caldo verde, bifana e bebida), culminando às 12:30 de domingo com a entrega de prémios ao Top 3 geral M/F, escalões etários, 3 melhores equipas M/F e equipa mais numerosa. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Ameal Trail Meivcore 2027?",
+      "answer": "O evento realiza-se no fim de semana de 10 e 11 de abril de 2027, com partida e chegada no Campo de Futebol do Ameal (Polidesportiva do Ameal), no concelho de Coimbra. No sábado, 10 de abril, decorre o Trail Kids a partir das 16:30; no domingo, 11 de abril, partem o Trail 17 km (09:00), o Mini-Trail 11 km (09:30) e a Caminhada 10 km (09:40)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "As inscrições dividem-se em 3 fases (até 01/12/2026, até 28/02/2027 e até 26/03/2027): Trail Curto 17 km (19 €, 20 € e 22 €, com desconto de 1,50 € para atletas filiados na ADAC), Mini-Trail 11 km (15 €, 16 € e 17 €), Caminhada 10 km (14 €, 15 € e 16 €) e Trail Kids (5 €, 5 € e 7 €)."
+    },
+    {
+      "question": "O que está incluído na inscrição e qual é o material obrigatório?",
+      "answer": "A inscrição inclui dorsal com chip, t-shirt técnica, seguro, abastecimentos, transporte para a meta em caso de desistência, banhos e almoço final (caldo verde, uma bifana e fino/água/sumo). É obrigatório transportar dorsal visível, apito, manta térmica, telemóvel operacional e recipiente para líquidos com mínimo de 250 ml."
+    },
+    {
+      "question": "Onde e em que horários funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no Campo de Futebol do Ameal no sábado, 10 de abril, das 15:00 às 19:00, e no domingo, 11 de abril, a partir das 07:30 (encerrando às 08:45 para os 17 km e às 09:15 para os 11 km e Caminhada)."
+    },
+    {
+      "question": "Qual é o desnível acumulado dos percursos e que prémios são atribuídos?",
+      "answer": "O Trail Curto (17,5 km) soma 763 m de desnível positivo (D+) e o Mini-Trail (11 km) conta com 567 m D+. Na cerimónia de pódio às 12:30 de domingo são premiados os 3 primeiros da geral M/F, os 3 primeiros de cada escalão (Sub-18 a M/F70), as 3 melhores equipas M/F e a equipa mais numerosa."
+    }
+  ],
   "short_description": "O Ameal Trail Meivcore 2027 realiza-se a 10 e 11 de abril no Ameal, Coimbra. Trail de 17,5 km, Mini-Trail 11 km, Caminhada 10 km e Kids. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-ameal-trail.webp",
   "images": [
@@ -67,6 +89,9 @@
           "price": "22,00 €",
           "until": "2027-03-26"
         }
+      ],
+      "schedule_notes": [
+        "763m D+"
       ]
     },
     {
@@ -89,6 +114,9 @@
           "price": "17,00 €",
           "until": "2027-03-26"
         }
+      ],
+      "schedule_notes": [
+        "567m D+"
       ]
     },
     {

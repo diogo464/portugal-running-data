@@ -3,7 +3,6 @@ from http.client import IncompleteRead
 import importlib.util
 import io
 import json
-import logging
 from pathlib import Path
 import subprocess
 import sys
@@ -13,6 +12,8 @@ from unittest.mock import MagicMock, patch
 from urllib.error import HTTPError, URLError
 
 from pypdf import PdfWriter
+
+from missing_resources import record_invalid_pdf
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / "extract-regulations.py"
@@ -104,8 +105,8 @@ class RegulationsTests(unittest.TestCase):
         self.assertEqual(path.name, "regulations.html")
         self.assertEqual(path.read_bytes(), body)
 
-    def test_existing_file_of_either_format_skips_network(self):
-        for extension in (".pdf", ".html"):
+    def test_existing_file_of_any_format_skips_network(self):
+        for extension in (".pdf", ".html", ".bin"):
             path = self.root / ("regulations" + extension)
             path.write_bytes(b"Existing bytes are not revalidated or replaced")
             with patch.object(regulations, "urlopen") as open_url:
@@ -139,94 +140,106 @@ class RegulationsTests(unittest.TestCase):
             open_url.assert_called_once()
         self.assertEqual(path.read_bytes(), original)
 
-    def test_pdf_links_returning_html_raise_even_after_redirect(self):
+    def test_pdf_links_returning_html_are_archived_as_html(self):
         for url, final_url in ((URL + ".pdf", URL), (URL, URL + ".pdf")):
             with self.subTest(url=url, final_url=final_url):
-                with self.assertRaisesRegex(regulations.RegulationsDownloadError, "Expected a PDF"):
-                    self.download(response_for(HTML, "text/html", url=final_url), url=url)
-                self.assertEqual(list(self.root.iterdir()), [])
+                path, created = self.download(response_for(HTML, "text/html", url=final_url), url=url)
+                self.assertTrue(created)
+                self.assertEqual(path.suffix, ".html")
+                self.assertEqual(path.read_bytes(), HTML)
+                path.unlink()
 
-    def test_empty_or_incomplete_http_transfers_still_fail_without_markers(self):
-        body = pdf_bytes()
-        for response in (response_for(b""), response_for(body, headers={"Content-Length": str(len(body) + 100)})):
-            with self.subTest(response=response), self.assertRaises(regulations.RegulationsDownloadError):
-                self.download(response)
-            self.assertEqual(list(self.root.iterdir()), [])
+    def test_empty_complete_responses_are_preserved(self):
+        for length_present in (True, False):
+            response = response_for(b"")
+            if not length_present:
+                del response.headers["Content-Length"]
+            path, created = self.download(response)
+            self.assertTrue(created)
+            self.assertEqual(path.read_bytes(), b"")
+            path.unlink()
 
-    def test_invalid_or_pageless_pdf_is_recorded_without_publishing_the_document(self):
+    def test_incomplete_http_transfers_still_fail_without_markers(self):
         body = pdf_bytes()
-        for payload in (body[:-10], b"%PDF-1.7\n%%EOF\n", pdf_bytes(pages=0), body.replace(b"/Root", b"/R00t")):
+        with self.assertRaises(regulations.RegulationsDownloadError):
+            self.download(response_for(body, headers={"Content-Length": str(len(body) + 100)}))
+        self.assertEqual(list(self.root.iterdir()), [])
+
+    def test_bad_pageless_or_encrypted_pdfs_are_preserved_without_repair(self):
+        body = pdf_bytes()
+        for payload in (
+            body[:-10], b"%PDF-1.7\n%%EOF\n", pdf_bytes(pages=0),
+            body.replace(b"/Root", b"/R00t"), pdf_bytes(password="secret"),
+            pdf_bytes(password=""), b"broken PDF without a header",
+        ):
             with self.subTest(payload=payload[:20]):
-                self.assertEqual(self.download(response_for(payload)), (None, False))
-                marker = self.root / "regulations.invalid-pdf.json"
-                entry = json.loads(marker.read_text())
-                self.assertEqual(entry["url"], URL)
-                self.assertTrue(entry["reason"])
-                self.assertEqual(list(self.root.iterdir()), [marker])
-                marker.unlink()
-
-    def test_password_protected_pdf_is_skipped_but_empty_password_works(self):
-        self.assertEqual(self.download(response_for(pdf_bytes(password="secret"))), (None, False))
-        marker = self.root / "regulations.invalid-pdf.json"
-        self.assertIn("password", json.loads(marker.read_text())["reason"])
-        marker.unlink()  # Explicitly retry the same URL with a readable PDF.
-        path, created = self.download(response_for(pdf_bytes(password="")))
-        self.assertTrue(created)
-        self.assertEqual(path.name, "regulations.pdf")
-
-    def test_parser_repair_warning_is_skipped_and_reported_not_repaired(self):
-        def warn(*args, **kwargs):
-            logging.getLogger("pypdf").warning("Object ID 1,0 ref repaired")
-        with patch.object(regulations, "PdfReader", side_effect=warn):
-            self.assertEqual(self.download(response_for(pdf_bytes())), (None, False))
-        entry = json.loads((self.root / "regulations.invalid-pdf.json").read_text())
-        self.assertIn("PDF parser warning: Object ID 1,0 ref repaired", entry["reason"])
-        self.assertFalse((self.root / "regulations.pdf").exists())
+                path, created = self.download(response_for(payload))
+                self.assertTrue(created)
+                self.assertEqual(path.name, "regulations.pdf")
+                self.assertEqual(path.read_bytes(), payload)
+                self.assertEqual(list(self.root.iterdir()), [path])
+                path.unlink()
 
     def test_repeated_bad_pdf_processing_preserves_json_and_skips_requests(self):
         path = self.event(regulations_url=URL, coordinates="unknown", title="Keep")
         original = path.read_bytes()
+        payload = b"%PDF-1.7\n%%EOF\n"
         with patch.object(regulations, "urlopen") as open_url, contextlib.redirect_stdout(io.StringIO()):
-            open_url.return_value.__enter__.return_value = response_for(b"%PDF-1.7\n%%EOF\n")
-            self.assertEqual(regulations.extract_file(path), "invalid_pdf")
-            self.assertEqual(regulations.extract_file(path), "invalid_pdf")
+            open_url.return_value.__enter__.return_value = response_for(payload)
+            self.assertEqual(regulations.extract_file(path), "downloaded")
+            self.assertEqual(regulations.extract_file(path), "skipped")
             open_url.assert_called_once()
         self.assertEqual(path.read_bytes(), original)
-        self.assertFalse((self.root / "regulations.not-found.json").exists())
-
-    def test_changed_url_retries_bad_pdf_and_success_removes_marker(self):
-        self.download(response_for(pdf_bytes(pages=0)))
-        url = URL + "-fixed"
-        path, created = self.download(response_for(pdf_bytes(), url=url), url=url)
-        self.assertTrue(created)
-        self.assertEqual(path.name, "regulations.pdf")
+        self.assertEqual((self.root / "regulations.pdf").read_bytes(), payload)
         self.assertFalse((self.root / "regulations.invalid-pdf.json").exists())
 
-    def test_404_and_bad_pdf_markers_replace_each_other_for_changed_urls(self):
-        self.download(response_for(b"missing", "text/html", status=404))
-        bad_url = URL + "-bad"
-        self.download(response_for(pdf_bytes(pages=0), url=bad_url), url=bad_url)
-        self.assertFalse((self.root / "regulations.not-found.json").exists())
-        self.assertTrue((self.root / "regulations.invalid-pdf.json").exists())
-        self.download(response_for(b"missing", "text/html", status=404))
+    def test_old_pdf_rejection_does_not_skip_download_and_is_cleared(self):
+        for marker_url in (URL, URL + "-old"):
+            with self.subTest(marker_url=marker_url):
+                record_invalid_pdf(self.root, marker_url, "Previously rejected")
+                payload = b"%PDF-1.7\nstill broken\n"
+                path, created = self.download(response_for(payload))
+                self.assertTrue(created)
+                self.assertEqual(path.read_bytes(), payload)
+                self.assertFalse((self.root / "regulations.invalid-pdf.json").exists())
+                path.unlink()
+
+    def test_old_pdf_rejection_is_replaced_by_a_real_404(self):
+        record_invalid_pdf(self.root, URL, "Previously rejected")
+        self.assertEqual(self.download(response_for(b"missing", "text/html", status=404)), (None, False))
         self.assertFalse((self.root / "regulations.invalid-pdf.json").exists())
         self.assertTrue((self.root / "regulations.not-found.json").exists())
 
-    def test_pdf_read_io_errors_remain_fatal(self):
-        with patch.object(regulations, "PdfReader", side_effect=OSError("disk read failed")):
+    def test_file_read_io_errors_remain_fatal(self):
+        original_open = Path.open
+        def open_file(path, mode="r", *args, **kwargs):
+            if path.name == "download" and mode == "rb":
+                raise OSError("disk read failed")
+            return original_open(path, mode, *args, **kwargs)
+        with patch.object(Path, "open", open_file):
             with self.assertRaisesRegex(OSError, "disk read failed"):
                 self.download(response_for(pdf_bytes()))
         self.assertEqual(list(self.root.iterdir()), [])
 
-    def test_bad_mime_status_encoding_or_length_fails(self):
+    def test_mismatched_mime_and_unknown_payloads_are_preserved(self):
+        for payload, mime, extension in (
+            (pdf_bytes(), "text/html", ".pdf"), (HTML, "application/pdf", ".html"),
+            (b'{"error":"denied"}', "application/json", ".bin"),
+            (b"unknown bytes", None, ".bin"),
+        ):
+            with self.subTest(mime=mime, extension=extension):
+                path, created = self.download(response_for(payload, mime))
+                self.assertTrue(created)
+                self.assertEqual(path.suffix, extension)
+                self.assertEqual(path.read_bytes(), payload)
+                path.unlink()
+
+    def test_bad_status_encoding_or_length_fails(self):
         body = pdf_bytes()
-        responses = [
-            response_for(body, "text/html"), response_for(HTML),
-            response_for(b"{\"error\":\"denied\"}", "application/json"),
+        for response in (
             response_for(body, status=206), response_for(body, headers={"Content-Length": "invalid"}),
             response_for(body, headers={"Content-Encoding": "gzip"}),
-        ]
-        for response in responses:
+        ):
             with self.subTest(response=response), self.assertRaises(regulations.RegulationsDownloadError):
                 self.download(response)
             self.assertEqual(list(self.root.iterdir()), [])
@@ -240,7 +253,7 @@ class RegulationsTests(unittest.TestCase):
                     self.assertEqual(path.suffix, extension)
                     path.unlink()
 
-    def test_error_login_or_empty_html_pages_fail(self):
+    def test_unreadable_error_login_and_partial_html_are_preserved_as_is(self):
         bodies = [
             b"<html><body><h1>403 Forbidden</h1></body></html>",
             b"<html><head><title>Just a moment...</title></head><body>Checking browser</body></html>",
@@ -249,9 +262,12 @@ class RegulationsTests(unittest.TestCase):
             b"<p>Not a complete document</p>",
         ]
         for body in bodies:
-            with self.subTest(body=body), self.assertRaises(regulations.RegulationsDownloadError):
-                self.download(response_for(body, "text/html"))
-            self.assertEqual(list(self.root.iterdir()), [])
+            with self.subTest(body=body):
+                path, created = self.download(response_for(body, "text/html"))
+                self.assertTrue(created)
+                self.assertEqual(path.name, "regulations.html")
+                self.assertEqual(path.read_bytes(), body)
+                path.unlink()
 
     def test_size_cap_also_applies_without_content_length(self):
         for length_present in (True, False):
@@ -362,9 +378,10 @@ class RegulationsTests(unittest.TestCase):
             open_url.side_effect = managers
             self.assertEqual(regulations.main(), 0)
             self.assertEqual(open_url.call_count, 2)
-        self.assertTrue((self.root / "a-bad" / "regulations.invalid-pdf.json").exists())
+        self.assertTrue((self.root / "a-bad" / "regulations.pdf").exists())
+        self.assertFalse((self.root / "a-bad" / "regulations.invalid-pdf.json").exists())
         self.assertTrue((self.root / "b-good" / "regulations.pdf").exists())
-        self.assertIn("invalid PDFs 1", output.getvalue())
+        self.assertIn("downloaded 2", output.getvalue())
 
     def test_cli_skips_existing_file_offline(self):
         path = self.event(regulations_url="https://example.invalid/rules.pdf")

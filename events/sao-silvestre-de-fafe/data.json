@@ -7,6 +7,28 @@
   "date_start": "2026-12-12",
   "date_end": "2026-12-12",
   "description": "A IV São Silvestre de Fafe 2026 (4ª edição) realiza-se no dia 12 de dezembro de 2026 na cidade de Fafe, distrito de Braga, sob organização da Natureza Alternativa – Associação Cultural e Desportiva com a Junta de Freguesia de Fafe e o apoio do Município. O evento centraliza as suas partidas e chegadas no coração da cidade, na emblemática Praça 25 de Abril, transformando a noite de sábado numa celebração desportiva inesquecível.\n\nCom partida às 18:00, o programa desportivo oferece a competitiva Corrida de 10 km, integralmente cronometrada por chip eletrónico da TimerSpeed com limite de 3000 participantes e meta volante bonificada ao km 5, acompanhada pela popular Caminhada de 5 km com lotação de 1000 atletas. O evento assegura dois postos de abastecimento, t-shirt técnica oficial no kit e prémios monetários para os melhores classificados absolutos e escalões seniores e veteranos.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário da IV São Silvestre de Fafe 2026?",
+      "answer": "A prova realiza-se no sábado, 12 de dezembro de 2026, com partida marcada para as 18:00 na Praça 25 de Abril, em Fafe."
+    },
+    {
+      "question": "Quais são as provas e distâncias disponíveis?",
+      "answer": "O evento dispõe da Corrida de 10 km cronometrada (a partir dos 18 anos, limitada a 3000 atletas) e da Caminhada de 5 km em formato recreativo e de lazer (limitada a 1000 participantes)."
+    },
+    {
+      "question": "Quais são os valores das fases de inscrição?",
+      "answer": "Na Corrida de 10K a inscrição inicia em 10,00 € (até 30/10), 12,00 € (até 13/11), 14,00 € (até 05/12) e 16,00 € (até 12/12 às 15h). Na Caminhada de 5K os valores são de 6,00 €, 7,00 €, 8,00 € e 10,00 €, respetivamente."
+    },
+    {
+      "question": "Onde e quando podem ser levantados os dorsais e kits de atleta?",
+      "answer": "O levantamento do kit realiza-se no secretariado na Praça 25 de Abril no dia 11 de dezembro (das 17:00 às 20:00) e no dia 12 de dezembro (das 10:00 às 13:00 e das 14:00 às 17:00), mediante documento de identificação e comprovativo com número de dorsal."
+    },
+    {
+      "question": "A prova dispõe de abastecimentos e prémios monetários?",
+      "answer": "Sim. A corrida conta com abastecimento a meio do percurso e na meta, além de troféus e prémios monetários para os 3 primeiros da classificação geral e escalões, incluindo um prémio especial para a meta volante ao km 5."
+    }
+  ],
   "short_description": "A IV São Silvestre de Fafe 2026 realiza-se a 12 de dezembro em Fafe. Participa na corrida de 10 km ou caminhada de 5 km. Consulta os horários e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sao-silvestre-de-fafe.webp",
   "images": [
@@ -43,6 +65,70 @@
   "results_url": null,
   "regulations_url": "https://4saosilvestrefafe.admeus.org/uploads/4saosilvestrefafe/editor/Regulamento_ssfafe26.pdf",
   "modified_at": "2026-11-11T07:42:58+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 10K",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 30 Out)",
+          "price": "10.00 € (30/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (até 13 Nov)",
+          "price": "12.00 € (13/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (até 05 Dez)",
+          "price": "14.00 € (05/12/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Última Fase (até 12 Dez às 15h)",
+          "price": "16.00 € (12/12/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada São Silvestre 5K",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 30 Out)",
+          "price": "6.00 € (30/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (até 13 Nov)",
+          "price": "7.00 € (13/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (até 05 Dez)",
+          "price": "8.00 € (05/12/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Última Fase (até 12 Dez às 15h)",
+          "price": "10.00 € (12/12/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.4517276,
     "longitude": -8.1698322

@@ -7,6 +7,28 @@
   "date_start": "2027-05-30",
   "date_end": "2027-05-30",
   "description": "O Eco Trail Praia Mag8 2027 (5ª edição do Trail Praia Mag8) realiza-se no domingo, 30 de maio de 2027, com centro nevrálgico na Praia do Magoito, na União das Freguesias de São João das Lampas e Terrugem, concelho de Sintra, distrito de Lisboa. Integrado na totalidade na paisagem protegida do Parque Natural de Sintra-Cascais, o evento alia o espírito de aventura à preservação ambiental costeira.\n\nOs percursos circulares partem do passadiço principal da Praia do Magoito e percorrem as falésias atlânticas entre as praias de Giribeto, Magoito, Aguda e Samarra, integrando troços da Grande Rota do Atlântico (GR11-E9) rumo às Azenhas do Mar, antes de infletirem para o interior rural pelos pomares de maçã reineta de Fontanelas, o bosque e a cascata da ribeira de Magoito e uma descida técnica em duna de areia. O programa contempla o Trail Sprint 19 km (19,2 km com 600 m D+, Grau 2 ATRP, partida às 09:00), o Trail 13 km (13,3 km com 470 m D+, Grau 2 ATRP, partida às 09:20) e duas Caminhadas de 12 km e 8 km (12,5 km e 8,2 km, partida conjunta às 09:30).\n\nA organização está a cargo da Mag8 Nature Events, seguindo as normas técnicas e de sustentabilidade da Associação de Trail Running de Portugal (ATRP), com cronometragem por chip, seguro desportivo e cerimónia de pódio entre as 12:00 e as 13:30 junto ao Bar da Praia. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Eco Trail Praia Mag8 2027?",
+      "answer": "A 5ª edição do Eco Trail Praia Mag8 realiza-se no domingo, 30 de maio de 2027, na Praia do Magoito (União das Freguesias de São João das Lampas e Terrugem, concelho de Sintra). As partidas são faseadas junto ao Bar da Praia: Trail Sprint 19 km às 09:00, Trail 13 km às 09:20 e Caminhadas de 12 km e 8 km às 09:30. Consulta mais provas na região no calendário de corridas em Sintra."
+    },
+    {
+      "question": "Quais são os preços, fases de inscrição e limite de vagas?",
+      "answer": "As inscrições decorrem em duas fases até 20 de maio de 2027 (limitadas a 380 vagas nos Trails e 120 vagas nas Caminhadas): até 15/02/2027 custam 16,00 € (Trail 19 km), 14,00 € (Trail 13 km), 12,00 € (Caminhada 12 km) e 11,00 € (Caminhada 8 km); de 16/02 a 20/05/2027 passam para 18,00 €, 16,00 €, 13,00 € e 12,00 €, respetivamente. As provas de Trail incluem oferta de gola (buff) alusiva, sendo possível adquirir t-shirt técnica (+3,50 €) e menu refeição (+5,00 €)."
+    },
+    {
+      "question": "Qual é a altimetria, o tempo limite e onde ficam os abastecimentos?",
+      "answer": "O Trail Sprint 19 km (19,2 km reales) acumula 600 m D+ com tempo limite de 3h30m, enquanto o Trail 13 km (13,3 km reais) soma 470 m D+ com tempo limite de 2h30m (ambos Grau 2 ATRP). Existem postos de abastecimento no Km 5 (Quinta da Moita Velha – água), Km 8 (Praia do Magoito – líquidos e sólidos) e Km 13,5 (Rua do Tojalinho em Fontanelas – exclusivo 19 km). Planeia o teu esforço na nossa calculadora de pace."
+    },
+    {
+      "question": "O que é o material obrigatório e onde funciona o secretariado?",
+      "answer": "Por razões ambientais no Parque Natural de Sintra-Cascais, a organização não fornece copos nem garrafas descartáveis nos abastecimentos, sendo obrigatório levar reservatório de líquidos ou copo reutilizável. O secretariado para levantamento de dorsais funciona no dia da prova (30 de maio) entre as 07:30 e as 09:30 no Bar da Praia do Magoito. Vê também o nosso guia sobre como escolher sapatilhas de trail."
+    },
+    {
+      "question": "Quem organiza o Eco Trail Praia Mag8 2027?",
+      "answer": "A prova é organizada pela Mag8 Nature Events (mag8ne@gmail.com | Tel. 917 817 101), com estacionamento gratuito nos parques de acesso à Praia do Magoito (recomendando-se o acesso pela estrada principal de Magoito e evitando caminhos rurais por Fontanelas). Descobre mais desafios no calendário de trail running."
+    }
+  ],
   "short_description": "O Eco Trail Praia Mag8 2027 realiza-se a 30 de maio na Praia do Magoito, Sintra. Provas de Trail 19 km e 13 km e Caminhadas de 12 km e 8 km. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-praia-mag8.webp",
   "images": [
@@ -40,6 +62,90 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10209/6ad5da5b425eb_Regulamento.pdf",
   "modified_at": "2026-11-11T07:55:39+00:00",
+  "subevents": [
+    {
+      "name": "TPM19k – Trail Sprint 19 km",
+      "date": "2027-05-30",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "16,00 €",
+          "until": "2027-02-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "18,00 €",
+          "after": "2027-02-16",
+          "until": "2027-05-20",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 600 m D+"
+      ]
+    },
+    {
+      "name": "TPM13k – Trail 13 km",
+      "date": "2027-05-30",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "14,00 €",
+          "until": "2027-02-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "16,00 €",
+          "after": "2027-02-16",
+          "until": "2027-05-20",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 470 m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 12 km",
+      "date": "2027-05-30",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12,00 €",
+          "until": "2027-02-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13,00 €",
+          "after": "2027-02-16",
+          "until": "2027-05-20",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2027-05-30",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11,00 €",
+          "until": "2027-02-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12,00 €",
+          "after": "2027-02-16",
+          "until": "2027-05-20",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.8599695,
     "longitude": -9.450946499999999

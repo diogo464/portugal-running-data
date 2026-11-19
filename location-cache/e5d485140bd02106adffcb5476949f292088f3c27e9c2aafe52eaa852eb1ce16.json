@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça da notabilidade, castanheira de pera, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castanheira de Pêra",
+            "short_name": "Castanheira de Pêra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Castanheira de Pêra e Coentral",
+            "short_name": "União das freguesias de Castanheira de Pêra e Coentral",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castanheira de Pêra",
+            "short_name": "Castanheira de Pêra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3280-110",
+            "short_name": "3280-110",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "3280-110 Castanheira de Pêra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.0095156,
+            "lng": -8.2072652
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.0107337802915,
+              "lng": -8.205529069708497
+            },
+            "southwest": {
+              "lat": 40.0080358197085,
+              "lng": -8.208227030291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ4bnY9LCUIg0R7cGD95Dz78s",
+        "plus_code": {
+          "compound_code": "2Q5V+R3 Castanheira de Pêra, Portugal",
+          "global_code": "8CGH2Q5V+R3"
+        },
+        "types": [
+          "establishment",
+          "gym",
+          "health",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Leiria, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.798205,
+              "lng": -8.7350657
+            },
+            "southwest": {
+              "lat": 39.70991799999999,
+              "lng": -8.8768517
+            }
+          },
+          "location": {
+            "lat": 39.74953310000001,
+            "lng": -8.807682999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.798205,
+              "lng": -8.7350657
+            },
+            "southwest": {
+              "lat": 39.70991799999999,
+              "lng": -8.8768517
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJubLJNBVzIg0RbDzUOSeDr00",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

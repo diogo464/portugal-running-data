@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O Trail Terras de Sal e Serra 2026 realiza-se no dia 15 de Novembro de 2026 (Domingo), com partidas marcadas para as 09:00 nas históricas Salinas de Rio Maior e meta instalada no Pavilhão Multiusos de Rio Maior, concelho de Rio Maior, distrito de Santarém. Esta prova singular une a tradição secular do sal-gema à beleza agreste do Parque Natural das Serras de Aire e Candeeiros.\n\nOs participantes podem escolher entre o exigente Trail Longo de 32 km com cerca de 1400m D+ de desnível acumulado, o dinâmico Trail Curto de 18 km com 800m D+, ou a acessível prova de Mini Trail / Caminhada de 11 km. Os trilhos calcários e cumeadas panorâmicas oferecem vistas deslumbrantes sobre os vales e a serra ribatejana.\n\nA iniciativa conta com o apoio do Município de Rio Maior e das entidades desportivas da região, assegurando abastecimentos completos, segurança nos cruzamentos e balneários aos atletas.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Terras de Sal e Serra 2026?",
+      "answer": "O evento realiza-se no domingo, 15 de novembro de 2026, com partidas às 09:00 nas Salinas Naturais de Rio Maior e meta no Pavilhão Multiusos de Rio Maior, distrito de Santarém."
+    },
+    {
+      "question": "Quais são as distâncias e desníveis do evento?",
+      "answer": "O programa inclui o Trail Longo de 32 km (1400m D+), o Trail Curto de 18 km (800m D+) e a distância de Mini Trail / Caminhada de 11 km."
+    },
+    {
+      "question": "Como se caracterizam os trilhos e o piso da prova?",
+      "answer": "O piso combina caminhos rurais de terra, single-tracks calcários e trilhos de serra com desnível técnico no maciço da Serra dos Candeeiros."
+    },
+    {
+      "question": "Existe apoio de balneários e abastecimentos?",
+      "answer": "Sim, a organização providencia postos de abastecimento líquidos e sólidos ao longo dos percursos e acesso a balneários com duches quentes no final da prova."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento oficial da edição de 2026 pode ser consultado diretamente na ligação da organização: https://drive.google.com/file/d/1p0AffoM0b1SxGCZyiBEnb77K92z0lIwH/view?usp=sharing."
+    }
+  ],
   "short_description": "O Trail Terras de Sal e Serra 2026 realiza-se a 15 de novembro em Rio Maior. Provas de 32k, 18k e caminhada 11k nas salinas. Consulta o percurso e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-terras-de-sal-e-serra.webp",
   "images": [
@@ -41,6 +63,32 @@
   "results_url": "https://www.recordepessoal.pt/evento/trailterrasdesaleserra2026",
   "regulations_url": "https://drive.google.com/file/d/1p0AffoM0b1SxGCZyiBEnb77K92z0lIwH/view?usp=sharing",
   "modified_at": "2026-11-12T06:20:46+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 32 km",
+      "date": "2026-11-15",
+      "time": "09:00",
+      "pricing": [],
+      "schedule_notes": [
+        "1400m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto 18 km",
+      "date": "2026-11-15",
+      "time": "09:00",
+      "pricing": [],
+      "schedule_notes": [
+        "800m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail / Caminhada 11 km",
+      "date": "2026-11-15",
+      "time": "09:00",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 39.3403806,
     "longitude": -8.9314182

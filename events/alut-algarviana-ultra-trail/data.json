@@ -7,6 +7,28 @@
   "date_start": "2026-11-26",
   "date_end": "2026-11-26",
   "description": "O ALUT – Algarviana Ultra Trail 2026 (8ª edição) realiza-se entre os dias 26 e 29 de novembro de 2026 (quinta-feira a domingo), atravessando longitudinalmente a serra algarvia ao longo da Via Algarviana. A partida única na modalidade Solo é dada na quinta-feira, 26 de novembro, às 14:30, no Cais de Alcoutim (concelho de Alcoutim, distrito de Faro), e a meta situa-se em Sagres (Vila do Bispo), com tempo limite global de 72 horas (encerramento no domingo, 29 de novembro, às 14:30) e limite de 100 participantes.\n\nA travessia de ultra endurance contabiliza 305,6 km com 8592m D+ (8556m D-) em regime de semi-autonomia e orientação obrigatória por GPS, estruturada em 9 Bases de Vida (BV) com barreiras horárias de saída: BV1 Furnazinhas (km 38,5 | 21:30 de 26/11), BV2 Cachopo (km 75,9 | 04:30 de 27/11), BV3 Barranco do Velho (km 104,9 | 11:30 de 27/11), BV4 Benafim (km 129,9 | 17:00 de 27/11), BV5 Messines (km 157,6 | 23:00 de 27/11), BV6 Silves (km 184,5 | 07:00 de 28/11), BV7 Monchique (km 219,6 | 18:00 de 28/11), BV8 Marmelete (km 236,8 | 23:00 de 28/11) e BV9 Barão de São João (km 272,7 | 08:00 de 29/11) até à meta em Sagres (km 305,6). Para validar a inscrição é obrigatório comprovar a conclusão (entre janeiro de 2024 e setembro de 2026) de uma prova de pelo menos 4 pontos ITRA (índice ITRA recomendado ≥ 400) e entregar certificado médico de aptidão para ultra endurance até 12 de novembro de 2026.\n\nOrganizado pela ATR – Associação Algarve Trail Running com o apoio dos municípios atravessados da Via Algarviana, o evento inclui transfer opcional Faro–Alcoutim (26/11) e Sagres–Faro (29/11), geolocalizador GPS, transporte de sacos para as bases de vida, abastecimentos sólidos e líquidos, assistência de enfermagem e massagem em bases selecionadas, piso duro em Sagres, camisola oficial e prémio finisher. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o ALUT – Algarviana Ultra Trail 2026?",
+      "answer": "A 8ª edição do ALUT realiza-se de 26 a 29 de novembro de 2026 ao longo da Via Algarviana, no distrito de Faro. A partida é dada no Cais de Alcoutim na quinta-feira, 26 de novembro, às 14:30, e a meta localiza-se em Sagres, encerrando no domingo, 29 de novembro, às 14:30 (tempo limite máximo de 72 horas)."
+    },
+    {
+      "question": "Qual é a distância, o desnível e as Bases de Vida do percurso?",
+      "answer": "Disputado exclusivamente na modalidade Solo, o percurso tem 305,6 km com 8592m D+ e 8556m D-, contando com 9 Bases de Vida (BV): BV1 Furnazinhas (km 38,5), BV2 Cachopo (km 75,9), BV3 Barranco do Velho (km 104,9), BV4 Benafim (km 129,9), BV5 Messines (km 157,6), BV6 Silves (km 184,5), BV7 Monchique (km 219,6), BV8 Marmelete (km 236,8) e BV9 Barão de São João (km 272,7), antes da chegada a Sagres (km 305,6)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição no ALUT 2026?",
+      "answer": "As inscrições decorrem de 26 de março a 12 de novembro de 2026 (limitadas a 100 participantes) em três fases: 1ª fase (26/03 a 30/06) por 400,00 € (com possibilidade de pagamento faseado mediante 1ª prestação de 50 €); 2ª fase (01/07 a 30/09) por 450,00 €; e 3ª fase (01/10 a 12/11) por 500,00 €."
+    },
+    {
+      "question": "Quais são os pré-requisitos desportivos e médicos obrigatórios?",
+      "answer": "É obrigatório ter completado, entre janeiro de 2024 e setembro de 2026, pelo menos uma corrida certificada que atribua 4 pontos ITRA (recomenda-se índice ITRA mínimo de 400), bem como submeter até 12 de novembro de 2026 um certificado médico válido que ateste aptidão para desportos de ultra endurance e a declaração de exoneração de responsabilidade."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido durante os 305,6 km?",
+      "answer": "Cada atleta tem de transportar mochila/bolsa com reservatório mínimo de 1500 ml de líquido (não há copos nas bases), aparelho/relógio GPS com autonomia e capacidade mínima de 10.000 pontos (e baterias de reserva), reserva alimentar recomendada de 1000 kcal, dois sistemas de iluminação frontal com pilhas/baterias suplentes, manta térmica, impermeável, apito, telemóvel ligado e o geolocalizador GPS fornecido pela organização."
+    }
+  ],
   "short_description": "O ALUT – Algarviana Ultra Trail 2026 realiza-se de 26 a 29 de novembro entre Alcoutim e Sagres (305,6 km e 8592m D+ na Via Algarviana). Garante a tua vaga!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-alut-algarviana-ultra-trail.webp",
   "images": [
@@ -70,6 +92,9 @@
           "until": "2026-11-12",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "8592m D+"
       ]
     }
   ],

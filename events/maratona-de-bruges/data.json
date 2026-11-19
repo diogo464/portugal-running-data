@@ -7,6 +7,28 @@
   "date_start": "2027-10-10",
   "date_end": "2027-10-10",
   "description": "A Maratona de Bruges 2027 (oficialmente Athora Bruges Marathon) realiza-se no domingo, 10 de outubro de 2027, com início anunciado para as 10:00 na histórica cidade de Bruges, na região da Flandres, Bélgica. Criada em 2017, a prova celebra uma década de história como um dos maiores eventos de corrida de estrada da Flandres, terminando no coração histórico da cidade classificada como Património Mundial da UNESCO.\n\nO programa oficial confirmado pela organização para a edição de 2027 contempla três provas: a Maratona (42,195 km), a Meia Maratona (21,097 km) e a caminhada Family Walk. O percurso atravessa o centro histórico de Bruges e os pólderes circundantes num traçado plano e rápido, reconhecido pelas condições favoráveis para alcançar recordes pessoais e pelo forte apoio do público ao longo da prova.\n\nO evento é organizado pela Golazo Sports NV, que já disponibiliza o formulário oficial de pré-registo na página da edição de 2027 para notificação prioritária da abertura de inscrições e publicação do regulamento definitivo. Consulta também o guia completo das principais Maratonas em Portugal e planeia o teu ritmo na nossa Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Qual é a data e hora anunciadas para a Maratona de Bruges 2027?",
+      "answer": "A edição de 2027 da Athora Bruges Marathon realiza-se no domingo, 10 de outubro de 2027, em Bruges, na Bélgica, com horário geral de início anunciado para as 10:00."
+    },
+    {
+      "question": "Quais são as distâncias e modalidades confirmadas para 2027?",
+      "answer": "A página oficial da edição de 2027 confirma a realização de três formatos: a Maratona (Bruges Marathon, 42,195 km), a Meia Maratona (Half Marathon, 21,097 km) e a caminhada (Family Walk)."
+    },
+    {
+      "question": "As inscrições e o regulamento da edição de 2027 já estão disponíveis?",
+      "answer": "Ainda não. O regulamento oficial, os horários detalhados de cada partida e a tabela de preços de 2027 serão publicados aquando da abertura oficial das inscrições. Já podes efetuar o pré-registo gratuito na página oficial (athorabrugesmarathon.com/en/edition-2027/) para seres notificado em primeira mão."
+    },
+    {
+      "question": "Qual é o perfil do percurso da Maratona de Bruges?",
+      "answer": "Segundo a informação oficial da edição de 2027, o percurso atravessa a cidade de Bruges e os pólderes circundantes num traçado plano e rápido em estrada, com chegada no coração histórico de Bruges."
+    },
+    {
+      "question": "Quem é a entidade organizadora da Athora Bruges Marathon 2027?",
+      "answer": "A organização técnica e promoção do evento está a cargo da Golazo Sports NV."
+    }
+  ],
   "short_description": "A Maratona de Bruges 2027 realiza-se a 10 de outubro de 2027 na Bélgica. Provas de Maratona, Meia Maratona e Caminhada. Consulta as informações oficiais!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-maratona-de-bruges.webp",
   "images": [
@@ -43,6 +65,26 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:56:11+00:00",
+  "subevents": [
+    {
+      "name": "Bruges Marathon (42,195 km)",
+      "date": "2027-10-10",
+      "time": "10:00",
+      "pricing": []
+    },
+    {
+      "name": "Half Marathon (21,097 km)",
+      "date": "2027-10-10",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Family Walk (Caminhada)",
+      "date": "2027-10-10",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 51.20845079999999,
     "longitude": 3.2250586

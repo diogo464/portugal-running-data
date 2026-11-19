@@ -1,0 +1,96 @@
+{
+  "id": 68288,
+  "slug": "corrida-mega-fitness",
+  "url": "https://www.portugalrunning.com/eventos/corrida-mega-fitness/",
+  "title": "7ª Corrida Mega Fitness 2026",
+  "date": "2026-10-24",
+  "date_start": "2026-10-24",
+  "date_end": null,
+  "description": "A 7ª Corrida Mega Fitness 2026 realiza-se no dia 24 de Outubro de 2026 (Sábado), com partida agendada para as 10:00 na Escola EB23/S de Ourique, no concelho de Ourique, distrito de Beja. Esta iniciativa atlética reúne praticantes e entusiastas num percurso rápido em ambiente de grande convívio e celebração desportiva.\n\nO programa oficial contempla uma corrida de 10 km cronometrada e competitiva, acompanhada por uma caminhada de 8 km sem caráter competitivo, ideal para todos os ritmos. A organização disponibiliza postos de abastecimento ao longo do traçado e na meta, apoio médico, cronometragem por chip, dorsal oficial e lembrança exclusiva a todos os participantes.\n\nA realização está a cargo da Secção de Atletismo do Ourique Desportos Clube, com o compromisso de assegurar uma experiência desportiva segura, rigorosa e festiva para todos os atletas, caminheiros e acompanhantes presentes.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 7ª Corrida Mega Fitness 2026?",
+      "answer": "O evento realiza-se no dia 24 de Outubro de 2026 (Sábado), com concentração e partida às 10:00 junto à Escola EB23/S de Ourique, em Ourique, Beja."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa inclui uma corrida competitiva de 10 km cronometrada e uma caminhada não competitiva de 8 km acessível a todas as idades."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial em https://acorrer.pt/eventos/7-corrida-mega-fitness até 20 de Outubro de 2026."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A organização técnica e logística está a cargo da Secção de Atletismo do Ourique Desportos Clube."
+    },
+    {
+      "question": "O que inclui a inscrição na prova?",
+      "answer": "A inscrição assegura dorsal oficial, seguro desportivo, abastecimentos ao longo do percurso e na meta, apoio médico e medalha ou lembrança de participação a todos os finalistas."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial do evento?",
+      "answer": "O regulamento oficial detalhado pode ser consultado diretamente através da hiperligação de regulamento em PDF disponível na ficha técnica desta página."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da 7ª Corrida Mega Fitness 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-mega-fitness.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-mega-fitness.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Secção de Atletismo do Ourique Desportos Clube",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Ourique, Beja",
+    "street_address": null,
+    "locality": "Ourique",
+    "region": "Beja",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/7-corrida-mega-fitness",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/7-corrida-mega-fitness",
+  "regulations_url": "https://assets.acorrer.pt/media/9990/6ab13e564da89_Regulamento.pdf",
+  "modified_at": "2026-10-24T23:17:13+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-10-24",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "10.00 €",
+          "until": "2026-10-20"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2026-10-24",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "5.00 €",
+          "until": "2026-10-20"
+        }
+      ]
+    }
+  ]
+}

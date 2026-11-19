@@ -1,0 +1,126 @@
+{
+  "id": 57529,
+  "slug": "fituptrail",
+  "url": "https://www.portugalrunning.com/eventos/fituptrail/",
+  "title": "FitupTrail 2026",
+  "date": "2026-09-27",
+  "date_start": "2026-09-27",
+  "date_end": null,
+  "description": "O FitupTrail 2026 (2ª edição) realiza-se a 27 de Setembro de 2026 no concelho da Madalena do Pico, Açores. A prova percorre trilhos emblemáticos, canadas ancestrais e os singulares currais de vinha da Paisagem da Cultura da Vinha da Ilha do Pico, classificada como Património Mundial pela UNESCO.\n\nCom partida e chegada junto ao Ginásio Fitup, o evento combina superação desportiva e comunhão com a natureza açoriana, oferecendo o desafiante Sprint Trail de 18 km para atletas experientes, o Mini Trail de 10 km acessível a todos e o festivo Family Trail de 5 km para caminheiros e famílias.\n\nA organização está a cargo do Ginásio Fitup, assegurando postos de abastecimento bem estruturados, controlo de tempos rigoroso, seguro desportivo integral e uma receção calorosa a todos os participantes no coração da Ilha Montanha.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o FitupTrail 2026?",
+      "answer": "O evento realiza-se no domingo, 27 de Setembro de 2026, com ponto de concentração e partida junto ao Ginásio Fitup na Madalena do Pico, Ilha do Pico, Açores."
+    },
+    {
+      "question": "Quais são as distâncias e provas disponíveis?",
+      "answer": "O programa inclui o Sprint Trail de 18 km, o Mini Trail e Caminhada de 10 km e o Family Trail e Caminhada de 5 km."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial do evento?",
+      "answer": "O regulamento oficial em PDF está disponível para consulta e download direto na ficha técnica do evento no portal Portugal Running."
+    },
+    {
+      "question": "Como e onde é efetuado o levantamento dos dorsais?",
+      "answer": "O secretariado e levantamento de dorsais funcionam nas instalações do Ginásio Fitup na véspera e na manhã do evento mediante apresentação de documento de identificação."
+    },
+    {
+      "question": "O que inclui a inscrição no FitupTrail 2026?",
+      "answer": "A inscrição inclui dorsal oficial, seguro desportivo obrigatório, abastecimentos sólidos e líquidos no percurso e na meta, apoio médico e lembrança de participação."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do FitupTrail 2026, realizada a 27 de setembro de 2026. Consulta todos os tempos dos atletas finalistas, pódios!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-fituptrail-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-fituptrail-1.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Ginásio Fitup",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Madalena do Pico, Açores",
+    "street_address": null,
+    "locality": "Madalena do Pico",
+    "region": "Açores",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/2-edicao-fituptrail",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/2-edicao-fituptrail",
+  "regulations_url": "https://assets.acorrer.pt/media/9808/6a746ba84139a_Regulamento.pdf",
+  "modified_at": "2026-10-19T11:08:05+00:00",
+  "subevents": [
+    {
+      "name": "Sprint Trail 18 km",
+      "date": "2026-09-27",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "25.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "30.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-09",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "450m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail / Caminhada 10 km",
+      "date": "2026-09-27",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "20.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "25.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-09",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "220m D+"
+      ]
+    },
+    {
+      "name": "Family Trail / Caminhada 5 km",
+      "date": "2026-09-27",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Preço Único",
+          "price": "10.00 €",
+          "until": "2026-09-09"
+        }
+      ],
+      "schedule_notes": [
+        "80m D+"
+      ]
+    }
+  ]
+}

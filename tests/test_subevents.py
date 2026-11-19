@@ -8,7 +8,7 @@ import unittest
 from bs4 import BeautifulSoup
 
 import extract
-from subevents import parse_portuguese_date, parse_pricing_phase, parse_start_time
+from subevents import parse_portuguese_date, parse_pricing_phase, parse_pricing_clock
 
 
 def race_page(*, schedule="📅 29 Nov • ⏰ Partida: 10:00", prices=None, event_date="2026-11-29"):
@@ -321,33 +321,131 @@ class SubeventTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "subevents.*Race"):
             extract.extract_event(html)
 
-    def test_times_are_validated_and_not_confused_with_time_limits(self):
-        self.assertEqual(parse_start_time("9h05"), "09:05")
-        self.assertEqual(parse_start_time("00:00"), "00:00")
+    def test_pricing_clocks_remain_strict(self):
+        self.assertEqual(parse_pricing_clock("9h05"), "09:05")
+        self.assertEqual(parse_pricing_clock("00:00"), "00:00")
         for value in ("24:00", "10:70", "09:00–12:00", "a definir"):
             with self.subTest(value=value), self.assertRaises(ValueError):
-                parse_start_time(value)
-        data = extract.extract_event(race_page(schedule="📅 29 Nov • ⏰ Partida: 10:00 • ⏱️ Limite: 2h30"))
-        self.assertEqual(data["subevents"][0]["time"], "10:00")
+                parse_pricing_clock(value)
 
-    def test_multiple_starts_and_entry_limit_preserve_each_wave(self):
+    def test_start_times_are_source_text_not_parsed_clocks(self):
+        for label in ("Partida", "Partidas"):
+            for value in (
+                "09:00", "9h05", "09:00 (08:30 Final ITRA NL)", "Várias baterias",
+                "Séries 09:00–19:00", "14:20 às 17:00", "a definir",
+                "10:00 e 10:15", "9h05, 10:00 e 10:15", "10:00 e 10:00",
+                "24:00", "10:70",
+            ):
+                with self.subTest(label=label, value=value):
+                    race = extract.extract_event(race_page(schedule=f"⏰ {label}: {value}"))["subevents"][0]
+                    self.assertEqual(race["time"], value)
+                    self.assertNotIn("times", race)
+
+    def test_multiple_starts_and_entry_limit_preserve_source_text(self):
         schedule = "📅 31 Jan 2027 • ⏰ Partidas: 10:00 e 10:15 • Limite: 3.000 vagas"
         race = extract.extract_event(race_page(schedule=schedule, event_date="2027-01-31"))["subevents"][0]
         self.assertEqual(race["date"], "2027-01-31")
-        self.assertIsNone(race["time"])
-        self.assertEqual(race["times"], ["10:00", "10:15"])
-        race = extract.extract_event(race_page(schedule="⏰ Partidas: 9h05, 10:00 e 10:15"))["subevents"][0]
-        self.assertEqual(race["times"], ["09:05", "10:00", "10:15"])
+        self.assertEqual(race["time"], "10:00 e 10:15")
+        self.assertEqual(race["schedule_notes"], ["Limite: 3.000 vagas"])
+        self.assertNotIn("times", race)
 
-    def test_invalid_duplicate_or_conflicting_multiple_starts_raise(self):
+    def test_empty_or_duplicate_time_labels_still_raise(self):
         for schedule in (
-            "⏰ Partidas: 10:00 e 24:00", "⏰ Partidas: 10:00 e 10:70",
-            "⏰ Partidas: 10:00 e a definir", "⏰ Partidas: 10:00 e 10:00",
-            "⏰ Partidas: 10:00", "⏰ Partidas: 10:00 e 10:15 • ⏰ Partida: 10:00",
-            "⏰ Partidas: 10:00 e 10:15 • Limite: muitas vagas",
+            "⏰ Partida:", "⏰ Partidas:",
+            "⏰ Partidas: 10:00 e 10:15 • ⏰ Partida: 10:00",
+            "⏰ Partida: 10:00 • ⏰ Partida: 11:00",
         ):
             with self.subTest(schedule=schedule), self.assertRaises(ValueError):
                 extract.extract_event(race_page(schedule=schedule))
+
+    def test_axtrail_2026_course_limits_and_circuit_are_notes_not_starts(self):
+        fixture = Path(__file__).parent / "fixtures/axtrail-2026-subevents.html"
+        races = extract.extract_event(fixture.read_text(encoding="utf-8"))["subevents"]
+        expected = [
+            ("UTAX 107 km", "2026-10-16", "22:00", ["Ultra Trail / 28h limite"]),
+            ("TSL 56 km (Final Europeia ITRA NL)", "2026-10-17", "09:00", ["Ultra Trail / 17h limite"]),
+            ("TX 33 km (Trail do Xisto)", "2026-10-18", "09:00", ["Trail Longo / 8h limite"]),
+            ("MTX 16 km (Mini Trail do Xisto)", "2026-10-18", "10:00", ["Trail Curto / 4h limite"]),
+            ("Caminho do Xisto", "2026-10-18", "10:05", None),
+            ("AXtrail Kids & Inclusão", "2026-10-18", "10:00", ["Circuito Jovem"]),
+        ]
+        self.assertEqual([(r["name"], r["date"], r["time"], r.get("schedule_notes")) for r in races], expected)
+        self.assertNotIn("schedule_notes", races[4])
+
+    def test_aves_audience_and_circuit_labels_are_notes_not_eligibility_rules(self):
+        for start, note in (("10:45", "Familiar e Inclusivo"), ("09:00", "Circuito Jovem por Escalões")):
+            with self.subTest(note=note):
+                html = race_page(schedule=f"📅 11 Out • ⏰ Partida: {start} • {note}", event_date="2026-10-11")
+                self.assertEqual(extract.extract_event(html)["subevents"], [{
+                    "name": "Race", "date": "2026-10-11", "time": start,
+                    "pricing": [], "schedule_notes": [note],
+                }])
+
+    def test_faro_course_note_is_local_to_the_ten_kilometre_card(self):
+        fixture = Path(__file__).parent / "fixtures/corrida-cidade-de-faro-subevents.html"
+        event = extract.extract_event(fixture.read_text(encoding="utf-8"))
+        main, youth = event["subevents"]
+        self.assertEqual((main["name"], main["time"]), ("Corrida Cidade de Faro", "10:10"))
+        self.assertEqual(main["schedule_notes"], ["Percurso Urbano em Asfalto"])
+        self.assertEqual((youth["name"], youth["time"]), ("Escalões de Formação", "09:45"))
+        self.assertNotIn("schedule_notes", youth)
+        self.assertIsNone(event["surface_type"])
+
+    def test_course_notes_preserve_order_without_inventing_a_start(self):
+        notes = ["Circuito Jovem", "Trail Curto / 4h limite"]
+        race = extract.extract_event(race_page(schedule=" • ".join(notes)))["subevents"][0]
+        self.assertEqual(race["schedule_notes"], notes)
+        self.assertIsNone(race["time"])
+
+    def test_bullets_separate_fields_and_ordered_notes_not_a_single_notes_tail(self):
+        route = "Percurso de estrada na Ponta do Pargo (ER 222 até ao Amparo e regresso pela Rua Dr. Vasco Augusto França)"
+        notes = [route, "Plano (Circuito 3,4 km)", "⏱️ Limite: 2h"]
+        schedule = f"{route} • 📅 19 Set • {notes[1]} • ⏰ Partida: 17:30 • {notes[2]}"
+        event = extract.extract_event(race_page(schedule=schedule, event_date="2026-09-19"))
+        self.assertEqual(event["subevents"], [{
+            "name": "Race", "date": "2026-09-19", "time": "17:30",
+            "pricing": [], "schedule_notes": notes,
+        }])
+        self.assertIsNone(event["surface_type"])
+
+    def test_noncalendar_course_and_workout_details_do_not_need_an_exact_wording_match(self):
+        for note in (
+            "⛰️ Circuito de Formação Juvenil", "Partida na Ponte Vasco da Gama",
+            "Trilhos e Montados Alentejanos", "Moderado", "5 Voltas x 1500m + Ergómetros",
+            "Corrida 8 km + BTT 11 km + Kayak 3.5 km", "⛰️ 64m a 92m D+",
+            "2000m D+ (2087m D+ GPX)", "⛰️ 644m D+ | 1200m D+", "< 1000m D+",
+        ):
+            with self.subTest(note=note):
+                race = extract.extract_event(race_page(schedule="📅 19 Set • " + note))["subevents"][0]
+                self.assertIsNone(race["time"])
+                self.assertEqual(race["schedule_notes"], [note])
+
+    def test_notes_cannot_hide_broken_structured_fields_or_empty_components(self):
+        for tail in (
+            "📅 31 Fev", "📅", "⏰ Partida:", "⏰ Partda: 09:00", "Partida: 09:00",
+            "🎒 Material Obrigatório:", "Fase 1: 10 €", "09:30", "4 Out",
+            "Limite: muitas vagas", "Ultra Trail / 0h limite", "⏰ Partidas: 08:00 • ⏰ Partida: 09:00",
+            "Percurso (sem fecho", "Novo campo: X", "•", "",
+        ):
+            with self.subTest(tail=tail), self.assertRaises(ValueError):
+                extract.extract_event(race_page(schedule="📅 19 Set • Percurso plano • " + tail))
+        html = race_page(schedule="📅 19 Set • Percurso plano").replace(
+            "<span>📅 19 Set • Percurso plano</span>", "<h3>📅 19 Set • Percurso plano</h3>",
+        )
+        with self.assertRaisesRegex(ValueError, "Unknown schedule element"):
+            extract.extract_event(html)
+
+    def test_malformed_or_unknown_standalone_course_notes_still_fail(self):
+        for note in (
+            "Ultra Trail / 0h limite", "Ultra Trail / -2h limite", "Ultra Trail / 2.5h limite",
+            "Ultra Trail / 28h", "Ultra Trail / 28h limite extra", "Trail Novo / 8h limite",
+            "Circuito Jovem extra", "Circuito Jovem por Escalões extra", "Familiar e Inclusivo extra",
+            "Percurso desconhecido", "Percurso Urbano em Asfalto e Terra",
+        ):
+            with self.subTest(note=note), self.assertRaisesRegex(ValueError, "Unknown schedule component"):
+                extract.extract_event(race_page(schedule=note))
+        with self.assertRaisesRegex(ValueError, "Duplicate course limit note"):
+            extract.extract_event(race_page(schedule="Ultra Trail / 28h limite • Ultra Trail / 17h limite"))
 
     def test_known_course_annotations_do_not_become_start_times(self):
         schedule = "📅 29 Nov • ⏰ Partida: 10:00 • ⛰️ 1100m D+ • ⛰️ Dificuldade Média/Alta • 🎒 Material Obrigatório: Copo e apito (Controlo Zero às 08:30)"
@@ -376,7 +474,7 @@ class SubeventTests(unittest.TestCase):
                     schedule=f"{schedule} • {elevation}",
                     prices=prices, event_date="2027-05-22",
                 ))
-                self.assertEqual(data["subevents"], expected)
+                self.assertEqual(data["subevents"], [{**expected[0], "schedule_notes": [elevation]}])
 
     def test_elevation_only_does_not_invent_a_date_or_time(self):
         race = extract.extract_event(race_page(schedule="87m / 145m D+"))["subevents"][0]
@@ -410,7 +508,7 @@ class SubeventTests(unittest.TestCase):
                     self.assertNotIn("dates", race)
 
     def test_unknown_or_duplicate_schedule_components_raise(self):
-        for schedule in ("unknown", "📅 28, 29 e 30 Nov", "📅 29 Nov • 📅 30 Nov", "⏰ Partida: a definir"):
+        for schedule in ("unknown", "📅 28, 29 e 30 Nov", "📅 29 Nov • 📅 30 Nov", "⏰ Partida:"):
             with self.subTest(schedule=schedule), self.assertRaises(ValueError):
                 extract.extract_event(race_page(schedule=schedule))
 

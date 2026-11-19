@@ -1,0 +1,121 @@
+{
+  "id": 67330,
+  "slug": "caminhada-trail-da-salamandra",
+  "url": "https://www.portugalrunning.com/eventos/caminhada-trail-da-salamandra/",
+  "title": "V Caminhada Trail da Salamandra 2026",
+  "date": "2026-11-07",
+  "date_start": "2026-11-07",
+  "date_end": "2026-11-07",
+  "description": "A V Caminhada Trail da Salamandra 2026 realiza-se a 7 de Novembro de 2026 (Sábado).\n\nCom partida agendada para as 09:00 na pitoresca Aldeia da Penina (Benafim, Loulé), o evento propõe desafios de 16 km e 10 km, além de uma caminhada de 4.5 km. O traçado explora os deslumbrantes trilhos da Paisagem Protegida Local da Rocha da Pena, um dos grandes tesouros ambientais e geológicos da serra algarvia.\n\nFocada em dinamizar a prática desportiva no interior algarvio, a prova é organizada pela Associação Recreativa Unidos da Penina, contando com o forte envolvimento da comunidade local e promovendo um fim de semana de contacto puro com a natureza.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário do Trail da Salamandra 2026?",
+      "answer": "A V Caminhada Trail da Salamandra realiza-se no dia 7 de Novembro de 2026 (Sábado), com a partida de todas as distâncias agendada para as 09:00."
+    },
+    {
+      "question": "Onde é o local de partida da corrida?",
+      "answer": "O local de concentração, partida e chegada do evento está situado no centro da Aldeia da Penina, na freguesia de Benafim (concelho de Loulé)."
+    },
+    {
+      "question": "Quais são as distâncias oficiais disponíveis?",
+      "answer": "O evento dispõe de três vertentes: Trail Longo de 16 km, Trail Curto de 10 km e a Caminhada das Salamandrinhas com 4.5 km."
+    },
+    {
+      "question": "Quem é a entidade organizadora?",
+      "answer": "A organização do evento está a cargo da Associação Recreativa Unidos da Penina, com o apoio da Câmara Municipal de Loulé e da União de Freguesias de Tôr, Querença e Benafim."
+    },
+    {
+      "question": "Onde posso consultar os resultados e as fotografias da prova?",
+      "answer": "Após a conclusão do evento, os resultados oficiais e os tempos dos atletas poderão ser consultados no portal Portugal Running. As fotografias oficiais serão posteriormente partilhadas pela organização."
+    }
+  ],
+  "short_description": "A V Caminhada Trail da Salamandra realiza-se a 7 de Novembro. Consulta o regulamento, horários de partida e percursos (16 km, 10 km). Garante o teu dorsal!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-caminhada-trail-da-salamandra.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-caminhada-trail-da-salamandra.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Recreativa Unidos da Penina",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Loulé, Faro",
+    "street_address": null,
+    "locality": "Loulé",
+    "region": "Faro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/5-caminhada-trail-da-salamandra",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/5-caminhada-trail-da-salamandra",
+  "regulations_url": "https://assets.acorrer.pt/media/9936/6aa136157762f_Regulamento.pdf",
+  "modified_at": "2026-11-04T08:09:01+00:00",
+  "subevents": [
+    {
+      "name": "Trail",
+      "date": "2026-11-07",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Até 25 Out",
+          "price": "12.00€",
+          "until": "2026-10-25"
+        },
+        {
+          "name": "A partir de 26 Out",
+          "price": "13.00€",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto",
+      "date": "2026-11-07",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Até 25 Out",
+          "price": "12.00€",
+          "until": "2026-10-25"
+        },
+        {
+          "name": "A partir de 26 Out",
+          "price": "13.00€",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-11-07",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Até 25 Out",
+          "price": "5.00€",
+          "until": "2026-10-25"
+        },
+        {
+          "name": "A partir de 26 Out",
+          "price": "6.00€",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

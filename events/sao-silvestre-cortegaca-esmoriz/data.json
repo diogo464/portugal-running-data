@@ -7,6 +7,28 @@
   "date_start": "2026-12-05",
   "date_end": "2026-12-05",
   "description": "A São Silvestre de Cortegaça/Esmoriz 2026 (5ª Corrida S. Silvestre Esmoriz · Cortegaça) realiza-se no sábado, 5 de dezembro de 2026, com zona de partida e meta instalada em Esmoriz, no concelho de Ovar (distrito de Aveiro). Organizada pela Academia de Boxe Victor Sá com o apoio da Câmara Municipal de Ovar, das Juntas de Freguesia de Esmoriz e de Cortegaça e arbitragem da Associação de Atletismo de Aveiro, a prova celebra a sua 5ª edição ao final da tarde.\n\nO programa desportivo arranca às 16:30 com a Corrida Pequenada de 400 m (destinada a crianças até aos 11 anos, mediante entrega solidária de um bem alimentar não perecível), seguida às 17:00 pela Corrida de 5 km (cronometrada, com tempo limite de 35 minutos) e às 17:45 pela prova rainha de 10 km e pela Caminhada de 4,5 km. Como novidade de destaque, o Desafio Duplo 10+5 km permite correr os 5 km às 17:00 e os 10 km às 17:45 com o mesmo dorsal e medalha exclusiva.\n\nAs inscrições nas provas competitivas incluem dorsal com chip, saco mochila, t-shirt técnica, abastecimentos e a medalha oficial de 2026 (em formato de boneco de gengibre com bengala doce). Na prova principal de 10 km são atribuídos prémios monetários aos 3 primeiros classificados da geral masculina e feminina (150 €, 100 € e 60 €), bem como troféus aos 3 primeiros de cada escalão de veteranos (M/F 40 a M/F 60+). Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data e os horários de partida da São Silvestre de Cortegaça/Esmoriz 2026?",
+      "answer": "A 5ª edição realiza-se no sábado, 5 de dezembro de 2026, em Esmoriz, com os seguintes horários: Corrida Pequenada (400 m) às 16:30, Corrida de 5 km (e 1ª etapa do Desafio Duplo) às 17:00, Corrida de 10 km (2ª etapa do Desafio Duplo) e Caminhada de 4,5 km às 17:45, e entrega de prémios às 19:00."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento de dorsais?",
+      "answer": "Na sexta-feira, 4 de dezembro, o secretariado funciona na Junta de Freguesia de Cortegaça (Largo 25 de Setembro) das 17:00 às 21:00. No sábado, 5 de dezembro, funciona junto ao local de partida em Esmoriz das 10:00 às 13:00 e das 14:00 às 15:00."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para cada distância?",
+      "answer": "As inscrições decorrem em 3 fases (10 a 30/09, 01 a 31/10 e 01 a 30/11/2026): Corrida 10 km (13 €, 17 € e 22 €), Corrida 5 km (11 €, 14 € e 19 €) e Desafio Duplo 10+5 km (22 €, 27 € e 37 €). A Caminhada de 4,5 km custa 8 € até 30/09 e 10 € de 01/10 a 30/11 (medalha opcional por +5 €)."
+    },
+    {
+      "question": "Como funciona a inscrição solidária na Corrida Pequenada (400 m)?",
+      "answer": "A Corrida Pequenada destina-se a crianças até aos 11 anos (limitada a 150 vagas até 4 de dezembro) e tem inscrição monetária gratuita, sendo obrigatória a entrega de um bem alimentar não perecível no secretariado no ato de levantamento do dorsal."
+    },
+    {
+      "question": "Quais são os prémios monetários e escalões da prova de 10 km?",
+      "answer": "Na Corrida de 10 km são atribuídos prémios monetários e troféus aos 3 primeiros da geral absoluta masculina e feminina (1º 150 €, 2º 100 € e 3º 60 €), além de troféus aos 3 primeiros de cada escalão de veteranos (M40/F40, M45/F45, M50/F50, M55/F55 e M60+/F60+)."
+    }
+  ],
   "short_description": "A 5ª São Silvestre Cortegaça Esmoriz 2026 decorre a 5 de dezembro em Esmoriz (Ovar). Corridas de 10 km, 5 km, Desafio 10+5 km e Caminhada. Garante o dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-cortegaca-esmoriz.webp",
   "images": [
@@ -52,6 +74,126 @@
   "results_url": null,
   "regulations_url": "https://saosilvestreacademiavictorsa.netlify.app/#regulamento",
   "modified_at": "2026-11-11T07:42:05+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10K",
+      "date": "2026-12-05",
+      "time": "17:45",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "13.00 €",
+          "after": "2026-09-10",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "17.00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "22.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Corrida 5K",
+      "date": "2026-12-05",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "11.00 €",
+          "after": "2026-09-10",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "14.00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "19.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Desafio Duplo 10+5K",
+      "date": "2026-12-05",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "22.00 €",
+          "after": "2026-09-10",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "27.00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "37.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 4,5K",
+      "date": "2026-12-05",
+      "time": "17:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8.00 €",
+          "after": "2026-09-10",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Corrida Pequenada 400m",
+      "date": "2026-12-05",
+      "time": "16:30",
+      "pricing": [
+        {
+          "name": "Fase Única (até 11 anos)",
+          "price": "1 Bem Alimentar (até 04/12 (máx. 150 inscritos))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.945082,
     "longitude": -8.622563

@@ -7,6 +7,28 @@
   "date_start": "2026-11-29",
   "date_end": "2026-11-29",
   "description": "Os Trilhos do Endovélico 2026 (IV Capítulo) realizam-se no dia 29 de novembro de 2026 (domingo), na histórica Vila de Terena, no concelho do Alandroal (distrito de Évora). Esta prova de trail running em pleno coração do Alentejo desafia-te a percorrer caminhos rurais, estradões florestais, corta-fogos e single tracks técnicos com partidas escalonadas a partir das 09:00 junto ao imponente Castelo de Terena e meta instalada no Campo de Jogos José Vitorino.\n\nO programa desportivo contempla três distâncias competitivas e uma vertente pedestre de lazer: o exigente Trail Longo de 30 km (com 1219m D+ e partida às 09:00), o Trail Sprint de 20 km (880m D+, às 09:30), o Mini Trail de 12 km (354m D+, às 09:40) e a Caminhada de 10 km (às 09:45). Os traçados serpenteiam por ribeiros e zonas de elevado valor paisagístico e arqueológico associadas ao culto ancestral do deus pré-romano Endovélico, cujo santuário histórico marca a identidade cultural de Terena e das freguesias vizinhas de Santiago Maior e Capelins.\n\nCoorganizado pela Associação Alandroal United e pelo Município de Alandroal, com a colaboração das Juntas de Freguesia de Terena, Capelins, Santiago Maior e União de Freguesias de Alandroal, o evento garante abastecimentos em regime de semi-autonomia ecológica (sem copos descartáveis), t-shirt técnica, seguro desportivo, banhos e reforço alimentar na meta, culminando num almoço convívio alentejano e entrega de prémios às 14:00. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data e os horários de partida dos Trilhos do Endovélico 2026?",
+      "answer": "Os Trilhos do Endovélico 2026 realizam-se no domingo, 29 de novembro de 2026, com partidas no Castelo de Terena: Trail Longo 30 km às 09:00, Trail Sprint 20 km às 09:30, Mini Trail 12 km às 09:40 e Caminhada 10 km às 09:45."
+    },
+    {
+      "question": "Onde funcionam o secretariado, a partida e a meta da prova?",
+      "answer": "As partidas são dadas junto ao Castelo de Terena, enquanto o secretariado no domingo (07:30 às 09:35), a linha de meta, os banhos e o almoço convívio funcionam no Campo de Jogos José Vitorino, na Vila de Terena, concelho do Alandroal (Évora)."
+    },
+    {
+      "question": "Quais são as distâncias, altimetrias e tempos limite oficiais?",
+      "answer": "O evento inclui o Trail Longo de 30 km (1219m D+, limite de 6h30), o Trail Sprint de 20 km (880m D+, limite de 5h00), o Mini Trail de 12 km (354m D+, limite de 4h00) e uma Caminhada não competitiva de 10 km."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição nos Trilhos do Endovélico 2026?",
+      "answer": "Na 1ª fase (até 30 de setembro) os valores são de 20 € (30 km), 18 € (20 km), 15 € (12 km) e 8 € (Caminhada). Na 2ª fase (de 1 de outubro a 15 de novembro) os preços passam para 25 € (30 km), 23 € (20 km), 20 € (12 km) e 10 € (Caminhada)."
+    },
+    {
+      "question": "Quem organiza os Trilhos do Endovélico e que material é obrigatório?",
+      "answer": "A prova é coorganizada pela Associação Alandroal United e pelo Município de Alandroal. No Trail Longo (30 km) e Trail Sprint (20 km) é obrigatório transportar telemóvel operacional, manta de sobrevivência, apito e reservatório de água."
+    }
+  ],
   "short_description": "Os Trilhos do Endovélico 2026 realizam-se a 29 de novembro em Terena, Alandroal. Percursos de 30 km, 20 km, 12 km e caminhada de 10 km. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trilhos-do-endovelico.webp",
   "images": [
@@ -45,6 +67,85 @@
   "results_url": null,
   "regulations_url": "https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/regulamento-trilho-endovelico-2026-v2.pdf",
   "modified_at": "2026-11-11T07:41:26+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 30K",
+      "date": "2026-11-29",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "20.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "25.00 €",
+          "until": "2026-11-15"
+        }
+      ],
+      "schedule_notes": [
+        "1219m D+"
+      ]
+    },
+    {
+      "name": "Trail Sprint 20K",
+      "date": "2026-11-29",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "18.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "23.00 €",
+          "until": "2026-11-15"
+        }
+      ],
+      "schedule_notes": [
+        "880m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail 12K",
+      "date": "2026-11-29",
+      "time": "09:40",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "15.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "20.00 €",
+          "until": "2026-11-15"
+        }
+      ],
+      "schedule_notes": [
+        "354m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 10K",
+      "date": "2026-11-29",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "until": "2026-11-15"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.6233803,
     "longitude": -7.410914399999998

@@ -1,0 +1,139 @@
+{
+  "id": 53149,
+  "slug": "trail-mosteiro-de-arnoso",
+  "url": "https://www.portugalrunning.com/eventos/trail-mosteiro-de-arnoso/",
+  "title": "Trail Mosteiro de Arnoso 2026",
+  "date": "2026-10-11",
+  "date_start": "2026-10-11",
+  "date_end": null,
+  "description": "O Trail Mosteiro de Arnoso 2026 (5ª edição) realiza-se no domingo, 11 de outubro de 2026, junto ao monumental Mosteiro de Arnoso e à Praia Fluvial de Arnoso Santa Eulália, no concelho de Vila Nova de Famalicão, distrito de Braga. Integrada no Campeonato Concelhio de Trail de Famalicão, a prova desvenda trilhos históricos, linhas de água e ecovias do rio Este e Guisande.\n\nOrganizado pela Associação QUEBRARITMO, o evento apresenta as vertentes competitivas de Trail Longo (20 km com 900m D+) e Trail Curto (12 km com 500m D+), a Caminhada (8 km) e o Trail Kids gratuito para as crianças, com oferta de t-shirt técnica oficial para todos os atletas.\n\nA organização técnica é assegurada pela Associação QUEBRARITMO, proporcionando cronometragem eletrónica de tempos, abastecimentos sólidos e líquidos reforçados, seguro desportivo de acidentes pessoais, balneários com duches quentes e a t-shirt técnica oficial do evento.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Trail Mosteiro de Arnoso 2026?",
+      "answer": "A 5ª edição realiza-se no domingo, 11 de outubro de 2026, com partidas a partir das 09h10 (Kids), 09h20 (Trail 20 km), 09h45 (Trail 12 km) e 10h00 (Caminhada) no Mosteiro de Arnoso."
+    },
+    {
+      "question": "Onde fica localizado o centro do evento e meta?",
+      "answer": "A partida localiza-se junto ao Mosteiro de Arnoso e a meta na aprazível Praia Fluvial de Arnoso Santa Eulália, em Vila Nova de Famalicão."
+    },
+    {
+      "question": "A prova está inserida em algum circuito competitivo?",
+      "answer": "Sim, o evento pontua oficialmente para o Campeonato Concelhio de Trail de Vila Nova de Famalicão."
+    },
+    {
+      "question": "O que inclui a inscrição dos participantes?",
+      "answer": "Inclui dorsal, cronometragem eletrónica, t-shirt técnica oficial, abastecimentos de percurso e meta, seguro desportivo e banhos quentes."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem até 4 de outubro de 2026 através da plataforma SincTime (www.sinctime.com)."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail Mosteiro de Arnoso 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-mosteiro-de-arnoso.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-mosteiro-de-arnoso.webp"
+  ],
+  "categories": [
+    "kids",
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "kids-trail",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação QUEBRARITMO",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Arnoso (Santa Eulália), Vila Nova de Famalicão",
+    "street_address": null,
+    "locality": "Vila Nova de Famalicão",
+    "region": "Braga",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.sinctime.com/evento/526",
+  "registration_url": null,
+  "results_url": "https://www.sinctime.com/evento/526",
+  "regulations_url": "https://www.sinctime.com/storage/files/eventos/7c4b/b231/74b3/4363/aabb/d425/6ea6/30fe.pdf",
+  "modified_at": "2026-10-19T11:24:57+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 20 km",
+      "date": "2026-10-11",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "14.00 €",
+          "until": "2026-09-20"
+        },
+        {
+          "name": "Fase 2",
+          "price": "16.00 €",
+          "until": "2026-10-04"
+        }
+      ],
+      "schedule_notes": [
+        "900m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto 12 km",
+      "date": "2026-10-11",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "13.00 €",
+          "until": "2026-09-20"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15.00 €",
+          "until": "2026-10-04"
+        }
+      ],
+      "schedule_notes": [
+        "500m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2026-10-11",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12.00 €",
+          "until": "2026-09-20"
+        },
+        {
+          "name": "Fase 2",
+          "price": "14.00 €",
+          "until": "2026-10-04"
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids",
+      "date": "2026-10-11",
+      "time": "09:10",
+      "pricing": [
+        {
+          "name": null,
+          "price": "0.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

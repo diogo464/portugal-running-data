@@ -7,6 +7,28 @@
   "date_start": "2027-01-30",
   "date_end": "2027-01-30",
   "description": "A CDM Beer Mile 2027 chega a Alcobaça no sábado, 30 de janeiro de 2027, para um desafio desportivo e recreativo que combina velocidade, estratégia de transição e convívio. Com partida nas imediações do Parque Verde da Cidade de Alcobaça, a prova propõe a clássica distância da milha (aproximadamente 1.600 metros) intercalada por quatro paragens obrigatórias para consumo de cerveja em área de transição controlada por juízes.\n\nAo longo do traçado urbano junto ao Parque Verde da Cidade, banhado pelos rios Alcoa e Baça e a poucos minutos do histórico Mosteiro de Santa Maria de Alcobaça (Património Mundial da UNESCO), os participantes partem distribuídos por 10 boxes de até 30 atletas a intervalos de 10 minutos a partir das 11:30. Cada atleta dispõe de um tempo limite individual de 15 minutos para cumprir os 1.600 metros e as quatro doses de 20 a 25 cl, apurando-se os 30 melhores tempos masculinos e as 5 melhores atletas femininas para a grande final das 15:30.\n\nOrganizada pela CDM Running Crew, esta iniciativa exclusiva para maiores de 18 anos está limitada a 300 vagas e conta com classificação individual e por equipas (soma dos três melhores atletas na qualificação), além de almoço convívio opcional com sopa da pedra e bifana entre as 13:00 e as 15:00.",
+  "faq": [
+    {
+      "question": "Qual é a data, local e horário de partida da CDM Beer Mile 2027?",
+      "answer": "A CDM Beer Mile 2027 realiza-se no sábado, 30 de janeiro de 2027, nas imediações do Parque Verde da Cidade, em Alcobaça. As 10 boxes de qualificação partem a intervalos de 10 minutos a partir das 11:30, e a Grande Final decorre às 15:30."
+    },
+    {
+      "question": "Como funciona o percurso de 1.600 metros e as regras de consumo?",
+      "answer": "A prova consiste numa volta de aproximadamente 1.600 metros com 4 pontos obrigatórios de bebida (doses de 20 a 25 cl fornecidas pela organização). O consumo é feito na área de transição sinalizada e o atleta deve virar o copo vazio perante o juiz antes de prosseguir. Sair sem confirmar o copo vazio ou entornar bebida acrescenta 1 minuto de penalização (vomitar antes da meta penaliza 2 minutos)."
+    },
+    {
+      "question": "Qual é o preço de inscrição e o que inclui o kit de atleta?",
+      "answer": "A inscrição tem o custo de 12,00 € (limitada a 300 vagas para maiores de 18 anos) e inclui seguro, t-shirt, dorsal, copo oficial do evento e brindes. Existe ainda a opção de almoço convívio por mais 6,00 € (sopa da pedra, bifana e bebida, servido entre as 13:00 e as 15:00)."
+    },
+    {
+      "question": "Qual é o tempo limite e como funciona o apuramento para a final e equipas?",
+      "answer": "Cada atleta tem um tempo limite individual de 15 minutos desde a partida da sua box. Os 30 homens e as 5 mulheres com melhores tempos válidos na qualificação apuram-se para a final das 15:30. A Melhor Equipa é apurada pela menor soma dos tempos dos três atletas mais rápidos na qualificação."
+    },
+    {
+      "question": "Quem organiza a CDM Beer Mile 2027 e onde consultar os resultados?",
+      "answer": "O evento é organizado pela CDM Running Crew em Alcobaça. Após a conclusão da prova, todas as classificações da qualificação e da final poderão ser consultadas no portal Portugal Running."
+    }
+  ],
   "short_description": "A CDM Beer Mile 2027 realiza-se a 30 de janeiro no Parque Verde de Alcobaça (1,6 km e 4 pontos de transição). Consulta o regulamento oficial e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/beer-mile-2027.webp",
   "images": [
@@ -38,6 +60,27 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/cdm-beer-mile-2027/regulamento_pt_1794078236.pdf",
   "modified_at": "2026-11-11T07:45:57+00:00",
+  "subevents": [
+    {
+      "name": "CDM Beer Mile – Fase de Qualificação (10 Boxes) (1,6 Km)",
+      "date": "2027-01-30",
+      "time": "11:30",
+      "pricing": [
+        {
+          "name": "Inscrição Geral (Limite 300 vagas)",
+          "price": "12.00 € (Pagamento em 72h (+6.00 € c/ almoço opcional))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "CDM Beer Mile – Grande Final (Top 30 M / Top 5 F) (1,6 Km)",
+      "date": "2027-01-30",
+      "time": "15:30",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 39.546854,
     "longitude": -8.969158

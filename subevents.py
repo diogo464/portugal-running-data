@@ -72,10 +72,11 @@ def parse_portuguese_date(value: str, reference: date | None, *, deadline: bool 
     return date(year, month, day).isoformat()
 
 
-def parse_start_time(value: str) -> str:
+def parse_pricing_clock(value: str) -> str:
+    """Validate clock precision in pricing conditions, not free-text race starts."""
     match = re.fullmatch(r"(\d{1,2})[:h](\d{2})", value.strip())
     if not match:
-        raise ValueError(f"Unsupported start time {value!r}")
+        raise ValueError(f"Unsupported pricing time {value!r}")
     hour, minute = map(int, match.groups())
     return time(hour, minute).strftime("%H:%M")
 
@@ -87,19 +88,74 @@ def extract_subevent_name(info: Tag) -> str:
     return text(names[0])
 
 
+SCHEDULE_FIELDS = {
+    "📅": "date", "⏰ Partida:": "time", "⏰ Partidas:": "time",
+    "⏱️ Limite:": "time_limit", "💧 Abastecimentos:": "aid_stations",
+    "🎒 Material Obrigatório:": "required_equipment",
+}
+
+
+def is_schedule_prose(value: str) -> bool:
+    """A description in a recognized schedule, not another (possibly malformed) field."""
+    value = value.removeprefix("⛰️ ")
+    if not value or not value[0].isalnum() or not any(c.isalpha() for c in value):
+        return False
+    if (any(c in value for c in ":📅⏰⏱💧🎒€$£") or "D+" in value
+            or looks_like_calendar_date(value)
+            or re.match(r"(?:\d+h\d*\b|(?:partidas?|data|hora)\s+(?:às\b|\d))", value, re.I)
+            or re.match(r"(?:Ultra Trail|Trail Longo|Trail Curto)\s*/", value)):
+        return False
+    depth = 0
+    for char in value:
+        if char == "(":
+            depth += 1
+        elif char == ")":
+            depth -= 1
+            if depth < 0:
+                return False
+    return depth == 0
+
+
 def is_elevation_annotation(value: str) -> bool:
-    """Recognize one or two metre values, not dates, times, or prices."""
+    """Recognize source elevation formats without converting them to numbers."""
+    value = value.removeprefix("⛰️ ")
     metres = r"\+?\d+(?:[.,]\d+)?\s*m"
-    pattern = rf"(?:⛰️ )?{metres}(?:\s*/\s*{metres})? D\+(?: / volta| / Grau [1-9]\d*(?: ATRP)?)?"
-    return (re.fullmatch(pattern, value) is not None
-            or re.fullmatch(rf"(?:⛰️ )?D\+\s*{metres}", value) is not None)
+    gain = rf"{metres} D\+"
+    patterns = (
+        rf"(?:{metres}\s*/\s*)?{gain}(?:\s*/\s*volta| / Grau [1-9]\d*(?: ATRP)?| acumulado)?",
+        rf"{metres} a {gain}", rf"{gain} \| {gain}",
+        rf"{gain} \({gain} GPX\)", rf"(?:Até|<) {gain}", rf"D\+\s*{metres}", r"\d+D\+",
+    )
+    if any(re.fullmatch(pattern, value) for pattern in patterns):
+        return True
+    elevation, sep, route = value.partition(" / ")
+    return bool(sep and re.fullmatch(gain, elevation) and route[:1].isupper()
+                and not route.startswith("Grau") and is_schedule_prose(route))
 
 
-def read_schedule(info: Tag) -> dict[str, str]:
-    """Recognize schedule components; time limits/aid details are not start times."""
+def schedule_note_kind(value: str) -> str | None:
+    if value == "Percurso Urbano em Asfalto":
+        return "course surface"
+    if value == "Familiar e Inclusivo":
+        return "audience"
+    if value in {"Circuito Jovem", "Circuito Jovem por Escalões"}:
+        return "circuit"
+    if re.fullmatch(r"(?:Ultra Trail|Trail Longo|Trail Curto) / [1-9][0-9]*h limite", value):
+        return "course limit"
+    if re.fullmatch(r"Limite: [1-9]\d*(?:\.\d{3})* vagas", value):
+        return "capacity"
+    if is_elevation_annotation(value):
+        return "elevation"
+    if value.startswith("⛰️ Dificuldade "):
+        return "difficulty"
+    return None
+
+
+def schedule_components(info: Tag) -> list[str]:
+    """Only split schedule elements after the name, not the name, badge or pricing."""
     if any(value.strip() for value in info.find_all(string=True, recursive=False)):
         raise ValueError(f"Unparsed text outside race-heading fields: {text(info)!r}")
-    parts = {}
+    components = []
     name_seen = False
     for element in info.find_all(recursive=False):
         if element.name == "strong":
@@ -108,30 +164,39 @@ def read_schedule(info: Tag) -> dict[str, str]:
         if not name_seen:
             if element.name != "span":
                 raise ValueError(f"Unknown race heading element: {element.name}")
-            continue  # The category badge is not part of the requested schedule.
-        for component in text(element).split("•"):
-            component = component.strip()
-            if is_elevation_annotation(component):
-                continue  # Recognized elevation annotation, not a date or start time.
-            if re.fullmatch(r"Limite: [1-9]\d*(?:\.\d{3})* vagas", component):
-                continue  # Entry capacity, not a starting time.
-            if component.startswith("⛰️ Dificuldade "):
-                continue  # Recognized course difficulty, not part of the schedule.
-            prefixes = {
-                "📅": "date", "⏰ Partida:": "time", "⏰ Partidas:": "times",
-                "⏱️ Limite:": "time_limit", "💧 Abastecimentos:": "aid_stations",
-                "🎒 Material Obrigatório:": "required_equipment",
-            }
-            for prefix, key in prefixes.items():
-                if component.startswith(prefix):
-                    value = component[len(prefix):].strip()
-                    if not value or key in parts:
-                        raise ValueError(f"Empty/duplicate schedule component {component!r}")
-                    parts[key] = value
-                    break
-            else:
+            continue
+        if element.name not in {"span", "div"} or element.find(lambda t: t.name not in {"strong", "b", "em", "span"}):
+            raise ValueError(f"Unknown schedule element: {element.name}")
+        components.extend(part.strip() for part in text(element).split("•"))
+    return components
+
+
+def read_schedule(info: Tag) -> tuple[dict[str, str], list[str]]:
+    components = schedule_components(info)
+    anchored = any(s.startswith(("📅", "⏰ Partida:", "⏰ Partidas:")) for s in components)
+    parts: dict[str, str] = {}
+    notes: list[str] = []
+    seen_kinds: set[str] = set()
+    for component in components:
+        for prefix, key in SCHEDULE_FIELDS.items():
+            if component.startswith(prefix):
+                value = component[len(prefix):].strip()
+                if not value or key in parts:
+                    raise ValueError(f"Empty/duplicate schedule component {component!r}")
+                parts[key] = value
+                if key not in {"date", "time"}:
+                    notes.append(component)  # Keep the source label as well as its value.
+                break
+        else:
+            kind = schedule_note_kind(component)
+            if kind is not None:
+                if kind in seen_kinds:
+                    raise ValueError(f"Duplicate {kind} note: {component!r}")
+                seen_kinds.add(kind)
+            elif not (anchored and is_schedule_prose(component)):
                 raise ValueError(f"Unknown schedule component {component!r}")
-    return parts
+            notes.append(component)
+    return parts, notes
 
 
 def extract_subevent_date(schedule: dict[str, str], reference: date | None) -> str | None:
@@ -143,6 +208,17 @@ def extract_subevent_date(schedule: dict[str, str], reference: date | None) -> s
 def extract_schedule_dates(schedule: dict[str, str], reference: date | None) -> dict[str, Any]:
     value = schedule.get("date")
     pair = re.fullmatch(r"(.+?) (a|e) (.+)", normalized(value)) if value else None
+    if pair is None and value:
+        dashed = re.fullmatch(r"(\d{1,2})\s*[-–]\s*(\d{1,2} (?:de )?[a-z].*)", normalized(value))
+        if dashed:
+            start, end = date_range_bounds(*dashed.groups(), reference, deadline=False)
+            return {"date": start, "date_end": end}
+        weekday = re.fullmatch(r"(.+) \((seg|ter|qua|qui|sex|sab|dom)\)", normalized(value))
+        if weekday:
+            day = parse_portuguese_date(weekday[1], reference)
+            if date.fromisoformat(day).weekday() != ("seg", "ter", "qua", "qui", "sex", "sab", "dom").index(weekday[2]):
+                raise ValueError(f"Weekday disagrees with date: {value!r}")
+            return {"date": day}
     if pair is None:
         return {"date": extract_subevent_date(schedule, reference)}
     start, end = date_range_bounds(pair[1], pair[3], reference, deadline=False)
@@ -153,21 +229,8 @@ def extract_schedule_dates(schedule: dict[str, str], reference: date | None) -> 
 
 
 def extract_subevent_time(schedule: dict[str, str]) -> str | None:
-    if "time" not in schedule:
-        return None
-    return parse_start_time(schedule["time"])
-
-
-def extract_schedule_times(schedule: dict[str, str]) -> dict[str, Any]:
-    """Keep explicitly listed starts without choosing one wave as the race time."""
-    if "times" not in schedule:
-        return {"time": extract_subevent_time(schedule)}
-    if "time" in schedule:
-        raise ValueError("Conflicting singular and multiple start times")
-    starts = [parse_start_time(value) for value in re.split(r"\s+e\s+|\s*,\s*", schedule["times"])]
-    if len(starts) < 2 or len(set(starts)) != len(starts):
-        raise ValueError("Expected at least two distinct explicit start times")
-    return {"time": None, "times": starts}
+    """Preserve the source start-time text; consumers may interpret it later."""
+    return schedule.get("time")
 
 
 def date_range_bounds(start_text: str, end_text: str, reference: date | None, *, deadline: bool) -> tuple[str, str]:
@@ -312,7 +375,7 @@ def has_calendar_condition(value: str, name: str | None) -> bool:
     return bool(label_core and looks_like_calendar_date(condition))
 
 
-def pricing_date_prefix(value: str, *, shared_day: bool = False) -> tuple[str, str]:
+def pricing_date_prefix(value: str, *, shared_day: bool = False, end_of_day: bool = False) -> tuple[str, str]:
     if shared_day and re.fullmatch(r"\d{1,2}", value):
         return value, ""
     pattern = (r"\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}(?:/\d{4})?"
@@ -327,7 +390,9 @@ def pricing_date_prefix(value: str, *, shared_day: bool = False) -> tuple[str, s
         raise ValueError(f"Incomplete pricing time: {value!r}")
     for clock in re.finditer(r"\b(?:as|pelas) (\d+(?::\d+|h\d*))", suffix):
         # Validate hours-only precision too, without publishing an invented time.
-        parse_start_time(clock[1] + "00" if clock[1].endswith("h") else clock[1])
+        if end_of_day and clock[1] == "24:00":
+            continue  # Exact end of the stated day, not midnight at its start.
+        parse_pricing_clock(clock[1] + "00" if clock[1].endswith("h") else clock[1])
     return match[0], suffix
 
 
@@ -336,7 +401,7 @@ def pricing_condition_core(value: str) -> tuple[str, bool]:
     value = normalized(value)
     boundary = re.fullmatch(r"(ate|apos) (.+)", value)
     if boundary:
-        day, suffix = pricing_date_prefix(boundary[2])
+        day, suffix = pricing_date_prefix(boundary[2], end_of_day=boundary[1] == "ate")
         return f"{boundary[1]} {day}", bool(suffix)
     if " a " in value:
         start, end = value.split(" a ", 1)
@@ -368,6 +433,36 @@ def pricing_label_core(name: str | None) -> tuple[str | None, bool]:
     return pricing_condition_core(value)
 
 
+def is_qualified_registration_note(note: str, reference: date | None) -> bool:
+    """Validate named registration milestones; none alone defines a price window."""
+    value = normalized(note)
+    ballot = re.fullmatch(r"(?:sorteio|candidaturas): (\d.*?) a (.+?)(?: \| resultados: (.+))?", value)
+    if ballot:
+        _, end = date_range_bounds(ballot[1], ballot[2], reference, deadline=True)
+        if ballot[3] and parse_portuguese_date(ballot[3], reference, deadline=True) < end:
+            raise ValueError("Draw results precede application deadline")
+        return True
+    milestone = re.fullmatch(r"(?:sorteio: resultados a|presencial a|prazo limite de registo a|inscricao no sorteio ate) (.+)", value)
+    if milestone:
+        parse_portuguese_date(milestone[1], reference, deadline=True)
+        return True
+    qualified_day = re.fullmatch(r"(.+?) \((?:sujeito a vagas|no secretariado)\)", value)
+    if qualified_day:
+        parse_portuguese_date(qualified_day[1], reference, deadline=True)
+        return True
+    return False
+
+
+def ambiguous_shirt_phase(name: str | None, price: str, note: str, reference: date | None) -> bool:
+    # After-cutoff kit condition and a bare event-day annotation, not two labelled cutoffs.
+    if not (name and normalized(name).startswith("apos ") and normalized(price).endswith(" (sem t-shirt)")
+            and re.fullmatch(r"\d{2}/\d{2}/\d{4}", note) and reference):
+        return False
+    day = parse_portuguese_date(note, reference)
+    start = parse_portuguese_date(normalized(name)[5:], reference, deadline=True)
+    return day == reference.isoformat() and day > start
+
+
 def parse_pricing_phase(value: str, reference: date | None) -> dict[str, Any]:
     """Parse explicit calendar windows; otherwise retain the entire price/note."""
     trailing_pricing_note(value.strip())  # Validate parentheses in the label too.
@@ -377,6 +472,13 @@ def parse_pricing_phase(value: str, reference: date | None) -> dict[str, Any]:
     if not price_text:
         raise ValueError(f"Empty pricing text: {value!r}")
     label_core, label_has_extra_text = pricing_label_core(name)
+    if note and ambiguous_shirt_phase(name, price, note, reference):
+        return {"name": name, "price": price_text, "until": None, "after": None,
+                "review_reason": "unlabelled_event_day_after_kit_cutoff"}
+    if note and not label_core and is_qualified_registration_note(note, reference):
+        if not price:
+            raise ValueError(f"Empty pricing text: {value!r}")
+        return {"name": name, "price": price_text, "until": None, "after": None}
     if note is not None and has_calendar_condition(note, name):
         if not price:
             raise ValueError(f"Empty pricing text: {value!r}")
@@ -397,6 +499,8 @@ def parse_pricing_phase(value: str, reference: date | None) -> dict[str, Any]:
 def split_pricing_rows(value: str) -> list[str]:
     """A pipe inside a parenthetical note is text, not another pricing phase."""
     trailing_pricing_note(value)
+    if re.fullmatch(r"[\d.,]+ USD Internacional \| [\d.,]+ USD EUA(?: \(.+\))?", value):
+        return [value]  # Residency alternatives within one offer, not successive phases.
     parts = []
     depth = start = 0
     for index, character in enumerate(value):
@@ -436,14 +540,17 @@ def parse_subevent(card: Tag, reference: date | None) -> dict[str, Any]:
     info = columns[0]
     name = extract_subevent_name(info)
     try:
-        schedule = read_schedule(info)
+        schedule, notes = read_schedule(info)
         dates = extract_schedule_dates(schedule, reference)
-        times = extract_schedule_times(schedule)
+        race_time = extract_subevent_time(schedule)
         pricing_reference = date.fromisoformat(dates["date"]) if dates["date"] else reference
         pricing = extract_subevent_pricing(columns[1] if len(columns) == 2 else None, pricing_reference)
     except ValueError as error:
         raise ValueError(f"{name!r}: {error}") from error
-    return {"name": name, **dates, **times, "pricing": pricing}
+    race = {"name": name, **dates, "time": race_time, "pricing": pricing}
+    if notes:
+        race["schedule_notes"] = notes
+    return race
 
 
 def parse_subevents(root: Tag | None, event_date: str | None) -> list[dict[str, Any]]:

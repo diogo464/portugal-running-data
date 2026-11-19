@@ -7,6 +7,28 @@
   "date_start": "2026-12-19",
   "date_end": "2026-12-19",
   "description": "O Corvus Trail Branco Gaspar 2026 realiza-se no dia 19 de Dezembro de 2026 (Sábado), com partida agendada a partir das 09:30 em Abrançalha de Baixo, na freguesia de São Vicente, concelho de Abrantes, distrito de Santarém. Esta conceituada competição desportiva proporciona uma experiência única nos trilhos ribatejanos e florestais da região.\n\nO programa integra as provas competitivas de Trail Longo (31 km) e Trail Curto (18 km), certificadas pela Associação de Atletismo de Santarém (AAS) e integradas nos circuitos ITRA, UTMB World Series Qualifier e Circuito de Trail do Ribatejo (CTR), além do Mini Trail (10 km), Caminhada Manuel Silva (10 km) e Trail Kids (1 km). A organização garante postos de controlo e abastecimento regulares, cronometragem eletrónica por chip, reforço final tradicional com sopa e pão com chouriço, apoio médico e lembrança de finalista.\n\nA realização está a cargo do COA – Clube de Orientação e Aventura, em parceria institucional com o Município de Abrantes e a Junta de Freguesia de São Vicente, assegurando um evento seguro, rigoroso e festivo para toda a comunidade desportiva. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Corvus Trail Branco Gaspar 2026?",
+      "answer": "O evento realiza-se no dia 19 de Dezembro de 2026 (Sábado) em Abrançalha de Baixo, concelho de Abrantes, com secretariado e partidas a partir das 09:30."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida das provas?",
+      "answer": "O programa inclui o Trail Longo de 31 km (09:30), Trail Curto de 18 km (10:30), Mini Trail de 10 km (11:00), Caminhada Manuel Silva de 10 km (11:00) e Trail Kids de 1 km (14:10)."
+    },
+    {
+      "question": "Quais são os valores de inscrição e prazos oficiais?",
+      "answer": "As inscrições oficiais decorrem online até 6 de Dezembro de 2026, com valores na 1ª fase de 12,00 € na Caminhada, 14,00 € no Mini Trail, 16,00 € no Trail Curto, 19,00 € no Trail Longo e participação gratuita no Trail Kids."
+    },
+    {
+      "question": "O Corvus Trail pontua para circuitos oficiais?",
+      "answer": "Sim, as provas estão certificadas pela Associação de Atletismo de Santarém (AAS), integram o Circuito de Trail do Ribatejo (CTR) e qualificam com pontos ITRA e UTMB World Series Qualifier."
+    },
+    {
+      "question": "O que inclui a inscrição oficial do participante?",
+      "answer": "A inscrição inclui dorsal, cronometragem eletrónica, seguro desportivo, abastecimentos sólidos e líquidos, lembrança oficial de finalista e reforço final com sopa e pão com chouriço."
+    }
+  ],
   "short_description": "O Corvus Trail Branco Gaspar 2026 realiza-se a 19 de dezembro em Abrantes. Percursos de 31 km, 18 km, 10 km e 1 km. Consulta o regulamento e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corvus-trail-1.webp",
   "images": [
@@ -43,6 +65,97 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/file/d/19ZK5nuK8nCqwhHMpjNAuc6eqZ9n2qXpo/view?usp=sharing",
   "modified_at": "2026-11-14T12:16:29+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo – 31 km",
+      "date": "2026-12-19",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1 (Até 31/10/2026)",
+          "price": "19.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 (01/11 a 06/12/2026)",
+          "price": "23.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto – 18 km",
+      "date": "2026-12-19",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "Fase 1 (Até 31/10/2026)",
+          "price": "16.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 (01/11 a 06/12/2026)",
+          "price": "20.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail – 10 km",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Fase 1 (Até 31/10/2026)",
+          "price": "14.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 (01/11 a 06/12/2026)",
+          "price": "17.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Manuel Silva – 10 km",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Fase 1 (Até 31/10/2026)",
+          "price": "12.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 (01/11 a 06/12/2026)",
+          "price": "15.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids – 1 km",
+      "date": "2026-12-19",
+      "time": "14:10",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.4735948,
     "longitude": -8.2296285

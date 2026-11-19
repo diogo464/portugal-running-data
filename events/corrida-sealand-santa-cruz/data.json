@@ -1,0 +1,113 @@
+{
+  "id": 50492,
+  "slug": "corrida-sealand-santa-cruz",
+  "url": "https://www.portugalrunning.com/eventos/corrida-sealand-santa-cruz/",
+  "title": "Corrida Sealand Santa Cruz 2026",
+  "date": "2026-09-13",
+  "date_start": "2026-09-13",
+  "date_end": null,
+  "description": "A VIII Corrida Sealand Santa Cruz 2026 (powered by West Life) realiza-se no domingo, 13 de setembro de 2026, na icónica estância balnear da Praia de Santa Cruz (freguesia da Silveira), concelho de Torres Vedras, no distrito de Lisboa. Organizada pela Associação Sealand Santa Cruz com a cronometragem eletrónica, a prova celebra a energia do desporto costeiro e o estilo de vida atlântico.\n\nCom partida e meta no central Largo Jaime Baptista da Costa, os participantes podem competir na Corrida de 10 km às 10:00 ou desfrutar da Caminhada de 6 km às 10:05. O percurso percorre a orla marítima em direção à Praia Azul e ao Aeródromo de Santa Cruz, oferecendo aos atletas a beleza das falésias do Oeste e a tradicional oferta de pastéis de feijão e vinho regional na meta.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida Sealand Santa Cruz 2026?",
+      "answer": "A corrida realiza-se no domingo, 13 de setembro de 2026, com concentração, partida e chegada no Largo Jaime Baptista da Costa, na Praia de Santa Cruz (Torres Vedras)."
+    },
+    {
+      "question": "Quais são as distâncias e percursos da prova?",
+      "answer": "O evento conta com a Corrida de 10 km (com partida às 10:00) e a Caminhada de 6 km (partida às 10:05), contornando as margens costeiras até à Praia Azul e Aeródromo."
+    },
+    {
+      "question": "O que inclui o kit de participante?",
+      "answer": "O kit inclui dorsal personalizado, t-shirt técnica oficial do evento, seguro desportivo, medalha finisher, abastecimentos e reforço na meta com o típico pastel de feijão e fruta."
+    },
+    {
+      "question": "Existem prémios por escalão?",
+      "answer": "Sim, são atribuídos troféus e garrafas de vinho aos três primeiros classificados de todos os escalões etários masculinos e femininos."
+    },
+    {
+      "question": "Onde decorre o levantamento dos dorsais?",
+      "answer": "A entrega dos kits decorre na sede da Sealand em Santa Cruz nos dias 11 e 12 de setembro (10h00 às 19h00) e no dia da prova junto à partida entre as 08h00 e as 09h30."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações do Corrida Sealand Santa Cruz 2026. Vê os tempos dos atletas e o resumo da prova realizada a 2026-09-13!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/04/pop_i1bxv3a938.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/04/pop_i1bxv3a938.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Sealand Santa Cruz / West Life",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Largo Jaime Baptista da Costa, Praia de Santa Cruz",
+    "street_address": null,
+    "locality": "Torres Vedras",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.recordepessoal.pt/evento/viiicorridasealandsantacruz",
+  "registration_url": null,
+  "results_url": "https://www.recordepessoal.pt/evento/viiicorridasealandsantacruz",
+  "regulations_url": null,
+  "modified_at": "2026-09-13T11:32:43+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Sealand 10K",
+      "date": "2026-09-13",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "until": "2026-07-12"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "until": "2026-08-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "18.00 €",
+          "until": "2026-09-06"
+        },
+        {
+          "name": "Última Hora",
+          "price": "20.00 € (véspera do evento)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Sealand 6K",
+      "date": "2026-09-13",
+      "time": "10:05",
+      "pricing": [
+        {
+          "name": "Até 06 Set",
+          "price": "8.00 €",
+          "until": "2026-09-06"
+        },
+        {
+          "name": "Última Hora",
+          "price": "10.00 € (véspera do evento)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

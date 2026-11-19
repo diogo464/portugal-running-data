@@ -7,6 +7,28 @@
   "date_start": "2027-03-14",
   "date_end": "2027-03-14",
   "description": "Os Trilhos dos Calceteiros 2027 realizam-se no domingo, 14 de Março de 2027, na histórica vila de Fanhões — a Capital do Calceteiro —, no concelho de Loures, distrito de Lisboa. Promovida pela Associação Faz-te aos Trilhos! com o forte apoio da Junta de Freguesia de Fanhões e da Câmara Municipal de Loures, a prova homenageia a nobre arte e memória dos mestres calceteiros portugueses.\n\nCom concentração e partidas nas imediações dos Bombeiros Voluntários de Fanhões, o Trail Longo (31 km / 1300m D+) arranca às 09h00, o Trail Curto (17 km / 700m D+) às 09h30, o Trail Experience (10 km / 400m D+) às 09h50 e a Caminhada (10 km) às 10h00. Os percursos exploram cenários deslumbrantes por Fanhões, São Julião do Tojal, Bucelas e Lousa, passando pelo Forte do Mosqueiro e de Ribas, culminando com medalha comemorativa, t-shirt técnica e o afamado almoço de feijoada de javali.",
+  "faq": [
+    {
+      "question": "Quando e onde se realizam os Trilhos dos Calceteiros 2027?",
+      "answer": "O evento realiza-se no domingo, 14 de Março de 2027, em Fanhões, concelho de Loures (Lisboa)."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O Trail Longo 31 km parte às 09h00, o Trail Curto 17 km às 09h30, o Trail Experience 10 km às 09h50 e a Caminhada 10 km às 10h00."
+    },
+    {
+      "question": "Por onde passam os percursos?",
+      "answer": "Os percursos percorrem trilhos de Fanhões, Bucelas e Lousa, com passagem histórica pelas fortificações militares das Linhas de Torres (Forte do Mosqueiro e Forte de Ribas)."
+    },
+    {
+      "question": "Existe almoço convívio no evento?",
+      "answer": "Sim, a organização disponibiliza opcionalmente o tradicional almoço com a afamada feijoada de javali da região."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições realizam-se online através do portal ACorrer."
+    }
+  ],
   "short_description": "O Trilhos dos Calceteiros 2027 realiza-se a 14 de março em Fanhões, Loures. Provas de trail de 31 km, 17 km, 10 km e caminhada. Inscrições oficiais abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trilhos-dos-calceteiros-2027.webp",
   "images": [
@@ -41,6 +63,69 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:47:03+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 31 km (1300m D+)",
+      "date": "2027-03-14",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrições Abertas",
+          "price": "Oficial ACorrer (até limite de vagas)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "1300m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto 17 km (700m D+)",
+      "date": "2027-03-14",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Inscrições Abertas",
+          "price": "Oficial ACorrer (até limite de vagas)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "700m D+"
+      ]
+    },
+    {
+      "name": "Trail Experience 10 km (400m D+)",
+      "date": "2027-03-14",
+      "time": "09:50",
+      "pricing": [
+        {
+          "name": "Inscrições Abertas",
+          "price": "Oficial ACorrer (até limite de vagas)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "400m D+"
+      ]
+    },
+    {
+      "name": "Caminhada dos Calceteiros 10 km",
+      "date": "2027-03-14",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrições Abertas",
+          "price": "Oficial ACorrer (até limite de vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.8792635,
     "longitude": -9.1503076

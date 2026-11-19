@@ -1,0 +1,79 @@
+{
+  "id": 49999,
+  "slug": "corrida-do-tejo",
+  "url": "https://www.portugalrunning.com/eventos/corrida-do-tejo/",
+  "title": "45ª Corrida do Tejo 2026",
+  "date": "2026-09-13",
+  "date_start": "2026-09-13",
+  "date_end": null,
+  "description": "A 45ª Corrida do Tejo 2026 realiza-se no domingo, 13 de setembro de 2026, afirmando-se como uma das provas de atletismo de estrada mais míticas, participadas e emblemáticas de Portugal. Organizada diretamente pela Câmara Municipal de Oeiras desde 1981, a corrida celebra o desporto para todos com um ambiente costeiro deslumbrante ao longo da foz do Rio Tejo e do Oceano Atlântico.\n\nO clássico traçado de 10 km em linha reta decorre na Avenida Marginal (EN 6) totalmente cortada ao trânsito, com partida junto à Estação CP de Algés e meta instalada na Praia da Torre, em Oeiras. Com partidas organizadas por vagas e caixas de ritmo (ondas de partida), o evento assegura abastecimentos aos 5 km e na meta, t-shirt técnica oficial, medalha finisher comemorativa, transporte gratuito CP e seguro desportivo.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário de partida da Corrida do Tejo 2026?",
+      "answer": "A 45ª edição realiza-se no domingo, 13 de setembro de 2026, com início às 09h00 através de partidas faseadas por vagas de ritmo."
+    },
+    {
+      "question": "Onde se localizam os pontos de partida e de meta?",
+      "answer": "A partida situa-se na Avenida Marginal junto à Estação de Algés e a meta encontra-se na Praia da Torre, em Oeiras."
+    },
+    {
+      "question": "Qual é a distância e como se caracteriza o percurso?",
+      "answer": "A prova tem a distância oficial de 10.000 metros, disputada integralmente em asfalto na Avenida Marginal com vista panorâmica para o mar."
+    },
+    {
+      "question": "Existe transporte público gratuito para os atletas?",
+      "answer": "Sim, os atletas têm direito a transporte gratuito nos comboios urbanos da Linha de Cascais da CP mediante apresentação do dorsal de participante."
+    },
+    {
+      "question": "Como efetuar a inscrição oficial na prova?",
+      "answer": "As inscrições oficiais decorrem no site oficial da Corrida do Tejo através do link direto disponibilizado no portal Portugal Running."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e vencedores da 45ª Corrida do Tejo 2026. Pódios masculino e feminino, tempos dos 7.815 atletas e estatísticas dos 10 km.",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/45-corrida-do-tejo-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/45-corrida-do-tejo-2026.webp"
+  ],
+  "categories": [
+    "10k",
+    "run"
+  ],
+  "category_slugs": [
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Câmara Municipal de Oeiras",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Avenida Marginal (Estação CP de Algés), Oeiras",
+    "street_address": null,
+    "locality": "Oeiras",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://corridadotejo.com/",
+  "registration_url": null,
+  "results_url": "https://www.eventos.hmssports.pt/eventos/ctj/results/forms26/pt/classificacao.aspx",
+  "regulations_url": null,
+  "modified_at": "2026-10-28T08:42:29+00:00",
+  "subevents": [
+    {
+      "name": "Corrida do Tejo 10 km",
+      "date": "2026-09-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "13.00 € a 18.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

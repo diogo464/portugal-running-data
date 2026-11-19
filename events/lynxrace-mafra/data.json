@@ -1,0 +1,116 @@
+{
+  "id": 47769,
+  "slug": "lynxrace-mafra",
+  "url": "https://www.portugalrunning.com/eventos/lynxrace-mafra/",
+  "title": "Lynxrace Mafra 2026",
+  "date": "2026-09-27",
+  "date_start": "2026-09-27",
+  "date_end": null,
+  "description": "O Lynxrace Mafra 2026 realiza-se no domingo, 27 de Setembro de 2026, no cenário imponente e exclusivo da Tapada Militar de Mafra. A prova integra o prestigiado Circuito Lynx e desafia atletas de todos os níveis a superarem obstáculos naturais e militares no coração da natureza.\n\nCom partida e chegada no Campo dos Plátanos (Lynx Village), o evento dispõe de percursos na vertente Competitive (para atletas que procuram tempos cronometrados, superação rigorosa e pódio) e Open (orientada para a diversão, espírito de equipa e entreajuda), além da corrida dedicada Lynx Kids.\n\nA organização está a cargo da Associação Desportiva Lynx, garantindo uma estrutura de segurança e apoio exemplar, cronometragem eletrónica, abastecimentos e um ambiente vibrante de superação desportiva.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Lynxrace Mafra 2026?",
+      "answer": "O evento realiza-se no domingo, 27 de Setembro de 2026, no Campo dos Plátanos (Lynx Village), situado no interior da Tapada Militar de Mafra, com acesso pela porta de armas junto ao Largo General Humberto Delgado."
+    },
+    {
+      "question": "Quais são as distâncias e formatos de prova disponíveis?",
+      "answer": "O programa inclui a prova de 10 km (30 obstáculos) nas vertentes Competitive e Open, a prova de 5 km (20 obstáculos) na vertente Open e a corrida infantil Lynx Kids de 2 km."
+    },
+    {
+      "question": "Qual é a diferença entre a vertente Competitive e Open?",
+      "answer": "Na vertente Competitive os atletas cumprem rigorosamente todos os obstáculos sob cronometragem para classificação e pódios. Na vertente Open o foco é a diversão, superação individual e entreajuda entre equipas."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial do evento?",
+      "answer": "O regulamento oficial em PDF do Circuito Lynx 2026 está disponível para consulta e download direto na ficha técnica do evento no portal Portugal Running."
+    },
+    {
+      "question": "Como e onde é efetuado o levantamento dos dorsais e kit de atleta?",
+      "answer": "Os kits podem ser levantados no local da prova na véspera (das 15h00 às 18h00) ou no próprio dia da prova (a partir das 07h30 até às 10h00)."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Lynxrace Mafra 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-lynxrace-mafra-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-lynxrace-mafra-1.webp"
+  ],
+  "categories": [
+    "kids",
+    "run"
+  ],
+  "category_slugs": [
+    "obstaculos",
+    "ocr-kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Lynxrace / Associação Desportiva Lynx",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Tapada Militar de Mafra (Campo dos Plátanos)",
+    "street_address": null,
+    "locality": "Mafra",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/lynxrace-mafra-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/lynxrace-mafra-2026",
+  "regulations_url": "https://stopandgo.net/storage/events/lynxrace-mafra-2026/6a39829634418_2.Regulamento%20Geral%20CIRCUITO%20LYNX%202026_Vouzela_Mafra_Oeiras_16%20junho.pdf",
+  "modified_at": "2026-10-29T18:43:46+00:00",
+  "subevents": [
+    {
+      "name": "Lynx 10K (Competitive / Open)",
+      "date": "2026-09-27",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Até 30/06",
+          "price": "28.00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "Última Fase",
+          "price": "30.00 €",
+          "after": "2026-07-01",
+          "until": "2026-09-16",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Lynx 5K (Open / Diversão)",
+      "date": "2026-09-27",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Até 30/06",
+          "price": "22.00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "Última Fase",
+          "price": "25.00 €",
+          "after": "2026-07-01",
+          "until": "2026-09-16",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Lynx Kids",
+      "date": "2026-09-27",
+      "time": "11:30",
+      "pricing": [
+        {
+          "name": "Preço Único",
+          "price": "15.00 €",
+          "until": "2026-09-16"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2026-12-19",
   "date_end": "2026-12-19",
   "description": "A DECATHLON São Silvestre Montijo 2026 realiza-se no dia 19 de Dezembro de 2026 (Sábado), com partida marcada a partir das 16:30 na Praça da República, no concelho do Montijo, distrito de Setúbal. A prova junta milhares de corredores e famílias numa grande celebração atlética e natalícia pelas principais avenidas da cidade.\n\nO programa desportivo tem início às 16:30 com a animada Kids Race (500m) para os mais jovens, seguindo-se às 17:00 a veloz Corrida de 10 km cronometrada por chip num traçado propício a recordes pessoais, e às 17:05 a descontraída Caminhada de 5 km pela ciclovia da Frente Ribeirinha. Todos os participantes recebem t-shirt técnica oficial, dorsal, medalha finisher e ofertas especiais dos parceiros.\n\nA iniciativa é promovida pela Câmara Municipal do Montijo em conjunto com a Decathlon Montijo e com organização técnica e cronometragem eletrónica.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a DECATHLON São Silvestre Montijo 2026?",
+      "answer": "O evento realiza-se no sábado, 19 de Dezembro de 2026, com partida e chegada na Praça da República, no centro do Montijo."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "A Kids Race (500m) parte às 16:30, a Corrida de 10 km arranca às 17:00 e a Caminhada de 5 km tem início às 17:05."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento dos kits de participante?",
+      "answer": "O levantamento realiza-se na Decathlon Montijo a 18 de dezembro (10h às 20h) e 19 de dezembro (10h às 13h), ou na Praça da República a 19 de dezembro entre as 15h e as 16h."
+    },
+    {
+      "question": "O que inclui o kit oficial do atleta?",
+      "answer": "Inclui t-shirt técnica oficial, dorsal personalizado (com chip na corrida de 10 km), medalha finisher e vales de desconto na Decathlon e Jardim Zoológico de Lisboa."
+    },
+    {
+      "question": "Quem é a entidade promotora e organizadora da prova?",
+      "answer": "A prova é promovida pela Câmara Municipal do Montijo em parceria com a Decathlon Montijo e organização técnica da Xistarca."
+    }
+  ],
   "short_description": "A São Silvestre do Montijo 2026 realiza-se a 19 de dezembro. Consulta os horários de partida, percurso de 10 km e 5 km e garante aqui a tua inscrição oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-montijo-1.webp",
   "images": [
@@ -45,6 +67,26 @@
   "results_url": null,
   "regulations_url": "https://xistarca.pt/wp-content/uploads/Regulamento-Sao-Silvestre-Montijo-2026.pdf",
   "modified_at": "2026-11-11T07:44:13+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10K",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada 5K",
+      "date": "2026-12-19",
+      "time": "17:05",
+      "pricing": []
+    },
+    {
+      "name": "Kids Race 500m",
+      "date": "2026-12-19",
+      "time": "16:30",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 38.7065326,
     "longitude": -8.9765351

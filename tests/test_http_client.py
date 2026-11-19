@@ -81,6 +81,19 @@ class HttpClientTests(unittest.TestCase):
         self.assertGreaterEqual(self.seen[1][2] - self.seen[0][2], 0.08)
         self.assertNotIn("Cookie", self.seen[1][1])
 
+    def test_regulation_redirect_cookies_are_local_to_one_origin_and_one_chain(self):
+        self.routes["/start"] = (302, {"Location": "/same", "Set-Cookie": "queue=pass; Path=/"}, b"")
+        self.routes["/same"] = (302, {"Location": f"http://localhost:{self.server.server_port}/other"}, b"")
+        self.routes["/other"] = (302, {"Location": self.base + "/back", "Set-Cookie": "unrelated=1; Path=/"}, b"")
+        self.routes["/back"] = (200, {"Set-Cookie": "end=1"}, b"ok")
+        with HttpClient() as client, use_client(client):
+            with open_url(Request(self.base + "/start"), redirect_cookies=True) as response:
+                self.assertEqual(response.read(), b"ok")
+            self.assertFalse(client.session.cookies)
+            with open_url(Request(self.base + "/back"), redirect_cookies=True):
+                pass
+        self.assertEqual([h.get("Cookie") for _, h, _ in self.seen], [None, "queue=pass", None, None, None])
+
     def test_cross_origin_redirect_does_not_forward_authorization(self):
         self.routes["/redirect"] = (302, {"Location": f"http://localhost:{self.server.server_port}/ok"}, b"")
         self.routes["/ok"] = (200, {}, b"ok")

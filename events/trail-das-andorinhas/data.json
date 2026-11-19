@@ -7,6 +7,28 @@
   "date_start": "2026-12-13",
   "date_end": "2026-12-13",
   "description": "O X – Trail das Andorinhas 2026 realiza-se no domingo, 13 de dezembro de 2026, com secretariado, partida e meta instalados no Parque Desportivo das Andorinhas, na freguesia de Sobradelo da Goma, concelho da Póvoa de Lanhoso (distrito de Braga). Na sua 10ª edição, a prova integra oficialmente o Circuito Regional de Trail da Associação de Atletismo de Braga (época 2026/2027), consolidando-se como um dos desafios de inverno mais emblemáticos do Minho.\n\nO programa desportivo arranca às 08:45 com o Trail Kids gratuito (escalões de Benjamins A/B e Infantis com 1000 m e Iniciados e Juvenis com 2500 m), seguindo-se o exigente Trail Longo de 28 km às 09:30 e o Trail Curto de 16 km em simultâneo com a Caminhada de 5 km a partir das 09:45. Os percursos serpenteiam pelas encostas graníticas, bosques autóctones e vales rurais da serra da Póvoa de Lanhoso — terra histórica do imponente Castelo de Lanhoso e da tradicional filigrana — exigindo autossuficiência hídrica, manta térmica e respeito ambiental.\n\nOrganizado pelo Grupo Desportivo da Goma em parceria com o Município da Póvoa de Lanhoso e a Associação de Atletismo de Braga, o evento garante cronometragem eletrónica, seguro desportivo, banhos quentes, abastecimentos líquidos e sólidos em corrida e no final, bem como oferta alusiva à 10ª edição para inscrições confirmadas até 29 de novembro. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o X – Trail das Andorinhas 2026?",
+      "answer": "O X – Trail das Andorinhas 2026 (10ª edição) realiza-se no domingo, 13 de dezembro de 2026, com secretariado, partida e chegada no Parque Desportivo das Andorinhas, em Sobradelo da Goma, concelho da Póvoa de Lanhoso (distrito de Braga)."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida do Trail das Andorinhas 2026?",
+      "answer": "O evento inclui o Trail Kids (1000 m para Benjamins/Infantis e 2500 m para Iniciados/Juvenis) às 08:45, o Trail Longo de 28 km com partida às 09:30, e o Trail Curto de 16 km e a Caminhada de 5 km a partir das 09:45."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "Até 29 de novembro de 2026, os valores são de 18,00 € para o Trail Longo 28 km (14,00 € para federados AABraga), 15,00 € para o Trail Curto 16 km (12,00 € para federados AABraga), 6,00 € para a Caminhada de 5 km e gratuito para o Trail Kids. Entre 30 de novembro e 6 de dezembro de 2026 aplica-se um agravamento de 5,00 € nas provas pagas."
+    },
+    {
+      "question": "Qual é o tempo limite (cut-off) e o material aconselhado?",
+      "answer": "O tempo máximo de conclusão é de 5 horas para o Trail Longo (28 km) e de 4 horas para o Trail Curto (16 km). Como a organização não disponibiliza copos descartáveis nos abastecimentos, é obrigatório levar reservatório de água (mínimo 1L no Trail Longo e 0,5L no Trail Curto), telemóvel e manta térmica."
+    },
+    {
+      "question": "Quem organiza o evento e o que está incluído na inscrição?",
+      "answer": "A prova é organizada pelo Grupo Desportivo da Goma em parceria com o Município da Póvoa de Lanhoso e a Associação de Atletismo de Braga. A inscrição inclui dorsal com chip (provas competitivas), seguro de acidentes pessoais, abastecimentos líquidos e sólidos, banhos e balneários e oferta oficial da 10ª edição para pagamentos até 29 de novembro."
+    }
+  ],
   "short_description": "O X - Trail das Andorinhas 2026 realiza-se a 13 de dezembro na Póvoa de Lanhoso. Provas de 28 km, 16 km, Caminhada 5 km e Kids. Consulta o guia e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-das-andorinhas.webp",
   "images": [
@@ -43,6 +65,83 @@
   "results_url": null,
   "regulations_url": "https://sinctime.com/storage/files/eventos/4713/6b82/0a99/485b/952f/893f/9951/fe88.pdf",
   "modified_at": "2026-11-13T18:35:09+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 28K",
+      "date": "2026-12-13",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (Geral / Associados AABraga: 14,00 €)",
+          "price": "18,00 €",
+          "until": "2026-11-29"
+        },
+        {
+          "name": "2ª Fase (Agravamento após 29/11)",
+          "price": "23,00 €",
+          "until": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 16K",
+      "date": "2026-12-13",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase (Geral / Associados AABraga: 12,00 €)",
+          "price": "15,00 €",
+          "until": "2026-11-29"
+        },
+        {
+          "name": "2ª Fase (Agravamento após 29/11)",
+          "price": "20,00 €",
+          "until": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5K",
+      "date": "2026-12-13",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase (Com direito a oferta oficial)",
+          "price": "6,00 €",
+          "until": "2026-11-29"
+        },
+        {
+          "name": "2ª Fase (Agravamento após 29/11)",
+          "price": "11,00 €",
+          "until": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids (Benjamins e Infantis)",
+      "date": "2026-12-13",
+      "time": "08:45",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (Nascidos entre 2013 e 2019)",
+          "price": "0,00 €",
+          "until": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids (Iniciados e Juvenis)",
+      "date": "2026-12-13",
+      "time": "08:45",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (Nascidos entre 2009 e 2012)",
+          "price": "0,00 €",
+          "until": "2026-12-06"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.5647824,
     "longitude": -8.1825192

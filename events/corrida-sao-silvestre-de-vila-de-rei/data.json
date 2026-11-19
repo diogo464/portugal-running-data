@@ -7,6 +7,28 @@
   "date_start": "2026-12-26",
   "date_end": "2026-12-26",
   "description": "A 1ª Corrida São Silvestre de Vila de Rei 2026 realiza-se no dia 26 de dezembro de 2026 (sábado), com partida da prova principal agendada para as 16:00 junto ao Edifício dos Paços do Concelho de Vila de Rei, no distrito de Castelo Branco. Organizada pelo Município de Vila de Rei (através da Divisão de Turismo, Cultura, Ambiente, Desporto e Juventude), esta edição inaugural leva a tradição festiva das corridas de final de ano ao Centro Geodésico de Portugal num traçado circular 100% urbano.\n\nO evento compreende uma Corrida de Estrada de 10 km (partida às 16:00, destinada a atletas a partir dos 16 anos, com abastecimento líquido ao km 5 e medalha finisher) e uma Caminhada de 5 km não competitiva (partida às 16:30, aberta a participantes a partir dos 8 anos). A jornada encerra com animação musical na meta às 18:00, lanche convívio incluído na inscrição às 18:30 e cerimónia de entrega de prémios às 19:00, atribuindo vouchers de compras no comércio local (75 €, 50 € e 35 €) aos pódios da geral e de cada escalão. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 1ª Corrida São Silvestre de Vila de Rei 2026?",
+      "answer": "A 1ª Corrida São Silvestre de Vila de Rei realiza-se no sábado, 26 de dezembro de 2026, com partida e chegada junto ao Edifício dos Paços do Concelho de Vila de Rei (Castelo Branco). A Corrida de 10 km parte às 16:00 (briefing às 15:45) e a Caminhada de 5 km parte às 16:30 (briefing às 16:25)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "Até 30 de novembro de 2026 (1º período), a inscrição custa 10,00 € na Corrida de 10 km e 8,00 € na Caminhada de 5 km. De 1 a 18 de dezembro de 2026 (2º período), o valor passa para 12,50 € na Corrida e 10,00 € na Caminhada. Todos os participantes recebem lanche convívio e podem adquirir a t-shirt técnica oficial por um suplemento opcional de 5,00 €."
+    },
+    {
+      "question": "Onde e a que horas funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no próprio dia da prova (26 de dezembro de 2026), entre as 14:00 e as 15:30, no Edifício dos Paços do Concelho de Vila de Rei."
+    },
+    {
+      "question": "Que prémios são atribuídos na Corrida de 10 km?",
+      "answer": "Todos os atletas que concluam os 10 km recebem medalha de finisher. Os três primeiros classificados da geral e de cada escalão (masculino e feminino) recebem vouchers para descontar no comércio local de Vila de Rei no valor de 75,00 € (1º lugar), 50,00 € (2º lugar) e 35,00 € (3º lugar), além de troféus para as 3 melhores equipas, melhores atletas residentes no concelho e equipa/associação mais numerosa."
+    },
+    {
+      "question": "Qual é a entidade organizadora e o contacto oficial?",
+      "answer": "O evento é organizado pelo Município de Vila de Rei (Divisão de Turismo, Cultura, Ambiente, Desporto e Juventude), disponibilizando o e-mail oficial desporto@cm-viladerei.pt e o regulamento completo em PDF."
+    }
+  ],
   "short_description": "A 1ª Corrida São Silvestre de Vila de Rei 2026 realiza-se a 26 de dezembro em Vila de Rei (Castelo Branco). Corrida 10 km, caminhada 5 km e inscrições abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-corrida-sao-silvestre-de-vila-de-rei.webp",
   "images": [
@@ -43,6 +65,52 @@
   "results_url": null,
   "regulations_url": "https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/normas-corrida-sao-silvestre-vila-de-rei.pdf",
   "modified_at": "2026-11-12T06:21:10+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 10 km",
+      "date": "2026-12-26",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "10,00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": null,
+          "price": "12,50 €",
+          "after": "2026-12-01",
+          "until": "2026-12-18",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: Abastecimento líquido ao km 5 e na meta"
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-12-26",
+      "time": "16:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "8,00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": null,
+          "price": "10,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-18",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: Sem fins competitivos"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.8197117,
     "longitude": -7.4964662

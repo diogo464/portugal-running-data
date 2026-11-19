@@ -1,0 +1,153 @@
+{
+  "id": 48388,
+  "slug": "paiva-montemuro-trail",
+  "url": "https://www.portugalrunning.com/eventos/paiva-montemuro-trail/",
+  "title": "Paiva Montemuro Trail 2026",
+  "date": "2026-09-06",
+  "date_start": "2026-09-06",
+  "date_end": null,
+  "description": "O Paiva Montemuro Trail 2026 regressa no domingo, 6 de setembro de 2026, a Parada de Ester, no concelho de Castro Daire. Cruzando cenários únicos entre o Vale do Rio Paiva e as encostas agrestes da Serra de Montemuro, o evento convida os atletas a percorrer caminhos ancestrais, bosques autóctones e passagens de montanha de extraordinária beleza natural.\n\nCom centro nevrálgico no Campo de Futebol de Parada de Ester, a prova integra o Trail Longo (25 km), o Trail Curto (15 km) e a Caminhada (12 km). A organização disponibiliza cronometragem eletrónica com chip, t-shirt técnica oficial, medalha finisher, abastecimentos reforçados, balneários com duches quentes e a tradicional refeição pós-prova para restabelecimento de energias.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida do Paiva Montemuro Trail?",
+      "answer": "A prova realiza-se no domingo, 6 de setembro de 2026, com partida no Campo de Futebol de Parada de Ester, concelho de Castro Daire, distrito de Viseu."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O Trail Longo de 25 km arranca às 08h00, enquanto o Trail Curto de 15 km e a Caminhada de 12 km têm partida conjunta às 08h30."
+    },
+    {
+      "question": "Onde posso levantar o dorsal e o kit de atleta?",
+      "answer": "O secretariado funciona no sábado, 5 de setembro (14h00-17h00) na Junta de Freguesia de Parada de Ester, e no domingo a partir das 07h00 no Campo de Futebol."
+    },
+    {
+      "question": "O que está incluído no valor da inscrição?",
+      "answer": "A inscrição inclui dorsal com chip Stop and Go, t-shirt técnica oficial, seguro de acidentes, medalha finisher, abastecimentos, duches e refeição ligeira pós-prova."
+    },
+    {
+      "question": "Como posso garantir a minha inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem através da plataforma Stop and Go, acessível diretamente a partir do link no portal Portugal Running."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações do Paiva Montemuro Trail 2026. Vê os tempos dos atletas e o resumo da prova realizada a 2026-09-06!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/paiva-montemuro-trail-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/paiva-montemuro-trail-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Comissão Organizadora Paiva Montemuro Trail",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Campo de Futebol de Parada de Ester, Castro Daire",
+    "street_address": null,
+    "locality": "Castro Daire",
+    "region": "Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/paiva-montemuro-trail-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/paiva-montemuro-trail-2026",
+  "regulations_url": null,
+  "modified_at": "2026-09-06T17:47:50+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 25 km",
+      "date": "2026-09-06",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "20.00 €",
+          "until": "2026-02-28"
+        },
+        {
+          "name": "Fase 1",
+          "price": "22.00 €",
+          "after": "2026-03-01",
+          "until": "2026-03-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 2",
+          "price": "24.00 €",
+          "after": "2026-04-01",
+          "until": "2026-06-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "26.00 €",
+          "after": "2026-06-16",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 15 km",
+      "date": "2026-09-06",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "15.00 €",
+          "until": "2026-02-28"
+        },
+        {
+          "name": "Fase 1",
+          "price": "18.00 €",
+          "after": "2026-03-01",
+          "until": "2026-04-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 2",
+          "price": "20.00 €",
+          "after": "2026-04-16",
+          "until": "2026-06-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "22.00 €",
+          "after": "2026-06-16",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 12 km",
+      "date": "2026-09-06",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "8.00 €",
+          "until": "2026-02-28"
+        },
+        {
+          "name": "Fase Única",
+          "price": "10.00 €",
+          "after": "2026-03-01",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ]
+}

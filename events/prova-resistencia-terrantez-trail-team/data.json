@@ -1,0 +1,120 @@
+{
+  "id": 51585,
+  "slug": "prova-resistencia-terrantez-trail-team",
+  "url": "https://www.portugalrunning.com/eventos/prova-resistencia-terrantez-trail-team/",
+  "title": "2ª Prova de Resistência Terrantêz Trail Team 2026",
+  "date": "2026-08-29",
+  "date_start": "2026-08-29",
+  "date_end": null,
+  "description": "A 2ª Prova de Resistência Terrantêz Trail Team 2026 desafia a tua capacidade física e estratégia de ritmo num cenário natural privilegiado: o Polje de Minde / Mira de Aire, inserido no Parque Natural das Serras de Aire e Candeeiros, na vila de Minde, concelho de Alcanena (distrito de Santarém). Em pleno final de tarde de verão, os atletas percorrem um circuito sombreado e acessível de 3,5 km em piso misto ao longo de 3 horas consecutivas.\n\nCom categorias competitivas em Individual e Duplas (masculinas, femininas e mistas em regime de estafeta com troca de chip), o evento inclui ainda uma participativa Caminhada. A organização do Terrantêz Trail Team e da Casa do Povo de Minde proporciona uma experiência de convívio completa, com abastecimentos na meta, banhos quentes no Pavilhão Gimnodesportivo de Minde e jantar de confraternização com entrega de prémios no Pavilhão Ana Sonça.",
+  "faq": [
+    {
+      "question": "Como funciona a 2ª Prova de Resistência Terrantêz Trail Team 2026?",
+      "answer": "A prova tem a duração contínua de 3 horas num circuito fechado de 3,5 km no Polje de Minde/Mira de Aire. A classificação é determinada pelo número de voltas completadas dentro do tempo limite. Em caso de empate no número de voltas, vence a ordem de chegada na última volta."
+    },
+    {
+      "question": "Qual é a data, o horário e o local de partida?",
+      "answer": "A prova realiza-se no sábado, 29 de agosto de 2026, com partida às 17:00 e término às 20:00 no Polje de Minde/Mira de Aire, na freguesia de Minde, concelho de Alcanena (Santarém)."
+    },
+    {
+      "question": "Como funcionam as provas por duplas?",
+      "answer": "Nas duplas (masculinas, femininas ou mistas), a corrida realiza-se em regime de estafeta. A troca do chip de cronometragem é feita na zona assinalada junto à meta, sendo obrigatório que cada elemento da dupla complete pelo menos uma volta inteira."
+    },
+    {
+      "question": "O que está incluído no valor da inscrição?",
+      "answer": "A inscrição inclui dorsal com chip, lembranças do evento, abastecimentos líquidos e sólidos durante a corrida, banhos quentes, seguros de acidentes e refeição/jantar pós-prova no Pavilhão Ana Sonça."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem na plataforma ACorrer.pt até 23 de agosto de 2026 (limitadas a 200 atletas), com todas as informações e acompanhamento no Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do 2ª Prova de Resistência Terrantêz Trail Team 2026. Consulta os tempos e os vencedores da prova realizada a 2026-08-29!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/2-prova-de-resistencia-terrantez-trail-team-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/2-prova-de-resistencia-terrantez-trail-team-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-endurance"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Terrantêz Trail Team / Casa do Povo de Minde",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Polje de Minde / Mira de Aire, Minde",
+    "street_address": null,
+    "locality": "Alcanena",
+    "region": "Santarém",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/2-prova-de-resistencia-terrantez-trail-team",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/2-prova-de-resistencia-terrantez-trail-team",
+  "regulations_url": null,
+  "modified_at": "2026-09-03T00:43:14+00:00",
+  "subevents": [
+    {
+      "name": "Resistência 3H Individual",
+      "date": "2026-08-29",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "18.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "22.00 €",
+          "until": "2026-08-23"
+        }
+      ],
+      "schedule_notes": [
+        "Circuito Fácil / Sombra"
+      ]
+    },
+    {
+      "name": "Resistência 3H Duplas",
+      "date": "2026-08-29",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "18.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "22.00 €",
+          "until": "2026-08-23"
+        }
+      ],
+      "schedule_notes": [
+        "Estafeta em Dupla"
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-08-29",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Fase Geral",
+          "price": "12.00 €",
+          "until": "2026-08-23"
+        }
+      ]
+    }
+  ]
+}

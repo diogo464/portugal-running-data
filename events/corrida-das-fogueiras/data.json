@@ -7,6 +7,28 @@
   "date_start": "2027-06-26",
   "date_end": "2027-06-26",
   "description": "A Corrida das Fogueiras 2027 (46ª edição) realiza-se na noite de sábado, 26 de Junho de 2027, na histórica península de Peniche, distrito de Leiria. Promovida pela Câmara Municipal de Peniche com a gestão técnica da NativeWarriors, o evento é uma das mais lendárias e carismáticas corridas noturnas da Europa, celebrando o solstício de verão e as festas dos Santos Populares com milhares de tochas e fogueiras acesas à beira-mar.\n\nCom partida na Avenida do Porto de Pesca e consagração na Marina de Peniche, a prova rainha de 15 km arranca às 21h30, a caminhada das Fogueirinhas (5 km) às 21h45 e as provas de Kids (500m) às 18h00. O percurso circunda toda a península pelo mítico Cabo Carvoeiro e pelas marginais Norte e Sul sob o aroma das fogueiras tradicionais, premiando todos os atletas com medalha comemorativa exclusiva, t-shirt técnica e o inconfundível lanche com sardinha assada de Peniche.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida das Fogueiras 2027?",
+      "answer": "O evento realiza-se na noite de sábado, 26 de Junho de 2027, na península de Peniche (Leiria)."
+    },
+    {
+      "question": "A que horas começam as provas?",
+      "answer": "A prova de Kids (500m) parte às 18h00, a prova rainha de 15 km arranca às 21h30 e a caminhada de 5 km às 21h45."
+    },
+    {
+      "question": "Qual é a particularidade do percurso?",
+      "answer": "O percurso noturno circunda a península de Peniche, passando pelo emblemático Cabo Carvoeiro com iluminação conferida por fogueiras tradicionais."
+    },
+    {
+      "question": "O que inclui o kit de participação?",
+      "answer": "Inclui t-shirt técnica oficial, dorsal com chip (nos 15 km), seguro desportivo, medalha finisher e o tradicional pack com sardinhas de Peniche."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições realizam-se online através do portal oficial NativeWarriors / Corrida das Fogueiras."
+    }
+  ],
   "short_description": "A Corrida das Fogueiras realiza-se a 26 de junho de 2027 em Peniche. Participa nos 15 km noturnos, Caminhada 5 km e garante já a tua inscrição oficial na prova!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-das-fogueiras-2027.webp",
   "images": [
@@ -43,6 +65,47 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:48:29+00:00",
+  "subevents": [
+    {
+      "name": "Corrida das Fogueiras 15 km (Noturna)",
+      "date": "2027-06-26",
+      "time": "21:30",
+      "pricing": [
+        {
+          "name": "Inscrições Abertas",
+          "price": "Oficial NativeWarriors (até 5.000 vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Fogueirinhas (Caminhada 5 km)",
+      "date": "2027-06-26",
+      "time": "21:45",
+      "pricing": [
+        {
+          "name": "Inscrições Abertas",
+          "price": "Oficial NativeWarriors (até 3.000 vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Fogueirinhas Kids (500m)",
+      "date": "2027-06-26",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Inscrição Única",
+          "price": "6.00 € (até 200 vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.3536659,
     "longitude": -9.3785454

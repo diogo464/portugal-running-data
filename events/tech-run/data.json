@@ -1,0 +1,162 @@
+{
+  "id": 69557,
+  "slug": "tech-run",
+  "url": "https://www.portugalrunning.com/eventos/tech-run/",
+  "title": "Tech Run 2026",
+  "date": "2026-11-08",
+  "date_start": "2026-11-08",
+  "date_end": "2026-11-08",
+  "description": "O Tech Run 2026 (3ª edição) realiza-se no dia 8 de novembro de 2026 (domingo), na Unicorn Factory Lisboa, no Beato Innovation District (acesso pela Av. Infante Dom Henrique 143, concelho e distrito de Lisboa). Integrada na celebração da Portugal Tech Week na véspera da Web Summit, a prova junta atletas, fundadores, entusiastas e empresas do ecossistema de inovação num formato compacto e vibrante com início às 14h00 e prolongamento festivo até às 22h00.\n\nA grande novidade desta edição é o inovador formato 30′ Loop Challenge: os atletas competem em baterias de 30 minutos num circuito fechado de 400 metros, com o objetivo de completar o maior número de voltas e a maior distância possível dentro do tempo. A cronometragem eletrónica RFID com leitura volta a volta em tempo real apura classificações individuais e corporativas através de três baterias divididas por ritmos de corrida: Bateria Social (16h00), Bateria Challenge (16h45) e Bateria Performance (17h30), com lotação máxima de 200 corredores por bateria.\n\nA organização está a cargo da ION LIVE UNIPESSOAL LDA, em parceria com a 351 Startup Association e a Unicorn Factory Lisboa. O evento conta com secretariado e levantamento de kits a partir das 14h00, posto de hidratação fixo junto ao percurso, bengaleiro, sanitários, medalha oficial de participação para todos os que completem a sua bateria e a animada festa oficial pós-corrida na Casa Capitão.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Tech Run 2026?",
+      "answer": "A prova realiza-se no domingo, 8 de novembro de 2026, na Unicorn Factory Lisboa (Beato Innovation District, Av. Infante Dom Henrique 143, Lisboa), com abertura às 14h00 e baterias entre as 16h00 e as 18h00."
+    },
+    {
+      "question": "Como funciona o formato 30′ Loop Challenge?",
+      "answer": "Os participantes correm durante 30 minutos contínuos num circuito fechado de 400 metros. O objetivo é completar o maior número de voltas e a máxima distância possível. O chip RFID colocado no dorsal regista cada passagem pela meta em tempo real para os rankings individual e corporativo."
+    },
+    {
+      "question": "Quais são os horários e baterias de partida?",
+      "answer": "Existem 3 baterias com limite de 200 atletas cada: a Bateria Social (16h00) para ritmos mais descontraídos, a Bateria Challenge (16h45) para ritmo intermédio e a Bateria Performance (17h30) para os corredores mais rápidos. O levantamento de dorsais abre às 14h00."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "As inscrições dividem-se em 3 lotes: 1º Lote a 10,00 € (até 4 de outubro), 2º Lote a 15,00 € (de 5 a 26 de outubro) e 3º Lote a 20,00 € (de 27 de outubro a 2 de novembro). Atletas PcD dispõem de valor fixo de 10,00 €. A camisola oficial é opcional e pode ser adquirida nos lotes 1 e 2."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e fazer a inscrição?",
+      "answer": "As inscrições oficiais decorrem online na plataforma oficial indicada nesta página. O regulamento oficial em PDF pode ser consultado diretamente em https://waitastart.com/regulamentos/reg_techrun2026_pt_en_v2.pdf."
+    },
+    {
+      "question": "Haverá celebração ou festa pós-prova?",
+      "answer": "Sim, a partir do final das baterias e até às 22h00 decorre a festa oficial e zona de apoio (cheering zone) na Casa Capitão, com música, convívio e networking entre participantes, empresas e convidados."
+    }
+  ],
+  "short_description": "O Tech Run 2026 realiza-se a 8 de novembro em Lisboa. Desafio 30 min Loop Challenge em circuito fechado no Beato. Garante o teu dorsal nas inscrições oficiais!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-tech-run-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-tech-run-1.webp"
+  ],
+  "categories": [
+    "run"
+  ],
+  "category_slugs": [
+    "corrida",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "ION LIVE UNIPESSOAL LDA",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Beato, Lisboa",
+    "street_address": null,
+    "locality": "Beato",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://waitastart.com/tech-run-2026/",
+  "registration_url": null,
+  "results_url": "https://waitastart.com/tech-run-2026/",
+  "regulations_url": "https://waitastart.com/regulamentos/reg_techrun2026_pt_en_v2.pdf",
+  "modified_at": "2026-11-06T07:58:08+00:00",
+  "subevents": [
+    {
+      "name": "Bateria Social (30′ Loop Challenge)",
+      "date": "2026-11-08",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "1º Lote (até 4 de outubro)",
+          "price": "10€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2º Lote (5 a 26 de outubro)",
+          "price": "15€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3º Lote (27 de outubro a 2 de novembro)",
+          "price": "20€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Atletas PcD",
+          "price": "10€ (preço fixo)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Bateria Challenge (30′ Loop Challenge)",
+      "date": "2026-11-08",
+      "time": "16:45",
+      "pricing": [
+        {
+          "name": "1º Lote (até 4 de outubro)",
+          "price": "10€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2º Lote (5 a 26 de outubro)",
+          "price": "15€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3º Lote (27 de outubro a 2 de novembro)",
+          "price": "20€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Atletas PcD",
+          "price": "10€ (preço fixo)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Bateria Performance (30′ Loop Challenge)",
+      "date": "2026-11-08",
+      "time": "17:30",
+      "pricing": [
+        {
+          "name": "1º Lote (até 4 de outubro)",
+          "price": "10€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2º Lote (5 a 26 de outubro)",
+          "price": "15€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3º Lote (27 de outubro a 2 de novembro)",
+          "price": "20€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Atletas PcD",
+          "price": "10€ (preço fixo)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

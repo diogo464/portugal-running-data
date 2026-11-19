@@ -7,6 +7,28 @@
   "date_start": "2027-04-03",
   "date_end": "2027-04-03",
   "description": "A Meia Maratona de Praga 2027 (oficialmente Generali Prague Half Marathon) realiza-se no sábado, 3 de abril de 2027, às 10:00, no coração histórico de Praga, República Checa. Distinguida com o selo World Athletics Elite Label e integrando o prestigiado circuito internacional SuperHalfs, a prova é reconhecida mundialmente como uma das meias maratonas mais rápidas e pitorescas da Europa.\n\nO percurso homologado de 21,0975 km acompanha as duas margens do rio Moldava (Vltava), oferecendo vistas privilegiadas sobre o Castelo de Praga, a icónica Ponte Carlos, o Rudolfinum, o Teatro Nacional e o bairro de Holešovice. Com perfil plano, rápido e tempo limite oficial de 3 horas (ritmo máximo de 7:55 min/km), é o palco de eleição para procurares um novo recorde pessoal ou carimbares o teu passaporte SuperHalfs.\n\nOrganizada pela estrutura da RunCzech (Juniorský maratonský klub, z.s.) segundo as normas da World Athletics, AIMS e Federação Checa de Atletismo (ČAS), a competição utiliza classificação oficial por tempo real de chip (Real Time) com chips descartáveis e entrega de kits na Running Expo Prague. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a Meia Maratona de Praga 2027?",
+      "answer": "A Generali Prague Half Marathon 2027 realiza-se no sábado, 3 de abril de 2027, com partida às 10:00 em Praga, República Checa. A idade mínima de participação na distância de 21,0975 km é de 18 anos completos no dia da corrida."
+    },
+    {
+      "question": "Qual é o tempo limite (cut-off) oficial da prova?",
+      "answer": "De acordo com o regulamento oficial da RunCzech, o tempo limite máximo para concluir a Meia Maratona de Praga (21,0975 km) é de 3h00 a partir do tiro de partida, correspondendo a um ritmo médio máximo de 7:55 min/km."
+    },
+    {
+      "question": "Qual é o preço de inscrição e como funciona a lotação?",
+      "answer": "A taxa base de inscrição individual situa-se nos 78,00 € (acrescida de uma taxa de serviço de 2,00 € para transações entre 50,00 € e 99,99 €). Dada a elevada procura internacional do circuito SuperHalfs, a atribuição de dorsais pode recorrer a sorteio (ballot), lista de espera, caridade ou operadores oficiais."
+    },
+    {
+      "question": "Onde é levantado o kit de atleta e como funciona a cronometragem?",
+      "answer": "O kit de partida (start pack) tem de ser levantado presencialmente na Running Expo Prague mediante apresentação de documento de identificação oficial (não há envio postal). A classificação geral é apurada pelo tempo líquido real (Real Time) através de chip descartável integrado no dorsal."
+    },
+    {
+      "question": "Quem organiza a prova e que circuito integra?",
+      "answer": "O evento é organizado pela RunCzech (Juniorský maratonský klub, z.s.) sob supervisão da Federação Checa de Atletismo (ČAS) e integra o circuito europeu SuperHalfs (juntamente com Lisboa, Berlim, Copenhaga, Cardiff e Valência)."
+    }
+  ],
   "short_description": "A Meia Maratona de Praga 2027 (SuperHalfs) realiza-se a 3 de abril às 10:00 nos 21,0975 km na República Checa. Consulta o regulamento oficial e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-de-praga.webp",
   "images": [
@@ -43,6 +65,21 @@
   "results_url": null,
   "regulations_url": "https://www.runczech.com/en/for-you/for-runners/rules-and-general-information-1",
   "modified_at": "2026-11-11T07:54:13+00:00",
+  "subevents": [
+    {
+      "name": "Generali Prague Half Marathon (21,0975 km)",
+      "date": "2027-04-03",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Individual (21,1 km)",
+          "price": "78,00 € (lotação limitada)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 50.0755381,
     "longitude": 14.4378005

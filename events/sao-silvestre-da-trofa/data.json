@@ -7,6 +7,28 @@
   "date_start": "2026-12-08",
   "date_end": "2026-12-08",
   "description": "A São Silvestre Cidade da Trofa By Remax Cool 2026 (6ª edição) realiza-se no feriado de 8 de Dezembro de 2026 (Terça-feira), com partida e chegada na emblemática Alameda da Estação (junto à antiga estação ferroviária), no coração da cidade da Trofa, distrito do Porto. Com limite de 1.500 participantes, a clássica noturna trofense reúne atletas de elite e pelotão popular num ambiente festivo iluminado pelas decorações natalícias.\n\nO programa desportivo arranca às 15:30 com a São Silvestre Kids na Alameda da Estação — desdobrada pelos escalões de Traquinas e Benjamins (500 m às 15:30), Infantis (1.000 m às 15:45), Iniciados (1.500 m às 16:00) e Juvenis (3.000 m às 16:30) — seguindo-se às 18:30 o tiro de partida para a Corrida São Silvestre 10 km (organizada em quatro blocos de ritmo: sub-36 min, sub-40 min, sub-50 min e +50 min, com posto de abastecimento líquido ao km 5) e para a Caminhada 5 km. O traçado urbano desenvolve-se pelas avenidas planas da bacia do rio Ave e do Parque Nossa Senhora das Dores, proporcionando condições ideais para atacar recordes pessoais na distância; calcula os teus parciais na nossa Calculadora de Pace, consulta o calendário de corridas de 10 km e descobre mais provas na região em corridas no Porto.\n\nOrganizada pela Associação Recreativa de Paradela em parceria promotora com a Câmara Municipal da Trofa, a prova garante kit completo com t-shirt técnica, medalha finisher (nos 10 km), dorsal com chip e tempo limite alargado de 3 horas. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre Cidade da Trofa By Remax Cool 2026?",
+      "answer": "A 6ª edição realiza-se na terça-feira feriado, dia 8 de Dezembro de 2026, com partida e chegada na Alameda da Estação (junto à antiga estação de comboios), na cidade da Trofa, distrito do Porto."
+    },
+    {
+      "question": "Quais são os horários de partida de todas as provas?",
+      "answer": "As provas da São Silvestre Kids arrancam na Alameda da Estação às 15:30 (Traquinas e Benjamins A/B – 500 m), 15:45 (Infantis – 1.000 m), 16:00 (Iniciados – 1.500 m) e 16:30 (Juvenis – 3.000 m). A Corrida de 10 km e a Caminhada de 5 km partem às 18:30."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "Na Corrida 10 km, os valores são de 10,00 € (8 a 10/10), 12,50 € (11 a 31/10), 15,00 € (1 a 30/11) e 20,00 € (1 a 8/12). Na Caminhada 5 km, custam 7,00 €, 9,00 €, 10,00 € e 15,00 € nas respetivas fases. A São Silvestre Kids tem o custo simbólico único de 1,00 €."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento do kit de atleta?",
+      "answer": "O secretariado funciona na Alameda da Estação (junto à antiga estação de comboios da Trofa) na segunda-feira, 7 de dezembro, das 17:00 às 20:00, e no dia da prova, terça-feira 8 de dezembro, das 11:00 às 18:00."
+    },
+    {
+      "question": "O que inclui o kit de participação e qual o tempo limite?",
+      "answer": "Na Corrida 10 km, o kit inclui t-shirt técnica, medalha finisher, dorsal com chip, alfinetes e ofertas de parceiros (na Caminhada 5 km inclui t-shirt técnica, dorsal e ofertas). O tempo máximo da prova é de 3 horas, com abastecimento líquido ao km 5."
+    }
+  ],
   "short_description": "A 6ª São Silvestre Cidade da Trofa By Remax Cool 2026 corre-se a 8 de dezembro na Trofa. Corrida 10 km, Caminhada 5 km e Kids. Regulamento e inscrições.",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/sao-silvestre-da-trofa-2026.webp",
   "images": [
@@ -45,6 +67,90 @@
   "results_url": null,
   "regulations_url": "https://www.arparadela.pt/images/pdf/regulamento-sao-silvestre-trofa-2026507.pdf",
   "modified_at": "2026-11-11T21:35:23+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 10 km",
+      "date": "2026-12-08",
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "after": "2026-10-08",
+          "until": "2026-10-10",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12.50 €",
+          "after": "2026-10-11",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "15.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "20.00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-12-08",
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "7.00 €",
+          "after": "2026-10-08",
+          "until": "2026-10-10",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "9.00 €",
+          "after": "2026-10-11",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "10.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "15.00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "São Silvestre Kids (Traquinas a Juvenis)",
+      "date": "2026-12-08",
+      "time": "15:30",
+      "pricing": [
+        {
+          "name": "Preço Único",
+          "price": "1.00 €",
+          "until": "2026-12-08"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.3400216,
     "longitude": -8.5534552

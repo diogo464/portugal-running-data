@@ -7,6 +7,28 @@
   "date_start": "2027-03-14",
   "date_end": "2027-03-14",
   "description": "O Trail do Vale Encantado – ARCVC 2027 (4ª edição do Trail ARC Vale São Cosme) realiza-se no domingo, dia 14 de março de 2027, com centro nevrálgico, partidas e chegadas junto ao CIIES de Vale São Cosme (antiga escola Didáxis), no concelho de Vila Nova de Famalicão, distrito de Braga. Integrada no Campeonato Concelhio de Trail de Famalicão, esta prova desafia-te a explorar as encostas florestais do Vale de São Cosme ao longo de uma manhã de puro trail running no coração do Minho.\n\nO programa desportivo adapta-se a diferentes níveis de preparação: o exigente Trail Longo de 27 km (1250 m D+), o rápido Trail Curto / Sprint de 17 km (675 m D+), o Mini Trail de 7 km (200 m D+), a Caminhada de 7 km e o Trail Kids (~700 m) para os mais jovens. Os percursos serpenteiam por manchas de floresta autóctone, eucaliptais, singletracks técnicos e zonas de património arqueológico marcadas pelo granito minhoto, oferecendo vistas panorâmicas privilegiadas sobre o Vale do Pelhe e os cumes envolventes de Famalicão.\n\nOrganizado pela Associação Recreativa e Cultural de Vale São Cosme (ARCVC), o evento garante cronometragem eletrónica por chip, seguro desportivo, postos de abastecimento (em regime de eco-responsabilidade, sendo obrigatório levares o teu copo ou reservatório), prémio finisher, senha de reforço alimentar na meta e banhos nos balneários do Pavilhão CIIES Vale São Cosme, situados a apenas 50 metros da chegada. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail do Vale Encantado – ARCVC 2027?",
+      "answer": "O Trail do Vale Encantado – ARCVC 2027 realiza-se no domingo, 14 de março de 2027, com partidas e chegadas no CIIES de Vale São Cosme (antiga Escola Didáxis, GPS: N 41.44062º, W 8.47756º), em Vila Nova de Famalicão, distrito de Braga. Segundo o regulamento oficial, as partidas decorrem às 09:00 (Trail Longo 27 km), 09:30 (Trail Curto 17 km), 09:45 (Mini Trail e Caminhada 7 km) e 11:30 (Trail Kids)."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e tempos limite da prova?",
+      "answer": "O evento integra cinco formatos: Trail Longo de 27 km (1250 m D+, idade mínima 20 anos, tempo limite de 4h30m com barreira horária às 12:00 ao km 16), Trail Curto/Sprint de 17 km (675 m D+, idade mínima 18 anos, tempo limite de 3h30m), Mini Trail de 7 km (200 m D+, idade mínima 16 anos), Caminhada não competitiva de 7 km (~200 m D+, aberta a todas as idades) e Trail Kids (~700 m)."
+    },
+    {
+      "question": "Quais são os preços e prazos das fases de inscrição?",
+      "answer": "As inscrições decorrem até 7 de março de 2027 divididas em 3 fases: até 25 de dezembro de 2026 custam 17,50 € (Trail Longo 27 km), 12,50 € (Trail Curto 17 km) e 11,00 € (Mini Trail / Caminhada 7 km); de 26 de dezembro a 31 de janeiro de 2027 passam para 20,00 €, 15,00 € e 13,00 €; e de 1 de fevereiro a 7 de março de 2027 fixam-se em 25,00 €, 17,50 € e 15,00 €, respetivamente."
+    },
+    {
+      "question": "Que material é obrigatório levar e que serviços inclui a inscrição?",
+      "answer": "Por motivos ambientais, é obrigatório levares copo ou reservatório próprio de água para os abastecimentos, sendo ainda recomendado telemóvel operacional, apito e manta térmica (sujeitos a verificação aleatória). A inscrição inclui dorsal com chip, seguro de acidentes pessoais, abastecimentos, brindes, prémio finisher e senha de reforço final nas provas de trail, além de duches nos balneários do Pavilhão CIIES a 50 metros da meta."
+    },
+    {
+      "question": "Qual é o horário de funcionamento do secretariado e quem organiza a prova?",
+      "answer": "O evento é organizado pela Associação Recreativa e Cultural de Vale São Cosme (ARCVC) e pontua para o Campeonato Concelhio de Trail de Famalicão. O levantamento de dorsais decorre no CIIES de Vale São Cosme no sábado, 13 de março, das 14:00 às 19:00, e no domingo, 14 de março, das 07:00 às 08:45."
+    }
+  ],
   "short_description": "O Trail do Vale Encantado – ARCVC 2027 realiza-se a 14 de março em Vila Nova de Famalicão. Trail de 27 km, 17 km, 7 km e caminhada. Garante já a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-vale-encantado.webp",
   "images": [
@@ -43,6 +65,114 @@
   "results_url": null,
   "regulations_url": "https://sinctime.com/storage/files/eventos/f4be/1d98/02c0/489e/b883/7084/dd85/4efe.pdf",
   "modified_at": "2026-11-11T07:46:56+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo",
+      "date": "2027-03-14",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "17,50 €",
+          "until": "2026-12-25"
+        },
+        {
+          "name": "Fase 2",
+          "price": "20,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "25,00 €",
+          "until": "2027-03-07"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1250m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto (Sprint)",
+      "date": "2027-03-14",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12,50 €",
+          "until": "2026-12-25"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "17,50 €",
+          "until": "2027-03-07"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 675m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail",
+      "date": "2027-03-14",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11,00 €",
+          "until": "2026-12-25"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "15,00 €",
+          "until": "2027-03-07"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 200m D+"
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2027-03-14",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11,00 €",
+          "until": "2026-12-25"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "15,00 €",
+          "until": "2027-03-07"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 200m D+"
+      ]
+    },
+    {
+      "name": "Trail Kids",
+      "date": "2027-03-14",
+      "time": "11:30",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.440245,
     "longitude": -8.479849999999999

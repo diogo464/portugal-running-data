@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O Trail Terra do Sol 2026 (3ª edição) realiza-se no dia 15 de Novembro de 2026 (Domingo), na freguesia da Amareleja, concelho de Moura, distrito de Beja. Com centro de operações sediado no Pavilhão Multiusos das Cancelinhas, o evento conduz os atletas por magníficos trilhos, caminhos rurais, vias de terra batida e ribeiras circundantes da raia alentejana.\n\nO programa desportivo apresenta quatro opções à medida de cada participante: o exigente Trail Longo de 32 km (partida às 08:15 na ponte romana do Rio Ardila com transporte assegurado pela organização às 07:30 a partir de Amareleja), o rápido Trail Sprint de 18 km (09:15), o acessível Mini Trail de 10 km (09:30) e a tradicional Caminhada de 10 km (09:30). Todas as inscrições incluem almoço convívio e bebidas após a prova.\n\nA organização pertence à Sociedade Filarmónica União Musical Amarelejense (S.F.U.M.A.), contando com o apoio institucional do Município de Moura e da Junta de Freguesia da Amareleja. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Terra do Sol 2026?",
+      "answer": "O evento realiza-se no domingo, 15 de novembro de 2026, com secretariado e centro nevrálgico no Pavilhão Multiusos das Cancelinhas, na Amareleja, concelho de Moura, distrito de Beja."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis e os horários de partida?",
+      "answer": "O programa integra o Trail Longo 32 km às 08:15 (com partida na ponte romana do Rio Ardila e transporte às 07:30 da Amareleja), o Trail Sprint 18 km às 09:15, e o Mini Trail 10 km e a Caminhada 10 km às 09:30."
+    },
+    {
+      "question": "O almoço está incluído na inscrição?",
+      "answer": "Sim, todas as inscrições nas distâncias competitivas e na caminhada incluem o almoço convívio e bebidas servidos após a prova. Acompanhantes podem adquirir almoço por 10,00 €."
+    },
+    {
+      "question": "Onde e quando podem ser levantados os dorsais?",
+      "answer": "O levantamento de dorsais decorre no Pavilhão Multiusos das Cancelinhas no sábado, 14 de novembro, das 15:00 às 19:00, e no domingo, 15 de novembro, entre as 06:30 e as 08:30."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial do evento?",
+      "answer": "O regulamento oficial completo em PDF encontra-se disponível para consulta direta através do botão de Regulamento Oficial nesta página."
+    }
+  ],
   "short_description": "O Trail Terra do Sol 2026 realiza-se a 15 de novembro na Amareleja, Beja. Provas de trail 32 km, 18 km, 10 km e caminhada. Garante o teu dorsal e participa!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-terra-do-sol.webp",
   "images": [
@@ -41,6 +63,60 @@
   "results_url": "https://acorrer.pt/eventos/trail-terra-do-sol-2026",
   "regulations_url": "https://assets.acorrer.pt/media/9876/6a8c597b11b94_regulamento.pdf",
   "modified_at": "2026-11-12T06:19:49+00:00",
+  "subevents": [
+    {
+      "name": "Trail 32 km",
+      "date": "2026-11-15",
+      "time": "08:15",
+      "pricing": [
+        {
+          "name": "Preço único até 10 de Novembro",
+          "price": "20.00 € (10/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Sprint 18 km",
+      "date": "2026-11-15",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Preço único até 10 de Novembro",
+          "price": "18.00 € (10/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail 10 km",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Preço único até 10 de Novembro",
+          "price": "16.00 € (10/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Preço único até 10 de Novembro",
+          "price": "15.00 € (10/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.2073357,
     "longitude": -7.2298396

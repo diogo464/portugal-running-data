@@ -1,0 +1,132 @@
+{
+  "id": 50724,
+  "slug": "trail-hiper-activo",
+  "url": "https://www.portugalrunning.com/eventos/trail-hiper-activo/",
+  "title": "Trail Hiper-Activo 2026",
+  "date": "2026-10-18",
+  "date_start": "2026-10-18",
+  "date_end": null,
+  "description": "O II Trail Hiper-Activo 2026 realiza-se no domingo, 18 de Outubro de 2026, com partida e chegada no Parque Urbano da Póvoa da Galega, na freguesia do Milharado, concelho de Mafra, distrito de Lisboa. Organizado pelo Clube Hiper-Activo da Malveira com o apoio da Junta de Freguesia do Milharado e da Câmara Municipal de Mafra, o evento visa a promoção do desporto em meio natural e a valorização das paisagens saloias.\n\nA competição apresenta os percursos de Trail Longo (25 km) com saída às 09:00, Trail Curto (15 km) às 09:15 e Caminhada (10 km) às 09:20. Desenhados por vales verdejantes, linhas de cumeada e trilhos técnicos da zona de Mafra, os percursos incluem medalha finisher, t-shirt técnica oficial, abastecimentos sólidos e líquidos e apoio de primeiros socorros.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Hiper-Activo 2026?",
+      "answer": "A prova realiza-se no domingo, 18 de Outubro de 2026, com partida e chegada no Parque Urbano da Póvoa da Galega, Milharado (Mafra)."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O Trail Longo 25 km parte às 09:00, o Trail Curto 15 km às 09:15 e a Caminhada 10 km às 09:20."
+    },
+    {
+      "question": "Qual é o tempo limite de conclusão da prova?",
+      "answer": "O tempo limite estabelecido pela organização para conclusão de qualquer percurso é de 4 horas."
+    },
+    {
+      "question": "Até quando posso realizar a inscrição oficial?",
+      "answer": "As inscrições encerram a 11 de Outubro de 2026 às 23:59 através da plataforma oficial indicada no regulamento."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições realizam-se online na plataforma oficial de inscrições através do Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail Hiper-Activo 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": null,
+  "images": [],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Clube Hiper-Activo da Malveira, JF do Milharado e Município de Mafra",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Parque Urbano da Póvoa da Galega, Mafra",
+    "street_address": null,
+    "locality": "Mafra",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.trilhoperdido.com/evento/2-Trail-Hiper-Activo",
+  "registration_url": null,
+  "results_url": "https://www.trilhoperdido.com/evento/2-Trail-Hiper-Activo",
+  "regulations_url": "https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/regulamento-ii-trailhiperactivo.pdf",
+  "modified_at": "2026-10-19T11:28:59+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 25 km",
+      "date": "2026-10-18",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "14.00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "16.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "18.00 €",
+          "until": "2026-10-11"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 15 km",
+      "date": "2026-10-18",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "14.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "16.00 €",
+          "until": "2026-10-11"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-10-18",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "14.00 €",
+          "until": "2026-10-11"
+        }
+      ]
+    }
+  ]
+}

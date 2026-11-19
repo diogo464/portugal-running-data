@@ -7,6 +7,28 @@
   "date_start": "2027-01-08",
   "date_end": "2027-01-10",
   "description": "O Vouga Trail 2027 (8ª edição) realiza-se de 8 a 10 de janeiro de 2027 (sexta-feira a domingo), com centro operacional no Pavilhão Gimnodesportivo de Sever do Vouga, no concelho de Sever do Vouga (distrito de Aveiro). O programa estende-se por três dias com o Uphill Vouga 5 km (sexta às 16:00), Trail Ultra 55 km (sábado às 07:30), Trail Longo 38 km (sábado às 08:30), Vouga Kids (sábado às 10:00), Trail Curto 22 km (domingo às 08:30), Trail Mini 14 km (domingo às 09:30), Caminhada 12 km (domingo às 09:45) e o desafio de 3 etapas Green Stages 65 km.\n\nOs percursos cruzam a riqueza natural de Sever do Vouga, percorrendo trilhos verdejantes, levadas históricas, as margens do Rio Vouga e o Miradouro do Castelo, encaixados entre os maciços montanhosos da Serra da Freita, da Serra do Arestal e do Ladário. Na sexta-feira, o Uphill Vouga liga a Senhora Dolorosa (Ribeiradio) ao emblemático Baloiço Serra e Mar (Ladário) ao longo de 5 km com 550m D+.\n\nOrganizado pela Associação AZtrail em parceria com o Município de Sever do Vouga, o evento disponibiliza t-shirt técnica oficial, prémio finisher, cronometragem eletrónica, abastecimentos e seguro desportivo. Prepara a tua estratégia de corrida na nossa Calculadora de Pace. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data, local e horários de partida do Vouga Trail 2027?",
+      "answer": "A 8ª edição do Vouga Trail decorre de 8 a 10 de janeiro de 2027 em Sever do Vouga (Aveiro), com centro no Pavilhão Gimnodesportivo de Sever do Vouga. Na sexta-feira (8 jan) parte o Uphill Vouga 5 km às 16:00 (entre a Sra. Dolorosa em Ribeiradio e o Baloiço Serra e Mar no Ladário); no sábado (9 jan) partem o Trail Ultra 55 km às 07:30, o Trail Longo 38 km às 08:30 e o Vouga Kids às 10:00; no domingo (10 jan) partem o Trail Curto 22 km às 08:30, o Trail Mini 14 km às 09:30 e a Caminhada 12 km às 09:45."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis (D+) e tempos limite (cut-off)?",
+      "answer": "O evento contempla 8 formatos: Vouga Trail Green Stages de 65 km acumulados (3700m D+ em 3 etapas: 5 km + 38 km + 22 km), Trail Ultra de 55 km (2850m D+, limite 12h30), Trail Longo de 38 km (2100m D+, limite 8h00), Trail Curto de 22 km (1050m D+, limite 5h00), Trail Mini de 14 km (600m D+, limite 4h00), Uphill Vouga de 5 km (550m D+, limite 1h30), Caminhada de 12 km (400m D+) e Vouga Kids (500m a 2000m)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição do Vouga Trail 2027?",
+      "answer": "As inscrições dividem-se em 2 fases (1ª Fase de 23/07 a 31/08/2026 | 2ª Fase de 01/09 a 26/12/2026): Green Stages 65 km (60 € / 70 €), Trail Ultra 55 km (40 € / 50 €), Trail Longo 38 km (34 € / 39 €), Trail Curto 22 km (24 € / 29 €), Trail Mini 14 km (18 € / 23 €), Uphill 5 km (10 € / 15 €), Caminhada 12 km (14 € preço único) e Vouga Kids (inscrição gratuita)."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido aos atletas?",
+      "answer": "É efetuada verificação de material no controlo zero. Nas provas de Trail e Caminhada é obrigatório transportar reservatório de água, copo próprio (não há copos plásticos nos abastecimentos), manta térmica, apito, telemóvel operacional, casaco corta-vento/impermeável e dorsal visível. No Trail Ultra 55 km é também obrigatório frontal com luz."
+    },
+    {
+      "question": "Quem é a entidade organizadora do Vouga Trail 2027?",
+      "answer": "A prova é organizada pela Associação AZtrail (Associação para a Prática de Atividade Física, Recreativa e Cultural) em parceria com o Município de Sever do Vouga."
+    }
+  ],
   "short_description": "O 8º Vouga Trail 2027 realiza-se de 8 a 10 de janeiro em Sever do Vouga, Aveiro. Provas de 65 km, 55 km, 38 km, 22 km, 14 km, Uphill e Caminhada. Inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-vouga-trail-2027-v2.webp",
   "images": [
@@ -70,6 +92,9 @@
           "until": "2026-12-26",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "3700m D+"
       ]
     },
     {
@@ -91,6 +116,9 @@
           "until": "2026-12-26",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "2850m D+"
       ]
     },
     {
@@ -112,6 +140,9 @@
           "until": "2026-12-26",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "2100m D+"
       ]
     },
     {
@@ -133,6 +164,9 @@
           "until": "2026-12-26",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "1050m D+"
       ]
     },
     {
@@ -154,6 +188,9 @@
           "until": "2026-12-26",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "600m D+"
       ]
     },
     {
@@ -175,6 +212,9 @@
           "until": "2026-12-26",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "550m D+"
       ]
     },
     {
@@ -187,6 +227,9 @@
           "price": "14.00 €",
           "until": "2026-12-26"
         }
+      ],
+      "schedule_notes": [
+        "400m D+"
       ]
     },
     {
@@ -200,6 +243,9 @@
           "until": null,
           "after": null
         }
+      ],
+      "schedule_notes": [
+        "100m D+"
       ]
     }
   ],

@@ -7,6 +7,28 @@
   "date_start": "2027-01-17",
   "date_end": "2027-01-17",
   "description": "O 13º Trail Off-road da Barreira 2027 realiza-se no domingo, dia 17 de Janeiro de 2027, com centro nevrálgico, secretariado, partida e meta instalados no histórico Jardim do Visconde da Barreira, na freguesia da Barreira, concelho e distrito de Leiria. Esta emblemática prova de inverno integra o calendário competitivo oficial como etapa pontuável para o Circuito de Trail Sprint da FPA, para o Circuito Jovem da FPA e para o Campeonato Distrital de Trail Sprint da ADAL (apuramento para o Campeonato Nacional), desafiando os atletas com partidas escalonadas às 09:00 (20 km) e às 09:30 (12 km).\n\nO traçado desenvolve-se em percursos mistos de trail e cross nas colinas e manchas florestais que envolvem a Barreira e a bacia do rio Lis, às portas da cidade do Castelo de Leiria. A prova principal, o Trail Sprint Off-Road 20K (aproximadamente 20 km com desnível positivo inferior a 1000m D+, grau de dificuldade FPA XXS e 3 postos de abastecimento), destina-se a atletas com 18 ou mais anos e disputa o prémio especial da Meta Volante “Memorial Zé Martins”. Paralelamente, o Mini-Trail Off-Road 12K (cerca de 12 km e até 800m D+, grau XXS e 2 abastecimentos) está aberto a escalões Sub-18 e superiores, com um tempo limite global de 3h00 para ambas as distâncias.\n\nSob a organização do Clube de Atletismo da Barreira e com parecer técnico oficial da Associação Distrital de Atletismo de Leiria (ADAL), o evento garante cronometragem eletrónica por chip, t-shirt técnica, seguro desportivo, balneários e o tradicional lanche convívio na chegada com sandes de porco assado no espeto, além de atribuir o célebre prémio coletivo de 1 Leitão à equipa com mais atletas finalistas no conjunto das duas distâncias. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 13º Trail Off-road da Barreira 2027?",
+      "answer": "O 13º Trail Off-road da Barreira realiza-se no domingo, 17 de janeiro de 2027, com secretariado (das 07:30 às 08:30), briefing (08:45), partida e chegada no Jardim do Visconde da Barreira, na freguesia da Barreira, concelho de Leiria. O Trail Sprint 20K parte às 09:00 e o Mini-Trail 12K parte às 09:30."
+    },
+    {
+      "question": "Quais são as distâncias, altimetrias e idades mínimas de participação?",
+      "answer": "O evento é composto por duas provas competitivas balizadas segundo as normas da FPA: o Trail Sprint Off-Road 20K (~20 km, menos de 1000m D+, grau XXS), destinado a atletas com 18 ou mais anos, e o Mini-Trail Off-Road 12K (~12 km, até 800m D+, grau XXS, pontuável para o Circuito Jovem), aberto a atletas Sub-18 e superiores. O tempo limite para concluir os percursos é de 3h00."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição no 13º Trail Off-road da Barreira?",
+      "answer": "As inscrições decorrem até 8/9 de janeiro de 2027 em duas fases: até 13 de dezembro de 2026 o custo é de 17,00 € para o Trail Sprint 20K e 12,50 € para o Mini-Trail 12K; de 13 de dezembro de 2026 a 9 de janeiro de 2027 o valor passa para 20,00 € nos 20K e 15,00 € nos 12K. Os atletas filiados na ADAL usufruem de 1,00 € de desconto no Trail Sprint 20K."
+    },
+    {
+      "question": "Qual é o material obrigatório e como funcionam os abastecimentos?",
+      "answer": "No Trail Sprint 20K é obrigatório transportar telemóvel operacional, apito e manta térmica (a falta de qualquer item implica penalização de 15 minutos). No Mini-Trail 12K é obrigatório telemóvel (sendo recomendados apito e manta térmica). Existem 3 abastecimentos nos 20 km e 2 abastecimentos nos 12 km; a organização não fornece copos descartáveis, pelo que cada atleta deve levar caneca, bidon ou reservatório próprio."
+    },
+    {
+      "question": "Quem organiza a prova e o que está incluído na inscrição?",
+      "answer": "A prova é organizada pelo Clube de Atletismo da Barreira com parecer técnico da ADAL. A inscrição inclui t-shirt técnica, dorsal com chip de cronometragem eletrónica, seguro desportivo, abastecimentos sólidos e líquidos, acesso a balneários e lanche convívio à chegada às 11:30 (sandes de porco assado no espeto, bebida e fruta), seguido da entrega de prémios às 12:00."
+    }
+  ],
   "short_description": "O 13º Trail Off-road da Barreira 2027 realiza-se a 17 de janeiro em Barreira, Leiria, com percursos de 20 km e 12 km. Consulta o regulamento e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-off-road-da-barreira.webp",
   "images": [
@@ -42,6 +64,52 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/file/d/12rXWtmIGnx5hbDaOaPcNVcW66jmWzpqJ/view?usp=sharing",
   "modified_at": "2026-11-11T07:45:45+00:00",
+  "subevents": [
+    {
+      "name": "Trail Sprint Off-Road 20K",
+      "date": "2027-01-17",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "17,00 € (até 13/12/2026 (desconto de 1,00 € para filiados ADAL))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "20,00 € (13/12/2026 a 09/01/2027 (desconto de 1,00 € para filiados ADAL))",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "< 1000m D+"
+      ]
+    },
+    {
+      "name": "Mini-Trail Off-Road 12K",
+      "date": "2027-01-17",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12,50 €",
+          "until": "2026-12-13"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15,00 €",
+          "after": "2026-12-13",
+          "until": "2027-01-09",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "Até 800m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.697475,
     "longitude": -8.7955585

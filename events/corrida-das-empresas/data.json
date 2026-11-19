@@ -7,6 +7,28 @@
   "date_start": "2026-11-22",
   "date_end": "2026-11-22",
   "description": "A Corrida das Empresas 2026 (1ª edição da Corrida das Empresas Quirónprevención) realiza-se no domingo, 22 de novembro de 2026, na frente ribeirinha oriental de Lisboa. Pensado para promover o espírito de equipa, o team building e o bem-estar corporativo fora do escritório, este desafio junta colegas de trabalho em equipas de 2, 3 ou 4 elementos (masculinas, femininas ou mistas) e profissionais autónomos em regime individual ao longo de um traçado plano e rápido junto ao estuário do Tejo. Prepara o ritmo da tua equipa na nossa Calculadora de Pace e explora o guia de Corridas de 10 km.\n\nCom partida e chegada na Avenida Infante Dom Henrique, junto ao Beato Innovation District (Hub Criativo do Beato), o programa integra a Corrida de 10 km (partida às 10:00) e a Caminhada de 5 km (partida às 10:20). Na distância principal de 10 km, após o segmento inicial na Av. Infante Dom Henrique até à Rua Gualdim Pais e à Rotunda Oval, o pelotão entra no passeio ribeirinho do Parque das Nações, percorrendo a Rua de Cintura do Porto, a Alameda dos Oceanos, a Avenida do Mediterrâneo, a Avenida Dom João II e a Praça Príncipe Perfeito antes de regressar pela ciclovia ribeirinha à meta no Beato.\n\nOrganizada pela Associação Aminhacorrida e pela Last Lap Eventos Lda., a competição atribui a vitória coletiva à equipa com o menor somatório de tempos de chip dos seus elementos em cada categoria (2, 3 ou 4 elementos), premiando também os vencedores individuais masculinos e femininos. Limitada a 5.000 participantes e com inscrições oficiais a 16,00 € até 21 de novembro, a prova assegura dorsal personalizado, medalha de participação, abastecimentos, diploma digital, seguro desportivo e serviço de roupeiro gratuito.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida das Empresas 2026?",
+      "answer": "A 1ª edição da Corrida das Empresas Quirónprevención realiza-se no domingo, 22 de novembro de 2026, com partida e chegada na Avenida Infante Dom Henrique, junto ao Beato Innovation District, em Lisboa. A Corrida de 10 km parte às 10:00 e a Caminhada de 5 km às 10:20 (idade mínima de participação: 18 anos)."
+    },
+    {
+      "question": "Como funcionam as inscrições por empresa e quais são as categorias?",
+      "answer": "O responsável regista a empresa no portal oficial de inscrições (corridadasempresas.pt/inscricao), adquire as vagas pretendidas e partilha os acessos com os colaboradores, que podem formar equipas de 2, 3 ou 4 elementos nas categorias Masculina, Feminina ou Mista (vencendo a equipa com o menor somatório dos tempos de chip). Profissionais autónomos podem inscrever-se na categoria Individual (Masculina ou Feminina)."
+    },
+    {
+      "question": "Qual é o preço e o prazo limite de inscrição na Corrida das Empresas 2026?",
+      "answer": "O valor oficial de inscrição é de 16,00 € por participante (acrescido de 4% de taxa de gestão), tanto para a Corrida de 10 km como para a Caminhada de 5 km. As inscrições decorrem até 21 de novembro de 2026, com limite de 5.000 participantes. Pedidos de alteração de dados ou transferência de dorsal são aceites até às 18:00 de 13 de novembro através de ajuda@corridadasempresas.pt."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento do kit de atleta? Há entrega no dia da prova?",
+      "answer": "O levantamento do kit de atleta realiza-se nos dias 19, 20 e 21 de novembro de 2026 (quinta-feira a sábado), entre as 10:00 e as 20:00, na loja Decathlon Amadora. Não são entregues kits de atleta no dia da prova (22 de novembro)."
+    },
+    {
+      "question": "Qual é o tempo limite, horário do roupeiro e quem organiza o evento?",
+      "answer": "Cada participante dispõe de um tempo limite de 1h45 para concluir o percurso. A prova é organizada pela Associação Aminhacorrida e pela Last Lap Eventos Lda., disponibilizando serviço de roupeiro gratuito na zona de partida/meta entre as 08:00 e as 13:00, abastecimentos, seguro desportivo, medalha de participação e diploma digital."
+    }
+  ],
   "short_description": "A Corrida das Empresas 2026 realiza-se a 22 de novembro no Beato e Parque das Nações, Lisboa. Prova de 10 km e caminhada de 5 km em equipa. Garante o dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-corrida-das-empresas.webp",
   "images": [
@@ -41,6 +63,40 @@
   "results_url": null,
   "regulations_url": "https://www.corridadasempresas.pt/regulamento/",
   "modified_at": "2026-11-11T12:13:46+00:00",
+  "subevents": [
+    {
+      "name": "Corrida das Empresas 10 km",
+      "date": null,
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "16,00 €",
+          "until": "2026-11-21"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 1h45",
+        "💧 Abastecimentos: 5 km e Meta"
+      ]
+    },
+    {
+      "name": "Caminhada das Empresas 5 km",
+      "date": null,
+      "time": "10:20",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "16,00 €",
+          "until": "2026-11-21"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 1h45",
+        "💧 Abastecimentos: Meta"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7320862,
     "longitude": -9.1059161

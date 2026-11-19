@@ -1,0 +1,110 @@
+{
+  "id": 47241,
+  "slug": "meia-maratona-porto-2026",
+  "url": "https://www.portugalrunning.com/eventos/meia-maratona-porto-2026/",
+  "title": "Hyundai Meia Maratona do Porto 2026",
+  "date": "2026-09-13",
+  "date_start": "2026-09-13",
+  "date_end": null,
+  "description": "A 19ª Hyundai Meia Maratona do Porto 2026 realiza-se no domingo, 13 de setembro de 2026, na cidade invicta do Porto. Organizada pela conceituada Runporto com o apoio institucional da Câmara Municipal do Porto e da Federação Portuguesa de Atletismo, a prova é um dos maiores e mais prestigiados eventos de atletismo internacional em Portugal, ostentando o selo de qualidade World Athletics.\n\nCom partida e chegada na emblemática Avenida Dom Carlos I (junto ao Jardim do Passeio Alegre, na Foz do Douro), o percurso é extremamente plano e rápido, estendendo-se pela marginal ribeirinha até à Ribeira e à Ponte D. Luís I. O evento integra a Meia Maratona de 21,097 km e a Mini Maratona de 5 km, oferecendo uma das medalhas de finalista mais cobiçadas do mundo, t-shirt técnica oficial, abastecimentos de 5 em 5 km e certificação internacional.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida da Meia Maratona do Porto 2026?",
+      "answer": "A prova realiza-se no domingo, 13 de setembro de 2026, com partida às 09h00 na Avenida de Dom Carlos I (Jardim do Passeio Alegre), na Foz do Douro, Porto."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa conta com a Meia Maratona oficial de 21,097 km homologada pela World Athletics e a Mini Maratona / Caminhada de 5 km aberta a todos."
+    },
+    {
+      "question": "Onde e em que horários decorre o levantamento do kit de atleta?",
+      "answer": "Os dorsais e kits são entregues na EXPO do Alameda Shopping nos dias 11 e 12 de setembro de 2026, entre as 10h00 e as 23h00."
+    },
+    {
+      "question": "Como é a altimetria e a velocidade do traçado?",
+      "answer": "O traçado é 100% plano e muito rápido ao longo da marginal do Oceano Atlântico e do Rio Douro, ideal para recordes pessoais."
+    },
+    {
+      "question": "Onde efetuar a inscrição oficial na corrida?",
+      "answer": "As inscrições oficiais decorrem no portal oficial da Runporto através da ligação disponível no Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da Hyundai Meia Maratona do Porto 2026. Consulta todos os tempos dos atletas finalistas, pódios gerais e vencedores da prov",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/hyundai-meia-maratona-do-porto-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/hyundai-meia-maratona-do-porto-2026.webp"
+  ],
+  "categories": [
+    "half-marathon",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corridas-inferior-10",
+    "meiamaratona"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Runporto",
+  "organizer_slugs": [
+    "runporto"
+  ],
+  "location": {
+    "name": "Avenida Dom Carlos I (Jardim do Passeio Alegre), Foz do Douro, Porto",
+    "street_address": null,
+    "locality": "Porto",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.meiamaratonadoporto.com/pt/",
+  "registration_url": null,
+  "results_url": "https://www.meiamaratonadoporto.com/pt/resultados-2026/",
+  "regulations_url": null,
+  "modified_at": "2026-10-28T08:42:23+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona 21.1 km",
+      "date": "2026-09-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "30.00 €",
+          "until": "2026-03-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "35.00 €",
+          "after": "2026-04-01",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "55.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-08",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Mini Maratona / Caminhada 5 km",
+      "date": "2026-09-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "10.00 € a 15.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

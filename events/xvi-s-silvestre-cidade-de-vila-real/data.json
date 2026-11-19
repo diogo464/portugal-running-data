@@ -7,6 +7,28 @@
   "date_start": "2027-01-09",
   "date_end": "2027-01-09",
   "description": "A XX S. Silvestre Cidade de Vila Real 2027 (20ª edição) realiza-se no sábado, 9 de janeiro de 2027, levando o ambiente festivo das corridas de fim de tarde às principais artérias da capital transmontana. O evento abre às 16:00 na Avenida Carvalho Araújo com a II São Silvestre da Pequenada para os escalões jovens, seguindo-se às 18:00 a partida da prova principal e da caminhada junto ao histórico Regimento de Infantaria nº 13.\n\nO traçado urbano da corrida principal de 10 km e da caminhada não competitiva de 5 km percorre referências emblemáticas de Vila Real, incluindo a Avenida Aureliano Barrigas, a Rua dos Promotores do Circuito Internacional de Vila Real, a Avenida da Universidade, a travessia da histórica Ponte Metálica sobre o rio Corgo e a Praça Luís de Camões, culminando na meta instalada na Avenida Carvalho Araújo.\n\nOrganizada conjuntamente pela Câmara Municipal de Vila Real, pelo Regimento de Infantaria nº 13 e pela Associação de Atletismo de Vila Real (AAVR), em parceria com a Fundação Inatel e a Junta de Freguesia de Vila Real, esta edição comemorativa alia competição homologada para atletas federados e não federados a uma vertente solidária, revertendo parte do valor das inscrições a favor de uma causa social. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a XX S. Silvestre Cidade de Vila Real 2027?",
+      "answer": "A XX S. Silvestre Cidade de Vila Real realiza-se no sábado, 9 de janeiro de 2027. A II São Silvestre da Pequenada arranca a partir das 16:00 na Avenida Carvalho Araújo, enquanto a Corrida de 10 km e a Caminhada de 5 km partem às 18:00 do Regimento de Infantaria nº 13 com chegada na Avenida Carvalho Araújo."
+    },
+    {
+      "question": "Quais são as distâncias e escalões disponíveis no programa?",
+      "answer": "O evento compreende a Corrida principal de 10 km (para atletas nascidos em 2009 e anteriores, Sub-20, Absolutos e Veteranos V35 a V55), a Caminhada não competitiva de 5 km aberta a todas as idades e a II São Silvestre da Pequenada com três distâncias jovens: 600 m (Sub-10/12), 900 m (Sub-14) e 1800 m (Sub-16/18)."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição?",
+      "answer": "A inscrição na Corrida de 10 km tem o custo de 15,00 € e na Caminhada de 5 km custa 7,00 €, com prazo até às 24:00 do dia 4 de janeiro de 2027 (kit de participante garantido para as primeiras 600 inscrições e uso obrigatório da t-shirt técnica). As corridas jovens da Pequenada são gratuitas com inscrição até 5 de janeiro de 2027."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento de dorsais e kit de atleta?",
+      "answer": "O secretariado funciona na Sede da Associação de Atletismo de Vila Real na sexta-feira, 8 de janeiro de 2027, das 14:30 às 19:00, e no sábado, dia 9 de janeiro de 2027, no Regimento de Infantaria nº 13 (junto ao local de partida), entre as 16:00 e as 17:30."
+    },
+    {
+      "question": "Qual é o tempo limite da prova e quem organiza o evento?",
+      "answer": "A Corrida principal de 10 km e a Caminhada de 5 km têm uma duração máxima regulamentar de 90 minutos (1h30). A organização pertence à Câmara Municipal de Vila Real, ao Regimento de Infantaria nº 13 e à Associação de Atletismo de Vila Real, com apoio da Fundação Inatel e da Junta de Freguesia de Vila Real."
+    }
+  ],
   "short_description": "A XX S. Silvestre Cidade de Vila Real 2027 realiza-se a 9 de janeiro em Vila Real. Corrida de 10 km, Caminhada de 5 km e Pequenada. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-xvi-s-silvestre-cidade-de-vila-real.webp",
   "images": [
@@ -45,6 +67,70 @@
   "results_url": null,
   "regulations_url": "https://www.cyclonessports.com/provas/20270109SSVilaReal/20270109_regulamento.pdf",
   "modified_at": "2026-11-12T06:21:15+00:00",
+  "subevents": [
+    {
+      "name": "S. Silvestre da Pequenada Sub-10/12 (600 m)",
+      "date": "2027-01-09",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Inscrição Jovem",
+          "price": "Grátis",
+          "until": "2027-01-05"
+        }
+      ]
+    },
+    {
+      "name": "S. Silvestre da Pequenada Sub-14 (900 m)",
+      "date": "2027-01-09",
+      "time": "16:15",
+      "pricing": [
+        {
+          "name": "Inscrição Jovem",
+          "price": "Grátis",
+          "until": "2027-01-05"
+        }
+      ]
+    },
+    {
+      "name": "S. Silvestre da Pequenada Sub-16/18 (1,8 km)",
+      "date": "2027-01-09",
+      "time": "16:40",
+      "pricing": [
+        {
+          "name": "Inscrição Jovem",
+          "price": "Grátis",
+          "until": "2027-01-05"
+        }
+      ]
+    },
+    {
+      "name": "Corrida XX S. Silvestre Cidade de Vila Real (10 km)",
+      "date": "2027-01-09",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Prazo Oficial",
+          "price": "15,00 € (até 04/01/2027 às 24:00)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada S. Silvestre Cidade de Vila Real (5 km)",
+      "date": "2027-01-09",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Prazo Oficial",
+          "price": "7,00 € (até 04/01/2027 às 24:00)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.2955294,
     "longitude": -7.7463665

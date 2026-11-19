@@ -1,0 +1,96 @@
+{
+  "id": 69350,
+  "slug": "corrida-dos-milagres",
+  "url": "https://www.portugalrunning.com/eventos/corrida-dos-milagres/",
+  "title": "2ª Corrida dos Milagres 2026",
+  "date": "2026-11-29",
+  "date_start": "2026-11-29",
+  "date_end": "2026-11-29",
+  "description": "A 2ª Corrida dos Milagres 2026 realiza-se no dia 29 de novembro de 2026 (Domingo), com concentração, partida e chegada no emblemático Parque de Nossa Senhora dos Milagres, em São João da Madeira, no distrito de Aveiro. Reconhecido pelo seu património industrial do calçado e chapelaria, o concelho acolhe atletas e famílias num convívio desportivo ímpar em pleno pulmão verde da cidade.\n\nO evento conta com dois percursos oficiais cuidadosamente delineados para todos os ritmos: a veloz Corrida de 10 km (com partida às 09h29) e a acessível Caminhada de 5 km (com partida às 09h39). O traçado serpenteia por estradas e caminhos urbanos arborizados de São João da Madeira, garantindo postos de abastecimento, segurança do percurso, controlo eletrónico de tempos por chip e medalha comemorativa para todos os finalistas.\n\nA organização é promovida pela Associação Amigos do Parque da Nossa Senhora dos Milagres em estreita colaboração com o Município e a Junta de Freguesia de São João da Madeira. As inscrições oficiais decorrem online até 20 de novembro com valores muito acessíveis de 10 € (corrida) e 5 € (caminhada), havendo secretariado de entrega de dorsais no sábado anterior e no próprio domingo de manhã. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 2ª Corrida dos Milagres 2026?",
+      "answer": "A prova realiza-se no domingo, 29 de novembro de 2026, com partida no Parque de Nossa Senhora dos Milagres, em São João da Madeira (distrito de Aveiro)."
+    },
+    {
+      "question": "Quais são os horários oficiais de partida das provas?",
+      "answer": "A Corrida de 10 km arranca às 09h29 e a Caminhada de 5 km inicia-se logo a seguir, às 09h39."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento dos dorsais?",
+      "answer": "A entrega de dorsais decorre no sábado, 28 de novembro (14h00 às 19h00 no Playout Café) e no próprio domingo, 29 de novembro (07h00 às 08h30 no Parque dos Milagres)."
+    },
+    {
+      "question": "Quais os valores de inscrição na Corrida dos Milagres?",
+      "answer": "A inscrição tem um custo fixo de 10,00 € para a corrida de 10 km e de 5,00 € para a caminhada de 5 km, incluindo dorsal com chip e abastecimentos."
+    },
+    {
+      "question": "Como efetuar a inscrição e qual o prazo limite?",
+      "answer": "As inscrições oficiais decorrem online até às 23h59 do dia 20 de novembro de 2026."
+    }
+  ],
+  "short_description": "A 2ª Corrida dos Milagres realiza-se a 29 de novembro de 2026 em São João da Madeira. Percursos de 10 km e 5 km no Parque dos Milagres. Inscreve-te já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corrida-dos-milagres-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corrida-dos-milagres-1.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Amigos do Parque da Nossa Senhora dos Milagres",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Parque de Nossa Senhora dos Milagres, São João da Madeira",
+    "street_address": "Parque de Nossa Senhora dos Milagres",
+    "locality": "São João da Madeira",
+    "region": "Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": "Plano e acessível com passagem pelo emblemático parque verde da cidade",
+  "surface_type": "Asfalto, caminhos pedonais e piso pavimentado urbano",
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://lap2go.com/pt/event/corrida-milagres-2026",
+  "results_url": null,
+  "regulations_url": "https://s3.lap2go.com/events/2026/corrida-milagres/Regulamento-corrida-milagres-2026-min.pdf",
+  "modified_at": "2026-11-08T12:25:43+00:00",
+  "subevents": [
+    {
+      "name": "Corrida dos Milagres 10 km",
+      "date": "2026-11-29",
+      "time": "09:29",
+      "pricing": [
+        {
+          "name": "De 12/10 a 20/11/2026",
+          "price": "10,00 €",
+          "after": "2026-10-12",
+          "until": "2026-11-20",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada dos Milagres 5 km",
+      "date": "2026-11-29",
+      "time": "09:39",
+      "pricing": [
+        {
+          "name": "De 12/10 a 20/11/2026",
+          "price": "5,00 €",
+          "after": "2026-10-12",
+          "until": "2026-11-20",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ]
+}

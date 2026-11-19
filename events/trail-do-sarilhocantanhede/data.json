@@ -7,6 +7,28 @@
   "date_start": "2026-12-06",
   "date_end": "2026-12-06",
   "description": "O Trail do Sarilho/cantanhede – 2026 (18ª edição) realiza-se no dia 6 de Dezembro de 2026 (Domingo), com partidas a partir das 09:00 no Pavilhão Marialvas, em Cantanhede, distrito de Coimbra. A organização é promovida pela Secção de Ar Livre e Aventura da Sociedade Columbófila Cantanhedense, em parceria com o Município de Cantanhede.\n\nOs percursos exploram os trilhos agrícolas, vinhas e a floresta do Horst de Cantanhede. O programa conta com o Trail Longo K24 (24 km às 09:00), o Mini Trail K15 (15 km às 09:15, pontuável para o Circuito Distrital da ADAC) e a Caminhada de 11 km às 09:15. As provas de trail exigem material obrigatório (telemóvel, apito, manta térmica e copo individual) e a inscrição inclui almoço convívio, banhos, t-shirt técnica, abastecimentos e medalha finisher.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Trail do Sarilho/Cantanhede 2026?",
+      "answer": "O evento realiza-se no domingo, 6 de dezembro de 2026, com a partida do Trail Longo K24 às 09:00 e as partidas do Mini Trail K15 e da Caminhada às 09:15."
+    },
+    {
+      "question": "Onde é o local de partida, chegada e secretariado?",
+      "answer": "A concentração, partidas, chegadas, banhos e almoço convívio têm lugar no Pavilhão Marialvas, em Cantanhede."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis e os valores de inscrição?",
+      "answer": "O programa inclui o Trail Longo K24 (21,00 €), o Mini Trail K15 (17,50 €, com desconto de 1,50 € para atletas federados ADAC) e a Caminhada de 11 km (12,00 €)."
+    },
+    {
+      "question": "É exigido material obrigatório para as provas de trail?",
+      "answer": "Sim, no K24 e K15 é obrigatório o porte de telemóvel operacional, apito, manta térmica e recipiente individual para líquidos (não são fornecidos copos nos abastecimentos)."
+    },
+    {
+      "question": "O que inclui o valor da inscrição?",
+      "answer": "A inscrição inclui dorsal, seguro desportivo, abastecimentos sólidos e líquidos, almoço convívio no Pavilhão Marialvas, t-shirt técnica oficial e prémio/medalha finisher."
+    }
+  ],
   "short_description": "O Trail do Sarilho Cantanhede 2026 realiza-se a 6 de dezembro em Cantanhede, Coimbra. Provas de 24 km, 15 km e caminhada. Consulta o percurso e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/trail-do-sarilhocantanhede-2026.webp",
   "images": [
@@ -41,6 +63,47 @@
   "results_url": null,
   "regulations_url": "https://bttmanager.com/Files/12026109_233550_RegulamentoTrailDoSarilho2026Aprovado.pdf",
   "modified_at": "2026-11-11T07:42:11+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo K24",
+      "date": "2026-12-06",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "21,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail K15",
+      "date": "2026-12-06",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": null,
+          "price": "17,50 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-12-06",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": null,
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.3438076,
     "longitude": -8.5876326

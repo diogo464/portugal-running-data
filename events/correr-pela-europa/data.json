@@ -1,0 +1,109 @@
+{
+  "id": 66731,
+  "slug": "correr-pela-europa",
+  "url": "https://www.portugalrunning.com/eventos/correr-pela-europa/",
+  "title": "Correr pela Europa 2026",
+  "date": "2026-09-20",
+  "date_start": "2026-09-20",
+  "date_end": null,
+  "description": "O Correr pela Europa 2026 (9ª edição) realiza-se no dia 20 de Setembro de 2026 (Domingo), com partidas a partir das 09:30 no Parque Central de Vila Nova de Santo André, concelho de Santiago do Cacém, distrito de Setúbal. A prova assinala a Semana Europeia da Mobilidade e o Dia Europeu sem Carros, promovendo a atividade física e hábitos sustentáveis.\n\nO evento dispõe de uma corrida de 10 km (composto por 5 voltas a um circuito urbano rápido), uma Caminhada de 5 km ao longo da ciclovia da cidade e provas dedicadas aos escalões jovens (de 100m a 4000m). A participação inclui dorsal com chip, t-shirt técnica, seguro desportivo, abastecimentos no percurso e meta, e banhos para os atletas.\n\nA organização é da responsabilidade do EUROPE DIRECT Baixo Alentejo e Alentejo Litoral, em estreita parceria com a Junta de Freguesia de Santo André, a Câmara Municipal de Santiago do Cacém e o apoio da associação Os Kotas de Vila Nova de Santo André.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Correr pela Europa 2026?",
+      "answer": "O evento realiza-se no domingo, 20 de Setembro de 2026, com partida e meta no Parque Central de Vila Nova de Santo André (junto ao monumento do Cravo), em Santiago do Cacém."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "A corrida de 10 km parte às 09:30, a caminhada de 5 km arranca às 09:35 e as provas para escalões jovens decorrem a partir das 11:00."
+    },
+    {
+      "question": "Quanto custa a inscrição no Correr pela Europa?",
+      "answer": "A inscrição é totalmente gratuita em todas as distâncias, limitada a 250 participantes e sujeita a registo prévio online."
+    },
+    {
+      "question": "O que inclui a inscrição gratuita?",
+      "answer": "Todos os participantes têm direito a dorsal oficial, t-shirt técnica comemorativa, abastecimentos regulares, seguro desportivo e acesso a balneários para banho."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e fazer a inscrição?",
+      "answer": "O regulamento completo em PDF e as inscrições estão disponíveis online na plataforma Acorrer.pt."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Correr pela Europa 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-correr-pela-europa-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-correr-pela-europa-1.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "EUROPE DIRECT Baixo Alentejo e Alentejo Litoral",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Santiago do Cacém, Setúbal",
+    "street_address": null,
+    "locality": "Santiago do Cacém",
+    "region": "Setúbal",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/correr-pela-europa-9a-edicao",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/correr-pela-europa-9a-edicao",
+  "regulations_url": "https://assets.acorrer.pt/media/9888/6a959b191441e_Regulamento.pdf",
+  "modified_at": "2026-10-19T11:04:01+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-09-20",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Geral (Gratuito)",
+          "price": "0.00 €",
+          "until": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-09-20",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "Geral (Gratuito)",
+          "price": "0.00 €",
+          "until": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "name": "Corridas Jovens (100m a 4000m)",
+      "date": "2026-09-20",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Geral (Gratuito)",
+          "price": "0.00 €",
+          "until": "2026-09-16"
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 38.0162314,
+    "longitude": -8.6956768
+  }
+}

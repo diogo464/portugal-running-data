@@ -7,6 +7,32 @@
   "date_start": "2027-02-28",
   "date_end": "2027-02-28",
   "description": "A Corrida das Lezírias 2027 (32ª edição) realiza-se nos dias 27 e 28 de Fevereiro de 2027, tendo como epicentro o Parque Urbano do Cevadeiro, em Vila Franca de Xira, distrito de Lisboa. Esta mítica e histórica competição desportiva reúne anualmente milhares de atletas e entusiastas do atletismo de todo o país num ambiente ímpar de superação atlética e convívio popular.\n\nO programa oficial contempla a consagrada Corrida das Lezírias de 15 km (com partida às 10h00 de domingo, atravessando a emblemática Ponte Marechal Carmona rumo ao circuito pelas paisagens da Lezíria em piso misto de asfalto, calçada e terra batida) e a Corrida de 5 km (às 10h15). Na tarde de sábado, dia 27, realizam-se a Corridinha jovem (16h00, dos 400 m aos 800 m) e a concorrida Caminhada Noturna de 5 km (18h00).\n\nA organização está a cargo da Câmara Municipal de Vila Franca de Xira (Divisão de Desporto), com o apoio técnico e logístico da Xistarca. Os participantes contam com cronometragem eletrónica por chip, postos de abastecimento aos 5 km e 10 km, apoio médico de emergência, bengaleiro e a tradicional medalha exclusiva de finalista.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida das Lezírias 2027?",
+      "answer": "O evento realiza-se nos dias 27 e 28 de Fevereiro de 2027 no Parque Urbano do Cevadeiro, em Vila Franca de Xira (distrito de Lisboa). A prova rainha de 15 km parte às 10h00 de domingo, 28 de Fevereiro."
+    },
+    {
+      "question": "Quais são as distâncias e horários do programa desportivo?",
+      "answer": "No domingo (28/02) realizam-se a Corrida das Lezírias de 15 km (10h00) e a Corrida de 5 km (10h15). No sábado (27/02) decorrem a Corridinha para escalões jovens dos 6 aos 12 anos (16h00) e a Caminhada Noturna de 5 km (18h00)."
+    },
+    {
+      "question": "Como é caracterizado o percurso da prova de 15 km?",
+      "answer": "A partida localiza-se na EN 10 junto ao Parque Urbano, percorre as principais artérias de Vila Franca de Xira, atravessa a Ponte Marechal Carmona e cumpre um circuito de 9 km pelas paisagens planas da Lezíria em piso misto de asfalto, calçada e terra batida, com meta no Parque Urbano."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial em https://xistarca.pt/eventos/corrida-das-lezirias-2027."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A organização está a cargo da Câmara Municipal de Vila Franca de Xira (Divisão de Desporto), em parceria e com apoio técnico da Xistarca."
+    },
+    {
+      "question": "Onde e em que horários se realiza o levantamento dos dorsais?",
+      "answer": "O kit de participante pode ser levantado nas instalações da Xistarca em Lisboa nos dias 25 (14h00-18h30) e 26 de fevereiro (10h00-20h00), ou no Pavilhão Multiusos de Vila Franca de Xira a 27 (10h00-13h00 e 14h00-17h00) e 28 de fevereiro (08h00-09h15)."
+    }
+  ],
   "short_description": "A Corrida das Lezírias 2027 realiza-se a 28 de Fevereiro em Vila Franca de Xira, com 15 km e 5 km. Consulta o percurso, horários e garante a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corrida-das-lezirias.webp",
   "images": [
@@ -44,6 +70,119 @@
   "results_url": null,
   "regulations_url": "https://xistarca.pt/eventos/corrida-das-lezirias-2027",
   "modified_at": "2026-11-11T07:46:33+00:00",
+  "subevents": [
+    {
+      "name": "Corrida das Lezírias – 15 km",
+      "date": "2027-02-28",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 21/12/2026",
+          "price": "12.00 €",
+          "until": "2026-12-21"
+        },
+        {
+          "name": "De 22/12/2026 a 25/01/2027",
+          "price": "14.00 €",
+          "after": "2026-12-22",
+          "until": "2027-01-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "De 26/01/2027 a 22/02/2027",
+          "price": "16.00 €",
+          "after": "2027-01-26",
+          "until": "2027-02-22",
+          "after_inclusive": true
+        },
+        {
+          "name": "De 23/02/2027 a 25/02/2027",
+          "price": "20.00 €",
+          "after": "2027-02-23",
+          "until": "2027-02-25",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Corrida 5 km",
+      "date": "2027-02-28",
+      "time": "10:15",
+      "pricing": [
+        {
+          "name": "Até 21/12/2026",
+          "price": "8.00 €",
+          "until": "2026-12-21"
+        },
+        {
+          "name": "De 22/12/2026 a 25/01/2027",
+          "price": "9.00 €",
+          "after": "2026-12-22",
+          "until": "2027-01-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "De 26/01/2027 a 22/02/2027",
+          "price": "11.00 €",
+          "after": "2027-01-26",
+          "until": "2027-02-22",
+          "after_inclusive": true
+        },
+        {
+          "name": "De 23/02/2027 a 25/02/2027",
+          "price": "13.00 €",
+          "after": "2027-02-23",
+          "until": "2027-02-25",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Noturna – 5 km",
+      "date": "2027-02-27",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Até 21/12/2026",
+          "price": "7.00 €",
+          "until": "2026-12-21"
+        },
+        {
+          "name": "De 22/12/2026 a 25/01/2027",
+          "price": "8.00 €",
+          "after": "2026-12-22",
+          "until": "2027-01-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "De 26/01/2027 a 22/02/2027",
+          "price": "10.00 €",
+          "after": "2027-01-26",
+          "until": "2027-02-22",
+          "after_inclusive": true
+        },
+        {
+          "name": "De 23/02/2027 a 25/02/2027",
+          "price": "12.00 €",
+          "after": "2027-02-23",
+          "until": "2027-02-25",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Corridinha (Provas Jovens)",
+      "date": "2027-02-27",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Até 25/02/2027",
+          "price": "Grátis",
+          "until": "2027-02-25"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.9482919,
     "longitude": -8.9921357

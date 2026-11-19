@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "A Corrida Entre Parques Coimbra 2026 realiza-se no domingo, 15 de novembro de 2026, na histórica e académica cidade de Coimbra. Organizada pela Associação Desportiva 4 Estações (ADR 4 Estações), com o apoio da Câmara Municipal de Coimbra, da União das Freguesias de Coimbra e o patrocínio oficial do CoimbraShopping, esta prova de terreno misto (estrada, escadas e caminhos de terra) alia o atletismo à cultura, à natureza e às tradições estudantis. Calcula o teu ritmo ideal na nossa Calculadora de Pace e descobre mais provas no guia de Corridas de Estrada.\n\nCom partida única às 10:30 no Jardim da Sereia (Parque de Santa Cruz), o traçado de 6 km (disponível em vertente de Corrida competitiva e Caminhada lúdica) convida os participantes a descobrir os espaços verdes e monumentos mais emblemáticos da cidade dos estudantes, atravessando o Jardim Botânico, o Penedo da Saudade e a histórica Alta da Universidade de Coimbra (Património Mundial da UNESCO), com o momento alto na subida dos 125 degraus das Escadas Monumentais ao som de Tunas e do Fado de Coimbra.\n\nO evento atribui prémios aos três primeiros classificados da geral masculina e feminina, aos três primeiros de cada escalão (Juniores/Seniores 18-34 anos e Masters de M/F35 a M/F70+) e às três melhores equipas masculinas e femininas (3 atletas pontuáveis). O kit de participação inclui dorsal personalizado (para inscrições até 31 de outubro), medalhão finisher, seguro desportivo, abastecimento final e diploma digital, com balneários disponíveis para banhos no Pavilhão Dr. Mário Mexia.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida Entre Parques Coimbra 2026?",
+      "answer": "A prova realiza-se no domingo, 15 de novembro de 2026, com partida conjunta às 10:30 para a Corrida de 6 km e para a Caminhada de 6 km, junto ao Jardim da Sereia (Parque de Santa Cruz), em Coimbra."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para a edição de 2026?",
+      "answer": "Tanto a Corrida como a Caminhada de 6 km têm três fases de inscrição: 11,50 € (de 17 de junho a 7 de julho), 12,50 € (de 8 a 28 de julho) e 14,00 € (de 29 de julho a 31 de outubro). Crianças menores de 12 anos na caminhada pagam 3,00 €, e a t-shirt técnica oficial pode ser adquirida como extra por 3,95 €."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento do kit de atleta?",
+      "answer": "O levantamento do kit (dorsal, seguro desportivo, medalhão finisher e abastecimento final) decorre no sábado, 14 de novembro, das 11:00 às 18:00 no 1º Piso do CoimbraShopping, e no domingo, 15 de novembro, das 08:00 às 10:00 no local de partida."
+    },
+    {
+      "question": "Por que locais emblemáticos de Coimbra passa o percurso de 6 km?",
+      "answer": "O percurso em terreno misto atravessa o Jardim da Sereia, o Jardim Botânico, o Penedo da Saudade e a zona histórica da Alta Universitária de Coimbra (Património Mundial da UNESCO), incluindo a subida dos famosos 125 degraus das Escadas Monumentais."
+    },
+    {
+      "question": "Qual é o tempo limite da prova e onde existem banhos disponíveis?",
+      "answer": "O tempo máximo para concluir os 6 km é de 1h30m, com cerimónia de entrega de prémios agendada para as 12:15 (incluindo prémios gerais, por escalões e por equipas). Os atletas dispõem de balneários para banhos no Pavilhão Dr. Mário Mexia."
+    }
+  ],
   "short_description": "A Corrida Entre Parques Coimbra 2026 realiza-se a 15 de novembro em Coimbra. Provas urbanas de 6 km corrida e caminhada ribeirinha. Faz já a inscrição online!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-entre-parques-coimbra-2026.webp",
   "images": [
@@ -44,6 +66,69 @@
   "results_url": "https://coimbraentreparques.wordpress.com/",
   "regulations_url": "https://coimbraentreparques.wordpress.com/normas-de-participacao-3/",
   "modified_at": "2026-11-12T06:20:27+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Entre Parques 6 km",
+      "date": null,
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "11,50 €",
+          "after": "2026-06-17",
+          "until": "2026-07-07",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12,50 €",
+          "after": "2026-07-08",
+          "until": "2026-07-28",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "14,00 €",
+          "after": "2026-07-29",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Entre Parques 6 km",
+      "date": null,
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "11,50 €",
+          "after": "2026-06-17",
+          "until": "2026-07-07",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12,50 €",
+          "after": "2026-07-08",
+          "until": "2026-07-28",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "14,00 €",
+          "after": "2026-07-29",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Menores 12 anos",
+          "price": "3,00 €",
+          "until": "2026-10-31"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.2094929,
     "longitude": -8.4189817

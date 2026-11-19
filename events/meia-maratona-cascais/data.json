@@ -7,6 +7,28 @@
   "date_start": "2027-02-07",
   "date_end": "2027-02-07",
   "description": "A Montepio Meia Maratona de Cascais 2027 (11ª edição) realiza-se nos dias 6 e 7 de fevereiro de 2027 (Sábado e Domingo), afirmando-se como uma das mais prestigiadas e panorâmicas corridas de estrada de inverno em Portugal. Organizada pela HMS Sports em parceria com a Câmara Municipal de Cascais e o CCD Cascais, a prova oferece um percurso de cortar a respiração ao longo da emblemática Estrada do Guincho e do Atlântico.\n\nCom partida e chegada instaladas na emblemática Baía de Cascais às 09:30 de domingo, o evento reúne a Meia Maratona (21,0975 km), os 10 km e os 5 km, acolhendo ainda no sábado à tarde a vibrante Corrida das Crianças para celebrar o desporto em família.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Meia Maratona de Cascais 2027?",
+      "answer": "O evento decorre no fim de semana de 6 e 7 de fevereiro de 2027, com a Corrida das Crianças no sábado e as provas de 21k, 10k e 5k no domingo às 09:30."
+    },
+    {
+      "question": "Onde fica localizada a partida e chegada da prova?",
+      "answer": "Todo o centro operacional, partida e meta localizam-se no Passeio D. Luís I / Baía de Cascais."
+    },
+    {
+      "question": "Quais as distâncias disponíveis no evento?",
+      "answer": "O programa conta com a Meia Maratona de 21,0975 km, os 10 km de Cascais, os 5 km de Cascais e a Corrida das Crianças."
+    },
+    {
+      "question": "Como é a altimetria e traçado do percurso?",
+      "answer": "O percurso é essencialmente plano e rápido em asfalto, desenrolando-se junto à costa marítima na direção do Guincho com vistas deslumbrantes sobre o Oceano Atlântico."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais realizam-se no site oficial do evento (meiamaratonadecascais.pt) e na plataforma da HMS Sports."
+    }
+  ],
   "short_description": "A Meia Maratona de Cascais 2027 realiza-se a 6 e 7 de fevereiro na Baía de Cascais e Guincho. Provas de 21,1 km, 10 km, 5 km e Kids. Garante a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/meia-maratona-cascais-2027.webp",
   "images": [
@@ -44,6 +66,32 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:46:07+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona 21k",
+      "date": "2027-02-07",
+      "time": "09:30",
+      "pricing": []
+    },
+    {
+      "name": "10 km de Cascais",
+      "date": "2027-02-07",
+      "time": "09:30",
+      "pricing": []
+    },
+    {
+      "name": "5 km de Cascais",
+      "date": "2027-02-07",
+      "time": "09:35",
+      "pricing": []
+    },
+    {
+      "name": "Corrida das Crianças",
+      "date": "2027-02-06",
+      "time": "16:00",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 38.6968936,
     "longitude": -9.4202998

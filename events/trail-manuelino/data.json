@@ -7,6 +7,28 @@
   "date_start": "2027-02-07",
   "date_end": "2027-02-07",
   "description": "O Trail Manuelino 2027 (5ª edição) realiza-se no dia 7 de fevereiro de 2027 (Domingo), na histórica vila de Abiul, concelho de Pombal, distrito de Leiria. Organizado pela Associação SicóTrilhos em colaboração com a Junta de Freguesia de Abiul e o Município de Pombal, o evento percorre os trilhos emblemáticos e os outeiros verdejantes no sopé da Serra de Sicó, com secretariado instalado na Junta de Freguesia de Abiul.\n\nCom partida e chegada no centro de Abiul a partir das 09:00, o programa competitivo integra o Trail Longo de 32 km (partida às 09:00, tempo limite de 5h00), o Trail Sprint de 18 km (partida às 09:10, tempo limite de 4h00) e o Mini Trail de 12 km (partida às 09:20, tempo limite de 3h00), complementados pela Caminhada de 12 km (09:25) e pelo Trail Kids de 1,5 km para atletas dos 6 aos 18 anos. As distâncias de 32 km e 18 km pontuam para o Circuito de Trail da ADAL e para os circuitos nacionais de Trail e Trail Sprint Series 100 da ATRP. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Trail Manuelino 2027?",
+      "answer": "A 5ª edição do Trail Manuelino realiza-se no dia 7 de fevereiro de 2027 (Domingo), com partidas escalonadas a partir das 09:00 (32 km às 09:00, 18 km às 09:10, 12 km às 09:20 e Caminhada às 09:25)."
+    },
+    {
+      "question": "Onde se localiza o secretariado e a partida do evento?",
+      "answer": "O secretariado funciona na Junta de Freguesia de Abiul e as partidas e chegadas decorrem no centro da vila histórica de Abiul, no concelho de Pombal, distrito de Leiria."
+    },
+    {
+      "question": "Quais são os preços de inscrição no Trail Manuelino?",
+      "answer": "As inscrições dividem-se em duas fases: o Trail Longo (32 km) custa 16,00 € na 1ª fase e 18,00 € na 2ª fase; o Trail Sprint (18 km) custa 15,00 € e 17,00 €; o Mini Trail (12 km) custa 14,00 € e 16,00 €; a Caminhada (12 km) custa 11,00 € e 13,00 €; e o Trail Kids (1,5 km) tem o valor de 5,00 €."
+    },
+    {
+      "question": "As provas integram circuitos oficiais e qual o tempo limite?",
+      "answer": "Sim, os percursos de 32 km (tempo limite de 5h00) e 18 km (tempo limite de 4h00) integram o Circuito de Trail da ADAL e os circuitos nacionais de Trail e Trail Sprint Series 100 da ATRP. O Mini Trail de 12 km tem tempo limite de 3h00."
+    },
+    {
+      "question": "Como posso garantir a inscrição na prova?",
+      "answer": "As inscrições oficiais e a consulta do regulamento detalhado da prova podem ser efetuadas online através da ligação oficial de inscrição disponível no topo desta página."
+    }
+  ],
   "short_description": "Participa no 5º Trail Manuelino a 7 de fevereiro de 2027 em Abiul, Pombal. Percursos de 32 km, 18 km, 12 km e Trail Kids na Serra de Sicó. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-manuelino-2027.webp",
   "images": [
@@ -47,6 +69,38 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/uc?export=download&id=1V5YVm1QpF-HC2Mrq_-O-bAIEOKGD0uXm",
   "modified_at": "2026-11-11T06:03:45+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo – 32 km",
+      "date": "2027-02-07",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "Trail Sprint – 18 km",
+      "date": "2027-02-07",
+      "time": "09:10",
+      "pricing": []
+    },
+    {
+      "name": "Mini Trail – 12 km",
+      "date": "2027-02-07",
+      "time": "09:20",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada – 12 km",
+      "date": "2027-02-07",
+      "time": "09:25",
+      "pricing": []
+    },
+    {
+      "name": "Trail Kids – 1,5 km",
+      "date": "2027-02-07",
+      "time": "09:30",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 39.8727341,
     "longitude": -8.5393352

@@ -1,0 +1,120 @@
+{
+  "id": 56110,
+  "slug": "trail-cidade-de-faro",
+  "url": "https://www.portugalrunning.com/eventos/trail-cidade-de-faro/",
+  "title": "Trail Cidade de Faro 2026",
+  "date": "2026-11-01",
+  "date_start": "2026-11-01",
+  "date_end": "2026-11-01",
+  "description": "O Trail Cidade de Faro 2026 (2ª edição) realiza-se no dia 1 de Novembro de 2026 (Domingo), com partidas a partir das 08:00 no Largo da Igreja de Estoi, no concelho de Faro. Sob o lema «Onde dos Cerros se Avista o Mar», a competição integra o circuito regional de trail da Associação de Atletismo do Algarve e o programa municipal Faro Ativo 2026.\n\nCom percursos panorâmicos que combinam caminhos rurais, single tracks e estradões entre a serra e o mar, os atletas podem escolher entre o desafiante Trail Longo (32 km), o competitivo Trail Sprint (22 km), o acessível Mini Trail (13 km) e a Caminhada (10 km) de lazer. No final, todos os atletas usufruem do tradicional convívio gastronómico com reforço de bifana e bebida.\n\nA organização técnica e logística é assegurada pela Associação Temivels d’Atalaia em estreita parceria com o Município de Faro e a Junta de Freguesia de Estoi.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Cidade de Faro 2026?",
+      "answer": "O evento realiza-se no dia 1 de Novembro de 2026 (Domingo), com partidas a partir das 08:00 no Largo da Igreja de Estoi, no concelho de Faro."
+    },
+    {
+      "question": "Quais são as distâncias e os respetivos horários de partida?",
+      "answer": "O programa inclui o Trail Longo de 32 km (08:00), Trail Sprint de 22 km (08:30), Mini Trail de 13 km (08:45) e a Caminhada de 10 km (09:00)."
+    },
+    {
+      "question": "Como posso fazer a inscrição e quais são os valores?",
+      "answer": "As inscrições realizam-se na plataforma oficial da Crono AAAlgarve até 26 de Outubro de 2026. Os valores são de 22€ (Trail 32K / 19€ federados), 18€ (Trail Sprint 22K / 15€ federados), 14€ (Mini Trail 13K) e 12€ (Caminhada 10K)."
+    },
+    {
+      "question": "O que inclui a inscrição no Trail Cidade de Faro?",
+      "answer": "A inscrição garante dorsal oficial, t-shirt técnica, seguro desportivo, abastecimentos líquidos e sólidos, cronometragem eletrónica, medalha de finalista e reforço alimentar no final (bifana e bebida)."
+    },
+    {
+      "question": "Onde posso consultar as classificações e resultados oficiais?",
+      "answer": "Os tempos e classificações oficiais em tempo real serão disponibilizados na plataforma da Crono AAAlgarve e partilhados no portal Portugal Running."
+    }
+  ],
+  "short_description": "O Trail Cidade de Faro 2026 realiza-se a 1 de Novembro em Estoi, Faro, com provas de 32 km, 22 km, 13 km e caminhada. Consulta o regulamento e inscreve-te já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/trail-cidade-de-faro-2026-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/10/trail-cidade-de-faro-2026-1.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Temivels d’Atalaia",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Faro",
+    "street_address": null,
+    "locality": "Faro",
+    "region": "Faro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.crono.aaalgarve.org/eventos/ii-trail-cidade-de-faro",
+  "registration_url": null,
+  "results_url": "https://www.crono.aaalgarve.org/eventos/ii-trail-cidade-de-faro",
+  "regulations_url": "https://www.crono.aaalgarve.org/uploads/ficheiros/eventos/01ee224.pdf",
+  "modified_at": "2026-11-02T08:10:51+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo",
+      "date": "2026-11-01",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "22.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Sprint",
+      "date": "2026-11-01",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "18.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail",
+      "date": "2026-11-01",
+      "time": "08:45",
+      "pricing": [
+        {
+          "name": null,
+          "price": "14.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-11-01",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "12.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2026-12-27",
   "date_end": "2026-12-27",
   "description": "A São Silvestre Salamanca 2026 (oficialmente 41ª Vuelta Popular San Silvestre Salmantina) realiza-se na manhã de domingo, 27 de dezembro de 2026, na cidade monumental de Salamanca, Espanha. Muito procurada por atletas portugueses devido à proximidade com a fronteira da Beira Interior e Trás-os-Montes, esta histórica São Silvestre espanhola é organizada pelo Club Deportivo Padre Basabe (Colegio San Estanislao de Kostka) com o patrocínio do Ayuntamiento de Salamanca e reúne um limite emblemático de 7.007 dorsais.\n\nCom todas as partidas e chegadas instaladas no Paseo de San Antonio, o programa matinal divide-se em quatro percursos oficiais por escalões etários: às 11:30 parte o Percurso A (1070 m) para Sub-10; às 11:50 o Percurso B (1500 m) para Sub-12; e às 12:10 o Percurso C (2250 m) para Sub-14 e Sub-16. Às 12:30 é dado o tiro de partida para a prova rainha, o Percurso D de 10 km (10 000 metros) para atletas de Sub-18 a Seniores e Veteranos, num traçado único que atravessa os monumentos Património Mundial da UNESCO — incluindo a Plaza Mayor, a Puente Romano, a Casa de las Conchas, a Universidade e as Catedrais de Salamanca.\n\nA prova distingue-se pelo seu forte ambiente festivo — com prémios para clubes, equipas e concursos culturais — e pela sua vocação social através do projeto «Chip Solidario», que apoia instituições locais sem fins lucrativos, além de atribuir troféus artesanais produzidos pelos utentes da ASPACE Salamanca. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre Salamanca 2026 (San Silvestre Salmantina)?",
+      "answer": "A 41ª edição da San Silvestre Salmantina realiza-se no domingo, 27 de dezembro de 2026 (tradicionalmente no último domingo de dezembro), com partida e chegada no Paseo de San Antonio, junto ao Colegio San Estanislao de Kostka, em Salamanca, Espanha."
+    },
+    {
+      "question": "Quais são os horários e distâncias dos 4 percursos (A, B, C e D)?",
+      "answer": "O programa decorre durante a manhã (hora espanhola, +1h face a Portugal continental): às 11:30 parte o Percurso A (1070 m, Sub-10); às 11:50 o Percurso B (1500 m, Sub-12); às 12:10 o Percurso C (2250 m, Sub-14 e Sub-16); e às 12:30 parte a corrida principal, o Percurso D de 10 km (10 000 metros, Sub-18 a Seniores e Veteranos)."
+    },
+    {
+      "question": "Como e quando funcionam as inscrições para os 7.007 dorsais?",
+      "answer": "As inscrições decorrem online em https://www.sansilvestresalmantina.com/ a partir de novembro (até 30 de novembro ou até esgotar o limite rigoroso de 7.007 dorsais no conjunto dos 4 percursos), com valores de referência de 12,00 € na prova de 10 km e 6,00 € nos escalões jovens."
+    },
+    {
+      "question": "Por que monumentos passa o percurso de 10 km da San Silvestre Salmantina?",
+      "answer": "O Percurso D (10 km) percorre o centro histórico de Salamanca, classificado como Património da Humanidade pela UNESCO, incluindo passagens pela Plaza Mayor, Puente Romano sobre o rio Tormes, Casa de las Conchas, Fachada histórica da Universidade de Salamanca e Catedrais."
+    },
+    {
+      "question": "Em que consiste o projeto «Chip Solidario» da prova?",
+      "answer": "A San Silvestre Salmantina promove o «Chip Solidario» — fundo social que reverte a favor de associações e projetos solidários de Salamanca sem fins lucrativos — e entrega troféus artesanais criados pelos membros da ASPACE Salamanca."
+    }
+  ],
   "short_description": "A São Silvestre Salamanca 2026 (San Silvestre Salmantina) realiza-se a 27 de dezembro em Espanha. Corrida de 10 km na Plaza Mayor e provas jovens. Inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-sao-silvestre-salamanca.webp",
   "images": [
@@ -43,6 +65,69 @@
   "results_url": null,
   "regulations_url": "https://www.sansilvestresalmantina.com/reglamento/",
   "modified_at": "2026-11-11T07:44:50+00:00",
+  "subevents": [
+    {
+      "name": "Percurso D — Corrida Principal 10 Km (Sub-18 a Veteranos)",
+      "date": "2026-12-27",
+      "time": "12:30",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial (Novembro)",
+          "price": "12,00 € (até esgotar 7.007 dorsais)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: Abastecimento líquido + meta no Paseo de San Antonio"
+      ]
+    },
+    {
+      "name": "Percurso C — Sub-14 e Sub-16 (2250 m)",
+      "date": "2026-12-27",
+      "time": "12:10",
+      "pricing": [
+        {
+          "name": "Escalões Jovens",
+          "price": "6,00 €",
+          "until": "2026-11-30"
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: Abastecimento na meta"
+      ]
+    },
+    {
+      "name": "Percurso B — Sub-12 (1500 m)",
+      "date": "2026-12-27",
+      "time": "11:50",
+      "pricing": [
+        {
+          "name": "Escalões Jovens",
+          "price": "6,00 €",
+          "until": "2026-11-30"
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: Abastecimento na meta"
+      ]
+    },
+    {
+      "name": "Percurso A — Sub-10 (1070 m)",
+      "date": "2026-12-27",
+      "time": "11:30",
+      "pricing": [
+        {
+          "name": "Escalões Jovens",
+          "price": "6,00 €",
+          "until": "2026-11-30"
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: Abastecimento na meta"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.9701039,
     "longitude": -5.663539699999999

@@ -7,6 +7,28 @@
   "date_start": "2027-06-26",
   "date_end": "2027-06-26",
   "description": "O XXI Ultra Trail Serra da Freita 2027 realiza-se no fim de semana de 26 e 27 de junho de 2027, na emblemática vila de Arouca, distrito de Aveiro. Pioneiro do trail running em Portugal e organizado pela histórica Confraria Trotamontes em parceria com a Câmara Municipal de Arouca, o evento é uma das provas de montanha mais lendárias, técnicas e respeitadas da Península Ibérica, atravessando os geossítios únicos do Arouca Geopark UNESCO.\n\nCom concentração e partidas na Praça Brandão de Vasconcelos e meta na Escola Secundária de Arouca, as provas rainhas de Elite 100 km (6 900 m D+) e Ultra 65 km (4 200 m D+) partem às 06:00, seguindo-se o Trail 31 km (1 800 m D+) às 08:30, o Mini Trail 19 km (1 000 m D+) às 09:30 e a Caminhada (12 km) às 09:45. O circuito desafia os atletas pelas cristas agrestes da Serra da Freita, Frecha da Mizarela, Pedras Parideiras e vales do Rio Arda e Paiva, disponibilizando apoio técnico reforçado, base de vida, medalha oficial de finalista e a tradicional vitela arouquesa no encerramento. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Ultra Trail Serra da Freita 2027?",
+      "answer": "O evento realiza-se no fim de semana de 26 e 27 de junho de 2027, no concelho de Arouca (Aveiro)."
+    },
+    {
+      "question": "Quais são as distâncias e desníveis das provas principais?",
+      "answer": "O evento inclui a Elite 100 km (6 900 m D+), o Ultra 65 km (4 200 m D+), o Trail 31 km (1 800 m D+), o Mini Trail 19 km (1 000 m D+) e a Caminhada de 12 km."
+    },
+    {
+      "question": "Por que locais emblemáticos passa o percurso?",
+      "answer": "Os atletas percorrem os trilhos do Arouca Geopark UNESCO, incluindo a Frecha da Mizarela, as Pedras Parideiras, a aldeia de Drave e o vale do Paiva."
+    },
+    {
+      "question": "A prova dos 100 km pode ser disputada em equipas?",
+      "answer": "Sim, a organização disponibiliza a vertente de estafetas por equipas de 4 elementos para a distância dos 100 km."
+    },
+    {
+      "question": "Onde posso consultar o regulamento e realizar a inscrição?",
+      "answer": "As inscrições e a consulta do regulamento oficial realizam-se online através do botão de inscrição oficial nesta página."
+    }
+  ],
   "short_description": "O XXI Ultra Trail Serra da Freita 2027 realiza-se a 26 e 27 de junho em Arouca. Provas de 100 km (6900m D+), 65 km, 31 km e 19 km no Geopark UNESCO. Inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/ultra-trail-serra-da-freita-2027.webp",
   "images": [
@@ -43,6 +65,50 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:55:50+00:00",
+  "subevents": [
+    {
+      "name": "Elite Trail ETSF100 (100 km / 6900m D+)",
+      "date": "2027-06-26",
+      "time": "06:00",
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 6900m D+"
+      ]
+    },
+    {
+      "name": "Ultra Trail UTSF65 (65 km / 4200m D+)",
+      "date": "2027-06-26",
+      "time": "06:00",
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 4200m D+"
+      ]
+    },
+    {
+      "name": "Trail Serra da Freita TSF31 (31 km / 1800m D+)",
+      "date": "2027-06-26",
+      "time": "08:30",
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 1800m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail MTSF19 (19 km / 1000m D+)",
+      "date": "2027-06-26",
+      "time": "09:30",
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 1000m D+"
+      ]
+    },
+    {
+      "name": "Caminhada da Freita 12 km",
+      "date": "2027-06-26",
+      "time": "09:45",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 40.9288524,
     "longitude": -8.2456843

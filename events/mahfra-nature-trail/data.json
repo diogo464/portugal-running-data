@@ -7,6 +7,28 @@
   "date_start": "2027-03-07",
   "date_end": "2027-03-07",
   "description": "O Mahfra Nature Trail 2027 realiza-se no dia 7 de março de 2027 (domingo), com partida agendada para as 09:00 no Parque Desportivo Municipal Engº Ministro dos Santos, no concelho de Mafra, distrito de Lisboa. Organizado pela equipa Trail4U, o evento integra oficialmente a Mafra Trail Running Series, a Merrell Trail Running Series e o Circuito de Trail da Associação de Atletismo de Lisboa, percorrendo trilhos naturais, vales e zonas rurais do concelho mafrense.\n\nO programa desportivo é composto pelo Trail Longo de 24 km (1.000 m D+, partida às 09:00), pelo Trail Curto de 13 km (650 m D+, partida às 09:00) e por uma Caminhada de lazer (partida às 09:05), com tempo limite global de 6 horas e cerimónia de entrega de prémios prevista para as 12:30. As inscrições estão limitadas a 600 participantes até 28 de fevereiro de 2027 e incluem t-shirt técnica, dorsal (com chip no Trail Longo e Trail Curto), seguro desportivo e abastecimentos em regime de semi-autossuficiência. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Mahfra Nature Trail 2027?",
+      "answer": "O Mahfra Nature Trail 2027 realiza-se no domingo, 7 de março de 2027, com partida e chegada junto à Piscina do Parque Desportivo Municipal Engº Ministro dos Santos (Av. Dr. Francisco Sá Carneiro, Mafra, Lisboa). O Trail Longo (24 km) e o Trail Curto (13 km) partem às 09:00, seguidos da Caminhada às 09:05."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição do Mahfra Nature Trail 2027?",
+      "answer": "As inscrições dividem-se em três fases até 28 de fevereiro de 2027 (limite de 600 vagas pagas): 1ª fase (06/11/2026 a 03/01/2027) — Trail Longo 18 €, Trail Curto 14 €, Caminhada 13 €; 2ª fase (04/01 a 31/01/2027) — Trail Longo 20 €, Trail Curto 16 €, Caminhada 14 €; 3ª fase (01/02 a 28/02/2027) — Trail Longo 24 €, Trail Curto 18 €, Caminhada 16 €."
+    },
+    {
+      "question": "Qual é o desnível positivo e o tempo limite das provas?",
+      "answer": "O Trail Longo de 24 km acumula 1.000 m de desnível positivo (D+) e o Trail Curto de 13 km apresenta 650 m D+. O tempo limite global é de 6 horas, controlado na linha de chegada."
+    },
+    {
+      "question": "Que circuitos integram o Mahfra Nature Trail 2027 e o que inclui o kit de atleta?",
+      "answer": "A prova integra a Mafra Trail Running Series, a Merrell Trail Running Series e o Circuito de Trail da Associação de Atletismo de Lisboa. A inscrição inclui t-shirt oficial, dorsal (com chip nas provas competitivas), seguro desportivo e abastecimentos sólidos e líquidos (é necessário transportar recipiente próprio, pois não são fornecidos copos descartáveis)."
+    },
+    {
+      "question": "Qual é a entidade organizadora e o horário do secretariado?",
+      "answer": "O evento é organizado pela Trail4U (contactos: trail4uevents@gmail.com e 969 463 510). No dia da prova, o secretariado funciona na Piscina do Parque Desportivo Municipal de Mafra entre as 07:00 e as 08:45."
+    }
+  ],
   "short_description": "O Mahfra Nature Trail 2027 realiza-se a 7 de março em Mafra (Lisboa). Provas de Trail Longo 24 km, Trail Curto 13 km e Caminhada. Garante já a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-mahfra-nature-trail.webp",
   "images": [
@@ -41,6 +63,83 @@
   "results_url": null,
   "regulations_url": "https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/regulamento-mahfra-nature-trail-2027.pdf",
   "modified_at": "2026-11-11T07:46:45+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 24 km",
+      "date": "2027-03-07",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "18,00 €",
+          "until": "2027-01-03"
+        },
+        {
+          "name": null,
+          "price": "20,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": null,
+          "price": "24,00 €",
+          "until": "2027-02-28"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 6h00"
+      ]
+    },
+    {
+      "name": "Trail Curto 13 km",
+      "date": "2027-03-07",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "14,00 €",
+          "until": "2027-01-03"
+        },
+        {
+          "name": null,
+          "price": "16,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": null,
+          "price": "18,00 €",
+          "until": "2027-02-28"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 6h00"
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2027-03-07",
+      "time": "09:05",
+      "pricing": [
+        {
+          "name": null,
+          "price": "13,00 €",
+          "until": "2027-01-03"
+        },
+        {
+          "name": null,
+          "price": "14,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": null,
+          "price": "16,00 €",
+          "until": "2027-02-28"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 6h00"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.9443106,
     "longitude": -9.3320856

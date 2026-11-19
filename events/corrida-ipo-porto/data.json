@@ -1,0 +1,91 @@
+{
+  "id": 47642,
+  "slug": "corrida-ipo-porto",
+  "url": "https://www.portugalrunning.com/eventos/corrida-ipo-porto/",
+  "title": "Corrida IPO Porto 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "A Corrida IPO Porto 2026 decorre no dia 4 de Outubro de 2026, afirmando-se como uma das grandes manifestações de solidariedade e desporto na Invicta. Com partida e meta no parque de estacionamento do IPO Porto, o evento percorre a zona da Asprela e convida toda a comunidade a unir esforços numa causa nobre.\n\nOrganizada pela Runporto com o apoio do Município do Porto, a prova apresenta uma corrida e caminhada de 5 km sem fins competitivos, acessível a participantes de todas as idades. Todas as receitas de inscrição revertem diretamente a favor do Instituto Português de Oncologia do Porto.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Corrida IPO Porto 2026?",
+      "answer": "O evento realiza-se no domingo, 4 de Outubro de 2026, com arranque marcado para as 10:00."
+    },
+    {
+      "question": "Onde se localizam a partida e a chegada?",
+      "answer": "A partida e a meta situam-se no Parque de Estacionamento do IPO Porto, com percurso que atravessa o Parque Central da Asprela."
+    },
+    {
+      "question": "Qual é a distância das provas e o formato de participação?",
+      "answer": "O evento disponibiliza uma corrida e uma caminhada de 5 km em estrada, sem caráter competitivo, aberta a todas as faixas etárias."
+    },
+    {
+      "question": "Para onde revertem as receitas das inscrições?",
+      "answer": "O valor integral das inscrições solidárias reverte diretamente a favor do Instituto Português de Oncologia do Porto (IPO Porto)."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento dos kits de participante?",
+      "answer": "A entrega realiza-se na entrada do Serviço de Radioterapia do IPO Porto a 3 de Outubro (10h-19h) e a 4 de Outubro (8h-9h30)."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações da Corrida Solidária IPO Porto 2026 (10 km e 5 km), realizada a 4 de outubro: tempos, pódios e info oficial!",
+  "image": null,
+  "images": [],
+  "categories": [
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": null,
+  "organizer_slugs": [
+    "runporto"
+  ],
+  "location": {
+    "name": "Parque de Estacionamento do IPO Porto",
+    "street_address": null,
+    "locality": "Porto",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://runporto.com/pt/eventos/corrida-ipo-porto/corrida-ipo-porto-2026/",
+  "registration_url": null,
+  "results_url": "https://runporto.com/pt/eventos/corrida-ipo-porto/corrida-ipo-porto-2026/",
+  "regulations_url": "https://runporto.com/pt/eventos/corrida-ipo-porto/corrida-ipo-porto-2026/regulamento/",
+  "modified_at": "2026-10-01T10:21:46+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 5 Km",
+      "date": "2026-10-04",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Geral Solidária",
+          "price": "9.00 €",
+          "until": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 Km",
+      "date": "2026-10-04",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Geral Solidária",
+          "price": "9.00 €",
+          "until": "2026-09-29"
+        }
+      ]
+    }
+  ]
+}

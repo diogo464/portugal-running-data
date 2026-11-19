@@ -1,0 +1,122 @@
+{
+  "id": 56693,
+  "slug": "corrida-4-estacoes-outono-condeixa",
+  "url": "https://www.portugalrunning.com/eventos/corrida-4-estacoes-outono-condeixa/",
+  "title": "Corrida 4 Estações Outono Condeixa 2026",
+  "date": "2026-10-25",
+  "date_start": "2026-10-25",
+  "date_end": null,
+  "description": "A Corrida 4 Estações Outono Condeixa 2026 realiza-se na manhã de 25 de Outubro de 2026 (Domingo), com partida às 10:30 no Jardim dos Paços do Município, na histórica vila de Condeixa-a-Nova, distrito de Coimbra. Integrada no prestigiado circuito Corrida 4 Estações Portugal, a etapa de Outono é organizada pela Associação Desportiva 4 Estações com o apoio institucional da Câmara Municipal de Condeixa.\n\nPodes optar pela veloz Corrida de 10 km cronometrada por chip eletrónico com caixas de partida organizadas por ritmo ou participar na animada Caminhada de 5 km de convívio para todas as idades (com tarifa especial para crianças até aos 12 anos). O traçado plano percorre artérias urbanas e históricas de Condeixa com abastecimento aos 5 km e na linha de meta.\n\nA organização assegura dorsal com chip timing, diploma eletrónico de finalista, medalha comemorativa oficial da temporada de outono, seguro desportivo e balneários com duches quentes no Pavilhão Desportivo de Condeixa.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida 4 Estações Outono Condeixa 2026?",
+      "answer": "O evento decorre no domingo, 25 de outubro de 2026, com secretariado e partidas concentrados no Jardim dos Paços do Município, em Condeixa-a-Nova."
+    },
+    {
+      "question": "Quais são as distâncias e o horário de partida?",
+      "answer": "A Corrida de 10 km e a Caminhada de 5 km têm partida agendada para as 10:30 da manhã."
+    },
+    {
+      "question": "Onde funcionam o secretariado e os balneários?",
+      "answer": "O secretariado funciona no Jardim dos Paços do Município (dia 24 das 10:30 às 18:00 e dia 25 das 08:00 às 09:45). Os balneários com banhos quentes situam-se no Pavilhão Desportivo de Condeixa."
+    },
+    {
+      "question": "Existe caixa de partida por tempos na corrida de 10 km?",
+      "answer": "Sim, para assegurar maior fluidez, existem caixas de partida para atletas com registo sub-40 minutos e sub-50 minutos mediante apresentação de comprovativo."
+    },
+    {
+      "question": "Onde posso consultar as normas de participação e regulamento?",
+      "answer": "O regulamento oficial detalhado pode ser consultado na página oficial da organização em https://corrida4estacoesportugal.wordpress.com/normas-de-participacao-12/."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da Corrida 4 Estações Outono Condeixa 2026, realizada a 25 de outubro de 2026.",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-4-estacoes-outono-condeixa.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-4-estacoes-outono-condeixa.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Desportiva 4 Estações e Município de Condeixa",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Condeixa-a-Nova, Coimbra",
+    "street_address": null,
+    "locality": "Condeixa-a-Nova",
+    "region": "Coimbra",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://corrida4estacoesportugal.wordpress.com/inscricoes-29/",
+  "registration_url": null,
+  "results_url": "https://corrida4estacoesportugal.wordpress.com/inscricoes-29/",
+  "regulations_url": "https://corrida4estacoesportugal.wordpress.com/normas-de-participacao-12/",
+  "modified_at": "2026-10-26T09:17:07+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-10-25",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "Primeiras 50 vagas",
+          "price": "9.50 € (Lançamento)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 1",
+          "price": "11.50 €",
+          "until": "2026-08-08"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13.00 €",
+          "until": "2026-09-08"
+        },
+        {
+          "name": "Fase 3",
+          "price": "14.50 €",
+          "until": "2026-10-11"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-10-25",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "9.00 €",
+          "until": "2026-08-08"
+        },
+        {
+          "name": "Fase 2",
+          "price": "10.50 €",
+          "until": "2026-09-08"
+        },
+        {
+          "name": "Fase 3",
+          "price": "12.00 €",
+          "until": "2026-10-11"
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 40.1141535,
+    "longitude": -8.498116399999999
+  }
+}

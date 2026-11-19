@@ -1,0 +1,132 @@
+{
+  "id": 53157,
+  "slug": "trilho-dos-arneiros",
+  "url": "https://www.portugalrunning.com/eventos/trilho-dos-arneiros/",
+  "title": "Trilho dos Arneiros 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "O Trilho dos Arneiros 2026 (3ª edição) realiza-se no dia 4 de Outubro de 2026 (Domingo), com partida e chegada no Pavilhão Polidesportivo de Vila Nova da Rainha, concelho de Azambuja, distrito de Lisboa. Promovido pela União Desporto e Recreio, o evento está integrado no prestigiado Circuito do Torricado – Azambuja Trail Running com o apoio da Câmara Municipal de Azambuja.\n\nPodes escolher entre três percursos desenhados pelos trilhos e manchas florestais da charneca ribatejana: o desafiante Trilho dos Arneiros de 21 km (partida às 09:00), o dinâmico Mini-Trilho de 12 km (partida às 09:15) ou a relaxante Caminhada de 8 km (partida às 09:20), todos com limite de tempo generoso e postos de apoio dedicados.\n\nA inscrição inclui dorsal com chip de cronometragem eletrónica, seguro de acidentes pessoais, abastecimentos líquidos e sólidos de apoio e a tradicional hospitalidade da comunidade de Vila Nova da Rainha.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trilho dos Arneiros 2026?",
+      "answer": "A prova realiza-se no domingo, 4 de outubro de 2026, com secretariado, partida e chegada no Pavilhão Polidesportivo de Vila Nova da Rainha, Azambuja."
+    },
+    {
+      "question": "Quais são as distâncias e os horários das partidas?",
+      "answer": "O programa integra o Trail de 21 km com partida às 09:00, o Mini-Trail de 12 km às 09:15 e a Caminhada de 8 km às 09:20."
+    },
+    {
+      "question": "O evento faz parte de algum circuito regional de corrida?",
+      "answer": "Sim, a prova pontua para o Circuito do Torricado – Azambuja Trail Running, promovido em parceria com o Município de Azambuja."
+    },
+    {
+      "question": "Qual é a data limite para inscrição?",
+      "answer": "As inscrições encerram a 30 de setembro de 2026 ou assim que for atingido o limite estipulado de 500 participantes na plataforma Trilho Perdido."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial do evento?",
+      "answer": "O regulamento oficial integral está disponível para consulta em https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/regulamento-trilho-dos-arneiros-2026-v3.pdf."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trilho dos Arneiros 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": null,
+  "images": [],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "União Desporto e Recreio de Vila Nova da Rainha",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Pavilhão Polidesportivo de Vila Nova da Rainha",
+    "street_address": null,
+    "locality": "Azambuja",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.trilhoperdido.com/evento/trilho-dos-arneiros-2026",
+  "registration_url": null,
+  "results_url": "https://www.trilhoperdido.com/evento/trilho-dos-arneiros-2026",
+  "regulations_url": "https://www.trilhoperdido.com/evento/trilho-dos-arneiros-2026",
+  "modified_at": "2026-10-19T11:21:22+00:00",
+  "subevents": [
+    {
+      "name": "Trilho dos Arneiros",
+      "date": "2026-10-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11.00 €",
+          "until": "2026-07-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13.00 €",
+          "until": "2026-09-01"
+        },
+        {
+          "name": "Fase 3",
+          "price": "16.00 €",
+          "until": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "name": "Mini-Trilho dos Arneiros",
+      "date": "2026-10-04",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "9.00 €",
+          "until": "2026-07-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "11.00 €",
+          "until": "2026-09-01"
+        },
+        {
+          "name": "Fase 3",
+          "price": "15.00 €",
+          "until": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada dos Arneiros",
+      "date": "2026-10-04",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "8.00 €",
+          "until": "2026-07-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "9.00 €",
+          "until": "2026-09-01"
+        },
+        {
+          "name": "Fase 3",
+          "price": "10.00 €",
+          "until": "2026-09-30"
+        }
+      ]
+    }
+  ]
+}

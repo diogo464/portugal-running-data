@@ -1,0 +1,102 @@
+{
+  "id": 51727,
+  "slug": "poiares-adventure-race",
+  "url": "https://www.portugalrunning.com/eventos/poiares-adventure-race/",
+  "title": "Poiares Adventure Race 2026",
+  "date": "2026-09-26",
+  "date_start": "2026-09-26",
+  "date_end": null,
+  "description": "O Poiares Adventure Race 2026 realiza-se no dia 26 de Setembro de 2026 no concelho de Vila Nova de Poiares, no distrito de Coimbra. Organizado pela ARSM – Associação Recreativa de S. Miguel, em coorganização com a Câmara Municipal de Vila Nova de Poiares e a Capitão Dureza – Adventure Sports, o evento propõe um desafio épico de superação outdoor em equipas de dois atletas, combinando companheirismo, técnica e resistência através dos encantos naturais da região.\n\nCom centro nevrálgico, partida e meta instalados no Pavilhão da ARSM em São Miguel de Poiares, o percurso circular integra três disciplinas desportivas contínuas que ambos os membros da dupla têm de cumprir: 12 km de Trail Running pela Serra da Fraga e Serra do Bidoeiro até à Praia Fluvial da Moura Morta, 3,5 km de Kayak em circuito de ida e volta no Rio Alva (com canoa, pagaias e coletes disponibilizados pela organização) e 25 km de BTT pelos trilhos da Serra da Atalhada. A prova tem participação restrita a 50 duplas (masculinas, femininas ou mistas) a partir dos 16 anos e inclui almoço convívio, banhos e entrega de prémios.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Poiares Adventure Race 2026?",
+      "answer": "A prova realiza-se no sábado, 26 de Setembro de 2026, com partida às 09:30 e meta final instaladas no Pavilhão da Associação Recreativa de S. Miguel, em São Miguel de Poiares, concelho de Vila Nova de Poiares."
+    },
+    {
+      "question": "Como funciona o formato de competição em equipa?",
+      "answer": "A participação é feita exclusivamente em duplas (masculinas, femininas ou mistas) com idade mínima de 16 anos, sendo obrigatório que ambos os atletas cumpram em conjunto as três secções: 12 km de Trail, 3,5 km de Kayak e 25 km de BTT."
+    },
+    {
+      "question": "O material para a prova de Kayak é fornecido pela organização?",
+      "answer": "Sim, a organização disponibiliza todo o equipamento necessário para a secção de rio (canoa, pagaias e coletes de flutuação). Cada atleta deve levar a sua própria bicicleta de BTT (não elétrica), capacete e sapatilhas de trail."
+    },
+    {
+      "question": "Onde decorre o check-in e a colocação das bicicletas de BTT?",
+      "answer": "O check-in e a entrega de bicicletas nas boxes decorrem entre as 07h00 e as 08h30 do dia da prova na Praia Fluvial da Moura Morta (coordenadas 40.244790, -8.188497)."
+    },
+    {
+      "question": "Quais são as taxas de inscrição e o limite de vagas?",
+      "answer": "As inscrições são limitadas a 50 equipas na plataforma Stop & Go, com valores de 50,00 € por dupla até 13 de Setembro e 60,00 € por dupla de 14 a 18 de Setembro de 2026, incluindo dorsal, seguro, almoço, tshirt e medalha finisher."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Poiares Adventure Race 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-poiares-adventure-race.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-poiares-adventure-race.webp"
+  ],
+  "categories": [
+    "trail"
+  ],
+  "category_slugs": [
+    "outras",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "ARSM - Associação Recreativa de S. Miguel",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Pavilhão da Associação Recreativa de S. Miguel, São Miguel de Poiares",
+    "street_address": null,
+    "locality": "Vila Nova de Poiares",
+    "region": "Coimbra",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/poiares-adventure-race-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/poiares-adventure-race-2026",
+  "regulations_url": "https://stopandgo.net/storage/events/poiares-adventure-race-2026/regulamento_pt_1782393570.pdf",
+  "modified_at": "2026-10-19T11:06:51+00:00",
+  "subevents": [
+    {
+      "name": "Poiares Adventure Race (Duplas)",
+      "date": "2026-09-26",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "50,00 € / dupla",
+          "until": "2026-09-13"
+        },
+        {
+          "name": "Fase 2",
+          "price": "60,00 € / dupla",
+          "until": "2026-09-18"
+        }
+      ]
+    },
+    {
+      "name": "Secção 1: Trail Running",
+      "date": "2026-09-26",
+      "time": "09:30",
+      "pricing": []
+    },
+    {
+      "name": "Secção 2: Kayak (Rio Alva)",
+      "date": "2026-09-26",
+      "time": "Transição",
+      "pricing": []
+    },
+    {
+      "name": "Secção 3: BTT (Serra da Atalhada)",
+      "date": "2026-09-26",
+      "time": "Transição",
+      "pricing": []
+    }
+  ]
+}

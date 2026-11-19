@@ -1,0 +1,120 @@
+{
+  "id": 51505,
+  "slug": "corrida-multicare-vitality",
+  "url": "https://www.portugalrunning.com/eventos/corrida-multicare-vitality/",
+  "title": "Corrida Multicare Vitality 2026",
+  "date": "2026-10-17",
+  "date_start": "2026-10-17",
+  "date_end": null,
+  "description": "A Corrida Multicare Vitality 2026 (5ª edição) realiza-se no fim de semana de 17 e 18 de Outubro de 2026 no histórico Centro Desportivo Nacional do Jamor, em Oeiras, distrito de Lisboa. Organizada pela HMS Sports e pela Fidelidade / Multicare, a iniciativa é uma celebração da saúde e da vida ativa para todas as idades, com 100% da receita líquida a reverter a favor dos Palhaços d’Opital e da SOS Animal.\n\nCom partida e meta instaladas na pista do Estádio de Honra do Jamor, o programa inicia-se no sábado, 17 de Outubro, às 15:00 com a animada Cãominhada de 2 km. No domingo, 18 de Outubro, as provas começam às 09:00 com a Corrida das Crianças (Bambis, Benjamins e Infantis) e às 10:00 com a Corrida 10 km, Corrida 5 km e Caminhada 5 km, num circuito envolvente por alcatrão, terra batida e relva.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida Multicare Vitality 2026?",
+      "answer": "O evento decorre no fim de semana de 17 e 18 de Outubro de 2026 no Estádio de Honra do Centro Desportivo Nacional do Jamor, em Oeiras."
+    },
+    {
+      "question": "Quais são as causas solidárias apoiadas pelas inscrições?",
+      "answer": "O valor líquido das inscrições nas corridas reverte para os Palhaços d’Opital e as inscrições da Cãominhada apoiam a SOS Animal."
+    },
+    {
+      "question": "Quais são as provas e horários de partida?",
+      "answer": "A Cãominhada 2 km realiza-se no sábado às 15:00. No domingo, a Corrida das Crianças parte às 09:00 e as provas de 10 km e 5 km arrancam às 10:00."
+    },
+    {
+      "question": "Qual é o valor da inscrição na prova?",
+      "answer": "A inscrição tem o valor solidário e simbólico de 5,00 € (10 km, 5 km e Cãominhada) e de 2,00 € para a Corrida das Crianças, incluindo t-shirt técnica e kit de atleta."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições realizam-se online no portal oficial da Corrida Multicare Vitality através do Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da Corrida Multicare Vitality 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-multicare-vitality.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-multicare-vitality.webp"
+  ],
+  "categories": [
+    "10k",
+    "kids",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "canicross",
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10",
+    "kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "HMS Sports Consulting e Fidelidade / Multicare",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Estádio de Honra do Jamor, Oeiras",
+    "street_address": null,
+    "locality": "Oeiras",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://corrida.multicarevitality.pt/site/",
+  "registration_url": null,
+  "results_url": "https://corrida.multicarevitality.pt/site/",
+  "regulations_url": "https://corrida.multicarevitality.pt/site/?local=rules",
+  "modified_at": "2026-10-19T11:27:09+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-10-18",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Solidária",
+          "price": "5.00 €",
+          "until": "2026-10-17"
+        }
+      ]
+    },
+    {
+      "name": "Corrida 5 km / Caminhada 5 km",
+      "date": "2026-10-18",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Solidária",
+          "price": "5.00 €",
+          "until": "2026-10-17"
+        }
+      ]
+    },
+    {
+      "name": "Cãominhada 2 km (Corrida com Cão)",
+      "date": "2026-10-17",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Solidária (reverte SOS Animal)",
+          "price": "5.00 €",
+          "until": "2026-10-16"
+        }
+      ]
+    },
+    {
+      "name": "Corrida das Crianças",
+      "date": "2026-10-18",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Solidária Kids",
+          "price": "2.00 €",
+          "until": "2026-10-17"
+        }
+      ]
+    }
+  ]
+}

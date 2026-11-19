@@ -7,6 +7,28 @@
   "date_start": "2027-01-24",
   "date_end": "2027-01-24",
   "description": "O Trail da Póvoa de Varzim 2027 (10ª edição — TPV) realiza-se no dia 24 de janeiro de 2027 (domingo), com centro nevrálgico no Parque Desportivo Alberto Silva, na freguesia de Navais, no concelho da Póvoa de Varzim (distrito do Porto). Esta edição comemorativa do décimo aniversário convida-te a descobrir os trilhos rurais e naturais do norte do município poveiro.\n\nO evento é constituído por três vertentes que atravessam caminhos florestais, agrícolas e zonas costeiras da região: o Trail Longo, o Trail Curto e uma Caminhada de cariz não competitivo. Os quilómetros exatos e o desnível acumulado de cada percurso da 10ª edição serão oficializados pela organização aquando da publicação do regulamento de 2027.\n\nOrganizado pelo Centro Desportivo e Cultural de Navais (CDCN), em parceria com a empresa municipal Varzim Lazer, a União das Freguesias de Aguçadoura e Navais e a Câmara Municipal da Póvoa de Varzim, o evento celebra uma década de convívio desportivo e promoção do atletismo na região. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail da Póvoa de Varzim 2027?",
+      "answer": "A 10ª edição do Trail da Póvoa de Varzim (TPV) realiza-se no domingo, 24 de janeiro de 2027, com partida e meta no Parque Desportivo Alberto Silva, na freguesia de Navais, concelho da Póvoa de Varzim (distrito do Porto)."
+    },
+    {
+      "question": "Quais são as provas do Trail da Póvoa de Varzim 2027?",
+      "answer": "O programa desportivo integra três vertentes: Trail Longo, Trail Curto e Caminhada. As distâncias exatas em quilómetros e altimetrias de 2027 serão confirmadas pela organização com a publicação do regulamento oficial da 10ª edição."
+    },
+    {
+      "question": "Quando abrem as inscrições e quando será publicado o regulamento de 2027?",
+      "answer": "A data oficial (24 de janeiro de 2027) e o local de concentração no Parque Alberto Silva (Navais) já se encontram confirmados pela organização. O regulamento definitivo da 10ª edição, as distâncias exatas, os horários de partida e a tabela de preços serão publicados aquando da abertura oficial das inscrições no site oficial da prova."
+    },
+    {
+      "question": "Quem é a entidade organizadora do evento?",
+      "answer": "O Trail da Póvoa de Varzim é organizado pelo Centro Desportivo e Cultural de Navais (CDCN), contando com a parceria institucional da Câmara Municipal da Póvoa de Varzim, da Varzim Lazer e da União das Freguesias de Aguçadoura e Navais."
+    },
+    {
+      "question": "Como posso contactar a organização ou acompanhar as novidades da prova?",
+      "answer": "Todas as atualizações sobre a abertura de inscrições, percursos e entrega de kits podem ser acompanhadas na página oficial em ultratrailpv.wixsite.com/trailpovoa ou através do e-mail ultratrailpv@gmail.com."
+    }
+  ],
   "short_description": "O Trail da Póvoa de Varzim 2027 (10ª edição) realiza-se a 24 de janeiro em Navais. Provas de Trail Longo, Trail Curto e Caminhada. Consulta já o guia oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-da-povoa-de-varzim.webp",
   "images": [
@@ -41,6 +63,26 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:45:50+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo",
+      "date": "2027-01-24",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Trail Curto",
+      "date": "2027-01-24",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Caminhada",
+      "date": "2027-01-24",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.4095737,
     "longitude": -8.7185245

@@ -1,0 +1,119 @@
+{
+  "id": 67390,
+  "slug": "trail-olhar-encantador",
+  "url": "https://www.portugalrunning.com/eventos/trail-olhar-encantador/",
+  "title": "7º Trail Olhar Encantador 2026",
+  "date": "2026-11-08",
+  "date_start": "2026-11-08",
+  "date_end": "2026-11-08",
+  "description": "O 7º Trail Olhar Encantador 2026 realiza-se a 8 de Novembro em Padreiro Salvador e Santa Cristina, Arcos de Valdevez. O evento, promovido pela Associação Olhar Encantador, convida-te a explorar o património natural do território de Santa Cruz.\n\nCom três distâncias pensadas para todos os ritmos — um Trail Longo de 23 km, um Trail Curto de 16 km e uma Caminhada de 10 km —, vais poder percorrer os desafiantes trilhos do Alto Minho e viver uma jornada única.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Trail Olhar Encantador 2026?",
+      "answer": "O evento decorre no domingo, dia 8 de Novembro de 2026, com partidas a partir das 09:30."
+    },
+    {
+      "question": "Onde é o local de partida?",
+      "answer": "A partida tem lugar na freguesia de Padreiro Salvador e Santa Cristina, no concelho de Arcos de Valdevez."
+    },
+    {
+      "question": "Quais são as distâncias em prova?",
+      "answer": "Estão disponíveis um Trail Longo de cerca de 23 km, um Trail Curto de 16 km e ainda uma Caminhada com cerca de 10 km."
+    },
+    {
+      "question": "Onde posso fazer a minha inscrição?",
+      "answer": "As inscrições oficiais decorrem online na plataforma SincTime. Podes aceder através da ligação direta partilhada nesta página."
+    },
+    {
+      "question": "Onde está o regulamento da prova?",
+      "answer": "O regulamento encontra-se disponível para consulta e download em PDF diretamente nesta página ou no portal de inscrições."
+    }
+  ],
+  "short_description": "O 7º Trail Olhar Encantador realiza-se a 8 de Novembro de 2026 em Arcos de Valdevez. Consulta os horários, regulamento, percursos e assegura a tua inscrição!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/trail-olhar-encantador-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/10/trail-olhar-encantador-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Olhar Encantador",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Arcos de Valdevez, Viana do Castelo",
+    "street_address": null,
+    "locality": "Arcos de Valdevez",
+    "region": "Viana do Castelo",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://sinctime.com/evento/548",
+  "registration_url": null,
+  "results_url": "https://sinctime.com/evento/548",
+  "regulations_url": "https://sinctime.com/storage/files/eventos/268f/4cec/8166/47d7/9547/7feb/62de/9e3a.pdf",
+  "modified_at": "2026-11-06T07:58:24+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo (23 Km)",
+      "date": "2026-11-08",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "14.50 €",
+          "until": "2026-10-11"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "17.00 €",
+          "until": "2026-11-02"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto (16 Km)",
+      "date": "2026-11-08",
+      "time": "09:40",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.50 €",
+          "until": "2026-10-11"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "until": "2026-11-02"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada (10 Km)",
+      "date": "2026-11-08",
+      "time": "09:40",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "9.00 €",
+          "until": "2026-10-11"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "until": "2026-11-02"
+        }
+      ]
+    }
+  ]
+}

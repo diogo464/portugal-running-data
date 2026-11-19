@@ -7,6 +7,28 @@
   "date_start": "2027-01-31",
   "date_end": "2027-01-31",
   "description": "O Santa Maria Trail – SMAT 2027 realiza-se no domingo, 31 de janeiro de 2027, no concelho de Vila do Porto, na paradisíaca Ilha de Santa Maria, a mais meridional e soalheira do arquipélago dos Açores. Certificado pela ATRP e limitado a 500 vagas no conjunto dos seus escalões, o evento constitui uma referência maior do trail running insular em Portugal.\n\nCom secretariado na Igreja de Nossa Senhora da Vitória e transferes assegurados a partir da Praça do Município de Vila do Porto, o programa desportivo contempla o Trail Longo SMAT35 (35 km / 1.820 m D+) às 08:00, o Trail Curto SMAT20 (20 km / 900 m D+) às 09:00, o Mini Trail SMAT10 (10 km / 240 m D+) às 10:00, a Caminhada SMAT (10 km) às 10:10 e o Trail Kids (5 km / 100 m D+) às 11:00. Os trilhos percorrem arribas vulcânicas fósseis, linhas de água e caminhos florestais únicos da ilha.\n\nA organização está a cargo da Secção de Trail Running da Casa do Povo de São Pedro, com o apoio institucional da Câmara Municipal de Vila do Porto, assegurando t-shirt técnica (até ao fecho da 2ª fase), abastecimentos, lembrança finisher e almoço convívio pós-prova. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Santa Maria Trail – SMAT 2027?",
+      "answer": "O evento realiza-se no domingo, 31 de janeiro de 2027, no concelho de Vila do Porto, na Ilha de Santa Maria (Açores), com secretariado na Igreja de Nossa Senhora da Vitória (sexta das 18:00 às 21:00, sábado das 16:00 às 21:00 e domingo a partir das 06:30)."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e horários de partida?",
+      "answer": "O programa integra o Trail Longo SMAT35 (35 km, 1.820 m D+, partida às 08:00), Trail Curto SMAT20 (20 km, 900 m D+, às 09:00), Mini Trail SMAT10 (10 km, 240 m D+, às 10:00), Caminhada SMAT (10 km, às 10:10) e Trail Kids (5 km, 100 m D+, às 11:00)."
+    },
+    {
+      "question": "Quais são os valores e fases de inscrição?",
+      "answer": "As inscrições decorrem até 15 de janeiro de 2027 em 3 fases (até 15/09, até 16/11 e até 15/01): SMAT35 (35 € / 40 € / 45 €), SMAT20 (25 € / 30 € / 35 €), SMAT10 (15 € / 20 € / 25 €), Caminhada (10 € / 12 € / 15 €) e Trail Kids (5 €)."
+    },
+    {
+      "question": "Qual é o tempo limite de cada prova e material obrigatório?",
+      "answer": "Os tempos limite são de 7h00 no Trail Longo (35 km), 5h00 no Trail Curto (20 km) e na Caminhada, e 4h00 no Mini Trail (10 km). É obrigatório transportar dorsal visível, reserva de água mínima de 500 ml, mochila, telemóvel operacional, manta térmica, apito, corta-vento/impermeável e copo próprio."
+    },
+    {
+      "question": "O que inclui a inscrição no Santa Maria Trail – SMAT?",
+      "answer": "A inscrição inclui seguro desportivo, dorsal com chip, t-shirt técnica (garantida até ao final da 2ª fase a 16 de novembro), abastecimentos sólidos e líquidos, transferes a partir da Praça do Município de Vila do Porto, lembrança finisher e almoço convívio às 12:00 (opção normal ou vegetariana)."
+    }
+  ],
   "short_description": "O Santa Maria Trail – SMAT 2027 realiza-se a 31 de janeiro na Ilha de Santa Maria, Açores. Provas de 35 km, 20 km, 10 km, Caminhada e Kids. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/santa-maria-trail-smat-2027.webp",
   "images": [
@@ -47,6 +69,133 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/santa-maria-trail-smat-2027/6a394e861546f_Regulamento_SMAT_2027.pdf",
   "modified_at": "2026-11-11T07:46:01+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo SMAT35 – 35 km",
+      "date": "2027-01-31",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Fase 1 (30/06 a 15/09/2026)",
+          "price": "35.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 (16/09 a 16/11/2026)",
+          "price": "40.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3 (17/11/2026 a 15/01/2027)",
+          "price": "45.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1820m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto SMAT20 – 20 km",
+      "date": "2027-01-31",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1 (30/06 a 15/09/2026)",
+          "price": "25.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 (16/09 a 16/11/2026)",
+          "price": "30.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3 (17/11/2026 a 15/01/2027)",
+          "price": "35.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 900m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail SMAT10 – 10 km",
+      "date": "2027-01-31",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1 (30/06 a 15/09/2026)",
+          "price": "15.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 (16/09 a 16/11/2026)",
+          "price": "20.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3 (17/11/2026 a 15/01/2027)",
+          "price": "25.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 240m D+"
+      ]
+    },
+    {
+      "name": "Caminhada SMAT – 10 km",
+      "date": "2027-01-31",
+      "time": "10:10",
+      "pricing": [
+        {
+          "name": "Fase 1 (30/06 a 15/09/2026)",
+          "price": "10.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 (16/09 a 16/11/2026)",
+          "price": "12.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3 (17/11/2026 a 15/01/2027)",
+          "price": "15.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids – 5 km (8–15 anos)",
+      "date": "2027-01-31",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Fase Única (Até 15/01/2027)",
+          "price": "5.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 100m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 36.9568069,
     "longitude": -25.1412354

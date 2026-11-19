@@ -7,6 +7,32 @@
   "date_start": "2027-02-14",
   "date_end": "2027-02-14",
   "description": "A Meia Maratona de Barcelona 2027 (oficialmente Hyundai Mitja Marató Barcelona by Brooks 2027) realiza-se no domingo, 14 de fevereiro de 2027, com partida oficial às 08h30 (08h25 para atletas em cadeira de rodas) no Passeig de Picasso, junto ao Parc de la Ciutadella, em Barcelona, Espanha. Com um limite recorde de 40.000 dorsais (já esgotados na fase regular), é uma das meias maratonas mais rápidas e concorridas do mundo.\n\nO percurso de 21,097 km é 100% urbano, plano e certificado pela RFEA, FCA e World Athletics, percorrendo o centro histórico, a zona monumental e a frente marítima mediterrânica de Barcelona. A prova conta com partidas escalonadas por gavetas de tempo, 30 pacers oficiais distribuídos por 10 ritmos (entre 1h20m e 2h05m) e um tempo limite de 2h45m após a saída do último corredor.\n\nA titularidade e coordenação geral pertencem ao Institut Barcelona Esports (Ajuntament de Barcelona), com organização executiva a cargo da RPM Sports. O levantamento do kit de atleta (dorsal, chip, saco do corredor e t-shirt técnica oficial) decorre na feira Expo Sports na sexta-feira (12 de fevereiro) e no sábado (13 de fevereiro), das 09h00 às 20h00. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a Meia Maratona de Barcelona 2027?",
+      "answer": "A Meia Maratona de Barcelona 2027 realiza-se no domingo, 14 de fevereiro de 2027. A partida para a categoria de cadeira de rodas ocorre às 08h25 e a partida geral tem início às 08h30 por vagas escalonadas no Passeig de Picasso, em Barcelona."
+    },
+    {
+      "question": "Qual é o tempo limite oficial para concluir os 21,097 km?",
+      "answer": "O tempo máximo oficial para concluir a prova é de 2h45m00s a contar do momento em que o último participante cruza a linha de partida, encerrando a meta aproximadamente às 13h15."
+    },
+    {
+      "question": "Quais são os preços de inscrição e o limite de participantes?",
+      "answer": "A edição de 2027 disponibilizou um máximo histórico de 40.000 dorsais (entretanto esgotados numa semana), distribuídos por três escalões de preço: 36,00 € (dorsais 1 a 1.000), 40,00 € (dorsais 1.001 a 10.000) e 50,00 € (dorsais 10.001 a 40.000)."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento do dorsal (Expo Sports)?",
+      "answer": "O levantamento do dorsal, chip e t-shirt oficial realiza-se na feira do corredor Expo Sports na sexta-feira, 12 de fevereiro, e no sábado, 13 de fevereiro de 2027, entre as 09h00 e as 20h00, mediante apresentação de documento de identificação oficial e comprovativo com número de dorsal."
+    },
+    {
+      "question": "Existem pacers (marcadores de ritmo) e gavetas de partida?",
+      "answer": "Sim. A partida é organizada por cajones (gavetas) consoante o tempo acreditado (alterável até 30 de novembro de 2026), incluindo gaveta Sub-Elite (sub-1h05m masculinos / sub-1h15m femininos). Em prova estarão 30 pacers oficiais para os objetivos de 1h20m, 1h25m, 1h30m, 1h35m, 1h40m, 1h45m, 1h50m, 1h55m, 2h00m e 2h05m."
+    },
+    {
+      "question": "Qual é a idade mínima de participação na prova?",
+      "answer": "Podem participar atletas federados ou não federados que tenham pelo menos 18 anos completos no dia da corrida (14 de fevereiro de 2027)."
+    }
+  ],
   "short_description": "A Meia Maratona de Barcelona 2027 realiza-se a 14 de fevereiro em Barcelona, Espanha. Percurso urbano homologado de 21,1 km. Consulta o guia e regulamento!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-de-barcelona.webp",
   "images": [
@@ -39,6 +65,33 @@
   "results_url": null,
   "regulations_url": "https://www.mitjamarato.barcelona/soy-corredor-a/reglamento/",
   "modified_at": "2026-11-11T07:46:18+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona de Barcelona (21,097 km)",
+      "date": "2027-02-14",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (Dorsais 1 a 1.000)",
+          "price": "36,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (Dorsais 1.001 a 10.000)",
+          "price": "40,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (Dorsais 10.001 a 40.000)",
+          "price": "50,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.3871224,
     "longitude": 2.1838904

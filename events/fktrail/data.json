@@ -1,0 +1,116 @@
+{
+  "id": 67419,
+  "slug": "fktrail",
+  "url": "https://www.portugalrunning.com/eventos/fktrail/",
+  "title": "FKTrail 2026",
+  "date": "2026-11-08",
+  "date_start": "2026-11-08",
+  "date_end": "2026-11-08",
+  "description": "O FKTrail 2026 realiza-se no domingo, 8 de novembro de 2026, ligando as localidades de Quiaios e Buarcos através dos trilhos desafiantes da Serra da Boa Viagem, no concelho da Figueira da Foz, distrito de Coimbra. Organizado pelo Figueira Kayak Clube com cronometragem eletrónica, o evento destaca-se como uma das provas de trail de maior interesse e beleza paisagística na região centro litoral.\n\nO evento integra três percursos distintos: o Trail de 23 km com 1.000m D+, o Mini Trail de 13 km com 500m D+ (a pontuar para o Circuito Distrital de Trail Running de Coimbra) e uma Caminhada de 10 km em ritmo de lazer. As partidas iniciam-se a partir das 08:50 em Quiaios, em regime de ritmo aberto (open road). As inscrições incluem t-shirt técnica, seguro desportivo, abastecimentos no percurso e refeição convívio opcional no final.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o FKTrail 2026?",
+      "answer": "O FKTrail 2026 realiza-se no domingo, 8 de novembro de 2026, com partida em Quiaios e percursos que percorrem a Serra da Boa Viagem até Buarcos, no concelho da Figueira da Foz."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O programa inclui o Trail de 23 km (partida às 08:50), o Mini Trail de 13 km (partida às 09:00) e a Caminhada de 10 km (partida às 09:05)."
+    },
+    {
+      "question": "O Mini Trail pontua para algum campeonato?",
+      "answer": "Sim, a prova de 13 km integra o Circuito Distrital de Trail Running de Coimbra promovido pela ADAC."
+    },
+    {
+      "question": "Quais são os prazos e valores de inscrição?",
+      "answer": "Até 31 de outubro, as inscrições custam 20 € (Trail), 15 € (Mini Trail, com 1,50 € de desconto para sócios ADAC) e 12 € (Caminhada). De 1 a 4 de novembro acresce 5 € a cada distância. Há opção de almoço por 6 € adicionais."
+    },
+    {
+      "question": "O que inclui a inscrição no evento?",
+      "answer": "A inscrição garante dorsal com chip (nas provas de corrida), seguro desportivo, t-shirt técnica, abastecimentos ao longo do percurso e na meta, e eventuais lembranças da organização."
+    }
+  ],
+  "short_description": "O FKTrail 2026 realiza-se a 8 de novembro de 2026 em coimbra. Consulta o guia completo, percursos, horários, regulamento oficial e inscrições oficiais abertas!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-fktrail-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-fktrail-1.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Figueira Kayak Clube",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Figueira da Foz",
+    "street_address": null,
+    "locality": "Figueira da Foz",
+    "region": "Coimbra",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/fk-trail-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/fk-trail-2026",
+  "regulations_url": "https://s3.lap2go.com/events/2026/fk-trail/Regulamento-fk-trail-2026-min.pdf",
+  "modified_at": "2026-11-06T07:58:21+00:00",
+  "subevents": [
+    {
+      "name": "Trail",
+      "date": "2026-11-08",
+      "time": "08:50",
+      "pricing": [
+        {
+          "name": null,
+          "price": "20.00 € a 25.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "1.000m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail (Circuito ADAC)",
+      "date": "2026-11-08",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "13.50 € a 20.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "500m D+"
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-11-08",
+      "time": "09:05",
+      "pricing": [
+        {
+          "name": null,
+          "price": "12.00 € a 17.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "Moderado"
+      ]
+    }
+  ]
+}

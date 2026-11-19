@@ -1,0 +1,92 @@
+{
+  "id": 63317,
+  "slug": "ratis-by-night",
+  "url": "https://www.portugalrunning.com/eventos/ratis-by-night/",
+  "title": "Ratis by Night 2026",
+  "date": "2026-09-26",
+  "date_start": "2026-09-26",
+  "date_end": null,
+  "description": "O Ratis by Night 2026 (1ª edição) é um evento desportivo, cultural e solidário noturno promovido pela Junta de Freguesia de São Pedro de Rates através do projeto Rates Saúde+, em estreita parceria com o Município da Póvoa de Varzim. Com partida e chegada fixadas no Parque Verde (junto ao Rates Park), na histórica vila de São Pedro de Rates, o evento alia a prática do exercício físico ao lazer comunitário, sob o brilho do luar e com atmosfera de festa popular.\n\nO programa contempla a Corrida Noturna de 10 km com cronometragem eletrónica por chip para maiores de 18 anos, e a Caminhada Noturna de 8,5 km aberta a todas as idades. O itinerário atravessa o encantador percurso do Ecomuseu de Rates, proporcionando momentos etnográficos únicos com moleiro a moer milho, broa caseira quente acabada de cozer, música ao vivo e luminárias noturnas. A prova reverte a favor da aquisição de bonecos de Suporte Básico de Vida (SBV) para ações formativas na comunidade, garantindo a cada inscrito t-shirt oficial, luminária, bifana e bebida no convívio final.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário de partida do Ratis by Night 2026?",
+      "answer": "O evento realiza-se no sábado, 26 de setembro de 2026, com partida simultânea para a Corrida de 10 km e Caminhada de 8,5 km marcada para as 21:00 no Parque Verde (junto ao Rates Park), em São Pedro de Rates."
+    },
+    {
+      "question": "Onde decorre a concentração e quais as particularidades do percurso?",
+      "answer": "A concentração, partida e meta decorrem no Parque Verde de Rates, concelho da Póvoa de Varzim. O percurso nocturno percorre o circuito do Ecomuseu de Rates, incluindo passagens com moleiro tradicional, broa caseira e animação com música ao vivo."
+    },
+    {
+      "question": "Qual é o valor da inscrição e o que inclui o kit de participante?",
+      "answer": "A inscrição tem o valor de 12,00 € (tanto na corrida como na caminhada) e inclui t-shirt técnica oficial, luminária noturna obrigatória, chip de cronometragem (para a corrida de 10 km), seguro desportivo, abastecimentos e uma bifana e bebida no convívio final."
+    },
+    {
+      "question": "Qual é o carácter solidário associado a esta prova?",
+      "answer": "O evento, integrado no Projeto Rates Saúde+, reverte fundos para a aquisição de manequins de treino em Suporte Básico de Vida (SBV), com vista a ações de formação em emergência para alunos da Escola E, B, 2, 3 de Rates, população e empresas locais."
+    },
+    {
+      "question": "Quem pode participar na caminhada e na corrida?",
+      "answer": "A Corrida de 10 km destina-se a atletas com idade igual ou superior a 18 anos. A Caminhada de 8,5 km não possui limite etário, sendo acessível a crianças e famílias (menores devem fazer-se acompanhar por um adulto responsável)."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Ratis by Night 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-ratis-by-night.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-ratis-by-night.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Junta de Freguesia de São Pedro de Rates e Município da Póvoa de Varzim",
+  "organizer_slugs": [],
+  "location": {
+    "name": "São Pedro de Rates, Póvoa de Varzim",
+    "street_address": null,
+    "locality": "Póvoa de Varzim",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.sinctime.com/evento/539",
+  "registration_url": null,
+  "results_url": "https://www.sinctime.com/evento/539",
+  "regulations_url": "https://www.sinctime.com/storage/files/eventos/cce1/4528/1ed0/4f3d/9f76/b1a2/7a6b/c680.pdf",
+  "modified_at": "2026-10-19T11:06:35+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Noturna 10K",
+      "date": "2026-09-26",
+      "time": "21:00",
+      "pricing": [
+        {
+          "name": "Até 19 de Setembro",
+          "price": "12.00 €",
+          "until": "2026-09-19"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Noturna 8,5K",
+      "date": "2026-09-26",
+      "time": "21:00",
+      "pricing": [
+        {
+          "name": "Até 20 de Setembro",
+          "price": "12.00 €",
+          "until": "2026-09-20"
+        }
+      ]
+    }
+  ]
+}

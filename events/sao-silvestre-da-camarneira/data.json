@@ -7,6 +7,28 @@
   "date_start": "2026-12-19",
   "date_end": "2026-12-19",
   "description": "A São Silvestre da Camarneira 2026 (5ª edição) realiza-se no sábado, 19 de dezembro de 2026, na freguesia da Camarneira, concelho de Cantanhede, distrito de Coimbra. O evento celebra o encerramento do calendário desportivo com a emblemática corrida noturna de 10 km e a caminhada de 5 km, acolhendo paralelamente o Campeonato Distrital de Estrada de 10km da ADAC referente à época 2026/2027.\n\nCom partidas marcadas para as 17:30 (caminhada de 5 km) e 18:30 (corrida de 10 km) junto ao edifício da antiga Junta de Freguesia da Camarneira, vais percorrer um traçado de asfalto totalmente plano e rápido, homologado pela Federação Portuguesa de Atletismo e certificado pela World Athletics. O percurso atravessa o coração da planície gandaresa de Cantanhede, proporcionando condições ideais para bateres o teu recorde pessoal aos 10 km num ambiente festivo animado pelo calor do público local.\n\nA organização é do Clube Desportivo da Camarneira, em parceria estreita com a Câmara Municipal de Cantanhede e a União de Freguesias de Covões e Camarneira. A prova conta com secretariado estruturado, abastecimentos, prémios monetários para o pódio absoluto masculino e feminino, medalha de finalista, t-shirt técnica e o tradicional prémio de um leitão assado para a equipa mais numerosa, culminando num reconfortante convívio gastronómico com sopa e bifana para os participantes.",
+  "faq": [
+    {
+      "question": "Quando se realiza a São Silvestre da Camarneira 2026 e quais são os horários?",
+      "answer": "A São Silvestre da Camarneira 2026 realiza-se no sábado, 19 de dezembro de 2026. A partida da caminhada de 5 km ocorre às 17:30 e a corrida principal de 10 km tem início às 18:30."
+    },
+    {
+      "question": "Onde fica o local de partida e secretariado da prova?",
+      "answer": "A concentração, secretariado e partidas realizam-se junto ao edifício da antiga Junta de Freguesia da Camarneira, localizado na Rua 9 de Julho, nº 8, no concelho de Cantanhede."
+    },
+    {
+      "question": "O percurso de 10 km tem certificação oficial?",
+      "answer": "Sim, o traçado de 10 km é disputado em piso de estrada, sendo homologado pela Federação Portuguesa de Atletismo e certificado internacionalmente pela World Athletics, integrando o Campeonato Distrital da ADAC."
+    },
+    {
+      "question": "Como funcionam as caixas de partida para a corrida de 10 km?",
+      "answer": "A partida está organizada em três blocos de partida: Caixa A (Sub 40 minutos), Caixa B (Sub 50 minutos) e Caixa C (+50 minutos). O acesso às caixas A e B exige comprovativo de tempo obtido nos últimos dois anos."
+    },
+    {
+      "question": "Quem organiza o evento e o que inclui o kit de participante?",
+      "answer": "O evento é organizado pelo Clube Desportivo da Camarneira com apoio do Município de Cantanhede. O kit de participante inclui t-shirt técnica, dorsal personalizado com chip (nos 10K), medalha de finalista e senha para refeição de convívio (sopa e bifana) para as primeiras 300 inscrições."
+    }
+  ],
   "short_description": "A São Silvestre da Camarneira 2026 realiza-se a 19 de dezembro em Cantanhede. Percorre 10 km homologados ou 5 km de caminhada. Garante já o teu dorsal oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-da-camarneira.webp",
   "images": [
@@ -43,6 +65,47 @@
   "results_url": null,
   "regulations_url": "https://sportchip.net/DOC26/20261219_REG_RUN_Camarneira2026.pdf",
   "modified_at": "2026-11-11T07:44:06+00:00",
+  "subevents": [
+    {
+      "name": "São Silvestre da Camarneira (10K)",
+      "date": "2026-12-19",
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "Até 5 de Dezembro",
+          "price": "12.00 €",
+          "until": "2026-12-05"
+        },
+        {
+          "name": "Prazo Extra",
+          "price": "17.00 €",
+          "until": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "name": "PNEUBOX Caminhada",
+      "date": "2026-12-19",
+      "time": "17:30",
+      "pricing": [
+        {
+          "name": "Geral (Até 5 de Dezembro)",
+          "price": "12.00 €",
+          "until": "2026-12-05"
+        },
+        {
+          "name": "Menores de 14 anos",
+          "price": "5.00 €",
+          "until": "2026-12-12"
+        },
+        {
+          "name": "Prazo Extra Geral",
+          "price": "17.00 €",
+          "until": "2026-12-12"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.4160724,
     "longitude": -8.597322199999999

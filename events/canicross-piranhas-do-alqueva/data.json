@@ -7,6 +7,28 @@
   "date_start": "2027-01-10",
   "date_end": "2027-01-10",
   "description": "O 1º Canicross Piranhas do Alqueva 2027 realiza-se no dia 10 de Janeiro de 2027 (Domingo), com partida marcada para as 09:00 nos trilhos da histórica Herdade do Esporão, no concelho de Reguengos de Monsaraz, distrito de Évora. Inserida oficialmente na Taça de Portugal de Mushing / Canicross 2026/2027, esta edição de estreia decorre em pleno coração vinícola e paisagístico do Alqueva.\n\nO programa desportivo reúne as disciplinas competitivas de Canicross, Bikejoring (Open e Nórdico), Scooterjoring DS2 (Open e Nórdico) e Triciclo DR4 (Open e Nórdico), acompanhadas pelos escalões de formação de Canicross Infantil (6 aos 10 anos e 11 aos 16 anos) e pelas vertentes de lazer de Cãominhada e Caminhada (sem cão) pelos estradões e trilhos da Herdade do Esporão.\n\nOrganizada pelo GD Piranhas do Alqueva, a prova estreia-se no calendário nacional de mushing aliando a competição desportiva ao património natural de Reguengos de Monsaraz. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 1º Canicross Piranhas do Alqueva 2027?",
+      "answer": "A 1ª edição realiza-se no domingo, dia 10 de Janeiro de 2027, a partir das 09:00, na Herdade do Esporão, no concelho de Reguengos de Monsaraz, distrito de Évora, integrando a Taça de Portugal de Mushing 2026/2027."
+    },
+    {
+      "question": "Quais são as modalidades disponíveis no evento?",
+      "answer": "O programa inclui as modalidades competitivas de Canicross, Bikejoring (Open e Nórdico), Scooterjoring DS2 (Open e Nórdico) e Triciclo DR4 (Open e Nórdico), os escalões de Canicross Infantil (6 aos 10 anos e 11 aos 16 anos) e as vertentes de lazer de Cãominhada e Caminhada (sem cão)."
+    },
+    {
+      "question": "Qual é o preço das inscrições e até quando decorrem?",
+      "answer": "Os valores de inscrição são de 14,00 € para Canicross, Bikejoring, Scooterjoring DS2 e Triciclo DR4, 10,00 € para o Canicross Infantil (6-10 anos e 11-16 anos) e 5,00 € para a Cãominhada e Caminhada (sem cão). Os pagamentos decorrem até às 23:59 do dia 5 de janeiro de 2027."
+    },
+    {
+      "question": "Já está disponível o regulamento específico da prova?",
+      "answer": "A data oficial, a localização na Herdade do Esporão, as modalidades da Taça de Portugal de Mushing e a tabela de preços já estão confirmadas na plataforma oficial. O documento detalhado do regulamento e horários específicos por manga serão publicados oportunamente pela organização."
+    },
+    {
+      "question": "Quem organiza o 1º Canicross Piranhas do Alqueva?",
+      "answer": "A prova é organizada pelo Grupo Desportivo Piranhas do Alqueva (GD Piranhas do Alqueva)."
+    }
+  ],
   "short_description": "O 1º Canicross Piranhas do Alqueva 2027 realiza-se a 10 de janeiro na Herdade do Esporão, Reguengos de Monsaraz. Canicross, Mushing e Cãominhada. Inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-canicross-piranhas-do-alqueva.webp",
   "images": [
@@ -45,6 +67,56 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:45:25+00:00",
+  "subevents": [
+    {
+      "name": "Canicross",
+      "date": "2027-01-10",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "14,00 €",
+          "until": "2027-01-05"
+        }
+      ]
+    },
+    {
+      "name": "Bikejoring / Scooterjoring DS2 / Triciclo DR4 (Open e Nórdico)",
+      "date": "2027-01-10",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "14,00 €",
+          "until": "2027-01-05"
+        }
+      ]
+    },
+    {
+      "name": "Canicross Infantil (6-10 anos e 11-16 anos)",
+      "date": "2027-01-10",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "10,00 €",
+          "until": "2027-01-05"
+        }
+      ]
+    },
+    {
+      "name": "Cãominhada / Caminhada (com ou sem cão)",
+      "date": "2027-01-10",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "5,00 €",
+          "until": "2027-01-05"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.3799123,
     "longitude": -7.560947899999999

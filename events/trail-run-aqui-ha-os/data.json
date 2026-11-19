@@ -7,6 +7,28 @@
   "date_start": "2027-05-02",
   "date_end": "2027-05-02",
   "description": "O Trail Run Aqui HÁ-OS 2027 (6ª edição) realiza-se no dia 2 de maio de 2027 (domingo), com epicentro, secretariado (Ecomuseu Ponto Q), partida e meta na Praia de Quiaios, no concelho da Figueira da Foz, distrito de Coimbra. Certificada pela Federação Portuguesa de Atletismo (FPA), a prova integra os circuitos oficiais da FPA e da Associação Distrital de Atletismo de Coimbra (ADAC).\n\nOs percursos de 31 km (Trail Longo, 1425 m D+, partida às 09:00), 17 km (Trail Sprint, 850 m D+, partida às 09:30), 10 km (Mini Trail, 600 m D+, partida às 09:45) e a Caminhada de 10 km (600 m D+, partida às 09:45) serpenteiam pelas encostas norte e oeste da emblemática Serra da Boa Viagem, combinando single-tracks técnicos, estradões florestais e miradouros naturais sobre o oceano Atlântico e as dunas de Quiaios.\n\nA organização técnica deste evento de trail running está a cargo da associação Talentos Objetivos – Clube de Enduro e Recreio, com o apoio da Junta de Freguesia de Quiaios e da Câmara Municipal da Figueira da Foz. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Run Aqui HÁ-OS 2027?",
+      "answer": "A 6ª edição do Trail Run Aqui HÁ-OS realiza-se no domingo, 2 de maio de 2027, na Praia de Quiaios (Figueira da Foz, Coimbra). O secretariado funciona no Ecomuseu Ponto Q no sábado (1 de maio, das 14:00 às 20:00) e no domingo a partir das 07:00."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e horários de partida?",
+      "answer": "O programa integra quatro provas na Serra da Boa Viagem: Trail Longo de 31 km (1425 m D+, partida às 09:00), Trail Sprint de 17 km (850 m D+, partida às 09:30), Mini Trail de 10 km (600 m D+, partida às 09:45) e Caminhada de 10 km (partida às 09:45). Planeia os teus ritmos na nossa calculadora de pace."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição para 2027?",
+      "answer": "Na 1ª fase (até 31 de março de 2027), os valores são de 25 € no Trail Longo (23,50 € para filiados ADAC), 15 € no Trail Sprint e 10 € no Mini Trail e Caminhada. Na 2ª fase (de 1 a 26 de abril de 2027), passam para 30 €, 20 € e 15 €, respetivamente, com oferta da 6ª inscrição a cada equipa de 5 atletas pagos."
+    },
+    {
+      "question": "Qual é o tempo limite e o material obrigatório exigido?",
+      "answer": "As barreiras horárias finais são de 6 horas nos 31 km (com corte às 4 horas ao km 20), 4 horas nos 17 km e 3 horas nos 10 km. Nas corridas competitivas é obrigatório transportar dorsal visível, manta térmica, apito, telemóvel operacional e reservatório de água com mínimo de 0,5 L."
+    },
+    {
+      "question": "Quem organiza a prova e o que está incluído na inscrição?",
+      "answer": "O evento é organizado pela associação Talentos Objetivos – Clube de Enduro e Recreio, enriquecendo o calendário de corridas em Coimbra. A inscrição inclui dorsal personalizado com chip, t-shirt técnica oficial, abastecimentos, seguro desportivo e lanche convívio final com sopa e bifana."
+    }
+  ],
   "short_description": "O 6º Trail Run Aqui HÁ-OS 2027 realiza-se a 2 de maio na Praia de Quiaios, Figueira da Foz. Percursos de 31 km, 17 km e 10 km na Serra da Boa Viagem. Inscreve!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-run-aqui-ha-os-2026.webp",
   "images": [
@@ -45,6 +67,96 @@
   "results_url": null,
   "regulations_url": "https://www.runmanager.net/Files/1740020261031_184223_2027TocerTrailRunAquiHaOsRp207r012.pdf",
   "modified_at": "2026-11-11T07:54:57+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo (31 km)",
+      "date": "2027-05-02",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "25.00 €",
+          "until": "2027-03-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "30.00 €",
+          "after": "2027-04-01",
+          "until": "2027-04-26",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1425m D+"
+      ]
+    },
+    {
+      "name": "Trail Sprint (17 km)",
+      "date": "2027-05-02",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "15.00 €",
+          "until": "2027-03-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "20.00 €",
+          "after": "2027-04-01",
+          "until": "2027-04-26",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 850m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail (10 km)",
+      "date": "2027-05-02",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2027-03-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "after": "2027-04-01",
+          "until": "2027-04-26",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 600m D+"
+      ]
+    },
+    {
+      "name": "Caminhada (10 km)",
+      "date": "2027-05-02",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2027-03-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "after": "2027-04-01",
+          "until": "2027-04-26",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 600m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.2163161,
     "longitude": -8.8936938

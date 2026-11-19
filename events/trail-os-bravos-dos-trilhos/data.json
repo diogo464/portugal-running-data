@@ -7,6 +7,28 @@
   "date_start": "2027-03-07",
   "date_end": "2027-03-07",
   "description": "O Trail os Bravos dos Trilhos 2027 realiza-se a 7 de março de 2027 (domingo) em Santo Tirso, no distrito do Porto, com concentração e abertura do evento às 09:00 junto ao Santuário de Nossa Senhora da Assunção. Pensada para te pôr à prova nos trilhos tirsenses, a prova apresenta três opções ajustadas à tua preparação: o Trail Curto de 14 km (partida às 09:45), o Mini-Trail de 8 km (10:00) e uma Caminhada de 8 km (10:00) aberta ao convívio pedestre.\n\nA partir da encosta panorâmica do Monte da Assunção — miradouro natural sobranceiro ao vale do rio Ave — os traçados levam-te por trilhos florestais, caminhos rurais e estradas locais através da freguesia de Monte Córdova e da União das Freguesias de Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães. Classificado com dificuldade média na distância principal de 14 km, o percurso combina subidas progressivas em terra batida com zonas rolantes no coração verde do concelho, integrando o calendário de Trail Running em Portugal.\n\nA organização é assegurada pela Associação Recreativa do Areal, com o apoio institucional da União das Freguesias local e da Câmara Municipal de Santo Tirso. A tua inscrição garante dorsal individual, T-shirt oficial de oferta, seguro desportivo e medalha de participação no final, com atribuição de troféus aos três primeiros da geral e de cada escalão no Trail Curto (14 km), além de prémios ao pódio absoluto do Mini-Trail (8 km).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail os Bravos dos Trilhos 2027?",
+      "answer": "O Trail os Bravos dos Trilhos 2027 realiza-se no domingo, 7 de março de 2027, com início do evento às 09:00 no Santuário de Nossa Senhora da Assunção, em Santo Tirso (distrito do Porto). A partida do Trail Curto (14 km) ocorre às 09:45 e as partidas do Mini-Trail (8 km) e da Caminhada (8 km) às 10:00."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição no Trail os Bravos dos Trilhos 2027?",
+      "answer": "As inscrições decorrem até às 23:59 de 28 de fevereiro de 2027 (ou até esgotar o limite de vagas) em duas fases: até 31 de janeiro custam 12,00 € no Trail Curto (14 km), 10,00 € no Mini-Trail (8 km) e 8,00 € na Caminhada (8 km); de 1 a 28 de fevereiro passam para 14,00 €, 12,00 € e 10,00 €, respetivamente."
+    },
+    {
+      "question": "O que está incluído no valor da inscrição e que prémios existem?",
+      "answer": "Todas as inscrições incluem dorsal oficial, T-shirt oficial da prova, seguro desportivo e medalha para todos os participantes. No Trail Curto (14 km) há troféus para os 3 primeiros da geral e de cada escalão (Sub-23 a M70+); no Mini-Trail (8 km) o tempo é registado aos 10 primeiros e são premiados os 3 primeiros classificados."
+    },
+    {
+      "question": "Quais são as idades mínimas e recomendações de equipamento?",
+      "answer": "O Trail Curto (14 km) e o Mini-Trail (8 km) destinam-se a atletas a partir dos 16 anos, enquanto a Caminhada (8 km, não cronometrada) aceita participantes a partir dos 12 anos (menores necessitam de autorização escrita do encarregado de educação). A organização recomenda levar telemóvel com bateria suficiente e recipiente próprio para água."
+    },
+    {
+      "question": "Quem organiza o Trail os Bravos dos Trilhos e por onde passam os percursos?",
+      "answer": "A prova é organizada pela Associação Recreativa do Areal, com o apoio da Câmara Municipal de Santo Tirso e da União das Freguesias local, percorrendo trilhos, caminhos rurais e estradas locais em Monte Córdova e na União das Freguesias de Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães."
+    }
+  ],
   "short_description": "O Trail os Bravos dos Trilhos 2027 realiza-se a 7 de março em Santo Tirso, com Trail Curto de 14 km, Mini-Trail e Caminhada de 8 km. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-os-bravos-dos-trilhos-2027.webp",
   "images": [
@@ -41,6 +63,65 @@
   "results_url": null,
   "regulations_url": "https://sinctime.com/storage/files/eventos/0911/1bd7/b5ce/4f05/85a3/9dc3/4a6c/9e7a.pdf",
   "modified_at": "2026-11-13T10:39:36+00:00",
+  "subevents": [
+    {
+      "name": "Trail Curto 14 km",
+      "date": "2027-03-07",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 31 Jan 2027)",
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (1 a 28 Fev 2027)",
+          "price": "14,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini-Trail 8 km",
+      "date": "2027-03-07",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 31 Jan 2027)",
+          "price": "10,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (1 a 28 Fev 2027)",
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2027-03-07",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 31 Jan 2027)",
+          "price": "8,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (1 a 28 Fev 2027)",
+          "price": "10,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.3250787,
     "longitude": -8.4475885

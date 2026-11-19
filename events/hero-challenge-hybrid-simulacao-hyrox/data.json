@@ -7,6 +7,28 @@
   "date_start": "2027-01-23",
   "date_end": "2027-01-23",
   "description": "O Hero Challenge 2027 (Hybrid / Simulação Hyrox) (3ª edição) realiza-se no dia 23 de Janeiro de 2027 (Sábado) no Pavilhão Multiusos de Gondomar, no concelho de Gondomar, distrito do Porto. Esta competição de fitness indoor híbrido combina o ritmo da corrida com oito estações de treino funcional de alta intensidade, desafiando a resistência cardiovascular e a força muscular das equipas.\n\nDisputado exclusivamente em formato de duplas (Double Men, Double Women e Double Mixed), o percurso soma 5,6 km de corrida (7 segmentos de 800 metros corridos sempre lado a lado pelos dois elementos) intercalados com 8 estações funcionais no sistema You Go, I Go: 2000 m BikeErg, 60 m Deadball Bear Crawl (6×10 m), 1000 m SkiErg, 60 m Sled Drag Backwards (150 kg M/Misto e 110 kg F), 200 m Sandbag Carry (50 kg M/Misto e 30 kg F), 1000 m RowErg, 100 m Goblet Lunges (22,5 kg M/Misto e 15 kg F) e 50 Burpees Over Bar (40 cm). O palco do evento, o emblemático Multiusos de Gondomar projetado pelo arquiteto Siza Vieira, situa-se num concelho historicamente reconhecido como a capital da filigrana em Portugal e banhado pelas margens do rio Douro.\n\nCom organização a cargo da Dotmoovs Lda, a competição atribui um prize money global de 2.400 € (500 € para a 1ª dupla, 200 € para a 2ª e 100 € para a 3ª da geral de cada divisão), além de distinções de pódio com bandeira HERO para os três primeiros classificados de cada escalão etário (16–29, 30–39, 40–49, 50–59 e +60 anos). Descobre também o que é o HYROX e consulta o calendário completo de Provas HYROX.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Hero Challenge 2027 (Hybrid / Simulação Hyrox)?",
+      "answer": "A 3ª edição do Hero Challenge realiza-se no dia 23 de Janeiro de 2027 (Sábado), no Pavilhão Multiusos de Gondomar, no concelho de Gondomar, distrito do Porto. As partidas decorrem por séries (heats) consoante a divisão atribuída."
+    },
+    {
+      "question": "Qual é o formato e quais são as 8 estações funcionais da prova?",
+      "answer": "A prova disputa-se em duplas (Masculinas, Femininas e Mistas) e combina 7 corridas de 800 metros (total de 5,6 km corridos sempre em conjunto pelos dois atletas) intercaladas por 8 estações no formato You Go, I Go: 1) 2000m BikeErg, 2) 60m Deadball Bear Crawl, 3) 1000m SkiErg, 4) 60m Sled Drag Backwards (150 kg M/Misto, 110 kg F), 5) 200m Sandbag Carry (50 kg M/Misto, 30 kg F), 6) 1000m RowErg, 7) 100m Goblet Lunges (22,5 kg M/Misto, 15 kg F) e 8) 50 Burpees Over Bar (40 cm)."
+    },
+    {
+      "question": "Qual é o preço de inscrição e onde me posso inscrever?",
+      "answer": "O valor de inscrição até 29 de novembro de 2026 é de 45,00 € por atleta (90,00 € por dupla). O registo oficial é efetuado através da ligação de inscrição disponível nesta página."
+    },
+    {
+      "question": "O que inclui a inscrição e quais os prémios em disputa?",
+      "answer": "A inscrição inclui chip de cronometragem eletrónica no tornozelo (1 por dupla), dorsal e pulseira identificativa da divisão, hidratação durante a prova, patch oficial, reforço alimentar final, depósito de sacos e balneários. Há 2.400 € em prémios monetários (500 € ao 1º lugar, 200 € ao 2º e 100 € ao 3º de cada categoria), além de pódio por escalão etário (16-29, 30-39, 40-49, 50-59 e +60 anos)."
+    },
+    {
+      "question": "Quem organiza o evento e qual é a idade mínima de participação?",
+      "answer": "O evento é organizado pela Dotmoovs Lda (Dotmoovs Hero). A idade mínima é de 18 anos, sendo permitida a participação de jovens a partir dos 16 anos mediante apresentação de autorização válida dos tutores legais."
+    }
+  ],
   "short_description": "O Hero Challenge 2027 (Simulação Hyrox) realiza-se a 23 de janeiro no Multiusos de Gondomar: 5,6 km e 8 estações em duplas. Consulta estações e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-hero-challenge-hybrid-simulacao-hyrox.webp",
   "images": [
@@ -35,6 +57,44 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/uc?export=download&id=1LUqBYrlhNLYRSt6gW1uaZbXSM18qcuH0",
   "modified_at": "2026-11-13T18:35:51+00:00",
+  "subevents": [
+    {
+      "name": "Double Men (Duplas Masculinas – 7x800m + 8 Estações)",
+      "date": "2027-01-23",
+      "time": null,
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "90,00 € / dupla (45,00 € / atleta)",
+          "until": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "name": "Double Women (Duplas Femininas – 7x800m + 8 Estações)",
+      "date": "2027-01-23",
+      "time": null,
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "90,00 € / dupla (45,00 € / atleta)",
+          "until": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "name": "Double Mixed (Duplas Mistas – 7x800m + 8 Estações)",
+      "date": "2027-01-23",
+      "time": null,
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "90,00 € / dupla (45,00 € / atleta)",
+          "until": "2026-11-29"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.1354016,
     "longitude": -8.538858399999999

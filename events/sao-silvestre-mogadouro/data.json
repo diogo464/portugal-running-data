@@ -7,6 +7,28 @@
   "date_start": "2026-12-19",
   "date_end": "2026-12-19",
   "description": "A VI Corrida São Silvestre de Mogadouro 2026 realiza-se ao final da tarde de sábado, 19 de dezembro de 2026, na cidade de Mogadouro, distrito de Bragança, com partida e chegada no central Largo Trindade Coelho. Depois do funcionamento do secretariado entre as 14:00 e as 18:00 e da concentração às 18:15, o programa regulamentar dá a partida à Corrida São Silvestre de 10 km às 18:30 e à Caminhada lúdica de 5 km às 18:35.\n\nAo longo de cerca de 10 km em circuito urbano — com destaque para a passagem pela emblemática Avenida Nossa Senhora do Caminho — vais correr sob a atmosfera invernal transmontana do Planalto Mirandês, numa cidade histórica dominada pelo seu castelo medieval templário. Com tempo limite de 90 minutos, esta 6ª edição afirma-se entre as provas de referência das Corridas de São Silvestre em Portugal e do calendário de corridas no distrito de Bragança.\n\nOrganizada pelo Município de Mogadouro (Gabinete Municipal de Desporto) em colaboração com a FPA, a Associação de Atletismo de Bragança, a Proteção Civil, os Bombeiros Voluntários de Mogadouro e a GNR, a prova garante medalha, brinde (para inscrições regularizadas até 17 de dezembro), banhos no Pavilhão da Escola Secundária e lanche-convívio às 21:00. Na Praça Engº Duarte Pacheco (20:30) são entregues prémios monetários até 400 € na geral, 100 € nos escalões, distinções aos melhores atletas do concelho e prémios coletivos (incluindo 10 € por atleta classificado a clubes com 10 ou mais finalistas). Esta prova integra o calendário oficial de Corridas Noturnas em Portugal.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realiza a VI Corrida São Silvestre de Mogadouro 2026?",
+      "answer": "A prova realiza-se no sábado, 19 de dezembro de 2026, com partida e chegada no Largo Trindade Coelho, na cidade de Mogadouro (distrito de Bragança). Segundo o programa do regulamento oficial, o secretariado funciona das 14:00 às 18:00, a Corrida de 10 km parte às 18:30 e a Caminhada (~5 km) às 18:35 (com referência horária às 19:00 no cartaz promocional)."
+    },
+    {
+      "question": "Quais são os valores e o prazo limite de inscrição?",
+      "answer": "As inscrições decorrem até ao dia 17 de dezembro de 2026: a Corrida São Silvestre de 10 km (aberta a maiores de 18 anos, federados e não federados) tem o custo único de 10,00 €, enquanto a Caminhada (~5 km, aberta a todas as idades) é gratuita (0,00 €), mediante inscrição prévia obrigatória."
+    },
+    {
+      "question": "O que inclui a inscrição nos 10 km e onde estão disponíveis os balneários?",
+      "answer": "A inscrição nos 10 km inclui dorsal com chip de cronometragem eletrónica, medalha de participação para todos os finalistas, brinde de participação (garantido a inscrições regularizadas até 17 de dezembro), abastecimento no percurso e na meta, seguro desportivo, banhos nos balneários do Pavilhão da Escola Secundária e lanche-convívio às 21:00."
+    },
+    {
+      "question": "Quais são os escalões etários e o tempo limite da prova?",
+      "answer": "A prova tem um tempo limite de 90 minutos após a partida e organiza-se nos escalões Sub-23 (18–22 anos), Seniores (23–39 anos), Veteranos A (40–49 anos) e Veteranos B (50+ anos), em Masculino e Feminino, além de classificação coletiva mista (soma dos tempos dos 4 primeiros atletas em equipas com pelo menos 8 classificados)."
+    },
+    {
+      "question": "Que prémios monetários e apoios aos clubes são atribuídos em Mogadouro?",
+      "answer": "Na cerimónia das 20:30 (Praça Engº Duarte Pacheco) são atribuídos prémios monetários na geral masculina e feminina (400 €, 300 €, 250 €, 150 € e 120 € do 1º ao 5º), nos escalões (100 €, 80 € e 60 € aos 3 primeiros), aos 3 melhores atletas naturais/residentes em Mogadouro (100 €, 80 € e 60 €, cumuláveis) e às 3 melhores equipas (100 €, 80 € e 60 €), recebendo ainda os clubes com 10 ou mais classificados 10,00 € por atleta."
+    }
+  ],
   "short_description": "A 6ª Corrida São Silvestre de Mogadouro 2026 realiza-se a 19 de dezembro em Mogadouro, com Corrida de 10 km e Caminhada 5 km gratuita. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sao-silvestre-mogadouro-2026.webp",
   "images": [
@@ -44,6 +66,34 @@
   "results_url": null,
   "regulations_url": "https://6saosilvestremogadouro.admeus.org/uploads/6saosilvestremogadouro/editor/regulamento.pdf",
   "modified_at": "2026-11-13T19:19:32+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 10 km",
+      "date": "2026-12-19",
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial (até 17 Dez 2026)",
+          "price": "10,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-12-19",
+      "time": "18:35",
+      "pricing": [
+        {
+          "name": "Inscrição Prévia Obrigatória (até 17 Dez 2026)",
+          "price": "0,00 € (Gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.3408261,
     "longitude": -6.7161318

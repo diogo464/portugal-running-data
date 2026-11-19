@@ -7,6 +7,28 @@
   "date_start": "2026-12-19",
   "date_end": "2026-12-19",
   "description": "A VIII São Silvestre Baía do Seixal 2026 realiza-se no sábado, 19 de dezembro de 2026, ao final da tarde, tendo como palco central o Cais do Mundet (junto ao restaurante Lisboa à Vista), em plena frente ribeirinha da Baía do Seixal (concelho do Seixal, distrito de Setúbal). O programa desportivo abre às 16:45 com a Corrida Kids, seguindo-se a partida da Corrida de 10 km às 17:30 e da Caminhada de 5 km às 17:35.\n\nCom limite máximo de 5.000 participantes e tempo limite de 2 horas, o percurso acompanha o espelho de água do estuário do Tejo na histórica Baía do Seixal — outrora marcada pela indústria corticeira da Mundet e pelos estaleiros navais, hoje transformada num dos mais amplos passeios ribeirinhos da Margem Sul com vista panorâmica sobre Lisboa. A prova principal de 10 km dispõe de cronometragem eletrónica RFID e abastecimento líquido ao km 5, enquanto a Caminhada de 5 km convida famílias e grupos a celebrar a época natalícia sem carácter competitivo. Podes calcular os teus ritmos na nossa Calculadora de Pace e consultar mais corridas de 10 km em Portugal.\n\nO evento é organizado pela WeRun em conjunto com o Centro Cultural e Recreativo do Alto do Moinho (CCRAM), contando com a parceria institucional da Câmara Municipal do Seixal, da União das Freguesias do Seixal, Arrentela e Aldeia de Paio Pires e das Juntas de Freguesia de Amora, Corroios e Fernão Ferro.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realiza a VIII São Silvestre Baía do Seixal 2026?",
+      "answer": "A VIII São Silvestre Baía do Seixal realiza-se no sábado, 19 de dezembro de 2026, com partida e chegada no Cais do Mundet (junto ao restaurante Lisboa à Vista), na Baía do Seixal. A Corrida Kids parte às 16:45, a Corrida de 10 km às 17:30 e a Caminhada de 5 km às 17:35, com cerimónia de entrega de prémios marcada para as 18:45."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para as várias distâncias?",
+      "answer": "Na Corrida de 10 km os valores são de 11,00 € (até 31 de outubro), 13,00 € (até 1 de dezembro), 15,00 € (até 12 de dezembro) e 17,00 € (última hora em numerário). Na Caminhada de 5 km custam 8,00 € (até 31 de outubro), 10,00 € (até 1 de dezembro), 12,00 € (até 12 de dezembro) e 14,00 € (última hora). A Corrida Kids é gratuita desde que a criança vá acompanhada por um familiar pagante."
+    },
+    {
+      "question": "Onde e quando é entregue o kit de atleta e dorsal?",
+      "answer": "A recolha do kit realiza-se em três momentos: na quinta-feira, 17 de dezembro (12:00 às 18:00), na DS – Decisões e Soluções junto à estação do Fogueteiro; na sexta-feira, 18 de dezembro (12:00 às 18:30), na Matrizauto de Almada; e no dia da prova, 19 de dezembro (12:30 às 16:30), junto à partida no Cais do Mundet (exclusivamente para atletas provenientes de fora do distrito de Setúbal)."
+    },
+    {
+      "question": "Quais são os prémios e escalões da Corrida de 10 km?",
+      "answer": "Os 3 primeiros classificados da Geral Masculina e Feminina nos 10 km recebem troféus e cartões presente de 150 € (1º lugar), 100 € (2º lugar) e 50 € (3º lugar). São também premiados os 5 primeiros de cada escalão etário (Juniores/Seniores 18-34 e Veteranos I a VIII dos 35 aos 70+ anos), as 5 primeiras equipas e a maior equipa. Todos os finalistas recebem medalha finisher, água, bebida isotónica e fruta."
+    },
+    {
+      "question": "Quem organiza a VIII São Silvestre Baía do Seixal?",
+      "answer": "O evento é organizado pela WeRun em conjunto com o Centro Cultural e Recreativo do Alto do Moinho, em parceria com a Câmara Municipal do Seixal e as Juntas de Freguesia do Seixal, Arrentela e Paio Pires, Amora, Corroios e Fernão Ferro."
+    }
+  ],
   "short_description": "A VIII São Silvestre Baía do Seixal 2026 realiza-se a 19 de dezembro no Seixal (Setúbal). Corrida de 10 km, caminhada de 5 km e Kids. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-baia-do-seixal-4.webp",
   "images": [
@@ -47,6 +69,77 @@
   "results_url": null,
   "regulations_url": "https://werun.pt/eventos/viii-sao-silvestre-baia-do-seixal-2026/",
   "modified_at": "2026-11-11T07:44:19+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-12-19",
+      "time": "17:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "11.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13.00 €",
+          "until": "2026-12-01"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "15.00 €",
+          "until": "2026-12-12"
+        },
+        {
+          "name": "Última Hora",
+          "price": "17.00 € (numerário)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-12-19",
+      "time": "17:35",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "until": "2026-12-01"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "12.00 €",
+          "until": "2026-12-12"
+        },
+        {
+          "name": "Última Hora",
+          "price": "14.00 € (numerário)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida Kids",
+      "date": "2026-12-19",
+      "time": "16:45",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuito",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.64088880000001,
     "longitude": -9.105459999999999

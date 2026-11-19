@@ -7,6 +7,28 @@
   "date_start": "2027-01-02",
   "date_end": "2027-01-02",
   "description": "A 3ª São Silvestre de Tondela 2027 realiza-se no sábado, 2 de janeiro de 2027, com partida agendada para as 18:00 no Parque Urbano de Tondela, no concelho de Tondela, distrito de Viseu. Esta prova noturna de estrada inaugura o calendário competitivo do novo ano na região da Beira Alta num ambiente festivo e solidário.\n\nO evento desenrola-se num percurso citadino circular de 5 km totalmente vedado ao trânsito pela GNR, compreendendo a Corrida Principal de 10 km (2 voltas para atletas dos 18 aos 74 anos), a Corrida Jovem Prémio SPGroup de 5 km (1 volta para jovens dos 14 aos 17 anos) e a Caminhada Solidária de 5 km, todas com partida às 18:00 e tempo limite de 2 horas. As inscrições até 18 de dezembro garantem kit com t-shirt técnica oficial, existindo ainda a opção de jantar convívio com caldo verde e bifana.\n\nA organização está a cargo da Vários – Cooperativa de Solidariedade Social crl (Secção de Desporto e Eventos), com o patrocínio oficial da SPMAQ, o apoio do Município de Tondela e a colaboração do Clube Desportivo de Tondela, atribuindo prémios monetários ao pódio geral (150 €, 100 € e 50 €) e bónus de 150 € para o recorde da prova (sub-30m30s masculino e sub-35m20s feminino). Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a 3ª São Silvestre de Tondela 2027?",
+      "answer": "O evento realiza-se no sábado, dia 2 de janeiro de 2027, com partida às 18:00 e chegada no Parque Urbano de Tondela, distrito de Viseu."
+    },
+    {
+      "question": "Quais são as provas e como funciona o percurso?",
+      "answer": "O traçado urbano é circular com 5 km vigiados pela GNR: a Corrida Principal cumpre 2 voltas (10 km, dos 18 aos 74 anos), a Corrida Jovem Prémio SPGroup cumpre 1 volta (5 km, dos 14 aos 17 anos) e a Caminhada Solidária percorre 1 volta (5 km), com tempo máximo de 2 horas."
+    },
+    {
+      "question": "Quais são os valores e prazos de inscrição?",
+      "answer": "As inscrições oficiais decorrem até 24 de dezembro de 2026, com o valor de 15,00 € na Corrida de 10 km e na Corrida Jovem de 5 km, e de 7,50 € solidários na Caminhada de 5 km. As inscrições pagas até 18 de dezembro incluem t-shirt técnica oficial."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento do kit?",
+      "answer": "A entrega de kits realiza-se no dia 31 de dezembro de 2026 (das 10:00 às 18:00) na Decathlon de Viseu e no dia da prova, 2 de janeiro de 2027 (das 10:00 às 17:30), no Auditório Municipal de Tondela (Rua Comendador Alberto Cardoso Matos, nº 97)."
+    },
+    {
+      "question": "Existe opção de jantar convívio e prémios monetários?",
+      "answer": "Sim, no ato de inscrição é possível adicionar jantar convívio (caldo verde, bifana, bebida e fruta) por 5,00 € solidários. Nos 10 km, os 3 primeiros da geral masculina e feminina recebem 150 €, 100 € e 50 €, com bónus adicional de 150 € para quem bater o recorde da prova."
+    }
+  ],
   "short_description": "A 3ª São Silvestre de Tondela 2027 realiza-se a 2 de janeiro às 18h00 no Parque Urbano. Corrida de 10 km, 5 km Jovem e Caminhada. Garante já a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sao-silvestre-tondela-2.webp",
   "images": [
@@ -46,6 +68,65 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/sao-silvestre-de-tondela-2027/regulamento_pt_1793789345.pdf",
   "modified_at": "2026-11-11T07:45:02+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre – 10 km (10 km (2 voltas))",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Com T-shirt (Até 18/12/2026)",
+          "price": "15.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Sem T-shirt (19/12 a 24/12/2026)",
+          "price": "15.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida Jovem Prémio SPGroup – 5 km (14-17 anos) (5 km (1 volta))",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Com T-shirt (Até 18/12/2026)",
+          "price": "15.00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Sem T-shirt (19/12 a 24/12/2026)",
+          "price": "15.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Solidária – 5 km (5 km (1 volta))",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Com T-shirt (Até 18/12/2026)",
+          "price": "7.50 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Sem T-shirt (19/12 a 24/12/2026)",
+          "price": "7.50 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.5192522,
     "longitude": -8.081276299999999

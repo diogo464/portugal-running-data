@@ -1,0 +1,123 @@
+{
+  "id": 65411,
+  "slug": "corrida-porto-de-leixoes",
+  "url": "https://www.portugalrunning.com/eventos/corrida-porto-de-leixoes/",
+  "title": "Corrida Porto de Leixões 2026",
+  "date": "2026-09-20",
+  "date_start": "2026-09-20",
+  "date_end": null,
+  "description": "A Corrida Porto de Leixões 2026 (11ª edição) realiza-se no domingo, 20 de Setembro de 2026, na emblemática vila costeira de Leça da Palmeira, concelho de Matosinhos, distrito do Porto. Trata-se de uma coorganização entre a APDL (Administração dos Portos do Douro, Leixões e Viana do Castelo), a Eventsport e o Centro de Cultura e Desporto da APDL, contando com o apoio institucional do Município de Matosinhos.\n\nCom concentração, partida e chegada junto ao histórico Forte de Nossa Senhora das Neves em Leça da Palmeira, a prova arranca às 09:00 com a veloz Corrida de 10 km cronometrada e a popular Caminhada de 5 km. O traçado proporciona a experiência singular de correr dentro da área restrita do maior porto marítimo do norte do país, em circuito 100% plano com vista para os navios e o Oceano Atlântico.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 11ª Corrida Porto de Leixões 2026?",
+      "answer": "A corrida realiza-se no domingo, 20 de Setembro de 2026, com concentração e partida às 09:00 junto ao Forte de Nossa Senhora das Neves em Leça da Palmeira (Matosinhos)."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O evento dispõe de uma Corrida de 10 km de caráter competitivo com cronometragem oficial e de uma Caminhada de 5 km para toda a família sem caráter competitivo."
+    },
+    {
+      "question": "Como é a altimetria e o traçado da corrida?",
+      "answer": "O percurso é totalmente plano, em piso de asfalto liso, desenrolando-se no interior da infraestrutura portuária de Leixões e marginal oceânica, ideal para bater recordes pessoais."
+    },
+    {
+      "question": "Onde decorre o levantamento dos kits de atleta?",
+      "answer": "A entrega dos kits decorre no Mar Shopping Matosinhos nos dias 18 e 19 de Setembro (10h00 às 23h00) e no dia da prova (07h00 às 08h30) junto ao Forte em Leça da Palmeira."
+    },
+    {
+      "question": "Quem assegura a cronometragem e juízes de prova?",
+      "answer": "A cronometragem e as classificações oficiais estão a cargo dos juízes e cronometristas da Associação de Atletismo do Porto."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da Corrida Porto de Leixões 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-porto-de-leixoes.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-porto-de-leixoes.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "APDL, EventSport e CCD APDL",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Porto de Leixões, Leça da Palmeira, Matosinhos",
+    "street_address": null,
+    "locality": "Matosinhos",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://corridaportodeleixoes.pt/",
+  "registration_url": null,
+  "results_url": "https://11corridaportodeleixoes.eventsport.run/",
+  "regulations_url": "https://corridaportodeleixoes.pt/?page=17",
+  "modified_at": "2026-10-28T08:36:15+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10K",
+      "date": "2026-09-20",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "13.00 €",
+          "until": "2026-04-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "14.00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "16.00 €",
+          "until": "2026-09-15"
+        },
+        {
+          "name": "Última Hora",
+          "price": "18.00 €",
+          "after": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5K",
+      "date": "2026-09-20",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8.00 €",
+          "until": "2026-04-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "9.00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "10.00 €",
+          "until": "2026-09-15"
+        },
+        {
+          "name": "Última Hora",
+          "price": "10.00 €",
+          "after": "2026-09-15"
+        }
+      ]
+    }
+  ]
+}

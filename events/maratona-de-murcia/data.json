@@ -7,6 +7,28 @@
   "date_start": "2027-02-07",
   "date_end": "2027-02-07",
   "description": "A Maratona de Múrcia 2027 (14ª edição do TotalEnergies Maratón Murcia Costa Cálida) realiza-se no domingo, 7 de fevereiro de 2027, com partida às 09h00 na Avenida Teniente Flomesta (junto à Glorieta de España) e meta frente à fachada barroca da Catedral de Múrcia (Plaza del Cardenal Belluga), em Espanha. Promovida pelo Club Murcia Challenge em parceria com o Ayuntamiento de Murcia e a Federação de Atletismo da Região de Múrcia (FAMU), a prova detém etiqueta internacional World Athletics Label e é reconhecida como uma das maratonas de inverno mais rápidas da Península Ibérica.\n\nPara responder ao crescimento superior a 11.000 participantes e reforçar a segurança na chegada monumental, a edição de 2027 suprimiu os antigos 10 km e concentra o domingo nas distâncias homologadas de Maratona (42,195 km) e Meia Maratona (21,097 km), num traçado urbano com variação altimétrica residual entre os 36 m e os 42 m de altitude. Na véspera, sábado 6 de fevereiro, disputam-se a 5K Popular (09h00, junto ao Auditorio Víctor Villegas) e a gratuita Mini Maratón Kids (12h00, no Recinto Ferial La FICA).\n\nO tempo limite da distância rainha foi alargado de 5h30 para 6 horas (e 2h45 na Meia Maratona), com abastecimentos líquidos e sólidos a cada 5 km, sistema de partida por quatro caixas de ritmo, serviço de guarda-roupa, medalha de finalista e camisola técnica comemorativa. Podes planear os teus parciais por quilómetro com a Calculadora de Ritmo ou consultar a Tabela de Paces da Maratona.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a Maratona de Múrcia 2027?",
+      "answer": "As provas principais de Maratona (42,195 km) e Meia Maratona (21,097 km) realizam-se em partida simultânea por caixas no domingo, 7 de fevereiro de 2027, às 09h00, com chegada na Plaza del Cardenal Belluga (junto à Catedral de Múrcia). Na véspera, sábado 6 de fevereiro, decorrem a 5K Popular às 09h00 (junto ao Auditorio Víctor Villegas) e a Mini Maratón Kids a partir das 12h00 no Recinto Ferial La FICA."
+    },
+    {
+      "question": "Porque não existe prova de 10 km na edição de 2027?",
+      "answer": "A organização (Club Murcia Challenge) suprimiu oficialmente a distância de 10 km a partir desta 14ª edição por motivos de segurança e capacidade logística na chegada junto à Catedral, face ao volume superior a 11.000 inscritos. Para quem procura uma distância curta, o evento disponibiliza a 5K Popular no sábado às 09h00."
+    },
+    {
+      "question": "Quais são os preços de inscrição e como funciona a Licença de Dia RFEA?",
+      "answer": "Os preços progridem por escalões de dorsais vendidos (sem datas fixas), fechando a 3 de fevereiro de 2027 às 23h59 ou ao esgotar vagas: de 44 € a 97 € na Maratona (atual 4º escalão: 97,00 €; limite de 6.000 vagas), de 22 € a 42 € na Meia Maratona (atual 4º escalão: 42,00 €; limite de 8.000 vagas), 15,00 € na 5K Popular e 0,00 € na Mini Maratón Kids. Corredores sem licença federativa RFEA/Carnet Corredor Plus válida acrescentam no ato da inscrição a Licença de Dia obrigatória (6 € nos 42K/21K ou 3 € nos 5K)."
+    },
+    {
+      "question": "Qual é o perfil altimétrico e o tempo limite oficial da Maratona e Meia Maratona?",
+      "answer": "De acordo com o certificado oficial de medição World Athletics / RFEA, o circuito urbano é integralmente plano, oscilando apenas entre os 36 metros (ponto mais baixo) e os 42 metros (ponto mais alto) de altitude (partida aos 41 m e meta aos 39 m). Para 2027, o tempo limite da Maratona foi ampliado para 6h00 (com controlo de passagem até ao km 15 a 7:00 min/km, ou seja, 1h45m aos 15 km) e o corte da Meia Maratona é de 2h45."
+    },
+    {
+      "question": "Como funcionam as caixas de partida, o levantamento do dorsal e o guarda-roupa?",
+      "answer": "A partida divide-se em 4 caixas ordenadas pelo tempo estimado indicado na inscrição (marcas sub-2h30 masculinas e sub-3h15 femininas na Maratona exigem comprovativo dos últimos 4 anos). Os dorsais-chip são levantados presencialmente na Feria del Corredor (Centro de Congressos Víctor Villegas) nos dias anteriores, não havendo entrega no próprio domingo salvo pedido prévio autorizado por email. Existe guarda-roupa oficial mediante utilização do saco entregue no kit com a etiqueta do dorsal."
+    }
+  ],
   "short_description": "A Maratona de Múrcia 2027 realiza-se a 7 de fevereiro em Espanha, com percursos planos de 42,2 km e 21,1 km (e 5 km a 6 Fev). Consulta o guia e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-maratona-de-murcia-2027.webp",
   "images": [
@@ -45,6 +67,107 @@
   "results_url": null,
   "regulations_url": "https://www.maratonmurcia.com/reglamento-42k",
   "modified_at": "2026-11-12T14:46:40+00:00",
+  "subevents": [
+    {
+      "name": "Maratón Murcia Costa Cálida (42,195 km)",
+      "date": "2027-02-07",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1º Escalão",
+          "price": "44,00 € (até 750 vagas conjuntas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2º Escalão",
+          "price": "57,00 € (751 a 2.000 vagas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3º Escalão",
+          "price": "72,00 € (2.001 a 4.000 vagas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "4º Escalão (Atual)",
+          "price": "97,00 € (4.001 até 6.000 vagas • +6 € licença diária RFEA)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 6h00",
+        "💧 Abastecimentos: Líquidos e sólidos a cada 5 km + zona de recuperação pós-meta"
+      ]
+    },
+    {
+      "name": "Media Maratón Murcia Costa Cálida (21,097 km)",
+      "date": "2027-02-07",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1º Escalão",
+          "price": "22,00 € (até 750 vagas conjuntas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2º Escalão",
+          "price": "32,00 € (751 a 2.000 vagas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3º Escalão",
+          "price": "37,00 € (2.001 a 4.000 vagas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "4º Escalão (Atual)",
+          "price": "42,00 € (4.001 até 8.000 vagas • +6 € licença diária RFEA)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h45",
+        "💧 Abastecimentos: Líquidos e sólidos a cada 5 km + zona de recuperação pós-meta"
+      ]
+    },
+    {
+      "name": "5K Popular de Murcia (5 km)",
+      "date": "2027-02-06",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Tarifa Geral",
+          "price": "15,00 € (+3 € licença diária para não federados)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: Abastecimento final na meta (Auditorio Víctor Villegas)"
+      ]
+    },
+    {
+      "name": "Mini Maratón Kids (Sub-8 a Sub-16) (100 m a 1 km)",
+      "date": "2027-02-06",
+      "time": "12:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0,00 € (6 aos 15 anos • limite 1.000 dorsais em La FICA)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 37.9840473,
     "longitude": -1.1285752

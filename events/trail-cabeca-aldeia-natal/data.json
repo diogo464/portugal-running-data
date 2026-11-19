@@ -7,6 +7,28 @@
   "date_start": "2026-12-27",
   "date_end": "2026-12-27",
   "description": "O 7º Trail Cabeça Aldeia Natal 2026 realiza-se no dia 27 de dezembro de 2026 (domingo), com partida agendada para as 10:00 no Centro da Aldeia de Cabeça, no concelho de Seia (distrito da Guarda). Na sua sétima edição, esta prova de trail running desafia até 300 atletas num percurso único de 15 km com tempo limite de 3h30.\n\nO traçado desenvolve-se pelas encostas da Serra da Estrela, combinando terreno rochoso, passagens por riachos e trilhos florestais em redor de Cabeça, a pitoresca aldeia de xisto reconhecida como a mais ecológica Aldeia Natal de Portugal. Para além de promover o património arquitetónico, histórico e ambiental da região de Seia, o evento assume uma forte missão ecológica: todas as receitas revertem diretamente para a limpeza de caminhos, ordenamento dos baldios e plantação de árvores autóctones.\n\nOrganizada conjuntamente pela Associação de Compartes da Aldeia de Cabeça e pelo Município de Seia, a prova inclui almoço opcional para os atletas que o selecionarem, t-shirt técnica, prémio finisher, cronometragem por chip e transporte gratuito para duche. Prepara a tua gestão de esforço na nossa calculadora de ritmo (pace) e descobre mais eventos de montanha no calendário de corridas em Portugal. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data, hora e local de partida do 7º Trail Cabeça Aldeia Natal 2026?",
+      "answer": "O 7º Trail Cabeça Aldeia Natal 2026 realiza-se no domingo, dia 27 de dezembro de 2026, com partida oficial às 10:00 no Centro da Aldeia de Cabeça, concelho de Seia, distrito da Guarda."
+    },
+    {
+      "question": "Qual é a distância, idade mínima e tempo limite da prova?",
+      "answer": "O evento é constituído por um percurso único de Trail Curto com aproximadamente 15 km pelas encostas da Serra da Estrela. A participação é aberta a atletas com idade igual ou superior a 18 anos e o tempo máximo de realização (cut-off) é de 3h30."
+    },
+    {
+      "question": "Qual é o preço de inscrição e o que está incluído no kit de atleta?",
+      "answer": "A inscrição tem um valor único de 15,00 € (com pagamentos até 21 de dezembro de 2026 e limite de 300 vagas) e inclui saco com dorsal e chip RFID, t-shirt técnica, abastecimentos sólidos e líquidos, seguro desportivo, prémio finisher, transporte gratuito para duche e almoço (caso selecionado no ato da inscrição; acompanhantes pagam 8,00 €)."
+    },
+    {
+      "question": "Como funciona o levantamento de dorsais e a entrega de prémios?",
+      "answer": "Os dorsais são entregues mediante apresentação do documento de identificação e comprovativo de pagamento até 60 minutos antes do início da prova (até às 09:00). A cerimónia de entrega de prémios (Geral M/F, Seniores, M40/F40, M50/F50 e equipa mais numerosa) realiza-se às 14:00."
+    },
+    {
+      "question": "Quem é a entidade organizadora do 7º Trail Cabeça Aldeia Natal 2026?",
+      "answer": "A prova é organizada pela Associação de Compartes da Aldeia de Cabeça e pelo Município de Seia, revertendo as receitas para a limpeza de caminhos e plantação de árvores autóctones nos baldios locais."
+    }
+  ],
   "short_description": "O 7º Trail Cabeça Aldeia Natal 2026 realiza-se a 27 de dezembro em Cabeça, Seia. Prova de trail de 15 km na Serra da Estrela. Consulta regulamento e inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-cabeca-aldeia-natal.webp",
   "images": [
@@ -38,6 +60,20 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/9945/6aa3d452ce883_Regulamento.pdf",
   "modified_at": "2026-11-11T07:44:54+00:00",
+  "subevents": [
+    {
+      "name": "Trail 15 km",
+      "date": "2026-12-27",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Preço Único (até 21/12)",
+          "price": "15.00 €",
+          "until": "2026-12-21"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.3205407,
     "longitude": -7.7316524

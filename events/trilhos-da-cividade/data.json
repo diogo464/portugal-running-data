@@ -1,0 +1,115 @@
+{
+  "id": 53190,
+  "slug": "trilhos-da-cividade",
+  "url": "https://www.portugalrunning.com/eventos/trilhos-da-cividade/",
+  "title": "Trilhos da Cividade 2026",
+  "date": "2026-10-25",
+  "date_start": "2026-10-25",
+  "date_end": null,
+  "description": "Os Trilhos da Cividade 2026 (4ª edição) convidam os amantes do desporto na natureza a explorar o valioso património arqueológico e florestal do concelho de Vila do Conde no domingo, 25 de outubro de 2026. Com concentração, partida e chegada instaladas no histórico Largo de Santana, na freguesia de Bagunte, o evento percorre os trilhos envolventes à célebre Cividade de Bagunte, um dos maiores povoados castrejos do noroeste da Península Ibérica.\n\nCom percursos concebidos para proporcionar desafio e beleza paisagística, o programa integra o Trail Longo de 18 km (com cerca de 600 m D+), o Trail Curto de 12 km (com cerca de 400 m D+) e uma participativa Caminhada de 8 km. Todos os trajetos encontram-se rigorosamente balizados e oferecem cronometragem eletrónica, postos de abastecimento sem recurso a copos descartáveis, kit com medalha finisher e t-shirt técnica oficial.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida dos Trilhos da Cividade 2026?",
+      "answer": "A 4ª edição realiza-se no domingo, 25 de outubro de 2026, com início no Largo de Santana, na freguesia de Bagunte, concelho de Vila do Conde."
+    },
+    {
+      "question": "Quais são as distâncias e os horários das provas?",
+      "answer": "O Trail Longo (18 km) arranca às 09:00, enquanto o Trail Curto (12 km) e a Caminhada (8 km) partem ambos às 09:15."
+    },
+    {
+      "question": "Quais são os valores de inscrição?",
+      "answer": "As inscrições têm o custo de 15,00 € no Trail Longo de 18 km, 11,00 € no Trail Curto de 12 km e 10,00 € na Caminhada de 8 km até ao encerramento a 18 de outubro."
+    },
+    {
+      "question": "O que inclui o kit de participante?",
+      "answer": "O kit inclui t-shirt técnica comemorativa, medalha de finisher, dorsal oficial, seguro desportivo, abastecimentos no percurso e cronometragem eletrónica por chip."
+    },
+    {
+      "question": "Qual é o material obrigatório nas provas de trail?",
+      "answer": "É obrigatório que cada atleta transporte telemóvel operacional e copo reutilizável ou equivalente, dado que a organização não disponibiliza copos nos postos de abastecimento."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trilhos da Cividade 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trilhos-da-cividade.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trilhos-da-cividade.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Comissão Trilhos da Cividade e Junta de Freguesia de Bagunte",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Largo de Santana, Bagunte, Vila do Conde",
+    "street_address": null,
+    "locality": "Vila do Conde",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/trilhos-da-cividade-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/trilhos-da-cividade-2026",
+  "regulations_url": "https://stopandgo.net/storage/events/trilhos-da-cividade-2026/regulamento_pt_1783437327.pdf",
+  "modified_at": "2026-10-26T09:17:21+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo",
+      "date": "2026-10-25",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "15.00 € (18/10/2026)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "600 m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto",
+      "date": "2026-10-25",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "11.00 € (18/10/2026)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "400 m D+"
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-10-25",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "10.00 € (18/10/2026)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "100 m D+"
+      ]
+    }
+  ]
+}

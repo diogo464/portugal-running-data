@@ -1,0 +1,88 @@
+{
+  "id": 53139,
+  "slug": "corrida-outubro-rosa",
+  "url": "https://www.portugalrunning.com/eventos/corrida-outubro-rosa/",
+  "title": "Corrida Outubro Rosa 2026",
+  "date": "2026-10-10",
+  "date_start": "2026-10-10",
+  "date_end": null,
+  "description": "A Corrida Outubro Rosa 2026 (1ª edição) realiza-se no sábado, 10 de outubro de 2026, tendo como palco as artérias emblemáticas da cidade de Coimbra, com concentração, partida e meta instaladas no Estádio Universitário de Coimbra. Promovida pela Liga Portuguesa Contra o Cancro – Núcleo Regional do Centro, esta iniciativa pioneira alia a corrida de estrada à sensibilização para a prevenção do cancro da mama, incentivando a prática desportiva e estilos de vida saudáveis.\n\nCom um percurso oficial de 10 km pelas margens do rio Mondego e pelo centro histórico da cidade, a partida arranca às 17h00 organizada por caixas de ritmo (Sub45, Sub55 e +55) e cronometragem eletrónica por chip. O kit de atleta contempla camisola técnica de manga curta rosa oficial, medalha comemorativa de finalista à chegada, saco com lembranças e seguro desportivo, com limite fixado em 2.000 participantes.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida Outubro Rosa 2026?",
+      "answer": "A prova realiza-se no sábado, 10 de outubro de 2026, às 17h00, com partida e chegada no Estádio Universitário de Coimbra, em Santa Clara."
+    },
+    {
+      "question": "Quais são as distâncias e o tempo limite de prova?",
+      "answer": "O evento contempla uma corrida oficial de 10 km em piso de asfalto, com um tempo limite de 2 horas (encerramento de controlo e trânsito às 19h00)."
+    },
+    {
+      "question": "Como está estruturada a partida?",
+      "answer": "A partida é organizada por vagas e caixas de ritmo: Box A (Sub45, com comprovativo de tempo obrigatório), Box B (Sub55) e Box C (+55 minutos)."
+    },
+    {
+      "question": "O que inclui o kit de participante?",
+      "answer": "Inclui camisola técnica de manga curta rosa oficial, dorsal personalizado com chip descartável de cronometragem, medalha de finalista e abastecimentos."
+    },
+    {
+      "question": "Onde e até quando posso fazer a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem até 27 de setembro de 2026 (limitadas a 2.000 vagas) na plataforma da Lap2Go e no site da Liga Portuguesa Contra o Cancro."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações da Corrida Outubro Rosa 2026 (10 km e 5 km), realizada a 10 de outubro. Vê todos os tempos, pódios e fotos!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-outubro-rosa.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-outubro-rosa.webp"
+  ],
+  "categories": [
+    "10k",
+    "run"
+  ],
+  "category_slugs": [
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Liga Portuguesa Contra o Cancro - Núcleo Regional do Centro",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Estádio Universitário de Coimbra, Santa Clara",
+    "street_address": null,
+    "locality": "Coimbra",
+    "region": "Coimbra",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/corrida-outubro-rosa-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/corrida-outubro-rosa-2026",
+  "regulations_url": "https://s3.lap2go.com/events/2026/corrida-outubro-rosa/Regulamento-corrida-outubro-rosa-2026_Rev20260909-min.pdf",
+  "modified_at": "2026-10-07T10:34:43+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 Km",
+      "date": "2026-10-10",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12.00 €",
+          "until": "2026-08-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13.00 €",
+          "until": "2026-09-15"
+        },
+        {
+          "name": "Fase 3",
+          "price": "15.00 €",
+          "until": "2026-09-27"
+        }
+      ]
+    }
+  ]
+}

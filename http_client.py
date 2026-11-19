@@ -116,7 +116,15 @@ class HttpClient:
     def __exit__(self, *args):
         self.close()
 
-    def open(self, request: Request, timeout=30):
+    def open(self, request: Request, timeout=30, *, redirect_cookies=False):
+        # A cookie jar is private to one redirect chain, never another download.
+        self.session.cookies.clear()
+        try:
+            return self._open(request, timeout, redirect_cookies)
+        finally:
+            self.session.cookies.clear()
+
+    def _open(self, request: Request, timeout, redirect_cookies):
         url = validate_url(request.full_url)
         if request.get_method() != "GET" or request.data is not None:
             raise ValueError("Only GET requests without a body are supported")
@@ -132,7 +140,8 @@ class HttpClient:
             if delay > 0:
                 time.sleep(delay)
             self.next_request_at = time.monotonic() + self.interval
-            self.session.cookies.clear()
+            if not redirect_cookies:
+                self.session.cookies.clear()
             self.requests += 1
             try:
                 response = self.session.get(url, headers=headers, timeout=timeout, stream=True, allow_redirects=False)
@@ -148,6 +157,7 @@ class HttpClient:
                 raise TransportError("Too many HTTP redirects")
             next_url = validate_url(urljoin(url, location))
             if urlsplit(next_url)[:2] != urlsplit(url)[:2]:
+                self.session.cookies.clear()  # Also discard wide Domain cookies on origin change.
                 headers = {key: value for key, value in headers.items() if key.lower() not in {"authorization", "cookie"}}
             url = next_url
         raise AssertionError("Unreachable redirect loop")
@@ -171,13 +181,13 @@ def run_network_cli(command):
         return command()
 
 
-def open_url(request: Request, timeout=30):
+def open_url(request: Request, timeout=30, *, redirect_cookies=False):
     client = ACTIVE_CLIENT.get()
     if client is not None:
-        return client.open(request, timeout=timeout)
+        return client.open(request, timeout=timeout, redirect_cookies=redirect_cookies)
     client = HttpClient(proxy=os.environ.get(PROXY_ENV))
     try:
-        response = client.open(request, timeout=timeout)
+        response = client.open(request, timeout=timeout, redirect_cookies=redirect_cookies)
         response.owner = client
         return response
     except BaseException:

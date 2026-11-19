@@ -7,6 +7,28 @@
   "date_start": "2026-12-18",
   "date_end": "2026-12-18",
   "description": "O 12ª Corrida São Silvestre da Golegã 2026 realiza-se na noite de sexta-feira, 18 de dezembro de 2026, com partidas e chegadas junto ao emblemático Pórtico de Entrada da Vila da Golegã, na Rua Diogo Boitacas, concelho da Golegã, distrito de Santarém. Organizada pela Câmara Municipal da Golegã através da sua Subunidade Orgânica de Desporto, a clássica ribatejana reúne a corrida principal de 10 km (com partida às 21:00) e a 9ª Caminhada de 5 km (com início às 21:15, após a passagem dos primeiros atletas).\n\nOs percursos de 10 000 metros e 5 000 metros desenrolam-se nas artérias urbanas e planas da Capital do Cavalo, devidamente sinalizadas e acompanhadas pelas forças de segurança, com um tempo limite global de 1 hora e 30 minutos. A prova competitiva dispõe de cronometragem eletrónica por chip, escalões etários oficiais da Federação Portuguesa de Atletismo (Juniores a Veteranos M70+/F65+) e abastecimento líquido aos 5 km, culminando com abastecimento de água e fruta na meta.\n\nLimitada a 1000 participantes (800 vagas na corrida e 200 na caminhada), a prova distribui um aliciante quadro de prémios monetários aos cinco primeiros da geral masculina e feminina (400 €, 250 €, 100 €, 75 € e 50 €), um prémio de 200 € para a equipa com mais atletas finalistas e distinções especiais para atletas e clubes residentes no concelho. Todos os inscritos têm direito a t-shirt técnica (tamanhos S a XL), dorsal, seguro e banhos nas Piscinas Municipais da Golegã. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 12ª Corrida São Silvestre da Golegã 2026?",
+      "answer": "A 12ª Corrida São Silvestre da Golegã realiza-se na sexta-feira, 18 de dezembro de 2026, com partidas e chegadas junto ao Pórtico de Entrada da Vila da Golegã, na Rua Diogo Boitacas (concelho da Golegã, distrito de Santarém)."
+    },
+    {
+      "question": "Quais são os horários de partida e o tempo limite das provas?",
+      "answer": "A concentração dos atletas ocorre 20 minutos antes da partida junto ao Pórtico de Entrada. A Corrida de 10 km parte às 21:00 e a 9ª Caminhada de 5 km inicia-se às 21:15 (após a passagem dos primeiros atletas), com duração máxima de 1 hora e 30 minutos e entrega de prémios a partir das 21:45."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "As inscrições encerram a 14 de dezembro (limitadas a 800 atletas na corrida e 200 na caminhada) e dividem-se em 3 fases: até 15 de setembro custam 6,00 € (Corrida 10 km) e 4,00 € (Caminhada 5 km); de 16 de setembro a 31 de outubro custam 7,00 € e 5,00 €; e a partir de 1 de novembro fixam-se em 9,00 € (Corrida) e 6,00 € (Caminhada)."
+    },
+    {
+      "question": "Que prémios monetários e coletivos são atribuídos na corrida?",
+      "answer": "São atribuídos prémios monetários aos 5 primeiros da Geral Masculina e Feminina (1º 400 €, 2º 250 €, 3º 100 €, 4º 75 € e 5º 50 €), além de 200 € para a equipa com mais atletas inscritos que concluam a corrida, troféus por escalão (Juniores a M70+/F65+) e prémios especiais para atletas e equipas do concelho da Golegã."
+    },
+    {
+      "question": "Onde funciona o secretariado e onde estão disponíveis os balneários?",
+      "answer": "O levantamento de dorsais e kits (t-shirt S a XL, dorsal e ofertas) decorre nos dias 15 e 16 de dezembro (09:00–13:30 e 15:00–21:00) na receção das Piscinas Municipais da Golegã e no dia da prova (18 de dezembro, das 10:00 às 20:30) no Salão de Exposição. Os balneários e duches funcionam nas Piscinas Municipais da Golegã a partir das 20:00."
+    }
+  ],
   "short_description": "A 12ª Corrida São Silvestre da Golegã 2026 realiza-se a 18 de dezembro na Golegã, Santarém. Corrida de 10 km às 21h00 e caminhada de 5 km. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-golega.webp",
   "images": [
@@ -44,6 +66,68 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/uc?export=download&id=1XY1Iep8yUYOmBImB0ZHzsblHFONRB_Fs",
   "modified_at": "2026-11-11T07:43:41+00:00",
+  "subevents": [
+    {
+      "name": "12ª Corrida São Silvestre 10 Km",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "6,00 €",
+          "until": "2026-09-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "7,00 €",
+          "after": "2026-09-16",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "9,00 €",
+          "after": "2026-11-01",
+          "until": "2026-12-14",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 1 hora e 30 minutos",
+        "💧 Abastecimentos: 5 km (água) e meta (água e fruta)"
+      ]
+    },
+    {
+      "name": "9ª Caminhada São Silvestre 5 Km",
+      "date": "2026-12-18",
+      "time": "21:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "4,00 €",
+          "until": "2026-09-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "5,00 €",
+          "after": "2026-09-16",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "6,00 €",
+          "after": "2026-11-01",
+          "until": "2026-12-14",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 1 hora e 30 minutos",
+        "💧 Abastecimentos: Meta (água e fruta)"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.4047966,
     "longitude": -8.4880572

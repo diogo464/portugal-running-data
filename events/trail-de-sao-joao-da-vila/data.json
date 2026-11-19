@@ -7,6 +7,32 @@
   "date_start": "2027-06-05",
   "date_end": "2027-06-05",
   "description": "O Trail de São João da Vila 2027 realiza-se no dia 5 de Junho de 2027 (Sábado), com partida agendada para as 07:00 em Vila Franca do Campo, Acores, no concelho de Vila Franca do Campo, distrito de Acores.\n\nA edição deste ano disponibiliza desafios competitivos variados como o TSJV Trail (35.9 km), TSJV Trail Sprint (20 km), o Mini Trail (12.1 km) e ainda uma vertente lúdica de Caminhada de 5.1 km. O traçado cruza locais emblemáticos como a Lagoa do Congro e o Pico do Vento, oferecendo total apoio aos participantes com abastecimentos, cronometragem eletrónica e acompanhamento médico.\n\nA realização está a cargo de Clube Desportivo de Vila Franca com a colaboração com o Município de Vila Franca, com o compromisso de assegurar uma experiência desportiva segura, rigorosa e festiva para todos os atletas, caminheiros e acompanhantes presentes.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail de São João da Vila 2027?",
+      "answer": "O evento realiza-se no dia 5 de Junho de 2027 (Sábado) com partida marcada para as 07:00, em Vila Franca do Campo, Acores, no concelho de Vila Franca do Campo, Acores."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no Trail de São João da Vila 2027?",
+      "answer": "O programa inclui os percursos oficiais de 35.9 km, 20 km e 12 km."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial em https://lap2go.com/pt/event/trail-sao-joao-da-vila-2027."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A organização técnica e logística está a cargo de Clube Desportivo de Vila Franca com a colaboração com o Município de Vila Franca."
+    },
+    {
+      "question": "O que inclui a inscrição e que serviços estão disponíveis?",
+      "answer": "A inscrição assegura dorsal oficial, seguro desportivo, abastecimentos ao longo do percurso e na meta, apoio médico e medalha ou lembrança de participação a todos os finalistas."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento oficial detalhado e informações de percurso podem ser consultados através da ligação oficial de regulamento: https://lap2go.com/pt/event/trail-sao-joao-da-vila-2027/regulamento.html."
+    }
+  ],
   "short_description": "Trail de São João da Vila 2027 realiza-se a 5 de Junho de 2027 em Vila Franca do Campo. Percursos de 35.9 km, 20 km e 12 km. Inscrições abertas e regulamento!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-de-sao-joao-da-vila.webp",
   "images": [
@@ -41,6 +67,32 @@
   "results_url": null,
   "regulations_url": "https://lap2go.com/pt/event/trail-sao-joao-da-vila-2027/regulamento.html",
   "modified_at": "2026-11-11T07:55:42+00:00",
+  "subevents": [
+    {
+      "name": "TSJV Trail",
+      "date": "2027-06-05",
+      "time": "07:00",
+      "pricing": []
+    },
+    {
+      "name": "TSJV Trail Sprint",
+      "date": "2027-06-05",
+      "time": "09:30",
+      "pricing": []
+    },
+    {
+      "name": "TSJV Mini Trail",
+      "date": "2027-06-05",
+      "time": "10:30",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada",
+      "date": "2027-06-05",
+      "time": "10:30",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 37.7156417,
     "longitude": -25.4344536

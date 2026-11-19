@@ -7,6 +7,28 @@
   "date_start": "2026-12-20",
   "date_end": "2026-12-20",
   "description": "A São Silvestre de Mortágua 2026 (7ª edição) realiza-se no dia 20 de dezembro de 2026 (domingo), a partir das 17h00, com partida e chegada na Praça do Município de Mortágua, no concelho de Mortágua, distrito de Viseu. Organizada pela Câmara Municipal de Mortágua, a prova destaca-se pelo seu caráter inclusivo (com pódios dedicados para paratletas) e solidário, revertendo a totalidade do valor das inscrições a favor do Agrupamento 1241 — Mortágua do Corpo Nacional de Escutas (CNE).\n\nO programa desportivo decorre num circuito urbano misto de alcatrão e calçada (tempo limite de 2 horas) e inicia-se com a São Silvestre Kids Race: 300 m às 17h00 (nascidos entre 2017 e 2020) e 600 m às 17h05 (nascidos entre 2014 e 2016). Às 17h30 parte a Corrida de 10 km (2 voltas), seguida às 17h35 pela Corrida de 5 km (1 volta, cronometrada) e pela Caminhada de 5 km.\n\nAs inscrições estão limitadas a 700 participantes (abertas de 9 de novembro a 13 de dezembro de 2026) com um custo solidário de 5,00 € para as provas de 10 km, 5 km e caminhada (gratuitas na Kids Race e para paratletas), incluindo t-shirt técnica, dorsal, medalha, abastecimentos, seguro e banhos no Pavilhão Municipal. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre de Mortágua 2026?",
+      "answer": "A 7ª edição da São Silvestre de Mortágua realiza-se no domingo, 20 de dezembro de 2026, a partir das 17h00, com partida e meta na Praça do Município de Mortágua (distrito de Viseu)."
+    },
+    {
+      "question": "Quais são os horários de partida de cada distância?",
+      "answer": "A Kids Race 300 m parte às 17h00 e a Kids Race 600 m às 17h05. A Corrida de 10 km parte às 17h30 e tanto a Corrida de 5 km como a Caminhada de 5 km arrancam às 17h35, com entrega de prémios às 19h00."
+    },
+    {
+      "question": "Qual é o preço de inscrição e qual é a causa solidária apoiada?",
+      "answer": "As inscrições decorrem de 9 de novembro a 13 de dezembro de 2026 (limite de 700 vagas) e têm o valor único de 5,00 € para a Corrida 10 km, Corrida 5 km e Caminhada 5 km (sendo gratuitas para a Kids Race e paratletas). A receita reverte integralmente para o Agrupamento 1241 – Mortágua do CNE."
+    },
+    {
+      "question": "Onde e quando posso levantar o kit do atleta?",
+      "answer": "O kit (t-shirt técnica, dorsal e chip nas corridas de 5 km e 10 km) pode ser levantado na sexta-feira, 18 de dezembro (10h00–12h30 e 14h30–20h00), nas Piscinas Municipais de Mortágua, ou no domingo, 20 de dezembro (10h00–12h00 e 14h00–16h00), na Câmara Municipal de Mortágua."
+    },
+    {
+      "question": "Onde posso consultar as normas oficiais da prova?",
+      "answer": "O documento PDF com as Normas de Funcionamento Desportivo da São Silvestre de Mortágua e Kids Race 2026 está disponível para consulta direta no botão de regulamento desta página."
+    }
+  ],
   "short_description": "A 7ª São Silvestre de Mortágua 2026 realiza-se a 20 de dezembro na Praça do Município, com Corridas de 10 km e 5 km, Caminhada e Kids Race. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-sao-silvestre-mortagua.webp",
   "images": [
@@ -46,6 +68,73 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/sao-silvestre-de-mortagua-2026/regulamento_pt_1793633190.pdf",
   "modified_at": "2026-11-13T18:35:59+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre de Mortágua 10 km (Geral e Paratletas)",
+      "date": "2026-12-20",
+      "time": "17:30",
+      "pricing": [
+        {
+          "name": "Inscrição Solidária (9 de novembro a 13 de dezembro)",
+          "price": "5,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida São Silvestre de Mortágua 5 km (Geral e Paratletas)",
+      "date": "2026-12-20",
+      "time": "17:35",
+      "pricing": [
+        {
+          "name": "Inscrição Solidária (9 de novembro a 13 de dezembro)",
+          "price": "5,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Solidária 5 km",
+      "date": "2026-12-20",
+      "time": "17:35",
+      "pricing": [
+        {
+          "name": "Inscrição Solidária (9 de novembro a 13 de dezembro)",
+          "price": "5,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Kids Race 600 m (Nascidos 2014 a 2016)",
+      "date": "2026-12-20",
+      "time": "17:05",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuita",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Kids Race 300 m (Nascidos 2017 a 2020)",
+      "date": "2026-12-20",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuita",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.3973431,
     "longitude": -8.2284582

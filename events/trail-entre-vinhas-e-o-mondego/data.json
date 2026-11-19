@@ -7,6 +7,32 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O 1º Trail entre Vinhas e o Mondego 2026 realiza-se no dia 15 de Novembro de 2026 (Domingo), com partidas a partir das 09:00 em Vila Nova de Tazem, no concelho de Gouveia, distrito da Guarda. A prova convida os atletas a percorrer caminhos rurais, vinhedos e as margens do rio Mondego num ambiente desportivo e festivo.\n\nO programa contempla a prova competitiva de Trail Curto de 16 km (partida às 09:00) e uma Caminhada de 8 km (partida às 09:30), ambas com almoço convívio incluído. A organização disponibiliza abastecimentos regulares, cronometragem eletrónica de tempos, oferta de meias técnicas e seguro desportivo.\n\nA realização está a cargo do CCD de Vila Nova de Tazem em parceria com a Junta de Freguesia de Vila Nova de Tazem, com o compromisso de assegurar uma experiência desportiva segura e acolhedora para todos os participantes.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 1º Trail entre Vinhas e o Mondego 2026?",
+      "answer": "O evento realiza-se no dia 15 de Novembro de 2026 (Domingo) em Vila Nova de Tazem, no concelho de Gouveia, Guarda, com partida às 09:00 para o Trail e às 09:30 para a Caminhada."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no 1º Trail entre Vinhas e o Mondego 2026?",
+      "answer": "O programa inclui a prova de Trail Curto com 16 km e a Caminhada com 8 km."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial em https://acorrer.pt/eventos/1-trail-entre-vinhas-e-o-mondego."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A organização está a cargo do CCD de Vila Nova de Tazem em parceria com a Junta de Freguesia de Vila Nova de Tazem."
+    },
+    {
+      "question": "O que inclui a inscrição e que serviços estão disponíveis?",
+      "answer": "A inscrição assegura dorsal oficial, seguro desportivo, abastecimentos ao longo do percurso e na meta, almoço convívio e oferta de meias técnicas exclusivas."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento oficial detalhado pode ser consultado através da ligação oficial disponibilizada nesta página."
+    }
+  ],
   "short_description": "Guia oficial do 1º Trail entre Vinhas e o Mondego 2026 a 15 de novembro de 2026. Consulta os percursos, horários, regulamento e inscrições oficiais abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-entre-vinhas-e-o-mondego-1.webp",
   "images": [
@@ -40,6 +66,34 @@
   "results_url": "https://acorrer.pt/eventos/1-trail-entre-vinhas-e-o-mondego",
   "regulations_url": "https://assets.acorrer.pt/media/10005/6ab38c06192ed_Regulamento.pdf",
   "modified_at": "2026-11-12T06:19:08+00:00",
+  "subevents": [
+    {
+      "name": "1º Trail entre Vinhas e o Mondego 2026 – Trail 16 km",
+      "date": "2026-11-15",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "14.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "1º Trail entre Vinhas e o Mondego 2026 – Caminhada 8 km",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "10.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.5094432,
     "longitude": -7.7090854

@@ -7,6 +7,28 @@
   "date_start": "2027-09-26",
   "date_end": "2027-09-26",
   "description": "A Maratona de Varsóvia 2027 (49ª edição da histórica Maraton Warszawski, disputada ininterruptamente desde 1979) realiza-se no domingo, 26 de setembro de 2027, com partida oficial às 09:00 na capital da Polónia, Varsóvia. Integrada no prestigiado circuito European Marathon Classics, a competição principal percorre os 42,195 km num traçado oficial homologado pela Federação Polaca de Atletismo (PZLA) e pela World Athletics, com encerramento da linha de partida após cerca de 20 minutos e tempo limite global de 6 horas e 30 minutos.\n\nReconhecida pela atmosfera vibrante no centro moderno junto ao Palácio da Cultura e da Ciência, pelas avenidas largas e pela travessia panorâmica do rio Vístula, a prova organiza os corredores por blocos horários de partida de acordo com o tempo previsto (editável até 16 de agosto de 2027; tempos abaixo das 3h00 podem requerer comprovativo oficial) e estabelece cortes intermédios às 3h15 na meia maratona, 4h45 aos 30 km, 5h30 aos 35 km e 6h15 aos 40 km. Se tens como objetivo estrear-te ou bater o teu recorde pessoal nos 42,195 km no início do outono europeu, prepara a prova com o nosso treinador de corrida online, estrutura os ciclos com um plano de treino de maratona, calcula os parciais na tabela de paces de maratona e consulta mais desafios em corridas em setembro e no calendário de maratonas.\n\nA organização pertence à Fundacja „Maraton Warszawski”, que disponibiliza 15 000 dorsais para a 49ª edição: 14 000 lugares na via tradicional e 1000 lugares através do programa solidário #BiegamDobrze (#IRUNWELL). As inscrições para a maratona de 2027 já estão abertas em rejestracja.maratonwarszawski.com, com taxas internacionais escalonadas em 75 € até 31 de dezembro de 2026, 88 € até 28 de fevereiro de 2027, 100 € até 31 de maio de 2027 e 125 € a partir de 1 de junho de 2027 (com 25% de desconto sénior para atletas nascidos até 28 de setembro de 1960; as inscrições da corrida paralela de 10 km abrem numa fase posterior em 2027).",
+  "faq": [
+    {
+      "question": "Quando se realiza a 49ª Maratona de Varsóvia 2027 e a que horas é a partida?",
+      "answer": "A 49ª edição da Maratona de Varsóvia realiza-se no domingo, 26 de setembro de 2027, em Varsóvia (Polónia), com tiro de partida às 09:00 da manhã e encerramento da zona de partida cerca de 20 minutos depois."
+    },
+    {
+      "question": "Quais são os preços de inscrição em euros para atletas internacionais em 2027?",
+      "answer": "De acordo com a Secção VII.3 do Regulamento Oficial da 49ª edição, a inscrição base para residentes fora da Polónia custa 75 € até 31 de dezembro de 2026, 88 € até 28 de fevereiro de 2027, 100 € até 31 de maio de 2027 e 125 € de 1 de junho até 25 de setembro de 2027 (opções extra como t-shirt técnica por 33 € ou gravação de medalha por 7 € são opcionais)."
+    },
+    {
+      "question": "Qual é o tempo limite e os cortes horários da Maratona de Varsóvia 2027?",
+      "answer": "O tempo limite oficial é de 6 horas e 30 minutos a contar do tiro de partida, com pontos de corte intermédios às 3h15 à passagem da meia maratona (21,1 km), 4h45 aos 30 km, 5h30 aos 35 km e 6h15 aos 40 km."
+    },
+    {
+      "question": "Qual é o limite de participantes e como funciona a inscrição solidária?",
+      "answer": "A lotação total da 49ª Maratona de Varsóvia é de 15 000 participantes: 14 000 dorsais por inscrição direta tradicional (até 25 de setembro de 2027 às 19:00) e 1000 dorsais reservados à via solidária #BiegamDobrze (#IRUNWELL), aberta até 16 de agosto de 2027."
+    },
+    {
+      "question": "Como funciona o levantamento do dorsal na Maratona de Varsóvia?",
+      "answer": "O levantamento do dorsal (com chip integrado no peitoral) realiza-se no Secretariado Oficial (Race Office) mediante apresentação de documento de identificação com fotografia e código QR enviado por email e SMS na véspera da abertura, podendo também ser levantado por terceiro autorizado com o código QR e cópia/fotografia do documento de identificação."
+    }
+  ],
   "short_description": "A 49ª Maratona de Varsóvia 2027 realiza-se a 26 de setembro na Polónia: 42,195 km homologados World Athletics e inscrições abertas desde 75 €. Garante dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-maratona-de-varsovia-2027.webp",
   "images": [
@@ -40,6 +62,39 @@
   "results_url": null,
   "regulations_url": "https://maratonwarszawski.com/wp-content/uploads/2026/09/Regulations_49-Warsaw-Marathon-1.pdf",
   "modified_at": "2026-11-14T08:11:56+00:00",
+  "subevents": [
+    {
+      "name": "49ª Maratona de Varsóvia (49th Warsaw Marathon) (42,195 km)",
+      "date": "2027-09-26",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Lote Atual (Atletas Internacionais)",
+          "price": "75 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Seguinte Lote",
+          "price": "88 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Primavera",
+          "price": "100 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase Final",
+          "price": "125 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 52.2296756,
     "longitude": 21.0122287

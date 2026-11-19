@@ -7,6 +7,28 @@
   "date_start": "2026-10-10",
   "date_end": "2026-10-10",
   "description": "A EDP Maratona de Lisboa 2026 realiza-se a 10 e 11 de Outubro de 2026, consagrada como uma das provas mais emblemáticas e deslumbrantes do panorama desportivo internacional. Integrando o prestigiado circuito European Marathon Classics e distinguida com o selo World Athletics Gold Label, a mítica prova de 42,195 km arranca no Sábado, 10 de Outubro, às 08:00 na Estrada N6-7 em Carcavelos (Cascais), diante da NOVA SBE, percorrendo a costa atlântica e a margem do Rio Tejo rumo à consagração monumental na Praça do Comércio em Lisboa.\n\nSob a organização de excelência do Maratona Clube de Portugal, o grande fim de semana desportivo acolhe mais de 30.000 atletas de todo o mundo. O programa integra a corrida jovem EDP New Generation no sábado à tarde e, no Domingo, 11 de Outubro, às 09:20, a espetacular Hyundai Meia Maratona (21,097 km) e a EDP 8K, com a inesquecível travessia pedonal da Ponte Vasco da Gama até ao coração da capital.\n\nPlaneia os teus ritmos de passagem aos 42,195 km na Tabela de Paces de Corrida e compara todas as datas nacionais e internacionais no Calendário de Maratonas em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data e de onde parte a EDP Maratona de Lisboa 2026?",
+      "answer": "A EDP Maratona de Lisboa realiza-se no Sábado, 10 de Outubro de 2026, com partida às 08:00 na Estrada N6-7 em Carcavelos (junto à NOVA School of Business & Economics) e meta na Praça do Comércio, em Lisboa."
+    },
+    {
+      "question": "Quando e onde se realizam a Hyundai Meia Maratona e a EDP 8K?",
+      "answer": "A Hyundai Meia Maratona (21,097 km) e a EDP 8K realizam-se no Domingo, 11 de Outubro de 2026, com partida simultânea às 09:20 na Ponte Vasco da Gama e chegada à Praça do Comércio."
+    },
+    {
+      "question": "Qual é o limite de tempo regulamentar da Maratona?",
+      "answer": "O limite máximo de tempo para completar os 42,195 km da Maratona de Lisboa é de 6 horas a contar do tiro de partida oficial."
+    },
+    {
+      "question": "Como funciona o transporte gratuito para a partida em Carcavelos?",
+      "answer": "A organização disponibiliza viagens gratuitas nos comboios da CP (Linha de Cascais) entre o Cais do Sodré e a estação de Carcavelos (a cerca de 1 km da partida), mediante a simples apresentação do dorsal oficial."
+    },
+    {
+      "question": "Onde se realiza o levantamento do kit de atleta e dos dorsais?",
+      "answer": "A entrega dos dorsais e t-shirts oficiais decorre na Sport Expo, na FIL (Feira Internacional de Lisboa – Parque das Nações), na quinta e sexta-feira, 8 e 9 de Outubro, entre as 10:00 e as 20:00."
+    }
+  ],
   "short_description": "Consulta os resultados da EDP Maratona de Lisboa 2026: pódios de 42,2K, tempos dos 8.022 atletas finalistas e classificações completas no Portugal Running!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-maratona-de-lisboa.webp",
   "images": [
@@ -44,6 +66,60 @@
   "results_url": "https://www.portugalrunning.com/resultados-maratona-de-lisboa-2026/",
   "regulations_url": "https://maratonaclubedeportugal.com/wp-content/uploads/Regulamento-EDP-Maratona-Lisboa-Out2026-PT.pdf",
   "modified_at": "2026-11-13T22:28:14+00:00",
+  "subevents": [
+    {
+      "name": "EDP Maratona de Lisboa",
+      "date": "2026-10-10",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 2.000 inscritos)",
+          "price": "70.00 € (Primeiros 2.000)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (2.001 a 5.000)",
+          "price": "95.00 € (Até 5.000 inscritos)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (a partir de 5.000)",
+          "price": "130.00 € (Até esgotar)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "Percurso Plano / Marginal Costeira"
+      ]
+    },
+    {
+      "name": "EDP New Generation",
+      "date": "2026-10-10",
+      "time": "16:00",
+      "pricing": []
+    },
+    {
+      "name": "Hyundai Meia Maratona",
+      "date": "2026-10-11",
+      "time": "09:20",
+      "pricing": [],
+      "schedule_notes": [
+        "Partida na Ponte Vasco da Gama"
+      ]
+    },
+    {
+      "name": "EDP 8K",
+      "date": "2026-10-11",
+      "time": "09:20",
+      "pricing": [],
+      "schedule_notes": [
+        "Partida na Ponte Vasco da Gama"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7866404,
     "longitude": -9.0962667

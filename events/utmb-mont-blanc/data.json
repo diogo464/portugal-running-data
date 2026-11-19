@@ -1,0 +1,133 @@
+{
+  "id": 68885,
+  "slug": "utmb-mont-blanc",
+  "url": "https://www.portugalrunning.com/eventos/utmb-mont-blanc/",
+  "title": "UTMB Mont-Blanc 2027",
+  "date": "2027-08-23",
+  "date_start": "2027-08-23",
+  "date_end": "2027-08-23",
+  "description": "O UTMB Mont-Blanc 2027 (HOKA UTMB Mont-Blanc) realiza-se de 23 a 29 de agosto de 2027, com epicentro na mítica vila alpina de Chamonix, em França. Considerada a final mundial do circuito UTMB World Series e o ápice absoluto do trail running mundial, a prova reúne a elite planetária e mais de 10.000 atletas de 100 nacionalidades em torno do maciço do Monte Branco, atravessando França, Itália e Suíça.\n\nA semana de competição acolhe as míticas finais mundiais: a prova rainha UTMB (171 km e +10.000m D+) com partida na sexta-feira às 18h00 na Place du Triangle de l’Amitié, a CCC (100 km e +6.100m D+) com início em Courmayeur, e a OCC (55 km e +3.500m D+) a partir de Orsières. O programa inclui ainda os desafios épicos da TDS (145 km), da equipa PTL (300 km) e a explosiva ETC (15 km).\n\nA realização está a cargo do UTMB Group, oferecendo segurança alpina integral, cronometragem por satélite LiveTrail, postos de socorro avançados e a lendária receção de finalistas no arco de Chamonix.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o UTMB Mont-Blanc 2027?",
+      "answer": "O evento realiza-se de 23 a 29 de agosto de 2027, com partida e chegada na Place du Triangle de l’Amitié, no centro de Chamonix, em França."
+    },
+    {
+      "question": "Quais são as principais distâncias em disputa nas finais mundiais?",
+      "answer": "As provas rainha são o UTMB (171 km e +10.000m D+), a CCC (100 km e +6.100m D+) e a OCC (55 km e +3.500m D+), complementadas pela TDS, PTL, MCC, YCC e ETC."
+    },
+    {
+      "question": "Como posso qualificar-me para o sorteio do UTMB Mont-Blanc?",
+      "answer": "A participação requer a acumulação de Running Stones obtidas em provas do circuito UTMB World Series e um UTMB Index válido na categoria pretendida."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento completo e perfis de altimetria estão disponíveis no portal oficial em https://montblanc.utmb.world/."
+    },
+    {
+      "question": "Qual é o tempo limite da prova principal do UTMB?",
+      "answer": "O tempo limite oficial para completar os 171 km e 10.000 metros de desnível positivo é de 46 horas e 30 minutos."
+    }
+  ],
+  "short_description": "O HOKA UTMB Mont-Blanc 2027 realiza-se de 23 a 29 de agosto em Chamonix, França. Consulta as provas UTMB 176 km, CCC, OCC, regulamento e inscrições oficiais!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-utmb-mont-blanc.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-utmb-mont-blanc.webp"
+  ],
+  "categories": [
+    "trail"
+  ],
+  "category_slugs": [
+    "trail",
+    "trail-curto",
+    "trail-endurance",
+    "trail-longo",
+    "trail-ultra"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "UTMB Group",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Chamonix, França",
+    "street_address": "Chamonix",
+    "locality": "França",
+    "region": "França",
+    "country": "FR"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://montblanc.utmb.world/",
+  "results_url": null,
+  "regulations_url": "https://montblanc.utmb.world/races/UTMB",
+  "modified_at": "2026-10-27T14:59:39+00:00",
+  "subevents": [
+    {
+      "name": "UTMB (Final Mundial 100M)",
+      "date": "2027-08-27",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "435.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "CCC (Final Mundial 100K)",
+      "date": "2027-08-27",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "260.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "OCC (Final Mundial 50K)",
+      "date": "2027-08-26",
+      "time": "08:15",
+      "pricing": [
+        {
+          "name": null,
+          "price": "185.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "TDS (Sur les Traces des Ducs de Savoie)",
+      "date": "2027-08-23",
+      "time": "23:59",
+      "pricing": [
+        {
+          "name": null,
+          "price": "310.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "ETC (Experience Trail Courmayeur)",
+      "date": "2027-08-24",
+      "time": "14:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "55.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

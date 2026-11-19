@@ -7,6 +7,28 @@
   "date_start": "2027-02-13",
   "date_end": "2027-02-13",
   "description": "O Trail Costa Norte by ADSP 2027 realiza-se no dia 13 de Fevereiro de 2027 (Sábado), com início marcado para as 09:00 na Ribeira Grande, ilha de São Miguel, nos Açores. A prova percorre a vertente setentrional micaelense, proporcionando uma jornada de corrida em natureza entre falésias atlânticas e trilhos vulcânicos.\n\nO programa desportivo integra três vertentes: TCN Trail Sprint, TCN Mini-Trail e TCN Caminhada. Os percursos desenvolvem-se ao longo da emblemática costa norte do concelho da Ribeira Grande, recortada por ribeiras, moinhos de água, miradouros sobre o Atlântico e a vegetação endémica que liga o litoral às encostas do maciço do Fogo.\n\nA organização está a cargo da ADSP, assegurando a marcação integral dos trilhos e o enquadramento logístico dos atletas na ilha de São Miguel. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Costa Norte by ADSP 2027?",
+      "answer": "A prova realiza-se no sábado, dia 13 de Fevereiro de 2027, com partida agendada para as 09:00 no concelho da Ribeira Grande, ilha de São Miguel, Açores."
+    },
+    {
+      "question": "Quais são as provas e segmentos disponíveis?",
+      "answer": "O programa é composto por três vertentes: TCN Trail Sprint, TCN Mini-Trail e TCN Caminhada."
+    },
+    {
+      "question": "Quais são os valores de inscrição e a data-limite de pagamento?",
+      "answer": "Os valores são de 22,00 € para o TCN Trail Sprint, 17,00 € para o TCN Mini-Trail e 17,00 € para a TCN Caminhada (acompanhantes: 10,00 €), com pagamentos aceites até 8 de fevereiro de 2027 às 23:59."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "O evento é organizado pela ADSP (contacto telefónico oficial: 916 831 044)."
+    },
+    {
+      "question": "Onde posso consultar o regulamento e distâncias exatas?",
+      "answer": "A data (13 de fevereiro de 2027), o horário (09:00), os segmentos e os preços já se encontram confirmados; o regulamento detalhado e os tracks serão disponibilizados pela organização junto ao canal de inscrições."
+    }
+  ],
   "short_description": "O Trail Costa Norte by ADSP 2027 realiza-se a 13 de fevereiro na Ribeira Grande, São Miguel (Açores). Provas Trail Sprint, Mini-Trail e Caminhada. Inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-costa-norte-by-adsp-2026.webp",
   "images": [
@@ -40,6 +62,44 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:46:09+00:00",
+  "subevents": [
+    {
+      "name": "TCN Trail Sprint",
+      "date": "2027-02-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "22,00 €",
+          "until": "2027-02-08"
+        }
+      ]
+    },
+    {
+      "name": "TCN Mini-Trail",
+      "date": "2027-02-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "17,00 €",
+          "until": "2027-02-08"
+        }
+      ]
+    },
+    {
+      "name": "TCN Caminhada",
+      "date": "2027-02-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "17,00 €",
+          "until": "2027-02-08"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 37.8226777,
     "longitude": -25.5238789

@@ -7,6 +7,28 @@
   "date_start": "2027-04-03",
   "date_end": "2027-04-03",
   "description": "A Renascença Meia Maratona de Fátima 2027 (3ª edição) realiza-se nos dias 3 e 4 de abril de 2027 (sábado e domingo), na cidade de Fátima, concelho de Ourém, distrito de Santarém. Com centro de partida e chegada junto ao Posto de Turismo de Fátima, o evento proporciona um fim de semana que alia o atletismo de estrada, a superação pessoal e a identidade espiritual de um dos destinos mais emblemáticos do mundo.\n\nEm pleno planalto da Cova da Iria, na envolvente histórica do Santuário de Fátima e da Capelinha das Aparições, o programa arranca no sábado, 3 de abril, com a tradicional Cerimónia da Bênção das Sapatilhas e a Caminhada não competitiva de 6 km às 17:00. No domingo, 4 de abril, disputam-se as provas competitivas: a Meia Maratona (21,097 km) com partida às 09:15 (organizada por blocos de tempo Sub 1h25, Sub 1h40, Sub 1h50 e +1h50) e a Corrida de 10 km às 09:30.\n\nOrganizada pela Ganhardestak com o apoio institucional do Município de Ourém, a competição tem um limite de 3.000 participantes e garante t-shirt técnica, dorsal com chip, abastecimentos e medalha de finisher a todos os inscritos. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realizam as provas da Renascença Meia Maratona de Fátima 2027?",
+      "answer": "O evento decorre em dois dias junto ao Posto de Turismo de Fátima (concelho de Ourém): no sábado, 3 de abril de 2027, realiza-se a Cerimónia da Bênção das Sapatilhas e a Caminhada de 6 km com partida às 17:00; no domingo, 4 de abril de 2027, parte a Meia Maratona (21,097 km) às 09:15 e a Corrida de 10 km às 09:30."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição?",
+      "answer": "As inscrições estão limitadas a 3.000 vagas (até 30 de março de 2027) em 4 fases: Até 30 de novembro — 17,00 € (21K), 12,00 € (10K) e 10,00 € (Caminhada); de 1 de dezembro a 8 de janeiro — 18,00 €, 13,50 € e 11,00 €; de 9 de janeiro a 15 de março — 19,00 €, 14,50 € e 12,00 €; e de 16 a 30 de março — 22,50 €, 16,00 € e 14,00 €."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento do kit de atleta?",
+      "answer": "O levantamento do dorsal e kit do atleta realiza-se no Hotel Cinquentenário & Conference Center, em Fátima, no sábado, 3 de abril de 2027, das 11:00 às 19:30, e no domingo, 4 de abril de 2027, das 07:30 às 09:00."
+    },
+    {
+      "question": "O que inclui a inscrição e existe serviço de bengaleiro?",
+      "answer": "Todos os participantes têm direito a t-shirt técnica oficial (corte masculino/feminino na Meia Maratona e 10K; unissexo na Caminhada), dorsal com chip (provas competitivas), seguro de acidentes pessoais, abastecimentos e medalha de finisher. Existe serviço opcional de bengaleiro na zona de partida/chegada (08:30 às 13:00) pelo valor de 2,00 € no ato de inscrição."
+    },
+    {
+      "question": "Quais são os tempos limite (cut-off) e blocos de partida da Meia Maratona?",
+      "answer": "O tempo limite é de 3 horas para a Meia Maratona (21,097 km), 1h45 para a Corrida de 10 km e 1h30 para a Caminhada (6 km). A partida dos 21,1 km está organizada em quatro blocos de ritmo: Sub 1h25, Sub 1h40, Sub 1h50 e +1h50."
+    }
+  ],
   "short_description": "A Renascença Meia Maratona de Fátima 2027 realiza-se a 3 e 4 de abril em Fátima, Ourém. Provas de 21 km, 10 km e Caminhada 6 km. Consulta guia e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-de-fatima.webp",
   "images": [
@@ -43,6 +65,119 @@
   "results_url": null,
   "regulations_url": "https://meiamaratonafatima.com/regulamento/",
   "modified_at": "2026-11-11T07:54:09+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona 21,1 km",
+      "date": "2027-04-04",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "17,00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "18,00 €",
+          "after": "2026-12-01",
+          "until": "2027-01-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "19,00 €",
+          "after": "2027-01-09",
+          "until": "2027-03-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "22,50 €",
+          "after": "2027-03-16",
+          "until": "2027-03-30",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 3 horas",
+        "💧 Abastecimentos: Líquidos aos 5 km, 10 km, 15 km, 18 km e meta; sólidos aos 15 km e meta"
+      ]
+    },
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-04-04",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12,00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13,50 €",
+          "after": "2026-12-01",
+          "until": "2027-01-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "14,50 €",
+          "after": "2027-01-09",
+          "until": "2027-03-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "16,00 €",
+          "after": "2027-03-16",
+          "until": "2027-03-30",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 1h45",
+        "💧 Abastecimentos: Abastecimento líquido a meio do percurso e na meta"
+      ]
+    },
+    {
+      "name": "Caminhada 6 km",
+      "date": "2027-04-03",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10,00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "11,00 €",
+          "after": "2026-12-01",
+          "until": "2027-01-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "12,00 €",
+          "after": "2027-01-09",
+          "until": "2027-03-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "14,00 €",
+          "after": "2027-03-16",
+          "until": "2027-03-30",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 1h30",
+        "💧 Abastecimentos: Abastecimento líquido a meio do percurso e na meta"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.6579674,
     "longitude": -8.5713337

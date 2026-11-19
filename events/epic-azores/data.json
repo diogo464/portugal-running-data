@@ -7,6 +7,28 @@
   "date_start": "2026-12-03",
   "date_end": "2026-12-03",
   "description": "O EPIC Azores 2026 (11ª edição do EPIC Trail Run Azores) realiza-se de 3 a 5 de dezembro de 2026 (quinta-feira a sábado) na deslumbrante Ilha de São Miguel, na Região Autónoma dos Açores. Tendo como base logística e meta central o Pavilhão Açor Arena, em Vila Franca do Campo (antiga capital da ilha, fronteira ao icónico Ilhéu de Vila Franca), esta prova de referência atlântica desafia-te num formato linear non-stop por lagoas vulcânicas, floresta laurissilva e arribas costeiras.\n\nOs percursos atravessam cinco concelhos micaelenses — Vila Franca do Campo, Ponta Delgada, Nordeste, Ribeira Grande e Lagoa — passando por cenários naturais únicos como o Pico da Vara e a Lagoa do Fogo. O programa competitivo arranca na quinta-feira (3 de dezembro, às 22:00 nas Portas da Cidade em Ponta Delgada) com as 100 milhas do EPIC 100M (167 km / 9252m D+); prossegue na sexta-feira (4 de dezembro, às 21:00 na Vila do Nordeste) com o EPIC 100K (108 km / 6128m D+); e culmina no sábado (5 de dezembro) com o EPIC 60 (63 km / 2918m D+) às 08:00 na Ribeira Grande, o EPIC 30 (34 km / 1793m D+) às 09:30 em Água de Pau, o EPIC 15 (17 km / 818m D+) às 10:30 na Praia de Água d’Alto, a caminhada EPIC DayWalk às 14:00 e o EPIC Kids (3 km) às 14:30.\n\nOrganizado pelo Epic Trail Azores com orientação técnica da Ansibikers e certificado pela ITRA, UTMB Index, ATRP e Circuito de Trail de São Miguel, o evento garante transporte desde o Pavilhão Açor Arena para os locais de partida, geolocalização GPS nos 167 km e 108 km, abastecimentos Plástico Zero, refeição final, duches e prémio finisher. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quais são as datas e os horários de partida do EPIC Azores 2026?",
+      "answer": "O EPIC Azores 2026 decorre de 3 a 5 de dezembro de 2026: o EPIC 100M (167 km) parte a 3/12 às 22:00 de Ponta Delgada; o EPIC 100K (108 km) parte a 4/12 às 21:00 do Nordeste; e a 5/12 partem o EPIC 60 (08:00, Ribeira Grande), EPIC 30 (09:30, Água de Pau), EPIC 15 (10:30, Praia de Água d’Alto), DayWalk (14:00) e Kids (14:30)."
+    },
+    {
+      "question": "Onde funcionam o secretariado, a meta e os transportes para as partidas?",
+      "answer": "O secretariado (check-in), a meta de todas as distâncias, a Gala de Entrega de Prémios e a partida dos autocarros de transporte dos atletas funcionam no Pavilhão Açor Arena, em Vila Franca do Campo (Ilha de São Miguel, Açores)."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis positivos e tempos limite oficiais?",
+      "answer": "O evento compreende o EPIC 100M (167 km / 9252m D+, limite 45h, 6 pts ITRA), EPIC 100K (108 km / 6128m D+, limite 26h, 5 pts ITRA), EPIC 60 (63 km / 2918m D+, limite 14h, 3 pts ITRA), EPIC 30 (34 km / 1793m D+, limite 9h, 2 pts ITRA), EPIC 15 (17 km / 818m D+, limite 5h), DayWalk e EPIC Kids (3 km / 230m D+)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para 2026?",
+      "answer": "As inscrições dividem-se em 3 fases (até 09/07, até 30/09 e até 25/11/2026): EPIC 100M (120 € / 150 € / 180 €), EPIC 100K (85 € / 100 € / 120 €), EPIC 60 (55 € / 65 € / 75 €), EPIC 30 (30 € / 45 € / 55 €), EPIC 15 e Walk (20 € / 25 € / 30 €) e EPIC Kids (8 € / 8 € / 10 €)."
+    },
+    {
+      "question": "Quem organiza o EPIC Azores 2026 e que certificações integra?",
+      "answer": "A 11ª edição é organizada pelo Epic Trail Azores com orientação técnica da Ansibikers, sendo certificada pela ITRA, UTMB World Series Index, Associação de Trail Running de Portugal (ATRP) e Circuito de Trail de São Miguel."
+    }
+  ],
   "short_description": "O EPIC Azores 2026 realiza-se de 3 a 5 de dezembro na Ilha de São Miguel, Açores. Trail de 167 km, 108 km, 63 km, 34 km, 17 km e caminhada. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-epic-azores.webp",
   "images": [
@@ -49,6 +71,201 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/epic-azores-2026/regulamento_pt_1790093980.pdf",
   "modified_at": "2026-11-11T07:41:44+00:00",
+  "subevents": [
+    {
+      "name": "EPIC 100M",
+      "date": "2026-12-03",
+      "time": "22:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "120.00 €",
+          "until": "2026-07-09"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "150.00 €",
+          "after": "2026-07-10",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "180.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-25",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "9252m D+"
+      ]
+    },
+    {
+      "name": "EPIC 100K",
+      "date": "2026-12-04",
+      "time": "21:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "85.00 €",
+          "until": "2026-07-09"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "100.00 €",
+          "after": "2026-07-10",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "120.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-25",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "6128m D+"
+      ]
+    },
+    {
+      "name": "EPIC 60",
+      "date": "2026-12-05",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "55.00 €",
+          "until": "2026-07-09"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "65.00 €",
+          "after": "2026-07-10",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "75.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-25",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "2918m D+"
+      ]
+    },
+    {
+      "name": "EPIC 30",
+      "date": "2026-12-05",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "30.00 €",
+          "until": "2026-07-09"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "45.00 €",
+          "after": "2026-07-10",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "55.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-25",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "1793m D+"
+      ]
+    },
+    {
+      "name": "EPIC 15",
+      "date": "2026-12-05",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "20.00 €",
+          "until": "2026-07-09"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "25.00 €",
+          "after": "2026-07-10",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "30.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-25",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "818m D+"
+      ]
+    },
+    {
+      "name": "EPIC DayWalk",
+      "date": "2026-12-05",
+      "time": "14:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "20.00 €",
+          "until": "2026-07-09"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "25.00 €",
+          "after": "2026-07-10",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "30.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-25",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "EPIC Kids",
+      "date": "2026-12-05",
+      "time": "14:30",
+      "pricing": [
+        {
+          "name": "1ª e 2ª Fase",
+          "price": "8.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "10.00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-25",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "230m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 37.7165697,
     "longitude": -25.4409242

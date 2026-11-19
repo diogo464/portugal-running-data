@@ -1,0 +1,110 @@
+{
+  "id": 68875,
+  "slug": "meia-maratona-de-milao",
+  "url": "https://www.portugalrunning.com/eventos/meia-maratona-de-milao/",
+  "title": "Meia Maratona de Milão 2027",
+  "date": "2027-03-21",
+  "date_start": "2027-03-21",
+  "date_end": "2027-03-21",
+  "description": "A Meia Maratona de Milão 2027 (Stramilano Half Marathon) realiza-se no domingo, 21 de março de 2027, com partida monumental na Piazza Castello e chegada triunfal na Arena Civica Gianni Brera, em Milão, Itália. Fundada em 1972, é uma das mais históricas, rápidas e carismáticas meias maratonas da Europa.\n\nO percurso de 21,097 km é homologado e internacionalmente aclamado pela sua topografia inteiramente plana pelas grandes avenidas milanesas, favorecendo marcas de excelência. Em conjunto, decorrem a popular Stramilano 10 km e a caminhada familiar Stramilanina de 5 km, congregando milhares de atletas numa celebração desportiva contagiante.\n\nA organização é da responsabilidade do Comitato Organizzatore Stramilano em parceria com a FIDAL e a Cidade de Milão, disponibilizando cronometragem por chip, abastecimentos regulares, guarda-roupa, t-shirt oficial e medalha de conclusão a todos os participantes.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Meia Maratona de Milão 2027?",
+      "answer": "A prova realiza-se no domingo, 21 de março de 2027, com partida na Piazza Castello e chegada na histórica Arena Civica, em Milão, Itália."
+    },
+    {
+      "question": "Quais são as distâncias em disputa na Stramilano?",
+      "answer": "O evento dispõe da Meia Maratona oficial de 21,097 km (08h30), da corrida de 10 km (09h30) e da prova familiar de 5 km (10h00)."
+    },
+    {
+      "question": "O percurso da Meia Maratona é plano?",
+      "answer": "Sim. A Stramilano possui um dos circuitos mais planos e rápidos de Itália, desenhado em asfalto sem desníveis expressivos."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições realizam-se online no site oficial da organização em https://www.stramilano.it/."
+    },
+    {
+      "question": "Qual é o tempo limite da Stramilano Half Marathon?",
+      "answer": "O tempo limite estabelecido pelo regulamento para os 21,097 km é de 2 horas e 45 minutos."
+    }
+  ],
+  "short_description": "A Meia Maratona de Milão realiza-se a 21 de março de 2027 na Piazza Castello. Percurso rápido de 21 km, 10 km e 5 km. Consulta o guia e garante o teu dorsal!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/meia-maratona-de-milao-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/10/meia-maratona-de-milao-2026.webp"
+  ],
+  "categories": [
+    "10k",
+    "half-marathon",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10",
+    "meiamaratona"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Comitato Organizzatore Stramilano",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Milão, Itália",
+    "street_address": "Milão",
+    "locality": "Itália",
+    "region": "Itália",
+    "country": "IT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://www.stramilano.it/",
+  "results_url": null,
+  "regulations_url": "https://www.stramilano.it/",
+  "modified_at": "2026-10-27T14:54:07+00:00",
+  "subevents": [
+    {
+      "name": "Stramilano Half Marathon 21 km",
+      "date": "2027-03-21",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "40.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Stramilano 10 km",
+      "date": "2027-03-21",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "20.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Stramilanina 5 km",
+      "date": "2027-03-21",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "15.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

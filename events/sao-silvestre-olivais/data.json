@@ -7,6 +7,28 @@
   "date_start": "2026-12-30",
   "date_end": "2026-12-30",
   "description": "A São Silvestre dos Olivais 2026 (36ª edição) realiza-se na noite de quarta-feira, 30 de dezembro de 2026, afirmando-se como a corrida de São Silvestre mais antiga e carismática da cidade de Lisboa. Promovida pela Junta de Freguesia dos Olivais, a prova enche as artérias históricas e bairros tradicionais dos Olivais com uma atmosfera festiva inigualável de celebração desportiva de encerramento de ano.\n\nCom concentração junto às instalações da Junta de Freguesia, o programa arranca com a Mini São Silvestre às 20h30 para os mais jovens, seguida da emblemática Corrida de 10 km às 21h00 e da inclusiva Caminhada de 4 km / Olivais Sobre Rodas às 21h10. O evento inclui t-shirt técnica comemorativa de manga comprida, medalha de finalista, abastecimentos e bengaleiro de apoio aos participantes.",
+  "faq": [
+    {
+      "question": "Quando se realiza a São Silvestre dos Olivais 2026?",
+      "answer": "A 36ª edição realiza-se na noite de quarta-feira, 30 de dezembro de 2026, com o início das partidas infantis às 20h30 e a corrida principal às 21h00."
+    },
+    {
+      "question": "Onde está situado o local de partida e chegada?",
+      "answer": "A concentração, partida e chegada realizam-se junto à Junta de Freguesia dos Olivais, em Lisboa."
+    },
+    {
+      "question": "Quais são as provas e horários de partida?",
+      "answer": "O programa inclui a Mini São Silvestre às 20h30, a Corrida de 10 km às 21h00 e a Caminhada de 4 km (Olivais Sobre Rodas) às 21h10."
+    },
+    {
+      "question": "O que inclui o kit de participação?",
+      "answer": "O kit inclui dorsal oficial com chip eletrónico na corrida, camisola técnica de manga comprida, medalha de finalista e seguro desportivo."
+    },
+    {
+      "question": "Como posso garantir o dorsal e consultar o regulamento?",
+      "answer": "As inscrições e o regulamento oficial estão disponíveis na página oficial do evento, devendo os atletas garantir a participação antecipadamente."
+    }
+  ],
   "short_description": "Guia oficial da São Silvestre dos Olivais 2026 a 30 de dezembro de 2026. Consulta os percursos, horários, regulamento e inscrições oficiais abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sao-silvestre-olivais-4.webp",
   "images": [
@@ -44,6 +66,26 @@
   "results_url": null,
   "regulations_url": "https://xistarca.pt/eventos/sao-silvestre-dos-olivais-2026",
   "modified_at": "2026-11-11T07:44:56+00:00",
+  "subevents": [
+    {
+      "name": "Mini São Silvestre (Kids)",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "pricing": []
+    },
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-12-30",
+      "time": "21:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada 4 km / Olivais Sobre Rodas",
+      "date": "2026-12-30",
+      "time": "21:10",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 38.7726732,
     "longitude": -9.1128887

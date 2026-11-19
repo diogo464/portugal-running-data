@@ -7,6 +7,28 @@
   "date_start": "2027-05-02",
   "date_end": "2027-05-02",
   "description": "A Maratona de Praga 2027 (Vodafone Prague International Marathon) realiza-se no domingo, 2 de maio de 2027, com partida às 08h00 na monumental Praça da Cidade Velha (Staroměstské náměstí), em Praga, República Checa. Organizada oficialmente pelo Juniorský maratonský klub, z.s. / RunCzech s.r.o. e distinguida com o selo World Athletics Elite Label Road Race, esta maratona fundada em 1995 é reconhecida mundialmente como um dos percursos urbanos mais belos da Europa.\n\nAo som do poema sinfónico Vltava (O Moldava) de Bedřich Smetana, os atletas partem em frente ao célebre Relógio Astronómico de Praga, atravessam a icónica Ponte Carlos (Karlův most) e percorrem as duas margens do rio Moldava com vistas privilegiadas para o Castelo de Praga, o Teatro Nacional, o Bairro Judeu (Josefov) e a Casa Dançante, num traçado maioritariamente plano e rápido. De acordo com o regulamento geral da liga RunCzech, a distância de 42,195 km (disponível a nível individual ou em duplas 2Run de 2x 21,1 km, além das categorias especiais Medical Run e Rescue and Security Service) exige idade mínima de 18 anos no dia da corrida e dispõe de um generoso tempo limite de 7h00 (ritmo médio de 09:45 min/km), com classificações gerais determinadas pelo tempo líquido (chip time). No sábado, 1 de maio de 2027, o recinto da Expo acolhe a dm Family Mile e a dm Bambini Run. Consulta também o guia completo das principais Maratonas em Portugal e planeia o teu ritmo na nossa Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Qual é a data, horário e local de partida da Maratona de Praga 2027?",
+      "answer": "A Maratona de Praga 2027 realiza-se no domingo, 2 de maio de 2027, com partida oficial às 08h00 e chegada na Praça da Cidade Velha (Staroměstské náměstí), no centro histórico de Praga, República Checa."
+    },
+    {
+      "question": "Qual é o tempo limite e a idade mínima para participar na Maratona de Praga?",
+      "answer": "Nos termos do regulamento oficial da RunCzech, o tempo limite máximo para concluir os 42,195 km é de 7 horas desde o tiro de partida (ritmo médio de 09:45 min/km). A idade mínima obrigatória quer para a Maratona individual quer para a estafeta em dupla (2Run) é de 18 anos completos no dia da prova."
+    },
+    {
+      "question": "Quanto custa a inscrição na Maratona de Praga 2027?",
+      "answer": "A inscrição individual nos 42,195 km está dividida em três escalões por volume de inscritos: 70,00 € (do 1º ao 1.500º inscrito), 95,00 € (do 1.501º ao 4.000º inscrito) e 120,00 € (a partir do 4.001º inscrito), acrescida de uma taxa de serviço RunCzech entre 2,00 € e 3,00 € consoante o valor total da encomenda."
+    },
+    {
+      "question": "Onde e como é feito o levantamento do dorsal (Start Pack)?",
+      "answer": "O levantamento do dorsal e kit de participante é realizado exclusivamente na feira desportiva Marathon Expo Prague (em Výstaviště Holešovice) na sexta-feira e no sábado anteriores à prova, mediante apresentação de documento de identificação oficial e do perfil Runners ID (ou autorização online prévia na conta Runners ID para recolha por terceiros, não havendo envio postal)."
+    },
+    {
+      "question": "Como funciona a cronometragem e o chip nas provas da RunCzech?",
+      "answer": "O chip eletrónico da Maratona e da categoria 2Run vem integrado no dorsal e é descartável (não necessita de devolução na meta). Desde setembro de 2025, a classificação geral oficial nas corridas RunCzech é apurada pelo tempo real líquido (chip time, desde o tapete de partida até à meta), mantendo-se o tempo bruto (gun time) apenas para o pelotão de elite."
+    }
+  ],
   "short_description": "A Maratona de Praga 2027 realiza-se a 2 de maio na República Checa. Corre os 42,2 km pela Ponte Carlos e Praça da Cidade Velha e garante já a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/maratona-de-praga-2026.webp",
   "images": [
@@ -41,6 +63,39 @@
   "results_url": null,
   "regulations_url": "https://www.runczech.com/en/for-you/for-runners/rules-and-general-information-1",
   "modified_at": "2026-11-11T07:54:59+00:00",
+  "subevents": [
+    {
+      "name": "Vodafone Prague Marathon (Individual)",
+      "date": "2027-05-02",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (1–1.500 dorsais)",
+          "price": "70,00 € (Lotação inicial)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (1.501–4.000 dorsais)",
+          "price": "95,00 € (Lotação intermédia)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (4.001+ dorsais)",
+          "price": "120,00 € (Fase final)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Vodafone Prague Marathon 2Run (Duplas 2x 21,1 km)",
+      "date": "2027-05-02",
+      "time": "08:00",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 50.087244,
     "longitude": 14.4217772

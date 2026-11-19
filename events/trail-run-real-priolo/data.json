@@ -7,6 +7,28 @@
   "date_start": "2027-04-24",
   "date_end": "2027-04-24",
   "description": "O Trail Run Real Priolo 2027 realiza-se no sábado, 24 de abril de 2027, no concelho de Nordeste, na Ilha de São Miguel (Açores). Organizada pelo Clube Desportivo e Cultural Juventude Ilha Verde (JIV) em parceria com o Município de Nordeste e o Centro Desportivo e Recreativo de Nordeste (CDRN), esta prova integra os Circuitos Nacionais da ATRP (Série 150) de Trail Ultra, Trail, Trail Sprint e Circuito Jovem, atravessando o habitat natural do priolo na Serra da Tronqueira e na floresta Laurissilva.\n\nA partida de todos os escalões decorre junto à Câmara Municipal de Nordeste (Praça do Município) e a meta está instalada na Escola Secundária de Nordeste. O programa competitivo arranca às 07:00 com o Ultra Trail U49 (48,8 km), seguido às 08:00 pelo Trail T30 (30 km), às 09:15 pelo Trail Sprint TS18 (17,7 km), às 10:30 pelo Mini Trail MT12 (12 km) e às 10:45 pela Caminhada / Percurso Ativo (9,35 km).\n\nO levantamento de dorsais decorre nos dias 21 e 22 de abril (09:00 às 21:00) na sede do Clube Juventude Ilha Verde em Ponta Delgada, no dia 23 de abril (09:00 às 17:00) no Posto de Turismo de Nordeste e no dia da prova (06:00 às 08:30) em Nordeste. A inscrição inclui dorsal com chip, seguro desportivo, t-shirt técnica alusiva ao evento, troféu ou medalha de finalista, transporte para as partidas (mediante solicitação) e refeição convívio no final. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Run Real Priolo 2027?",
+      "answer": "O Trail Run Real Priolo 2027 realiza-se no sábado, 24 de abril de 2027, no concelho de Nordeste, na Ilha de São Miguel (Açores). As partidas acontecem junto à Câmara Municipal de Nordeste (Praça do Município) e a meta está instalada na Escola Secundária de Nordeste."
+    },
+    {
+      "question": "Quais são os horários de partida e tempos limite de cada distância?",
+      "answer": "O Ultra Trail U49 (48,8 km) parte às 07:00 (limite de 8h00); o Trail T30 (30 km) parte às 08:00 (limite de 6h30); o Trail Sprint TS18 (17,7 km) parte às 09:15 (limite de 5h00); o Mini Trail MT12 (12 km) parte às 10:30 (limite de 3h30); e a Caminhada (9,35 km) parte às 10:45."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição no Trail Run Real Priolo 2027?",
+      "answer": "As inscrições decorrem em 2 fases: 1ª fase (até 31 de janeiro de 2027) — 32€ (U49), 28€ (T30), 24€ (TS18), 19€ (MT12) e 18€ (Caminhada); e 2ª fase (1 a 28 de fevereiro de 2027) — 37€ (U49), 33€ (T30), 29€ (TS18), 24€ (MT12) e 23€ (Caminhada)."
+    },
+    {
+      "question": "Onde e quando posso levantar o dorsal (secretariado)?",
+      "answer": "O secretariado funciona nos dias 21 e 22 de abril de 2027 (das 09:00 às 21:00) na sede do Clube Juventude Ilha Verde em Ponta Delgada (Rua Vítor Câmara, antiga Escola Primária do Carvão), no dia 23 de abril (das 09:00 às 17:00) no Posto de Turismo de Nordeste e no dia 24 de abril (das 06:00 às 08:30) no local de partida em Nordeste."
+    },
+    {
+      "question": "Qual é o equipamento obrigatório exigido pelo regulamento?",
+      "answer": "É obrigatório transportar dorsal visível com números de emergência, reservatório de água com capacidade mínima de 0,5 L, mochila ou similar, telemóvel operacional com saldo, manta térmica de sobrevivência, apito, casaco impermeável/corta-vento e copo próprio (não existem copos descartáveis nos PACs)."
+    }
+  ],
   "short_description": "Participa no Trail Run Real Priolo 2027 a 24 de abril em Nordeste, São Miguel. Ultra Trail 49 km, Trail 30 km, 18 km, 12 km e caminhada. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-trail-run-real-priolo.webp",
   "images": [
@@ -46,6 +68,129 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2027/trail-run-real-priolo/Regulamento-trail-run-real-priolo-2027-min.pdf",
   "modified_at": "2026-11-11T07:54:46+00:00",
+  "subevents": [
+    {
+      "name": "Ultra Trail – U49 (48,8 km)",
+      "date": "2027-04-24",
+      "time": "07:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "32,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "37,00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 8h00",
+        "💧 Abastecimentos: 5 PACs (km 5, km 13, km 23, km 33 e km 43) + refeição no final",
+        "🎒 Material Obrigatório: Dorsal visível, reservatório de água (mín. 500 ml), mochila ou similar, telemóvel operacional, manta térmica, apito, impermeável/corta-vento e copo próprio."
+      ]
+    },
+    {
+      "name": "Trail – T30 (30 km)",
+      "date": "2027-04-24",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "28,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "33,00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 6h30",
+        "💧 Abastecimentos: 3 PACs (km 5, km 15 e km 25) + refeição no final",
+        "🎒 Material Obrigatório: Dorsal visível, reservatório de água (mín. 500 ml), mochila ou similar, telemóvel operacional, manta térmica, apito, impermeável/corta-vento e copo próprio."
+      ]
+    },
+    {
+      "name": "Trail Sprint – TS18 (17,7 km)",
+      "date": "2027-04-24",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "24,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "29,00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 5h00",
+        "💧 Abastecimentos: 1 PAC (km 12) + refeição no final",
+        "🎒 Material Obrigatório: Dorsal visível, reservatório de água (mín. 500 ml), telemóvel operacional, manta térmica, apito, impermeável/corta-vento e copo próprio."
+      ]
+    },
+    {
+      "name": "Mini Trail – MT12 (12 km)",
+      "date": "2027-04-24",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "19,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "24,00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ Circuito Jovem ATRP",
+        "⏱️ Limite: 3h30",
+        "💧 Abastecimentos: 1 PAC (km 7) + refeição no final",
+        "🎒 Material Obrigatório: Dorsal visível, reservatório de água (mín. 500 ml), telemóvel operacional, manta térmica, apito, impermeável/corta-vento e copo próprio."
+      ]
+    },
+    {
+      "name": "Caminhada / Percurso Ativo (9,35 km)",
+      "date": "2027-04-24",
+      "time": "10:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "18,00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "23,00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: Sem tempo limite estrito",
+        "💧 Abastecimentos: Refeição convívio no final",
+        "🎒 Material Obrigatório: Dorsal visível, água e copo/recipiente próprio."
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 37.8325447,
     "longitude": -25.1464941

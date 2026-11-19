@@ -1,0 +1,129 @@
+{
+  "id": 50291,
+  "slug": "corrida-rosa",
+  "url": "https://www.portugalrunning.com/eventos/corrida-rosa/",
+  "title": "Corrida Rosa 2026",
+  "date": "2026-08-29",
+  "date_start": "2026-08-29",
+  "date_end": null,
+  "description": "A Corrida Rosa 2026 (CORRIDA louROSA) realiza-se no dia 29 de Agosto de 2026 (Sábado), com partida e chegada no Parque do Rio (Avenida de Lourosa), em Lourosa, concelho de Santa Maria da Feira, distrito de Aveiro. Conhecida como a Festa de Final de Verão, a iniciativa celebra o desporto feminino, a saúde e a solidariedade comunitária.\n\nPromovida pela Associação Obra do Frei Gil em conjunto com a Câmara Municipal de Santa Maria da Feira e a Junta de Freguesia de Lourosa, a prova contempla uma Corrida de 5 km cronometrada e uma Caminhada de 5 km com início às 16:00. O evento conta com animação musical, insufláveis e convívio familiar, aliando a prática desportiva ao apoio solidário à Obra do Frei Gil.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário da Corrida Rosa 2026?",
+      "answer": "A Corrida Rosa realiza-se no sábado, 29 de Agosto de 2026, com partida simultânea da corrida e caminhada às 16:00."
+    },
+    {
+      "question": "Onde se localiza a partida e a meta da prova?",
+      "answer": "A concentração, partida e chegada realizam-se no Parque do Rio, situado na Avenida de Lourosa, em Santa Maria da Feira."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa oficial disponibiliza a Corrida Feminina de 5 km (cronometrada por chip) e a Caminhada Feminina de 5 km."
+    },
+    {
+      "question": "A prova tem cariz solidário?",
+      "answer": "Sim, o evento é organizado pela Associação Obra do Frei Gil em parceria municipal, revertendo o apoio para as suas causas sociais."
+    },
+    {
+      "question": "Onde posso realizar a inscrição na prova?",
+      "answer": "As inscrições oficiais decorrem no portal Lap2Go e na página oficial da Corrida Rosa através do link indicado."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações do Corrida Rosa 2026. Vê os tempos dos atletas e o resumo da prova realizada a 2026-08-29!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-rosa-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-rosa-2026.webp"
+  ],
+  "categories": [
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Obra do Frei Gil / CM Santa Maria da Feira",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Parque do Rio (Avenida de Lourosa)",
+    "street_address": null,
+    "locality": "Santa Maria da Feira",
+    "region": "Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/corridarosa-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/corridarosa-2026",
+  "regulations_url": null,
+  "modified_at": "2026-09-03T00:43:17+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Feminina 5 km",
+      "date": "2026-08-29",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Inscrições 1 – 500",
+          "price": "10.00 € (primeiras 500 vagas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Inscrições 501 – 1000",
+          "price": "10.50 € (vagas 501 a 1000)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Inscrições 1001 – 1500",
+          "price": "11.00 € (vagas 1001 a 1500)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Inscrição Premium",
+          "price": "23.70 € (até esgotar)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Feminina 5 km",
+      "date": "2026-08-29",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Inscrições 1 – 500",
+          "price": "10.00 € (primeiras 500 vagas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Inscrições 501 – 1000",
+          "price": "10.50 € (vagas 501 a 1000)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Inscrições 1001 – 1500",
+          "price": "11.00 € (vagas 1001 a 1500)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Inscrição Premium",
+          "price": "23.70 € (até esgotar)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

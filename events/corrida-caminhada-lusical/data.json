@@ -1,0 +1,126 @@
+{
+  "id": 51596,
+  "slug": "corrida-caminhada-lusical",
+  "url": "https://www.portugalrunning.com/eventos/corrida-caminhada-lusical/",
+  "title": "4ª Corrida / Caminhada Lusical 2026",
+  "date": "2026-09-06",
+  "date_start": "2026-09-06",
+  "date_end": null,
+  "description": "A 4ª Corrida / Caminhada Lusical 2026 realiza-se no domingo, 6 de setembro de 2026, unindo as freguesias e paisagens rurais de Alcanede, no concelho de Santarém. O evento é organizado pela Lusical – Companhia Lusitana de Cal, SA em conjunto com a Associação Humanitária dos Bombeiros Voluntários de Alcanede, com o apoio da Câmara Municipal de Santarém e Junta de Freguesia de Alcanede.\n\nO percurso misto combina troços de terra batida, estradões e alcatrão, com partida nas instalações da Lusical e meta junto ao quartel dos Bombeiros Voluntários de Alcanede. O traçado destaca-se pela emblemática subida ao histórico Castelo de Alcanede e passagem pelos passadiços panorâmicos, oferecendo transporte gratuito entre o quartel e a partida, banhos, t-shirt técnica e o tradicional almoço convívio.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário da Corrida e Caminhada Lusical 2026?",
+      "answer": "A prova realiza-se no domingo, 6 de setembro de 2026, com início das provas principais marcado para as 10h00."
+    },
+    {
+      "question": "Onde se localizam a partida e a meta?",
+      "answer": "A partida tem lugar nas instalações da Lusical e a meta situa-se no quartel dos Bombeiros Voluntários de Alcanede, com transporte assegurado pela organização entre as 08h00 e as 09h15."
+    },
+    {
+      "question": "Quais são as distâncias e características do percurso?",
+      "answer": "O evento integra a Corrida de 12 km, a Caminhada de 8 km e provas jovens, num traçado misto de estradão e alcatrão que inclui a subida aos passadiços e ao Castelo de Alcanede."
+    },
+    {
+      "question": "O que inclui a inscrição no evento?",
+      "answer": "A inscrição inclui dorsal, seguro, abastecimentos líquidos e sólidos, lembrança finisher, t-shirt técnica, banhos quentes nos balneários dos bombeiros e opção de almoço convívio."
+    },
+    {
+      "question": "Como efetuar a inscrição oficial na prova?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma Recorde Pessoal, acessível pelo botão de registo no Portugal Running."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações do 4ª Corrida / Caminhada Lusical 2026. Vê os tempos dos atletas e o resumo da prova realizada a 2026-09-06!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/06/pop_6ihem69967.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/06/pop_6ihem69967.webp"
+  ],
+  "categories": [
+    "15k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-de-15-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Lusical e Bombeiros Voluntários de Alcanede",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Instalações da Lusical, Alcanede",
+    "street_address": null,
+    "locality": "Santarém",
+    "region": "Santarém",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.recordepessoal.pt/evento/4corrida-caminhadalusical2026",
+  "registration_url": null,
+  "results_url": "https://www.recordepessoal.pt/evento/4corrida-caminhadalusical2026",
+  "regulations_url": null,
+  "modified_at": "2026-09-06T17:46:35+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 12 km",
+      "date": "2026-09-06",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "8.00 €",
+          "until": "2026-06-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.00 €",
+          "after": "2026-06-16",
+          "until": "2026-08-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "15.00 €",
+          "after": "2026-08-17",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2026-09-06",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "6.00 €",
+          "until": "2026-06-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "10.00 €",
+          "after": "2026-06-16",
+          "until": "2026-08-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "12.00 €",
+          "after": "2026-08-17",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Provas Jovens",
+      "date": "2026-09-06",
+      "time": "09:30",
+      "pricing": []
+    }
+  ]
+}

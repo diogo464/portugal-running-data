@@ -7,6 +7,28 @@
   "date_start": "2027-03-07",
   "date_end": "2027-03-07",
   "description": "O VIII Trail do Rio Paiva 2027 (8ª edição) realiza-se no domingo, 7 de março de 2027, com centro nevrálgico, partidas e chegadas no Parque de Autocaravanismo de Souselo (junto à Igreja e à Escola EB 2/3 de Souselo), no concelho de Cinfães, distrito de Viseu. Esta prova competitiva de corrida de montanha convida-te a descobrir os trilhos técnicos e paisagens naturais esculpidas pelo vale do rio Paiva e seus afluentes.\n\nPodes desafiar os teus limites no TRP35K (35 km com 1.800 m D+), que percorre as freguesias de Souselo, Tarouquela, Travanca e Moimenta, optar pelo TRP23K (23 km com 1.100 m D+) ou pelo TRP15K (15 km com 700 m D+), ou participar na Caminhada de 10 km pelos trilhos de Souselo. Todo o traçado encontra-se balizado com fitas laranja e placas direcionais, dispondo de postos de abastecimento aos km 6, 12 e 22.\n\nOrganizado pela Duelo D’Ocasião – Associação com o apoio institucional do Município de Cinfães e assistência dos Bombeiros Voluntários de Nespereira, o evento assegura cronometragem eletrónica por chip, t-shirt técnica, prémio finisher, banhos quentes no pavilhão desportivo da Escola EB 2/3 de Souselo e almoço convívio incluído na inscrição. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o VIII Trail do Rio Paiva 2027?",
+      "answer": "O VIII Trail do Rio Paiva 2027 realiza-se no domingo, 7 de março de 2027, com partidas e chegadas no Parque de Autocaravanismo de Souselo (Rua St. André, 4690-637 Souselo), no concelho de Cinfães, distrito de Viseu."
+    },
+    {
+      "question": "Quais são os horários de partida e distâncias de cada percurso?",
+      "answer": "O TRP35K (35 km, 1800 m D+) parte às 08:30; o TRP23K (23 km, 1100 m D+) parte às 09:00; o TRP15K (15 km, 700 m D+) parte às 09:30; e a Caminhada de 10 km inicia-se às 09:40."
+    },
+    {
+      "question": "Quais são os preços e prazos das fases de inscrição?",
+      "answer": "De 1 de novembro a 31 de dezembro de 2026: 21 € (35K), 19 € (23K), 17 € (15K) e 15 € (Caminhada). De 1 de janeiro a 20 de fevereiro de 2027: 23 € (35K), 21 € (23K), 19 € (15K) e 17 € (Caminhada). De 21 a 28 de fevereiro de 2027: 25 € (35K), 23 € (23K), 21 € (15K) e 19 € (Caminhada), todos com almoço incluído."
+    },
+    {
+      "question": "Qual é o tempo limite, material obrigatório e local do secretariado?",
+      "answer": "O tempo limite máximo é de 5h30 (com barreira horária às 4h00 no último abastecimento), sendo obrigatório transportar apito, manta térmica e telemóvel operacional. O secretariado funciona no Parque de Autocaravanismo de Souselo no sábado (16h00–20h00) e no domingo (07h00–09h10)."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A prova é organizada pela Duelo D’Ocasião – Associação, contando com o apoio institucional e logístico do Município de Cinfães."
+    }
+  ],
   "short_description": "O VIII Trail do Rio Paiva 2027 realiza-se a 7 de março em Souselo, Cinfães. Trail de 35 km, 23 km, 15 km e Caminhada 10 km. Consulta horários e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-do-rio-paiva-2027.webp",
   "images": [
@@ -45,6 +67,117 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/viii-trail-do-rio-paiva/regulamento_pt_1793124009.pdf",
   "modified_at": "2026-11-11T07:46:47+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo (TRP35K)",
+      "date": "2027-03-07",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "21,00 € (1 Nov a 31 Dez 2026 (c/ almoço))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "23,00 € (1 Jan a 20 Fev 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3",
+          "price": "25,00 € (21 Fev a 28 Fev 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1800m D+"
+      ]
+    },
+    {
+      "name": "Trail Médio (TRP23K)",
+      "date": "2027-03-07",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "19,00 € (1 Nov a 31 Dez 2026 (c/ almoço))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "21,00 € (1 Jan a 20 Fev 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3",
+          "price": "23,00 € (21 Fev a 28 Fev 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1100m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto (TRP15K)",
+      "date": "2027-03-07",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "17,00 € (1 Nov a 31 Dez 2026 (c/ almoço))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "19,00 € (1 Jan a 20 Fev 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3",
+          "price": "21,00 € (21 Fev a 28 Fev 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 700m D+"
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2027-03-07",
+      "time": "09:40",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "15,00 € (1 Nov a 31 Dez 2026 (c/ almoço))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "17,00 € (1 Jan a 20 Fev 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3",
+          "price": "19,00 € (21 Fev a 28 Fev 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.0701106,
     "longitude": -8.230450099999999

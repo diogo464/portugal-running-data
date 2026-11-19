@@ -7,6 +7,32 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O 4º da Castanha Trail 2026 realiza-se no dia 15 de novembro de 2026 (domingo), na freguesia de Brufe, concelho de Vila Nova de Famalicão (distrito de Braga). Com partida e chegada na área envolvente ao Centro Social de Brufe e Pavilhão Multiusos (local do paddock do evento), esta 4ª edição integra oficialmente o Campeonato Concelhio de Trail de Vila Nova de Famalicão, constituindo a segunda prova pontuável de 2026.\n\nO programa desportivo arranca às 09:00 com a Caminhada de 6 km (caráter não competitivo, aberta a maiores de 12 anos), seguida às 09:15 pela partida do Trail Curto (TC) de 14 km (tempo limite de 2h30, aberto a atletas dos 18 aos 80 anos). O percurso encontra-se sinalizado com placas e fitas laranja/azul nos trilhos de Brufe e arredores, em regime de autossuficiência de recipiente de hidratação no abastecimento intermédio, culminando num convívio tradicional com castanhas e bôla fina.\n\nA organização está a cargo da Associação Bicicletas Temos Todos BRUFEBTT, em colaboração com o Município de Vila Nova de Famalicão e a Freguesia de Brufe. O secretariado funciona na véspera (sábado, 14 de novembro, das 10h00 às 19h00, na tenda da BRUFEBTT no recinto da Mostra Associativa de Brufe) e no dia da prova (domingo, das 08h00 às 09h00, no paddock do evento).",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida do 4º da Castanha Trail 2026?",
+      "answer": "O 4º da Castanha Trail realiza-se no domingo, 15 de novembro de 2026, com partida e chegada na área envolvente ao Centro Social de Brufe e Pavilhão Multiusos (41.411389, -8.538288), em Brufe, Vila Nova de Famalicão."
+    },
+    {
+      "question": "Quais são as distâncias e os horários de partida?",
+      "answer": "A Caminhada de aproximadamente 6 km parte às 09:00 e o Trail Curto (TC) de aproximadamente 14 km parte às 09:15, com tempo limite de prova de 2h30."
+    },
+    {
+      "question": "Quais são os preços e o prazo limite de inscrição?",
+      "answer": "As inscrições encerram no dia 8 de novembro de 2026 às 23h59, com o valor único de 12,50 € para o Trail Curto (14 km) e 7,50 € para a Caminhada (6 km). Inclui dorsal, abastecimentos, banhos no local e, no caso do trail, cronometragem eletrónica, seguro e lembrança finisher."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento de dorsais?",
+      "answer": "Os dorsais podem ser levantados no sábado, 14 de novembro de 2026, das 10h00 às 19h00, na tenda da equipa BRUFEBTT no recinto da Mostra Associativa de Brufe, ou no domingo, dia da prova, das 08h00 às 09h00, no paddock do evento."
+    },
+    {
+      "question": "Que escalões e prémios existem na prova de Trail Curto?",
+      "answer": "São atribuídos troféus aos 3 primeiros classificados masculinos e femininos da Geral Absoluta, por Equipas (M/F) e nos escalões Sub-23 (16-22), Seniores (23-34), M35/F35, M40/F40, M45/F45, M50/F50, M55/F55 e M60+/F60+. A prova pontua para o Campeonato Concelhio de Trail de Vila Nova de Famalicão."
+    },
+    {
+      "question": "Quem organiza o 4º da Castanha Trail 2026?",
+      "answer": "O evento é organizado pela Associação Bicicletas Temos Todos BRUFEBTT, em colaboração com o Município de Vila Nova de Famalicão e a Freguesia de Brufe."
+    }
+  ],
   "short_description": "O 4º da Castanha Trail 2026 realiza-se a 15 de novembro em Brufe, Vila Nova de Famalicão, com Trail Curto (14 km) e Caminhada (6 km). Consulta o regulamento!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-castanha-trail.webp",
   "images": [
@@ -40,6 +66,32 @@
   "results_url": "https://www.sinctime.com/evento/541",
   "regulations_url": "https://www.sinctime.com/storage/files/eventos/b5bb/ed4b/51cb/4ed6/a78b/9aa7/535d/fb9c.pdf",
   "modified_at": "2026-11-12T06:19:42+00:00",
+  "subevents": [
+    {
+      "name": "Caminhada",
+      "date": "2026-11-15",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "7,50 €",
+          "until": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto",
+      "date": "2026-11-15",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": null,
+          "price": "12,50 €",
+          "until": "2026-11-08"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.41129189999999,
     "longitude": -8.5383255

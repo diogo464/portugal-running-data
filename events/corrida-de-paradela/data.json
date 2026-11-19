@@ -1,0 +1,118 @@
+{
+  "id": 54913,
+  "slug": "corrida-de-paradela",
+  "url": "https://www.portugalrunning.com/eventos/corrida-de-paradela/",
+  "title": "V Corrida de Paradela 2026",
+  "date": "2026-10-25",
+  "date_start": "2026-10-25",
+  "date_end": null,
+  "description": "A V Corrida de Paradela 2026 é um prestigiado evento de atletismo de estrada sediado em Paradela do Vouga, no concelho de Sever do Vouga, distrito de Aveiro. Organizada pelo Centro Desportivo e Cultural de Paradela do Vouga com apoio do município e da Comunidade Intermunicipal da Região de Aveiro (CIRA), a 5ª edição afirma-se pela excelência desportiva, inclusão social e caloroso ambiente comunitário.\n\nCom partida e chegada junto à sede do clube organizador, o programa inclui a rápida Corrida de 10 km cronometrada por chip eletrónico, a Caminhada de 7 km para todos os ritmos, as provas de formação Corrida Kids (de 500m a 2800m) e a meritória Corrida Sexto Sentido, dedicada a atletas invisuais e guias. Todos os atletas contam com t-shirt técnica unissexo, seguro desportivo, abastecimentos de sólidos e líquidos e medalha finisher de participação.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida da V Corrida de Paradela 2026?",
+      "answer": "A prova realiza-se no domingo, 25 de outubro de 2026, com início e meta na sede do Centro Desportivo e Cultural de Paradela do Vouga, em Sever do Vouga."
+    },
+    {
+      "question": "Quais são os horários de início das diferentes provas?",
+      "answer": "As provas infantis iniciam-se a partir das 09:00, a Caminhada de 7 km arranca às 09:45 e as corridas de 10 km (geral e Sexto Sentido) partem às 10:00."
+    },
+    {
+      "question": "O que inclui o kit de participante do evento?",
+      "answer": "O kit contempla t-shirt técnica unissexo, dorsal com chip (nas provas cronometradas), seguro de acidentes pessoais, abastecimentos intermédios e finais e ofertas de parceiros."
+    },
+    {
+      "question": "Onde e quando podem ser recolhidos os dorsais?",
+      "answer": "O levantamento de kits decorre na sede do C.D.C. Paradela do Vouga no sábado, 24 de outubro (15:00 às 18:00) e no domingo, 25 de outubro (07:30 às 09:00)."
+    },
+    {
+      "question": "Como funciona a categoria inclusiva Corrida Sexto Sentido?",
+      "answer": "A Corrida Sexto Sentido é destinada a atletas invisuais e permite a participação totalmente gratuita do atleta e do respetivo guia acompanhante na distância de 10 km."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da V Corrida Paradela 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-de-paradela.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-de-paradela.webp"
+  ],
+  "categories": [
+    "10k",
+    "kids",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Centro Desportivo e Cultural de Paradela do Vouga",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Sever do Vouga, Aveiro",
+    "street_address": null,
+    "locality": "Sever do Vouga, Aveiro",
+    "region": "Sever do Vouga, Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/v-corrida-de-paradela",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/v-corrida-de-paradela",
+  "regulations_url": "https://assets.acorrer.pt/media/9720/6a5e2ddbaad55_regulamento.pdf",
+  "modified_at": "2026-10-26T09:17:12+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10K",
+      "date": "2026-10-25",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "12.00 €",
+          "until": "2026-10-18"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-10-25",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "10.00 €",
+          "until": "2026-10-18"
+        }
+      ]
+    },
+    {
+      "name": "Corrida Kids",
+      "date": "2026-10-25",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0.00 €",
+          "until": "2026-10-18"
+        }
+      ]
+    },
+    {
+      "name": "Corrida Sexto Sentido",
+      "date": "2026-10-25",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Gratuita (Atleta invisual + Guia)",
+          "price": "0.00 €",
+          "until": "2026-10-18"
+        }
+      ]
+    }
+  ]
+}

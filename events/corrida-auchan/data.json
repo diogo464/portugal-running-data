@@ -1,0 +1,120 @@
+{
+  "id": 51275,
+  "slug": "corrida-auchan",
+  "url": "https://www.portugalrunning.com/eventos/corrida-auchan/",
+  "title": "Corrida Auchan 2026",
+  "date": "2026-09-19",
+  "date_start": "2026-09-19",
+  "date_end": null,
+  "description": "A 13ª Corrida Auchan 2026 realiza-se no sábado, 19 de setembro de 2026, no icónico pulmão verde do Centro Desportivo Nacional do Jamor, no concelho de Oeiras. Organizada pela Auchan Portugal com suporte técnico da conceituada HMS Sports e apoio do IPDJ, a prova é um dos maiores festivais desportivos e familiares do país, aliando a corrida à experimentação gratuita de dezenas de modalidades.\n\nCom centro no Relvado Informal do Jamor (junto à pista nº2 do CAR de Atletismo), o evento disponibiliza a competitiva Corrida de 10 km, a Caminhada de 5 km, a divertida Corrida Infantil Rik&Rok e o espaço Pet Friendly / Cãominhada para os amigos de quatro patas. Os participantes contam com t-shirt técnica oficial, dorsal com chip eletrónico, medalha finisher, abastecimentos e uma zona repleta de animação, yoga e jogos tradicionais.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local da Corrida Auchan 2026?",
+      "answer": "O evento realiza-se no sábado, 19 de setembro de 2026, com epicentro no Relvado Informal do Centro Desportivo Nacional do Jamor, em Oeiras."
+    },
+    {
+      "question": "Quais são as distâncias e formatos disponíveis?",
+      "answer": "A edição conta com a Corrida de 10 km, Caminhada de 5 km, Corrida Rik&Rok para crianças (300m a 1000m) e Cãominhada / Pet Friendly."
+    },
+    {
+      "question": "Quais são os horários de início das atividades?",
+      "answer": "A Corrida 10 km arranca às 09h30, a Caminhada 5 km às 09h35 e as Corridas Infantis Rik&Rok realizam-se a partir das 11h00."
+    },
+    {
+      "question": "O evento inclui outras atividades desportivas gratuitas?",
+      "answer": "Sim, ao longo do dia os participantes e famílias podem experimentar gratuitamente golfe, ténis, ginástica, canoagem, laser run, yoga e muito mais."
+    },
+    {
+      "question": "Onde posso fazer a inscrição oficial na corrida?",
+      "answer": "As inscrições oficiais realizam-se online no portal oficial da Corrida Auchan através da hiperligação disponível no Portugal Running."
+    }
+  ],
+  "short_description": "O Corrida Auchan 2026 realiza-se a 2026-09-19. Consulta os horários de partida, percurso de 10 km, dorsais e acompanha as classificações e resultados oficiais!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-auchan-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-auchan-2026.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Auchan Portugal e HMS Sports",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Centro Desportivo Nacional do Jamor, Oeiras",
+    "street_address": null,
+    "locality": "Oeiras",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.corridaauchan.pt/",
+  "registration_url": null,
+  "results_url": "https://www.corridaauchan.pt/",
+  "regulations_url": null,
+  "modified_at": "2026-10-28T08:35:54+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-09-19",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "10.00 € a 14.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-09-19",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": null,
+          "price": "6.00 € a 9.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida Rik&Rok (Kids)",
+      "date": "2026-09-19",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "3.00 € a 5.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Cãominhada (Pet Friendly)",
+      "date": "2026-09-19",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": null,
+          "price": "6.00 € a 9.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2026-11-22",
   "date_end": "2026-11-22",
   "description": "A Maratona de San Sebastián 2026 (47ª edição da Zurich Maratón Donostia-San Sebastián) realiza-se no domingo, 22 de novembro de 2026, na cidade costeira de San Sebastián (Donostia), na província de Gipuzkoa, País Basco, Espanha.\n\nSegunda maratona mais antiga de Espanha, destaca-se pelo seu circuito 100% urbano, plano e ao nível do mar, desenhado para bater recordes pessoais. Com partida na Calle Hernani (junto aos jardins de Alderdi Eder e ao Ayuntamiento) e meta no emblemático Boulevard após uma reta final plana de mais de 1 km, o traçado percorre os bairros do Centro, Antiguo, Amara e Gros, passando pelo icónico Paseo de la Concha, Teatro Victoria Eugenia, Catedral del Buen Pastor, Estádio de Anoeta e Palácio de Congressos Kursaal. O evento integra duas distâncias homologadas: Maratona (42,195 km) e Corrida 10K (10 km).\n\nImpulsionada pela Federación Atlética Guipuzcoana (F.A.G.) e pela UTE Donosti Eventos-RPM-Racing sob homologação da World Athletics (WA) e da Real Federación Española de Atletismo (RFEA), a edição de 2026 reúne 11.500 corredores (com os 7.000 dorsais da Maratona esgotados e 4.500 vagas nos 10K), disponibilizando 35 pacemakers em 8 ritmos de prova entre as 2h45 e as 5h00. Consulta também o guia completo das principais Maratonas em Portugal e planeia o teu ritmo na nossa Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Maratona de San Sebastián 2026?",
+      "answer": "A 47ª edição da Zurich Maratón Donostia-San Sebastián realiza-se no domingo, 22 de novembro de 2026, com partida na Calle Hernani (junto aos jardins de Alderdi Eder) e meta na Alameda del Boulevard, no centro de San Sebastián, Espanha."
+    },
+    {
+      "question": "Quais são os horários de partida e tempos limite das provas?",
+      "answer": "No domingo, 22 de novembro de 2026, a Corrida 10K parte às 08:15 (tempo limite de 1h10, com corte aos 5 km em 35 min) e a Maratona de 42,195 km parte às 09:00 por vagas de ritmo (tempo limite de 5h00, com cortes intermédios de 35 min a cada 5 km)."
+    },
+    {
+      "question": "Quais são os preços de inscrição e o limite de participantes?",
+      "answer": "A Maratona (limitada a 7.000 dorsais, já esgotados) teve 5 escalões de preço por lote de dorsais: 59 € (1-1000), 69 € (1001-2500), 79 € (2501-4000), 89 € (4001-5500) e 95 € (5501-7000), acrescidos de 5 € de licença diária RFEA para não federados. A prova de 10K (limitada a 4.500 dorsais) custa 22 € (primeiros 500), 28 € (501-2000) e 32 € (2001-4500)."
+    },
+    {
+      "question": "Onde e quando funciona a Expo Sports para levantamento do dorsal?",
+      "answer": "O levantamento do dorsal-chip e da t-shirt oficial Kiprun decorre exclusivamente no Centro Kursaal Elkargunea (Av. de la Zurriola 1) na sexta-feira, 20 de novembro (das 16:00 às 20:00), e no sábado, 21 de novembro (das 10:00 às 20:00). Não há entrega de dorsais no domingo da prova."
+    },
+    {
+      "question": "Existem pacemakers (marcadores de ritmo) e guarda-roupa na prova?",
+      "answer": "Sim. A Maratona dispõe de 35 pacemakers distribuídos por 8 objetivos de tempo final: 2h45, 3h00, 3h15, 3h30, 3h45, 4h00, 4h30 e 5h00. O serviço de guarda-roupa funciona no Palácio de Congressos Kursaal durante a Expo Sports e no domingo da prova entre as 07:00 e as 08:15 (até às 07:45 para os atletas dos 10K)."
+    }
+  ],
   "short_description": "A Maratona de San Sebastián 2026 (47ª edição) realiza-se a 22 de novembro no País Basco, Espanha. Percurso plano de 42,195 km e 10 km. Consulta horários e info!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-maratona-de-san-sebastian.webp",
   "images": [
@@ -41,6 +63,70 @@
   "results_url": null,
   "regulations_url": "https://zurichmaratonsansebastian.com/soy-corredor-a/reglamento/",
   "modified_at": "2026-11-11T07:40:36+00:00",
+  "subevents": [
+    {
+      "name": "Zurich Maratón San Sebastián (42,195 Km)",
+      "date": "2026-11-22",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1º Escalão (Dorsais 1 a 1000 / Residentes Gipuzkoa)",
+          "price": "59,00 € (Primeiros 1.000 dorsais)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2º Escalão (Dorsais 1001 a 2500)",
+          "price": "69,00 € (Dorsais 1.001 a 2.500)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3º Escalão (Dorsais 2501 a 4000)",
+          "price": "79,00 € (Dorsais 2.501 a 4.000)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "4º Escalão (Dorsais 4001 a 5500)",
+          "price": "89,00 € (Dorsais 4.001 a 5.500)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "5º Escalão (Dorsais 5501 a 7000)",
+          "price": "95,00 € (Até 7.000 dorsais (Esgotado))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida 10K Donostia",
+      "date": "2026-11-22",
+      "time": "08:15",
+      "pricing": [
+        {
+          "name": "1º Escalão (Primeiros 500 dorsais)",
+          "price": "22,00 € (Dorsais 1 a 500)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2º Escalão (Dorsais 501 a 2000)",
+          "price": "28,00 € (Dorsais 501 a 2.000)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3º Escalão (Dorsais 2001 a 4500)",
+          "price": "32,00 € (Dorsais 2.001 a 4.500)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 43.3203252,
     "longitude": -1.9841142

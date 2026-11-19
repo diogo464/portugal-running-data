@@ -1,0 +1,103 @@
+{
+  "id": 51119,
+  "slug": "penafiel-run",
+  "url": "https://www.portugalrunning.com/eventos/penafiel-run/",
+  "title": "Penafiel Run 2026",
+  "date": "2026-09-20",
+  "date_start": "2026-09-20",
+  "date_end": null,
+  "description": "A Penafiel Run 2026 realiza-se no domingo, 20 de setembro de 2026, com partida e chegada no Largo Conde Torres Novas (Campo da Feira), em Penafiel, distrito do Porto. Organizada pelo Município de Penafiel, Junta de Freguesia de Penafiel e AMPLITUDESALUTAR – AD com cronometragem eletrónica, a prova assume uma nobre missão solidária, revertendo parte dos fundos a favor das três Corporações de Bombeiros Voluntários do concelho.\n\nCom partidas no coração urbano da cidade, o programa arranca às 09:30 com a Corrida de 10 km cronometrada e às 09:45 com a Mini Corrida/Caminhada de 5 km. O traçado percorre as artérias centrais de Penafiel num ambiente de convívio familiar, incluindo t-shirt técnica oficial, medalha finisher para todos os participantes e seguro desportivo.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Penafiel Run 2026?",
+      "answer": "A prova realiza-se no dia 20 de setembro de 2026 (Domingo), com partidas a partir das 09:30 no centro da cidade de Penafiel."
+    },
+    {
+      "question": "Quais são as distâncias e horários do evento?",
+      "answer": "O programa conta com a Corrida de 10 km às 09:30 e a Mini Corrida/Caminhada de 5 km às 09:45."
+    },
+    {
+      "question": "Qual é a causa solidária apoiada pela prova?",
+      "answer": "O evento apoia financeiramente as três Corporações de Bombeiros Voluntários do Concelho de Penafiel."
+    },
+    {
+      "question": "O que inclui o kit de participante?",
+      "answer": "A inscrição inclui dorsal oficial com chip de cronometragem (para os 10 km), t-shirt técnica oficial, abastecimentos e seguro desportivo."
+    },
+    {
+      "question": "Onde posso fazer a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online na plataforma SincTime até 7 de setembro de 2026."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Penafiel Run 2026, realizada a 20 de setembro de 2026. Consulta todos os tempos dos atletas finalistas, pódios!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-penafiel-run.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-penafiel-run.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Município de Penafiel / JF Penafiel / AMPLITUDESALUTAR - AD / SincTime",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Largo Conde Torres Novas (Campo da Feira)",
+    "street_address": null,
+    "locality": "Penafiel",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.sinctime.com/evento/497",
+  "registration_url": null,
+  "results_url": "https://www.sinctime.com/evento/497",
+  "regulations_url": "https://www.sinctime.com/storage/files/eventos/8980/6fbb/2d49/4265/b1f3/29fe/d9c9/51fb.pdf",
+  "modified_at": "2026-10-19T11:05:51+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Solidária 10 km",
+      "date": "2026-09-20",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2026-06-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12.50 €",
+          "until": "2026-09-07"
+        }
+      ]
+    },
+    {
+      "name": "Mini Corrida e Caminhada 5 km",
+      "date": "2026-09-20",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "5.00 €",
+          "until": "2026-06-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "7.50 €",
+          "until": "2026-09-07"
+        }
+      ]
+    }
+  ]
+}

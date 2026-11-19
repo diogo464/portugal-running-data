@@ -1,0 +1,116 @@
+{
+  "id": 51498,
+  "slug": "corrida-do-centro-popular-dos-trabalhadores-do-bairro-de-carcavelos",
+  "url": "https://www.portugalrunning.com/eventos/corrida-do-centro-popular-dos-trabalhadores-do-bairro-de-carcavelos/",
+  "title": "3ª Corrida do CPT Bairro de Carcavelos 2026",
+  "date": "2026-09-06",
+  "date_start": "2026-09-06",
+  "date_end": null,
+  "description": "A 3ª Corrida do Centro Popular dos Trabalhadores do Bairro de Carcavelos 2026 realiza-se a 6 de setembro de 2026 em Guifões, no concelho de Matosinhos. Organizada pela secção de atletismo do CPT Bairro de Carcavelos em parceria com a Junta de Freguesia de Guifões, a Câmara Municipal de Matosinhos e a Associação de Atletismo do Porto, a prova celebra o desporto popular e o atletismo de estrada na região.\n\nCom partida e chegada instaladas em frente ao edifício da Junta de Freguesia de Guifões, o evento inclui a Corrida de 10 km homologada com cronometragem eletrónica, a Caminhada de 6 km solidária e aberta a todas as idades, além da Prova Kids gratuita para crianças dos 6 aos 10 anos. Todos os inscritos recebem dorsal com chip, t-shirt técnica oficial, medalha comemorativa e abastecimentos.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida da Corrida do CPT Bairro de Carcavelos?",
+      "answer": "A prova decorre no domingo, 6 de setembro de 2026, com início às 09h00 em frente à Junta de Freguesia de Guifões, em Matosinhos."
+    },
+    {
+      "question": "Quais são as distâncias e o programa das provas?",
+      "answer": "O programa conta com a Corrida de 10 km e a Caminhada de 6 km às 09h00, seguidas pela Prova Kids gratuita às 10h00 para crianças dos 6 aos 10 anos."
+    },
+    {
+      "question": "Onde e em que horários pode ser levantado o kit de atleta?",
+      "answer": "Os dorsais podem ser levantados na Decathlon Matosinhos nos dias 4 de setembro (16h00-20h00) e 5 de setembro (10h00-20h00), ou no próprio dia da prova na Junta de Guifões até 1 hora antes da partida."
+    },
+    {
+      "question": "O que inclui a inscrição no evento?",
+      "answer": "A inscrição garante dorsal, cronometragem por chip na corrida, seguro desportivo oficial, medalha finisher, t-shirt técnica e abastecimento."
+    },
+    {
+      "question": "Como efetuar a inscrição oficial na prova?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma Lap2Go, com hiperligação direta disponível no portal Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do 3ª Corrida do CPT Bairro de Carcavelos 2026. Consulta os tempos e os vencedores da prova realizada a 2026-09-06!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-do-centro-popular-dos-trabalhadores-do-bairro-de-carcavelos-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-do-centro-popular-dos-trabalhadores-do-bairro-de-carcavelos-2026.webp"
+  ],
+  "categories": [
+    "run"
+  ],
+  "category_slugs": [
+    "corrida",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "CPT Bairro de Carcavelos e JF Guifões",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Junta de Freguesia de Guifões, Matosinhos",
+    "street_address": null,
+    "locality": "Matosinhos",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/corrida-centro-popular-trabalhadores-do-bairro-de-carcavelos-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/corrida-centro-popular-trabalhadores-do-bairro-de-carcavelos-2026",
+  "regulations_url": null,
+  "modified_at": "2026-09-06T17:47:05+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-09-06",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1 e 2",
+          "price": "10.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Última Hora",
+          "price": "12.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-06",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 6 km",
+      "date": "2026-09-06",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1 e 2",
+          "price": "6.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Última Hora",
+          "price": "8.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-06",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Prova Kids",
+      "date": "2026-09-06",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuito",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2026-11-29",
   "date_end": "2026-11-29",
   "description": "O 38º Grande Prémio da Mendiga 2026 realiza-se no dia 29 de Novembro de 2026 (Domingo), com partida agendada para as 11:00 no Recinto da A.R.C.D. Mendiga, em Mendiga, no concelho de Porto de Mós, distrito de Leiria. Organizado pela Associação Recreativa Cultural e Desportiva de Mendiga, este clássico do atletismo regional desafia atletas e entusiastas pelas estradas da região.\n\nA edição conta com corridas competitivas de 15 km e 10 km, uma caminhada rural de 5 km e provas jovens a partir das 09:50 para os escalões de formação. O evento oferece balneários com duches junto à meta, abastecimentos sólidos e líquidos no percurso e a possibilidade de participar no tradicional almoço de convívio da associação. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando se realiza o 38º Grande Prémio da Mendiga 2026?",
+      "answer": "O evento realiza-se no dia 29 de novembro de 2026 (Domingo), com as provas jovens a partir das 09:50, as corridas de 10 km e 15 km às 11:00 e a caminhada às 11:10."
+    },
+    {
+      "question": "Onde é o local de partida e chegada?",
+      "answer": "Todas as partidas e chegadas concentram-se no recinto da A.R.C.D. Mendiga, em Mendiga, concelho de Porto de Mós."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis?",
+      "answer": "O evento dispõe de uma corrida de 15 km, uma corrida de 10 km, uma caminhada de 5 km e provas jovens para escalões de formação (Bambis, Benjamins, Infantis e Iniciados)."
+    },
+    {
+      "question": "Qual é o valor das inscrições e onde me posso inscrever?",
+      "answer": "A corrida de 15 km custa 12,00 € e a de 10 km custa 10,00 € (com 1 € de desconto para atletas federados ADAL). A caminhada tem o valor de 6,00 €. As inscrições oficiais decorrem online até 26 de novembro."
+    },
+    {
+      "question": "Há duches e almoço convívio no evento?",
+      "answer": "Sim, a organização disponibiliza instalações balneares com duche próximas da meta e realiza o tradicional almoço convívio nas instalações da associação, com senhas disponíveis no secretariado."
+    }
+  ],
   "short_description": "O 38º Grande Prémio da Mendiga 2026 realiza-se a 29 de novembro em Mendiga, Porto de Mós. Provas de 15 km, 10 km e caminhada. Consulta o percurso e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-grande-premio-da-mendiga-5.webp",
   "images": [
@@ -45,6 +67,60 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/file/d/12W_jQ0m97t4Zxfm9TiFh_L8klBvsXG4O/view?usp=sharing",
   "modified_at": "2026-11-11T07:41:03+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 15km",
+      "date": "2026-11-29",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida 10km",
+      "date": "2026-11-29",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "10,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada (5 km)",
+      "date": "2026-11-29",
+      "time": "11:10",
+      "pricing": [
+        {
+          "name": null,
+          "price": "6,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Prova Jovem",
+      "date": "2026-11-29",
+      "time": "09:50",
+      "pricing": [
+        {
+          "name": null,
+          "price": "0,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.4984386,
     "longitude": -8.8482916

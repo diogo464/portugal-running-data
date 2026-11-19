@@ -7,6 +7,28 @@
   "date_start": "2027-02-28",
   "date_end": "2027-02-28",
   "description": "O 5º Cross São Salvador 2027 (V Cross S. Salvador – Os Ílhavos) realiza-se no domingo, 28 de fevereiro de 2027, no cenário natural do Parque de Lazer da Murteira (Pinhal da Murteira), junto ao histórico bairro da Vista Alegre, no concelho de Ílhavo, distrito de Aveiro. Integrado nas comemorações do 50º aniversário da ACD “Os Ílhavos”, o evento inicia as partidas às 09:30 com os escalões de formação e disputa a corrida principal às 11:00.\n\nDesenhado num circuito de corta-mato com piso misto de pinhal e caminhos florestais dentro de uma área ambiental protegida da freguesia de São Salvador, o programa contempla cinco provas jovens graduadas por idade — 400 m (Sub-10), 800 m (Sub-12), 1.000 m (Sub-14), 1.400 m (Sub-16) e 2.500 m (Sub-18) — antes do arranque da prova principal de 5 km (5.000 m) destinada a Sub-20, Sub-23, Seniores e Veteranos.\n\nOrganizado conjuntamente pela Junta de Freguesia de São Salvador (Ílhavo) e pela Associação Cultural e Desportiva “Os Ílhavos”, o cross está aberto a atletas federados, clubes populares e agrupamentos de escolas, oferecendo inscrições gratuitas para todos os escalões jovens, prémios monetários aos cinco primeiros da geral masculina e feminina nos 5.000 m e T-shirt técnica comemorativa.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 5º Cross São Salvador 2027?",
+      "answer": "O 5º Cross São Salvador – Os Ílhavos realiza-se no domingo, 28 de fevereiro de 2027, no Parque de Lazer da Murteira (Pinhal da Murteira / Parque de Merendas da Vista Alegre), em Ílhavo, distrito de Aveiro. O secretariado funciona no local das 08:30 às 10:30."
+    },
+    {
+      "question": "Quais são os horários e as distâncias de cada escalão?",
+      "answer": "O programa começa às 09:30 com os Sub-18 Juvenis (+/- 2.500 m), seguindo-se às 09:55 os Sub-16 Iniciados (1.400 m), às 10:10 os Sub-14 Infantis (1.000 m), às 10:25 os Sub-12 Benjamins B (800 m) e às 10:40 os Sub-10 Benjamins A (400 m). A prova principal de +/- 5.000 m (Sub-20, Sub-23, Seniores e Veteranos I, II e III) parte às 11:00."
+    },
+    {
+      "question": "Qual é o valor das inscrições e até quando posso inscrever-me?",
+      "answer": "As inscrições estão abertas até às 23:59 do dia 24 de fevereiro de 2027. A participação é gratuita para todos os escalões jovens (Benjamins A e B, Sub-14, Sub-16, Sub-18 e agrupamentos escolares). Para os escalões de Sub-20, Sub-23, Seniores e Veteranos, a inscrição tem o valor único de 5,00 €."
+    },
+    {
+      "question": "O que inclui o kit de atleta e quais são os prémios atribuídos?",
+      "answer": "Os atletas dos escalões Sub-20, Sub-23, Seniores e Veteranos recebem uma T-shirt técnica e garrafa de água, enquanto os atletas das camadas jovens recebem um pin oficial do clube. Na prova principal de 5.000 m há prémios monetários para os 5 primeiros da Geral M/F (100 € ao 1º, 60 € ao 2º, 40 € ao 3º, 25 € ao 4º e 20 € ao 5º), além de troféus individuais e coletivos."
+    },
+    {
+      "question": "Quem são as entidades organizadoras do 5º Cross São Salvador?",
+      "answer": "O evento é organizado em conjunto pela Junta de Freguesia de São Salvador (Ílhavo) e pela Associação Cultural e Desportiva “Os Ílhavos”, integrando as comemorações do 50º aniversário do clube."
+    }
+  ],
   "short_description": "O 5º Cross São Salvador 2027 realiza-se a 28 de fevereiro na Vista Alegre, Ílhavo. Prova principal de 5 km e escalões jovens gratuitos. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cross-sao-salvador-2027.webp",
   "images": [
@@ -40,6 +62,69 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2027/cross-os-ilhavos/Regulamento-cross-os-ilhavos-2027-min.pdf",
   "modified_at": "2026-11-13T18:34:46+00:00",
+  "subevents": [
+    {
+      "name": "Sub-18 Juvenis Masc. e Fem. (2,5 km)",
+      "date": "2027-02-28",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Nascidos em 2010–2011",
+          "price": "Grátis",
+          "until": "2027-02-24"
+        }
+      ]
+    },
+    {
+      "name": "Sub-16 Iniciados Masc. e Fem. (1,4 km)",
+      "date": "2027-02-28",
+      "time": "09:55",
+      "pricing": [
+        {
+          "name": "Nascidos em 2012–2013",
+          "price": "Grátis",
+          "until": "2027-02-24"
+        }
+      ]
+    },
+    {
+      "name": "Sub-14 Infantis Masc. e Fem. (1 km)",
+      "date": "2027-02-28",
+      "time": "10:10",
+      "pricing": [
+        {
+          "name": "Nascidos em 2014–2015",
+          "price": "Grátis",
+          "until": "2027-02-24"
+        }
+      ]
+    },
+    {
+      "name": "Sub-12 Benjamins B (800 m) e Sub-10 Benjamins A (400 m)",
+      "date": "2027-02-28",
+      "time": "10:25",
+      "pricing": [
+        {
+          "name": "Sub-12 às 10:25 (800 m) e Sub-10 às 10:40 (400 m)",
+          "price": "Grátis",
+          "until": "2027-02-24"
+        }
+      ]
+    },
+    {
+      "name": "Cross Principal 5 km (Sub-20, Sub-23, Seniores e Veteranos)",
+      "date": "2027-02-28",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "5,00 € (até 24/02/2027 às 23:59)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.592102,
     "longitude": -8.6851064

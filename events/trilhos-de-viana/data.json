@@ -7,6 +7,28 @@
   "date_start": "2027-02-07",
   "date_end": "2027-02-07",
   "description": "Os VIII Trilhos de Viana 2027 realizam-se no domingo, 7 de Fevereiro de 2027, com partidas e chegadas nos terrenos anexos ao Estádio Municipal Manuela Machado, na Meadela, concelho e distrito de Viana do Castelo. Na sua oitava edição e integrada na Taça de Trail da AAVC, a prova percorre os trilhos técnicos, caminhos florestais e linhas de água da emblemática Montanha de Santa Luzia.\n\nO programa contempla três percursos adaptados a diferentes níveis de preparação: o Trail Longo de 26 km com 1300 m D+ (partida às 08:30), o Trail Curto de 14 km com 700 m D+ (partida às 09:00) e uma Caminhada de 8 km (partida às 09:00). Garante que cumpres todos os requisitos consultando o nosso guia de material obrigatório no trail running, explora o calendário nacional de provas de trail e descobre mais eventos na região em corridas em Viana do Castelo.\n\nA organização técnica está a cargo da Associação Trilhos de Viana (sob direção técnica de Leandro Freitas), com o apoio institucional da Câmara Municipal de Viana do Castelo e vertente solidária a favor dos Bombeiros Voluntários de Viana do Castelo e do Agrupamento nº 348 de Escuteiros da Meadela.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realizam os VIII Trilhos de Viana 2027?",
+      "answer": "O evento realiza-se no domingo, 7 de fevereiro de 2027, com partidas e chegadas nos terrenos anexos ao Estádio Municipal Manuela Machado (Meadela, Viana do Castelo). O Trail Longo de 26 km parte às 08:30, enquanto o Trail Curto de 14 km e a Caminhada de 8 km partem às 09:00, com encerramento às 15:00."
+    },
+    {
+      "question": "Quais são os preços, vagas e prazos de inscrição?",
+      "answer": "As inscrições decorrem de 15 de novembro de 2026 até às 24:00 de 3 de fevereiro de 2027, limitadas a 250 vagas no Trail Longo 26 km (18,00 €), 500 vagas no Trail Curto 14 km (16,00 €) e 250 vagas na Caminhada 8 km (10,00 €). Podes adicionar camisola técnica (+3,00 €) ou premium (+7,00 €), existindo descontos de 10% (>10 atletas) e 20% (>20 atletas) para equipas."
+    },
+    {
+      "question": "Onde e em que horários funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no Estádio Municipal Manuela Machado (Meadela) na sexta-feira, 5 de fevereiro (17:00 às 19:00), no sábado, 6 de fevereiro (14:30 às 19:00), e no domingo da prova, 7 de fevereiro (07:00 às 08:30)."
+    },
+    {
+      "question": "Qual é o desnível positivo, tempo limite e material obrigatório?",
+      "answer": "O Trail Longo de 26 km acumula 1300 m D+ e o Trail Curto de 14 km soma 700 m D+ na Montanha de Santa Luzia. Não existem barreiras horárias intermédias (fecho pelos atletas-vassoura). Nos dois trails é obrigatório transportar manta térmica, telemóvel, apito e depósito de água de pelo menos 0,5 L (penalização de 15 minutos por item em falta)."
+    },
+    {
+      "question": "O que inclui a inscrição e qual é a vertente solidária da prova?",
+      "answer": "A inscrição inclui dorsal com chip, seguro de acidentes pessoais, medalha de finalista, banhos no final e reforço alimentar na meta (incluindo Bola de Berlim, barra energética e bebida). Por cada inscrição, 1,00 € reverte para os Bombeiros Voluntários de Viana do Castelo e 0,50 € para os Escuteiros da Meadela."
+    }
+  ],
   "short_description": "Os VIII Trilhos de Viana 2027 realizam-se a 7 de fevereiro em Santa Luzia, Viana do Castelo. Trail 26 km, 14 km e Caminhada 8 km. Vê regulamento e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trilhos-de-viana-2027.webp",
   "images": [
@@ -46,6 +68,47 @@
   "results_url": null,
   "regulations_url": "https://www.cyclonessports.com/provas/20270207TrilhosDeViana/20270207_regulamento.pdf",
   "modified_at": "2026-11-12T09:08:12+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 26 km",
+      "date": "2027-02-07",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "Inscrição Geral (250 vagas)",
+          "price": "18,00 € (15/11/2026 a 03/02/2027 (+3 € t-shirt técnica | +7 € premium))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 14 km",
+      "date": "2027-02-07",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral (500 vagas)",
+          "price": "16,00 € (15/11/2026 a 03/02/2027 (+3 € t-shirt técnica | +7 € premium))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2027-02-07",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral (250 vagas)",
+          "price": "10,00 € (15/11/2026 a 03/02/2027 (+3 € t-shirt técnica | +7 € premium))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.7174531,
     "longitude": -8.817573

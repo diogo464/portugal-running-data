@@ -1,0 +1,150 @@
+{
+  "id": 51612,
+  "slug": "biorace-challenge",
+  "url": "https://www.portugalrunning.com/eventos/biorace-challenge/",
+  "title": "BioRace Challenge 2026",
+  "date": "2026-09-26",
+  "date_start": "2026-09-26",
+  "date_end": null,
+  "description": "O BioRace Challenge 2026 (10ª edição) realiza-se no dia 26 de Setembro de 2026 na freguesia de Salreu, concelho de Estarreja, no distrito de Aveiro. Promovida pelo Município de Estarreja e integrada no deslumbrante ecossistema natural do BioRia, esta emblemática corrida de obstáculos (OCR) convida atletas individuais e equipas a desafiarem os seus limites em plena harmonia com a biodiversidade lagunar da Ria de Aveiro.\n\nCom recinto, secretariado, partida e chegada concentrados no Centro de Interpretação Ambiental do BioRia, a prova propõe uma empolgante combinação de corrida na natureza com dezenas de obstáculos naturais e artificiais onde é preciso correr, saltar, escalar e rastejar pela lama e cursos de água. O programa oficial contempla a BioRace 10k com partidas escalonadas das 14:20 às 17:00, a acessível BioRace 5k com vagas das 10:45 às 12:00 e a vibrante BioRace Júnior com obstáculos adaptados aos mais jovens. O evento disponibiliza cronometragem por chip, banhos quentes, bengaleiro, praça de alimentação com foodtrucks e medalha finisher para todos os participantes.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o BioRace Challenge 2026?",
+      "answer": "A 10ª edição do evento realiza-se no sábado, 26 de Setembro de 2026, com recinto e partidas instalados junto ao Centro de Interpretação Ambiental do BioRia, em Salreu, Estarreja."
+    },
+    {
+      "question": "Quais são as distâncias e percursos disponíveis?",
+      "answer": "O evento oferece a BioRace 10k (com vagas de partida das 14:20 às 17:00), a BioRace 5k (com partidas das 10:45 às 12:00) e a BioRace Júnior com obstáculos e distâncias especialmente desenhados para crianças e jovens."
+    },
+    {
+      "question": "Como funcionam as saídas Elite?",
+      "answer": "As saídas Elite abrem as partidas de cada distância (10:45 nos 5k e 14:20 nos 10k) e destinam-se aos atletas mais competitivos, permitindo enfrentar os obstáculos com percurso livre e menor densidade de atletas mediante uma taxa adicional de 3,00 €."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial e quais as fases?",
+      "answer": "As inscrições oficiais são efetuadas na plataforma Lap2Go (lap2go.com), com valores progressivos divididos em quatro fases: até 30 de Junho, até 31 de Julho, até 31 de Agosto e inscrições de última hora no secretariado da prova."
+    },
+    {
+      "question": "Quais são as infraestruturas de apoio aos atletas no recinto?",
+      "answer": "O recinto disponibiliza secretariado, bengaleiro para guarda de sacos, balneários com duches, postos de primeiros socorros, praça de restauração com foodtrucks e animação musical."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do BioRace Challenge 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-biorace-challenge.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-biorace-challenge.webp"
+  ],
+  "categories": [
+    "kids",
+    "run"
+  ],
+  "category_slugs": [
+    "obstaculos",
+    "ocr-kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Município de Estarreja / BioRia",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Centro de Interpretação Ambiental do BioRia, Salreu",
+    "street_address": null,
+    "locality": "Estarreja",
+    "region": "Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/biorace-estarreja-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/biorace-estarreja-2026",
+  "regulations_url": "https://s3.lap2go.com/events/2026/biorace-estarreja/Regulamento-biorace-estarreja-2026_Rev20260622-min.pdf",
+  "modified_at": "2026-10-29T18:43:44+00:00",
+  "subevents": [
+    {
+      "name": "BioRace 10k (Obstáculos)",
+      "date": "2026-09-26",
+      "time": "14:20 às 17:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "25,00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "28,00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "33,00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Última Hora",
+          "price": "41,00 € (no secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "BioRace 5k (Obstáculos)",
+      "date": "2026-09-26",
+      "time": "10:45 às 12:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "20,00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "23,00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "28,00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Última Hora",
+          "price": "36,00 € (no secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "BioRace Júnior",
+      "date": "2026-09-26",
+      "time": "Manhã",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "13,00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15,00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "17,00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Última Hora",
+          "price": "22,00 € (no secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

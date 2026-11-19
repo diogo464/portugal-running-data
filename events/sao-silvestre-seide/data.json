@@ -7,6 +7,28 @@
   "date_start": "2026-12-08",
   "date_end": "2026-12-08",
   "description": "A 8ª São Silvestre de Seide 2026 realiza-se no feriado de terça-feira, dia 8 de dezembro de 2026, com partida e chegada no Parque da Freguesia de Seide São Miguel, no concelho de Vila Nova de Famalicão (distrito de Braga). Integrada oficialmente no Circuito das São Silvestres de Famalicão e no Circuito Jovem das São Silvestres de Famalicão, esta emblemática prova minhota percorre as estradas asfaltadas da União de Freguesias de Seide, terra ligada à memória literária de Camilo Castelo Branco, reunindo atletas federados, populares e famílias numa tarde e início de noite de grande entusiasmo desportivo.\n\nO programa desportivo arranca à tarde com as provas gratuitas da Corrida Kids (500 m a 3.000 m) para os escalões de Benjamins A (500 m), Benjamins B (500 m), Infantis (1.000 m), Iniciados (1.500 m) e Juvenis (3.000 m), culminando às 18:00 com a Corrida Principal de 8 km e às 18:05 com a Caminhada de 5 km. Todos os inscritos recebem t-shirt técnica de oferta, dorsal, seguro desportivo e medalha de participação à chegada, contando a corrida de 8 km com abastecimento de água aos 4 km e na meta, prémios monetários para o pódio geral masculino e feminino (50 €, 30 € e 20 €), troféus por escalão e por equipas, bem como banhos quentes na sede do Agrupamento 463 do CNE em Seide São Miguel.\n\nA organização está a cargo da União de Freguesias de Seide, com a colaboração técnica da Associação de Desporto e Aventura 365 Running Project e o apoio da Câmara Municipal de Vila Nova de Famalicão (Corre Famalicão), ADERE, GRUTACA, GRUCAMO e CNE Agrupamento 463.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 8ª São Silvestre de Seide 2026?",
+      "answer": "A 8ª São Silvestre de Seide 2026 realiza-se no feriado de terça-feira, dia 8 de dezembro de 2026, com partida e chegada no Parque da Freguesia de Seide São Miguel, no concelho de Vila Nova de Famalicão (distrito de Braga). As provas da Corrida Kids decorrem a partir das 16:00 (com concentração e limite de levantamento de dorsal às 15:30), a Corrida Principal de 8 km parte às 18:00 e a Caminhada de 5 km às 18:05."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição na São Silvestre de Seide 2026?",
+      "answer": "As inscrições encerram a 1 de dezembro de 2026 e incluem t-shirt de oferta e medalha de participação. Na Corrida Principal de 8 km o valor é de 8,00 € até 31 de outubro de 2026 e de 10,00 € de 1 de novembro a 1 de dezembro de 2026. Na Caminhada de 5 km o custo é de 6,00 € até 31 de outubro e de 8,00 € até 1 de dezembro. Todas as provas da Corrida Kids (Benjamins, Infantis, Iniciados e Juvenis) têm inscrição gratuita (0,00 €). Os atletas já inscritos no Circuito das São Silvestres de Famalicão ou no Circuito Jovem ficam automaticamente inscritos."
+    },
+    {
+      "question": "Onde e em que horário posso levantar o dorsal e kit de atleta?",
+      "answer": "O levantamento dos dorsais realiza-se exclusivamente no dia do evento, 8 de dezembro de 2026, entre as 09:00 e as 17:30, na sede da Junta de Freguesia em Seide São Miguel (4770-631). Para os jovens atletas da Corrida Kids, o levantamento do dorsal deve ser efetuado obrigatoriamente até às 15:30."
+    },
+    {
+      "question": "Quais são os escalões etários e prémios atribuídos na prova?",
+      "answer": "Na Corrida Principal de 8 km (Sub-23 dos 18 aos 23 anos, Seniores 24–39, Veteranos 40, Veteranos 50 e Veteranos +60, masculinos e femininos) há troféus para os 3 primeiros da geral absoluta M/F, para os 3 primeiros de cada escalão M/F e para as 3 primeiras equipas M/F, além de prémios monetários acumuláveis na geral absoluta M/F (1º 50,00 €, 2º 30,00 € e 3º 20,00 €). Na Corrida Kids são atribuídos troféus aos 3 primeiros M/F de cada escalão e às 3 melhores equipas da classificação coletiva conjunta."
+    },
+    {
+      "question": "Existem abastecimentos e balneários para banho quente após a corrida?",
+      "answer": "Sim. A Corrida Principal de 8 km dispõe de dois postos de abastecimento de água (aproximadamente aos 4 km e na zona de chegada), existindo igualmente abastecimento final para a Caminhada e Corrida Kids. Após a prova, a organização disponibiliza instalações para banho quente na sede do Agrupamento 463 do Corpo Nacional de Escutas (CNE), em Seide São Miguel."
+    }
+  ],
   "short_description": "A 8ª São Silvestre de Seide 2026 realiza-se a 8 de dezembro em Vila Nova de Famalicão. Corrida de 8 km, caminhada de 5 km e Kids grátis. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-seide.webp",
   "images": [
@@ -46,6 +68,98 @@
   "results_url": null,
   "regulations_url": "https://sinctime.com/storage/files/eventos/c050/cd06/0b66/4699/85b5/aab9/d3dd/02ab.pdf",
   "modified_at": "2026-11-11T07:42:16+00:00",
+  "subevents": [
+    {
+      "name": "São Silvestre de Seide — Corrida Principal 8 km",
+      "date": "2026-12-08",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 31 de outubro de 2026)",
+          "price": "8,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (1 de novembro a 1 de dezembro de 2026)",
+          "price": "10,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-12-08",
+      "time": "18:05",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 31 de outubro de 2026)",
+          "price": "6,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (1 de novembro a 1 de dezembro de 2026)",
+          "price": "8,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida Kids — Benjamins A e B (500 m)",
+      "date": "2026-12-08",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (até 1 de dezembro de 2026)",
+          "price": "0,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida Kids — Infantis (1.000 m)",
+      "date": "2026-12-08",
+      "time": "16:20",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (até 1 de dezembro de 2026)",
+          "price": "0,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida Kids — Iniciados (1.500 m)",
+      "date": "2026-12-08",
+      "time": "16:40",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (até 1 de dezembro de 2026)",
+          "price": "0,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida Kids — Juvenis (3.000 m)",
+      "date": "2026-12-08",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (até 1 de dezembro de 2026)",
+          "price": "0,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.39794699999999,
     "longitude": -8.4614601

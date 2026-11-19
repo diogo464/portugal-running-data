@@ -7,6 +7,28 @@
   "date_start": "2026-12-13",
   "date_end": "2026-12-13",
   "description": "A São Silvestre de Arrifana 2026 (2ª edição) realiza-se no final de tarde de domingo, 13 de dezembro de 2026, com partida e meta instaladas no Largo Manuel José Pereira, na vila de Arrifana (concelho de Santa Maria da Feira, distrito de Aveiro). O programa arranca às 17:30 com a sessão de aquecimento geral, seguindo-se a partida da Corrida Principal de 10 km às 18:00 (primeiro bloco) e o início da Caminhada Familiar de 5 km às 18:05 (segundo bloco).\n\nAo correres pelas ruas de Arrifana, desfrutas de um circuito urbano de estrada totalmente vedado ao trânsito automóvel, com sinalização quilométrica, posto de abastecimento líquido aos 5 km e tempo limite máximo de 2 horas. A competição de 10 km conta com arbitragem oficial do Conselho Regional de Arbitragem da Associação de Atletismo de Aveiro, premiando os 5 primeiros classificados da geral (masculina e feminina), o pódio de cada escalão (Juniores a Veteranos V +60) e as equipas (soma dos 4 primeiros atletas).\n\nOrganizada pelo grupo Pés no Asfalto, em estreita parceria com a Junta de Freguesia de Arrifana e a Câmara Municipal de Santa Maria da Feira, a prova assegura a todos os inscritos *t-shirt* técnica oficial, dorsal personalizado (com chip de cronometragem nos 10 km), seguro desportivo nominal e abastecimentos, sendo o levantamento dos kits efetuado no Salão dos Bombeiros de Arrifana (ao lado dos CTT). Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 2ª São Silvestre de Arrifana 2026?",
+      "answer": "O evento realiza-se no domingo, 13 de dezembro de 2026, com partida e chegada no Largo Manuel José Pereira, em Arrifana (concelho de Santa Maria da Feira). O aquecimento começa às 17:30, a Corrida de 10 km parte às 18:00 e a Caminhada Familiar de 5 km parte às 18:05 (tempo limite de 2 horas)."
+    },
+    {
+      "question": "Quais são os preços e prazos das fases de inscrição?",
+      "answer": "Para a Corrida de 10 km: 11,00 € na 1ª Fase (15 de julho a 31 de agosto de 2026) e 12,00 € na 2ª Fase (1 de setembro a 8 de dezembro de 2026). Para a Caminhada Familiar de 5 km: 7,00 € na 1ª Fase (até 31 de agosto) e 8,00 € na 2ª Fase (1 de setembro a 8 de dezembro de 2026, às 23:59)."
+    },
+    {
+      "question": "Onde é efetuado o levantamento dos kits de participante?",
+      "answer": "Os kits (incluindo t-shirt técnica e dorsal oficial) são entregues exclusivamente no Salão dos Bombeiros de Arrifana, situado ao lado dos CTT de Arrifana, mediante apresentação do Cartão de Cidadão e do comprovativo de inscrição com o número de dorsal."
+    },
+    {
+      "question": "Quais são os escalões e prémios atribuídos nos 10 km?",
+      "answer": "São atribuídos troféus aos 5 primeiros classificados da Geral Masculina e Feminina, bem como aos 3 primeiros de cada escalão M/F: Juniores (18-19 anos), Seniores (20-39 anos), Vet I (40-44), Vet II (45-49), Vet III (50-54), Vet IV (55-59) e Vet V (+60 anos). Os atletas podem acumular prémios, e na classificação coletiva pontuam os primeiros 4 atletas de cada equipa."
+    },
+    {
+      "question": "Existe abastecimento a meio do percurso?",
+      "answer": "Sim, a prova competitiva de 10 km dispõe de posto de abastecimento ao km 5, além do reforço na zona de meta no Largo Manuel José Pereira."
+    }
+  ],
   "short_description": "A 2ª São Silvestre de Arrifana 2026 realiza-se a 13 de dezembro em Santa Maria da Feira. Corrida 10 km e Caminhada 5 km. Consulta os horários e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-de-arrifana.webp",
   "images": [
@@ -43,6 +65,50 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2026/ss-arrifana/Regulamento-ss-arrifana-2026_Rev20260817-min.pdf",
   "modified_at": "2026-11-11T07:43:37+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre de Arrifana 10 km",
+      "date": null,
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "11,00 €",
+          "after": "2026-07-15",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12,00 €",
+          "after": "2026-09-01",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Familiar 5 km",
+      "date": null,
+      "time": "18:05",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "7,00 €",
+          "after": "2026-07-15",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "8,00 €",
+          "after": "2026-09-01",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.9257594,
     "longitude": -8.5478589

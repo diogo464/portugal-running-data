@@ -1,0 +1,106 @@
+{
+  "id": 51649,
+  "slug": "nac-trail",
+  "url": "https://www.portugalrunning.com/eventos/nac-trail/",
+  "title": "NAC Trail 2026",
+  "date": "2026-09-27",
+  "date_start": "2026-09-27",
+  "date_end": null,
+  "description": "O NAC Trail 2026 realiza-se no dia 27 de Setembro de 2026 no concelho de Oliveira de Azeméis, distrito de Aveiro. Organizado pelo dinâmico Núcleo de Atletismo de Cucujães (NAC) em estreita parceria com o Município de Oliveira de Azeméis, o evento pontua oficialmente para o Circuito Distrital de Trail Running da Associação de Atletismo de Aveiro.\n\nCom partida e chegada no aprazível Parque Urbano de Oliveira de Azeméis, as provas arrancam às 09:30 para o Trail Sprint de 17 km (700m D+) e para o Mini Trail de 10 km (350m D+), seguindo-se às 09:35 a Caminhada de 10 km. O traçado percorre trilhos florestais densos e linhas de água bucólicas da região, oferecendo aos atletas uma imersão na natureza com abastecimentos completos e total segurança.\n\nA inscrição contempla t-shirt técnica oficial alusiva à prova, seguro desportivo, cronometragem eletrónica por chip e prémios para os melhores classificados individuais e coletivos.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o NAC Trail 2026?",
+      "answer": "A prova realiza-se no domingo, 27 de Setembro de 2026, com partida e chegada no Parque Urbano de Oliveira de Azeméis."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O Trail Sprint (17 km) e o Mini Trail (10 km) partem às 09:30, e a Caminhada (10 km) inicia-se às 09:35."
+    },
+    {
+      "question": "Qual é o desnível e dificuldade dos percursos?",
+      "answer": "O Trail Sprint tem 17 km com cerca de 700m D+, enquanto o Mini Trail e a Caminhada apresentam 10 km com 350m D+ em piso misto de terra e trilhos rurais."
+    },
+    {
+      "question": "Quais são os preços de inscrição no evento?",
+      "answer": "As inscrições na 1ª fase têm o valor de 13,00 € para o Trail Sprint, 10,00 € para o Mini Trail e 8,00 € para a Caminhada."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais e o regulamento completo estão disponíveis na plataforma Lap2Go através do botão de inscrição na página do evento no Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do NAC Trail 2026, realizada a 27 de setembro de 2026. Consulta todos os tempos dos atletas finalistas, pódios!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/nac-trail-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/nac-trail-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Núcleo de Atletismo de Cucujães (NAC) e Município de Oliveira de Azeméis",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Parque Urbano de Oliveira de Azeméis, Oliveira de Azeméis",
+    "street_address": null,
+    "locality": "Oliveira de Azeméis",
+    "region": "Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/nac-trail-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/nac-trail-2026",
+  "regulations_url": "https://s3.lap2go.com/events/2026/nac-trail/Regulamento-nac-trail-2026-min.pdf",
+  "modified_at": "2026-10-19T11:08:50+00:00",
+  "subevents": [
+    {
+      "name": "Trail Sprint K17",
+      "date": "2026-09-27",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "13.00 € (150 vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail K10",
+      "date": "2026-09-27",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10.00 € (100 vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-09-27",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "8.00 € (100 vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

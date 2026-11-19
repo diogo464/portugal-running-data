@@ -7,6 +7,28 @@
   "date_start": "2026-11-22",
   "date_end": "2026-11-22",
   "description": "O Bocal Trail Run 2026 (2ª edição – BTR II) realiza-se no dia 22 de novembro de 2026 (domingo), com partida e chegada no Campo Santo do ACD Bocal, na localidade do Bocal, concelho de Mafra (distrito de Lisboa). Com abertura do secretariado às 07:00 e controlo zero às 08:30, a partida conjunta está agendada para as 09:00, tendo um limite global de 500 participantes.\n\nOs percursos percorrem os vales, linhas de água, caminhos rurais e trilhos florestais da região saloia do concelho de Mafra, combinando secções técnicas de terra batida, pedra, raízes e vegetação densa. O programa integra o Trail Longo de 26 km (1100m D+, pontuável para o Circuito de Trail Longo da Associação de Atletismo de Lisboa), o Trail Curto de 18 km (850m D+, pontuável para o Circuito de Trail Sprint da AAL) e o Mini Trail / Caminhada de 13 km (550m D+), todos com tempo limite de 6 horas.\n\nPlaneado e organizado pela MSTT Trail Team Associação (MSTT), o evento garante dorsal com chip de cronometragem eletrónica para as três distâncias, abastecimentos sólidos e líquidos, lembrança finisher, seguro desportivo e banhos no final da prova. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário de partida do Bocal Trail Run 2026?",
+      "answer": "O Bocal Trail Run 2026 realiza-se no dia 22 de novembro de 2026 (domingo), no Campo Santo do ACD Bocal, em Mafra. O secretariado abre às 07:00, o controlo zero decorre às 08:30 e a partida das provas é dada às 09:00."
+    },
+    {
+      "question": "Quais são as distâncias e os desníveis acumulados do BTR II?",
+      "answer": "O evento é composto por três distâncias com tempo limite global de 6 horas: Trail Longo de 26 km (cerca de 1100m D+), Trail Curto de 18 km (cerca de 850m D+) e Mini Trail / Caminhada de 13 km (cerca de 550m D+)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição no Bocal Trail Run 2026?",
+      "answer": "As inscrições dividem-se em três fases: até 31 de agosto (16 € nos 26 km, 14 € nos 18 km e 12 € nos 13 km), de 1 de setembro a 31 de outubro (19 € nos 26 km, 17 € nos 18 km e 15 € nos 13 km) e de 1 a 15 de novembro (24 € nos 26 km, 22 € nos 18 km e 20 € nos 13 km)."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido aos participantes?",
+      "answer": "No Trail Longo (26 km) e no Trail Curto (18 km) é obrigatório transportar dorsal visível, telemóvel operacional, manta térmica, recipiente com água e apito. No Mini Trail / Caminhada (13 km) é obrigatório o dorsal visível e telemóvel operacional. A organização não fornece copos nos abastecimentos."
+    },
+    {
+      "question": "Quem organiza o Bocal Trail Run 2026 e que serviços estão incluídos?",
+      "answer": "A prova é organizada pela MSTT Trail Team Associação, pontuando para os Circuitos de Trail Longo e Trail Sprint da Associação de Atletismo de Lisboa (AAL). A inscrição inclui dorsal com chip, abastecimentos sólidos e líquidos, lembrança finisher, seguro desportivo e banhos finais."
+    }
+  ],
   "short_description": "O Bocal Trail Run 2026 (2ª edição) realiza-se a 22 de novembro no Bocal, Mafra. Provas de 26 km, 18 km e Mini Trail/Caminhada de 13 km. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/bocal-trail-run-2026.webp",
   "images": [
@@ -41,6 +63,95 @@
   "results_url": null,
   "regulations_url": "https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/versao-02-04-out-2026.pdf",
   "modified_at": "2026-11-11T07:40:41+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 26 km",
+      "date": "2026-11-22",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "16.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "19.00 €",
+          "after": "2026-09-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "24.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "1100m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto 18 km",
+      "date": "2026-11-22",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "14.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "17.00 €",
+          "after": "2026-09-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "22.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "850m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail / Caminhada 13 km",
+      "date": "2026-11-22",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "after": "2026-09-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "20.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "550m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.9443106,
     "longitude": -9.3320856

@@ -7,6 +7,28 @@
   "date_start": "2027-03-07",
   "date_end": "2027-03-07",
   "description": "A Meia Maratona de Paris 2027 (oficialmente HOKA Semi de Paris) realiza-se no domingo, 7 de março de 2027, no coração de Paris, em França. Com mais de 110.000 pré-inscritos no sorteio de abertura, esta clássica francesa inaugura a grande temporada europeia de primavera na distância oficial homologada de 21,097 km.\n\nPara a edição de 2027, a nova direção técnica anuncia uma renovação completa do traçado urbano nas margens do rio Sena e pelos bairros históricos e grandes avenidas haussmannianas da capital francesa, cujo mapa detalhado e zonas exatas de partida e meta serão revelados no início de 2027. A corrida decorre em estrada fechada ao trânsito, com partida organizadas por vagas de tempo (incluindo sas preferencial sub-1h20 mediante comprovativo oficial) e barreira horária máxima fixada nas 3 horas.\n\nA prova passa a ser organizada pela Cadence Running United sob a égide regulamentar da Fédération Française d’Athlétisme (FFA). Para validar o dorsal, todos os atletas internacionais maiores de 18 anos devem submeter gratuitamente o certificado digital Pass Prévention Santé (PPS) na plataforma oficial da FFA até 28 de fevereiro de 2027, visto que licenças desportivas emitidas por federações estrangeiras não são aceites. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando se realiza a Meia Maratona de Paris 2027 e qual é o tempo limite?",
+      "answer": "O HOKA Semi de Paris realiza-se no domingo, 7 de março de 2027, na distância oficial homologada de 21,097 km. O tempo limite regulamentar (barreira horária) para concluir a prova é de 3 horas após a passagem na partida."
+    },
+    {
+      "question": "Já são conhecidos o percurso e os horários de partida da edição de 2027?",
+      "answer": "Com a transição organizativa para a Cadence Running United, a edição de 2027 estreia um traçado inédito pelas ruas de Paris, cujas zonas exatas de partida e chegada, horários das vagas (sas de départ) e local de levantamento de dorsais serão divulgados no início de 2027 no portal oficial."
+    },
+    {
+      "question": "Quais são os preços e como conseguir dorsal para o HOKA Semi de Paris 2027?",
+      "answer": "A tarifa única geral (Grand Public) atribuída por sorteio é de 79,00 € (existindo ainda o Dossard Passerelle social a 25,00 €). Após o sorteio de setembro de 2026, permanecem disponíveis dorsais associativos (Dossards Engagés), pacotes de operadores turísticos oficiais, ofertas empresariais e a Plataforma Oficial de Revenda que abre a 1 de dezembro de 2026."
+    },
+    {
+      "question": "Os atletas portugueses precisam de atestado médico ou do Pass Prévention Santé (PPS)?",
+      "answer": "Sim. Nos termos do artigo 2.3 do regulamento da FFA, as licenças de federações estrangeiras não são válidas. Qualquer atleta residente fora de França (com 18 anos completos até 31 de dezembro de 2027) tem de obter o Pass Prévention Santé (PPS) em pps.athle.fr com menos de 1 ano de emissão e submetê-lo no painel do participante até às 23h59 de 28 de fevereiro de 2027."
+    },
+    {
+      "question": "É possível levantar o dorsal no próprio domingo da corrida?",
+      "answer": "Não. O regulamento oficial determina que nenhum dorsal é entregue no dia da prova nem na zona de partida. O levantamento é obrigatório nos dias anteriores mediante apresentação de documento de identificação oficial válido e do código QR da convocatória."
+    }
+  ],
   "short_description": "A Meia Maratona de Paris 2027 (HOKA Semi de Paris) realiza-se a 7 de março em Paris, França (21,1 km, limite 3h). Consulta regulamento, tarifas e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-de-paris-2027.webp",
   "images": [
@@ -40,6 +62,30 @@
   "results_url": null,
   "regulations_url": "https://www.hokasemimarathondeparis.com/fr/reglement",
   "modified_at": "2026-11-12T13:48:52+00:00",
+  "subevents": [
+    {
+      "name": "HOKA Semi de Paris (21,1 km)",
+      "date": "2027-03-07",
+      "time": null,
+      "pricing": [
+        {
+          "name": "Tarifa Geral (Sorteio)",
+          "price": "79,00 € (tarifa única)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Dossard Passerelle",
+          "price": "25,00 € (tarifa social elegível)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 3h00"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 48.8575475,
     "longitude": 2.3513765

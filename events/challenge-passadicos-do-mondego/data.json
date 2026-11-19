@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O Challenge Passadiços do Mondego 2026 (3ª edição) realiza-se no domingo, 15 de novembro de 2026, convidando-te a percorrer um dos cenários naturais mais impressionantes de Portugal, em pleno Parque Natural da Serra da Estrela e Estrela Geopark Mundial da UNESCO. Organizado pelo Município da Guarda em parceria com a Junta de Freguesia de Videmonte, o evento assinala o quarto aniversário da abertura ao público desta grandiosa infraestrutura com inscrições 100% gratuitas.\n\nCom partida no Largo de Santo António em Videmonte e quilómetro zero na entrada dos passadiços, o traçado linear de 12,5 km (+448m / -700m D) serpenteia o vale profundo e as escarpas rochosas do Rio Mondego até à imponente Barragem do Caldeirão, alternando pontes suspensas, património de arqueologia industrial e trilhos serranos. Na vertente competitiva de Trail Running, os atletas enfrentam ainda a novidade do Desafio Vertical nos últimos 1,4 km (+210m D+ e 665 degraus até à meta), existindo também a vertente de Caminhada lúdica. A organização assegura transporte de regresso em autocarro, transporte de sacos, seguro, abastecimentos e medalha de finalista.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Challenge Passadiços do Mondego 2026?",
+      "answer": "A prova realiza-se no domingo, 15 de novembro de 2026, com partida no Largo de Santo António em Videmonte (km0 na entrada dos passadiços) e meta na Barragem do Caldeirão, no concelho da Guarda."
+    },
+    {
+      "question": "Quais são as distâncias e modalidades disponíveis?",
+      "answer": "O evento dispõe de duas vertentes com o mesmo traçado linear de 12,5 km: Trail Running (competitivo e cronometrado por chip) e Caminhada (vertente lúdica de lazer)."
+    },
+    {
+      "question": "O que é o novo Desafio Vertical?",
+      "answer": "O Desafio Vertical é um troço cronometrado integrado na prova de Trail Running 12,5K entre a Ponte da Mizarela e a meta na Barragem do Caldeirão, com 1,4 km de extensão, 210 metros de desnível positivo e a superação de 665 degraus."
+    },
+    {
+      "question": "Quanto custa a inscrição e o que inclui?",
+      "answer": "A inscrição no Trail e na Caminhada é 100% gratuita, incluindo dorsal com chip (no trail), seguro, abastecimentos, medalha de finalista e transporte de apoio. O almoço de convívio (5 €) e a t-shirt comemorativa (7 €) são opções adicionais."
+    },
+    {
+      "question": "A organização assegura transporte entre a meta e o ponto de partida?",
+      "answer": "Sim, a organização assegura autocarros para o transporte dos participantes desde a zona de meta na Barragem do Caldeirão de regresso a Videmonte, bem como transporte de sacos de atletas até à meta."
+    }
+  ],
   "short_description": "O Challenge Passadiços do Mondego 2026 realiza-se a 15 de novembro em Videmonte, Guarda. Provas de 12k corrida e caminhada. Consulta o percurso e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-challenge-passadicos-do-mondego.webp",
   "images": [
@@ -40,6 +62,40 @@
   "results_url": "https://acorrer.pt/eventos/3-challenge-dos-passadicos-do-mondego",
   "regulations_url": "https://assets.acorrer.pt/media/9984/6aad09ff31cdf_Regulamento.pdf",
   "modified_at": "2026-11-12T06:20:53+00:00",
+  "subevents": [
+    {
+      "name": "Trail Running 12,5K",
+      "date": "2026-11-15",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0.00 € (até 10/11 (dorsal c/chip, seguro, transporte e medalha))",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "448m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 12,5K",
+      "date": "2026-11-15",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0.00 € (até 10/11 (seguro, abastecimento, transporte e medalha))",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "448m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.51138830000001,
     "longitude": -7.383840800000001

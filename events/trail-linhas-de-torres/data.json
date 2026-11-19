@@ -7,6 +7,28 @@
   "date_start": "2027-04-10",
   "date_end": "2027-04-10",
   "description": "O Trail Linhas de Torres 2027 celebra a sua 7ª edição no sábado, 10 de Abril de 2027, integrando pela primeira vez o Mafra Trail Running Series. Conjugando desporto, memória histórico-militar e natureza, a prova liga o Monumento da Guerra Peninsular (Torres Vedras) e o Palácio Nacional de Mafra à meta instalada no Parque Desportivo Municipal de Mafra, no distrito de Lisboa.\n\nOs percursos atravessam as fortificações erguidas em 1810 contra as Invasões Francesas, a Serra do Socorro e as históricas Tapada Nacional e Tapada Militar de Mafra, distribuindo-se pelo Ultra Trail 50 km (individual e em Estafeta de 5 atletas, partida às 08:30), Sprint Trail 22 km (08:30), Corrida 10 km (09:00), Caminhada Solidária inclusiva de 6 km (09:00) e Provas Jovens (11:15). Confere o nosso guia de material obrigatório no trail running, explora mais provas de trail e descobre eventos na região em corridas em Lisboa.\n\nPromovido em estreita parceria entre a Rota Histórica das Linhas de Torres, as Forças Armadas (sob a égide do CISM) e os Municípios de Mafra e Torres Vedras, o evento reverte a totalidade dos seus proveitos a favor da ADFA — Associação dos Deficientes das Forças Armadas. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde são as partidas e chegadas do Trail Linhas de Torres 2027?",
+      "answer": "A prova realiza-se no sábado, 10 de abril de 2027, com meta comum no Parque Desportivo Municipal de Mafra. O Ultra Trail 50 km e a Estafeta 50 km partem às 08:30 do Monumento da Guerra Peninsular (Torres Vedras); o Sprint Trail 22 km (08:30), a Corrida 10 km (09:00) e a Caminhada Solidária 6 km (09:00) partem do Torreão Sul do Palácio Nacional de Mafra; as Provas Jovens arrancam às 11:15 no Parque Desportivo Municipal de Mafra."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para 2027?",
+      "answer": "Existem 4 fases online (até 4 jan, 15 fev, 29 mar e 7 abr) mais última hora presencial: Ultra 50 km (20 € a 35 € online), Estafeta 50 km para 5 atletas (40 € a 70 €), Sprint Trail 22 km (12 € a 25 €), Corrida 10 km (9 € a 15 €) e Caminhada 6 km (7 € a 13 €). As Provas Jovens são gratuitas até 7 de abril (5 € última hora)."
+    },
+    {
+      "question": "Existe transporte entre a meta em Mafra e a partida dos 50 km em Torres Vedras?",
+      "answer": "Sim, existe autocarro da meta (Mafra) para a partida (Torres Vedras) com saída única às 07:15, válido para os primeiros 50 inscritos nas provas de 50 km. Os bengaleiros entregues nas partidas de Torres Vedras (07:45–08:15) e Mafra (08:45–09:15) são transportados para a meta, onde há balneários disponíveis."
+    },
+    {
+      "question": "Qual é o material obrigatório e onde funcionam os postos de controlo dos 50 km?",
+      "answer": "Nos 50 km é obrigatório transportar telemóvel com bateria, garrafa de água de 500 ml, snacks e apito. Os 4 postos de abastecimento/transmissão da Estafeta situam-se na Mugideira (~11 km), Serra do Socorro (~21 km), Vale da Guarda (~35 km) e Tapada Militar (~43,5 km), culminando na meta em Mafra."
+    },
+    {
+      "question": "Qual é a causa solidária apoiada e o que inclui o kit de participante?",
+      "answer": "A totalidade dos proveitos reverte para a ADFA (Associação dos Deficientes das Forças Armadas). O kit inclui dorsal personalizado (com chip nas provas competitivas), t-shirt técnica, medalha de finalista e vale de entrada gratuita nos Centros de Interpretação da Rota Histórica das Linhas de Torres. Levantamento a 8 e 9 de abril em Lisboa ou no próprio dia até 45 minutos antes de cada partida."
+    }
+  ],
   "short_description": "O 7º Trail Linhas de Torres 2027 realiza-se a 10 de abril entre Torres Vedras e Mafra. Ultra 50 km, Estafeta, 22 km, 10 km e Caminhada 6 km. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-linhas-de-torres-2027.webp",
   "images": [
@@ -49,6 +71,192 @@
   "results_url": null,
   "regulations_url": "https://traillinhasdetorres.pt/index.php/informacoes/",
   "modified_at": "2026-11-12T09:08:48+00:00",
+  "subevents": [
+    {
+      "name": "Ultra Trail 50 km",
+      "date": "2027-04-10",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "20,00 €",
+          "until": "2027-01-04"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "25,00 €",
+          "until": "2027-02-15"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "30,00 €",
+          "until": "2027-03-29"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "35,00 €",
+          "until": "2027-04-07"
+        },
+        {
+          "name": "Última Hora",
+          "price": "45,00 € (presencial no secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Estafeta Trail 50 km (5 atletas)",
+      "date": "2027-04-10",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (Equipa)",
+          "price": "40,00 €",
+          "until": "2027-01-04"
+        },
+        {
+          "name": "2ª Fase (Equipa)",
+          "price": "50,00 €",
+          "until": "2027-02-15"
+        },
+        {
+          "name": "3ª Fase (Equipa)",
+          "price": "60,00 €",
+          "until": "2027-03-29"
+        },
+        {
+          "name": "4ª Fase (Equipa)",
+          "price": "70,00 €",
+          "until": "2027-04-07"
+        },
+        {
+          "name": "Última Hora (Equipa)",
+          "price": "80,00 € (presencial no secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Sprint Trail 22 km",
+      "date": "2027-04-10",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,00 €",
+          "until": "2027-01-04"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,00 €",
+          "until": "2027-02-15"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "20,00 €",
+          "until": "2027-03-29"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "25,00 €",
+          "until": "2027-04-07"
+        },
+        {
+          "name": "Última Hora",
+          "price": "35,00 € (presencial no secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-04-10",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "9,00 €",
+          "until": "2027-01-04"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "11,00 €",
+          "until": "2027-02-15"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "13,00 €",
+          "until": "2027-03-29"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "15,00 €",
+          "until": "2027-04-07"
+        },
+        {
+          "name": "Última Hora",
+          "price": "20,00 € (presencial no secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Solidária 6 km",
+      "date": "2027-04-10",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "7,00 €",
+          "until": "2027-01-04"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "9,00 €",
+          "until": "2027-02-15"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "11,00 €",
+          "until": "2027-03-29"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "13,00 €",
+          "until": "2027-04-07"
+        },
+        {
+          "name": "Última Hora",
+          "price": "15,00 € (presencial no secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Provas Jovens (1,5 km / 2,5 km)",
+      "date": "2027-04-10",
+      "time": "11:15",
+      "pricing": [
+        {
+          "name": "Inscrição Online",
+          "price": "0,00 € (gratuita até 07 de abril de 2027)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Última Hora",
+          "price": "5,00 € (presencial no secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.9419791,
     "longitude": -9.3417535

@@ -7,6 +7,28 @@
   "date_start": "2026-12-05",
   "date_end": "2026-12-05",
   "description": "A São Silvestre de Melides – Edição 2026 realiza-se no dia 5 de Dezembro de 2026 (Sábado), com partidas e chegadas no Campo de Futebol de Melides (Campo do Castelo), na freguesia de Melides, concelho de Grândola, distrito de Setúbal. A Corrida de 10 km parte às 17:00, seguida às 17:05 pela Caminhada de 5 km, antecedidas por uma sessão de aquecimento às 16:30.\n\nInserida na pitoresca aldeia alentejana de Melides — célebre pela sua lagoa costeira, pelos pinhais litorais do concelho de Grândola e pelo casario branco tradicional —, a prova desenrola-se ao final da tarde e início da noite num traçado misto que combina alcatrão, calçada, terra batida e estradão, sendo aconselhado o uso de frontal ou lanterna. Todos os inscritos têm direito a t-shirt técnica, dorsal, seguro, abastecimentos, duche quente e uma reconfortante refeição ligeira com caldo verde e bifana.\n\nO evento é organizado pela Juventude Desportiva Melidense (JDM) com o apoio da Junta de Freguesia de Melides e da Câmara Municipal de Grândola, atribuindo troféus aos três primeiros classificados da geral (masculinos e femininos), aos três primeiros de cada um dos nove escalões etários e às três melhores equipas na corrida de 10 km. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre de Melides – Edição 2026?",
+      "answer": "A prova realiza-se no sábado, 5 de dezembro de 2026, com início e fim no Campo de Futebol de Melides (Campo do Castelo), em Melides, concelho de Grândola, distrito de Setúbal. A Corrida de 10 km parte às 17:00 e a Caminhada de 5 km às 17:05."
+    },
+    {
+      "question": "Quais são os preços e o prazo limite de inscrição?",
+      "answer": "As inscrições decorrem até ao dia 30 de novembro de 2026 às 23:59, com o valor de 16,00 € para a Corrida de 10 km e de 12,00 € para a Caminhada de 5 km."
+    },
+    {
+      "question": "Qual o tipo de terreno e é necessário levar lanterna ou frontal?",
+      "answer": "Os percursos de 10 km e 5 km são mistos, combinando alcatrão, calçada, terra batida e estradão. Embora não seja obrigatório, a organização aconselha vivamente o uso de frontal ou lanterna, visto que a prova decorre no período tarde/noite e inclui zonas com pouca iluminação."
+    },
+    {
+      "question": "O que inclui a inscrição e quando posso levantar o dorsal?",
+      "answer": "Todos os participantes têm direito a dorsal, t-shirt técnica, seguro desportivo, abastecimentos (2 postos na corrida de 10 km e 1 posto na caminhada), duche quente e refeição ligeira (caldo verde e bifana). O levantamento de dorsais no Campo do Castelo realiza-se na sexta-feira (04/12) das 19:00 às 21:00 e no sábado (05/12) das 15:00 às 16:30."
+    },
+    {
+      "question": "Quem organiza o evento e que prémios são atribuídos?",
+      "answer": "A prova é organizada pela Juventude Desportiva Melidense (JDM), com o apoio da Junta de Freguesia de Melides e da Câmara Municipal de Grândola. Na Corrida de 10 km são atribuídos troféus aos 3 primeiros da geral (M/F), aos 3 primeiros de cada escalão (Sub23, Seniores, M35/F35 a M65/F65) e às 3 primeiras equipas."
+    }
+  ],
   "short_description": "A São Silvestre de Melides – Edição 2026 realiza-se a 5 de dezembro em Melides, Grândola. Corrida de 10 km e caminhada de 5 km. Consulta o regulamento oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-melides.webp",
   "images": [
@@ -43,6 +65,32 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10206/6ad23fc62276f_regulamento.pdf",
   "modified_at": "2026-11-11T07:41:51+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-12-05",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "16,00 €",
+          "until": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-12-05",
+      "time": "17:05",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "12,00 €",
+          "until": "2026-11-30"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.147037,
     "longitude": -8.7291925

@@ -7,6 +7,28 @@
   "date_start": "2026-11-22",
   "date_end": "2026-11-22",
   "description": "O Trail Vila de S. Torcato 2026 realiza-se no dia 22 de novembro de 2026 (domingo), na histórica vila de São Torcato, no concelho de Guimarães (distrito de Braga). Com partida em frente à imponente Basílica de São Torcato (Rua Comendador Alberto Pimenta) e chegada no Agrupamento de Escolas do Vale de São Torcato, o evento apresenta partidas desfasadas às 08:30 (26 km), 08:50 (18 km), 09:10 (12 km) e 09:20 (Caminhada).\n\nOs percursos percorrem os trilhos de montanha, calçadas medievais e caminhos rurais do vale de São Torcato e das encostas sobranceiras a Guimarães. Tens à tua disposição quatro desafios adaptados a diferentes níveis de preparação: o Trail Longo de 26 km (1200m D+, Grau 3 ATRP), o Trail Sprint de 18 km (950m D+, Grau 3 ATRP), o Mini Trail / Trail Jovem de 12 km (450m D+, Grau 2 ATRP) e uma Caminhada não competitiva de 8 km.\n\nCom o apoio institucional do Município de Guimarães, da Junta de Freguesia de São Torcato e da Irmandade de São Torcato, a inscrição inclui dorsal personalizado com chip, t-shirt técnica oficial (para inscrições até 1 de novembro), abastecimentos sólidos e líquidos, lanche final, oferta finisher, seguro desportivo e banhos. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data, os horários e o local de partida do Trail Vila de S. Torcato 2026?",
+      "answer": "O Trail Vila de S. Torcato 2026 realiza-se no dia 22 de novembro de 2026 (domingo), com partida em frente à Basílica de São Torcato (Guimarães) e chegada no Agrupamento de Escolas do Vale de São Torcato. O Trail 26 km parte às 08:30, o Trail Sprint 18 km às 08:50, o Trail Jovem / Mini Trail 12 km às 09:10 e a Caminhada 8 km às 09:20."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis acumulados e barreiras horárias?",
+      "answer": "O evento é constituído pelo Trail Longo de 26 km (±1200m D+, Grau 3 ATRP), Trail Sprint de 18 km (±950m D+, Grau 3 ATRP), Mini Trail / Trail Jovem de 12 km (±450m D+, Grau 2 ATRP) e Caminhada de 8 km. Existem barreiras horárias às 2h00 de prova no 1º abastecimento (km 8) e às 3h00 no 2º abastecimento (km 15), encerrando a meta às 14:00."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição no Trail Vila de S. Torcato 2026?",
+      "answer": "As inscrições decorrem até 15 de novembro de 2026 em duas fases: na 1ª fase (até 31 de outubro) custam 17 € nos 26 km, 14 € nos 18 km, 12 € nos 12 km e 10 € na Caminhada; na 2ª fase (1 a 15 de novembro) custam 20 € nos 26 km, 18 € nos 18 km, 15 € nos 12 km e 12 € na Caminhada."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no Agrupamento de Escolas do Vale de São Torcato no sábado, dia 21 de novembro, das 14:30 às 18:00, e no domingo, dia 22 de novembro, das 07:00 às 08:15."
+    },
+    {
+      "question": "O que está incluído na inscrição e qual é o material recomendado?",
+      "answer": "A inscrição inclui dorsal com chip, t-shirt técnica da prova (para inscrições até 1 de novembro), abastecimentos sólidos e líquidos, lanche final, oferta finisher, seguro e banhos. Recomenda-se o transporte de telemóvel, manta térmica, apito, corta-vento/impermeável, reservatório de líquidos e copo próprio."
+    }
+  ],
   "short_description": "O Trail Vila de S. Torcato 2026 realiza-se a 22 de novembro em Guimarães (Braga). Provas de 26 km, 18 km, 12 km e caminhada de 8 km. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-vila-de-s-torcato.webp",
   "images": [
@@ -41,6 +63,93 @@
   "results_url": null,
   "regulations_url": "https://www.sinctime.com/storage/files/eventos/2405/b1da/b28c/4529/8fc4/9aae/5915/b702.pdf",
   "modified_at": "2026-11-11T07:40:45+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 26 km",
+      "date": "2026-11-22",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "17.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "20.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "1200m D+"
+      ]
+    },
+    {
+      "name": "Trail Sprint 18 km",
+      "date": "2026-11-22",
+      "time": "08:50",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "14.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "18.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "950m D+"
+      ]
+    },
+    {
+      "name": "Trail Jovem / Mini Trail 12 km",
+      "date": "2026-11-22",
+      "time": "09:10",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "450m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2026-11-22",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.4818112,
     "longitude": -8.258476

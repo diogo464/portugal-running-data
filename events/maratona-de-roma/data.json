@@ -7,6 +7,28 @@
   "date_start": "2027-03-13",
   "date_end": "2027-03-13",
   "description": "A Maratona de Roma 2027 (32ª edição oficial da Run Rome The Marathon) realiza-se nos dias 13 e 14 de março de 2027, em Roma, Itália, com a maratona principal no domingo, 14 de março de 2027, e a véspera festiva no sábado, 13 de março de 2027. Distinguida com o selo FIDAL Gold Label e parceira do circuito European Marathon Classics e do programa AbbottWMM Wanda Age Group World Rankings, a prova proporciona uma travessia monumental única pelo coração da Cidade Eterna.\n\nO programa desportivo tem partida na emblemática Via dei Fori Imperiali (junto ao Coliseu) e meta instalada no histórico Circo Massimo. No domingo, 14 de março de 2027, disputa-se a Maratona de 42,195 km (partida por vagas entre as 08:00 e as 09:00, com horário de referência às 08:30 e tempo limite generoso de 7h00, aberta também a praticantes de Fitwalking) e a Estafeta Run4Rome (às 09:15, para equipas de 4 elementos ligadas ao programa solidário). No sábado, 13 de março de 2027, às 09:00, realiza-se a Fun Run – Stracittadina de 5 km, aberta a participantes de todas as idades.\n\nOrganizada pelo consórcio formado pela Infront Italy S.p.A., Corriere dello Sport S.r.l. e Rome Marathon Runners S.S.D. a r.l., sob a égide da FIDAL e da World Athletics, a competição percorre mais de 20 monumentos mundiais — incluindo o Coliseu, Piazza Venezia, Basílica de São Paulo, Pirâmide Céstia, Isola Tiberina, Castelo Sant’Angelo, Via della Conciliazione e Basílica de São Pedro, Foro Italico, Ponte Milvio, Piazza del Popolo, Piazza di Spagna e Piazza Navona — assegurando abastecimentos a cada 5 km, serviço de pacers oficiais (das 3h00 às 6h30) e medalha oficial de finalista. Consulta também o guia completo das principais Maratonas em Portugal e planeia o teu ritmo na nossa Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Maratona de Roma 2027?",
+      "answer": "A 32ª edição da Maratona de Roma (Run Rome The Marathon) realiza-se no domingo, 14 de março de 2027, em Roma, Itália, com partida na Via dei Fori Imperiali (junto ao Coliseu) e meta no Circo Massimo. Na véspera, sábado, 13 de março de 2027, às 09:00, decorre a Fun Run (Stracittadina) de 5 km."
+    },
+    {
+      "question": "Quais são os horários de partida e o tempo limite da Maratona?",
+      "answer": "No domingo, 14 de março de 2027, a partida da Maratona (42,195 km) é efetuada por vagas entre as 08:00 (atletas em cadeira de rodas) e as 09:00 (vagas A a E, com horário geral de referência às 08:30), seguida da Estafeta Run4Rome às 09:15. O tempo limite oficial da Maratona é de 7h00, com tempos de corte intermédios aos 10 km (1h40), 21,097 km (3h30) e 30 km (5h00)."
+    },
+    {
+      "question": "Quais são os preços de inscrição e condições para atletas internacionais?",
+      "answer": "O regulamento oficial fixa o preço de abertura da Maratona em 99,00 € na primeira fase (até 30 de maio de 2026), evoluindo por escalões temporais até ao fecho das inscrições. Atletas estrangeiros não residentes em Itália podem participar na vertente competitiva (com certificado médico ou Runcard) ou no regime Non-Competitive / Tourism & Sport (sem necessidade de atestado médico competitivo, assinando o termo de responsabilidade no levantamento do dorsal)."
+    },
+    {
+      "question": "Onde é feito o levantamento do dorsal e kit de participante?",
+      "answer": "O dorsal e o pacote oficial do atleta são levantados presencialmente na Expo Village instalada no Circo Massimo, em Roma (a 50 metros da estação de Metro B Circo Massimo), nos dias que antecedem a prova. Não há entrega de dorsais no domingo da corrida."
+    },
+    {
+      "question": "O que inclui a inscrição na Maratona de Roma 2027?",
+      "answer": "A inscrição inclui dorsal oficial (personalizado com o nome para inscritos até 17 de fevereiro de 2027), seguro, chip de cronometragem, camisola técnica oficial e saco do evento, transporte e depósito de bagagem, abastecimentos a cada 5 km, assistência médica, serviço de pacers oficiais e medalha oficial de finalista."
+    }
+  ],
   "short_description": "A Maratona de Roma 2027 realiza-se a 13 e 14 de março em Roma, Itália. Inclui Maratona 42,195 km, Estafeta Run4Rome e Fun Run 5 km. Consulta o guia e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/maratona-de-roma-2026.webp",
   "images": [
@@ -41,6 +63,32 @@
   "results_url": null,
   "regulations_url": "https://www.runromethemarathon.com/wp-content/uploads/2026/04/RRTM27-regolamento-inglese-23-4-2026.pdf",
   "modified_at": "2026-11-11T07:46:49+00:00",
+  "subevents": [
+    {
+      "name": "Maratona de Roma 42,195 km",
+      "date": "2027-03-14",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "99,00 €",
+          "until": "2026-05-30"
+        }
+      ]
+    },
+    {
+      "name": "Estafeta Run4Rome (Equipas de 4 Atletas)",
+      "date": "2027-03-14",
+      "time": "09:15",
+      "pricing": []
+    },
+    {
+      "name": "Fun Run – Stracittadina 5 km",
+      "date": "2027-03-13",
+      "time": "09:00",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.8967068,
     "longitude": 12.4822025

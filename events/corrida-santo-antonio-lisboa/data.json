@@ -7,6 +7,28 @@
   "date_start": "2027-06-06",
   "date_end": "2027-06-06",
   "description": "A Corrida de Santo António 2027 – Lisboa (15ª edição) realiza-se no domingo, 6 de Junho de 2027, na histórica zona monumental de Belém, em Lisboa. Promovida pela HMS Sports com o apoio da Câmara Municipal de Lisboa, a prova é um dos momentos mais festivos do desporto nacional, abrindo em grande estilo as tradicionais Festas de Lisboa e o mês dos Santos Populares.\n\nCom partida e meta instaladas na prestigiada Praça do Império (junto ao Mosteiro dos Jerónimos), o tiro de partida para a Corrida 10 km é dado às 09h30, seguindo-se a Caminhada 4 km às 09h35. O circuito decorre integralmente na frente ribeirinha da Avenida da Índia e Avenida Brasília, oferecendo um traçado 100% plano para bater recordes pessoais, camisola técnica oficial com o famoso manjerico, dorsal com chip e a tradicional festa com sardinhas no final.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida de Santo António 2027 em Lisboa?",
+      "answer": "A prova realiza-se no domingo, 6 de Junho de 2027, com partida e chegada na Praça do Império, em Belém (Lisboa)."
+    },
+    {
+      "question": "Quais são as distâncias e horários?",
+      "answer": "A Corrida de 10 km parte às 09h30 e a Caminhada de 4 km às 09h35."
+    },
+    {
+      "question": "Como é a altimetria do percurso?",
+      "answer": "O percurso é 100% plano, realizado em piso de asfalto ao longo da zona ribeirinha de Belém e Alcântara."
+    },
+    {
+      "question": "O que inclui a inscrição?",
+      "answer": "A inscrição inclui t-shirt técnica oficial alusiva a Santo António, dorsal com chip na corrida de 10 km, seguro desportivo, abastecimentos e medalha finisher."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições realizam-se online no site oficial da Corrida de Santo António / HMS Sports."
+    }
+  ],
   "short_description": "Guia oficial do Corrida Santo António 2027 – Lisboa a 2027-06-06. Provas de Corrida 10 km e Caminhada 4 km. Inscrições abertas e percursos completos. Participa!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-santo-antonio-lisboa-2027.webp",
   "images": [
@@ -41,6 +63,34 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:48:26+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-06-06",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Inscrições Abertas",
+          "price": "Oficial HMS Sports (até limite de vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada de Santo António 4 km",
+      "date": "2027-06-06",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "Inscrições Abertas",
+          "price": "Oficial HMS Sports (até limite de vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.6970076,
     "longitude": -9.2024963

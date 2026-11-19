@@ -1,0 +1,122 @@
+{
+  "id": 52935,
+  "slug": "corrida-do-farol",
+  "url": "https://www.portugalrunning.com/eventos/corrida-do-farol/",
+  "title": "Corrida do Farol 2026",
+  "date": "2026-10-11",
+  "date_start": "2026-10-11",
+  "date_end": null,
+  "description": "A Corrida do Farol 2026 (Civilria Running Club) realiza-se no domingo, 11 de outubro de 2026, na icónica Praia da Barra, na freguesia da Gafanha da Nazaré, concelho de Ílhavo, distrito de Aveiro. Tendo como cenário de fundo o imponente Farol da Barra — o mais alto de Portugal —, a prova combina troços de asfalto com passagens desafiantes pela areia da praia junto ao oceano Atlântico.\n\nNuma co-organização da Câmara Municipal de Ílhavo e da Civilria com apoio técnico da Lap2Go, o evento conta com a prova de Corrida (10 km com 3 km em areia) e a Caminhada (5 km com 2 km em areia), com partida e chegada no areal e marginal da Praia da Barra.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Corrida do Farol 2026?",
+      "answer": "A prova realiza-se no domingo, 11 de outubro de 2026, com partidas às 10h00 na Praia da Barra, Ílhavo."
+    },
+    {
+      "question": "Qual é a especificidade do percurso?",
+      "answer": "O traçado combina asfalto e areia da praia: a prova de 10 km inclui cerca de 3 km em piso de areia, e a caminhada de 5 km conta com 2 km em areia."
+    },
+    {
+      "question": "O que inclui a inscrição no evento?",
+      "answer": "A inscrição inclui dorsal com chip de cronometragem eletrónica (na corrida), t-shirt técnica oficial, abastecimentos de percurso e meta e seguro desportivo."
+    },
+    {
+      "question": "Onde posso levantar o kit de atleta?",
+      "answer": "O levantamento de dorsais decorre nos dias anteriores e na manhã da prova até às 09h30 no secretariado junto ao Farol da Barra."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem até 10 de outubro de 2026 na plataforma Lap2Go (www.lap2go.com)."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da Corrida do Farol 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-do-farol-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-do-farol-1.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Câmara Municipal de Ílhavo e Civilria",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Praia da Barra, Ílhavo",
+    "street_address": null,
+    "locality": "Ílhavo",
+    "region": "Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/corrida-do-farol-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/corrida-do-farol-2026",
+  "regulations_url": "https://lap2go.com/pt/event/corrida-do-farol-2026/regulamento.html",
+  "modified_at": "2026-10-19T11:25:18+00:00",
+  "subevents": [
+    {
+      "name": "Corrida do Farol 10 km",
+      "date": "2026-10-11",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11.00 €",
+          "until": "2026-07-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "13.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 4",
+          "price": "15.00 €",
+          "until": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada do Farol 5 km",
+      "date": "2026-10-11",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "8.00 €",
+          "until": "2026-07-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "9.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "10.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 4",
+          "price": "12.00 €",
+          "until": "2026-10-10"
+        }
+      ]
+    }
+  ]
+}

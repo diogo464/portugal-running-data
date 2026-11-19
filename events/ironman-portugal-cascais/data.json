@@ -7,6 +7,28 @@
   "date_start": "2026-10-17",
   "date_end": null,
   "description": "O IRONMAN Portugal Cascais 2026 realiza-se no dia 17 de Outubro de 2026 na charmosa vila costeira de Cascais, distrito de Lisboa. Considerado um dos eventos de triatlo mais prestigiados do circuito mundial, junta na mesma jornada o IRONMAN Full Distance e o IRONMAN 70.3, acolhendo milhares de triatletas de dezenas de nacionalidades.\n\nA competição inicia-se às 07:30 com a natação na límpida Baía de Cascais, seguida por um percurso panorâmico de ciclismo que percorre a marginal do Guincho, o Autódromo do Estoril e o Parque Natural de Sintra-Cascais, terminando na maratona pedestre ao longo da deslumbrante linha marítima até à meta na Fortaleza de Cascais.\n\nA organização técnica e logística está a cargo de The IRONMAN Group em estreita colaboração com o Município de Cascais, proporcionando infraestruturas de topo mundial para atletas e espetadores.",
+  "faq": [
+    {
+      "question": "Quando se realiza o IRONMAN Portugal Cascais 2026?",
+      "answer": "O evento realiza-se no sábado, 17 de Outubro de 2026, com a primeira partida de natação às 07:30 na Baía de Cascais."
+    },
+    {
+      "question": "Quais são as distâncias disputadas no evento?",
+      "answer": "O evento acolhe o IRONMAN Full (3,8 km de natação, 180 km de ciclismo e 42,2 km de corrida) e em simultâneo o IRONMAN 70.3 (1,9 km de natação, 90 km de ciclismo e 21,1 km de corrida)."
+    },
+    {
+      "question": "O percurso de ciclismo passa pelo Autódromo do Estoril?",
+      "answer": "Sim, o percurso de ciclismo de ambas as distâncias inclui a emblemática passagem pela pista do histórico Autódromo do Estoril e pelas estradas do Parque Natural de Sintra-Cascais."
+    },
+    {
+      "question": "O evento qualifica para os Campeonatos do Mundo IRONMAN?",
+      "answer": "Sim, o IRONMAN Portugal Cascais atribui vagas de qualificação direta por escalões etários para o Campeonato do Mundo IRONMAN em Kona (Havai) e Nice."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial indicada na página da prova no Portugal Running."
+    }
+  ],
   "short_description": "Consulta já os resultados do IRONMAN Portugal Cascais 2026: pódios de 226K e 113K, tempos dos 4.030 finalistas e classificações completas no Portugal Running!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/ironman-portugal-cascais-2026.webp",
   "images": [
@@ -42,6 +64,58 @@
   "results_url": "https://www.portugalrunning.com/resultados-ironman-portugal-cascais-2026/",
   "regulations_url": "https://www.ironman.com/races/im-cascais",
   "modified_at": "2026-11-10T22:58:16+00:00",
+  "subevents": [
+    {
+      "name": "IRONMAN Portugal Cascais (Full)",
+      "date": "2026-10-17",
+      "time": "07:30",
+      "pricing": [
+        {
+          "name": "Tier 1",
+          "price": "625.00 € (Fase Inicial)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Tier 2",
+          "price": "675.00 € (Fase Regular)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Tier 3",
+          "price": "735.00 € (Fase Final)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "IRONMAN 70.3 Portugal Cascais",
+      "date": "2026-10-17",
+      "time": "08:15",
+      "pricing": [
+        {
+          "name": "Tier 1",
+          "price": "325.00 € (Fase Inicial)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Tier 2",
+          "price": "365.00 € (Fase Regular)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Tier 3",
+          "price": "415.00 € (Fase Final)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.6968936,
     "longitude": -9.4202998

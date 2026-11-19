@@ -7,6 +7,28 @@
   "date_start": "2026-11-29",
   "date_end": "2026-11-29",
   "description": "A Meia Maratona de Pombal Full Protein 2026 (30ª edição) realiza-se no dia 29 de Novembro de 2026 (Domingo), com partida às 10:00 no centro da cidade de Pombal, Leiria. Com percurso homologado pela Federação Portuguesa de Atletismo e World Athletics, a prova comemora três décadas de história como uma das meias maratonas mais consagradas e rápidas do atletismo nacional.\n\nO programa desportivo apresenta a emblemática Meia Maratona de 21,097 km (aberta a atletas nascidos em 2006 e anos anteriores) e uma acessível Corrida de 8 km (para nascidos em 2008 e anteriores). O traçado em asfalto plano convida à obtenção de recordes pessoais, integrando postos de abastecimento a cada 5 km, cronometragem eletrónica por chip, assistência médica de emergência e medalha de finalista no final da meta.\n\nA organização oficial é promovida pelo Município de Pombal, com a aprovação e parecer técnico da Associação Distrital de Atletismo de Leiria (ADAL). Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Meia Maratona de Pombal 2026?",
+      "answer": "A 30ª edição realiza-se no dia 29 de novembro de 2026 (domingo) em Pombal, no distrito de Leiria, com partida marcada para as 10h00."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O evento oferece a Meia Maratona de 21,097 km (homologada pela FPA/World Athletics) e uma Corrida de 8 km, ambas com partida simultânea às 10h00."
+    },
+    {
+      "question": "Quais são as fases e valores de inscrição?",
+      "answer": "As inscrições variam por fases: na Meia Maratona os preços são 10,00 € (até 1 nov), 15,00 € (até 22 nov) e 20,00 € (até 25 nov). Na Corrida de 8 km os valores são 7,50 €, 10,00 € e 15,00 €."
+    },
+    {
+      "question": "O percurso é certificado para recordes oficiais?",
+      "answer": "Sim, o percurso da Meia Maratona conta com medição e certificação oficial da Federação Portuguesa de Atletismo, cumprindo os padrões da World Athletics para homologação de marcas e recordes."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial da prova?",
+      "answer": "O regulamento oficial completo aprovado pela ADAL pode ser consultado diretamente através da ligação oficial disponível nesta página."
+    }
+  ],
   "short_description": "A Meia Maratona de Pombal 2026 (30ª edição) realiza-se a 29 de novembro. Provas de 21 km e 8 km homologadas pela FPA. Consulta o percurso e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-pombal.webp",
   "images": [
@@ -40,6 +62,52 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2026/mm-pombal/Regulamento-mm-pombal-2026-min.pdf",
   "modified_at": "2026-11-11T07:41:07+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona 21 km (21.097 km)",
+      "date": "2026-11-29",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 1 de Novembro",
+          "price": "10.00 €",
+          "until": "2026-11-01"
+        },
+        {
+          "name": "Até 22 de Novembro",
+          "price": "15.00 €",
+          "until": "2026-11-22"
+        },
+        {
+          "name": "Até 25 de Novembro",
+          "price": "20.00 €",
+          "until": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "name": "Corrida 8 km",
+      "date": "2026-11-29",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 1 de Novembro",
+          "price": "7.50 €",
+          "until": "2026-11-01"
+        },
+        {
+          "name": "Até 22 de Novembro",
+          "price": "10.00 €",
+          "until": "2026-11-22"
+        },
+        {
+          "name": "Até 25 de Novembro",
+          "price": "15.00 €",
+          "until": "2026-11-25"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.74953310000001,
     "longitude": -8.807682999999999

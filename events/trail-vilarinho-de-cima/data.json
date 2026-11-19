@@ -7,6 +7,28 @@
   "date_start": "2027-02-07",
   "date_end": "2027-02-07",
   "description": "O Trail Vilarinho Cima 2027 (5ª edição — V Trail Vilarinho Cima) realiza-se no dia 7 de fevereiro de 2027 (domingo), na freguesia de Gandra, no concelho de Paredes (distrito do Porto). Com partidas e chegadas junto às instalações da Associação Cultural e Recreativa de Vilarinho de Cima, na Rua Alberto Coelho Moreira, esta prova integra o Circuito Distrital de Trail Running da Associação de Atletismo do Porto (AAP).\n\nLimitado a 700 vagas, o evento apresenta três desafios distintos pelos trilhos e serras de Gandra: o Trail (21 km) com partida às 09:00, o Mini Trail (13 km) com partida às 09:20 e a Caminhada (8 km) não competitiva às 09:30. O tempo limite máximo é de 4h00 (com barramento horário às 11:15 no último posto de controlo), sendo obrigatório transportar telemóvel operacional, apito, reservatório de água e copo próprio nos abastecimentos.\n\nOrganizado pelo Grupo Desportivo da Associação Vilarinho Cima, o evento inclui T-shirt oficial, medalha finisher, dorsal com chip, seguro desportivo, abastecimentos e serviço de banhos nas instalações da Associação Vilarinho Cima, encerrando com a cerimónia de entrega de prémios a partir das 12:30. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Vilarinho Cima 2027?",
+      "answer": "O V Trail Vilarinho Cima realiza-se no domingo, 7 de fevereiro de 2027, com partida e chegada nas instalações da Associação Cultural e Recreativa de Vilarinho de Cima (Rua Alberto Coelho Moreira, 229, coordenadas GPS 41.17800, -8.43163), na freguesia de Gandra, concelho de Paredes."
+    },
+    {
+      "question": "Quais são as distâncias, horários de partida e vagas disponíveis?",
+      "answer": "O evento dispõe de 700 vagas distribuídas por três provas: Trail de 21 km (partida às 09:00, controlo zero às 08:45, 200 vagas), Mini Trail de 13 km (partida às 09:20, controlo zero às 09:15, 300 vagas) e Caminhada de 8 km não competitiva (partida às 09:30, 200 vagas)."
+    },
+    {
+      "question": "Quais são os preços, fases de inscrição e o que está incluído?",
+      "answer": "De 1 de outubro a 31 de dezembro (1ª fase) os valores são de 16,00 € (Trail 21 km), 13,00 € (Mini Trail 13 km) e 8,00 € (Caminhada 8 km). De 1 de janeiro a 2 de fevereiro (2ª fase) passam para 18,00 € (Trail 21 km), 15,00 € (Mini Trail 13 km) e 8,00 € (Caminhada 8 km). A cada 10 inscritos na vertente trail é oferecida 1 inscrição. Inclui dorsal, T-shirt, seguro, abastecimentos, medalha finisher e duches."
+    },
+    {
+      "question": "Onde e em que horários funciona o secretariado para entrega de dorsais?",
+      "answer": "O secretariado funciona nas instalações da Associação Vilarinho Cima (Rua Alberto Coelho Moreira, 229, Gandra) no sábado (6 de fevereiro) das 10:00 às 12:30 e das 14:00 às 18:00, e no domingo (7 de fevereiro, dia da prova) das 07:00 às 08:15."
+    },
+    {
+      "question": "Qual é o tempo limite e o material obrigatório exigido?",
+      "answer": "O tempo limite máximo é de 4h00, com barramento horário às 11:15 no último posto de controlo de cada prova. Todos os participantes (Trail 21 km, Mini Trail 13 km e Caminhada 8 km) devem transportar obrigatoriamente telemóvel operacional, apito, reservatório de água e copo próprio, já que não são fornecidos copos nos abastecimentos."
+    }
+  ],
   "short_description": "O Trail Vilarinho Cima 2027 realiza-se a 7 de fevereiro em Gandra, Paredes. Provas de Trail 21 km, Mini Trail 13 km e Caminhada 8 km. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-vilarinho-de-cima.webp",
   "images": [
@@ -41,6 +63,71 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/uc?export=download&id=1Fm0kgA3cbi4FoovBKoWz1q8CkV7yQrhG",
   "modified_at": "2026-11-11T07:46:04+00:00",
+  "subevents": [
+    {
+      "name": "Trail 21 km",
+      "date": "2027-02-07",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "16,00 €",
+          "after": "2026-10-01",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "18,00 €",
+          "after": "2027-01-01",
+          "until": "2027-02-02",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail 13 km",
+      "date": "2027-02-07",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "13,00 €",
+          "after": "2026-10-01",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,00 €",
+          "after": "2027-01-01",
+          "until": "2027-02-02",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2027-02-07",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8,00 €",
+          "after": "2026-10-01",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "8,00 €",
+          "after": "2027-01-01",
+          "until": "2027-02-02",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.18139559999999,
     "longitude": -8.4367477

@@ -1,0 +1,109 @@
+{
+  "id": 62920,
+  "slug": "corrida-solidaria-reigoso",
+  "url": "https://www.portugalrunning.com/eventos/corrida-solidaria-reigoso/",
+  "title": "Corrida Solidária Reigoso 2027",
+  "date": "2027-02-28",
+  "date_start": "2027-02-28",
+  "date_end": "2027-02-28",
+  "description": "A Corrida Solidária de Reigoso 2027 (3ª edição) realiza-se no dia 28 de fevereiro de 2027 (Domingo), em Reigoso, concelho de Oliveira de Frades, distrito de Viseu. Organizada pela equipa Reumáticos Running Team com o apoio da empresa Ramos & Ramos, a prova junta o atletismo de estrada a uma nobre missão solidária que apoia os Bombeiros Voluntários locais, a Liga Portuguesa Contra o Cancro e crianças com necessidades especiais.\n\nCom partida e chegada instaladas no Estaleiro Ramos & Ramos em Reigoso a partir das 09:45, o evento oferece a Corrida de 15 km, a Corrida de 10 km e a Caminhada Solidária de 8 km, decorrendo em percursos de asfalto totalmente fechados ao trânsito com prémios monetários para os 15 primeiros classificados da geral.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Corrida Solidária de Reigoso 2027?",
+      "answer": "A prova realiza-se a 28 de fevereiro de 2027 (Domingo), com a Caminhada às 09:45 e as Corridas de 15 km e 10 km às 10:00."
+    },
+    {
+      "question": "Onde fica a zona de partida e chegada?",
+      "answer": "A partida e meta decorrem junto ao estaleiro da empresa Ramos & Ramos, na Rua Principal de Reigoso, concelho de Oliveira de Frades."
+    },
+    {
+      "question": "Quais são as causas apoiadas pelo evento?",
+      "answer": "O evento apoia financeiramente os Bombeiros Voluntários de Oliveira de Frades, a Liga Portuguesa Contra o Cancro e três crianças com necessidades de apoio médico."
+    },
+    {
+      "question": "Quais são os valores das inscrições?",
+      "answer": "A inscrição custa 13 € para os 15 km, 10 € para os 10 km e 6,50 € para a Caminhada (com 1 € a reverter para a Liga Portuguesa Contra o Cancro)."
+    },
+    {
+      "question": "Como posso garantir a inscrição na prova?",
+      "answer": "As inscrições oficiais realizam-se online através do portal Lap2Go (lap2go.com)."
+    }
+  ],
+  "short_description": "Guia do Corrida Solidária Reigoso 2027 a 28 de fevereiro de 2027. Provas de Corrida 15 km, Corrida 10 km e Caminhada 8 km. Inscrições abertas e percursos!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-solidaria-reigoso-2027.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-solidaria-reigoso-2027.webp"
+  ],
+  "categories": [
+    "10k",
+    "15k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "corrida-de-15-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Reumáticos Running Team",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Reigoso, Oliveira de Frades",
+    "street_address": "Estaleiro Ramos &#038; Ramos",
+    "locality": "Oliveira de Frades",
+    "region": "Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://lap2go.com/pt/event/corrida-reigoso-2027",
+  "results_url": null,
+  "regulations_url": null,
+  "modified_at": "2026-10-27T14:51:57+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 15k",
+      "date": "2027-02-28",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "13.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida 10k",
+      "date": "2027-02-28",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "10.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8k",
+      "date": "2027-02-28",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": null,
+          "price": "6.50 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

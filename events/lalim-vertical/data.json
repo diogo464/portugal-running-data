@@ -1,0 +1,120 @@
+{
+  "id": 53187,
+  "slug": "lalim-vertical",
+  "url": "https://www.portugalrunning.com/eventos/lalim-vertical/",
+  "title": "Lalim Vertical 2026",
+  "date": "2026-09-26",
+  "date_start": "2026-09-26",
+  "date_end": null,
+  "description": "O Lalim Vertical 2026 realiza-se no dia 26 de Setembro de 2026 na histórica freguesia de Lalim, concelho de Lamego, no distrito de Viseu. Integrada no reputado Circuito Lamecum Trail e promovida com rigor pela Associação Desportiva de Avões, a competição foi desenhada para colocar à prova a resistência e a determinação dos atletas através de desafiantes encostas durienses e trilhos de montanha de singular beleza paisagística.\n\nCom o centro nevrálgico, partida e meta instalados junto à emblemática Ermida de Nossa Senhora da Piedade, o programa do evento apresenta um técnico Trail de 15 km com tempo limite de 3h30, uma acessível Caminhada de 11 km aberta a entusiastas do pedestrianismo a partir dos 12 anos e uma animada prova de Trail Kids de 1 km. A participação é exclusiva e limitada a 100 atletas no Trail, 100 na Caminhada e 50 nos Kids, assegurando uma experiência segura, secretariado dedicado nas Piscinas de Lamego e no local, abastecimentos e um acolhedor lanche com cerimónia de prémios.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Lalim Vertical 2026?",
+      "answer": "O Lalim Vertical 2026 realiza-se no sábado, 26 de Setembro de 2026, com ponto de partida e meta na Ermida de Nossa Senhora da Piedade, em Lalim, concelho de Lamego."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida das provas?",
+      "answer": "O evento integra o Trail Kids de 1 km com partida às 15:00, seguido do Trail de 15 km e da Caminhada de 11 km com partidas simultâneas às 15:30."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial e quais os prazos?",
+      "answer": "As inscrições oficiais decorrem na plataforma Stop & Go (stopandgo.net), divididas em duas fases de preços: Fase 1 até 17 de Agosto e Fase 2 até 17 de Setembro de 2026."
+    },
+    {
+      "question": "Qual é o tempo limite da prova de Trail de 15 km?",
+      "answer": "A prova de Trail de 15 km tem um tempo limite oficial de 3h30 para a conclusão do percurso."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento dos dorsais?",
+      "answer": "O secretariado funciona nas Piscinas Municipais de Lamego a 25 de Setembro (14h00 às 20h00) e 26 de Setembro (10h00 às 12h00), e no local da partida em Lalim a 26 de Setembro das 13h30 às 15h00."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Lalim Vertical 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-lalim-vertical.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-lalim-vertical.webp"
+  ],
+  "categories": [
+    "kids",
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "kids-trail",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Desportiva de Avões",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Ermida de Nossa Senhora da Piedade, Lalim",
+    "street_address": null,
+    "locality": "Lamego",
+    "region": "Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/lalim-vertical-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/lalim-vertical-2026",
+  "regulations_url": "https://stopandgo.net/storage/events/lalim-vertical-2026/regulamento_pt_1782945677.pdf",
+  "modified_at": "2026-10-19T11:06:45+00:00",
+  "subevents": [
+    {
+      "name": "Trail Curto",
+      "date": "2026-09-26",
+      "time": "15:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10,00 €",
+          "until": "2026-08-17"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15,00 €",
+          "until": "2026-09-17"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-09-26",
+      "time": "15:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "5,00 €",
+          "until": "2026-08-17"
+        },
+        {
+          "name": "Fase 2",
+          "price": "10,00 €",
+          "until": "2026-09-17"
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids",
+      "date": "2026-09-26",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "2,00 €",
+          "until": "2026-08-17"
+        },
+        {
+          "name": "Fase 2",
+          "price": "5,00 €",
+          "until": "2026-09-17"
+        }
+      ]
+    }
+  ]
+}

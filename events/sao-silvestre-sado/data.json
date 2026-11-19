@@ -7,6 +7,28 @@
   "date_start": "2027-01-09",
   "date_end": "2027-01-09",
   "description": "A São Silvestre do Sado 2027 regressa à estrada na tarde e noite de sábado, 9 de janeiro de 2027, para assinalar a sua histórica 28ª edição em Praias do Sado, no concelho e distrito de Setúbal. Com partida e chegada junto à sede da coletividade anfitriã, o programa abre às 16:00 com a jovem Corrida dos Flamingos (100 m a 1.000 m) e atinge o momento alto às 18:00 com o tiro de partida da Corrida de 10 km e da Caminhada de 5 km, antecedidos pela tradicional Bênção do Santo (17:30) e pelo aquecimento em grupo (17:45).\n\nAo correres pelas principais artérias urbanas da freguesia do Sado, junto à margem norte do estuário sadino — habitat emblemático dos flamingos que batizam as provas jovens — vais encontrar o ambiente caloroso que distingue as clássicas provas de início de ano na península de Setúbal. A competição principal de 10 km em estrada é aberta a atletas federados e populares (individuais e por equipas), integrando o calendário nacional das Corridas de São Silvestre em Portugal.\n\nA organização é assegurada pela União Cultural Recreativa e Desportiva Praiense, em parceria com a Câmara Municipal de Setúbal, a Junta de Freguesia do Sado e o Instituto Politécnico de Setúbal. Além do dorsal, kit de participante, seguro, abastecimento e acesso a balneários no Campo de Futebol Municipal Júlio Tavares, a inscrição inclui a tradicional Ceia de convívio às 19:30 (caldo verde, bifana e bebida), culminando na entrega de troféus por escalão, equipas e prémios monetários de 300 €, 250 € e 200 € aos três primeiros classificados absolutos masculinos e femininos. Esta prova integra o calendário oficial de Corridas Noturnas em Portugal.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realiza a São Silvestre do Sado 2027?",
+      "answer": "A 28ª São Silvestre do Sado realiza-se no sábado, 9 de janeiro de 2027, com partida e chegada junto à Sede da União Cultural Recreativa e Desportiva Praiense, em Praias do Sado (Setúbal). A Corrida dos Flamingos (jovens) parte às 16:00 e a Corrida de 10 km e a Caminhada de 5 km partem às 18:00."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição na São Silvestre do Sado 2027?",
+      "answer": "As inscrições decorrem de 17 de novembro de 2026 a 5 de janeiro de 2027: a Corrida de 10 km tem o valor único de 15,00 €; a Caminhada de 5 km custa 10,00 €, sendo gratuita (0,00 €) para participantes com idade igual ou superior a 60 anos; e a Corrida dos Flamingos (5 aos 17 anos) é 100% gratuita."
+    },
+    {
+      "question": "O que está incluído na inscrição e onde funcionam o secretariado e os banhos?",
+      "answer": "A inscrição inclui dorsal, seguro desportivo, kit de participante, abastecimento e a tradicional Ceia às 19:30 (caldo verde, bifana e bebida). O secretariado funciona na sede do UCRD Praiense das 14:00 às 17:00 no dia da prova, e os atletas dispõem de duches nos balneários do Campo de Futebol Municipal Júlio Tavares."
+    },
+    {
+      "question": "Que escalões existem na Corrida dos Flamingos e na Corrida de 10 km?",
+      "answer": "A Corrida dos Flamingos abrange Bambis (5–6 anos, 100 m), Benjamins A (7–9 anos, 300 m), Benjamins B (10–11 anos, 400 m), Infantis (12–13 anos, 400 m), Iniciados (14–15 anos, 1.000 m) e Juvenis (16–17 anos, 1.000 m). Nos 10 km competem Juniores (18–19 anos), Seniores (20–34 anos) e Veteranos A a G (dos 35 aos 65+ anos)."
+    },
+    {
+      "question": "Quais são os prémios monetários e coletivos atribuídos na prova?",
+      "answer": "Na classificação geral absoluta masculina e feminina dos 10 km são atribuídos prémios monetários de 300,00 € ao 1º classificado, 250,00 € ao 2º e 200,00 € ao 3º, além de troféus aos três primeiros de cada escalão e às três melhores equipas masculinas (4 primeiros atletas) e femininas (3 primeiras atletas)."
+    }
+  ],
   "short_description": "A 28ª São Silvestre do Sado 2027 realiza-se a 9 de janeiro em Praias do Sado, Setúbal, com Corrida 10 km, Caminhada 5 km e prova jovem. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sao-silvestre-sado-2027.webp",
   "images": [
@@ -46,6 +68,53 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2027/ss-sado/Regulamento-ss-sado-2027-min.pdf",
   "modified_at": "2026-11-13T18:36:06+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-01-09",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial (17 Nov 2026 a 5 Jan 2027)",
+          "price": "15,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2027-01-09",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Escalão Geral (17 Nov 2026 a 5 Jan 2027)",
+          "price": "10,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Maiores de 60 anos (>= 60 anos)",
+          "price": "0,00 € (Gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida dos Flamingos Kids (100 m a 1 km) (100 m a 1.000 m)",
+      "date": "2027-01-09",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Bambis a Juvenis — 5 aos 17 anos (até 5 Jan 2027)",
+          "price": "0,00 € (Gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.5153931,
     "longitude": -8.8338158

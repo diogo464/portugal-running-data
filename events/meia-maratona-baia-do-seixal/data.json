@@ -7,6 +7,28 @@
   "date_start": "2027-03-21",
   "date_end": "2027-03-21",
   "description": "A Meia Maratona Baía do Seixal 2027 realiza-se na manhã de domingo, 21 de março de 2027, desenrolando-se na marginal ribeirinha da cidade do Seixal, no distrito de Setúbal. Promovida pela Câmara Municipal do Seixal, a prova é amplamente reconhecida como uma das meias maratonas mais rápidas, panorâmicas e procuradas da Margem Sul do Tejo.\n\nCom concentração, partida e chegada instaladas junto à Baía do Seixal, o programa inclui a prova de Meia Maratona (21,097 km) e a Corrida de 10 km às 09h30, além da Caminhada de 5 km às 09h35. O traçado totalmente plano abraça as águas da baía natural com vista privilegiada para Lisboa, dispondo de abastecimentos regulares, t-shirt técnica e medalha de finalista.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Meia Maratona Baía do Seixal 2027?",
+      "answer": "O evento realiza-se no domingo, 21 de março de 2027, com partida e chegada na marginal ribeirinha da Baía do Seixal."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O programa integra a Meia Maratona de 21,097 km e a Corrida de 10 km às 09h30, e a Caminhada de 5 km às 09h35."
+    },
+    {
+      "question": "Como é a altimetria e a rapidez do percurso?",
+      "answer": "O traçado é totalmente plano, em piso de asfalto liso e contornando a orla da baía, ideal para atletas que procuram novos recordes pessoais."
+    },
+    {
+      "question": "O que inclui o kit de participante?",
+      "answer": "A participação inclui dorsal oficial com chip eletrónico nas provas competitivas, t-shirt técnica oficial, abastecimentos e medalha de finalista."
+    },
+    {
+      "question": "Como posso efetuar a inscrição oficial?",
+      "answer": "As inscrições e o regulamento oficial encontram-se disponíveis antecipadamente na página oficial da organização da prova."
+    }
+  ],
   "short_description": "A Meia Maratona Baía do Seixal 2027 realiza-se a 21 de março no Seixal. Provas de 21 km, 10 km e 5 km. Consulta o percurso e garante aqui o teu dorsal oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-baia-do-seixal.webp",
   "images": [
@@ -43,6 +65,26 @@
   "results_url": null,
   "regulations_url": "https://werun.pt/eventos/meia-maratona-baia-do-seixal-2027/",
   "modified_at": "2026-11-11T07:47:13+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona 21 km",
+      "date": "2027-03-21",
+      "time": "09:30",
+      "pricing": []
+    },
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-03-21",
+      "time": "09:30",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2027-03-21",
+      "time": "09:35",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 38.6425147,
     "longitude": -9.1027981

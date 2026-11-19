@@ -7,6 +7,28 @@
   "date_start": "2026-12-12",
   "date_end": "2026-12-12",
   "description": "A São Silvestre de Tarouca 2026 (1ª edição) realiza-se na noite de sábado, 12 de dezembro de 2026, assinalando a estreia histórica de uma corrida de São Silvestre no concelho de Tarouca (distrito de Viseu). Com partida e chegada instaladas no Centro Cívico da Cidade de Tarouca, o evento arranca às 18:00 para a prova principal e às 18:05 para a caminhada, culminando num lanche convívio às 19:30 e cerimónia de pódio às 19:45.\n\nA prova competitiva de 10 km (cerca de 9,8 km com 200 m D+ acumulados) é disputada num circuito urbano de duas voltas de aproximadamente 5 km pelas artérias de Tarouca — terra histórica do Vale do Varosa, célebre pelo Mosteiro de São João de Tarouca e pela Ponte Fortificada da Ucanha —, enquanto a Caminhada de 5 km percorre uma volta completa ao traçado. Cada volta combina uma descida longa e rápida nos primeiros 1,4 km, um setor intermédio ondulado até ao km 3,1 e uma subida exigente entre o km 3,1 e o km 4,4 com rampas que atingem os 18% de inclinação. Prepara os teus ritmos na nossa Calculadora de Pace e descobre mais corridas de 10 km em Portugal.\n\nOrganizada pela Câmara Municipal de Tarouca em parceria com a Associação Vale Varosa, esta edição inaugural está limitada a 500 participantes e distingue-se pelos prémios monetários atribuídos ao Top 5 da Classificação Geral Masculina e Feminina (300 € ao 1º, 150 € ao 2º, 75 € ao 3º, 40 € ao 4º e 20 € ao 5º classificado), além de troféus para os três primeiros de cada escalão etário.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a São Silvestre de Tarouca 2026?",
+      "answer": "A 1ª São Silvestre de Tarouca realiza-se no sábado, 12 de dezembro de 2026, com partida e chegada no Centro Cívico da Cidade de Tarouca. A partida da Corrida de 10 km é dada às 18:00 e a da Caminhada de 5 km às 18:05, seguindo-se o lanche convívio às 19:30 e a entrega de prémios às 19:45."
+    },
+    {
+      "question": "Como é o percurso e qual é a barreira horária da prova?",
+      "answer": "O percurso tem cerca de 5 km por volta: a Corrida de 10 km compreende 2 voltas (~9,8 km e 200 m D+) e a Caminhada de 5 km realiza 1 volta. Cada volta inclui uma descida inicial rápida (km 0 a 1,4), uma zona de transição (km 1,4 a 3,1) e uma subida exigente com rampas até 18% (km 3,1 a 4,4). Na corrida cronometrada, existe uma barreira horária de 40 minutos para concluir a primeira volta."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "As inscrições estão limitadas a 500 participantes e decorrem até 7 de dezembro de 2026 em três fases: na 1ª Fase (até 8 de novembro) custam 12,00 € nos 10 km e 10,00 € na caminhada; na 2ª Fase (até 29 de novembro) custam 13,00 € (10 km) e 11,00 € (caminhada); na 3ª Fase (até 7 de dezembro) custam 15,00 € (10 km) e 13,00 € (caminhada)."
+    },
+    {
+      "question": "Onde funciona o secretariado e o que inclui o kit de inscrição?",
+      "answer": "O levantamento de dorsais decorre na sexta-feira, 11 de dezembro, das 14:00 às 19:00 no Centro de Apoio ao Associativismo de Tarouca, e no sábado, 12 de dezembro, a partir das 16:00 no Centro Cívico da Cidade de Tarouca. A inscrição inclui t-shirt oficial, dorsal (com chip nos 10 km), abastecimentos sólidos e líquidos, seguro desportivo, prémio finisher, duche e lanche convívio."
+    },
+    {
+      "question": "Quais são os prémios monetários e escalões da São Silvestre de Tarouca?",
+      "answer": "Na Corrida de 10 km (idade mínima 16 anos) há prémios monetários para os 5 primeiros da Geral Masculina e Feminina: 300 € (1º), 150 € (2º), 75 € (3º), 40 € (4º) e 20 € (5º), além de troféus para os 3 primeiros da Geral e dos escalões Sub-30 (16-29), Seniores (30-39), M/F 40, M/F 45, M/F 50, M/F 55 e Veteranos 60+."
+    }
+  ],
   "short_description": "A 1ª São Silvestre de Tarouca 2026 realiza-se a 12 de dezembro no Centro Cívico de Tarouca (Viseu). Corrida de 10 km e caminhada de 5 km. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-de-tarouca.webp",
   "images": [
@@ -43,6 +65,55 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/sao-silvestre-de-tarouca-2026/regulamento_pt_1790260053.pdf",
   "modified_at": "2026-11-11T07:42:54+00:00",
+  "subevents": [
+    {
+      "name": "São Silvestre 10 km",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "until": "2026-11-08"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13.00 €",
+          "until": "2026-11-29"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "15.00 €",
+          "until": "2026-12-07"
+        }
+      ],
+      "schedule_notes": [
+        "200m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-12-12",
+      "time": "18:05",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2026-11-08"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "11.00 €",
+          "until": "2026-11-29"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "13.00 €",
+          "until": "2026-12-07"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.0174461,
     "longitude": -7.775003600000001

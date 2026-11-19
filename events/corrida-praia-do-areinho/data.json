@@ -7,6 +7,28 @@
   "date_start": "2027-06-27",
   "date_end": "2027-06-27",
   "description": "A Corrida do Areinho 2027 convida os atletas e famílias a viver uma manhã desportiva memorável no domingo, 27 de junho de 2027, tendo como cenário idílico as margens do Rio Douro em Vila Nova de Gaia. Sob a organização técnica da conceituada ProEvents em estreita parceria com a Câmara Municipal de Vila Nova de Gaia, o evento integra o circuito ProEvents Running Series 2026/2027, unindo desporto, lazer e a beleza natural da frente fluvial gaiense.\n\nCom partida e chegada instaladas na aprazível Praia Fluvial do Areinho em Oliveira do Douro, o programa oferece a competitiva Corrida de 10 km com cronometragem eletrónica por chip da StatusMarathon e limite de duas horas, bem como a participativa Caminhada de 5 km aberta a todas as faixas etárias. Os participantes beneficiam de postos de abastecimento intermédio e de meta, dorsal personalizado, t-shirt técnica comemorativa, medalha de finalista e apoio médico de excelência.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário da Corrida do Areinho 2027?",
+      "answer": "O evento realiza-se no domingo, 27 de junho de 2027, com partida simultânea da corrida de 10 km e da caminhada de 5 km agendada para as 10:00."
+    },
+    {
+      "question": "Onde fica situado o local de partida, chegada e secretariado?",
+      "answer": "A partida, chegada e o secretariado oficial estão concentrados na Praia Fluvial do Areinho, na freguesia de Oliveira do Douro, em Vila Nova de Gaia."
+    },
+    {
+      "question": "Quais são as distâncias e limites de tempo da prova?",
+      "answer": "O evento integra a Corrida de 10 km (competitiva) e a Caminhada de 5 km (não competitiva). O tempo máximo limite de duração da prova é de 2 horas."
+    },
+    {
+      "question": "Quais são os valores de inscrição e prazos?",
+      "answer": "A Corrida de 10 km tem o custo de 10,00 € até 4 de outubro de 2026 e 12,00 € a partir de 5 de outubro. A Caminhada de 5 km tem o valor de 8,00 € (ou 10,00 € com medalha oficial)."
+    },
+    {
+      "question": "Quando e onde podem ser levantados os kits de atleta?",
+      "answer": "O levantamento dos kits e dorsais decorre no Bar junto à Praia Fluvial do Areinho no sábado, 26 de junho de 2027 (das 10h00 às 18h00), e no domingo da prova, 27 de junho (das 08h00 às 09h00)."
+    }
+  ],
   "short_description": "A Corrida do Areinho realiza-se a 27 de junho de 2027 na Praia do Areinho, Vila Nova de Gaia. Percorre 10 km ou Caminhada 5 km e garante a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/corrida-praia-do-areinho-2026.webp",
   "images": [
@@ -41,6 +63,45 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:55:52+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 Km",
+      "date": "2027-06-27",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 4 de Outubro de 2026",
+          "price": "10.00 €",
+          "until": "2026-10-04"
+        },
+        {
+          "name": "A partir de 5 de Outubro de 2026",
+          "price": "12.00 € (24/06/2027)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 Km",
+      "date": "2027-06-27",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Caminhada sem Medalha",
+          "price": "8.00 € (24/06/2027)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Caminhada com Medalha",
+          "price": "10.00 € (24/06/2027)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.1389437,
     "longitude": -8.5853346

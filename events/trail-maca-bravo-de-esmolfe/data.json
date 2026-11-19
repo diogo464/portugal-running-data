@@ -1,0 +1,128 @@
+{
+  "id": 51767,
+  "slug": "trail-maca-bravo-de-esmolfe",
+  "url": "https://www.portugalrunning.com/eventos/trail-maca-bravo-de-esmolfe/",
+  "title": "Trail Maça Bravo de Esmolfe 2026",
+  "date": "2026-10-11",
+  "date_start": "2026-10-11",
+  "date_end": null,
+  "description": "O Trail Maçã Bravo de Esmolfe 2026 (3ª edição) realiza-se no domingo, 11 de outubro de 2026, na pitoresca aldeia de Esmolfe, no concelho de Penalva do Castelo, distrito de Viseu. Homenageando o berço da célebre e aromática maçã Bravo de Esmolfe (DOP), a prova guia os participantes por pomares carregados de fruta, bosques autóctones e trilhos rurais da Beira Alta.\n\nNuma organização conjunta do Município de Penalva do Castelo e da Junta de Freguesia de Esmolfe com suporte técnico da Acorrer, o evento oferece o Trail Longo (21 km com 700m D+), o Trail Curto (15 km com 500m D+) e a Caminhada (9 km), integrando t-shirt técnica, medalha finisher, oferta de maçãs e opção de almoço convívio.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Trail Maçã Bravo de Esmolfe 2026?",
+      "answer": "A 3ª edição realiza-se no domingo, 11 de outubro de 2026, com partidas às 09h00 (Trail Longo 21 km e Trail Curto 15 km) e às 09h05 (Caminhada 9 km) em Esmolfe."
+    },
+    {
+      "question": "O que inclui a inscrição no evento?",
+      "answer": "A inscrição inclui dorsal, cronometragem eletrónica por chip, t-shirt técnica oficial, medalha finisher, abastecimentos, seguro desportivo e oferta de maçãs Bravo de Esmolfe."
+    },
+    {
+      "question": "Quais são as distâncias e altimetrias disponíveis?",
+      "answer": "O evento apresenta o Trail Longo de 21 km (700m D+), o Trail Curto de 15 km (500m D+) e uma Caminhada de 9 km (200m D+)."
+    },
+    {
+      "question": "Existem balneários e almoço pós-prova?",
+      "answer": "Sim, há balneários disponíveis no Pavilhão Municipal de Penalva do Castelo e opção de almoço-convívio mediante reserva na inscrição."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem até 6 de outubro de 2026 através da plataforma Acorrer (www.acorrer.pt)."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail Maça Bravo de Esmolfe 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-maca-bravo-de-esmolfe-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-maca-bravo-de-esmolfe-1.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Município de Penalva do Castelo e JF de Esmolfe",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Esmolfe, Penalva do Castelo",
+    "street_address": null,
+    "locality": "Penalva do Castelo",
+    "region": "Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/trail-maca-bravo-de-esmolfe-3a-edicao",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/trail-maca-bravo-de-esmolfe-3a-edicao",
+  "regulations_url": "https://assets.acorrer.pt/media/9604/6a3565c542098_Regulamento.pdf",
+  "modified_at": "2026-10-19T11:25:57+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 21 km",
+      "date": "2026-10-11",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "9.00 €",
+          "until": "2026-09-27"
+        },
+        {
+          "name": "Fase 2",
+          "price": "10.00 €",
+          "until": "2026-10-06"
+        }
+      ],
+      "schedule_notes": [
+        "700m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto 15 km",
+      "date": "2026-10-11",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "7.00 €",
+          "until": "2026-09-27"
+        },
+        {
+          "name": "Fase 2",
+          "price": "8.00 €",
+          "until": "2026-10-06"
+        }
+      ],
+      "schedule_notes": [
+        "500m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 9 km",
+      "date": "2026-10-11",
+      "time": "09:05",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "5.00 €",
+          "until": "2026-09-27"
+        },
+        {
+          "name": "Fase 2",
+          "price": "6.00 €",
+          "until": "2026-10-06"
+        }
+      ],
+      "schedule_notes": [
+        "200m D+"
+      ]
+    }
+  ]
+}

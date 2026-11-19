@@ -1,0 +1,112 @@
+{
+  "id": 66642,
+  "slug": "corrida-da-nau",
+  "url": "https://www.portugalrunning.com/eventos/corrida-da-nau/",
+  "title": "Corrida da Nau 2026",
+  "date": "2026-09-06",
+  "date_start": "2026-09-06",
+  "date_end": null,
+  "description": "A Corrida da Nau 2026 celebra a sua emblemática 31ª edição no domingo, 6 de setembro de 2026, em Vila do Conde, distrito do Porto. Organizada em parceria pelo Clube de Atletismo Os Rompe Solas e pela EventSport, com apoio técnico e cronometragem eletrónica da StatusMarathon, a prova presta homenagem à tradição marítima da cidade, tendo como cenário de partida e chegada a icónica Nau Quinhentista.\n\nO evento oferece um desafio desportivo completo e acessível, integrando uma Corrida de 10 km cronometrada por chip para atletas federados e populares, e uma Caminhada de 5 km de cariz não competitivo pensada para famílias e adeptos de lazer ativo. Se procuras um percurso rápido, plano e com brisa atlântica junto ao rio Ave e à orla costeira, podes planear o teu ritmo com a nossa Calculadora de Pace e explorar também o calendário de Corridas de 10 km e os eventos de atletismo no Porto.",
+  "faq": [
+    {
+      "question": "Qual é a data, horário e local de partida da Corrida da Nau 2026?",
+      "answer": "A 31ª edição da Corrida da Nau realiza-se no domingo, 6 de setembro de 2026, com partida às 10h00 junto à emblemática Nau Quinhentista, situada na Rua Cais da Alfândega, em Vila do Conde."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis e quem pode participar?",
+      "answer": "O evento conta com duas distâncias: uma Corrida de 10 km cronometrada por chip (destinada a atletas federados e não federados a partir dos 18 anos) e uma Caminhada de 5 km sem cariz competitivo, aberta a participantes de todas as idades."
+    },
+    {
+      "question": "Como e onde posso fazer o levantamento do kit e dorsal?",
+      "answer": "O secretariado funciona junto à Nau Quinhentista nos dias 4 de setembro (14h00 às 19h00), 5 de setembro (10h00 às 19h00) e no dia da prova, 6 de setembro (07h00 às 09h00). É obrigatória a apresentação de documento de identificação pessoal e comprovativo de inscrição. Nota que a organização não fornece alfinetes."
+    },
+    {
+      "question": "Qual é o tempo limite e que abastecimentos existem no percurso?",
+      "answer": "O controlo de chegada da corrida de 10 km encerra 2 horas após a partida. Ao longo do trajeto estão instalados postos de abastecimento de água devidamente assinalados, garantindo a hidratação dos participantes."
+    },
+    {
+      "question": "Onde posso estacionar ou que transportes públicos posso utilizar?",
+      "answer": "Podes estacionar nas avenidas Júlio Graça e do Brasil. Se optares por transportes públicos, a estação de Metro mais próxima é Santa Clara (Linha Vermelha), localizada a curta distância a pé da zona de partida e meta."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações do Corrida da Nau 2026. Vê os tempos dos atletas e o resumo da prova realizada a 2026-09-06!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/Corrida-da-Nau-Header.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/Corrida-da-Nau-Header.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Clube de Atletismo Os Rompe Solas e EventSport",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Nau Quinhentista, Rua Cais da Alfândega",
+    "street_address": null,
+    "locality": "Vila do Conde",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://eventsport.pt/31a-corrida-da-nau/",
+  "registration_url": null,
+  "results_url": "https://eventsport.pt/31a-corrida-da-nau/",
+  "regulations_url": null,
+  "modified_at": "2026-09-06T17:44:11+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10K",
+      "date": "2026-09-06",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "13.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "17.00 €",
+          "after": "2026-08-31"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5K",
+      "date": "2026-09-06",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "9.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "11.00 €",
+          "after": "2026-08-31"
+        }
+      ]
+    }
+  ]
+}

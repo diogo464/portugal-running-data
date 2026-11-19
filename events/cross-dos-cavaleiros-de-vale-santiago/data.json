@@ -7,6 +7,28 @@
   "date_start": "2027-02-21",
   "date_end": "2027-02-21",
   "description": "O 31º Cross dos Cavaleiros de Vale Santiago / 17º Percurso dos Cavaleiros de Vale Santiago 2027 realiza-se na manhã de domingo, 21 de fevereiro de 2027, junto ao Campo de Futebol de Vale de Santiago, no concelho de Odemira (distrito de Beja). Com secretariado aberto a partir das 08:30, a jornada arranca às 09:30 com o 17º Percurso Pedestre dos Cavaleiros nas distâncias de 5 km e 10 km, seguindo-se o histórico corta-mato com partidas às 10:00 para Juniores, Seniores e Veteranos Masculinos (7.450 m), às 10:45 para Juniores, Seniores e Veteranas Femininos (5.450 m) e entre as 11:20 e as 12:15 para os escalões jovens dos Benjamins aos Juvenis.\n\nDisputado em sistema de circuito fechado em terra batida — conjugando voltas de 2.000 m, 1.450 m e 500 m na envolvente rural de Vale de Santiago, histórica freguesia do interior odemirense ligada à Ordem de Santiago — o evento é uma das provas de corta-mato mais longevas do Baixo Alentejo. Aberto a atletas federados e populares em nome individual ou coletivo, este clássico alentejano destaca-se no calendário de corridas no distrito de Beja e de caminhadas e percursos pedestres.\n\nA organização pertence ao Núcleo Desportivo e Cultural de Odemira, em parceria com o Município de Odemira e a Freguesia de Vale de Santiago, contando com arbitragem e apoio técnico da Associação de Atletismo de Beja e assistência dos Bombeiros Voluntários de Odemira. A inscrição garante T-shirt oficial, dorsal, produtos alimentares regionais, seguro desportivo, abastecimentos, medalha finisher e acesso a duches no campo de futebol, além de prémios monetários individuais (até 150 € na geral e 50 € nos escalões) e coletivos para as três primeiras equipas. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realiza o 31º Cross dos Cavaleiros de Vale Santiago 2027?",
+      "answer": "O evento realiza-se no domingo, 21 de fevereiro de 2027, no Campo de Futebol de Vale de Santiago, no concelho de Odemira (distrito de Beja). O secretariado abre às 08:30, o 17º Percurso Pedestre (5 km e 10 km) parte às 09:30, o Cross Masculino (7.450 m) às 10:00, o Cross Feminino (5.450 m) às 10:45 e os escalões jovens entre as 11:20 e as 12:15."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição no Cross e no Percurso Pedestre?",
+      "answer": "As inscrições decorrem até às 23:59 de segunda-feira, 15 de fevereiro de 2027 (não sendo aceites inscrições ou alterações de escalão no dia da prova): custam 8,00 € para Juniores, Seniores e Veteranos e para os participantes do Percurso Pedestre (5 km e 10 km), sendo 100% gratuitas (0,00 €) para todos os escalões jovens (Benjamins A e B, Infantis, Iniciados e Juvenis)."
+    },
+    {
+      "question": "O que está incluído no valor da inscrição e onde funcionam os banhos?",
+      "answer": "A inscrição inclui T-shirt oficial da prova, dorsal (os atletas devem levar pregadeiras/alfinetes), diversos produtos alimentares, seguro de acidentes pessoais, abastecimentos, medalha finisher para todos os atletas que concluam a prova e acesso a WC e duches nos balneários do Campo de Futebol de Vale de Santiago."
+    },
+    {
+      "question": "Como funcionam as voltas do circuito de corta-mato por escalão?",
+      "answer": "O corta-mato decorre em circuito fechado de terra batida com voltas de 2.000 m (grande), 1.450 m (média) e 500 m (pequena): Juniores/Seniores/Veteranos Masculinos cumprem 7.450 m (1 média + 3 grandes), Femininos 5.450 m (1 média + 2 grandes), Juvenis 2.900 m (2 médias), Iniciados 2.000 m (1 grande), Infantis 1.450 m (1 média), Benjamins B 950 m (2 pequenas) e Benjamins A 500 m (1 pequena, referenciada como 450 m no formulário)."
+    },
+    {
+      "question": "Que troféus e prémios monetários são atribuídos no 31º Cross dos Cavaleiros?",
+      "answer": "Há troféus do 1º ao 3º e medalhão ao 4º e 5º de cada escalão, além de prémios monetários na geral masculina e feminina (150 €, 100 €, 75 €, 50 € e 25 € do 1º ao 5º), nos escalões Seniores Masc/Fem, Veteranas A–C e Veteranos 1–7 (50 €, 30 € e 20 € aos 3 primeiros) e na classificação geral por equipas (75 €, 50 € e 25 € mais troféu às 3 primeiras, e troféu à 4ª e 5ª)."
+    }
+  ],
   "short_description": "O 31º Cross e 17º Percurso dos Cavaleiros de Vale Santiago 2027 realizam-se a 21 de fevereiro em Odemira, com corta-mato e caminhadas. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-cross-dos-cavaleiros-de-vale-santiago-2027.webp",
   "images": [
@@ -44,6 +66,125 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10410/6af6e2cbf14c0_Regulamento.pdf",
   "modified_at": "2026-11-13T16:20:39+00:00",
+  "subevents": [
+    {
+      "name": "Cross Juniores, Seniores e Veteranos Masculinos (7,45 km) (7,45 km (7.450 m))",
+      "date": "2027-02-21",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial (até 15 Fev 2027)",
+          "price": "8,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Cross Juniores, Seniores e Veteranas Femininos (5,45 km) (5,45 km (5.450 m))",
+      "date": "2027-02-21",
+      "time": "10:45",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial (até 15 Fev 2027)",
+          "price": "8,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "17º Percurso Pedestre dos Cavaleiros 10 km",
+      "date": "2027-02-21",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial (até 15 Fev 2027)",
+          "price": "8,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "17º Percurso Pedestre dos Cavaleiros 5 km",
+      "date": "2027-02-21",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial (até 15 Fev 2027)",
+          "price": "8,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Cross Juvenis Masc/Fem (2.900 m)",
+      "date": "2027-02-21",
+      "time": "11:20",
+      "pricing": [
+        {
+          "name": "Escalões Jovens — 2009/2010 (até 15 Fev 2027)",
+          "price": "0,00 € (Gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Cross Iniciados Masc/Fem (2.000 m)",
+      "date": "2027-02-21",
+      "time": "11:40",
+      "pricing": [
+        {
+          "name": "Escalões Jovens — 2011/2012 (até 15 Fev 2027)",
+          "price": "0,00 € (Gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Cross Infantis Masc/Fem (1.450 m)",
+      "date": "2027-02-21",
+      "time": "11:55",
+      "pricing": [
+        {
+          "name": "Escalões Jovens — 2013/2014 (até 15 Fev 2027)",
+          "price": "0,00 € (Gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Cross Benjamins B Masc/Fem (950 m)",
+      "date": "2027-02-21",
+      "time": "12:05",
+      "pricing": [
+        {
+          "name": "Escalões Jovens — 2015/2016 (até 15 Fev 2027)",
+          "price": "0,00 € (Gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Cross Benjamins A Masc/Fem (500 m)",
+      "date": "2027-02-21",
+      "time": "12:15",
+      "pricing": [
+        {
+          "name": "Escalões Jovens — 2017 a 2019 (até 15 Fev 2027)",
+          "price": "0,00 € (Gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 37.7561873,
     "longitude": -8.4192814

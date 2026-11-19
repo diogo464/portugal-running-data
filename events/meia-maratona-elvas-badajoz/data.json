@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "A Meia Maratona Elvas Badajoz 2026 (37ª edição) realiza-se no domingo, 15 de novembro de 2026, unindo Portugal e Espanha num dos mais emblemáticos percursos transfronteiriços da Península Ibérica. Com partida marcada para as 09:30 (hora portuguesa) — 10:30 hora espanhola — no histórico Parque da Piedade, em Elvas (distrito de Portalegre), esta clássica de estrada de 21,097 km convida-te a superar marcas pessoais num traçado rápido entre o Alentejo e a Extremadura. Planeia o teu ritmo alvo na nossa Calculadora de Pace e consulta o guia completo de Meia Maratona.\n\nApós o tiro de partida junto ao Santuário do Senhor Jesus da Piedade, em Elvas, o pelotão percorre a Avenida da Piedade, a Rua de Portalegre, a Avenida de Badajoz e a Estrada do Caia — com uma descida pronunciada ao km 3 — antes de entrar na via de serviço da Autoestrada A6 até cruzar a Fronteira do Caia ao km 13. Praticamente plano a partir do km 10 (altitude entre 168 m e 178 m), o segmento final atravessa a Avenida de Elvas em Badajoz (onde está instalada a Meta Volante junto à Decathlon), a Puente de la Universidad, o Paseo Fluvial junto ao Rio Guadiana e culmina na meta instalada na Avenida de Huelva.\n\nOrganizada pela Fundación Municipal de Deportes del Ayuntamiento de Badajoz com a estreita colaboração da Câmara Municipal de Elvas e supervisão técnica da Federación Extremeña de Atletismo, a prova está limitada a 2000 dorsais. O evento dispõe de autocarro-bengaleiro desde Elvas até ao Instituto Zurbarán em Badajoz, transporte de regresso a Elvas para os atletas portugueses após o pódio, medalha e t-shirt oficial finisher, além de prémios monetários para o Top 10 geral e troféu dedicado ao primeiro atleta português e primeira atleta portuguesa na meta.",
+  "faq": [
+    {
+      "question": "Quando e a que horas parte a Meia Maratona Elvas Badajoz 2026?",
+      "answer": "A 37ª edição da Meia Maratona Elvas-Badajoz realiza-se no domingo, 15 de novembro de 2026. A partida é dada às 09:30 (hora de Portugal) / 10:30 (hora de Espanha), no Parque da Piedade, junto ao Restaurante O Cristo, em Elvas, com meta na Avenida de Huelva, em Badajoz."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição?",
+      "answer": "As inscrições estão limitadas a 2000 dorsais e encerram a 6 de novembro de 2026. Até quinta-feira, 22 de outubro de 2026, aplica-se a quota reduzida de 10,00 € (7,00 € para clubes de atletismo de Badajoz). De 23 de outubro a 6 de novembro de 2026, o valor oficial é de 20,00 €, incluindo dorsal com chip, t-shirt oficial e medalha comemorativa."
+    },
+    {
+      "question": "Onde e quando posso levantar o dorsal em Elvas ou Badajoz?",
+      "answer": "A entrega geral de dorsais decorre na loja Decathlon de Badajoz (Avda. de Elvas, s/n) na sexta-feira, 13 de novembro (17:00 às 21:00 hora ES) e no sábado, 14 de novembro (10:00 às 21:00 hora ES). Excecionalmente no domingo, dia da prova, os atletas não residentes em Badajoz podem levantar o dorsal no secretariado instalado na partida (Parque da Piedade, Elvas) das 08:00 às 09:00 hora portuguesa (09:00 às 10:00 hora espanhola)."
+    },
+    {
+      "question": "Existe transporte de autocarro e serviço de guarda-roupa entre Elvas e Badajoz?",
+      "answer": "Sim. Antes da prova há autocarros desde Badajoz (cruzamento Avda. Miguel Ángel Celdrán Matute / Avda. Enrique Segura Otaño, das 08:30 às 09:15 hora ES) para a partida em Elvas, e após a entrega de troféus existe autocarro de regresso a Elvas para os atletas portugueses. Um autocarro-bengaleiro recolhe os sacos na partida em Elvas e entrega-os no Instituto Zurbarán junto à meta em Badajoz."
+    },
+    {
+      "question": "Qual é o tempo limite e quem organiza a Meia Maratona Elvas Badajoz?",
+      "answer": "O fecho oficial de controlo na meta ocorre às 12:45 hora portuguesa (13:45 hora espanhola), perfazendo um tempo máximo de 3h15 para completar os 21,097 km. A prova é organizada pela Fundación Municipal de Deportes del Ayuntamiento de Badajoz em parceria com a Câmara Municipal de Elvas."
+    }
+  ],
   "short_description": "A Meia Maratona Elvas Badajoz 2026 realiza-se a 15 de novembro. Corre os 21,1 km transfronteiriços com partida no Parque da Piedade em Elvas. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-elvas-badajoz-1.webp",
   "images": [
@@ -39,6 +61,27 @@
   "results_url": "https://www.aytobadajoz.es/es/fmd/especiales/especial/60091/37-medio-maratn-elvas-badajoz",
   "regulations_url": "https://www.aytobadajoz.es/files/archivos/fmd/2026_07/reglamento_media_maraton_2026.pdf",
   "modified_at": "2026-11-12T06:20:04+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona Elvas-Badajoz (21,097 km)",
+      "date": null,
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Quota Reduzida",
+          "price": "10,00 € (7,00 € Clubes Badajoz)",
+          "until": "2026-10-22"
+        },
+        {
+          "name": "Quota Oficial",
+          "price": "20,00 €",
+          "after": "2026-10-23",
+          "until": "2026-11-06",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.8731802,
     "longitude": -7.180162200000001

@@ -7,6 +7,28 @@
   "date_start": "2027-08-06",
   "date_end": "2027-08-06",
   "description": "A Sierre-Zinal 2027 (54ª edição da histórica Course des Cinq 4000, a mais antiga grande corrida de montanha da Europa, disputada desde 1974) realiza-se nos dias 6 e 7 de agosto de 2027 entre Sierre e Zinal, no coração do Val d’Anniviers, no Cantão de Valais, Suíça. Na sexta-feira, 6 de agosto, o centro de Sierre acolhe a prova infantil Course des Cinq Obstacles, reservando-se o sábado, 7 de agosto de 2027, para a mítica travessia principal de 31 km (nas categorias Coureurs e Touristes) e para a prova jovem Chandolin–Zinal de 20 km (10 aos 17 anos).\n\nConsiderada por muitos atletas como a «Nova Iorque das corridas de montanha», a prova principal soma 31 km com 2200 m de desnível positivo e 1100 m de desnível negativo, com vista privilegiada sobre cinco imponentes cumes alpinos acima dos 4000 metros: Weisshorn (4506 m), Zinalrothorn (4221 m), Obergabelhorn (4073 m), Cervino / Matterhorn (4478 m) e Dent Blanche (4357 m), integrando a Golden Trail World Series e a Taça do Mundo WMRA. Para preparares subidas contínuas de alta cadência e corribilidade em altitude, trabalha com o nosso treinador de trail running, segue um plano de treino de trail, consulta o guia para escolher sapatilhas de trail e explora mais desafios em trails em agosto e no calendário de trail.\n\nA organização oficial pertence à Association Sierre-Zinal. O programa internacional de corridas parceiras de qualificação para a elite de 2027 (Courses de sélection 2027, em conjunto com a Thyon-Dixence) já está em vigor no portal oficial; as datas específicas de pré-inscrição geral no sorteio Datasport, horários definitivos de partida e taxas da 54ª edição serão anunciados oficialmente pela organização antes da abertura das inscrições na primavera de 2027.",
+  "faq": [
+    {
+      "question": "Quando se realiza a 54ª edição da Sierre-Zinal em 2027?",
+      "answer": "A prova principal Sierre-Zinal (31 km) e a Course Juniors Chandolin–Zinal (20 km) realizam-se no sábado, 7 de agosto de 2027, no Cantão de Valais (Suíça). Na véspera, sexta-feira, 6 de agosto de 2027, decorre na cidade de Sierre a prova infantil Course des Cinq Obstacles (4 aos 9 anos)."
+    },
+    {
+      "question": "Qual é a distância, o desnível e por que se chama «Corrida dos Cinco 4000»?",
+      "answer": "O percurso principal liga Sierre a Zinal ao longo de 31 km, acumulando 2200 metros de subida e 1100 metros de descida pelo Val d’Anniviers. Recebe o nome «La Course des Cinq 4000» porque os atletas correm perante cinco picos acima dos 4000 metros: Weisshorn, Zinalrothorn, Obergabelhorn, Cervino (Matterhorn) e Dent Blanche."
+    },
+    {
+      "question": "Qual é a diferença entre as categorias Coureurs e Touristes?",
+      "answer": "De acordo com o regulamento oficial da Association Sierre-Zinal, o percurso de 31 km é idêntico para ambas, distinguindo-se pela hora de partida e objetivo competitivo: a categoria Coureurs destina-se aos atletas com tempo estimado mais rápido e classificação geral, enquanto a categoria Touristes parte mais cedo, dispõe de cronometragem oficial individual mas sem classificação competitiva."
+    },
+    {
+      "question": "Quando abrem as inscrições e o sorteio para a Sierre-Zinal 2027?",
+      "answer": "O circuito internacional de corridas de seleção elite para 2027 já está publicado em sierre-zinal.com. As datas exatas da janela de pré-inscrição e sorteio geral da 54ª edição (habitualmente realizada na primavera), bem como os preços oficiais de 2027, serão divulgados no site oficial antes da abertura."
+    },
+    {
+      "question": "Quem organiza a Sierre-Zinal e em que circuitos mundiais está integrada?",
+      "answer": "A prova é organizada pela Association Sierre-Zinal (sediada em Sierre, Valais) e faz parte dos dois mais prestigiados circuitos mundiais de corrida em montanha: a Golden Trail World Series e a Taça do Mundo da World Mountain Running Association (WMRA)."
+    }
+  ],
   "short_description": "A 54ª Sierre-Zinal 2027 realiza-se a 6 e 7 de agosto no Cantão de Valais (Suíça): 31 km com 2200 m D+, prova júnior de 20 km e circuito Golden Trail Series!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sierre-zinal-2027.webp",
   "images": [
@@ -44,6 +66,29 @@
   "results_url": null,
   "regulations_url": "https://www.sierre-zinal.com/fr/reglement-340.html",
   "modified_at": "2026-11-14T08:03:30+00:00",
+  "subevents": [
+    {
+      "name": "54ª Sierre-Zinal (Coureurs & Touristes) (31 km)",
+      "date": "2027-08-07",
+      "time": null,
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 2200m D+"
+      ]
+    },
+    {
+      "name": "Course Juniors Chandolin–Zinal (10–17 anos) (20 km)",
+      "date": "2027-08-07",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Course des Cinq Obstacles – Enfants (Sierre, 4–9 anos)",
+      "date": "2027-08-06",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 46.1357214,
     "longitude": 7.6257892

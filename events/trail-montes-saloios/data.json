@@ -7,6 +7,28 @@
   "date_start": "2027-02-21",
   "date_end": "2027-02-21",
   "description": "O Trail Montes Saloios 2027 (12ª edição — XII Trail Montes Saloios) realiza-se no domingo, 21 de fevereiro de 2027, na carismática aldeia de Covas de Ferro, freguesia de Almargem do Bispo, concelho de Sintra, distrito de Lisboa. Organizado pelo Moto Clube TT Montes Saloios e pela Liga dos Amigos de Covas de Ferro, com o apoio técnico da Associação Faz-te aos Trilhos!, o evento integra oficialmente o Circuito de Trail da Associação de Atletismo de Lisboa (AAL) nas vertentes Trail Ultra, Trail Longo, Trail Sprint e Trail Jovem (Sub-18 e Sub-20).\n\nCom secretariado, partidas e chegadas no Pavilhão Gimnodesportivo da Liga dos Amigos de Covas de Ferro, a prova rainha de Trail Ultra (50 km) arranca às 08:00 (controlo zero às 07:45 e tempo limite de 10h00), seguindo-se o Trail Longo (31 km) às 08:30 (tempo limite de 6h00), o Trail Sprint (15 km) às 09:00 (tempo limite de 4h00), o Trail Experience (10 km) às 09:30 (tempo limite de 3h00) e a Caminhada (10 km) às 09:45. Os percursos percorrem vales verdejantes, moinhos de vento, pinhais e single tracks técnicos da região saloia. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Montes Saloios 2027?",
+      "answer": "A 12ª edição realiza-se no domingo, 21 de fevereiro de 2027, em Covas de Ferro (Almargem do Bispo, concelho de Sintra, distrito de Lisboa), com partidas entre as 08:00 e as 09:45."
+    },
+    {
+      "question": "Onde funciona o secretariado e quais os horários de entrega de dorsais?",
+      "answer": "O secretariado, partidas, chegadas e cerimónia de pódio situam-se no Pavilhão Gimnodesportivo da Liga dos Amigos de Covas de Ferro. O levantamento de dorsais decorre no sábado (20 de fevereiro) das 14:00 às 20:00 e no domingo (21 de fevereiro) das 06:00 às 08:30."
+    },
+    {
+      "question": "Quais são as distâncias, horários e tempos limite de prova?",
+      "answer": "O evento compreende cinco percursos: Trail Ultra (50 km) com partida às 08:00 (limite 10h00), Trail Longo (31 km) às 08:30 (limite 6h00), Trail Sprint (15 km) às 09:00 (limite 4h00), Trail Experience (10 km) às 09:30 (limite 3h00) e Caminhada (10 km) às 09:45 (limite 4h00)."
+    },
+    {
+      "question": "Qual o material obrigatório exigido pela organização?",
+      "answer": "Em todas as distâncias é obrigatório transportar dorsal visível, telemóvel operacional, copo ou recipiente reutilizável (não existem copos descartáveis nos PAC), apito e manta de sobrevivência. Nos 50 km é ainda obrigatória luz frontal e reserva mínima de 1000 ml de água (500 ml nos 15 km e 10 km; 1000 ml nos 31 km)."
+    },
+    {
+      "question": "Quais os valores e prazos das fases de inscrição?",
+      "answer": "As inscrições oficiais decorrem até 15 de fevereiro de 2027 através da ligação oficial de inscrição disponível no topo desta página, divididas em 3 fases (até 15/09, de 16/09 a 29/11 e de 30/11 a 15/02): 25 €/30 €/35 € (50 km), 18 €/21 €/25 € (31 km), 14 €/16 €/20 € (15 km), 11 €/13 €/15 € (10 km) e 10 €/11 €/12 € (Caminhada)."
+    }
+  ],
   "short_description": "Participa no XII Trail Montes Saloios a 21 de fevereiro de 2027 em Covas de Ferro, Sintra. Percursos de 50 km, 31 km, 15 km e 10 km. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-montes-saloios-2027.webp",
   "images": [
@@ -42,6 +64,38 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10166/6accecd6e74e5_Regulamento.pdf",
   "modified_at": "2026-11-11T06:03:44+00:00",
+  "subevents": [
+    {
+      "name": "Trail Ultra – 50 km",
+      "date": "2027-02-21",
+      "time": "08:00",
+      "pricing": []
+    },
+    {
+      "name": "Trail Longo – 31 km",
+      "date": "2027-02-21",
+      "time": "08:30",
+      "pricing": []
+    },
+    {
+      "name": "Trail Sprint – 15 km",
+      "date": "2027-02-21",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "Trail Experience – 10 km",
+      "date": "2027-02-21",
+      "time": "09:30",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada – 10 km",
+      "date": "2027-02-21",
+      "time": "09:45",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 38.864331,
     "longitude": -9.2487985

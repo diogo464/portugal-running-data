@@ -7,6 +7,28 @@
   "date_start": "2027-01-17",
   "date_end": "2027-01-17",
   "description": "O Last Man Standing 2027 («O Último Vence») realiza-se no domingo, 17 de Janeiro de 2027, com partida às 09:00 no Parque da Cidade de Lourosa (Rua Primeiro de Maio, nº 2200), em Lourosa, Santa Maria da Feira, distrito de Aveiro. Mais do que uma corrida convencional, trata-se de um desafio de trail por eliminatórias progressivas onde todos os participantes alinham em igualdade a cada nova volta.\n\nA prova desenrola-se num circuito circular de 4 km com cerca de 130 m D+ predominantemente em trilhos: a primeira volta dispõe de um tempo limite de 35 minutos e, a cada volta seguinte, a janela horária encurta 1 minuto, vencendo o atleta que completar uma volta adicional a todos os restantes. Planeia os teus ritmos por volta na calculadora de ritmo de corrida, consulta o calendário nacional de provas de trail e descobre mais corridas em Aveiro.\n\nA edição de 2027 é organizada pela Junta de Freguesia de Lourosa, contando com o apoio institucional da Câmara Municipal de Santa Maria da Feira e da Run4Feira, limitada a um lote exclusivo de 100 atletas.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realiza o Last Man Standing 2027?",
+      "answer": "O evento realiza-se no domingo, 17 de janeiro de 2027, com partida geral às 09:00 no Parque da Cidade de Lourosa (Rua Primeiro de Maio, nº 2200, Lourosa), no concelho de Santa Maria da Feira, distrito de Aveiro."
+    },
+    {
+      "question": "Como funciona o formato eliminatório por voltas do Last Man Standing?",
+      "answer": "O percurso é um anel circular de 4 km com cerca de 130 m D+ maioritariamente em trilhos. Na 1ª volta todos dispõem de 35 minutos para concluir os 4 km; em cada volta seguinte o tempo limite reduz 1 minuto (34 min, 33 min, etc.). Recebe distinção honorária quem completar mais uma volta do que todos os restantes (ou for mais rápido na última volta concluída)."
+    },
+    {
+      "question": "Qual é o preço, o limite de vagas e o período de inscrições?",
+      "answer": "As inscrições abrem a 1 de dezembro de 2026 às 10:01 e encerram a 13 de janeiro de 2027 (ou assim que esgotem as 100 vagas disponíveis, abrindo depois lista de espera), destinando-se a maiores de 18 anos pelo valor único de 15,00 €."
+    },
+    {
+      "question": "Como funcionam os abastecimentos e a zona de descanso entre voltas?",
+      "answer": "Entre o pórtico de chegada e o pórtico de partida (~50 metros) existe uma zona de descanso e apoio com água disponibilizada pela organização. Não há abastecimentos ao longo dos 4 km, devendo cada atleta gerir a sua alimentação e apoio pessoal exclusivamente na zona de descanso antes do aviso sonoro de partida seguinte (emitido a 3, 2 e 1 minuto)."
+    },
+    {
+      "question": "Quem organiza a edição de 2027 e que reembolsos ou cedências são permitidos?",
+      "answer": "A organização está a cargo da Junta de Freguesia de Lourosa, com o apoio da Câmara Municipal de Santa Maria da Feira e da Run4Feira. É permitida a cedência de dorsal por e-mail até ao fecho das inscrições, ou reembolso de 50% mediante certificado médico de lesão/doença enviado até 5 dias antes da prova."
+    }
+  ],
   "short_description": "O Last Man Standing 2027 realiza-se a 17 de janeiro no Parque da Cidade de Lourosa, Santa Maria da Feira. Trail por voltas de 4 km (130 m D+). Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-last-man-standing-2027-1.webp",
   "images": [
@@ -39,6 +61,21 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2027/last-man-standing/Regulamento-last-man-standing-2027-min.pdf",
   "modified_at": "2026-11-12T14:02:42+00:00",
+  "subevents": [
+    {
+      "name": "Last Man Standing Trail (voltas de 4 km)",
+      "date": "2027-01-17",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Única (limite 100 vagas)",
+          "price": "15,00 € (01/12/2026 (10:01) a 13/01/2027 (23:59))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.9754459,
     "longitude": -8.542802499999999

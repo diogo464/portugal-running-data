@@ -7,6 +7,28 @@
   "date_start": "2027-08-29",
   "date_end": "2027-08-29",
   "description": "A Maratona de Sidney 2027 (TCS Sydney Marathon presented by ASICS) realiza-se no domingo, 29 de agosto de 2027, na vibrante metrópole de Sidney, na Austrália. Integrando a elite das prestigiadas Abbott World Marathon Majors, a prova posiciona-se como o maior e mais emblemático evento desportivo de resistência do continente oceânico.\n\nO trajeto homologado de 42,195 km arranca em Bradfield Park com a inesquecível travessia pedonal da Sydney Harbour Bridge, serpenteando por Darling Harbour, Centennial Park e pelo centro financeiro até à apoteótica linha de meta instalada na esplanada da Sydney Opera House. Em simultâneo, disputa-se a clássica Bridge Run de 10 km.\n\nA realização é uma coorganização da Athletics Australia e da Pont3, com o selo World Athletics Platinum Label, garantindo cronometragem por chip, múltiplos pontos de animação, t-shirt técnica oficial e a cobiçada medalha de finalista.\n\nPlaneia os teus ritmos de passagem aos 42,195 km na Tabela de Paces de Corrida e compara todas as datas nacionais e internacionais no Calendário de Maratonas em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Maratona de Sidney 2027?",
+      "answer": "A prova realiza-se no domingo, 29 de agosto de 2027, com partida em Bradfield Park (Milsons Point) e chegada icónica na Sydney Opera House, na Austrália."
+    },
+    {
+      "question": "A Maratona de Sidney faz parte das World Marathon Majors?",
+      "answer": "Sim. A Maratona de Sidney é membro oficial das Abbott World Marathon Majors, integrando o circuito mundial de elite ao lado de Londres, Boston e Berlim."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa dispõe da Maratona de 42,195 km (partida às 06h00) e da Bridge Run de 10 km (partida às 07h30)."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online no portal da organização em https://www.tcssydneymarathon.com/."
+    },
+    {
+      "question": "Qual é o tempo limite para a conclusão da prova?",
+      "answer": "O tempo limite estabelecido pela organização para a conclusão da maratona é de 7 horas."
+    }
+  ],
   "short_description": "A Maratona de Sidney realiza-se a 29 de agosto de 2027 na Austrália. Corre pela Harbour Bridge até à Opera House na World Major. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-maratona-de-sidney-1.webp",
   "images": [
@@ -45,6 +67,34 @@
   "results_url": null,
   "regulations_url": "https://www.tcssydneymarathon.com/event-rules",
   "modified_at": "2026-11-11T07:55:57+00:00",
+  "subevents": [
+    {
+      "name": "TCS Sydney Marathon 42 km",
+      "date": "2027-08-29",
+      "time": "06:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "185.00 AUD",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Sydney Bridge Run 10 km",
+      "date": "2027-08-29",
+      "time": "07:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "85.00 AUD",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": -33.8622503,
     "longitude": 151.207684

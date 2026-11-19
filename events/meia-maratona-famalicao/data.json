@@ -1,0 +1,117 @@
+{
+  "id": 47644,
+  "slug": "meia-maratona-famalicao",
+  "url": "https://www.portugalrunning.com/eventos/meia-maratona-famalicao/",
+  "title": "12ª Meia Maratona de Famalicão 2026",
+  "date": "2026-10-18",
+  "date_start": "2026-10-18",
+  "date_end": null,
+  "description": "A 12ª Meia Maratona de Famalicão 2026 realiza-se no domingo, 18 de outubro de 2026, na cosmopolita cidade de Vila Nova de Famalicão, no distrito de Braga. Promovida com o apoio do Município de Vila Nova de Famalicão e da Associação de Atletismo de Braga, a prova afirma-se como uma das meias maratonas de referência e maior tradição no norte de Portugal.\n\nCom partida na Avenida do Brasil e meta instalada no Parque de Estacionamento do CITEVE, o traçado urbano e muito rápido é ideal para a obtenção de grandes marcas pessoais. O programa oficial integra a Meia Maratona de 21,0975 km e a Corrida/Caminhada de 10 km, assegurando abastecimentos regulares, t-shirt técnica oficial, medalha de finalista, cronometragem eletrónica e seguro desportivo.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário de partida da Meia Maratona de Famalicão 2026?",
+      "answer": "A 12ª edição realiza-se no domingo, 18 de outubro de 2026, com partida às 09h30 na Avenida do Brasil, em Vila Nova de Famalicão."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O evento disponibiliza a Meia Maratona oficial de 21,0975 km e a Corrida / Caminhada de 10 km aberta a todos os atletas."
+    },
+    {
+      "question": "Onde decorre o levantamento do kit de participante?",
+      "answer": "Os dorsais e kits de atleta são entregues nos Serviços Educativos do Parque da Devesa na véspera do evento."
+    },
+    {
+      "question": "O percurso é favorável a recordes pessoais?",
+      "answer": "Sim, o traçado em piso de asfalto pelas avenidas centrais de Famalicão é plano, rápido e totalmente fechado ao trânsito."
+    },
+    {
+      "question": "Onde posso realizar a minha inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online na plataforma oficial com ligação direta disponibilizada no portal Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da 12ª Meia Maratona de Famalicão 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/12-meia-maratona-de-famalicao-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/12-meia-maratona-de-famalicao-2026.webp"
+  ],
+  "categories": [
+    "10k",
+    "half-marathon",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "meiamaratona"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Município de Vila Nova de Famalicão",
+  "organizer_slugs": [
+    "runporto"
+  ],
+  "location": {
+    "name": "Avenida do Brasil, Vila Nova de Famalicão, Braga",
+    "street_address": null,
+    "locality": "Vila Nova de Famalicão",
+    "region": "Braga",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://runporto.com/pt/eventos/meia-maratona-de-famalicao/meia-maratona-de-famalicao-2026/",
+  "registration_url": null,
+  "results_url": "https://runporto.com/pt/eventos/meia-maratona-de-famalicao/meia-maratona-de-famalicao-2026/",
+  "regulations_url": "https://runporto.com/pt/eventos/meia-maratona-de-famalicao/meia-maratona-de-famalicao-2026/regulamento/",
+  "modified_at": "2026-10-22T20:37:17+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona 21.1 km",
+      "date": "2026-10-18",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "17.50 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "18.50 €",
+          "after": "2026-09-01",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "19.50 €",
+          "after": "2026-10-01",
+          "until": "2026-10-13",
+          "after_inclusive": true
+        },
+        {
+          "name": "Última Hora",
+          "price": "25.00 € (17/10)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida / Caminhada 10 km",
+      "date": "2026-10-18",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "10.00 € a 13.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

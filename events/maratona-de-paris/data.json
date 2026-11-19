@@ -7,6 +7,28 @@
   "date_start": "2027-04-04",
   "date_end": "2027-04-04",
   "description": "A Maratona de Paris 2027 (50ª edição histórica do ASICS Marathon de Paris) realiza-se no domingo, 4 de abril de 2027, em Paris, capital de França. Para assinalar meio século de história numa das maratonas mais participadas do planeta, a prova estreia um modelo de atribuição de dorsais por sorteio oficial e percorre a distância homologada de 42,195 km.\n\nO tiro de partida mantém o palco emblemático da Avenue des Champs-Élysées e a meta consagra os maratonistas na monumental Avenue Foch, junto ao Arco do Triunfo, enquanto o traçado intermédio renovado pelo património parisiense e pelas margens do rio Sena será revelado algumas semanas antes da corrida. As partida decorrem por vagas de ritmo (incluindo sas preferencial sub-3h00 mediante comprovativo oficial), com barreira horária máxima fixada nas 6 horas.\n\nOrganizada pela Cadence Running United sob a égide da Fédération Française d’Athlétisme (FFA), a prova é reservada a atletas nascidos até 31 de dezembro de 2007 (mínimo de 20 anos em 2027). Os corredores residentes fora de França devem validar obrigatoriamente o Pass Prévention Santé (PPS) em pps.athle.fr até 28 de março de 2027, uma vez que licenças de federações estrangeiras não são aceites. Consulta também o guia completo das principais Maratonas em Portugal e planeia o teu ritmo na nossa Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Qual é a data oficial, os locais de partida/meta e o tempo limite da Maratona de Paris 2027?",
+      "answer": "A 50ª edição do ASICS Marathon de Paris realiza-se no domingo, 4 de abril de 2027, na distância homologada de 42,195 km. A partida está confirmada na Avenue des Champs-Élysées e a chegada na Avenue Foch (o mapa detalhado do novo traçado intermédio e os horários de cada vaga serão divulgados nas semanas anteriores à prova). O tempo limite máximo é de 6 horas."
+    },
+    {
+      "question": "Quais são os preços e como obter um dorsal para a edição de 2027?",
+      "answer": "A tarifa única Grand Public atribuída por sorteio (realizado em setembro de 2026) é de 169,00 €, existindo também o Dossard Passerelle a 50,00 € mediante critérios sociais de elegibilidade. Quem não obteve vaga no sorteio pode recorrer aos dorsais associativos (Charity Entries / Dossards Engagés, com objetivo mínimo de angariação de 420 €), à Plataforma Oficial de Revenda que abre a 1 de dezembro de 2026, às ofertas empresariais ou aos operadores turísticos oficiais."
+    },
+    {
+      "question": "Qual é a idade mínima e o requisito médico (PPS) para atletas portugueses?",
+      "answer": "É obrigatório completar pelo menos 20 anos até 31 de dezembro de 2027 (nascidos até 31/12/2007). Como as licenças desportivas de federações estrangeiras não são aceites pela FFA, todos os atletas internacionais devem emitir o certificado gratuito Pass Prévention Santé (PPS) em pps.athle.fr (válido por 1 ano) e carregá-lo no painel do participante até às 23h59 de 28 de março de 2027."
+    },
+    {
+      "question": "Como funcionam os blocos de partida (sas) e o acesso ao bloco preferencial?",
+      "answer": "As partidas são escalonadas por vagas (corrais) atribuídas pela organização consoante o objetivo declarado. Para aceder a um bloco preferencial — como o sas sub-3 horas — o atleta tem de submeter um comprovativo oficial de tempo equivalente obtido numa prova de referência."
+    },
+    {
+      "question": "Onde e quando é efetuado o levantamento do dorsal?",
+      "answer": "O levantamento do dorsal é estritamente presencial nos dias que antecedem a corrida na feira oficial (Paris Running Expo), mediante apresentação de documento de identificação oficial válido e do código QR de convocatória. Não há entrega de dorsais no domingo da prova nem na zona de partida."
+    }
+  ],
   "short_description": "A Maratona de Paris 2027 (50ª edição ASICS) realiza-se a 4 de abril dos Champs-Élysées à Avenue Foch, Paris (42,2 km). Consulta já regulamento e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-maratona-de-paris-2027.webp",
   "images": [
@@ -40,6 +62,30 @@
   "results_url": null,
   "regulations_url": "https://www.asicsmarathondeparis.com/en/rules-of-the-asics-marathon-de-paris",
   "modified_at": "2026-11-12T13:52:30+00:00",
+  "subevents": [
+    {
+      "name": "ASICS Marathon de Paris (42,195 km)",
+      "date": "2027-04-04",
+      "time": null,
+      "pricing": [
+        {
+          "name": "Tarifa Geral (Sorteio)",
+          "price": "169,00 € (tarifa única)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Dossard Passerelle",
+          "price": "50,00 € (tarifa social elegível)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 6h00"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 48.87294,
     "longitude": 2.2979343

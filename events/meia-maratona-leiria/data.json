@@ -1,0 +1,150 @@
+{
+  "id": 48264,
+  "slug": "meia-maratona-leiria",
+  "url": "https://www.portugalrunning.com/eventos/meia-maratona-leiria/",
+  "title": "Meia Maratona de Leiria 2026",
+  "date": "2026-10-18",
+  "date_start": "2026-10-18",
+  "date_end": null,
+  "description": "A Meia Maratona de Leiria 2026 realiza-se no domingo, 18 de outubro de 2026, na cidade de Leiria. Promovida pela Câmara Municipal de Leiria, a prova de atletismo de estrada destaca-se pelo seu traçado plano, rápido e propício à obtenção de novos recordes pessoais, unindo atletas de topo e praticantes populares de todo o país.\n\nCom epicentro no Estádio Municipal Dr. Magalhães Pessoa, o programa oficial engloba a Meia Maratona (21.097 km) e a Corrida de 10K com prémios monetários, além da Caminhada de 5K e da corrida Kids Race (500m) para os mais jovens. Todos os atletas que cruzarem a meta recebem medalha de finalista metálica, dorsal com chip de cronometragem, abastecimentos e balneários com duches quentes.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida da Meia Maratona de Leiria 2026?",
+      "answer": "A prova decorre no domingo, 18 de outubro de 2026, com epicentro e partidas junto ao Estádio Municipal de Leiria – Dr. Magalhães Pessoa."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "A Kids Race arranca às 09h00, a Meia Maratona 21K e a Prova 10K têm partida simultânea às 09h40, e a Caminhada 5K parte às 09h50."
+    },
+    {
+      "question": "Existe premiação monetária (Prize Money)?",
+      "answer": "Sim, a organização atribui Prize Money monetário aos cinco primeiros classificados da geral masculina e feminina nos 21K e 10K, além de prémio de Meta Volante."
+    },
+    {
+      "question": "O que inclui o kit de participante?",
+      "answer": "A inscrição garante dorsal com chip, medalha de finalista metálica (21K e 10K), abastecimentos no percurso e meta, seguro desportivo e opção de t-shirt técnica."
+    },
+    {
+      "question": "Onde posso garantir a minha inscrição oficial?",
+      "answer": "As inscrições oficiais realizam-se online na plataforma oficial através da ligação disponível no portal Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da Meia Maratona de Leiria 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-leiria-2.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-leiria-2.webp"
+  ],
+  "categories": [
+    "10k",
+    "half-marathon",
+    "kids",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "kids",
+    "meiamaratona"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Câmara Municipal de Leiria",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Estádio Municipal Dr. Magalhães Pessoa, Leiria",
+    "street_address": null,
+    "locality": "Leiria",
+    "region": "Leiria",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://waitastart.com/meia-maratona-leiria-2026/",
+  "registration_url": null,
+  "results_url": "https://waitastart.com/resultados/mm-leiria-2026/",
+  "regulations_url": "https://waitastart.com/regulamentos/reg_mmleiria26_v2.1.pdf",
+  "modified_at": "2026-10-19T11:29:16+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona 21K",
+      "date": "2026-10-18",
+      "time": "09:40",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "14.00 €",
+          "until": "2026-05-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15.00 €",
+          "after": "2026-05-16",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "16.00 €",
+          "after": "2026-09-01",
+          "until": "2026-10-04",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Corrida 10K",
+      "date": "2026-10-18",
+      "time": "09:40",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12.00 €",
+          "until": "2026-05-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13.00 €",
+          "after": "2026-05-16",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "14.00 €",
+          "after": "2026-09-01",
+          "until": "2026-10-04",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5K",
+      "date": "2026-10-18",
+      "time": "09:50",
+      "pricing": [
+        {
+          "name": null,
+          "price": "7.00 € a 11.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Kids Race (Pais e Filhos)",
+      "date": "2026-10-18",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuito",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": 50210,
+  "slug": "trail-rios-e-levadas-teaga-aventura",
+  "url": "https://www.portugalrunning.com/eventos/trail-rios-e-levadas-teaga-aventura/",
+  "title": "Trail Rios e Levadas Teaga Aventura 2026",
+  "date": "2026-09-13",
+  "date_start": "2026-09-13",
+  "date_end": null,
+  "description": "O Trail Rios e Levadas Teaga Aventura 2026 realiza-se no domingo, 13 de setembro de 2026, na pitoresca aldeia de Santa Cruz – Arcozelo das Maias, no concelho de Oliveira de Frades. Organizado pela Associação Académica de Santa Cruz com o apoio principal da Teaga, o evento convida os atletas a descobrir trilhos mágicos serpenteados por levadas ancestrais, linhas de água cristalinas e encostas florestais da região de Lafões.\n\nCom partida e chegada instaladas junto à sede da Associação Académica de Santa Cruz, a prova oferece o Trail Longo 21K (1000m D+), o Trail Curto 14K (650m D+) e a Caminhada 10K (500m D+). A organização disponibiliza cronometragem eletrónica por chip, dorsal personalizado, t-shirt comemorativa oficial, reforço nos postos de abastecimento, banhos com água quente e troféus para os primeiros classificados individuais e coletivos.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida do Trail Rios e Levadas?",
+      "answer": "A prova realiza-se no domingo, 13 de setembro de 2026, com partida na sede da Associação Académica de Santa Cruz, em Arcozelo das Maias, Oliveira de Frades."
+    },
+    {
+      "question": "Quais são as distâncias e desníveis acumulados do evento?",
+      "answer": "O evento integra o Trail Longo de 21 km (+1000m D+), o Trail Curto de 14 km (+650m D+) e a Caminhada de 10 km (+500m D+)."
+    },
+    {
+      "question": "Quais são os horários de partida das diferentes provas?",
+      "answer": "O Trail Longo 21K e o Trail Curto 14K têm partida simultânea às 09h00, enquanto a Caminhada 10K arranca às 09h15."
+    },
+    {
+      "question": "O que inclui o kit de participante?",
+      "answer": "A inscrição garante dorsal com chip, t-shirt alusiva oficial, seguro de acidentes pessoais, abastecimentos sólidos e líquidos e banhos quentes."
+    },
+    {
+      "question": "Como posso realizar a minha inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem através da plataforma Stop and Go, acessível diretamente a partir do link no portal Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail Rios e Levadas Teaga Aventura 2026. Consulta os tempos e os vencedores da prova realizada a 2026-09-13!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-rios-e-levadas-teaga-aventura-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-rios-e-levadas-teaga-aventura-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Académica de Santa Cruz e Teaga",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Associação Académica de Santa Cruz, Arcozelo das Maias, Oliveira de Frades",
+    "street_address": null,
+    "locality": "Oliveira de Frades",
+    "region": "Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/trail-rios-e-levadas-teaga-aventura-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/trail-rios-e-levadas-teaga-aventura-2026",
+  "regulations_url": null,
+  "modified_at": "2026-09-13T11:32:56+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 21K",
+      "date": "2026-09-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "14.00 €",
+          "until": "2026-04-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "16.00 €",
+          "after": "2026-05-01",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "18.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-08",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "1000m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto 14K",
+      "date": "2026-09-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12.00 €",
+          "until": "2026-04-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "14.00 €",
+          "after": "2026-05-01",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "16.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-08",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "650m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 10K",
+      "date": "2026-09-13",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1 e 2",
+          "price": "12.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "14.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-08",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "500m D+"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": 50687,
+  "slug": "pe-firme-trail",
+  "url": "https://www.portugalrunning.com/eventos/pe-firme-trail/",
+  "title": "Pé Firme Trail 2026",
+  "date": "2026-09-26",
+  "date_start": "2026-09-26",
+  "date_end": null,
+  "description": "O Pé Firme Trail 2026 (3ª edição) realiza-se nos dias 26 e 27 de setembro de 2026 (Sábado e Domingo), na localidade de Penafirme e falésias de Santa Cruz / Porto Novo, concelho de Torres Vedras, distrito de Lisboa. Organizado pelo dinâmico Clube Académico de Penafirme durante a Semana Europeia do Desporto e com cronometragem eletrónica, o evento combina a beleza selvagem do litoral oeste com o desporto de montanha.\n\nNo sábado, 26 de setembro, a partir das 14:00 junto ao Hotel Golf Mar, decorrem as empolgantes Estafetas de Trail (4×5 km em equipas de 2 ou 4 elementos), a Caminhada PR2 e o gratuito Trail Jovens Gaivotas. No domingo, 27 de setembro, a partir das 09:00 no Pavilhão do Externato de Penafirme, disputam-se as provas individuais de Trail Longo 20 km, Trail Curto 12 km e Caminhada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Pé Firme Trail 2026?",
+      "answer": "O evento decorre no fim de semana de 26 e 27 de setembro de 2026, com palcos no Hotel Golf Mar / Santa Cruz (sábado) e no Pavilhão do Externato de Penafirme (domingo)."
+    },
+    {
+      "question": "Como funcionam as estafetas de trail de sábado?",
+      "answer": "As estafetas disputam-se num circuito de 5 km (4 voltas = 20 km no total), podendo as equipas ser constituídas por 2 ou 4 elementos masculinos, femininos ou mistos."
+    },
+    {
+      "question": "Quais são as distâncias de domingo?",
+      "answer": "No domingo realizam-se as provas de Trail Longo de 20 km, Trail Curto de 12 km e Mini Trail / Caminhada."
+    },
+    {
+      "question": "O que inclui o kit de participante?",
+      "answer": "A inscrição inclui t-shirt técnica oficial, dorsal com chip eletrónico, medalha finisher, abastecimentos, seguro e desconto especial no Hotel Golf Mar."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online na plataforma Recorde Pessoal até 20 de setembro de 2026."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Pé Firme Trail 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-pe-firme-trail.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-pe-firme-trail.webp"
+  ],
+  "categories": [
+    "kids",
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "kids-trail",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Clube Académico de Penafirme / Município de Torres Vedras",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Torres Vedras, Lisboa",
+    "street_address": null,
+    "locality": "Torres Vedras",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.recordepessoal.pt/evento/iiitrailpefirmesabado",
+  "registration_url": null,
+  "results_url": "https://www.recordepessoal.pt/evento/iiitrailpefirmesabado",
+  "regulations_url": "https://drive.google.com/file/d/1DojLPqEQ2N9L7rq5zx8HksLnbIfVIO3K/view?usp=sharing",
+  "modified_at": "2026-10-19T11:07:20+00:00",
+  "subevents": [
+    {
+      "name": "Estafetas Trail (2 e 4 Atletas)",
+      "date": "2026-09-26",
+      "time": "14:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada PR2 Santa Cruz",
+      "date": "2026-09-26",
+      "time": "15:00",
+      "pricing": []
+    },
+    {
+      "name": "Trail Jovem Gaivotas",
+      "date": "2026-09-26",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuito",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Longo",
+      "date": "2026-09-27",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "Trail Curto",
+      "date": "2026-09-27",
+      "time": "09:30",
+      "pricing": []
+    }
+  ]
+}

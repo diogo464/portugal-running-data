@@ -1,0 +1,118 @@
+{
+  "id": 50329,
+  "slug": "corrida-do-dragao",
+  "url": "https://www.portugalrunning.com/eventos/corrida-do-dragao/",
+  "title": "7ª Corrida do Dragão 2026",
+  "date": "2026-10-17",
+  "date_start": "2026-10-17",
+  "date_end": null,
+  "description": "A 7ª Corrida do Dragão 2026 realiza-se no sábado, 17 de outubro de 2026, com partida às 10h00 junto ao emblemático Estádio do Dragão, no Porto. Organizada pelo Futebol Clube do Porto, a iniciativa mobiliza milhares de adeptos, atletas e famílias para uma festa memorável de desporto e união pintada a azul e branco pelas ruas da Invicta.\n\nCom partida e meta instaladas na Alameda das Antas, o programa apresenta a Corrida de 10 km (cronometrada por chip eletrónico) e a Caminhada de 5 km, sendo obrigatório o uso da t-shirt técnica oficial New Balance da prova. Todos os inscritos contam com seguro desportivo, abastecimentos intermédios e a prestigiada medalha de finalista do Dragão.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida da Corrida do Dragão 2026?",
+      "answer": "A 7ª edição realiza-se no sábado, 17 de outubro de 2026, com partida às 10h00 no Estádio do Dragão / Alameda das Antas, no Porto."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa integra a Corrida do Dragão de 10 km (cronometrada) e a Caminhada do Dragão de 5 km para todas as idades."
+    },
+    {
+      "question": "É obrigatório correr com a camisola oficial do evento?",
+      "answer": "Sim, o regulamento estipula como obrigatório o uso da T-shirt oficial da Corrida do Dragão 2026 durante a participação na prova."
+    },
+    {
+      "question": "O que inclui o kit de participante?",
+      "answer": "A inscrição confere direito à t-shirt técnica oficial, dorsal personalizado com chip (10km), seguro desportivo, abastecimentos e medalha de finalista."
+    },
+    {
+      "question": "Onde posso garantir a minha inscrição oficial?",
+      "answer": "As inscrições oficiais realizam-se online no portal oficial da Corrida do Dragão através da ligação disponível no Portugal Running."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações da 7ª Corrida do Dragão 2026 no Porto: pódios dos 10 km, tempos dos 4.467 atletas e info da próxima edição!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-do-dragao-2.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-do-dragao-2.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Futebol Clube do Porto",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Estádio do Dragão, Porto",
+    "street_address": null,
+    "locality": "Porto",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://corrida-do-dragao.pt/",
+  "registration_url": null,
+  "results_url": "https://www.portugalrunning.com/resultados-corrida-do-dragao-2026/",
+  "regulations_url": "https://corrida-do-dragao.pt/wp-content/uploads/2026/07/Regulamento_Corrida_do_Dragao_2026.pdf",
+  "modified_at": "2026-10-28T08:42:30+00:00",
+  "subevents": [
+    {
+      "name": "Corrida do Dragão 10 km",
+      "date": "2026-10-17",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 31 de Julho",
+          "price": "16.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "1 Ago a 13 Out",
+          "price": "20.00 €",
+          "after": "2026-08-01",
+          "until": "2026-10-13",
+          "after_inclusive": true
+        },
+        {
+          "name": "Última Hora",
+          "price": "30.00 € (15 e 16/10)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada do Dragão 5 km",
+      "date": "2026-10-17",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 31 de Julho",
+          "price": "12.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "1 Ago a 13 Out",
+          "price": "15.00 €",
+          "after": "2026-08-01",
+          "until": "2026-10-13",
+          "after_inclusive": true
+        },
+        {
+          "name": "Última Hora",
+          "price": "25.00 € (15 e 16/10)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

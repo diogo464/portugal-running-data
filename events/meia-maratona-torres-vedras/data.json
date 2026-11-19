@@ -7,6 +7,28 @@
   "date_start": "2027-01-10",
   "date_end": "2027-01-10",
   "description": "A Meia Maratona Torres Vedras 2027 (6ª edição Arena Shopping) realiza-se na manhã de domingo, 10 de janeiro de 2027, afirmando-se como uma das grandes referências do atletismo de estrada do início de ano na região Oeste. Promovida com o apoio do Município de Torres Vedras e do Arena Shopping, a prova reúne centenas de atletas em torno de um percurso rápido e desafiante.\n\nCom partida e chegada junto ao Arena Shopping em Torres Vedras, o evento contempla a distância rainha de Meia Maratona (21,097 km) e a Corrida de 10 km para atletas cronometrados, além de uma acessível Caminhada de 5 km para todas as idades. A organização garante abastecimentos regulares, dorsal com chip, t-shirt técnica oficial e medalha de finalista.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Meia Maratona Torres Vedras 2027?",
+      "answer": "A 6ª edição realiza-se no domingo, 10 de janeiro de 2027, com partidas agendadas a partir das 10h00 da manhã."
+    },
+    {
+      "question": "Onde fica localizado o local de partida e chegada?",
+      "answer": "A concentração, secretariado, partida e chegada do evento situam-se junto ao Arena Shopping, na cidade de Torres Vedras."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa desportivo integra a Meia Maratona de 21,097 km, a Corrida de 10 km cronometrada e a Caminhada de 5 km."
+    },
+    {
+      "question": "O que inclui o kit de participação do atleta?",
+      "answer": "O kit inclui dorsal com chip de cronometragem eletrónica para as corridas, camisola técnica oficial, medalha comemorativa e seguro desportivo."
+    },
+    {
+      "question": "Como posso efetuar a inscrição oficial na prova?",
+      "answer": "As inscrições oficiais e a consulta do regulamento técnico encontram-se disponíveis antecipadamente na página oficial da organização."
+    }
+  ],
   "short_description": "A Meia Maratona Torres Vedras 2027 realiza-se a 10 de janeiro em Torres Vedras. Provas de 21 km, 10 km e caminhada. Consulta o percurso e garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-torres-vedras.webp",
   "images": [
@@ -43,6 +65,26 @@
   "results_url": null,
   "regulations_url": "https://xistarca.pt/eventos/arena-shopping-meia-maratona-torres-vedras-2027",
   "modified_at": "2026-11-11T07:45:27+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona 21 km",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "pricing": []
+    },
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2027-01-10",
+      "time": "10:05",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 39.1014982,
     "longitude": -9.252943799999999

@@ -1,0 +1,119 @@
+{
+  "id": 51113,
+  "slug": "trail-rumo-aventura-25-anos",
+  "url": "https://www.portugalrunning.com/eventos/trail-rumo-aventura-25-anos/",
+  "title": "Trail Rumo Aventura 25 Anos 2026",
+  "date": "2026-09-19",
+  "date_start": "2026-09-19",
+  "date_end": null,
+  "description": "O Trail Rumo Aventura 25 Anos 2026 realiza-se no sábado, 19 de setembro de 2026, na freguesia de Lemenhe, concelho de Vila Nova de Famalicão. Organizado pela Associação Rumo Aventura para comemorar um quarto de século de história e paixão pelo desporto de natureza, a prova convida atletas e caminheiros a percorrer os belos trilhos e caminhos rurais da região.\n\nCom partida e chegada instaladas em Lemenhe, o evento decorre em final de tarde e disponibiliza o competitivo Trail Sprint de 14 km (16h30) e a Caminhada de 8 km (16h45). Todos os inscritos beneficiam de cronometragem eletrónica por chip, dorsal oficial, t-shirt alusiva comemorativa dos 25 anos, reforço nos postos de abastecimento e medalha de participação.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de realização do Trail Rumo Aventura?",
+      "answer": "O evento comemorativo realiza-se no sábado, 19 de setembro de 2026, com concentração e partidas em Lemenhe, concelho de Vila Nova de Famalicão."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O Trail Sprint de 14 km arranca às 16h30 e a Caminhada de 8 km tem início logo de seguida às 16h45."
+    },
+    {
+      "question": "O que comemora esta edição da prova?",
+      "answer": "Esta edição comemora o 25º aniversário de fundação da Associação Rumo Aventura, celebrando a história da associação nos desportos ao ar livre."
+    },
+    {
+      "question": "O que inclui a inscrição no evento?",
+      "answer": "A inscrição garante dorsal com chip SincTime (14km), t-shirt comemorativa oficial, seguro desportivo, abastecimentos no percurso e medalha finisher."
+    },
+    {
+      "question": "Onde posso garantir a minha inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma SincTime com acesso direto disponibilizado no portal Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail Rumo Aventura 25 Anos 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-rumo-aventura-25-anos-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-rumo-aventura-25-anos-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Rumo Aventura",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Lemenhe, Vila Nova de Famalicão",
+    "street_address": null,
+    "locality": "Vila Nova de Famalicão",
+    "region": "Braga",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.sinctime.com/evento/493",
+  "registration_url": null,
+  "results_url": "https://www.sinctime.com/evento/493",
+  "regulations_url": null,
+  "modified_at": "2026-10-19T11:03:31+00:00",
+  "subevents": [
+    {
+      "name": "Trail Sprint 14 km",
+      "date": "2026-09-19",
+      "time": "16:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10.00 €",
+          "until": "2026-05-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.50 €",
+          "after": "2026-06-01",
+          "until": "2026-07-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "15.00 €",
+          "after": "2026-08-01",
+          "until": "2026-09-13",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2026-09-19",
+      "time": "16:45",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "6.00 €",
+          "until": "2026-05-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "7.00 €",
+          "after": "2026-06-01",
+          "until": "2026-07-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "8.00 €",
+          "after": "2026-08-01",
+          "until": "2026-09-13",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ]
+}

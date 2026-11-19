@@ -1,0 +1,151 @@
+{
+  "id": 50635,
+  "slug": "coutos-natura-challenge",
+  "url": "https://www.portugalrunning.com/eventos/coutos-natura-challenge/",
+  "title": "Coutos Natura Challenge 2026",
+  "date": "2026-09-27",
+  "date_start": "2026-09-27",
+  "date_end": null,
+  "description": "O Coutos Natura Challenge 2026 (4ª edição) realiza-se a 27 de setembro de 2026 na freguesia de Coutos de Viseu, no concelho de Viseu. Desenhada no coração das paisagens beirãs, a prova desafia os participantes através de trilhos técnicos, belas formações graníticas, travessias ribeirinhas e caminhos florestais que ligam as freguesias de Bodiosa, Ribafeita e São Miguel do Mato.\n\nCom organização a cargo da Associação Datus em parceria com o Município de Viseu, o evento apresenta percursos circulares de 30 km (Trail Longo), 20 km (Trail Curto), 10 km (Mini Trail) e uma Caminhada de 10 km, proporcionando uma verdadeira comunhão com a natureza e o património rural da Beira Alta.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Coutos Natura Challenge 2026?",
+      "answer": "O evento realiza-se no domingo, 27 de setembro de 2026, com início das primeiras partidas às 09h00 nos Coutos de Viseu."
+    },
+    {
+      "question": "Onde fica localizado o ponto de partida e chegada?",
+      "answer": "A concentração, partidas e chegadas concentram-se na freguesia de Coutos de Viseu, no concelho de Viseu."
+    },
+    {
+      "question": "Quais são as distâncias e horários do programa?",
+      "answer": "O programa conta com o Trail Longo de 30 km e o Trail Curto de 20 km (partida às 09h00), o Mini Trail de 10 km (às 09h30) e a Caminhada de 10 km (às 09h45)."
+    },
+    {
+      "question": "Qual é o tempo limite para concluir as provas?",
+      "answer": "Os tempos limite são de 5h00 para o Trail Longo de 30 km, 4h00 para o Trail Curto de 20 km e Caminhada, e 3h00 para o Mini Trail de 10 km."
+    },
+    {
+      "question": "Quais são os prazos e taxas de inscrição?",
+      "answer": "As inscrições oficiais decorrem online até 21 de setembro, variando por fases entre 14,00 € e 24,00 € consoante a distância e data de pagamento."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Coutos Natura Challenge 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-coutos-natura-challenge.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-coutos-natura-challenge.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Datus e Município de Viseu",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Coutos de Viseu, Viseu",
+    "street_address": null,
+    "locality": "Viseu",
+    "region": "Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://waitastart.com/coutos-natura-challenge-2026/",
+  "registration_url": null,
+  "results_url": "https://waitastart.com/coutos-natura-challenge-2026/",
+  "regulations_url": null,
+  "modified_at": "2026-10-19T11:09:04+00:00",
+  "subevents": [
+    {
+      "name": "Coutos Trail Longo",
+      "date": "2026-09-27",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "20.00 €",
+          "until": "2026-07-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "22.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "24.00 €",
+          "until": "2026-09-21"
+        }
+      ]
+    },
+    {
+      "name": "Coutos Trail Curto",
+      "date": "2026-09-27",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "18.00 €",
+          "until": "2026-07-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "19.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "20.00 €",
+          "until": "2026-09-21"
+        }
+      ]
+    },
+    {
+      "name": "Coutos Mini Trail",
+      "date": "2026-09-27",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "14.00 €",
+          "until": "2026-07-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "16.00 €",
+          "until": "2026-09-21"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Coutos",
+      "date": "2026-09-27",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Fase 1 e 2",
+          "price": "14.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "15.00 €",
+          "until": "2026-09-21"
+        }
+      ]
+    }
+  ]
+}

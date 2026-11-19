@@ -7,6 +7,28 @@
   "date_start": "2026-12-12",
   "date_end": "2026-12-12",
   "description": "O Trail Noturno de Valongo 2026 (13ª edição do TNV) realiza-se na noite de sábado, 12 de dezembro de 2026, com partida no Largo do Centenário e chegada na Escola EB 2/3 Vallis Longus, em Valongo (distrito do Porto). Constituindo a 2ª etapa pontuável do Circuito de Trilhos de Valongo 2026/2027, o evento está limitado a 750 participantes e compreende o Trail Longo de 21 km (partida às 19:00, 200 vagas), o Trail Curto de 13 km (partida às 19:30, 300 vagas) e a Caminhada de 9 km (partida às 19:35, 250 vagas).\n\nAo correres à luz do frontal pelos trilhos técnicos da Serra de Quinta Rei, enfrentas a exigência autêntica de uma prova de montanha noturna em pleno inverno nas Serras do Porto. O percurso encontra-se balizado com refletores a cada 20 metros e decorre em regime de semi-autonomia (sem copos nem garrafas plásticas nos abastecimentos), com tempo limite de 4 horas nos 21 km e barreira horária intermédia no abastecimento do km 8 (às 2 horas de prova).\n\nOrganizada pela KeMedo Team Associação Desportos em Natureza e pela Câmara Municipal de Valongo, com o apoio da Junta de Freguesia e dos Bombeiros Voluntários de Valongo, a prova inclui *t-shirt* oficial, seguro desportivo, banhos e o célebre reforço final quente do TNV com bifana, caldo verde, cerveja e pastel de nata, além de prémio especial (presunto e caixa de 6 garrafas de vinho) para todas as equipas com mais de 25 atletas inscritos. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 13º Trail Noturno de Valongo 2026?",
+      "answer": "O evento realiza-se no sábado, 12 de dezembro de 2026, com partidas no Largo do Centenário e meta instalada na Escola EB 2/3 Vallis Longus, em Valongo. O Trail Longo (21 km) arranca às 19:00, o Trail Curto (13 km) às 19:30 e a Caminhada (9 km) às 19:35."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para as 750 vagas?",
+      "answer": "Na Fase Promoção (12 a 16 de agosto, limitada a 100 vagas por distância): 14,00 € (21 km), 12,00 € (13 km) e 9,00 € (Caminhada). Na 1ª Fase (17 de agosto a 31 de outubro): 15,00 €, 13,00 € e 10,00 €. Na 2ª Fase (1 a 30 de novembro): 17,00 €, 15,00 € e 11,00 €. Médicos, enfermeiros e forças policiais sujeitos a escalas podem pedir o preço da 1ª fase até 15 de novembro via e-mail (kemedoteam@gmail.com)."
+    },
+    {
+      "question": "Qual é o material obrigatório para participar no TNV 2026?",
+      "answer": "É estritamente obrigatório transportar telemóvel operacional, apito, manta térmica e lanterna frontal (sem os quais o atleta é impedido de partir), além de recipiente próprio de hidratação, visto que não existem copos nem garrafas descartáveis nos abastecimentos."
+    },
+    {
+      "question": "Qual é o tempo limite, barreira horária e idade mínima?",
+      "answer": "O tempo limite para concluir os 21 km é de 4 horas, existindo uma barreira horária no abastecimento dos 8 km às 2 horas de prova. O Trail Longo (21 km) e o Trail Curto (13 km) destinam-se a maiores de 16 anos, enquanto a Caminhada (9 km) é aberta a menores acompanhados por um adulto inscrito."
+    },
+    {
+      "question": "O que inclui a inscrição e quando funciona o secretariado?",
+      "answer": "Inclui dorsal com chip, t-shirt oficial (garantida para inscrições até 1 mês antes), seguro, abastecimentos, banhos e o reforço final com bifana, caldo verde, cerveja e pastel de nata. O secretariado funciona na Escola EB 2/3 Vallis Longus na sexta-feira, 11 de dezembro (19:00-22:00), e no sábado, 12 de dezembro (10:00-12:30 e 14:00-18:00)."
+    }
+  ],
   "short_description": "O 13º Trail Noturno de Valongo 2026 realiza-se a 12 de dezembro na Serra de Quinta Rei. Trail 21 km, 13 km e Caminhada 9 km. Consulta horários e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-noturno-valongo.webp",
   "images": [
@@ -45,6 +67,92 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/trail-noturno-de-valongo-2026/regulamento_pt_1786521470.pdf",
   "modified_at": "2026-11-11T07:43:15+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 21 km (Trail Sprint)",
+      "date": null,
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "Fase Promoção (100 vagas)",
+          "price": "14,00 €",
+          "after": "2026-08-12",
+          "until": "2026-08-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "15,00 €",
+          "after": "2026-08-17",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "17,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 13 km (Mini Trail)",
+      "date": null,
+      "time": "19:30",
+      "pricing": [
+        {
+          "name": "Fase Promoção (100 vagas)",
+          "price": "12,00 €",
+          "after": "2026-08-12",
+          "until": "2026-08-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "13,00 €",
+          "after": "2026-08-17",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Noturna 9 km",
+      "date": null,
+      "time": "19:35",
+      "pricing": [
+        {
+          "name": "Fase Promoção (100 vagas)",
+          "price": "9,00 €",
+          "after": "2026-08-12",
+          "until": "2026-08-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "10,00 €",
+          "after": "2026-08-17",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "11,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.1929181,
     "longitude": -8.497410499999999

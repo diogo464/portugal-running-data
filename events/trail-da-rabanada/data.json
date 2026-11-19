@@ -7,6 +7,28 @@
   "date_start": "2026-12-12",
   "date_end": "2026-12-12",
   "description": "O Trail da Rabanada 2026 realiza-se no sábado, 12 de dezembro de 2026, com partidas faseadas à tarde a partir das 14:30 no Campo de Futebol de Romariz, na freguesia de Romariz (Santa Maria da Feira, distrito de Aveiro). Celebrando a quadra natalícia em ambiente de montanha e convívio, o evento brinda cada atleta que cruza a meta com uma tradicional rabanada como prémio de finisher.\n\nO programa desportivo integra três distâncias que percorrem os trilhos florestais, caminhos rurais e encostas das freguesias vizinhas de Romariz (conhecida pelo histórico Castro de Romariz) e Escariz: o Trail Longo de 21 km (partida às 14:30), o Trail de 12 km (partida às 14:45) e a Caminhada de 8 km (partida às 15:00). Por se disputar durante a tarde de dezembro, o regulamento exige o porte de lanterna frontal, telemóvel, reservatório de água e copo reutilizável para os abastecimentos. Podes preparar a tua gestão de esforço com a nossa Calculadora de Pace e consultar o calendário de provas de trail em Portugal.\n\nA prova é organizada pela Associação Bravos e Bravitas, em parceria institucional com a Câmara Municipal de Santa Maria da Feira, a Junta de Freguesia de Romariz e a Junta de Freguesia de Escariz, contando com o apoio operacional da GNR de Santa Maria da Feira e dos Bombeiros Voluntários de Arrifana.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realiza o Trail da Rabanada 2026?",
+      "answer": "O Trail da Rabanada 2026 realiza-se no sábado, 12 de dezembro de 2026, com partida e chegada no Campo de Futebol de Romariz, em Santa Maria da Feira (Aveiro). Os horários de partida são: 14:30 para o Trail Longo (21 km), 14:45 para o Trail (12 km) e 15:00 para a Caminhada (8 km)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para o Trail da Rabanada?",
+      "answer": "As inscrições decorrem até 6 de dezembro de 2026 às 23:59 divididas em duas fases: na 1ª Fase (até 15 de novembro) custam 12,00 € no Trail Longo 21 km, 10,00 € no Trail 12 km e 7,00 € na Caminhada 8 km; na 2ª Fase (de 16 de novembro a 6 de dezembro) passam para 15,00 € (21 km), 13,00 € (12 km) e 10,00 € (8 km)."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido pela organização?",
+      "answer": "Todos os participantes devem transportar obrigatoriamente telemóvel, reserva ou recipiente de água, copo reutilizável (não existem copos descartáveis nos postos de abastecimento) e lanterna, podendo a organização realizar controlos aleatórios."
+    },
+    {
+      "question": "O que está incluído no kit de participação e quais são os escalões premiados?",
+      "answer": "O kit do participante inclui saco TNT, camisola oficial, seguro desportivo, acesso a banhos no final e uma rabanada entregue na meta como lembrança de finisher. Nos percursos de 21 km e 12 km são atribuídos troféus aos 3 primeiros classificados da Geral M/F, Seniores, M/F 40, M/F 50 e M/F 60, além de classificação coletiva (4 primeiros atletas de cada equipa) e troféu para a equipa mais numerosa."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização do Trail da Rabanada?",
+      "answer": "O evento é organizado pela Associação Bravos e Bravitas, em parceria com a Câmara Municipal de Santa Maria da Feira, a Junta de Freguesia de Romariz e a Junta de Freguesia de Escariz."
+    }
+  ],
   "short_description": "O Trail da Rabanada 2026 decorre a 12 de dezembro em Romariz, Santa Maria da Feira. Provas de 21 km, 12 km e caminhada de 8 km. Consulta o guia e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-da-rabanada.webp",
   "images": [
@@ -41,6 +63,65 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2026/trail-da-rabanada/Regulamento-trail-da-rabanada-2026-min.pdf",
   "modified_at": "2026-11-11T07:42:51+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 21 km",
+      "date": "2026-12-12",
+      "time": "14:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "until": "2026-11-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "after": "2026-11-16",
+          "until": "2026-12-06",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Trail 12 km",
+      "date": "2026-12-12",
+      "time": "14:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2026-11-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13.00 €",
+          "after": "2026-11-16",
+          "until": "2026-12-06",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "7.00 €",
+          "until": "2026-11-15"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "after": "2026-11-16",
+          "until": "2026-12-06",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.94293589999999,
     "longitude": -8.4580223

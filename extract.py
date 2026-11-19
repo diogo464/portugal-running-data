@@ -18,6 +18,8 @@ from urllib.parse import unquote, urljoin, urlsplit
 from bs4 import BeautifulSoup, Tag
 
 from subevents import parse_subevents
+from event_faq import faq_layout, page_faq
+from http_client import validate_url
 
 
 CATEGORY_MAP = {
@@ -78,6 +80,7 @@ class HtmlPage:
     soup: BeautifulSoup
     event_root: Tag | None
     event_schema: dict[str, Any]
+    faq_schemas: list[dict[str, Any]]
 
 
 def clean_text(value: Any) -> str | None:
@@ -142,8 +145,8 @@ def schema_nodes(value: Any):
         raise ValueError(f"Expected a JSON-LD object or array, got {value!r}")
 
 
-def find_event_schema(soup: BeautifulSoup) -> dict[str, Any]:
-    events = []
+def read_schemas(soup: BeautifulSoup) -> tuple[list[dict], list[dict]]:
+    events, faqs = [], []
     for index, script in enumerate(soup.select('script[type="application/ld+json"]'), 1):
         try:
             document = json.loads(script.get_text())
@@ -156,7 +159,12 @@ def find_event_schema(soup: BeautifulSoup) -> dict[str, Any]:
                 raise ValueError(f"Invalid JSON-LD @type: {types!r}")
             if set(types) & {"Event", "SportsEvent"}:
                 events.append(node)
+            if "FAQPage" in types:
+                faqs.append(node)
+    return events, faqs
 
+
+def find_event_schema(soup: BeautifulSoup, events: list[dict]) -> dict[str, Any]:
     if not events:
         return {}
     if len(events) == 1:
@@ -176,10 +184,11 @@ def find_event_schema(soup: BeautifulSoup) -> dict[str, Any]:
 def parse_html(html: str) -> HtmlPage:
     soup = BeautifulSoup(html, "html.parser")
     root = soup.select_one(".evo_event_content, article.type-ajde_events")
-    schema = find_event_schema(soup)
+    events, faqs = read_schemas(soup)
+    schema = find_event_schema(soup, events)
     if root is None and not schema:
         raise ValueError("No event content found (possibly an error/block page)")
-    return HtmlPage(soup, root, schema)
+    return HtmlPage(soup, root, schema, faqs)
 
 
 def extract_id(page: HtmlPage) -> int | None:
@@ -309,6 +318,26 @@ def introduction_paragraphs(description: Tag) -> list[Tag]:
     return description.find_all("p", recursive=False)
 
 
+def known_nonintro(description: Tag) -> bool:
+    if any(clean_text(s) for s in description.find_all(string=True, recursive=False)):
+        return False
+    blocks = [t for t in description.find_all(recursive=False) if clean_text(t.get_text())]
+    if len(blocks) != 1:
+        return False
+    block = blocks[0]
+    if block.name == "div" and set(block.get("class", [])) & {"pr-expired-notice", "pr-past-evergreen-notice"}:
+        return True
+    rows = block.find_all(recursive=False)
+    return (block.name == "ul" and bool(rows)
+            and not any(clean_text(s) for s in block.find_all(string=True, recursive=False))
+            and all(t.name == "li" and re.match(r"(?:corrida|caminhada|caminahda|mini-trail)\b", t.get_text(strip=True), re.I)
+                    and re.search(r"\d\s*kms?\b", t.get_text(strip=True), re.I) for t in rows))
+
+
+def extract_faq(page: HtmlPage) -> list[dict[str, str]]:
+    return page_faq(page.event_root, page.faq_schemas)
+
+
 def extract_description(page: HtmlPage) -> str | None:
     """Introductory prose only, with paragraph breaks and original punctuation."""
     if page.event_root is None:
@@ -317,6 +346,9 @@ def extract_description(page: HtmlPage) -> str | None:
     if element is None:
         return None
     description = copy.deepcopy(element)
+    region, _ = faq_layout(description)
+    for part in region:
+        part.decompose()
     for unwanted in description.select("script, style, noscript, svg"):
         unwanted.decompose()
     for line_break in description.select("br"):
@@ -328,7 +360,7 @@ def extract_description(page: HtmlPage) -> str | None:
         if text:
             paragraphs.append(text)
     if not paragraphs and clean_text(description.get_text()):
-        if description.select_one(".pr-results-module") is None:
+        if description.select_one(".pr-results-module") is None and not known_nonintro(description):
             raise ValueError("Description content exists but its introduction layout is unknown")
     return "\n\n".join(paragraphs) or None
 
@@ -491,7 +523,19 @@ def normalized_label(value: str) -> str:
     return " ".join("".join(c for c in value if not unicodedata.combining(c)).split())
 
 
-def find_action_link(page: HtmlPage, labels: tuple[str, ...]) -> str | None:
+def regulation_href(value: str) -> str:
+    if not isinstance(value, str) or value != value.strip() or any(ord(c) < 32 or ord(c) == 127 for c in value):
+        raise ValueError("Invalid whitespace in regulation link")
+    parts = urlsplit(value)
+    if parts.username is not None or parts.password is not None:
+        raise ValueError("Embedded credentials in regulation link")
+    _ = parts.port
+    if any(c.isspace() for c in parts.netloc + parts.query + parts.fragment + parts.path.replace(' ', '')):
+        raise ValueError("Invalid whitespace outside regulation path")
+    return parts._replace(path=parts.path.replace(' ', '%20')).geturl()
+
+
+def find_action_link(page: HtmlPage, labels: tuple[str, ...], *, regulation=False) -> str | None:
     if page.event_root is None:
         return None
     # Prefer the dedicated action buttons over links in the article text.
@@ -501,7 +545,7 @@ def find_action_link(page: HtmlPage, labels: tuple[str, ...]) -> str | None:
         for link in container.select("a[href]"):
             label = normalized_label(link.get_text(" ", strip=True))
             if any(label.startswith(prefix) for prefix in labels):
-                href = required_text(link.get("href"), "action URL")
+                href = regulation_href(link['href']) if regulation else required_text(link.get("href"), "action URL")
                 if href.startswith("#"):
                     continue  # Recognized in-page navigation, not an external action URL.
                 url = http_url(href, extract_url(page) or "")
@@ -530,7 +574,7 @@ def extract_regulations_url(page: HtmlPage) -> str | None:
         "ver regulamento", "abrir regulamento", "consultar regulamento",
         "📄 abrir regulamento", "📄 consultar regulamento",
     )
-    return find_action_link(page, labels)
+    return find_action_link(page, labels, regulation=True)
 
 
 def extract_modified_at(page: HtmlPage) -> str | None:
@@ -542,6 +586,38 @@ def extract_modified_at(page: HtmlPage) -> str | None:
     return None
 
 
+def results_only_report(page: HtmlPage) -> bool:
+    desc = page.event_root.select_one('.eventon_desc_in') if page.event_root else None
+    if desc is None or desc.select_one(':scope > .pr-results-module') is None:
+        return False
+    if any(clean_text(s) for s in desc.find_all(string=True, recursive=False)):
+        return False
+    for child in desc.find_all(recursive=False):
+        if 'pr-results-module' in child.get('class', []):
+            continue
+        if child.name == 'p' and not clean_text(child.get_text()):
+            continue
+        heading = child.find('h2')
+        if not (child.name == 'div' and heading and normalized_label(heading.get_text()) == 'estatisticas oficiais & resultados do pelotao'):
+            return False
+    return True
+
+
+def results_source_offers(page: HtmlPage) -> list[dict]:
+    offers = page.event_schema['offers']
+    offers = offers if isinstance(offers, list) else [offers]
+    for offer in offers:
+        if not isinstance(offer, dict) or offer.get('@type') != 'Offer':
+            raise ValueError('Expected a JSON-LD Offer in the results report')
+        for key in ('name', 'price', 'priceCurrency'):
+            required_text(offer.get(key), f'JSON-LD offer {key}')
+        for key in ('url', 'availability'):
+            if key in offer:
+                validate_url(offer[key])
+        calendar_date(offer.get('validFrom'))
+    return offers
+
+
 def extract_subevents(page: HtmlPage) -> list[dict[str, Any]]:
     for key in ("offers", "subEvent"):
         value = page.event_schema.get(key)
@@ -549,7 +625,8 @@ def extract_subevents(page: HtmlPage) -> list[dict[str, Any]]:
             raise ValueError(f"Unknown JSON-LD {key} structure: {value!r}")
     result = parse_subevents(page.event_root, extract_date_start(page))
     if not result and (page.event_schema.get("offers") or page.event_schema.get("subEvent")):
-        raise ValueError("JSON-LD advertises offers/subevents but no supported HTML race program was found")
+        if page.event_schema.get('subEvent') or not results_only_report(page):
+            raise ValueError("JSON-LD advertises offers/subevents but no supported HTML race program was found")
     return result
 
 
@@ -564,6 +641,7 @@ def extract_event(html: str) -> dict[str, Any]:
         "date_start": extract_date_start,
         "date_end": extract_date_end,
         "description": extract_description,
+        "faq": extract_faq,
         "short_description": extract_short_description,
         "image": extract_image,
         "images": extract_images,
@@ -591,6 +669,8 @@ def extract_event(html: str) -> dict[str, Any]:
             data[field] = extractor(page)
         except ValueError as error:
             raise ValueError(f"{field}: {error}") from error
+    if not data['subevents'] and page.event_schema.get('offers'):
+        data['source_offers'] = {'source': 'json-ld', 'offers': results_source_offers(page)}
     return data
 
 

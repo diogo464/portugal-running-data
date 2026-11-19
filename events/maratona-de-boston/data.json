@@ -7,6 +7,28 @@
   "date_start": "2027-04-19",
   "date_end": "2027-04-19",
   "description": "A Maratona de Boston 2027 (131ª edição da Boston Marathon presented by Bank of America) realiza-se na segunda-feira, 19 de abril de 2027 (feriado estadual Patriots’ Day), com partidas faseadas entre as 09h06 (divisões em cadeira de rodas e elites às 09h37/09h47) e as 10h00 às 11h21 (6 vagas gerais) na Main Street em Hopkinton e meta na lendária Boylston Street (Copley Square), em Boston, Estados Unidos da América. Organizada desde 1897 pela Boston Athletic Association (B.A.A.), é a maratona anual mais antiga do mundo e uma etapa histórica do circuito Abbott World Marathon Majors e World Athletics Platinum Label.\n\nO exigente percurso ponto a ponto de 42,195 km atravessa oito cidades e vilas de Massachusetts — Hopkinton, Ashland, Framingham, Natick, Wellesley (famosa pelo Scream Tunnel do Wellesley College a meio da prova), Newton (onde se situam as quatro colinas entre os km 25 e 34, culminando na mítica subida de Heartbreak Hill), Brookline e Boston — terminando após a célebre viragem Right on Hereford, Left on Boylston. Para a edição de 2027, a B.A.A. aceitou 25.630 maratonistas qualificados por tempo (com corte Boston Qualifier de 5 minutos e 17 segundos abaixo do tempo padrão de cada escalão etário, além de um sorteio suplementar de 1.000 qualificados), num pelotão total de 30.000 atletas apoiados por mais de 10.000 voluntários regidos pelo Código de Conduta oficial da B.A.A. No sábado, 17 de abril de 2027, o programa abre com a Boston 5K às 08h00 no Boston Common e as corridas B.A.A. Invitational Mile e Youth Mile. Consulta também o guia completo das principais Maratonas em Portugal e planeia o teu ritmo na nossa Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Qual é a data e os horários de partida da Maratona de Boston 2027?",
+      "answer": "A 131ª edição da Maratona de Boston realiza-se na segunda-feira (Patriots’ Day), 19 de abril de 2027, com partida em Hopkinton (Massachusetts). As divisões de Cadeira de Rodas partem às 09h06 e 09h09, Handcycles às 09h30, Elite Masculina às 09h37, Elite Feminina às 09h47, Para Athletics às 09h50 e o pelotão geral em 6 vagas (Wave 1 às 10h00, Wave 2 às 10h15, Wave 3 às 10h28, Wave 4 às 10h41, Wave 5 às 11h01 e Wave 6 às 11h21)."
+    },
+    {
+      "question": "Qual foi o tempo de corte (BQ Cut-off) para a Maratona de Boston 2027?",
+      "answer": "De entre as 33.649 candidaturas submetidas entre 14 e 18 de setembro de 2026 na plataforma Athletes’ Village da B.A.A., o corte direto de qualificação (Boston Qualifier) fixou-se em 5 minutos e 17 segundos abaixo do tempo padrão de cada faixa etária e género, complementado por um sorteio adicional de 1.000 atletas qualificados, totalizando 25.630 qualificados aceites."
+    },
+    {
+      "question": "Qual é o tempo limite do percurso e a idade mínima de participação?",
+      "answer": "Os participantes devem ter pelo menos 18 anos de idade no dia da corrida e dispõem de um tempo limite oficial de 6 horas líquidos após a partida da última vaga (Wave 6), encerrando a cronometragem oficial na meta da Boylston Street aproximadamente às 17h30."
+    },
+    {
+      "question": "Quais são as regras de conduta e segurança da B.A.A. para atletas e voluntários?",
+      "answer": "Nos termos do Código de Conduta e Regulamento da Boston Athletic Association (B.A.A.), os dorsais são estritamente pessoais, intransmissíveis e não reembolsáveis, sendo obrigatório apresentar identificação oficial com fotografia no levantamento do kit na Expo (Hynes Convention Center / MassMutual Center) e respeitar as normas de inspeção de sacos, segurança pública e não discriminação em todo o percurso."
+    },
+    {
+      "question": "Como posso correr a Maratona de Boston sem tempo de qualificação BQ?",
+      "answer": "Além da qualificação por tempo (BQ), é possível participar através do Bank of America Boston Marathon Official Charity Program (que integra 215 organizações sem fins lucrativos oficiais) ou através de operadores turísticos internacionais credenciados pela B.A.A."
+    }
+  ],
   "short_description": "A Maratona de Boston 2027 realiza-se a 19 de abril nos EUA. Corre os lendários 42,2 km das World Marathon Majors de Hopkinton a Boylston Street e vê o guia!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/maratona-de-boston-2027.webp",
   "images": [
@@ -44,6 +66,34 @@
   "results_url": null,
   "regulations_url": "https://www.baa.org/volunteer/code-of-conduct-rights-responsibilities/",
   "modified_at": "2026-11-11T07:54:44+00:00",
+  "subevents": [
+    {
+      "name": "131st Boston Marathon presented by Bank of America (42,195 km)",
+      "date": "2027-04-19",
+      "time": "10:00 (Vagas 1 a 6) | 09:06 (Elite / Cadeiras)",
+      "pricing": [
+        {
+          "name": null,
+          "price": "385,00 $ a 390,00 $ USD",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Boston 5K presented by Mass General Brigham",
+      "date": "2027-04-17",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "55,00 $ a 65,00 $ USD",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 42.3790582,
     "longitude": -71.0687447

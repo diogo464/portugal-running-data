@@ -7,6 +7,28 @@
   "date_start": "2026-12-12",
   "date_end": "2026-12-12",
   "description": "A 13ª São Silvestre da Batalha 2026 realiza-se no sábado, 12 de dezembro de 2026, na histórica vila da Batalha, no distrito de Leiria. Com centro logístico, partida e meta na Rua das Piscinas, junto ao Pavilhão Multiusos da Batalha, o evento arranca às 14:30 com a São Silvestre Jovem, seguindo-se o tiro de partida da corrida principal de 10 km às 17:00 e da Caminhada de 5 km às 17:15.\n\nCorrer na Batalha ao cair da noite de dezembro proporciona um enquadramento monumental ímpar, num percurso urbano iluminado pelas decorações natalícias e dominado pela imponência gótica e manuelina do Mosteiro de Santa Maria da Vitória (Mosteiro da Batalha), Património Mundial da UNESCO. Além dos 10 km competitivos e dos 5 km de caminhada, os escalões de formação (Sub-10 a Sub-18 e Prova Extra) disputam distâncias entre 100 m e 2.000 m durante a tarde.\n\nOrganizada pelo Atlético Clube Batalha em parceria com a Câmara Municipal da Batalha e com o apoio técnico da Associação Distrital de Atletismo de Leiria (ADAL), a prova oferece peça de vestuário alusiva ao evento, saco de lembranças, dorsal personalizado, banhos no Complexo Desportivo da Batalha e uma campanha especial para equipas (1 inscrição gratuita por cada 10 inscritos nos 10 km). Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a 13ª São Silvestre da Batalha 2026?",
+      "answer": "O evento realiza-se no sábado, 12 de dezembro de 2026, junto ao Pavilhão Multiusos da Batalha (Rua das Piscinas). As provas da 13ª São Silvestre Jovem decorrem entre as 14:30 e as 16:00, o aquecimento geral é às 16:30, a Corrida de 10 km parte às 17:00 e a Caminhada de 5 km arranca às 17:15."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "Para a Corrida de 10 km, a inscrição custa 12,00 € até 30 de setembro, 14,00 € até 30 de novembro e 15,00 € até 7 de dezembro (por cada 10 inscritos da mesma equipa nos 10 km, é atribuída 1 inscrição gratuita). A Caminhada de 5 km tem o valor único de 8,00 €. Na São Silvestre Jovem, a participação é gratuita para atletas federados e custa 2,00 € para não federados."
+    },
+    {
+      "question": "Onde e quando posso levantar o kit de atleta e dorsal?",
+      "answer": "O secretariado funciona no Pavilhão Multiusos da Batalha na sexta-feira, 11 de dezembro, das 18:00 às 21:00, e no sábado, 12 de dezembro (dia da prova), das 10:00 às 16:00."
+    },
+    {
+      "question": "O que está incluído no kit de participante e onde ficam os balneários?",
+      "answer": "Todos os inscritos nos 10 km e na Caminhada (exceto crianças até 10 anos) recebem peça de vestuário alusiva ao evento, saco com lembranças e dorsal personalizado (para inscrições pagas até 6 de dezembro). Os balneários e banhos gratuitos estão disponíveis no Complexo Desportivo da Batalha."
+    },
+    {
+      "question": "Quais são os escalões premiados na Corrida de 10 km e na São Silvestre Jovem?",
+      "answer": "Nos 10 km são premiados os 3 primeiros da classificação geral (M/F) e os 3 primeiros de cada escalão Veterano (Vet 35 a Vet 65 M/F), na cerimónia das 19:30. Na São Silvestre Jovem são atribuídos medalhões aos 3 primeiros de cada escalão (Sub-10, Sub-12, Sub-14, Sub-16 e Sub-18 M/F)."
+    }
+  ],
   "short_description": "A 13ª São Silvestre da Batalha 2026 realiza-se a 12 de dezembro em Leiria. Corrida de 10 km, caminhada de 5 km e São Silvestre Jovem. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-batalha.webp",
   "images": [
@@ -45,6 +67,59 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/file/d/1yjHScbucftlds98eYGqojYm-uZGlijRe/view?usp=sharing",
   "modified_at": "2026-11-11T07:43:00+00:00",
+  "subevents": [
+    {
+      "name": "13ª Corrida São Silvestre da Batalha (10 km)",
+      "date": null,
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "14,00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "15,00 €",
+          "until": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada São Silvestre (5 km)",
+      "date": null,
+      "time": "17:15",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "8,00 €",
+          "until": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "name": "13ª São Silvestre Jovem (Sub-10 a Sub-18 e Prova Extra)",
+      "date": null,
+      "time": "14:30",
+      "pricing": [
+        {
+          "name": "Atleta Federado",
+          "price": "Gratuito",
+          "until": "2026-12-06"
+        },
+        {
+          "name": "Atleta Não Federado",
+          "price": "2,00 €",
+          "until": "2026-12-06"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.6636145,
     "longitude": -8.8262741

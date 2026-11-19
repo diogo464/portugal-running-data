@@ -7,6 +7,28 @@
   "date_start": "2027-01-03",
   "date_end": "2027-01-03",
   "description": "A Grande Corrida de Ano Novo 2027 (5ª edição) realiza-se na manhã de domingo, 3 de janeiro de 2027, marcando o arranque do calendário de atletismo na capital. Com partida e chegada na emblemática Praça do Comércio em Lisboa, o evento convida milhares de atletas a inaugurar o novo ano com energia positiva e superação física num dos cenários urbanos mais deslumbrantes da Europa.\n\nO percurso monumental atravessa pontos icónicos da Baixa Pombalina e da frente ribeirinha, incluindo a Rua da Prata, Rossio, Restauradores, Rua do Carmo, Chiado e Avenida Ribeira das Naus. A organização oferece a competitiva Corrida de 10 km, a Mini-Corrida / Caminhada de 5 km e a Kids Race de 400m para crianças, assegurando abastecimentos, t-shirt comemorativa, medalha e grande festa desportiva.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Grande Corrida de Ano Novo 2027?",
+      "answer": "A 5ª edição da prova realiza-se na manhã de domingo, 3 de janeiro de 2027, com arranque das provas infantis às 09h30 e a corrida principal às 10h00."
+    },
+    {
+      "question": "Onde fica localizado o ponto de partida e chegada?",
+      "answer": "Todo o secretariado, partida e meta estão instalados na icónica Praça do Comércio (Terreiro do Paço), em Lisboa."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa inclui a Corrida cronometrada de 10 km, a Mini-Corrida / Caminhada de 5 km em ritmo livre e a Kids Race de 400m para os escalões jovens."
+    },
+    {
+      "question": "O que inclui o kit do atleta participante?",
+      "answer": "O kit inclui dorsal oficial com chip de cronometragem para a corrida de 10 km, camisola técnica oficial, medalha de finalista e seguro desportivo."
+    },
+    {
+      "question": "Como posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais e consulta do regulamento técnico encontram-se disponíveis antecipadamente na página oficial da organização."
+    }
+  ],
   "short_description": "A Grande Corrida de Ano Novo 2027 realiza-se a 3 de janeiro em Lisboa. Provas de 10 km e 5 km na Praça do Comércio. Garante o teu dorsal e consulta o percurso!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-grande-corrida-ano-novo.webp",
   "images": [
@@ -44,6 +66,26 @@
   "results_url": null,
   "regulations_url": "https://xistarca.pt/eventos/grande-corrida-de-ano-novo-2027",
   "modified_at": "2026-11-11T07:45:12+00:00",
+  "subevents": [
+    {
+      "name": "Kids Race 400m",
+      "date": "2027-01-03",
+      "time": "09:30",
+      "pricing": []
+    },
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "pricing": []
+    },
+    {
+      "name": "Mini-Corrida / Caminhada 5 km",
+      "date": "2027-01-03",
+      "time": "10:05",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 38.7082152,
     "longitude": -9.1367268

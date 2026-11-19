@@ -7,6 +7,28 @@
   "date_start": "2026-12-05",
   "date_end": "2026-12-05",
   "description": "A São Silvestre de Fornos de Algodres 2026 realiza-se no sábado, 5 de Dezembro de 2026, com ponto de encontro, partida e meta instalados junto ao Mercado Municipal, na vila de Fornos de Algodres, distrito da Guarda. O evento conjuga o ambiente festivo das clássicas corridas de fim de ano com a promoção do património natural, histórico e paisagístico das terras altas da Beira Alta e do Vale do Mondego.\n\nO programa desportivo arranca às 15:00 com a Kids Run (1 km, destinada a Benjamins dos 6 aos 9 anos e Infantis dos 10 aos 12 anos), prosseguindo às 16:00 com a prova principal Corrida 10 km pelas artérias urbanas e caminhos rurais da freguesia, e às 16:30 com a Caminhada do Mondego (5 a 6 km) de cariz acessível e familiar. Ao longo do traçado da corrida principal dispões de posto de abastecimento intermédio ao quilómetro 5 e abastecimento final na meta.\n\nOrganizada pela Junta de Freguesia de Fornos de Algodres, em colaboração com o Município de Fornos de Algodres e apoio técnico da Associação Vila Chã Aldeia Trail de Portugal, a prova garante medalha finisher, brinde oficial, seguro desportivo, cerimónia protocolar de prémios às 18:00 e lanche convívio às 19:00 para todos os participantes.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre de Fornos de Algodres 2026?",
+      "answer": "A São Silvestre de Fornos de Algodres 2026 realiza-se no sábado, 5 de dezembro de 2026, com concentração, partida e chegada no Mercado Municipal da Vila de Fornos de Algodres, no distrito da Guarda."
+    },
+    {
+      "question": "Quais são as distâncias e os horários de partida de cada prova?",
+      "answer": "O programa integra três provas: a Kids Run de 1 km (6 aos 12 anos) com partida às 15:00, a Corrida principal de 10 km (maiores de 16 anos) às 16:00, e a Caminhada do Mondego de 5 a 6 km (todas as idades) às 16:30."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição?",
+      "answer": "Na Corrida 10 km a inscrição custa 10,00 € na 1ª fase (até 20 de novembro de 2026) e 15,00 € na 2ª fase (de 21 a 30 de novembro de 2026). A Caminhada de 5/6 km tem o valor único de 8,00 € e a Kids Run tem o valor único de 5,00 €."
+    },
+    {
+      "question": "Onde e a que horas funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no Mercado Municipal de Fornos de Algodres no próprio dia da prova (sábado, 5 de dezembro de 2026), entre as 14:30 e as 15:45."
+    },
+    {
+      "question": "O que inclui a inscrição na São Silvestre de Fornos de Algodres?",
+      "answer": "A inscrição inclui dorsal oficial, seguro de acidentes pessoais, abastecimento líquido ao quilómetro 5 (na corrida de 10 km) e na meta, medalha finisher, brinde oficial do evento e lanche convívio às 19:00."
+    }
+  ],
   "short_description": "A São Silvestre de Fornos de Algodres 2026 realiza-se a 5 de dezembro na Guarda. Corrida de 10 km, caminhada de 5 km e Kids Run. Garante já a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-de-fornos-de-algodres.webp",
   "images": [
@@ -45,6 +67,51 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10196/6ad0eff5c4f42_Regulamento.pdf",
   "modified_at": "2026-11-11T07:41:53+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-12-05",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10,00 €",
+          "until": "2026-11-20"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,00 €",
+          "after": "2026-11-21",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada do Mondego (5/6 km)",
+      "date": "2026-12-05",
+      "time": "16:30",
+      "pricing": [
+        {
+          "name": "Valor Único",
+          "price": "8,00 €",
+          "until": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "name": "Kids Run (6-12 anos)",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Valor Único",
+          "price": "5,00 €",
+          "until": "2026-11-30"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.620266,
     "longitude": -7.5389746

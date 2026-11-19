@@ -1,0 +1,100 @@
+{
+  "id": 63297,
+  "slug": "corrida-cidade-de-faro",
+  "url": "https://www.portugalrunning.com/eventos/corrida-cidade-de-faro/",
+  "title": "6ª Corrida Cidade de Faro 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "A 6ª Corrida Cidade de Faro 2026 é um dos grandes destaques do calendário de atletismo de estrada no Algarve, acolhendo corredores federados e populares na capital do distrito de Faro. Com partida em frente ao Parque de Lazer das Figuras e ao Fórum Algarve, a prova percorre as principais avenidas, rotundas e a histórica Rua de Santo António.\n\nO evento apresenta a distância competitiva de 10 km num circuito em asfalto homologado pela Associação de Atletismo do Algarve, além de provas gratuitas para todos os escalões jovens de formação (Benjamins a Juvenis). A organização dos Tugas On Tour Associação Desportiva e da Câmara Municipal de Faro garante abastecimento aos 5 km, kit com t-shirt técnica, medalha e prémios coletivos.",
+  "faq": [
+    {
+      "question": "Qual é a data, horário e local de partida da 6ª Corrida Cidade de Faro 2026?",
+      "answer": "A prova realiza-se no domingo, 4 de outubro de 2026, com partida no Parque de Lazer das Figuras (Fórum Algarve): escalões jovens às 09:45 e corrida de 10 km às 10:10."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis na prova?",
+      "answer": "O evento integra a corrida principal de 10 km e provas de formação com distâncias entre 630m e 1700m para Benjamins, Infantis, Iniciados e Juvenis."
+    },
+    {
+      "question": "Qual é a altimetria e piso do percurso de 10 km?",
+      "answer": "O percurso é 100% em piso de asfalto, com traçado plano e rápido pelas principais avenidas da cidade de Faro."
+    },
+    {
+      "question": "O que inclui a inscrição nos 10 km?",
+      "answer": "A inscrição inclui dorsal, chip de cronometragem eletrónica, t-shirt oficial, medalha de participação, abastecimentos e seguro desportivo."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online na plataforma Crono AAAlgarve até 1 de outubro de 2026, com acompanhamento no Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da 6ª Corrida Cidade de Faro 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-cidade-de-faro-cartaz-oficial-2.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-cidade-de-faro-cartaz-oficial-2.webp"
+  ],
+  "categories": [
+    "10k",
+    "kids",
+    "run"
+  ],
+  "category_slugs": [
+    "corrida",
+    "corrida-10-km",
+    "kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Tugas On Tour Associação Desportiva / Município de Faro",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Parque das Figuras, Faro",
+    "street_address": null,
+    "locality": "Parque das Figuras, Faro",
+    "region": "Parque das Figuras, Faro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.crono.aaalgarve.org/eventos/6-corrida-cidade-de-faro",
+  "registration_url": null,
+  "results_url": "https://www.crono.aaalgarve.org/eventos/6-corrida-cidade-de-faro",
+  "regulations_url": "https://www.crono.aaalgarve.org/uploads/ficheiros/eventos/a2cb838.pdf",
+  "modified_at": "2026-10-01T10:15:57+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Cidade de Faro",
+      "date": "2026-10-04",
+      "time": "10:10",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10.00 €",
+          "until": "2026-09-25"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15.00 €",
+          "until": "2026-10-01"
+        }
+      ],
+      "schedule_notes": [
+        "Percurso Urbano em Asfalto"
+      ]
+    },
+    {
+      "name": "Escalões de Formação",
+      "date": "2026-10-04",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Fase Geral",
+          "price": "Gratuito",
+          "until": "2026-10-01"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2027-06-04",
   "date_end": "2027-06-04",
   "description": "O Zegama-Aizkorri Trail 2027 (26ª edição da mítica Zegama-Aizkorri Mendi Maratoia) realiza-se de 4 a 6 de junho de 2027 em Zegama, na província basca de Gipuzkoa, em Espanha, com mudança extraordinária da habitual data de maio para o primeiro fim de semana de junho. Integrada na Golden Trail World Series e distinguida com certificação ambiental auditada Green Trail Concept, a prova arranca na sexta-feira, 4 de junho, com o 13º Kilómetro Vertical, e culmina no domingo, 6 de junho de 2027, com a 26ª Maratona Alpina e o 16º Junior Trail (16 a 18 anos).\n\nA maratona de montanha percorre 42,195 km (5472 m de desnível acumulado total, equivalentes a 2736 m D+) pelo maciço de Aratz e pela Serra de Aizkorri, ligando os quatro cumes mais altos da Comunidade Autónoma Basca — incluindo o topo de Aketegi (1551 m) — e a lendária subida de Sancti Spiritu, onde milhares de espetadores formam um corredor humano único no mundo do trail. Para preparares exigências técnicas de alta inclinação como esta, conta com o nosso treinador de trail running, estrutura a tua época com um plano de treino de trail, escolhe calçado adequado no guia para escolher sapatilhas de trail e explora mais desafios no calendário de corridas em Espanha e no calendário de trail.\n\nA organização pertence à Amezti Mendi Elkartea e ao Ayuntamiento de Zegama. Para a edição de 2027 estão confirmados 225 dorsais em sorteio público para a Maratona Alpina: as pré-inscrições da maratona decorrem de 11 de janeiro (12:00) a 22 de janeiro de 2027, as pré-inscrições para o Kilómetro Vertical e Junior Trail decorrem de 25 de janeiro a 5 de fevereiro de 2027, e o sorteio geral das três competições realiza-se a 12 de fevereiro de 2027.",
+  "faq": [
+    {
+      "question": "Quais são as datas oficiais da 26ª Zegama-Aizkorri em 2027?",
+      "answer": "Em 2027, o evento muda-se para o início de junho: o 13º Zegama-Aizkorri Kilómetro Vertical realiza-se na sexta-feira, 4 de junho de 2027, enquanto a 26ª Zegama-Aizkorri Mendi Maratoia (42,2 km) e o 16º Junior Trail decorrem no domingo, 6 de junho de 2027, em Zegama (Gipuzkoa, Espanha)."
+    },
+    {
+      "question": "Quando abrem as pré-inscrições e quando é o sorteio de dorsais para 2027?",
+      "answer": "As pré-inscrições para os 225 dorsais de sorteio da Maratona Alpina abrem a 11 de janeiro de 2027, às 12:00, e encerram a 22 de janeiro de 2027. Para o Kilómetro Vertical e Junior Trail, as pré-inscrições decorrem de 25 de janeiro a 5 de fevereiro de 2027. O sorteio público das três provas tem lugar a 12 de fevereiro de 2027."
+    },
+    {
+      "question": "Quais são as distâncias e o desnível positivo das provas de Zegama-Aizkorri?",
+      "answer": "A Mendi Maratoia tem 42,195 km com 2736 m de desnível positivo (5472 m de desnível acumulado total) até aos 1551 m de altitude no Aketegi; o Kilómetro Vertical soma 5,2 km (3 km cronometrados entre Arriaundi e o Iraule, com 1015 m D+); e o Junior Trail (16 a 18 anos) tem 10,4 km com 505 m D+."
+    },
+    {
+      "question": "O regulamento específico de 2027, horários exatos e taxas já foram publicados?",
+      "answer": "A organização já oficializou o calendário completo de datas competitivas, pré-inscrições e sorteio para 2027; o regulamento atualizado da 26ª edição, horários definitivos de partida e taxas de inscrição serão publicados no site oficial antes da abertura das pré-inscrições em janeiro de 2027."
+    },
+    {
+      "question": "Quem organiza a Zegama-Aizkorri Mendi Maratoia?",
+      "answer": "A competição é organizada pelo clube de montanha Amezti Mendi Elkartea em conjunto com o Município de Zegama (Zegamako Udala), fazendo parte da Golden Trail World Series."
+    }
+  ],
   "short_description": "A 26ª Zegama-Aizkorri 2027 decorre de 4 a 6 de junho em Zegama (País Basco): Maratona Alpina 42,2 km, KV e Junior Trail. Pré-inscrições desde 11 de janeiro!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-zegama-trail-2027.webp",
   "images": [
@@ -45,6 +67,35 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-14T07:38:35+00:00",
+  "subevents": [
+    {
+      "name": "13º Zegama-Aizkorri Kilómetro Vertical (5,2 km (3 km cronometrados))",
+      "date": "2027-06-04",
+      "time": null,
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 1015m D+"
+      ]
+    },
+    {
+      "name": "26ª Zegama-Aizkorri Mendi Maratoia (42,2 km)",
+      "date": "2027-06-06",
+      "time": null,
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 2736m D+"
+      ]
+    },
+    {
+      "name": "16º Zegama-Aizkorri Junior Trail (16–18 anos) (10,4 km)",
+      "date": "2027-06-06",
+      "time": null,
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 505m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 42.9759169,
     "longitude": -2.2909896

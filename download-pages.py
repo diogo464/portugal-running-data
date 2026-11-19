@@ -26,7 +26,7 @@ import xml.etree.ElementTree as ET
 
 import extract
 from http_client import HttpClient, PROXY_ENV, use_client, validate_url
-from missing_resources import ResourceNotFound, invalid_pdf_reason, known_missing
+from missing_resources import ResourceNotFound, known_missing
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -154,14 +154,14 @@ def is_current(directory: Path, event: Event) -> bool:
     data = stages.coordinates.load_json((directory / "data.json").read_text(encoding="utf-8"))
     if not isinstance(data, dict) or data.get("slug") != event.slug:
         raise ValueError(f"Existing data.json does not match event {event.slug}")
-    if "coordinates" not in data:
+    if "coordinates" not in data or not isinstance(data.get("faq"), list):
         return False
     for stem, url in stages.images.image_jobs(data):
         if stages.images.existing_image(directory, stem) is None and not known_missing(directory, stem, url):
             return False
     regulations_url = stages.regulations.extract_regulations_url(data)
     if regulations_url and stages.regulations.existing_regulations(directory) is None:
-        if not known_missing(directory, "regulations", regulations_url) and invalid_pdf_reason(directory, regulations_url) is None:
+        if not known_missing(directory, "regulations", regulations_url):
             return False
     return True
 

@@ -1,0 +1,125 @@
+{
+  "id": 68880,
+  "slug": "meia-maratona-do-sol-da-meia-noite",
+  "url": "https://www.portugalrunning.com/eventos/meia-maratona-do-sol-da-meia-noite/",
+  "title": "Meia Maratona do Sol da Meia Noite 2027",
+  "date": "2027-06-19",
+  "date_start": "2027-06-19",
+  "date_end": "2027-06-19",
+  "description": "A Meia Maratona do Sol da Meia Noite 2027 (Midnight Sun Marathon) realiza-se no sábado, 19 de junho de 2027, em Tromsø, no norte da Noruega. Reconhecida mundialmente como a prova certificada pela AIMS mais a norte do planeta, é disputada sob o fenómeno natural do sol da meia-noite em pleno Círculo Polar Ártico.\n\nO programa nocturno inclui a Maratona (42,195 km) às 20h30, a concorrida Meia Maratona (21,097 km) às 22h30, a Mila de 10 km às 19h00 e a corrida popular de 5 km às 18h00. O percurso percorre as margens dos fiordes árticos e cruza a famosa Ponte de Tromsø com vista panorâmica para a Catedral do Ártico.\n\nA realização está a cargo da fundação Stiftelsen Midnight Sun Marathon, que garante cronometragem por chip, múltiplos postos de abastecimento, t-shirt técnica oficial e a cobiçada medalha de finalista com motivos polares.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Meia Maratona do Sol da Meia Noite 2027?",
+      "answer": "A prova realiza-se no sábado à noite, 19 de junho de 2027, com partida e meta no centro da cidade de Tromsø, na Noruega."
+    },
+    {
+      "question": "O que é o fenómeno do Sol da Meia Noite nesta prova?",
+      "answer": "Devido à latitude polar de Tromsø no solstício de verão, o sol nunca se põe, permitindo correr às 22h30 e à meia-noite em plena claridade diurna."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O evento dispõe de Maratona (42,195 km às 20h30), Meia Maratona (21,097 km às 22h30), 10 km (19h00) e 5 km (18h00)."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online no portal da organização em https://msm.no/midnight-sun-marathon/."
+    },
+    {
+      "question": "Quais são os tempos limites para conclusão das provas?",
+      "answer": "O tempo limite é de 5 horas e 30 minutos para a Maratona e de 3 horas para a Meia Maratona."
+    }
+  ],
+  "short_description": "A Meia Maratona do Sol da Meia Noite realiza-se a 19 de junho de 2027 em Tromsø, Noruega. Corre sob a luz ártica nos 42k, 21k e 10k. Garante o teu dorsal!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-do-sol-da-meia-noite.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-do-sol-da-meia-noite.webp"
+  ],
+  "categories": [
+    "10k",
+    "half-marathon",
+    "marathon",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10",
+    "maratona",
+    "meiamaratona"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Stiftelsen Midnight Sun Marathon",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Tromsø, Noruega",
+    "street_address": "Tromsø",
+    "locality": "Noruega",
+    "region": "Noruega",
+    "country": "NO"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://msm.no/midnight-sun-marathon/",
+  "results_url": null,
+  "regulations_url": "https://msm.no/midnight-sun-marathon/program-midnight-sun-marathon/",
+  "modified_at": "2026-10-27T14:59:05+00:00",
+  "subevents": [
+    {
+      "name": "Midnight Sun Marathon 42 km",
+      "date": "2027-06-19",
+      "time": "20:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "1100 NOK",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mizuno Meia Maratona 21 km",
+      "date": "2027-06-19",
+      "time": "22:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "750 NOK",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mila 10 km",
+      "date": "2027-06-19",
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "500 NOK",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "MiniMaratona 5 km",
+      "date": "2027-06-19",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "350 NOK",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

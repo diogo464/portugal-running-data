@@ -1,0 +1,113 @@
+{
+  "id": 65229,
+  "slug": "trail-por-terras-do-botto",
+  "url": "https://www.portugalrunning.com/eventos/trail-por-terras-do-botto/",
+  "title": "Trail Por Terras do Botto 2026",
+  "date": "2026-10-25",
+  "date_start": "2026-10-25",
+  "date_end": null,
+  "description": "O Trail Por Terras do Botto 2026 é um evento de corrida de montanha e natureza organizado pelo CDRConcavadaRunning, com o apoio do Município de Abrantes e da União de Freguesias de Alvega e Concavada. Tendo como ponto de partida e chegada o acolhedor Largo Chão da Eira na aldeia de Concavada, o evento presta homenagem à herança literária de António Botto, convidando os participantes a desbravarem trilhos ribeirinhos, caminhos rurais e áreas florestais do Médio Tejo.\n\nO programa integra três desafios em ambiente natural: o competitivo Trail Longo de 26 km (com 600m D+), o veloz Mini Trail de 15 km (com 400m D+) e a participativa Caminhada de 12 km (com 180m D+). Os atletas têm acesso a abastecimentos sólidos e líquidos, seguro desportivo, t-shirt técnica oficial, dorsal personalizado com chip eletrónico, medalha de finalista, balneários com duches quentes e a possibilidade de desfrutarem de um almoço convívio no final da jornada desportiva.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário do Trail Por Terras do Botto 2026?",
+      "answer": "A prova realiza-se na manhã de domingo, 25 de outubro de 2026, em Concavada, concelho de Abrantes. O Trail Longo (26 km) parte às 08:45, o Mini Trail (15 km) às 09:00 e a Caminhada (12 km) às 09:15."
+    },
+    {
+      "question": "Onde funcionam a concentração, a partida e o secretariado?",
+      "answer": "O centro nevrálgico do evento, incluindo secretariado para levantamento de dorsais, pórtico de partida e meta, localiza-se no Largo Chão da Eira, em Concavada."
+    },
+    {
+      "question": "Quais são as distâncias e o desnível acumulado de cada prova?",
+      "answer": "O evento contempla o Trail Longo de 26 km (+600m D+), o Mini Trail de 15 km (+400m D+) e a Caminhada não competitiva de 12 km (+180m D+)."
+    },
+    {
+      "question": "Quais são os valores de inscrição e prazos?",
+      "answer": "As inscrições encerram a 18 de outubro de 2026 na plataforma Lap2Go, com valor único: 18,00 € para o Trail Longo, 16,00 € para o Mini Trail e 10,00 € para a Caminhada. O almoço pós-prova custa 3,50 € para atletas."
+    },
+    {
+      "question": "Que serviços e apoios estão incluídos na inscrição?",
+      "answer": "A inscrição inclui seguro desportivo, dorsal personalizado com chip, t-shirt oficial, medalha finisher (para quem concluir), reforços alimentares ao longo do percurso e balneários com banho quente."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail Por Terras do Botto 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-por-terras-do-botto-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-por-terras-do-botto-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "CDRConcavadaRunning e Município de Abrantes",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Concavada, Abrantes",
+    "street_address": null,
+    "locality": "Abrantes",
+    "region": "Santarém",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/trail-terras-botto-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/trail-terras-botto-2026",
+  "regulations_url": "https://s3.lap2go.com/events/2026/trail-terras-botto/Regulamento-trail-terras-botto-2026_Rev20260826-min.pdf",
+  "modified_at": "2026-10-26T09:16:31+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 26 km",
+      "date": "2026-10-25",
+      "time": "08:45",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "18,00 €",
+          "until": "2026-10-18"
+        }
+      ],
+      "schedule_notes": [
+        "600m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail 15 km",
+      "date": "2026-10-25",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "16,00 €",
+          "until": "2026-10-18"
+        }
+      ],
+      "schedule_notes": [
+        "400m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 12 km",
+      "date": "2026-10-25",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "10,00 €",
+          "until": "2026-10-18"
+        }
+      ],
+      "schedule_notes": [
+        "180m D+"
+      ]
+    }
+  ]
+}

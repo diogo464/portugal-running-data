@@ -1,0 +1,101 @@
+{
+  "id": 63321,
+  "slug": "simulacao-topo",
+  "url": "https://www.portugalrunning.com/eventos/simulacao-topo/",
+  "title": "Simulação Topo 2026",
+  "date": "2026-09-12",
+  "date_start": "2026-09-12",
+  "date_end": null,
+  "description": "A Simulação Topo 2026 realiza-se no dia 12 de setembro de 2026 (Sábado), na Trofa, distrito do Porto. Esta competição desportiva em formato híbrido combina corrida de resistência com desafiantes estações de esforço funcional, testando a força, capacidade cardiovascular e trabalho em equipa de todos os atletas.\n\nCom início marcado para as 10:00, o evento disputa-se no formato de duplas — masculinas, femininas e mistas —, onde cada par partilha o esforço e supera em conjunto os exercícios cronometrados ao longo do percurso.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Simulação Topo 2026?",
+      "answer": "A Simulação Topo realiza-se no dia 12 de setembro de 2026 (Sábado), a partir das 10:00, na Trofa, distrito do Porto."
+    },
+    {
+      "question": "Qual é o formato da competição?",
+      "answer": "É uma prova em formato de duplas (masculinas, femininas e mistas) que combina corrida e estações de exercícios funcionais padronizados."
+    },
+    {
+      "question": "Quanto custa a inscrição e qual o prazo limite?",
+      "answer": "O valor da inscrição é de 15,00 € por dupla se o pagamento for concluído até 8 de setembro de 2026."
+    },
+    {
+      "question": "Quem pode participar na prova?",
+      "answer": "A participação está aberta a atletas de ambos os sexos dos 16 aos 90 anos, divididos pelas categorias de duplas masculinas, femininas ou mistas."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma SincTime."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações do Simulação Topo 2026. Vê os tempos dos atletas e o resumo da prova realizada a 2026-09-12!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/simulacao-topo-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/simulacao-topo-2026.webp"
+  ],
+  "categories": [
+    "run"
+  ],
+  "category_slugs": [
+    "corrida",
+    "hyrox"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "SincTime / Organização Simulação Topo",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Simulação Topo",
+    "street_address": null,
+    "locality": "Simulação Topo",
+    "region": "Simulação Topo",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.sinctime.com/evento/540",
+  "registration_url": null,
+  "results_url": "https://www.sinctime.com/evento/540",
+  "regulations_url": null,
+  "modified_at": "2026-09-23T20:17:40+00:00",
+  "subevents": [
+    {
+      "name": "Duplas Masculinas",
+      "date": "2026-09-12",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "15.00 €",
+          "until": "2026-09-08"
+        }
+      ]
+    },
+    {
+      "name": "Duplas Femininas",
+      "date": "2026-09-12",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "15.00 €",
+          "until": "2026-09-08"
+        }
+      ]
+    },
+    {
+      "name": "Duplas Mistas",
+      "date": "2026-09-12",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "15.00 €",
+          "until": "2026-09-08"
+        }
+      ]
+    }
+  ]
+}

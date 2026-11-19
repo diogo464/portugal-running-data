@@ -7,6 +7,28 @@
   "date_start": "2026-12-13",
   "date_end": "2026-12-13",
   "description": "O Trail Winter Challenge S.A. – Vila Galé 2026 (3ª edição) realiza-se na manhã de domingo, 13 de dezembro de 2026, com centro operacional, partida e chegada instalados junto à Praia da Baleia / Hotel Vila Galé Ericeira, na vila da Ericeira (concelho de Mafra, distrito de Lisboa). Constituindo a 3ª e última etapa do Circuito Challenge S.A. 2026, o evento é limitado a 500 participantes e integra o Trail Longo de 20 km (partida às 09:30), o Trail Curto de 12 km (partida às 09:40) e a Caminhada de 10 km com iniciativa *Plogging* (partida às 09:45).\n\nAo correres nos trilhos costeiros e vales interiores da Ericeira, Reserva Mundial de Surf no concelho de Mafra, desfrutas de vistas panorâmicas sobre o Atlântico combinadas com caminhos rurais e falésias. O evento distingue-se pela sua vocação ecológica, inclusiva (em parceria com os projetos *Sexto Sentido* e *Inclusão Sem Barreiras* para atletas invisuais e guias) e *animal friendly*, sendo obrigatório o transporte de recipiente próprio para hidratação, telemóvel operacional e documento de identificação.\n\nOrganizada por Sónia Andrade (S.A.) com o patrocínio *naming* dos Hotéis Vila Galé, a prova oferece a todos os participantes 1 vale de estadia Vila Galé de 20,00 €, medalha *finisher* em formato puzzle (que completa a coleção das três provas do circuito), abastecimentos e convívio final com bolinhos, chá e café, além de premiar os vencedores M/F de cada escalão (Seniores a Veteranos 65) no Trail Longo e Trail Curto com 1 estadia dupla nos Hotéis Vila Galé (Portugal, Brasil e Espanha). Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza o 3º Trail Winter Challenge S.A. – Vila Galé 2026?",
+      "answer": "O evento realiza-se no domingo, 13 de dezembro de 2026, com partidas e chegadas no Hotel Vila Galé Ericeira / Praia da Baleia (concelho de Mafra). O secretariado funciona das 07:45 às 09:00, o briefing realiza-se às 09:15, o Trail Longo (20 km) parte às 09:30, o Trail Curto (12 km) às 09:40 e a Caminhada (10 km) às 09:45."
+    },
+    {
+      "question": "Quais são os preços de inscrição e descontos disponíveis?",
+      "answer": "Até 7 de dezembro de 2026 (às 22:00, ou limite de 500 inscritos pagos), os valores da 2ª fase são: 24,00 € no Trail Longo (20 km), 20,00 € no Trail Curto (12 km) e 16,00 € na Caminhada (10 km) — após a 1ª fase de 20,00 €, 16,00 €/17,00 € e 13,00 €. Equipas com 18 ou mais atletas beneficiam de 20% de desconto (não acumulável)."
+    },
+    {
+      "question": "O que está incluído na inscrição e quais são os prémios Vila Galé?",
+      "answer": "Todos os participantes recebem 1 vale Vila Galé de 20,00 €, medalha finisher em formato puzzle do Circuito Challenge S.A., dorsal (com chip nos 20 km e 12 km), seguro desportivo, abastecimentos, habilitação ao sorteio de 1 estadia dupla Vila Galé e reforço final com bolinhos, chá e café. No Trail Longo e Curto, o 1º classificado M/F de cada escalão (Seniores a Vet 65) ganha 1 estadia dupla Vila Galé, o 2º ganha 1 vale de 40,00 € e o 3º ganha 1 inscrição gratuita no trail seguinte."
+    },
+    {
+      "question": "Qual é o material obrigatório para participar?",
+      "answer": "É obrigatório levar recipiente/copo próprio para abastecimento de líquidos, telemóvel operacional com bateria, documento de identificação, calçado apropriado para trail e os próprios alfinetes para fixar o dorsal no peito."
+    },
+    {
+      "question": "Qual é a idade mínima de participação?",
+      "answer": "O Trail Longo (20 km) e o Trail Curto (12 km) destinam-se a atletas com idade igual ou superior a 18 anos. Na Caminhada (10 km) a idade mínima é de 12 anos (menores de 18 anos participam sob inteira responsabilidade dos pais)."
+    }
+  ],
   "short_description": "O 3º Trail Winter Challenge S.A. – Vila Galé 2026 realiza-se a 13 de dezembro na Ericeira, Mafra. Trail 20 km, 12 km e Caminhada 10 km. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-winter-challenge-s-a-vila-gale.webp",
   "images": [
@@ -41,6 +63,62 @@
   "results_url": null,
   "regulations_url": "https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/reg3otrail-winter-challenge-2026-v2.pdf",
   "modified_at": "2026-11-11T06:03:39+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 20 km",
+      "date": null,
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "20,00 €",
+          "until": "2025-12-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "24,00 € (01/01 a 07/12/2026 (22:00))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 12 km",
+      "date": null,
+      "time": "09:40",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "16,00 € / 17,00 €",
+          "until": "2025-12-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "20,00 € (01/01 a 07/12/2026 (22:00))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Lazer / Plogging 10 km",
+      "date": null,
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "13,00 €",
+          "until": "2025-12-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "16,00 € (01/01 a 07/12/2026 (22:00))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.9443106,
     "longitude": -9.3320856

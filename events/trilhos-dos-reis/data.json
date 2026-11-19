@@ -7,6 +7,28 @@
   "date_start": "2027-01-16",
   "date_end": "2027-01-16",
   "description": "Os Trilhos dos Reis 2027 (13ª edição) realizam-se nos dias 16 e 17 de janeiro de 2027, na cidade de Portalegre e nas vertentes do Parque Natural da Serra de São Mamede. Organizada pela DAP – Associação de Desporto e Aventura de Portalegre, esta clássica de abertura do calendário nacional de trail running reúne até 2000 participantes ao longo de dois dias de competição e convívio no Alto Alentejo. Planeia os teus ritmos na nossa Calculadora de Pace e descobre mais eventos no guia de Provas de Trail em Portugal.\n\nO programa arranca no sábado, 16 de janeiro, com a Corrida dos Príncipes – Kids Night Run (partidas às 18:15 para Infantis/Iniciados e às 19:00 para Traquinas/Benjamins, com frontal obrigatório). No domingo, 17 de janeiro, a partir da Arena dos Reis (junto ao Mercado Municipal de Portalegre), partem as cinco provas principais: Ultra Trilhos dos Reis de 48 km (2700 m D+, partida às 08:00), Trilhos dos Reis de 32 km (1600 m D+, às 08:45), Trilhos dos Reis Sprint de 20 km (850 m D+, às 09:30), Mini Trilhos dos Reis de 17 km (750 m D+, às 10:00) e Caminhada dos Reis de 14 km (às 10:00), alcançando os 975 metros de altitude máxima na Serra de São Mamede.\n\nCom secretariado instalado no Mercado Municipal de Portalegre (sábado das 15:00 às 20:00 e domingo a partir das 06:30), a prova disponibiliza abastecimentos a cada 7 a 8 km, dormida gratuita em solo duro no Pavilhão Municipal de Portalegre, banhos quentes, opção de inscrição com ou sem almoço e prémios aos primeiros classificados da geral e escalões.",
+  "faq": [
+    {
+      "question": "Quando e onde se realizam os Trilhos dos Reis 2027?",
+      "answer": "A 13ª edição dos Trilhos dos Reis realiza-se no fim de semana de 16 e 17 de janeiro de 2027, em Portalegre, com secretariado no Mercado Municipal de Portalegre e partidas na Arena dos Reis rumo à Serra de São Mamede."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e horários de partida?",
+      "answer": "No sábado (16 de janeiro) realiza-se a Kids Night Run (Infantis/Iniciados às 18:15 e Traquinas/Benjamins às 19:00). No domingo (17 de janeiro) partem o Ultra Trilhos dos Reis 48 km (2700 m D+, às 08:00), Trilhos dos Reis 32 km (1600 m D+, às 08:45), Trilhos dos Reis Sprint 20 km (850 m D+, às 09:30), Mini Trilhos dos Reis 17 km (750 m D+, às 10:00) e Caminhada dos Reis 14 km (às 10:00)."
+    },
+    {
+      "question": "Quais são os preços de inscrição e o que diferencia os packs?",
+      "answer": "As inscrições decorrem de 1 de outubro a 31 de dezembro de 2026 com opção sem almoço ou com almoço: Ultra 48 km (35,00 € / 43,00 €), Trail 32 km (30,00 € / 38,00 €), Sprint 20 km (20,00 € / 28,00 €), Mini Trail 17 km (17,00 € / 25,00 €), Caminhada 14 km (14,00 € / 22,00 €) e Kids Night Run (9,00 €)."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado e há alojamento em solo duro?",
+      "answer": "O secretariado funciona no Mercado Municipal de Portalegre no sábado, 16 de janeiro, das 15:00 às 20:00, e no domingo, 17 de janeiro, a partir das 06:30. A organização disponibiliza dormida em solo duro no Pavilhão Municipal de Portalegre e banhos quentes no final da prova."
+    },
+    {
+      "question": "Qual é o tempo limite e o material obrigatório exigido aos atletas?",
+      "answer": "O tempo limite global do Ultra Trail (48 km) é de 9 horas (encerramento às 18:00). É obrigatório o transporte de manta térmica, telemóvel operacional, apito, reservatório de líquidos com capacidade mínima de 1 litro e copo próprio (não há copos descartáveis nos abastecimentos). Na Kids Night Run é obrigatório o uso de luz frontal."
+    }
+  ],
   "short_description": "Os XIII Trilhos dos Reis 2027 realizam-se a 16 e 17 de janeiro em Portalegre. Provas de 48 km, 32 km, 20 km, 17 km, caminhada 14 km e Kids. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/trilhos-dos-reis-2027.webp",
   "images": [
@@ -48,6 +70,128 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/events/trilhos-dos-reis-2027/rules",
   "modified_at": "2026-11-11T07:45:38+00:00",
+  "subevents": [
+    {
+      "name": "Ultra Trilhos dos Reis (UTR) 48 km",
+      "date": "2027-01-17",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Sem Almoço (até 31/12)",
+          "price": "35,00 € (limite 300 vagas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Com Almoço (até 31/12)",
+          "price": "43,00 € (limite 300 vagas)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 2700m D+"
+      ]
+    },
+    {
+      "name": "Trilhos dos Reis (TR) 32 km",
+      "date": "2027-01-17",
+      "time": "08:45",
+      "pricing": [
+        {
+          "name": "Sem Almoço (até 31/12)",
+          "price": "30,00 € (limite 450 vagas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Com Almoço (até 31/12)",
+          "price": "38,00 € (limite 450 vagas)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1600m D+"
+      ]
+    },
+    {
+      "name": "Trilhos dos Reis Sprint (TRS) 20 km",
+      "date": "2027-01-17",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Sem Almoço (até 31/12)",
+          "price": "20,00 € (limite 550 vagas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Com Almoço (até 31/12)",
+          "price": "28,00 € (limite 550 vagas)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 850m D+"
+      ]
+    },
+    {
+      "name": "Mini Trilhos dos Reis (MTR) 17 km",
+      "date": "2027-01-17",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Sem Almoço (até 31/12)",
+          "price": "17,00 € (limite 250 vagas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Com Almoço (até 31/12)",
+          "price": "25,00 € (limite 250 vagas)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 750m D+"
+      ]
+    },
+    {
+      "name": "Caminhada dos Reis 14 km",
+      "date": "2027-01-17",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Sem Almoço (até 31/12)",
+          "price": "14,00 € (limite 250 vagas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Com Almoço (até 31/12)",
+          "price": "22,00 € (limite 250 vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida dos Príncipes – Kids Night Run",
+      "date": "2027-01-16",
+      "time": "18:15",
+      "pricing": [
+        {
+          "name": "Inscrição Única (até 31/12)",
+          "price": "9,00 € (limite 200 vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.29735790000001,
     "longitude": -7.427937200000001

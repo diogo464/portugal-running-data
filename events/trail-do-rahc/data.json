@@ -1,0 +1,146 @@
+{
+  "id": 51349,
+  "slug": "trail-do-rahc",
+  "url": "https://www.portugalrunning.com/eventos/trail-do-rahc/",
+  "title": "Trail do RAHC 2026",
+  "date": "2026-09-20",
+  "date_start": "2026-09-20",
+  "date_end": null,
+  "description": "O Trail do RAHC 2026 (3ª edição) realiza-se no domingo, 20 de setembro de 2026, na emblemática vila de Riba de Ave, concelho de Vila Nova de Famalicão, distrito de Braga. Organizado pelo centenário Riba d’Ave Hóquei Clube (RAHC) com cronometragem eletrónica e o apoio do Município de Vila Nova de Famalicão, o evento percorre os vales, margens do Rio Ave e montes verdejantes do Minho.\n\nA jornada desportiva inicia-se às 09:00 com o Trail Longo 25 km, seguido do Trail Curto 15 km às 09:15 e do Trail Sprint 10 km e Caminhada 10 km às 10:00. Em simultâneo, realiza-se o empolgante e gratuito Trail Kids para as camadas jovens, com entrega de medalha finisher e dorsal com chip.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail do RAHC 2026?",
+      "answer": "O evento realiza-se no dia 20 de setembro de 2026 (Domingo), com partidas a partir das 09:00 em Riba de Ave, Vila Nova de Famalicão."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa conta com o Trail Longo 25 km, Trail Curto 15 km, Trail Sprint 10 km, Caminhada 10 km e Trail Kids."
+    },
+    {
+      "question": "Quais são os horários de partida das provas?",
+      "answer": "O Trail Longo parte às 09:00, o Trail Curto às 09:15, o Trail Sprint e Caminhada às 10:00 e o Trail Kids às 15:00."
+    },
+    {
+      "question": "Qual é o tipo de terreno do percurso?",
+      "answer": "O traçado combina single tracks técnicos, caminhos de montanha, margens do Rio Ave e estradões florestais da região minhota."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online na plataforma SincTime até 13 de setembro de 2026."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail do RAHC 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-do-rahc.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-do-rahc.webp"
+  ],
+  "categories": [
+    "kids",
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "kids",
+    "kids-trail",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Riba d'Ave Hóquei Clube (RAHC) / Município de Famalicão",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Riba de Ave",
+    "street_address": null,
+    "locality": "Vila Nova de Famalicão",
+    "region": "Braga",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.sinctime.com/evento/512",
+  "registration_url": null,
+  "results_url": "https://www.sinctime.com/evento/512",
+  "regulations_url": "https://www.sinctime.com/storage/files/eventos/65be/69ab/14ad/4073/bc81/5782/ae00/2f3f.pdf",
+  "modified_at": "2026-10-19T11:05:26+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 25 km",
+      "date": "2026-09-20",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "15.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "20.00 €",
+          "until": "2026-09-13"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 15 km",
+      "date": "2026-09-20",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "16.00 €",
+          "until": "2026-09-13"
+        }
+      ]
+    },
+    {
+      "name": "Trail Sprint 10 km",
+      "date": "2026-09-20",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13.00 €",
+          "until": "2026-09-13"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-09-20",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "5.00 €",
+          "until": "2026-09-13"
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids",
+      "date": "2026-09-20",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Gratuito",
+          "price": "0.00 €",
+          "until": "2026-09-14"
+        }
+      ]
+    }
+  ]
+}

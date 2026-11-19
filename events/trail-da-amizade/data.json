@@ -7,6 +7,32 @@
   "date_start": "2026-12-05",
   "date_end": "2026-12-05",
   "description": "O Trail da Amizade 2026 realiza-se nos dias 5 e 6 de dezembro de 2026 (Sábado e Domingo), em Ansião (distrito de Leiria). Organizada pela CAAS Events em estreita colaboração com as entidades locais e cronometragem oficial, a prova convida a comunidade do trail running a desafiar os relevos cársicos, carvalhais e caminhos históricos do Maciço de Sicó.\n\nO vasto programa desportivo inclui o Ultra Trail (UTA 50 km), Trail Longo (TLA 32 km), Trail Curto (TCA 19 km), Mini Trail (MTA 12 km), Caminhada (CMA 10 km), a prova combinada TCE (50 km + 32 km) e o Trail Kids. As inscrições abrem na 1ª fase a partir de 12,00 € (com opção de almoço quente a 3,00 €), garantindo dorsal, brindes, abastecimentos rigorosos, medalha de finalista e banhos quentes no pavilhão. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail da Amizade 2026?",
+      "answer": "A prova realiza-se nos dias 5 e 6 de dezembro de 2026, no concelho de Ansião (distrito de Leiria), com centro logístico no Pavilhão Municipal de Ansião."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa integra o Ultra Trail de 50 km, Trail Longo de 32 km, Trail Curto de 19 km, Mini Trail de 12 km, Caminhada de 10 km, o desafio combinado TCE (50 km + 32 km) e o Trail Kids."
+    },
+    {
+      "question": "Qual é o tipo de terreno e características do percurso em Ansião?",
+      "answer": "Os percursos atravessam a típica paisagem cársica da Serra do Sicó, com caminhos calcários, trilhos técnicos por entre carvalhais, passagens rurais e vistas panorâmicas sobre os vales da região."
+    },
+    {
+      "question": "Quais os valores de inscrição e prazos oficiais?",
+      "answer": "Na 1ª fase (até 5 de outubro), os valores são: 25€ (50 km), 14€ (32 km), 13€ (19 km), 12,50€ (12 km), 12€ (Caminhada) e 5€ (Kids). As inscrições oficiais são efetuadas online através da plataforma oficial do evento."
+    },
+    {
+      "question": "Existe opção de refeição/almoço pós-prova?",
+      "answer": "Sim, os atletas podem adquirir como extra uma refeição quente de almoço convívio (menu normal ou opção vegan) pelo valor de apenas 3,00 € por participante."
+    },
+    {
+      "question": "O que inclui o kit de participante do atleta?",
+      "answer": "Inclui dorsal oficial com chip de cronometragem eletrónica, seguro de acidentes pessoais, abastecimentos ao longo dos trilhos e na meta, medalha de finalista alusiva e duches nos balneários municipais."
+    }
+  ],
   "short_description": "O Trail da Amizade 2026 realiza-se a 5 e 6 de dezembro em Ansião (Leiria), com Ultra 50 km, 32 km, 19 km, 12 km e Caminhada no Sicó. Garante a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-da-amizade-1.webp",
   "images": [
@@ -44,6 +70,146 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/trail-da-amizade-2026/regulamento_pt_1788798124.pdf",
   "modified_at": "2026-11-11T07:42:02+00:00",
+  "subevents": [
+    {
+      "name": "UTA – Ultra Trail Amizade",
+      "date": "2026-12-05",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "25,00 € (05/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "27,00 € (02/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase",
+          "price": "30,00 € (29/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "TLA – Trail Longo Amizade",
+      "date": "2026-12-06",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "14,00 € (05/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "17,00 € (02/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase",
+          "price": "20,00 € (29/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "TCA – Trail Curto Amizade",
+      "date": "2026-12-06",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "13,00 € (05/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "16,00 € (02/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase",
+          "price": "20,00 € (29/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "MTA – Mini Trail Amizade",
+      "date": "2026-12-06",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,50 € (05/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,50 € (02/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase",
+          "price": "17,50 € (29/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "CMA – Caminhada da Amizade",
+      "date": "2026-12-06",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,00 € (05/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,00 € (02/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase",
+          "price": "17,00 € (29/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "5,00 € (29/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.9107177,
     "longitude": -8.438509999999999

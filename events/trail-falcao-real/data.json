@@ -7,6 +7,28 @@
   "date_start": "2026-12-13",
   "date_end": "2026-12-13",
   "description": "O VII Trail do Falcão Real 2026 (7ª edição) realiza-se no domingo, 13 de dezembro de 2026, com centro nevrálgico, partida e chegada instalados junto ao Cais de Embarque de Alcoutim, nas margens do Rio Guadiana (distrito de Faro). O programa competitivo arranca às 09:00 com o Trail Longo de 32 km (1.500 m D+, limitado a 200 vagas), seguindo-se o Trail Sprint de 17 km às 09:15 (920 m D+, 400 vagas), o Mini Trail de 10 km às 09:30 (295 m D+), a Caminhada de 10 km às 09:35 e o Trail Kids às 09:50.\n\nAo correres nos trilhos e cerros serranos do nordeste algarvio em Alcoutim, desfrutas de vistas panorâmicas ímpares sobre o vale do Baixo Guadiana e a vizinha localidade espanhola de Sanlúcar de Guadiana. A prova de 32 km (Grau 2 ATRP) dispõe de 3 postos de abastecimento e tempo limite de 6h30 (com barreira horária intermédia ao km 17 às 3h30 de prova), enquanto os 17 km (Grau 3 ATRP) têm limite de 4h00 e o Mini Trail de 10 km dispõe de 3h30.\n\nOrganizada pela Secção de Trail do Grupo Desportivo de Alcoutim, em parceria com a Câmara Municipal de Alcoutim, a União das Freguesias de Alcoutim e Pereiro e parecer técnico da Associação de Atletismo do Algarve, a prova inclui dorsal com chip, brinde final, abastecimentos, seguro, banhos, refeição ligeira pós-prova (sandes e bebida) e disponibilização gratuita de solo duro no Pavilhão de Alcoutim mediante reserva prévia. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza o VII Trail do Falcão Real 2026?",
+      "answer": "O evento realiza-se no domingo, 13 de dezembro de 2026, com partidas no Cais de Embarque de Alcoutim: Trail Longo 32 km às 09:00 (briefing às 08:45), Trail Sprint 17 km às 09:15 (briefing às 09:05), Mini Trail 10 km às 09:30, Caminhada 10 km às 09:35 e Trail Kids às 09:50."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "Na 1ª Fase (até 30 de novembro de 2026): 23,00 € nos 32 km (20,00 € para filiados na AAAlgarve), 19,00 € nos 17 km (16,00 € AAAlgarve), 17,00 € no Mini Trail 10 km e 10,00 € na Caminhada (ou 17,00 € com t-shirt). Na 2ª Fase (1 a 6 de dezembro de 2026): 26,00 € nos 32 km (23,00 € AAAlgarve), 22,00 € nos 17 km (19,00 € AAAlgarve), 20,00 € no Mini Trail e 10,00 € na Caminhada (sem t-shirt)."
+    },
+    {
+      "question": "Qual é o material obrigatório verificável no Controlo Zero?",
+      "answer": "No Trail Longo (32 km) é obrigatório levar dorsal visível, telemóvel carregado, apito, manta térmica e reservatório de líquidos com mínimo de 1 litro. No Trail Sprint (17 km) é obrigatório dorsal, telemóvel, apito e reservatório de 0,5 litros (manta térmica recomendada). Como não há copos nos abastecimentos, recomenda-se copo/recipiente próprio em todas as distâncias."
+    },
+    {
+      "question": "Quais são os tempos limite e barreiras horárias?",
+      "answer": "O Trail Longo (32 km, 1.500 m D+) tem tempo máximo de 6h30 e barreira horária ao km 17 às 3h30 de prova. O Trail Sprint (17 km, 920 m D+) tem tempo limite de 4h00 e o Mini Trail (10 km, 295 m D+) tem limite de 3h30."
+    },
+    {
+      "question": "Onde funciona o secretariado e existe alojamento em solo duro?",
+      "answer": "O secretariado funciona no sábado, 12 de dezembro (17:00-20:00), na Sede do Grupo Desportivo de Alcoutim, e no domingo, 13 de dezembro (07:15-08:45), no Cais de Embarque de Alcoutim. A organização disponibiliza solo duro no Pavilhão de Alcoutim mediante pedido para o e-mail gdalcoutim.falcoestrail@gmail.com até 9 de dezembro de 2026."
+    }
+  ],
   "short_description": "O VII Trail do Falcão Real 2026 realiza-se a 13 de dezembro em Alcoutim. Trail 32 km, 17 km, Mini Trail e Caminhada 10 km. Consulta o guia e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-falcao-real.webp",
   "images": [
@@ -47,6 +69,102 @@
   "results_url": null,
   "regulations_url": "https://crono.aaalgarve.org/uploads/ficheiros/eventos/093df3f.pdf",
   "modified_at": "2026-11-11T07:43:24+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 32 km (ATRP Grau 2)",
+      "date": null,
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "23,00 € (20,00 € AAALG)",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "26,00 € (23,00 € AAALG)",
+          "after": "2026-12-01",
+          "until": "2026-12-06",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "1500 m D+"
+      ]
+    },
+    {
+      "name": "Trail Sprint 17 km (ATRP Grau 3)",
+      "date": null,
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "19,00 € (16,00 € AAALG)",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "22,00 € (19,00 € AAALG)",
+          "after": "2026-12-01",
+          "until": "2026-12-06",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "920 m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail 10 km",
+      "date": null,
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "17,00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "20,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-06",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "295 m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": null,
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10,00 € (17,00 € c/ t-shirt)",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "2ª Fase (sem t-shirt)",
+          "price": "10,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-06",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "295 m D+"
+      ]
+    },
+    {
+      "name": "Trail Kids",
+      "date": null,
+      "time": "09:50",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 37.0539075,
     "longitude": -7.743605799999999

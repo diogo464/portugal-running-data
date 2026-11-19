@@ -1,0 +1,124 @@
+{
+  "id": 67553,
+  "slug": "carcavelos-xmas-trail",
+  "url": "https://www.portugalrunning.com/eventos/carcavelos-xmas-trail/",
+  "title": "Carcavelos X-Mas Trail 2026",
+  "date": "2026-12-20",
+  "date_start": "2026-12-20",
+  "date_end": "2026-12-20",
+  "description": "O Carcavelos X-Mas Trail 2026 realiza-se no domingo, 20 de dezembro de 2026, na pitoresca aldeia de Carcavelos de Lousa, concelho de Loures e distrito de Lisboa. Promovido pela Associação Recreativa de Carcavelos de Lousa (ARCL), este evento de trail running natalício convida atletas e caminheiros a explorar os deslumbrantes trilhos rurais e encostas florestais da região saloia, com partida e chegada instaladas na sede da associação.\n\nO programa competitivo divide-se pelo desafiante Trail Curto de 19 km e pelo veloz Mini Trail de 13 km (ambos com partida às 09:00 e cronometragem por chip), além da aprazível Caminhada de 10 km às 09:05. Com uma lotação exclusiva limitada a 300 participantes, a inscrição contempla t-shirt técnica comemorativa, abastecimentos reforçados, seguro desportivo, medalha finisher, banhos e a opção de um almoço quente de confraternização no final.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida do Carcavelos X-Mas Trail 2026?",
+      "answer": "A prova realiza-se no domingo, 20 de dezembro de 2026, com partidas a partir das 09:00 na sede da Associação Recreativa de Carcavelos de Lousa (ARCL), concelho de Loures."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis e horários de partida?",
+      "answer": "O evento dispõe de Trail Curto de 19 km (partida às 09:00), Mini Trail de 13 km (partida às 09:00) e Caminhada guiada de 10 km (partida às 09:05)."
+    },
+    {
+      "question": "Quais são os prazos de inscrição e limite de atletas?",
+      "answer": "As inscrições encerram a 13 de dezembro de 2026 ou assim que for atingido o limite estrito de 300 participantes confirmados, garantindo a sustentabilidade ecológica dos trilhos."
+    },
+    {
+      "question": "O que inclui o kit de participante e o serviço de almoço?",
+      "answer": "Inclui t-shirt técnica oficial, dorsal com chip eletrónico, seguro, abastecimentos nos postos de controlo, medalha finisher e balneários/banhos, existindo opção de almoço quente convívio por 5,00 € adicionais."
+    },
+    {
+      "question": "Qual é o tempo limite para a conclusão das provas?",
+      "answer": "O tempo limite estabelecido no regulamento oficial é de 4 horas para a conclusão de qualquer um dos percursos."
+    }
+  ],
+  "short_description": "Guia do Carcavelos X-Mas Trail 2026 em Loures (20 dez). Provas de Trail Curto 19 km, 13 km e Caminhada 10 km. Consulta os horários, percursos e inscrições!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-carcavelos-xmas-trail.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-carcavelos-xmas-trail.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Recreativa de Carcavelos de Lousa (ARCL)",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Loures, Lisboa",
+    "street_address": "Sede da Associação Recreativa de Carcavelos de Lousa (ARCL)",
+    "locality": "Loures",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://www.trilhoperdido.com/evento/Carcavelos-Xmas-Trail-2026",
+  "results_url": null,
+  "regulations_url": "https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/regulamento-2o-trail.pdf",
+  "modified_at": "2026-10-27T14:45:53+00:00",
+  "subevents": [
+    {
+      "name": "Trail Curto",
+      "date": "2026-12-20",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Até 31 de Outubro",
+          "price": "16.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "De 1 de Novembro a 13 de Dezembro",
+          "price": "20.00 €",
+          "after": "2026-11-01",
+          "until": "2026-12-13",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail",
+      "date": "2026-12-20",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Até 31 de Outubro",
+          "price": "13.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "De 1 de Novembro a 13 de Dezembro",
+          "price": "16.00 €",
+          "after": "2026-11-01",
+          "until": "2026-12-13",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-12-20",
+      "time": "09:05",
+      "pricing": [
+        {
+          "name": "Até 31 de Outubro",
+          "price": "11.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "De 1 de Novembro a 13 de Dezembro",
+          "price": "14.00 €",
+          "after": "2026-11-01",
+          "until": "2026-12-13",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ]
+}

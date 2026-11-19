@@ -7,6 +7,28 @@
   "date_start": "2027-01-03",
   "date_end": "2027-01-03",
   "description": "A 2ª Corrida dos Reis – Marinhais 2027 realiza-se na manhã de domingo, 3 de janeiro de 2027, com partidas e chegadas no Complexo Desportivo Municipal de Marinhais, no concelho de Salvaterra de Magos (distrito de Santarém). Abrindo o calendário de corridas de estrada do novo ano na região da Lezíria do Tejo, a prova conjuga distâncias cronometradas em asfalto plano com vertentes para jovens e famílias. Planeia o teu ritmo na nossa Calculadora de Pace e descobre mais desafios no guia de Provas de Estrada em Portugal.\n\nO programa desportivo arranca às 09:00 com a Corrida das Crianças nas imediações da Rua Manuel Sebastião Marques, dividida por quatro escalões: Bambis (300 m), Benjamins A (500 m), Benjamins B (700 m) e Infantis (1000 m). Seguem-se as provas principais pelas artérias de Marinhais (Rua Fernando Pessoa, Estrada Militar, Quinta da Sardinha e Rua do Olival): a Corrida de 9 km (partida às 10:00, exclusiva para maiores de 18 anos), a Mini Corrida de 5 km (partida às 10:15, aberta a partir dos 12 anos) e a Caminhada de 5 km (início às 10:30), com tempo limite global de 2h00 (encerramento às 12:00).\n\nOrganizada pelo Grupo Desportivo de Marinhais em parceria com a secção Tarde Desportiva Runners, e com o apoio institucional da Câmara Municipal de Salvaterra de Magos e da Junta de Freguesia de Marinhais, a prova atribui medalha Finisher a todos os participantes, t-shirt técnica nas provas de 9 km, 5 km e Caminhada, e troféus aos 3 primeiros da geral e de cada escalão etário (Sub-18 a M60/F60) nas corridas de 9 km e 5 km. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 2ª Corrida dos Reis – Marinhais 2027?",
+      "answer": "A 2ª edição da Corrida dos Reis realiza-se no domingo, 3 de janeiro de 2027, com partidas e chegadas no Complexo Desportivo Municipal de Marinhais, no concelho de Salvaterra de Magos (distrito de Santarém)."
+    },
+    {
+      "question": "Quais são as distâncias e os horários de partida de cada prova?",
+      "answer": "O programa inicia-se às 09:00 com a Corrida das Crianças (Bambis 300 m, Benjamins A 500 m, Benjamins B 700 m e Infantis 1000 m), seguida às 10:00 pela Corrida de 9 km, às 10:15 pela Mini Corrida de 5 km e às 10:30 pela Caminhada de 5 km. O tempo máximo de prova é de 2h00 (encerra às 12:00)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição da 2ª Corrida dos Reis – Marinhais 2027?",
+      "answer": "As inscrições decorrem até 23 de dezembro de 2026 em três fases (até 30/11, de 01/12 a 15/12 e de 16/12 a 23/12): Corrida 9 km (9,00 € / 10,00 € / 12,00 €), Mini Corrida 5 km (8,00 € / 9,00 € / 10,00 €), Caminhada (7,00 € / 8,00 € / 9,00 €) e Corrida das Crianças (3,00 € em qualquer fase)."
+    },
+    {
+      "question": "O que inclui o kit de atleta e quando é entregue?",
+      "answer": "O kit da Corrida de 9 km e da Mini Corrida de 5 km inclui t-shirt técnica, dorsal e chip de cronometragem; o da Caminhada inclui t-shirt técnica e dorsal; e o da Corrida das Crianças inclui dorsal. Todos os finalistas recebem medalha Finisher. A entrega dos kits realiza-se no próprio dia da prova (3 de janeiro), a partir das 07:30, no Complexo Desportivo Municipal de Marinhais."
+    },
+    {
+      "question": "Quem organiza a prova e quais são as idades mínimas de participação?",
+      "answer": "O evento é organizado pelo Grupo Desportivo de Marinhais e pela secção Tarde Desportiva Runners, com o apoio da Câmara Municipal de Salvaterra de Magos e da Junta de Freguesia de Marinhais. A Corrida de 9 km destina-se a maiores de 18 anos, a Mini Corrida de 5 km e a Caminhada aceitam atletas a partir dos 12 anos, e a Corrida das Crianças abrange escalões dos 6 aos 11 anos."
+    }
+  ],
   "short_description": "A 2ª Corrida dos Reis - Marinhais 2027 realiza-se a 3 de janeiro em Salvaterra de Magos. Corrida de 9 km, 5 km, Caminhada e Kids. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/corrida-dos-reis-marinhais.webp",
   "images": [
@@ -44,6 +66,99 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10252/6ae08f7cbb59b_Regulamento.pdf",
   "modified_at": "2026-11-11T07:45:06+00:00",
+  "subevents": [
+    {
+      "name": "Corrida das Crianças (300 m a 1000 m)",
+      "date": "2027-01-03",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase Única (Bambis 300m, Benj. A 500m, Benj. B 700m, Infantis 1000m)",
+          "price": "3,00 € (até 23/12/2026 (t-shirt extra opcional: +3,00 €))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida 9 km",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "9,00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "12,00 €",
+          "after": "2026-12-16",
+          "until": "2026-12-23",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Mini Corrida 5 km",
+      "date": "2027-01-03",
+      "time": "10:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8,00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "9,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "10,00 €",
+          "after": "2026-12-16",
+          "until": "2026-12-23",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2027-01-03",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "7,00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "8,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "9,00 €",
+          "after": "2026-12-16",
+          "until": "2026-12-23",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.0555913,
     "longitude": -8.7295359

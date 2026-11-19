@@ -7,6 +7,28 @@
   "date_start": "2026-11-22",
   "date_end": "2026-11-22",
   "description": "O Sousões Trail 2026 (4ª edição) realiza-se no domingo, 22 de novembro de 2026, na cidade de Felgueiras (distrito do Porto), homenageando a histórica linhagem medieval dos Sousões na região de Entre-Douro-e-Minho.\n\nCom partida e chegada no Parque Urbano da Bouça (junto à Biblioteca Municipal), os percursos atravessam as encostas e trilhos florestais do Vale do Bugio e Ferro, entre Jugueiros e Sendim, cruzando marcos da célebre Rota do Românico e do Mosteiro de Pombeiro. Podes desafiar-te no Trail de 31 km (1455m D+, às 09:00), no Trail de 17 km (815m D+, às 09:30) ou na Caminhada de 11 km (600m D+, às 10:00).\n\nOrganizado pelo Município de Felgueiras, o evento inclui camisola alusiva, prémio finisher (nas provas de 31 km e 17 km), abastecimentos, seguro, banhos no Pavilhão Municipal de Moutelas e um prémio especial de um presunto inteiro e uma caixa de vinho para a equipa mais numerosa. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Sousões Trail 2026?",
+      "answer": "A 4ª edição do Sousões Trail realiza-se no domingo, 22 de novembro de 2026, com partida e chegada no Parque Urbano da Bouça (junto à Biblioteca Municipal, na Av. Dr. Magalhães Lemos), em Felgueiras, distrito do Porto."
+    },
+    {
+      "question": "Quais são os horários de partida, distâncias e altimetrias?",
+      "answer": "O Trail de 31 km (1455m D+, tempo máximo de 5h00) parte às 09:00 (controlo zero às 08:50); o Trail de 17 km (815m D+, tempo máximo de 3h30) parte às 09:30 (controlo zero às 09:20); e a Caminhada de 11 km (600m D+) parte às 10:00. O fecho da meta ocorre às 14:00."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "As inscrições decorrem em 2 fases (1ª fase de 01/06 a 31/08 e 2ª fase de 01/09 a 15/11/2026): Trail 31 km (16 € / 20 €), Trail 17 km (13 € / 17 €) e Caminhada 11 km (9 € / 12 €). Atletas federados na Associação de Atletismo do Porto (AAP) usufruem do valor da 1ª fase até ao fecho das inscrições."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido nas provas de 31 km e 17 km?",
+      "answer": "Em ambas as distâncias de trail é obrigatório transportar depósito de água com capacidade mínima de 0,5 L, manta térmica, telemóvel operacional, apito, copo próprio (mínimo 15 cl, pois não há copos nos abastecimentos) e dorsal visível."
+    },
+    {
+      "question": "Quem organiza o evento e onde funcionam o secretariado e os banhos?",
+      "answer": "A prova é organizada pelo Município de Felgueiras. O secretariado funciona no sábado (21/11, das 14:30 às 18:30) e no domingo (22/11, a partir das 07:30). Os banhos estão disponíveis no Pavilhão Municipal de Moutelas (junto ao Quartel dos Bombeiros Voluntários de Felgueiras)."
+    }
+  ],
   "short_description": "O Sousões Trail 2026 realiza-se a 22 de novembro em Felgueiras, Porto. Percursos de Trail 31 km, 17 km e Caminhada 11 km pelo Vale do Bugio. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/sousoes-trail-2026.webp",
   "images": [
@@ -41,6 +63,68 @@
   "results_url": null,
   "regulations_url": "https://sousoestrail2026.statusmarathon.run/uploads/sousoestrail2026/editor/Sousões-Trail-Regulamento.pdf",
   "modified_at": "2026-11-11T07:40:30+00:00",
+  "subevents": [
+    {
+      "name": "Sousões Trail 31K",
+      "date": "2026-11-22",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/06 a 31/08)",
+          "price": "16,00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "2ª Fase (01/09 a 15/11)",
+          "price": "20,00 €",
+          "until": "2026-11-15"
+        }
+      ],
+      "schedule_notes": [
+        "1455m D+"
+      ]
+    },
+    {
+      "name": "Sousões Trail 17K",
+      "date": "2026-11-22",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/06 a 31/08)",
+          "price": "13,00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "2ª Fase (01/09 a 15/11)",
+          "price": "17,00 €",
+          "until": "2026-11-15"
+        }
+      ],
+      "schedule_notes": [
+        "815m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 11K",
+      "date": "2026-11-22",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/06 a 31/08)",
+          "price": "9,00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "2ª Fase (01/09 a 15/11)",
+          "price": "12,00 €",
+          "until": "2026-11-15"
+        }
+      ],
+      "schedule_notes": [
+        "600m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.3667774,
     "longitude": -8.1997751

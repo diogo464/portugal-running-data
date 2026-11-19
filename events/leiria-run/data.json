@@ -1,0 +1,106 @@
+{
+  "id": 50944,
+  "slug": "leiria-run",
+  "url": "https://www.portugalrunning.com/eventos/leiria-run/",
+  "title": "Leiria Run 2026",
+  "date": "2026-09-19",
+  "date_start": "2026-09-19",
+  "date_end": null,
+  "description": "A Leiria Run 2026 (11ª edição) realiza-se na noite de 19 de setembro de 2026 na histórica cidade de Leiria. Organizada pelo Município de Leiria e pelo Teatro José Lúcio da Silva, com a parceria de clubes desportivos locais (ADAL, CA Barreira, COC, Juventude Vidigalense, LizRunners e NEL), a prova é a maior festa desportiva de corrida noturna e urban trail da região do Lis.\n\nCom partida na emblemática Praça Rodrigues Lobo e meta consagrada no relvado do Estádio Municipal Dr. Magalhães Pessoa, o traçado desafia os atletas por escadarias, calçadas e miradouros com passagem marcante pelo interior do Castelo de Leiria. O programa integra a Corrida de 14 km (20:00) e a Caminhada de 9 km (19:00), incluindo cronometragem eletrónica por chip, abastecimentos e animação final.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida da Leiria Run 2026?",
+      "answer": "A 11ª edição da Leiria Run realiza-se no sábado, 19 de setembro de 2026. A partida situa-se na Praça Rodrigues Lobo (zona nobre da cidade) e a meta encontra-se instalada no Estádio Municipal de Leiria – Dr. Magalhães Pessoa."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida de cada prova?",
+      "answer": "O evento divide-se em duas provas: a Caminhada de 9 km com partida às 19:00 e a Corrida de 14 km com partida oficial às 20:00."
+    },
+    {
+      "question": "Onde e em que horários funciona o secretariado para levantamento do dorsal?",
+      "answer": "O secretariado funciona na sexta-feira, 18 de setembro, na Porta 1 do Estádio Municipal de Leiria (12:00 às 21:00), e no sábado, 19 de setembro, na Praça Rodrigues Lobo (10:00 às 18:00)."
+    },
+    {
+      "question": "Quais são os tempos limites (cut-off) das provas?",
+      "answer": "O percurso da Corrida de 14 km tem duração máxima de 2h30 (meta encerra às 22:30), enquanto a Caminhada de 9 km tem uma duração máxima de 3h30."
+    },
+    {
+      "question": "Onde posso consultar as classificações e resultados oficiais?",
+      "answer": "As classificações e tempos oficiais da prova ficam disponíveis na plataforma Lap2Go logo após a conclusão dos eventos, com ligação direta no portal Portugal Running."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e vencedores da Leiria Run 2026. Pódios masculino e feminino, tempos dos atletas e classificações no Portugal Running.",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-leiria-run.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-leiria-run.webp"
+  ],
+  "categories": [
+    "15k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-de-15-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Município de Leiria e Teatro José Lúcio da Silva",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Praça Rodrigues Lobo",
+    "street_address": null,
+    "locality": "Leiria",
+    "region": "Leiria",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/leiria-run-2026",
+  "registration_url": null,
+  "results_url": "https://www.portugalrunning.com/resultados-leiria-run-2026/",
+  "regulations_url": "https://lap2go.com/pt/event/leiria-run-2026/regulamento.html",
+  "modified_at": "2026-10-28T08:42:32+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Leiria Run 14 km",
+      "date": "2026-09-19",
+      "time": "20:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "17.00 €",
+          "after": "2026-08-01",
+          "until": "2026-09-10",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Leiria Run 9 km",
+      "date": "2026-09-19",
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "7.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.00 €",
+          "after": "2026-08-01",
+          "until": "2026-09-10",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ]
+}

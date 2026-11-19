@@ -7,6 +7,28 @@
   "date_start": "2026-12-27",
   "date_end": "2026-12-27",
   "description": "A 1ª Corrida São Silvestre de Caxarias 2026 realiza-se no dia 27 de Dezembro de 2026 (Domingo), com partida agendada para as 17:00 no Largo das Tílias, na vila de Caxarias, concelho de Ourém, distrito de Santarém. Esta edição de estreia traz a atmosfera das festividades de fim de ano ao coração da freguesia com entusiasmo desportivo e convívio popular.\n\nO programa desportivo é composto pela competitiva Corrida de 10 km (com partida às 17:00) para atletas federados e populares, e pela participativa Caminhada de 5 km (com partida às 17:15) aberta a famílias e entusiastas de todas as idades. Os percursos desenrolam-se pelas principais vias de Caxarias, com abastecimentos regulares, apoio médico e cronometragem oficial eletrónica.\n\nA iniciativa é organizada pela Junta de Freguesia de Caxarias com o apoio institucional do Município de Ourém e cronometragem eletrónica.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 1ª Corrida São Silvestre de Caxarias 2026?",
+      "answer": "O evento realiza-se no domingo, 27 de Dezembro de 2026, com partida marcada a partir das 17:00 no Largo das Tílias, em Caxarias, Ourém."
+    },
+    {
+      "question": "Quais são as distâncias e horários das partidas?",
+      "answer": "A Corrida de 10 km arranca às 17:00 e a Caminhada de 5 km tem partida agendada para as 17:15."
+    },
+    {
+      "question": "Como funciona o secretariado da prova?",
+      "answer": "O secretariado funciona no dia do evento a partir das 14:00 para entrega de dorsais e kits aos participantes inscritos."
+    },
+    {
+      "question": "O que inclui a inscrição oficial no evento?",
+      "answer": "A inscrição assegura dorsal oficial com chip eletrónico na corrida, abastecimentos no percurso e na meta, apoio médico e seguro desportivo."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A organização pertence à Junta de Freguesia de Caxarias em estreita colaboração com o Município de Ourém e parceiros locais."
+    }
+  ],
   "short_description": "A 1ª São Silvestre de Caxarias 2026 realiza-se a 27 de dezembro em Ourém. Prova de 10 km e caminhada. Consulta o percurso e garante o teu dorsal oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corrida-sao-silvestre-de-caxarias.webp",
   "images": [
@@ -43,6 +65,20 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/file/d/1VNkA11Si0QjYcbgdA5hYdAlXFpkiwwe-/view?usp=sharing",
   "modified_at": "2026-11-11T07:44:52+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 10K",
+      "date": "2026-12-27",
+      "time": "17:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada São Silvestre 5K",
+      "date": "2026-12-27",
+      "time": "17:15",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 39.6619427,
     "longitude": -8.5723164

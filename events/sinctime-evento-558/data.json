@@ -7,6 +7,28 @@
   "date_start": "2027-06-05",
   "date_end": "2027-06-05",
   "description": "A Bracarvs Backyard Ultra Vila Verde 2027 (4ª edição – Bronze Ticket Edition) realiza-se a partir de sábado, dia 5 de junho de 2027, com a primeira partida marcada para as 09:00 na Praia Fluvial do Faial, na freguesia de Vila de Prado, concelho de Vila Verde (distrito de Braga). Fiel ao formato oficial criado por Lazarus Lake e estritamente limitada a 50 vagas, a prova desafia os atletas a completarem uma volta a cada hora até restar apenas um corredor em prova.\n\nO circuito oficial de 6,706 km (4,167 milhas) desenvolve-se num trajeto de ida e volta (3,35 km para cada sentido) ao longo da ecovia ribeirinha do rio Cávado junto à Praia do Faial, acumulando apenas 15 m D+ por volta e contando com balizagem refletora para o período noturno. A cada 60 minutos soa o apito para um novo loop (com avisos acústicos aos 3, 2 e 1 minutos antes da partida), sendo obrigatório o uso de frontal durante a noite e proibido o recurso a bastões. Planeia o teu ritmo por volta na nossa Calculadora de Pace e descobre mais eventos de resistência no calendário de Trail Running ou em corridas em Braga.\n\nImpulsionada pela equipa Vila Verde a Correr e Junta de Freguesia de Vila de Prado, com o apoio do Município de Vila Verde e da Junta de Freguesia de Soutelo, esta prova detém o estatuto oficial Bronze Ticket: o vencedor assegura entrada direta num evento Silver Ticket e os 15 melhores resultados das provas afiliadas portuguesas apuram-se para a Seleção Portuguesa na Final Mundial de outubro de 2028.",
+  "faq": [
+    {
+      "question": "Qual é a data, hora de início e local da Bracarvs Backyard Ultra Vila Verde 2027?",
+      "answer": "A 4ª edição da Bracarvs Backyard Ultra realiza-se a partir de sábado, dia 5 de junho de 2027, com a primeira partida às 09:00 na Praia Fluvial do Faial, na freguesia de Vila de Prado, concelho de Vila Verde (Braga)."
+    },
+    {
+      "question": "Como funciona o formato Backyard Ultra e qual é o percurso da prova?",
+      "answer": "Cada volta (loop) tem exatamente 6,706 km com cerca de 15 m D+, realizados em ida e volta (3,35 km cada sentido) na ecovia da Praia do Faial. Há uma nova partida exatamente a cada 60 minutos; os atletas têm de concluir a volta em menos de 1 hora para poderem alinhar na volta seguinte, vencendo o último corredor a completar uma volta sozinho dentro do tempo limite."
+    },
+    {
+      "question": "Quais são os preços, fases de inscrição e limite de vagas?",
+      "answer": "A prova está limitada a 50 vagas (idade mínima de 18 anos) e divide-se em três fases: 1ª Fase de 10/10/2026 a 30/11/2026 por 50,00 €; 2ª Fase de 01/12/2026 a 31/01/2027 por 60,00 €; e 3ª Fase de 01/02/2027 a 30/04/2027 por 70,00 €. Inclui dorsal personalizado, t-shirt, abastecimentos e medalha/oferta DNF."
+    },
+    {
+      "question": "Onde funciona o secretariado, que material é obrigatório e como funcionam os abastecimentos?",
+      "answer": "O check-in e levantamento de dorsais decorre a 4 de junho (19:30–20:30) na Junta de Freguesia de Vila de Prado e a 5 de junho (07:00–08:30) na Arena da Prova na Praia do Faial. É obrigatório o uso de frontal durante a noite e é proibido o uso de bastões. Há abastecimentos líquidos ligeiros a partir da 3ª volta e sólidos a partir da 5ª volta, além de área de assistência para até 2 acompanhantes por atleta."
+    },
+    {
+      "question": "Que qualificação internacional atribui o estatuto Bronze Ticket da Bracarvs Backyard Ultra?",
+      "answer": "Com estatuto oficial Bronze Ticket e apoio de Vila Verde a Correr, Junta de Freguesia de Vila de Prado, Junta de Freguesia de Soutelo e Município de Vila Verde, a prova garante ao vencedor entrada direta numa prova Silver Ticket e contabiliza para o ranking dos 15 melhores atletas das afiliadas nacionais rumo à Seleção Portuguesa na Final Mundial de outubro de 2028."
+    }
+  ],
   "short_description": "A 4ª Bracarvs Backyard Ultra realiza-se a 5 de junho de 2027 na Praia do Faial, Vila Verde. Loop de 6,706 km a cada hora. Consulta o guia e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sinctime-evento-558-2.webp",
   "images": [
@@ -39,6 +61,39 @@
   "results_url": null,
   "regulations_url": "https://sinctime.com/storage/files/eventos/ca90/767b/a4ee/49a9/9d6d/41bd/8556/d33b.pdf",
   "modified_at": "2026-11-11T07:55:46+00:00",
+  "subevents": [
+    {
+      "name": "Bracarvs Backyard Ultra (Bronze Ticket)",
+      "date": "2027-06-05",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "50.00 €",
+          "after": "2026-10-10",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "60.00 €",
+          "after": "2026-12-01",
+          "until": "2027-01-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "70.00 €",
+          "after": "2027-02-01",
+          "until": "2027-04-30",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "15m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.5978479,
     "longitude": -8.4581625

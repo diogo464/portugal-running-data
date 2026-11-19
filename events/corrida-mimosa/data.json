@@ -1,0 +1,93 @@
+{
+  "id": 58281,
+  "slug": "corrida-mimosa",
+  "url": "https://www.portugalrunning.com/eventos/corrida-mimosa/",
+  "title": "Corrida Mimosa 2027",
+  "date": "2027-05-16",
+  "date_start": "2027-05-16",
+  "date_end": "2027-05-16",
+  "description": "A Corrida Mimosa 2027 (Mimosa Corrida Pela Vida / Corrida da Mulher) realiza-se no domingo, 16 de Maio de 2027, na frente ribeirinha de Lisboa. Promovida pelo conceituado Maratona Clube de Portugal (MCP) com o apoio da Câmara Municipal de Lisboa, a prova é a maior celebração solidária e desportiva do país dedicada à saúde, à prevenção do cancro e à promoção do bem-estar.\n\nCom partida instalada em Santos (junto ao Kais) e chegada monumental nos jardins da Torre de Belém, a corrida e caminhada de 5 km parte às 10h30. O percurso é 100% plano pela Avenida Brasília junto ao Rio Tejo, acolhendo mais de 15.000 participantes numa grandiosa onda cor-de-rosa, oferecendo a tradicional t-shirt técnica oficial, medalha comemorativa para todas as finalistas e prémios especiais.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a Corrida Mimosa 2027?",
+      "answer": "O evento realiza-se no domingo, 16 de Maio de 2027, com tiro de partida marcado para as 10h30."
+    },
+    {
+      "question": "Onde fica o local de partida e a meta?",
+      "answer": "A partida realiza-se em Santos (junto ao Kais) e a meta fica instalada junto à Torre de Belém."
+    },
+    {
+      "question": "Qual é a distância do percurso?",
+      "answer": "O percurso tem a distância de 5 km, sendo 100% plano e decorrendo ao longo da marginal do Rio Tejo (Av. Brasília)."
+    },
+    {
+      "question": "O evento tem cariz solidário?",
+      "answer": "Sim, parte das receitas reverte anualmente a favor de causas solidárias de apoio e prevenção da saúde oncológica."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições realizam-se online no site oficial do Maratona Clube de Portugal."
+    }
+  ],
+  "short_description": "Guia oficial do Corrida Mimosa 2027 a 16 de maio de 2027. Provas de Corrida e Caminhada Solidária 5 km. Inscrições abertas e percursos completos. Participa!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-mimosa-2027.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-mimosa-2027.webp"
+  ],
+  "categories": [
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Maratona Clube de Portugal (MCP)",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Santos (Partida) à Torre de Belém (Meta), Lisboa",
+    "street_address": "Santos (Partida) à Torre de Belém (Meta)",
+    "locality": "Lisboa",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://maratonaclubedeportugal.com/en/corrida-mulher/mimosa-corrida-pela-vida/",
+  "results_url": null,
+  "regulations_url": null,
+  "modified_at": "2026-11-06T08:37:46+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Mimosa Pela Vida 5 km (com Chip)",
+      "date": "2027-05-16",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "Inscrição com Chip",
+          "price": "17.00 € (até 15.000 vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Mimosa Pela Vida 5 km (sem Chip)",
+      "date": "2027-05-16",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "Inscrição sem Chip",
+          "price": "15.00 € (até 15.000 vagas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

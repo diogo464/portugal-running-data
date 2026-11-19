@@ -7,6 +7,28 @@
   "date_start": "2026-12-12",
   "date_end": "2026-12-12",
   "description": "A São Silvestre de Vila Flor 2026 (3ª Corrida São Silvestre de Vila Flor) realiza-se no sábado, 12 de dezembro de 2026, na vila transmontana de Vila Flor, distrito de Bragança. Com partida, meta e secretariado instalados na Avenida Marechal Carmona, em frente ao Edifício Municipal, a prova começa às 17:00 com a São Silvestre Kids (500 m) e prossegue às 18:15 com a corrida principal de 10 km.\n\nDisputada num circuito urbano de duas voltas pelas ruas iluminadas da chamada Capital do Azeite, no coração do Vale do Tua e da Terra Quente Transmontana, a prova principal de 10 km é aberta a atletas federados e populares dos escalões Sub-20, Seniores e Veteranos (35 a 70+). Antes da prova rainha, os jovens dos escalões Sub-10 (Benjamins A) e Sub-12 (Benjamins B) animam o centro histórico no percurso lúdico de 500 metros.\n\nOrganizada pela Câmara Municipal de Vila Flor com o apoio técnico do Clube Azenhas Vivas – Associação de Campismo e Montanhismo do Tua, a competição atribui medalhas aos três primeiros de cada escalão e prémios monetários aos cinco primeiros da geral masculina e feminina nos 10 km (200 € ao 1º, 150 € ao 2º, 100 € ao 3º, 50 € ao 4º e 20 € ao 5º). Todos os inscritos recebem t-shirt oficial de participação, dorsal e seguro desportivo. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre de Vila Flor 2026?",
+      "answer": "A 3ª Corrida São Silvestre de Vila Flor realiza-se no sábado, 12 de dezembro de 2026, com partida e chegada na Avenida Marechal Carmona, em frente ao Edifício Municipal de Vila Flor (distrito de Bragança)."
+    },
+    {
+      "question": "Quais são os horários e distâncias da São Silvestre de Vila Flor 2026?",
+      "answer": "Às 17:00 arranca a São Silvestre Kids (aproximadamente 500 metros para Sub-10 Benjamins A e Sub-12 Benjamins B) e às 18:15 parte a Corrida principal de 10 km em circuito urbano de duas voltas (Sub-20, Seniores e Veteranos 35 a 70+)."
+    },
+    {
+      "question": "Qual é o preço e prazo de inscrição na São Silvestre de Vila Flor 2026?",
+      "answer": "As inscrições decorrem até 7 de dezembro de 2026 às 23:59. A Corrida de 10 km tem um custo único de 8,00 €, enquanto a São Silvestre Kids (500 m) é gratuita e realizada diretamente junto da organização nas instalações municipais."
+    },
+    {
+      "question": "Onde e a que horas funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no próprio dia da prova (12 de dezembro de 2026), entre as 12:00 e as 16:00, na Avenida Marechal Carmona (em frente ao Edifício Municipal de Vila Flor), onde é entregue o dorsal e a t-shirt oficial."
+    },
+    {
+      "question": "Quais são os prémios atribuídos na corrida de 10 km?",
+      "answer": "Além de medalhas aos 3 primeiros classificados de cada escalão etário e género, a prova de 10 km atribui prémios monetários aos 5 primeiros da classificação geral masculina e feminina: 200 € (1º), 150 € (2º), 100 € (3º), 50 € (4º) e 20 € (5º)."
+    }
+  ],
   "short_description": "A São Silvestre de Vila Flor 2026 realiza-se a 12 de dezembro em Vila Flor (Bragança), com Corrida de 10 km e Kids 500 m. Consulta o regulamento e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-de-vila-flor.webp",
   "images": [
@@ -43,6 +65,32 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10237/6ada367523155_Regulamento.pdf",
   "modified_at": "2026-11-11T07:42:49+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 10 km (Sub-20, Seniores e Veteranos)",
+      "date": "2026-12-12",
+      "time": "18:15",
+      "pricing": [
+        {
+          "name": "Prazo Único (até 07/12/2026 às 23:59)",
+          "price": "8,00 €",
+          "until": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "name": "São Silvestre Kids 500 m (Benjamins A Sub-10 e Benjamins B Sub-12)",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (Nas instalações municipais)",
+          "price": "0,00 €",
+          "until": "2026-12-07"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.3088465,
     "longitude": -7.1547544

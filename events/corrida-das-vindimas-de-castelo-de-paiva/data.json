@@ -1,0 +1,114 @@
+{
+  "id": 60531,
+  "slug": "corrida-das-vindimas-de-castelo-de-paiva",
+  "url": "https://www.portugalrunning.com/eventos/corrida-das-vindimas-de-castelo-de-paiva/",
+  "title": "Corrida das Vindimas de Castelo de Paiva 2026",
+  "date": "2026-09-20",
+  "date_start": "2026-09-20",
+  "date_end": null,
+  "description": "A Corrida das Vindimas de Castelo de Paiva 2026 (18ª edição) realiza-se no domingo, 20 de Setembro de 2026, na emblemática vila de Castelo de Paiva, distrito de Aveiro. Uma organização conjunta entre a Câmara Municipal de Castelo de Paiva, o Grupo Desportivo e Cultural de Castelo de Paiva e a Associação Desportiva C. J. Clark, em colaboração técnica com a Terras de Aventura.\n\nCom partida e chegada no Largo do Conde (em frente aos Paços do Concelho), o evento arranca às 09:45 com a Caminhada de 7 km, seguida às 10:00 da Corrida das Vindimas de 14 km e da Mini-Corrida de 7 km. O traçado percorre os socalcos e vinhedos do concelho pelas localidades de Antela, Várzea e Ladroeira, distribuindo atrativos prémios monetários para a classificação geral e por escalões.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida das Vindimas de Castelo de Paiva 2026?",
+      "answer": "A prova realiza-se a 20 de Setembro de 2026, com partida e chegada no Largo do Conde, em frente aos Paços do Concelho de Castelo de Paiva."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "A caminhada de 7 km parte às 09:45. A corrida principal de 14 km e a mini-corrida de 7 km arrancam ambas às 10:00."
+    },
+    {
+      "question": "Qual é a tipologia de piso e relevo da prova?",
+      "answer": "É uma corrida de montanha em percurso misto de asfalto, calçada e caminhos rurais com relevo ondulado e exigente entre as encostas vinícolas do Paiva."
+    },
+    {
+      "question": "Onde funciona o secretariado no dia da prova?",
+      "answer": "O secretariado funciona das 08:30 às 10:00 no átrio da Câmara Municipal de Castelo de Paiva para levantamento de dorsais."
+    },
+    {
+      "question": "Onde posso consultar o regulamento e inscrever-me?",
+      "answer": "Todas as informações oficiais, regulamento e inscrições estão disponíveis no website oficial do evento em corridadasvindimas.tilda.ws."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da Corrida das Vindimas de Castelo de Paiva 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-das-vindimas-de-castelo-de-paiva.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-das-vindimas-de-castelo-de-paiva.webp"
+  ],
+  "categories": [
+    "15k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-de-15-km",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "CM Castelo de Paiva / GDC Castelo de Paiva / AD C. J. Clark / Terras de Aventura",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Castelo de Paiva, Aveiro",
+    "street_address": null,
+    "locality": "Castelo de Paiva",
+    "region": "Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://corridadasvindimas.tilda.ws/",
+  "registration_url": null,
+  "results_url": "https://corridadasvindimas.tilda.ws/",
+  "regulations_url": "https://corridadasvindimas.tilda.ws/info",
+  "modified_at": "2026-10-31T20:42:16+00:00",
+  "subevents": [
+    {
+      "name": "Corrida das Vindimas 14K",
+      "date": "2026-09-20",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "7.50 € (com prémios monetários à geral e escalões)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini-Corrida das Vindimas 7K",
+      "date": "2026-09-20",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "6.00 € (todas as idades)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada das Vindimas 7K",
+      "date": "2026-09-20",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Adultos",
+          "price": "6.00 € (passeio pedestre)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Crianças até 12 anos",
+          "price": "0.00 € (inscrição gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

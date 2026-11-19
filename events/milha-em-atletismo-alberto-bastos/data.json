@@ -7,6 +7,28 @@
   "date_start": "2026-11-14",
   "date_end": "2026-11-14",
   "description": "A 3ª Milha em Atletismo Alberto Bastos 2026 realiza-se no sábado, 14 de novembro de 2026, com início marcado para as 15h00 na Avenida Camilo Tavares de Matos (junto à Biblioteca Municipal), em Vale de Cambra, distrito de Aveiro. A iniciativa é coorganizada pela Associação Cívica Alberto Bastos (ACAB), pela ACR de Vale de Cambra e pelo Inter Caima Pinheiro Manso FC, contando com o apoio institucional do Município de Vale de Cambra e da Junta de Freguesia de São Pedro de Castelões.\n\nO programa competitivo é composto por provas nos escalões de formação (Benjamins a Juvenis, com distâncias entre 400 m e 1.200 m) com inscrição gratuita, culminando na prova rainha da Milha Urbana (1.609 m) destinada a Juniores, Seniores e Veteranos, disputada num circuito urbano rápido e totalmente em asfalto com cronometragem oficial e prémios monetários individuais e por equipas.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 3ª Milha em Atletismo Alberto Bastos 2026?",
+      "answer": "O evento realiza-se no sábado, 14 de novembro de 2026, com secretariado e concentração a partir das 14h00 na Avenida Camilo Tavares de Matos (junto à Biblioteca Municipal), em Vale de Cambra."
+    },
+    {
+      "question": "Quais são as distâncias e escalões em disputa?",
+      "answer": "O programa inclui distâncias adaptadas dos Benjamins aos Juvenis (400 m a 1.200 m) a partir das 15h00 e a Milha Urbana oficial de 1.609 metros para Juniores, Seniores e Veteranos com partida às 16h30."
+    },
+    {
+      "question": "Qual é o custo de inscrição na prova?",
+      "answer": "As provas dos escalões jovens (Benjamins a Juvenis) são de inscrição gratuita. A Milha Urbana tem o custo de 8,50 € até 8 de novembro e 12,50 € até 11 de novembro de 2026."
+    },
+    {
+      "question": "Quem é a entidade organizadora da prova?",
+      "answer": "A organização está a cargo da Associação Cívica Alberto Bastos, da ACR de Vale de Cambra e do Inter Caima Pinheiro Manso FC, com o apoio da Câmara Municipal de Vale de Cambra."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial completo?",
+      "answer": "O regulamento oficial em PDF está disponível para consulta e download direto através da ligação oficial disponibilizada nesta página."
+    }
+  ],
   "short_description": "A 3ª Milha em Atletismo Alberto Bastos realiza-se a 14 de novembro de 2026 em Vale de Cambra. Consulta distâncias de 400 m a 1.609 m e garante a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-milha-em-atletismo-alberto-bastos.webp",
   "images": [
@@ -39,6 +61,37 @@
   "results_url": "https://acorrer.pt/eventos/3-milha-em-atletismo-alberto-bastos",
   "regulations_url": "https://assets.acorrer.pt/media/10028/6ab6764f87b1c_Regulamento.pdf",
   "modified_at": "2026-11-11T07:42:34+00:00",
+  "subevents": [
+    {
+      "name": "Milha Urbana (Juniores a Veteranos)",
+      "date": "2026-11-14",
+      "time": "16:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "8.50 €",
+          "until": "2026-11-08"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.50 €",
+          "until": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "name": "Provas Jovens (Benjamins a Juvenis)",
+      "date": "2026-11-14",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Escalões Jovens",
+          "price": "0.00 €",
+          "until": "2026-11-11"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.8485827,
     "longitude": -8.3940209

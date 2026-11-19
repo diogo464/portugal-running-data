@@ -7,6 +7,32 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "A 36ª Meia Maratona de Lagos 2026 realiza-se no domingo, 15 de novembro de 2026, às 09:30, na cidade de Lagos (distrito de Faro), sob a organização do Olímpico Clube de Lagos e com o parecer técnico favorável da Associação de Atletismo do Algarve. Com partida e meta concentradas em frente ao Hotel Marina Club Lagos Resort, na Marina de Lagos, a prova reúne atletas de estrada, clubes e famílias numa manhã desportiva acompanhada por aulas de fitness, alongamentos e música.\n\nO percurso tem como grande ex-libris a travessia da ponte levadiça que liga a marina à cidade, estendendo-se pela marginal da emblemática Meia-Praia e pelas principais ruas e avenidas de Lagos. O programa desportivo integra quatro distâncias com partida às 09:30: a competitiva Meia Maratona (21,097 km) (aberta a maiores de 20 anos, com abastecimentos aos 4, 8, 12, 15, 18 km e meta), a Mini-Meia Maratona (12 km) (maiores de 20 anos, abastecimentos aos 4, 8 km e meta), a Corrida de Lazer (5 km) e a Mega-Caminhada (5 km).\n\nA organização está a cargo do Olímpico Clube de Lagos. Todos os participantes recebem t-shirt técnica no levantamento do dorsal e, na meta, um saco/mochila desportivo com fruta, líquidos e produtos energéticos, além de troféu ou medalha alusiva à prova.",
+  "faq": [
+    {
+      "question": "Qual é a data, o horário e o local de partida da 36ª Meia Maratona de Lagos 2026?",
+      "answer": "A prova realiza-se no domingo, 15 de novembro de 2026, com início marcado para todas as distâncias às 09:30, em frente ao Hotel Marina Club Lagos Resort, na Marina de Lagos."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis e os valores de inscrição?",
+      "answer": "O programa dispõe de quatro modalidades: Meia Maratona (21,097 km) com inscrição a 10,00 € até 14 de outubro e 15,00 € de 15 de outubro a 11 de novembro; e Mini-Meia Maratona (12 km), Corrida (5 km) e Mega-Caminhada (5 km) com valor único de 10,00 € em todos os prazos. Não há inscrições no dia da prova."
+    },
+    {
+      "question": "Onde e quando podem ser levantados os dorsais e a t-shirt técnica?",
+      "answer": "O levantamento do dorsal e da t-shirt técnica decorre no Hotel Marina Club Lagos Resort (zona de partida) no sábado, 14 de novembro (das 09:00 às 13:00 e das 15:00 às 20:00) e no domingo, dia da prova, até 30 minutos antes da partida."
+    },
+    {
+      "question": "Como funciona o serviço de abastecimentos ao longo dos percursos?",
+      "answer": "Na Meia Maratona (21,097 km) há abastecimentos aos 4 km, 8 km, 12 km, 15 km, 18 km e meta. Na Mini-Meia Maratona (12 km) aos 4 km, 8 km e meta. Na Corrida e Mega-Caminhada (5 km) o abastecimento realiza-se na meta, onde todos os finalistas recebem um saco/mochila desportivo com fruta, líquidos e produtos energéticos."
+    },
+    {
+      "question": "Quais são os prémios individuais e de equipas previstos no regulamento?",
+      "answer": "Na Meia Maratona são atribuídos troféus e prémios especiais aos 5 primeiros da Geral Masculina e Feminina e troféus aos 5 primeiros de cada escalão (Seniores e Veteranos 1 a 5 e +60/+65). Na Mini-Meia Maratona (12 km) e Corrida (5 km) recebem troféu os 5 primeiros da Geral M/F. Todas as equipas/grupos com mais de 10 atletas inscritos têm ainda direito a um prémio surpresa."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A prova é organizada pelo Olímpico Clube de Lagos, com o parecer técnico favorável da Associação de Atletismo do Algarve."
+    }
+  ],
   "short_description": "A 36ª Meia Maratona de Lagos 2026 realiza-se a 15 de novembro na Marina de Lagos, com 21,1 km, 12 km e 5 km. Consulta o regulamento e garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-lagos.webp",
   "images": [
@@ -44,6 +70,66 @@
   "results_url": "https://crono.aaalgarve.org/eventos/36meia-maratona-de-lagos-2026",
   "regulations_url": "https://crono.aaalgarve.org/uploads/ficheiros/eventos/7f08c35.pdf",
   "modified_at": "2026-11-12T06:19:16+00:00",
+  "subevents": [
+    {
+      "name": "36ª Meia Maratona de Lagos",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1 (Até 14 de Outubro)",
+          "price": "10,00 € (14/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 (15 de Outubro a 11 de Novembro)",
+          "price": "15,00 € (11/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini-Meia Maratona de Lagos",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Prazo Geral",
+          "price": "10,00 € (11/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida de Lazer",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Prazo Geral",
+          "price": "10,00 € (11/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mega-Caminhada",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Prazo Geral",
+          "price": "10,00 € (11/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 37.1108873,
     "longitude": -8.6725573

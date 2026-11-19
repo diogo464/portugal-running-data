@@ -7,6 +7,28 @@
   "date_start": "2026-12-19",
   "date_end": "2026-12-19",
   "description": "A São Silvestre de Torres Novas 2026 realiza-se no sábado, 19 de dezembro de 2026, levando o ambiente festivo do atletismo noturno ao coração histórico de Torres Novas, no distrito de Santarém. Com epicentro na Avenida Dr. João Martins de Azevedo, esta clássica de fim de ano reúne até 1.500 participantes num final de tarde e noite que é um dos pontos altos das corridas de dezembro no Ribatejo.\n\nA tarde desportiva arranca às 16:00 com a Corrida de 5 km e Caminhada, que parte da Avenida Dr. João Martins de Azevedo e termina junto ao emblemático Jardim das Rosas, nas margens do Rio Almonda e sob o olhar do histórico Castelo de Torres Novas. A partir das 17:00 entram em ação os escalões de formação da Prova Jovem (dos Bâmbis aos Juvenis, entre 125 m e 2.500 m), culminando às 19:00 com o tiro de partida dos 10 km homologados pela Federação Portuguesa de Atletismo e pela World Athletics — ideal para planeares o teu ritmo na nossa calculadora de pace.\n\nPromovida pelo Município de Torres Novas, a prova distingue-se pelo forte apoio popular nas artérias iluminadas da cidade, pelo pacote de inscrição acessível (5,00 € nos 10 km, 4,00 € nos 5 km/Caminhada e participação gratuita na Prova Jovem) com t-shirt técnica incluída, e por atribuir prémios monetários até 750,00 € aos cinco primeiros classificados da geral masculina e feminina nos 10 km. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a São Silvestre de Torres Novas 2026?",
+      "answer": "A São Silvestre de Torres Novas 2026 realiza-se no sábado, 19 de dezembro de 2026. O programa começa às 16:00 com a Corrida de 5 km e Caminhada, segue-se a Prova Jovem entre as 17:00 e as 17:55 (Bâmbis às 17:00/17:05, Benjamins às 17:10/17:15, Infantis às 17:20/17:30, Iniciados às 17:40 e Juvenis às 17:55) e a Corrida principal de 10 km parte às 19:00."
+    },
+    {
+      "question": "Qual é o local de partida e de chegada das provas em Torres Novas?",
+      "answer": "A Corrida principal de 10 km e os cinco percursos da Prova Jovem têm partida e chegada na Avenida Dr. João Martins de Azevedo, em Torres Novas. Já a Corrida de 5 km e a Caminhada partem da Avenida Dr. João Martins de Azevedo e terminam no Jardim das Rosas."
+    },
+    {
+      "question": "Qual é o preço de inscrição e qual o prazo limite para participar?",
+      "answer": "As inscrições decorrem até 13 de dezembro de 2026 (ou até atingir o limite máximo de 1.500 inscritos) e têm o valor de 5,00 € para a Corrida de 10 km e 4,00 € para a Corrida de 5 km / Caminhada. A Prova Jovem é gratuita, mas de inscrição prévia obrigatória."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento do kit de atleta e dorsal?",
+      "answer": "O kit do atleta (composto por t-shirt técnica unissexo, dorsal, chip de cronometragem nos 10 km e Prova Jovem, e reforço alimentar) é entregue nas Piscinas Municipais Fernando Cunha na sexta-feira, 18 de dezembro de 2026, das 14:00 às 20:00, e no sábado, dia da prova (19 de dezembro), das 09:00 às 18:30."
+    },
+    {
+      "question": "Qual é o tempo limite, abastecimentos e prémios da Corrida de 10 km?",
+      "answer": "A Corrida de 10 km tem um tempo limite máximo de 1h30 (trânsito restabelecido às 21:15) e conta com abastecimento líquido aos 5 km e na meta. São atribuídos prémios monetários aos 5 primeiros da geral masculina e feminina (750 €, 500 €, 300 €, 200 € e 100 €), troféus aos 3 primeiros da geral e equipas, e medalhas aos 3 primeiros de cada escalão."
+    }
+  ],
   "short_description": "A São Silvestre de Torres Novas 2026 realiza-se a 19 de dezembro em Torres Novas, com 10 km, 5 km, Caminhada e Prova Jovem. Consulta horários e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-sao-silvestre-torres-novas.webp",
   "images": [
@@ -46,6 +68,48 @@
   "results_url": null,
   "regulations_url": "https://cm-torresnovas.pt/images/Desporto/Atividades/SaoSilvestre/2026/Normas_de_Participacao_Corrida_de_Sao_Silvestre_2026.pdf",
   "modified_at": "2026-11-11T07:43:45+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 5 km / Caminhada",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "4,00 €",
+          "after": "2026-09-14",
+          "until": "2026-12-13",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Prova Jovem (Bâmbis a Juvenis)",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Inscrição Obrigatória",
+          "price": "0,00 €",
+          "until": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "Corrida de São Silvestre 10 km",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "5,00 €",
+          "after": "2026-09-14",
+          "until": "2026-12-13",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.4819425,
     "longitude": -8.5395383

@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O Trail Pedra da Ferida 2026 (5ª edição) realiza-se no domingo, 15 de novembro de 2026, na Vila do Espinhal, concelho de Penela (distrito de Coimbra). Situada no coração da Serra do Espinhal e ladeada pelas imponentes serras da Lousã e de Sicó, esta prova convida-te a desafiar trilhos técnicos de montanha rodeados por quedas de água, ribeiros e bosque autóctone. Para planeares a tua gestão de esforço nas subidas mais exigentes, podes recorrer à nossa Calculadora de Pace e explorar mais desafios no guia de Trail Running em Portugal.\n\nCom partidas e meta instaladas na Vila do Espinhal e secretariado no Parque da Quinta da Cerca, o evento dispõe de três desafios circulares: o Trail Curto de 20 km (1000m D+, partida às 09:15), o Mini Trail de 13 km (600m D+, partida às 09:45) e a Caminhada de 10 km (400m D+, partida às 09:50). Ao longo do traçado vais cruzar ex-líbris naturais e históricos da freguesia, incluindo o Calvário do Espinhal, o Rio Simão, a emblemática Cascata da Pedra da Ferida, a Praia Fluvial da Louçainha, a pitoresca Aldeia das Relvas, Pé de Esquio e, no percurso de 20 km, o espaço sereno de São João do Deserto e Pessegueiro.\n\nPromovido e organizado pela Associação Humanitária dos Bombeiros Voluntários de Penela (através do seu Núcleo Cultural), com o apoio da Junta de Freguesia do Espinhal e do Município de Penela, o evento alia a competição desportiva a uma forte missão solidária na angariação de fundos para equipamentos de socorro. O Trail Curto de 20 km integra oficialmente o Circuito Distrital de Trail Running de Coimbra (ADAC), garantindo aos participantes t-shirt técnica, seguro desportivo, prémios finisher e refeição ligeira convívio no final.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Pedra da Ferida 2026?",
+      "answer": "A 5ª edição do Trail Pedra da Ferida realiza-se no domingo, 15 de novembro de 2026, com partidas e meta na Vila do Espinhal, concelho de Penela (distrito de Coimbra). O Trail Curto (20 km) parte às 09:15, o Mini Trail (13 km) às 09:45 e a Caminhada (10 km) às 09:50."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição da prova?",
+      "answer": "Na 1ª fase (até 16 de outubro de 2026), os valores são de 19,00 € no Trail Curto 20 km (17,50 € para atletas ADAC), 16,00 € no Mini Trail 13 km (14,50 € ADAC) e 12,00 € na Caminhada 10 km. Na 2ª fase (até 7 de novembro de 2026), os preços passam para 21,00 € (19,50 € ADAC) nos 20 km, 18,00 € (16,50 € ADAC) nos 13 km e 13,00 € na Caminhada. A inscrição inclui dorsal, t-shirt técnica, seguro, abastecimentos, prémio finisher e refeição ligeira (sopa, bifana e bebida)."
+    },
+    {
+      "question": "Onde e em que horários funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no Parque da Quinta da Cerca, no Espinhal (Penela), no sábado, 14 de novembro de 2026, das 15:00 às 19:00, e no domingo, dia da prova (15 de novembro), das 07:00 às 09:00. É obrigatória a apresentação do Cartão de Cidadão."
+    },
+    {
+      "question": "Qual é o tempo limite e o material obrigatório para os atletas?",
+      "answer": "O Trail Curto de 20 km tem um tempo limite máximo de 5h00 (com barreira horária aos 12 km às 3h30 de prova), enquanto o Mini Trail de 13 km dispõe de 4h00. É obrigatório transportar dorsal visível, telemóvel operacional, apito, manta térmica (mín. 140×200 cm) e copo reutilizável (mín. 12 cl), uma vez que não são fornecidos copos descartáveis nos abastecimentos."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização do Trail Pedra da Ferida?",
+      "answer": "O evento é promovido e organizado pela Associação Humanitária dos Bombeiros Voluntários de Penela, através do seu Núcleo Cultural, com o apoio da Junta de Freguesia do Espinhal e do Município de Penela, revertendo a favor da aquisição de equipamentos de socorro. A prova de 20 km integra o Circuito Distrital de Trail Running de Coimbra (ADAC)."
+    }
+  ],
   "short_description": "O Trail Pedra da Ferida 2026 realiza-se a 15 de novembro no Espinhal, Penela. Corre nos trilhos de 20 km, 13 km ou caminhada de 10 km. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-pedra-da-ferida.webp",
   "images": [
@@ -40,6 +62,68 @@
   "results_url": "https://stopandgo.net/events/trail-pedra-da-ferida-2026",
   "regulations_url": "https://stopandgo.net/storage/events/trail-pedra-da-ferida-2026/regulamento_pt_1787926906.pdf",
   "modified_at": "2026-11-12T06:19:57+00:00",
+  "subevents": [
+    {
+      "name": "Trail Curto 20 km",
+      "date": null,
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "19,00 € (17,50 € ADAC)",
+          "until": "2026-10-16"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "21,00 € (19,50 € ADAC)",
+          "until": "2026-11-07"
+        }
+      ],
+      "schedule_notes": [
+        "1000m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail 13 km",
+      "date": null,
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "16,00 € (14,50 € ADAC)",
+          "until": "2026-10-16"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "18,00 € (16,50 € ADAC)",
+          "until": "2026-11-07"
+        }
+      ],
+      "schedule_notes": [
+        "600m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": null,
+      "time": "09:50",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,00 €",
+          "until": "2026-10-16"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13,00 €",
+          "until": "2026-11-07"
+        }
+      ],
+      "schedule_notes": [
+        "400m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.0127163,
     "longitude": -8.349205699999999

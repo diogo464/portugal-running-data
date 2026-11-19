@@ -7,6 +7,32 @@
   "date_start": "2026-11-08",
   "date_end": "2026-11-08",
   "description": "A EDP Maratona do Porto 2026 (22ª edição) realiza-se no dia 8 de Novembro de 2026 (Domingo), com partida às 08:00 junto ao SEALIFE Porto e chegada triunfal no Queimódromo (Parque da Cidade do Porto). Reconhecida internacionalmente com a chancela World Athletics Label Road Race, a maratona invicta atrai cerca de 15.000 atletas de todo o mundo num percurso plano e rápido que atravessa o Porto, Matosinhos e Vila Nova de Gaia (com passagem pelo tabuleiro inferior da Ponte Luís I e Cais de Gaia).\n\nO programa desportivo engloba a mítica Maratona de 42,195 km (com tempo limite de 6 horas), a veloz corrida EDP 10k (10 km) e a caminhada solidária Mimosa APO 6K (6 km). Com partida conjunta às 08:00 organizada por blocos de ritmo (Elite, Sub-Elite, Grupos A, B e C), os atletas dispõem de 8 pacemakers oficiais (entre as 3h00 e as 4h45), abastecimentos de 5 em 5 km (água Vitalis, isotónico Powerade, géis energéticos Snupe, fruta e doces), guarda-roupa e balneários junto à meta.\n\nA organização é da responsabilidade da Runporto, contando com o apoio institucional das Câmaras Municipais do Porto, Matosinhos e Vila Nova de Gaia e a homologação técnica da Federação Portuguesa de Atletismo, World Athletics e AIMS.\n\nPlaneia os teus ritmos de passagem aos 42,195 km na Tabela de Paces de Corrida e compara todas as datas nacionais e internacionais no Calendário de Maratonas em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde são a partida e a chegada da EDP Maratona do Porto 2026?",
+      "answer": "A prova realiza-se no domingo, 8 de novembro de 2026, com partida conjunta às 08:00 junto ao SEALIFE Porto (via costeira) e chegada no Queimódromo (Parque da Cidade do Porto), a cerca de 400 metros da partida."
+    },
+    {
+      "question": "Quais são as provas disponíveis e que idades mínimas se aplicam?",
+      "answer": "O evento integra a Maratona de 42,195 km (mínimo de 18 anos à data da prova), a corrida cronometrada EDP 10k de 10 km (também exclusiva a atletas com pelo menos 18 anos) e a caminhada/corrida de convívio sem fins competitivos Mimosa APO 6K de 6 km (aberta a todas as idades)."
+    },
+    {
+      "question": "Qual é o tempo limite de cada prova e que pacemakers existem?",
+      "answer": "A Maratona de 42,195 km tem tempo limite máximo de 6 horas (fecho às 14:00, com passagem na Meia Maratona até às 11:04 e ao Km 30 até às 12:27), enquanto a EDP 10k e a Mimosa APO 6K têm limite de 2 horas. Na Maratona existem 8 pacemakers oficiais para os tempos de 3h00, 3h15, 3h30, 3h45, 4h00, 4h15, 4h30 e 4h45."
+    },
+    {
+      "question": "O que incluem os postos de abastecimento ao longo dos 42,195 km?",
+      "answer": "Existem abastecimentos de 5 em 5 km com água Vitalis; bebida isotónica Powerade aos 20, 25, 30 e 35 km; géis energéticos Snupe aos 20, 30 e 35 km; além de banana da Madeira, laranjas, frutos secos, bolsas de fruta, wafers e cerveja Super Bock na meta."
+    },
+    {
+      "question": "Quais são os preços de inscrição, Última Hora na EXPO, VIP e Pasta Party?",
+      "answer": "As inscrições online decorreram até 30 de outubro (42,50 € a 80,00 € na Maratona; 18,00 € a 20,00 € nos 10 km; 10,00 € a 13,00 € nos 6 km; e 250,00 € na Maratona VIP). Nos dias 6 e 7 de novembro, na EXPO Maratona (Alfândega), funcionam apenas inscrições de Última Hora mediante disponibilidade (100,00 € nos 42K, 25,00 € nos 10K e 15,00 € nos 6K). A Pasta Party realiza-se a 7 de novembro (12h00–16h00 na Alfândega, 6 € para atletas e 9 € público) e a gravação de medalha custa 7,50 € na Expo ou 10,00 € na meta."
+    },
+    {
+      "question": "Onde e como levantar o dorsal (próprio ou por terceiros) e qual o prazo de cedência?",
+      "answer": "Os kits de atleta são entregues exclusivamente no Centro de Congressos da Alfândega do Porto na sexta-feira e sábado, 6 e 7 de novembro de 2026, das 10h00 às 19h00 (não há entrega no domingo da prova). O levantamento pelo próprio ou por terceiros requer apenas o Código QR enviado na semana da prova e um documento de identificação. Os pedidos oficiais de cedência de titular (taxa de 5 €) ou alteração de distância encerraram a 8 de outubro de 2026."
+    }
+  ],
   "short_description": "A EDP Maratona do Porto 2026 realiza-se a 8 de Novembro no Porto. Provas de 42 km, 10 km e 6 km à beira-mar e rio. Consulta o percurso e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-maratona-porto-2026.webp",
   "images": [
@@ -46,6 +72,97 @@
   "results_url": "https://www.portugalrunning.com/resultados-maratona-porto-2026/",
   "regulations_url": "https://www.maratonadoporto.com/pt/regulamento-2026/",
   "modified_at": "2026-11-13T23:30:58+00:00",
+  "subevents": [
+    {
+      "name": "EDP Maratona do Porto (42,195 km)",
+      "date": "2026-11-08",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Promoção de Natal",
+          "price": "42.50 € (31/12/2025)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Até 31 de Março",
+          "price": "65.00 €",
+          "until": "2026-03-31"
+        },
+        {
+          "name": "Até 31 de Agosto",
+          "price": "70.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Até 30 de Outubro (Online)",
+          "price": "80.00 € (30/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Última Hora (EXPO)",
+          "price": "100.00 € (06 e 07/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Maratona VIP",
+          "price": "250.00 € (30/10/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "EDP 10k / Family Race (10 km)",
+      "date": "2026-11-08",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Até 31 de Agosto",
+          "price": "18.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Até 30 de Outubro (Online)",
+          "price": "20.00 € (30/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Última Hora (EXPO)",
+          "price": "25.00 € (06 e 07/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mimosa APO 6K / Fun Race (6 km)",
+      "date": "2026-11-08",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Até 31 de Agosto",
+          "price": "10.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Até 30 de Outubro (Online)",
+          "price": "13.00 € (30/10/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Última Hora (EXPO)",
+          "price": "15.00 € (06 e 07/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.1686752,
     "longitude": -8.6874729

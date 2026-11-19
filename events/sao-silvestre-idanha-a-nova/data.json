@@ -7,6 +7,28 @@
   "date_start": "2026-12-05",
   "date_end": "2026-12-05",
   "description": "A São Silvestre de Idanha-a-Nova 2026 (11ª edição) realiza-se no dia 5 de Dezembro de 2026 (Sábado), iluminando as artérias de Idanha-a-Nova, no distrito de Castelo Branco. Com epicentro de partida e chegada instalado em frente à ESGIN (Escola Superior de Gestão de Idanha-a-Nova), o evento arranca às 18:00 com os escalões jovens da São Silvestre da Pequenada e culmina às 19:00 com o tiro de partida para a prova rainha de 10 km e para a caminhada de 5 km.\n\nEm plena região histórica da Beira Baixa e no território do Geopark Naturtejo e da Cidade Criativa da Música da UNESCO, vais encontrar um novo traçado urbano rápido e festivo. O programa integra a Corrida Principal de 10 km (destinada a juniores, seniores e veteranos, com cronometragem por chip e Meta Volante Alberto Chaiça), a Caminhada / Corrida Não Competitiva de 5 km e quatro provas dedicadas aos mais novos: Benjamins (700 m), Infantis (2 km), Iniciados (3,5 km) e Juvenis (5 km).\n\nOrganizada pelo histórico Club União Idanhense, em parceria com a Câmara Municipal de Idanha-a-Nova, a União de Freguesias de Idanha-a-Nova e Alcafozes e o ajuizamento técnico da Associação de Atletismo de Castelo Branco, a prova distingue-se pelo convívio pós-meta na Tenda da Feira Raiana, onde todos os participantes têm direito a jersey/t-shirt, medalha finisher metálica e à tradicional Sopa da Matança, além de prémios monetários para o Top 10 absoluto e para as três melhores equipas. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a São Silvestre de Idanha-a-Nova 2026?",
+      "answer": "A 11ª São Silvestre de Idanha-a-Nova realiza-se no sábado, 5 de dezembro de 2026, com partida e chegada em frente à ESGIN (Escola Superior de Gestão de Idanha-a-Nova). As provas da São Silvestre da Pequenada arrancam às 18:00 (Benjamins 700 m), 18:10 (Infantis 2 km), 18:30 (Iniciados 3,5 km) e 18:55 (Juvenis 5 km), enquanto a Corrida Principal de 10 km e a Caminhada de 5 km partem às 19:00."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição na São Silvestre de Idanha-a-Nova 2026?",
+      "answer": "As inscrições decorrem até às 23:59 do dia 29 de novembro de 2026, divididas em duas fases: na 1ª fase (6 de outubro a 14 de novembro), a Corrida 10 km custa 12€ e os escalões Infantis/Iniciados/Juvenis custam 7€; na 2ª fase (14 a 30 de novembro), a Corrida 10 km passa a 15€ e os escalões jovens a 10€. A Caminhada de 5 km tem o valor único de 10€ e o escalão Benjamins (até 11 anos) é gratuito."
+    },
+    {
+      "question": "Onde funciona o secretariado para levantamento de dorsais e onde são os banhos?",
+      "answer": "O secretariado da prova funciona no Recinto da Feira Raiana no próprio dia do evento (sábado, 5 de dezembro de 2026), entre as 14:00 e as 18:00. Os banhos para os atletas estão disponíveis no Pavilhão Municipal de Idanha-a-Nova e a entrega de prémios decorre às 20:30 na Tenda da Feira Raiana."
+    },
+    {
+      "question": "O que inclui o kit de atleta da São Silvestre de Idanha-a-Nova 2026?",
+      "answer": "Na Corrida de 10 km, o kit de atleta inclui jersey técnico, medalha finisher metálica, dorsal personalizado com chip, seguro desportivo e a tradicional Sopa da Matança com bebida no final. Na Caminhada de 5 km, o kit inclui t-shirt alusiva, dorsal personalizado, Sopa da Matança e bebida."
+    },
+    {
+      "question": "Existem prémios monetários e coletivos na São Silvestre de Idanha-a-Nova?",
+      "answer": "Sim, a organização do Club União Idanhense atribui prémios monetários aos 10 primeiros classificados absolutos masculinos e femininos (300€ ao 1º, 200€ ao 2º, 100€ ao 3º, 80€ ao 4º, 60€ ao 5º e 50€ do 6º ao 10º), às 3 melhores equipas masculinas e femininas (200€, 150€ e 100€), 100€ aos melhores atletas do concelho (M/F) e 100€ na Meta Volante Alberto Chaiça (M/F)."
+    }
+  ],
   "short_description": "A São Silvestre de Idanha-a-Nova 2026 corre-se a 5 de dezembro às 19h00: corrida 10 km, caminhada 5 km e Pequenada. Consulta o regulamento e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-idanha-a-nova.webp",
   "images": [
@@ -46,6 +68,116 @@
   "results_url": null,
   "regulations_url": "https://waitastart.com/wp-content/uploads/eventos/74422/regulamento-20261020090605-194656.pdf",
   "modified_at": "2026-11-11T07:41:49+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 10 km (Juniores, Seniores e Veteranos)",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "after": "2026-10-06",
+          "until": "2026-11-14",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "after": "2026-11-14",
+          "until": "2026-11-29",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada / Corrida Não Competitiva 5 km",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "10.00 €",
+          "until": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "name": "São Silvestre da Pequenada – Juvenis (5 km)",
+      "date": "2026-12-05",
+      "time": "18:55",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "7.00 €",
+          "after": "2026-10-06",
+          "until": "2026-11-14",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "after": "2026-11-14",
+          "until": "2026-11-29",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "São Silvestre da Pequenada – Iniciados (3,5 km)",
+      "date": "2026-12-05",
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "7.00 €",
+          "after": "2026-10-06",
+          "until": "2026-11-14",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "after": "2026-11-14",
+          "until": "2026-11-29",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "São Silvestre da Pequenada – Infantis (2 km)",
+      "date": "2026-12-05",
+      "time": "18:10",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "7.00 €",
+          "after": "2026-10-06",
+          "until": "2026-11-14",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "after": "2026-11-14",
+          "until": "2026-11-29",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "São Silvestre da Pequenada – Benjamins (700 m)",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0.00 €",
+          "until": "2026-11-29"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.9223483,
     "longitude": -7.241182599999999

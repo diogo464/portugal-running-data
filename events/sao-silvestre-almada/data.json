@@ -7,6 +7,28 @@
   "date_start": "2026-12-12",
   "date_end": "2026-12-12",
   "description": "O X São Silvestre Almada 2026 (10ª edição da São Silvestre de Almada) realiza-se no dia 12 de dezembro de 2026 (sábado), ao cair da noite, com partidas e chegadas centradas na emblemática Praça São João Batista, em pleno centro de Almada, distrito de Setúbal. O evento abre às 17:30 com a Corrida dos Pequenotes (destinada aos escalões de Bambis e Benjamins), seguindo-se às 18:00 o tiro de partida para a corrida principal de 10 km e, logo a seguir, para a prova de 5 km (a correr ou a caminhar).\n\nAmbos os traçados principais são circulares e decorrem com trânsito automóvel integralmente cortado durante um tempo limite máximo de 2 horas. O percurso de 10 km (aberto a maiores de 18 anos) e o de 5 km (aberto a partir de Juvenis, 16 anos) percorrem artérias históricas e panorâmicas da cidade — incluindo a Avenida Dom Nuno Álvares Pereira, a Avenida do Cristo Rei, a Rua dos Moinhos, o Pragal (nos 10 km), a Rua Capitão Leitão e a Rua da Sociedade Incrível Almadense — até ao regresso à meta na Praça São João Batista, contando com cronometragem eletrónica MyLaps e abastecimento líquido e sólido aos 5 km e na chegada.\n\nOrganizada pelo Clube de Atletismo Amigos do Parque da Paz e pela Associação Desportiva O Mundo da Corrida, com o apoio da Câmara Municipal de Almada e das Juntas de Freguesia do concelho, a prova é limitada a 1500 participantes. Todos os inscritos recebem t-shirt técnica e troféu alusivo à prova, funcionando o secretariado para levantamento de dorsais no Almada Forum (sexta-feira, 11 de dezembro, das 14:30 às 20:00) e na Oficina da Cultura em Almada (no dia da prova, das 10:30 às 18:00). Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a X São Silvestre de Almada 2026?",
+      "answer": "A X São Silvestre de Almada realiza-se no sábado, 12 de dezembro de 2026, com partidas e chegadas na Praça São João Batista, em Almada (distrito de Setúbal). A Corrida dos Pequenotes parte às 17:30 e a Corrida de 10 km, a prova de 5 km e a Caminhada partem às 18:00."
+    },
+    {
+      "question": "Quais são os percursos e o tempo limite da prova?",
+      "answer": "Os percursos de 10 km e 5 km são circulares e passam por artérias emblemáticas de Almada, como a Av. Dom Nuno Álvares Pereira, Av. do Cristo Rei, Rua dos Moinhos, Pragal (nos 10 km), Rua Capitão Leitão e Rua da Sociedade Incrível Almadense. O trânsito está cortado e o tempo limite máximo é de 2 horas."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "As inscrições estão limitadas a 1500 participantes e encerram a 8 de dezembro: na Corrida de 10 km custam 14,00 € (1 de agosto a 30 de setembro), 15,00 € (1 de outubro a 30 de novembro) e 16,00 € (1 a 8 de dezembro); a prova de 5 km (correr ou caminhar) tem valor único de 12,00 €; e a Corrida dos Pequenotes custa 7,00 €."
+    },
+    {
+      "question": "Quais são as idades mínimas de participação em cada distância?",
+      "answer": "A Corrida de 10 km é reservada a atletas com mais de 18 anos, enquanto a prova de 5 km permite a participação a partir do escalão de Juvenis (16 e 17 anos). A Corrida dos Pequenotes (17:30) destina-se a Bambis dos 5 aos 6 anos (200 metros) e a Benjamins A e B dos 7 aos 11 anos (300 metros)."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para entrega de dorsais?",
+      "answer": "Os dorsais são entregues na sexta-feira, 11 de dezembro, no Almada Forum (junto ao Apoio ao Cliente), das 14:30 às 20:00, e no dia da prova (sábado, 12 de dezembro), na Oficina da Cultura em Almada, das 10:30 às 18:00. A inscrição inclui t-shirt técnica, troféu relativo à prova, chip MyLaps e abastecimento aos 5 km e na meta."
+    }
+  ],
   "short_description": "A X São Silvestre de Almada 2026 realiza-se a 12 de dezembro na Praça São João Batista, Almada. Corrida de 10 km, 5 km e Pequenotes. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-almada.webp",
   "images": [
@@ -46,6 +68,72 @@
   "results_url": null,
   "regulations_url": "https://saosilvestrealmada.com/index.php?option=com_content&view=article&layout=edit&id=39",
   "modified_at": "2026-11-11T07:42:45+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 10 Km",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "14,00 €",
+          "after": "2026-08-01",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,00 €",
+          "after": "2026-10-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "16,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2 horas",
+        "💧 Abastecimentos: 5 km e meta (líquidos e sólidos)"
+      ]
+    },
+    {
+      "name": "Corrida e Caminhada 5 Km",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "12,00 €",
+          "after": "2026-08-01",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2 horas",
+        "💧 Abastecimentos: Meta (líquidos e sólidos)"
+      ]
+    },
+    {
+      "name": "Corrida dos Pequenotes (200 m / 300 m)",
+      "date": "2026-12-12",
+      "time": "17:30",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "7,00 €",
+          "after": "2026-08-01",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.6801945,
     "longitude": -9.1561382

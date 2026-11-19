@@ -1,0 +1,115 @@
+{
+  "id": 50671,
+  "slug": "grande-premio-caldas-de-sao-jorge",
+  "url": "https://www.portugalrunning.com/eventos/grande-premio-caldas-de-sao-jorge/",
+  "title": "Grande Prémio Caldas de São Jorge 2026",
+  "date": "2026-09-20",
+  "date_start": "2026-09-20",
+  "date_end": null,
+  "description": "O Grande Prémio Caldas de São Jorge 2026 (22ª edição) realiza-se no domingo, 20 de setembro de 2026, junto ao emblemático Parque das Termas de Caldas de São Jorge, concelho de Santa Maria da Feira, distrito de Aveiro. Organizado pelo Caldas de São Jorge Sport Clube com o apoio da Câmara Municipal de Santa Maria da Feira e cronometragem eletrónica, o evento é uma das mais consagradas festas do atletismo regional.\n\nCom o apadrinhamento histórico de lendas do atletismo como Aurora Cunha e Bernardo Rocha, a jornada desportiva arranca às 09:15 com as provas dos escalões jovens (Benjamins a Juvenis), seguindo-se a Caminhada para Todos de 4,5 km às 10:20 e o tiro de partida da competitiva Prova Principal de 8,3 km às 11:00.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Grande Prémio Caldas de São Jorge 2026?",
+      "answer": "O evento realiza-se no dia 20 de setembro de 2026 (Domingo), junto ao Parque das Termas de Caldas de São Jorge, em Santa Maria da Feira."
+    },
+    {
+      "question": "Quais são as distâncias e horários das provas?",
+      "answer": "O programa conta com provas jovens a partir das 09:15, Caminhada de 4,5 km às 10:20 e Prova Principal de 8,3 km às 11:00."
+    },
+    {
+      "question": "Quem são os padrinhos oficiais desta 22ª edição?",
+      "answer": "A prova conta com o prestígio e apadrinhamento dos consagrados atletas Aurora Cunha e Bernardo Rocha."
+    },
+    {
+      "question": "Qual é o tipo de percurso da prova principal?",
+      "answer": "O percurso de 8,3 km é totalmente em asfalto, desenhado pelas artérias da vila e zona envolvente ao complexo termal."
+    },
+    {
+      "question": "Como posso acompanhar os tempos e classificações oficiais?",
+      "answer": "As classificações finais e os tempos por escalão são disponibilizados em direto pela plataforma Lap2Go logo após o fecho da meta no Parque das Termas."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Grande Prémio Caldas de São Jorge 2026, realizada a 20 de setembro de 2026.",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-grande-premio-caldas-de-sao-jorge-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-grande-premio-caldas-de-sao-jorge-1.webp"
+  ],
+  "categories": [
+    "kids",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corridas-inferior-10",
+    "kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Caldas de São Jorge Sport Clube / CM Santa Maria da Feira / Lap2Go",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Caldas de São Jorge, Santa Maria da Feira",
+    "street_address": null,
+    "locality": "Santa Maria da Feira",
+    "region": "Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/caldas-sjorge-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/caldas-sjorge-2026",
+  "regulations_url": "https://lap2go.com/pt/event/caldas-sjorge-2026/regulamento.html",
+  "modified_at": "2026-10-19T11:06:14+00:00",
+  "subevents": [
+    {
+      "name": "Prova Principal 8,3 km",
+      "date": "2026-09-20",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8.00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "11.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "15.00 €",
+          "until": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada para Todos 4,5 km",
+      "date": "2026-09-20",
+      "time": "10:20",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "5.00 €",
+          "until": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "name": "Provas Jovens (Kids)",
+      "date": "2026-09-20",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Gratuito",
+          "price": "0.00 €",
+          "until": "2026-09-15"
+        }
+      ]
+    }
+  ]
+}

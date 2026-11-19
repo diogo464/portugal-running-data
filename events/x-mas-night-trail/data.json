@@ -7,6 +7,28 @@
   "date_start": "2026-12-05",
   "date_end": "2026-12-05",
   "description": "O 14º X-mas Night Trail 2026 realiza-se no dia 5 de Dezembro de 2026 (Sábado), com partida agendada para as 16:00 no Soutocico e meta no centro de Leiria, distrito de Leiria. Esta conceituada competição noturna reúne atletas e caminheiros num percurso desafiante e festivo que celebra o espírito desportivo da época natalícia.\n\nO programa oficial contempla as distâncias de Trail Sprint (19 km), Mini Trail (12 km) e uma Caminhada de 10 km, ligando o Soutocico ao emblemático Jardim Camões e Posto de Turismo em Leiria. A organização assegura postos de abastecimento, balneários no Estádio Municipal de Leiria, cronometragem eletrónica e medalha exclusiva a todos os finalistas.\n\nA realização está a cargo dos Liz Runners – Associação Desporto, Cultura e Recreio, em estreita colaboração com a Câmara Municipal de Leiria, garantindo rigor logístico, segurança no percurso e um ambiente de grande confraternização.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 14º X-mas Night Trail 2026?",
+      "answer": "O evento realiza-se no dia 5 de Dezembro de 2026 (Sábado) com partida às 16:00 no Soutocico e chegada junto ao Posto de Turismo e Jardim Camões em Leiria."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no 14º X-mas Night Trail 2026?",
+      "answer": "O programa inclui o Trail Sprint (19 km), o Mini Trail (12 km) e a Caminhada (10 km)."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial em https://www.recordepessoal.pt/evento/14x-masnighttrail."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A organização técnica e logística está a cargo dos Liz Runners – Associação Desporto, Cultura e Recreio, com o apoio do Município de Leiria."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento oficial detalhado e informações de percurso podem ser consultados através da ligação oficial de regulamento indicada nesta página."
+    }
+  ],
   "short_description": "O 14º X-mas Night Trail 2026 realiza-se a 5 de Dezembro em Leiria. Consulta percursos de 19 km, 12 km e 10 km, horários e garante o teu dorsal oficial online!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-x-mas-night-trail.webp",
   "images": [
@@ -40,6 +62,26 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/file/d/1ZbwTq-DuURL2JpaMXVjO3Ql-v0KHmtvW/view?usp=sharing",
   "modified_at": "2026-11-11T07:41:55+00:00",
+  "subevents": [
+    {
+      "name": "Trail Sprint 19 km",
+      "date": "2026-12-05",
+      "time": "16:00",
+      "pricing": []
+    },
+    {
+      "name": "Mini Trail 12 km",
+      "date": "2026-12-05",
+      "time": "16:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-12-05",
+      "time": "16:00",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 39.6999395,
     "longitude": -8.7415232

@@ -7,6 +7,32 @@
   "date_start": "2026-11-29",
   "date_end": "2026-11-29",
   "description": "O OCR Sobral Challenge 2026 realiza-se no dia 29 de novembro de 2026 (Domingo), com início e meta na Praça Dr. Eugénio Dias, no centro histórico de Sobral de Monte Agraço (distrito de Lisboa). Organizada pela FPOCR – Federação Portuguesa de Corridas de Obstáculos com o apoio da Câmara Municipal e cronometragem oficial, a competição pontua oficialmente para a Liga OCR Portugal.\n\nO desafio principal desenrola-se ao longo de 10 km com mais de 20 obstáculos exigentes (muros, suspensões em barras e argolas, carregamento de pesos, valas de lama, passagens de água e rampas), testando a agilidade, força e superação dos atletas. A prova divide-se nas vagas competitivas Liga Elite e Liga Competitive (desde 21,00 €), na vaga lúdica Open (26,00 €) e na corrida Kids gratuita. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o OCR Sobral Challenge 2026?",
+      "answer": "O evento decorre no domingo, 29 de novembro de 2026, com secretariado, partidas e chegadas instalados na Praça Dr. Eugénio Dias, no centro de Sobral de Monte Agraço."
+    },
+    {
+      "question": "Qual é a distância do percurso e quantos obstáculos inclui?",
+      "answer": "O trajeto principal tem aproximadamente 10 km de extensão e integra mais de 20 obstáculos técnicos (estruturas de suspensão, muros verticais e invertidos, valas de lama, poços de água e transporte de cargas)."
+    },
+    {
+      "question": "Quais são as diferenças entre as vagas Elite, Competitive e Open?",
+      "answer": "As vagas Elite e Competitive regem-se pelas normas estritas da FPOCR e atribuem pontos para o ranking nacional, sendo obrigatória a superação dos obstáculos com sistema de pulseiras. A vaga Open destina-se a atletas amadores e grupos com auxílio mútuo e penalizações alternativas."
+    },
+    {
+      "question": "Quais os valores de inscrição e fases de pagamento?",
+      "answer": "As inscrições iniciam-se nos 21,00 € para Elite e Competitive (26,00 € na 2ª fase) e 26,00 € para a vaga Open (31,00 € na 2ª fase). A prova Kids FPOCR é gratuita. As inscrições oficiais são efetuadas online através da plataforma oficial do evento."
+    },
+    {
+      "question": "O que inclui a taxa de inscrição dos atletas?",
+      "answer": "Inclui dorsal oficial, chip de cronometragem eletrónica, seguro de acidentes pessoais, abastecimentos líquidos e sólidos de percurso/meta, medalha de finalista alusiva ao evento e acesso a banhos."
+    },
+    {
+      "question": "Crianças e jovens podem participar no evento?",
+      "answer": "Sim, a vaga Kids FPOCR foi desenhada especialmente para crianças com obstáculos seguros e lúdicos, promovendo a iniciação desportiva às corridas de obstáculos de forma 100% gratuita."
+    }
+  ],
   "short_description": "O OCR Sobral Challenge 2026 realiza-se a 29 de novembro em Sobral de Monte Agraço, com 10 km (+20 obstáculos), Elite, Open e Kids. Garante a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-ocr-sobral-challenge-1.webp",
   "images": [
@@ -39,6 +65,78 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/ocr-sobral-challenge-2026/regulamento_pt_1785871256.pdf",
   "modified_at": "2026-11-11T07:41:11+00:00",
+  "subevents": [
+    {
+      "name": "Liga OCR Portugal – Elite",
+      "date": "2026-11-29",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "21,00 € (04/05/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "26,00 € (29/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Liga OCR Portugal – Competitive",
+      "date": "2026-11-29",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "21,00 € (04/05/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "26,00 € (29/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Vaga Open (Lazer / Equipas)",
+      "date": "2026-11-29",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "26,00 € (04/05/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "31,00 € (29/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Vaga Kids FPOCR",
+      "date": "2026-11-29",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Gratuito",
+          "price": "0,00 € (29/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.0182643,
     "longitude": -9.1513643

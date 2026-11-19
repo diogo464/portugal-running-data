@@ -7,6 +7,28 @@
   "date_start": "2027-01-10",
   "date_end": "2027-01-10",
   "description": "O Trilho de S. Tomé 2027 (13ª edição) realiza-se no dia 10 de Janeiro de 2027 (Domingo), com partida às 09:30 junto às instalações da Helenos, S.A., em Ferreira-a-Nova, no concelho da Figueira da Foz, distrito de Coimbra. O evento é organizado pelo Grupo Desportivo Ferreirense, em parceria com o Município da Figueira da Foz e a Junta de Freguesia de Ferreira-a-Nova, contando com homologação da Federação Portuguesa de Atletismo (Certificado n.º 725).\n\nO programa desportivo integra três vertentes com chegada junto à Junta de Freguesia e à Associação Cultural, Recreativa e Desportiva de Ferreira-a-Nova: o Trail Curto / Sprint K20 (20 km, 400 m D+) com partida às 09:30 — integrado no Circuito Nacional de Trail Sprint da FPA e no Circuito Distrital de Trail Curto da ADAC —, o Mini Trail K12 (12 km, 197 m D+) com partida às 10:15, e a Caminhada (12 km, 197 m D+) com partida às 09:30, percorrendo trilhos de terra batida, single tracks, aceiros e estradões da Mata Nacional de Foja e Liceia.\n\nAs inscrições incluem dorsal com chip, seguro desportivo, abastecimentos líquidos e sólidos (em regime de autossuficiência de recipiente), banhos na piscina da Junta de Freguesia e almoço convívio completo (sopa, bifana, arroz doce e bebida). Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trilho de S. Tomé 2027?",
+      "answer": "A 13ª edição do Trilho de S. Tomé realiza-se no dia 10 de Janeiro de 2027 (Domingo), em Ferreira-a-Nova, concelho da Figueira da Foz (Coimbra). A partida tem lugar junto às instalações da Helenos, S.A. (às 09:30 para o Trail K20 e Caminhada, e às 10:15 para o Mini Trail K12) e a meta situa-se junto à Junta de Freguesia de Ferreira-a-Nova."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e tempos limite de cada prova?",
+      "answer": "O evento dispõe de três percursos: Trail K20 com 20 km e 400 m D+ (tempo limite de 4h00), Mini Trail K12 com 12 km e 197 m D+ (tempo limite de 2h30) e Caminhada com 12 km e 197 m D+. O Trail K20 é homologado pela FPA e pontua para o Circuito Nacional de Trail Sprint da FPA e para o Circuito Distrital de Trail Curto da ADAC."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição?",
+      "answer": "Na 1ª fase (até 27 de dezembro de 2026), o Trail K20 custa 18,50€ (17,00€ para federados ADAC), o Mini Trail K12 custa 15,00€ e a Caminhada 12,00€. Na 2ª fase (de 28 de dezembro de 2026 a 5 de janeiro de 2027), os valores passam para 20,00€ (18,50€ federados ADAC) no Trail K20, 16,50€ no Mini Trail K12 e 13,50€ na Caminhada. Todas as inscrições incluem almoço convívio completo."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona na Junta de Freguesia de Ferreira-a-Nova no sábado, 9 de janeiro de 2027, das 19:00 às 21:00, e no domingo, dia da prova (10 de janeiro de 2027), a partir das 08:00."
+    },
+    {
+      "question": "Qual é o material obrigatório e onde estão localizados os abastecimentos?",
+      "answer": "Todos os participantes devem transportar dorsal visível, reservatório de líquidos com capacidade mínima de 500 ml, apito e telemóvel operacional (sendo recomendados manta térmica e corta-vento). O Trail K20 conta com abastecimentos aos 7 km (Liceia), 14 km (Fonte da Mata) e na meta; o Mini Trail K12 e a Caminhada têm abastecimento aos 7 km e na meta. Não são fornecidos copos descartáveis nos postos."
+    }
+  ],
   "short_description": "O XIII Trilho de S. Tomé 2027 realiza-se a 10 de janeiro em Ferreira-a-Nova, Figueira da Foz. Provas de Trail 20 km, Mini Trail 12 km e Caminhada 12 km.",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/trilho-de-s-tome-2027.webp",
   "images": [
@@ -44,6 +66,71 @@
   "results_url": null,
   "regulations_url": "https://www.runmanager.net/Files/120261031_173128_20270110TrilhoDeSTomeFerreiraANovaFigueiraDaFoz.pdf",
   "modified_at": "2026-11-11T07:45:20+00:00",
+  "subevents": [
+    {
+      "name": "Trail Curto / Sprint K20 (20 km)",
+      "date": "2027-01-10",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "18,50€ (Federados ADAC: 17,00€) — c/ almoço",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "20,00€ (Federados ADAC: 18,50€) — c/ almoço",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 4h00"
+      ]
+    },
+    {
+      "name": "Mini Trail K12 (12 km)",
+      "date": "2027-01-10",
+      "time": "10:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "15,00€ — c/ almoço",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "16,50€ — c/ almoço",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h30"
+      ]
+    },
+    {
+      "name": "Caminhada K12 (12 km)",
+      "date": "2027-01-10",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,00€ — c/ almoço",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13,50€ — c/ almoço",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.2370749,
     "longitude": -8.7385165

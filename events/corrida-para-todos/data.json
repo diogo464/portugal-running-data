@@ -1,0 +1,106 @@
+{
+  "id": 54303,
+  "slug": "corrida-para-todos",
+  "url": "https://www.portugalrunning.com/eventos/corrida-para-todos/",
+  "title": "Corrida para Todos 2026",
+  "date": "2026-09-27",
+  "date_start": "2026-09-27",
+  "date_end": null,
+  "description": "A Corrida para Todos 2026 (2ª edição) realiza-se no domingo, 27 de Setembro de 2026, em São Brás de Alportel, no Algarve. Organizada com grande carinho pelo Grupo de Desporto Adaptado do CMR Sul e pela Associação Elo de Mudança, em parceria com o Município de São Brás de Alportel, a iniciativa celebra a inclusão plena e a solidariedade através do desporto.\n\nCom epicentro nas instalações do Centro de Medicina de Reabilitação do Sul (CMR Sul), o programa desportivo integra as provas de Corrida 10 km (novidade deste ano com duas voltas ao circuito de 5 km, com partida às 09:15), a Corrida de 5 km (09:20) e uma acessível Caminhada Inclusiva de 2 km (09:20) até ao Café Manta, desenhada para atletas com e sem incapacidade de todas as idades.\n\nO evento privilegia a confraternização e a superação pessoal, dispondo de cronometragem para registo individual de tempos. A totalidade da receita líquida das inscrições reverte a 100% a favor da aquisição de equipamento desportivo adaptado para os utentes e atletas do CMR Sul.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida para Todos 2026?",
+      "answer": "O evento realiza-se no domingo, 27 de Setembro de 2026, com ponto de encontro, partida e chegada no Centro de Medicina de Reabilitação do Sul (CMR Sul), em São Brás de Alportel."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O programa inclui a Corrida de 10 km com partida às 09:15, a Corrida de 5 km às 09:20 e a Caminhada Inclusiva de 2 km às 09:20."
+    },
+    {
+      "question": "Como funciona a entrega dos kits de participação?",
+      "answer": "Os kits podem ser levantados na sexta-feira, 25 de setembro, das 09h00 às 16h00 na portaria do CMR Sul, ou no próprio domingo da prova, entre as 08h30 e as 09h00."
+    },
+    {
+      "question": "A quem se destina o valor angariado nas inscrições?",
+      "answer": "A totalidade da receita líquida reverte a 100% para o Grupo de Desporto Adaptado do CMR Sul, através da Associação Elo de Mudança, para a aquisição de material desportivo adaptado."
+    },
+    {
+      "question": "Qual é o valor da inscrição e quem tem isenção?",
+      "answer": "A inscrição tem o valor solidário de 5,00 €, sendo gratuita para crianças até aos 12 anos e para todos os doentes internados no CMR Sul."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da Corrida para Todos 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-para-todos.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-para-todos.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Grupo de Desporto Adaptado do CMR Sul e Associação Elo de Mudança",
+  "organizer_slugs": [],
+  "location": {
+    "name": "São Brás de Alportel, Faro",
+    "street_address": null,
+    "locality": "São Brás de Alportel, Faro",
+    "region": "São Brás de Alportel, Faro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/2-corrida-para-todos",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/2-corrida-para-todos",
+  "regulations_url": "https://assets.acorrer.pt/media/9722/6a5e3c100b2e8_Regulamento.pdf",
+  "modified_at": "2026-10-19T11:08:22+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-09-27",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Geral Solidária",
+          "price": "5.00 €",
+          "until": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "name": "Corrida 5 km",
+      "date": "2026-09-27",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "Geral Solidária",
+          "price": "5.00 €",
+          "until": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Inclusiva 2 km",
+      "date": "2026-09-27",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "Geral Solidária",
+          "price": "5.00 € (até 22/09 (gratuito até 12 anos))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

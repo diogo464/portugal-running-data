@@ -1,0 +1,125 @@
+{
+  "id": 51582,
+  "slug": "trail-do-chapeleiro",
+  "url": "https://www.portugalrunning.com/eventos/trail-do-chapeleiro/",
+  "title": "Trail do Chapeleiro 2026",
+  "date": "2026-09-06",
+  "date_start": "2026-09-06",
+  "date_end": null,
+  "description": "O Trail do Chapeleiro 2026 (4ª edição) realiza-se a 6 de setembro de 2026 em São João da Madeira, a emblemática capital da chapelaria portuguesa. O evento tem como cenário de partida e chegada o idílico Parque Urbano do Rio Ul, conduzindo os participantes por trilhos arborizados, zonas ribeirinhas e passagens limítrofes dos concelhos de Santa Maria da Feira e Oliveira de Azeméis.\n\nO programa desportivo apresenta o Trail de 13 km cronometrado por chip eletrónico, uma Caminhada de 7 km para toda a família e o Trail Kids dedicado aos mais jovens. Todos os atletas contam com abastecimentos ao longo do percurso, medalha finisher comemorativa, balneários no Pavilhão das Travessas e o icónico prémio especial para os vencedores: um verdadeiro chapéu Fernando Pessoa.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida do Trail do Chapeleiro 2026?",
+      "answer": "O evento realiza-se no domingo, 6 de setembro de 2026, com partida e chegada no Parque Urbano do Rio Ul, em São João da Madeira."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O Trail Kids arranca às 08h45, o Trail 13 km tem partida às 09h00 e a Caminhada de 7 km inicia-se logo de seguida às 09h05."
+    },
+    {
+      "question": "Onde posso levantar o dorsal e o kit de participante?",
+      "answer": "O secretariado funciona no sábado, 5 de setembro (14h00-19h00, em local a anunciar), e no domingo da prova entre as 07h00 e as 08h30 no Parque Urbano do Rio Ul."
+    },
+    {
+      "question": "Existem balneários para banhos no final da prova?",
+      "answer": "Sim, a organização disponibiliza balneários com banhos quentes no Pavilhão das Travessas para todos os atletas participantes."
+    },
+    {
+      "question": "Como posso garantir a minha inscrição oficial?",
+      "answer": "As inscrições são realizadas de forma segura através da plataforma Lap2Go, com hiperligação direta disponível no portal Portugal Running."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações do Trail do Chapeleiro 2026. Vê os tempos dos atletas e o resumo da prova realizada a 2026-09-06!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-do-chapeleiro-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-do-chapeleiro-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Comissão Organizadora Trail do Chapeleiro",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Parque Urbano do Rio Ul, São João da Madeira",
+    "street_address": null,
+    "locality": "São João da Madeira",
+    "region": "Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/trail-do-chapeleiro-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/trail-do-chapeleiro-2026",
+  "regulations_url": null,
+  "modified_at": "2026-09-06T17:46:50+00:00",
+  "subevents": [
+    {
+      "name": "Trail 13 km",
+      "date": "2026-09-06",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13.00 €",
+          "after": "2026-08-01",
+          "until": "2026-08-24",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "14.00 €",
+          "after": "2026-08-25",
+          "until": "2026-09-06",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 7 km",
+      "date": "2026-09-06",
+      "time": "09:05",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "6.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2 e 3",
+          "price": "7.00 €",
+          "after": "2026-08-01",
+          "until": "2026-09-06",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids",
+      "date": "2026-09-06",
+      "time": "08:45",
+      "pricing": [
+        {
+          "name": null,
+          "price": "2.00 € a 3.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

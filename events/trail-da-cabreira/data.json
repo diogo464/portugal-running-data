@@ -1,0 +1,104 @@
+{
+  "id": 59211,
+  "slug": "trail-da-cabreira",
+  "url": "https://www.portugalrunning.com/eventos/trail-da-cabreira/",
+  "title": "Trail da Cabreira 2026",
+  "date": "2026-10-10",
+  "date_start": "2026-10-10",
+  "date_end": null,
+  "description": "O Trail da Cabreira 2026 realiza-se no sábado, 10 de Outubro de 2026, no concelho montanhoso de Vieira do Minho, distrito de Braga. Organizado pelo Município de Vieira do Minho, o evento desportivo convida os amantes da natureza e do trail running a desafiar os relevos imponentes e os trilhos ancestrais da magnífica Serra da Cabreira.\n\nCom concentração e partidas no centro de Vieira do Minho, o programa integra o Trail Longo (28 km) com partida às 09h00, o Trail Curto (14 km) às 09h10 e a Caminhada às 09h20. O percurso percorre florestas autóctones, linhas de água cristalinas e cumeadas panorâmicas sobre o Minho e o Gerês, com cronometragem eletrónica, reforços energéticos e troféus para os melhores classificados.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail da Cabreira 2026?",
+      "answer": "A prova realiza-se no sábado, 10 de Outubro de 2026, em Vieira do Minho (distrito de Braga)."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O evento é composto pelo Trail Longo (28 km), pelo Trail Curto (14 km) e por uma Caminhada lúdica."
+    },
+    {
+      "question": "Quais são os horários das partidas?",
+      "answer": "O Trail Longo parte às 09h00, o Trail Curto às 09h10 e a Caminhada às 09h20."
+    },
+    {
+      "question": "Qual é o valor da inscrição?",
+      "answer": "As provas de Trail Longo e Trail Curto têm o custo de 10,00 €, enquanto a Caminhada é de inscrição gratuita."
+    },
+    {
+      "question": "Onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições realizam-se online através da plataforma SincTime."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail da Cabreira 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-da-cabreira.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-da-cabreira.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Município de Vieira do Minho",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Vieira do Minho, Braga",
+    "street_address": null,
+    "locality": "Vieira do Minho",
+    "region": "Braga",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.sinctime.com/evento/536",
+  "registration_url": null,
+  "results_url": "https://www.sinctime.com/evento/536",
+  "regulations_url": "https://www.sinctime.com/storage/files/eventos/943b/f94f/82df/448e/9e87/f466/7c0a/8e60.pdf",
+  "modified_at": "2026-10-19T11:23:24+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 28 km",
+      "date": "2026-10-10",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "10.00 €",
+          "until": "2026-10-04"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 14 km",
+      "date": "2026-10-10",
+      "time": "09:10",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "10.00 €",
+          "until": "2026-10-04"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada da Cabreira",
+      "date": "2026-10-10",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "Gratuito",
+          "until": "2026-10-04"
+        }
+      ]
+    }
+  ]
+}

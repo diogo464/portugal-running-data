@@ -7,6 +7,28 @@
   "date_start": "2027-04-11",
   "date_end": "2027-04-11",
   "description": "A Meia Maratona Vigo-Bayona 2027 (26ª edição da emblemática Gran Bahía Vig-Bay e 6ª edição da MiniBay) realiza-se no domingo, 11 de abril de 2027, unindo a cidade de Vigo à histórica vila costeira de Baiona, na Galiza, Espanha. Reconhecida como a meia maratona mais participada da Galiza e uma das corridas internacionais de eleição dos atletas portugueses pela proximidade à fronteira do Minho, proporciona uma jornada atlética costeira sob o lema «¡A toda costa!».\n\nO programa desportivo integra duas distâncias lineares em asfalto pelos municípios de Vigo, Nigrán e Baiona: a clássica Meia Maratona Vig-Bay (21,097 km), com partida na Avenida de Samil (Vigo) às 10:00 (09:50 para a modalidade de diversidade funcional / cadeiras de rodas e handbike), e a MiniBay (10,548 km) — «De la media, la mitad» —, com partida às 09:30 em Playa América (Nigrán). Todo o percurso serpenteia junto ao Oceano Atlântico, com vistas sobre a Ria de Vigo e as Ilhas Cíes, terminando na baía de Baiona, junto à Fortaleza de Monterreal.\n\nOrganizada pelo Club de Corredores Vig-Bay, a prova assegura levantamento de dorsais no Museo VERBUM – Casa de las Palabras (Samil), partidas organizadas por caixas de tempo com marcadores de ritmo (pacers entre 1h30 e 2h00), transporte em autocarro entre Baiona e Vigo, recolha de roupa na partida com entrega na meta, abastecimentos a cada 5 km e vertente de Dorsal Solidário a favor do Centro Juan María de Educação Especial em Nigrán. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Meia Maratona Vigo-Bayona 2027?",
+      "answer": "A 26ª edição da Meia Maratona Gran Bahía Vig-Bay e a 6ª MiniBay realizam-se no domingo, 11 de abril de 2027. A Meia Maratona parte da Avenida de Samil, em Vigo, às 10:00 (09:50 para a categoria de diversidade funcional), enquanto a MiniBay parte às 09:30 de Playa América (Nigrán), terminando ambas em Baiona (Pontevedra, Espanha)."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis na Vig-Bay 2027?",
+      "answer": "O evento compreende duas corridas de estrada em circuito linear costeiro: a Meia Maratona Vig-Bay com 21,097 km (ligando Vigo, Nigrán e Baiona, aberta a maiores de 18 anos) e a MiniBay com 10,548 km — metade da meia maratona — entre Playa América (Nigrán) e Baiona (aberta a partir dos 16 anos)."
+    },
+    {
+      "question": "Quais são os prazos e preços de inscrição para a edição de 2027?",
+      "answer": "As inscrições decorrem de 3 de novembro de 2026 a 24 de março de 2027 em vig-bay.com. Na Meia Maratona (21,1 km) os valores são de 24 € (até 31/12/2026), 28 € (janeiro), 32 € (fevereiro) e 38 € (1 a 24 de março). Na MiniBay (10,5 km) os preços fixam-se em 18 € (até 31/12/2026), 22 € (janeiro), 25 € (fevereiro) e 28 € (março)."
+    },
+    {
+      "question": "Onde é efetuado o levantamento de dorsais e que serviços de transporte existem?",
+      "answer": "O levantamento de dorsais realiza-se no Museo VERBUM – Casa de las Palabras (Avenida de Samil 17, Vigo) na sexta-feira e sábado anteriores à prova, bem como no domingo antes da partida. A organização disponibiliza autocarros mediante reserva entre Baiona, Nigrán e Vigo, além de serviço de bengaleiro móvel da partida até à meta."
+    },
+    {
+      "question": "Qual é o tempo limite da prova e existem marcadores de ritmo (pacers)?",
+      "answer": "O tempo limite (cut-off) da Meia Maratona é de 2 horas e 45 minutos após o tiro de partida. A prova dispõe de partida por caixas de tempo, abastecimentos líquidos a cada 5 km e lebres oficiais (pacers) para os tempos líquidos de 1h30, 1h40, 1h45, 1h50, 1h55 e 2h00."
+    }
+  ],
   "short_description": "A Meia Maratona Vigo-Bayona 2027 realiza-se a 11 de abril entre Vigo e Baiona, Espanha. Provas de 21,1 km e 10,5 km (MiniBay). Consulta percurso e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-vigo-bayona.webp",
   "images": [
@@ -41,6 +63,123 @@
   "results_url": null,
   "regulations_url": "https://vig-bay.com/vig-bay/reglamento-vig-bay/",
   "modified_at": "2026-11-11T07:54:33+00:00",
+  "subevents": [
+    {
+      "name": "XXVI Meia Maratona Gran Bahía Vig-Bay (21,097 km) (21.1 km)",
+      "date": "2027-04-11",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "24.00 €",
+          "after": "2026-11-03",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 2",
+          "price": "28.00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "32.00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "38.00 €",
+          "after": "2027-03-01",
+          "until": "2027-03-24",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h45m",
+        "💧 Abastecimentos: Abastecimentos líquidos aos km 5, 10, 15, 18 e meta em Baiona"
+      ]
+    },
+    {
+      "name": "Meia Maratona Vig-Bay – Diversidade Funcional / Cadeiras de Rodas & Handbike (21.1 km)",
+      "date": "2027-04-11",
+      "time": "09:50",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "24.00 €",
+          "after": "2026-11-03",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 2",
+          "price": "28.00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "32.00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "38.00 €",
+          "after": "2027-03-01",
+          "until": "2027-03-24",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h45m"
+      ]
+    },
+    {
+      "name": "VI MiniBay – De la Media, la Mitad (10,548 km) (10.5 km)",
+      "date": "2027-04-11",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "18.00 €",
+          "after": "2026-11-03",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 2",
+          "price": "22.00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "25.00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "28.00 €",
+          "after": "2027-03-01",
+          "until": "2027-03-24",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: Abastecimentos líquidos ao longo do percurso entre Playa América (Nigrán) e Baiona"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 42.2132136,
     "longitude": -8.7743961

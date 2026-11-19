@@ -7,6 +7,28 @@
   "date_start": "2026-12-08",
   "date_end": "2026-12-08",
   "description": "O Trail Albufeira – do Mar ao Castelo 2026 realiza-se no feriado de terça-feira, 8 de dezembro de 2026, no concelho de Albufeira, distrito de Faro, integrado nas celebrações de Albufeira Cidade Europeia do Desporto 2026. Com inscrição 100% gratuita e obrigatória (limitada a 500 participantes), o evento propõe-te três desafios distintos: o Trail de 25 km com partida às 14:00 na Praça da Praia dos Pescadores rumo a Paderne, o Mini-Trail circular de 10 km (15:00) e a Caminhada de 5 km (15:00, referenciada como 6 km no regulamento), ambos sediados junto ao Estádio João Campos, em Paderne.\n\nFiel ao lema que lhe dá nome, a prova principal de 25 km leva-te numa travessia singular desde a frente atlântica da Praia dos Pescadores até ao coração do barrocal algarvio em Paderne, terra do histórico castelo almóada em taipa erguido sobre um meandro da ribeira de Quarteira. Ao trocares a brisa marítima pelos trilhos pedregosos entre alfarrobeiras, amendoeiras e colinas calcárias do interior albufeirense, vais viver uma jornada autêntica do calendário de Trail Running em Portugal com tempo limite global de 4h30.\n\nA co-organização está a cargo da Free Challenge e da Câmara Municipal de Albufeira, contando com parecer técnico favorável da Associação de Atletismo do Algarve. O teu kit de atleta inclui dorsal, T-shirt técnica, brindes, seguro desportivo e medalha, dispondo ainda de autocarro gratuito às 13:00 de Paderne para a partida dos 25 km em Albufeira, postos de abastecimento dedicados, duches no Pavilhão Municipal de Paderne e prémios aos três primeiros da geral feminina e masculina nos 25 km e 10 km. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realiza o Trail Albufeira – do Mar ao Castelo 2026?",
+      "answer": "A prova realiza-se na terça-feira (feriado), 8 de dezembro de 2026, no concelho de Albufeira (Faro). O Trail de 25 km parte às 14:00 da Praça da Praia dos Pescadores (Albufeira) e termina junto ao Estádio João Campos, em Paderne; o Mini-Trail de 10 km e a Caminhada (5 km no cartaz e formulário / 6 km no regulamento) têm partida e chegada circular às 15:00 no Estádio João Campos, em Paderne."
+    },
+    {
+      "question": "Qual é o preço da inscrição e qual o limite de participantes?",
+      "answer": "A inscrição é 100% gratuita (0,00 €) em todas as distâncias, mas de registo prévio obrigatório até às 23:59 de 1 de dezembro de 2026, estando limitada a um total de 500 participantes."
+    },
+    {
+      "question": "Existe transporte da meta em Paderne para a partida dos 25 km em Albufeira?",
+      "answer": "Sim. A organização disponibiliza transporte em autocarro de Paderne para Albufeira para os atletas inscritos no Trail de 25 km, com partida marcada para as 13:00 junto ao Estádio João Campos (local da chegada)."
+    },
+    {
+      "question": "Qual é o material obrigatório para o Trail de 25 km e o tempo limite de prova?",
+      "answer": "Os atletas dos 25 km (maiores de 20 anos) têm de apresentar no Controlo 0 telemóvel carregado, recipiente para água de pelo menos 500 ml, apito e manta térmica. O controlo de chegada encerra após 4h30 de prova."
+    },
+    {
+      "question": "O que inclui o kit de atleta, onde funcionam o secretariado e os balneários?",
+      "answer": "O kit inclui dorsal (levantado entre as 10:00 e as 14:00 do dia 8 de dezembro, devendo o atleta levar alfinetes ou porta-dorsal), T-shirt técnica, brindes, seguro desportivo, abastecimentos (3 + meta nos 25 km; 1 + meta nos 10 km; meta na caminhada) e acesso a banhos no Pavilhão Municipal de Paderne."
+    }
+  ],
   "short_description": "O Trail Albufeira - do Mar ao Castelo 2026 realiza-se a 8 de dezembro entre Albufeira e Paderne, com 25 km, 10 km e Caminhada 5 km gratuitos. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-albufeira-do-mar-ao-castelo-2026.webp",
   "images": [
@@ -42,6 +64,47 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10394/6af4997f1cc75_Regulamento.pdf",
   "modified_at": "2026-11-13T10:48:16+00:00",
+  "subevents": [
+    {
+      "name": "Trail 25 km (Albufeira – Paderne)",
+      "date": "2026-12-08",
+      "time": "14:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita Obrigatória (até 1 Dez 2026)",
+          "price": "0,00 € (Gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini-Trail 10 km (Paderne)",
+      "date": "2026-12-08",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita Obrigatória (até 1 Dez 2026)",
+          "price": "0,00 € (Gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km (Paderne)",
+      "date": "2026-12-08",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita Obrigatória (até 1 Dez 2026)",
+          "price": "0,00 € (Gratuita)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 37.1748642,
     "longitude": -8.2033569

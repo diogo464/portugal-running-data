@@ -7,6 +7,28 @@
   "date_start": "2027-04-24",
   "date_end": "2027-04-24",
   "description": "A Maratona da Europa – Aveiro 2027 (7ª edição) realiza-se nos dias 24 e 25 de abril de 2027, consagrando-se como uma das provas de estrada mais prestigiadas do calendário internacional e detentora do selo oficial World Athletics Road Race Label. Promovida conjuntamente pela Câmara Municipal de Aveiro e pela Câmara Municipal de Ílhavo, a prova oferece um traçado extraordinariamente plano e veloz desenhado ao longo dos canais urbanos, da Ria de Aveiro e da orla costeira.\n\nO programa desportivo divide-se em dois dias de celebração: no sábado, 24 de abril, realiza-se a Corrida 10K às 08h00; no domingo, 25 de abril, decorrem as partidas da prova rainha da Maratona (42,195 km) e da Meia Maratona (21,0975 km) às 08h00, seguidas da Caminhada de 5 km às 08h15. O evento inclui abastecimentos oficiais, t-shirt técnica, seguro desportivo e medalha finisher comemorativa.\n\nPlaneia os teus ritmos de passagem aos 42,195 km na Tabela de Paces de Corrida e compara todas as datas nacionais e internacionais no Calendário de Maratonas em Portugal.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Maratona da Europa – Aveiro 2027?",
+      "answer": "A 7ª edição realiza-se no fim de semana de 24 e 25 de abril de 2027, com a prova de 10 km no sábado e as distâncias de Maratona, Meia Maratona e Caminhada no domingo."
+    },
+    {
+      "question": "Onde ficam localizados os pontos de partida e chegada?",
+      "answer": "A concentração, expo do atleta, partida e meta estão instaladas junto ao Cais da Fonte Nova e Centro de Congressos de Aveiro."
+    },
+    {
+      "question": "Quais são as distâncias oficiais e tempos-limite?",
+      "answer": "O evento dispõe de Maratona de 42,195 km (tempo-limite 6h00), Meia Maratona de 21,0975 km (3h00), Corrida 10K (1h40) e Caminhada de 5 km (1h30)."
+    },
+    {
+      "question": "O percurso é certificado pela World Athletics?",
+      "answer": "Sim, os percursos são homologados pela FPA e certificados pela World Athletics com o selo Road Race Label, garantindo validade de marcas nos rankings mundiais."
+    },
+    {
+      "question": "Como posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais e o regulamento completo da 7ª edição encontram-se disponíveis antecipadamente na página oficial da prova."
+    }
+  ],
   "short_description": "A Maratona da Europa 2027 realiza-se a 24 e 25 de abril em Aveiro. Provas de 42 km, 21 km e 10 km. Consulta o regulamento e garante aqui o teu dorsal oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-maratona-da-europa.webp",
   "images": [
@@ -45,6 +67,32 @@
   "results_url": null,
   "regulations_url": "https://europemarathon.eu/wp-content/uploads/2026/07/Regulamento_Maratona_da_Europa_Aveiro_2027_portugues.pdf",
   "modified_at": "2026-11-11T07:54:50+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10K",
+      "date": "2027-04-24",
+      "time": "08:00",
+      "pricing": []
+    },
+    {
+      "name": "Maratona 42K",
+      "date": "2027-04-25",
+      "time": "08:00",
+      "pricing": []
+    },
+    {
+      "name": "Meia Maratona 21K",
+      "date": "2027-04-25",
+      "time": "08:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada 5K",
+      "date": "2027-04-25",
+      "time": "08:15",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 40.6379356,
     "longitude": -8.6438217

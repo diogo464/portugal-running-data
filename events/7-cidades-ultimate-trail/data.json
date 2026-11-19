@@ -7,6 +7,28 @@
   "date_start": "2027-05-22",
   "date_end": "2027-05-22",
   "description": "O 7 Cidades Ultimate Trail 2027 (6ª edição — 7CUT) realiza-se no sábado, 22 de Maio de 2027, com centro logístico de partida e chegada no Parque de Campismo das Sete Cidades, no concelho de Ponta Delgada, Ilha de São Miguel, Açores. Inserida nos calendários oficiais da ATRP (Série 100) e do Circuito de Trail da Ilha de São Miguel, a competição desafia-te a correr no interior e nas cumeeiras de uma das mais emblemáticas caldeiras vulcânicas do Atlântico.\n\nO programa desportivo é encabeçado pelo 7CUT40 (41,8 km com 2432m D+, certificado ITRA 2 e UTMB Index 50K, com partida às 07:00) e pelo 7CUT20 (25,3 km com 1431m D+, certificado ITRA 1 e UTMB Index 20K, às 08:30), complementados pelo 7CUT10 (9,3 km com 642m D+, às 09:30), pela 7CUT Caminhada (8,4 km com 208m D+, às 10:00) e pelo 7CUT Kids (2 km a 3,7 km, às 10:00). Os trilhos percorrem marcos naturais icónicos de São Miguel, incluindo a Lagoa das Sete Cidades, a Cumeeira Grande, o histórico Parque do Aqueduto das Nove Janelas e a mística Lagoa do Canário.\n\nOrganizado pela Associação Bruma Ativa (ABA) e pelo Clube Açoriano de Triatlo, Trail e Turismo (CATTT), em parceria com a Câmara Municipal de Ponta Delgada e as Juntas de Freguesia das Sete Cidades e dos Mosteiros, o evento assegura abastecimentos sólidos e líquidos, cronometragem eletrónica, seguro desportivo, prémio finisher e refeição convívio completa na meta.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 7 Cidades Ultimate Trail 2027?",
+      "answer": "A 6ª edição do 7 Cidades Ultimate Trail (7CUT) realiza-se no sábado, 22 de maio de 2027, com partida e chegada no Parque de Campismo das Sete Cidades, em Ponta Delgada (Ilha de São Miguel, Açores)."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e horários de partida?",
+      "answer": "O evento é composto por cinco provas: 7CUT40 (41,8 km | 2432m D+ | partida às 07:00), 7CUT20 (25,3 km | 1431m D+ | partida às 08:30), 7CUT10 (9,3 km | 642m D+ | partida às 09:30), 7CUT Caminhada (8,4 km | 208m D+ | partida às 10:00) e 7CUT Kids (2 km a 3,7 km | 87m a 145m D+ | partida às 10:00)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição do 7 Cidades Ultimate Trail 2027?",
+      "answer": "As inscrições decorrem de 1 de novembro de 2026 a 14 de maio de 2027 em 3 fases (até 31/12/2026, até 28/02/2027 e até 14/05/2027): 7CUT40 (25€ / 30€ / 35€), 7CUT20 (15€ / 20€ / 30€), 7CUT10 e Caminhada (10€ / 15€ / 20€) e 7CUT Kids (5€ / 10€ / 10€)."
+    },
+    {
+      "question": "Onde e em que horários funciona o secretariado para levantar o peitoral?",
+      "answer": "O secretariado funciona na sexta-feira, 21 de maio de 2027, das 14:00 às 19:00 no Stand Automóvel Dionísio Carreiro, LDA (Ponta Delgada), e no sábado, 22 de maio, das 06:30 às 09:45 no Parque de Campismo das Sete Cidades."
+    },
+    {
+      "question": "Quais são os tempos limite, postos de abastecimento e material obrigatório?",
+      "answer": "O tempo limite é de 8 horas no 7CUT40 (com abastecimentos na Cumeeira Grande aos 14,7 km, Aqueduto das 9 Janelas aos 23,6 km e Lagoa do Canário aos 31,8 km), 5h30 no 7CUT20 (Cumeeira Grande e Lagoa do Canário) e 4h30 no 7CUT10. No 7CUT40 e 7CUT20 é obrigatório transportar frontal/lanterna, telemóvel, apito, manta de sobrevivência, peitoral visível e reservatório mínimo de 0,5 L."
+    }
+  ],
   "short_description": "O 7 Cidades Ultimate Trail 2027 realiza-se a 22 de maio em Ponta Delgada, Açores. Provas de 42 km, 25 km, 9 km, caminhada e kids. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-cidades-ultimate-trail.webp",
   "images": [
@@ -74,6 +96,9 @@
           "until": "2027-05-14",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "2432m D+"
       ]
     },
     {
@@ -102,6 +127,9 @@
           "until": "2027-05-14",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "1431m D+"
       ]
     },
     {
@@ -130,6 +158,9 @@
           "until": "2027-05-14",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "642m D+"
       ]
     },
     {
@@ -158,6 +189,9 @@
           "until": "2027-05-14",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "208m D+"
       ]
     },
     {
@@ -186,6 +220,9 @@
           "until": "2027-05-14",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "87m / 145m D+"
       ]
     }
   ],

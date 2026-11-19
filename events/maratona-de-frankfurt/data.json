@@ -7,6 +7,28 @@
   "date_start": "2027-10-31",
   "date_end": "2027-10-31",
   "description": "A Mainova Maratona de Frankfurt 2027 (44ª edição da mais antiga maratona citadina da Alemanha) realiza-se no domingo, 31 de outubro de 2027, em Frankfurt am Main, Alemanha. Com partida por vagas a partir das 10:00 na avenida Friedrich-Ebert-Anlage para os 42,195 km individuais e às 10:35 para a T. Rowe Price Relay Marathon (estafeta de 4 elementos: 12,9 km + 6,1 km + 9,5 km + 13,5 km), o evento é célebre em todo o mundo pela chegada triunfal sobre a passadeira vermelha sob os holofotes da centenária Festhalle Frankfurt.\n\nCom apenas 27,8 metros de desnível acumulado em todo o percurso (entre os 89,4 m e os 117,2 m de altitude), o traçado circular percorre os arranha-céus do centro financeiro (#runtheskyline), atravessa ambas as margens do rio Meno por Sachsenhausen e Höchst e regressa pela longa reta de Mainzer Landstraße até à Festhalle, com 6 horas líquidas de tempo limite (fecho da meta às 16:45). Se procuras bater o teu recorde pessoal numa das maratonas mais rápidas da Europa, prepara-te com o nosso treinador de corrida online, segue um plano de treino de maratona guiado pela tabela de paces de maratona e consulta outras provas em corridas em outubro e no calendário de maratonas.\n\nOrganizada pela motion events GmbH e premiada pela AIMS como Green Marathon (incluindo transporte público gratuito na rede RMV com o dorsal no dia da prova), a competição tem inscrições abertas para 2027 em frankfurt-marathon.com, com sete escalões progressivos por número de inscritos entre 111 € e 176 € na maratona individual (e de 200 € a 260 € por equipa na estafeta). O levantamento do dorsal realiza-se na feira Marathonmall (Messe Frankfurt, Hall 1) de sexta-feira, 29 de outubro, à manhã de domingo, 31 de outubro de 2027, num fim de semana que integra ainda provas jovens e comunitárias (Mini-Marathon, Struwwelpeter-Run e Pretzel Run).",
+  "faq": [
+    {
+      "question": "Quando se realiza a Mainova Maratona de Frankfurt 2027 e a que horas é a partida?",
+      "answer": "A 44ª Mainova Frankfurt Marathon realiza-se no domingo, 31 de outubro de 2027, em Frankfurt am Main (Alemanha). A maratona individual (42,195 km) parte por vagas a partir das 10:00 em Friedrich-Ebert-Anlage e a estafeta T. Rowe Price Relay Marathon (4 atletas) parte às 10:35."
+    },
+    {
+      "question": "Quanto custa a inscrição na Maratona de Frankfurt 2027?",
+      "answer": "As inscrições para 2027 já se encontram abertas por escalões de vagas: 111 € (dorsais 1–1 000), 126 € (1 001–2 500), 136 € (2 501–6 000), 146 € (6 001–9 500), 156 € (9 501–13 000), 166 € (13 001–16 500) e 176 € (a partir do dorsal 16 501 até 24 de outubro de 2027). Na estafeta de 4 elementos, os valores por equipa variam entre 200 € e 260 €."
+    },
+    {
+      "question": "Qual é o desnível e o tempo limite oficial da prova?",
+      "answer": "O percurso de Frankfurt é extremamente plano, somando apenas 27,8 metros de desnível positivo acumulado nos 42,195 km. O tempo limite oficial é de 6 horas líquidas, com encerramento da meta no interior da Festhalle às 16:45."
+    },
+    {
+      "question": "Onde decorre o levantamento do dorsal e o que está incluído no transporte?",
+      "answer": "O levantamento do dorsal realiza-se na feira Marathonmall (Messe Frankfurt, Pavilhão 1, Piso 2) na sexta-feira 29, sábado 30 e manhã de domingo 31 de outubro de 2027 (07:00–09:30). O dorsal serve como título de transporte gratuito em toda a rede pública regional RMV no dia da maratona."
+    },
+    {
+      "question": "Como funciona a T. Rowe Price Relay Marathon?",
+      "answer": "A estafeta reúne equipas de quatro corredores que dividem os 42,195 km oficiais em quatro segmentos (12,9 km, 6,1 km, 9,5 km e 13,5 km), culminando igualmente sobre a passadeira vermelha no interior da Festhalle Frankfurt."
+    }
+  ],
   "short_description": "A Mainova Maratona de Frankfurt 2027 realiza-se a 31 de outubro às 10:00 na Alemanha: 42,2 km e estafeta com meta na Festhalle. Inscrições oficiais abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-maratona-de-frankfurt-2027.webp",
   "images": [
@@ -41,6 +63,93 @@
   "results_url": null,
   "regulations_url": "https://www.frankfurt-marathon.com/en/conditions-of-entry/",
   "modified_at": "2026-11-14T08:36:08+00:00",
+  "subevents": [
+    {
+      "name": "44ª Mainova Frankfurt Marathon (42,195 km)",
+      "date": "2027-10-31",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Dorsais 1 a 1 000",
+          "price": "111 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Dorsais 1 001 a 2 500",
+          "price": "126 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Dorsais 2 501 a 6 000",
+          "price": "136 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Dorsais 6 001 a 9 500",
+          "price": "146 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Dorsais 9 501 a 13 000",
+          "price": "156 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Dorsais 13 001 a 16 500",
+          "price": "166 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Dorsal 16 501+",
+          "price": "176 €",
+          "until": "2027-10-24"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 28 m D+"
+      ]
+    },
+    {
+      "name": "T. Rowe Price Relay Marathon (Equipas de 4) (42,195 km)",
+      "date": "2027-10-31",
+      "time": "10:35",
+      "pricing": [
+        {
+          "name": "Vagas 1 a 250",
+          "price": "200 € (equipa de 4)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Vagas 251 a 750",
+          "price": "220 € (equipa de 4)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Vaga 751+",
+          "price": "240 €",
+          "until": "2027-10-10"
+        },
+        {
+          "name": "Inscrição tardia",
+          "price": "260 €",
+          "after": "2027-10-11",
+          "until": "2027-10-31",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 28 m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 50.1109221,
     "longitude": 8.6821267

@@ -7,6 +7,28 @@
   "date_start": "2027-05-15",
   "date_end": "2027-05-15",
   "description": "O DEKA Lisboa 2027 realiza-se no sábado, 15 de maio de 2027, sob a icónica Pala do Pavilhão de Portugal, no Parque das Nações, em Lisboa. Desenvolvido pela conceituada chancela da Spartan Race, o evento traz à capital a derradeira experiência de fitness racing, desafiando atletas de todos os níveis a testarem a sua força, resistência e capacidade cardiovascular num formato dinâmico e padronizado mundialmente.\n\nO programa oficial divide-se em três formatos competitivos: o DEKA FIT (5 km de corrida intercalados com 10 Zonas DEKA de treino funcional), o DEKA FIT Teams (o mesmo desafio de 5 km e 10 zonas disputado em duplas cooperativas) e o explosivo DEKA MILE (1,6 km de corrida com as 10 zonas funcionais). As partidas decorrem em vagas escalonadas ao longo do dia, garantindo cronometragem oficial, medalha e camisola oficial de finalista a todos os participantes.\n\nPrepara a tua estratégia consultando o guia técnico sobre o que é o Hyrox e Hybrid Day (8 estações e pesos oficiais) e acompanha todas as datas confirmadas no calendário de provas Hyrox e Hybrid Day em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o DEKA Lisboa 2027?",
+      "answer": "O DEKA Lisboa 2027 realiza-se no sábado, 15 de maio de 2027, na Pala do Pavilhão de Portugal (Alameda dos Oceanos), no Parque das Nações, em Lisboa. O secretariado abre às 07:00 e as partidas decorrem entre as 08:00 e as 20:15."
+    },
+    {
+      "question": "Quais são os formatos de prova e distâncias disponíveis?",
+      "answer": "O evento conta com três formatos oficiais: o DEKA FIT (5 km de corrida intercalados com 10 zonas de treino funcional), o DEKA FIT Teams (5 km e 10 zonas disputados em duplas) e o DEKA MILE (1 milha / 1,6 km de corrida com as 10 estações funcionais)."
+    },
+    {
+      "question": "O que são as 10 Zonas DEKA de treino funcional?",
+      "answer": "As 10 Zonas DEKA são estações padronizadas pela Spartan: RAM Reverse Lunges, 500m Remo, Box Jump/Step Overs, Med Ball Sit-Up Throws, 500m SkiErg, 100m Farmer’s Carry, 25 cal Air Bike, Dead Ball Wall Over Shoulder, 100m Tank Push/Pull e RAM Burpees."
+    },
+    {
+      "question": "Como funcionam os horários e partidas ao longo do dia?",
+      "answer": "As partidas realizam-se em vagas organizadas: DEKA FIT Age Group das 08:00 às 12:00, DEKA FIT Elite das 12:00 às 13:00, DEKA FIT Teams das 14:00 às 18:10 e DEKA MILE das 19:15 às 20:15."
+    },
+    {
+      "question": "Como posso efetuar a inscrição e quais são os valores?",
+      "answer": "As inscrições realizam-se online através da plataforma oficial da Spartan em https://pt.spartan.com/pt/races/lisboa-2027, a partir de 89,00 € para o DEKA FIT individual e 72,00 € para Teams e DEKA MILE."
+    }
+  ],
   "short_description": "Guia do DEKA Lisboa 2027 (15 mai) no Pavilhão de Portugal. Provas DEKA FIT de 5 km, Teams e DEKA MILE com 10 zonas funcionais. Inscreve-te na Spartan DEKA!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-deka-lisboa-1.webp",
   "images": [
@@ -38,6 +60,47 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:55:15+00:00",
+  "subevents": [
+    {
+      "name": "DEKA FIT Lisboa",
+      "date": "2027-05-15",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Preço Inicial",
+          "price": "89.00 € (Vagas Limitadas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "DEKA FIT Teams Lisboa",
+      "date": "2027-05-15",
+      "time": "14:00",
+      "pricing": [
+        {
+          "name": "Preço Inicial",
+          "price": "72.00 € por atleta (Vagas Limitadas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "DEKA MILE Lisboa",
+      "date": "2027-05-15",
+      "time": "19:15",
+      "pricing": [
+        {
+          "name": "Preço Inicial",
+          "price": "72.00 € (Vagas Limitadas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7668088,
     "longitude": -9.09477

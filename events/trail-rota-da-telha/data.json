@@ -7,6 +7,28 @@
   "date_start": "2027-01-17",
   "date_end": "2027-01-17",
   "description": "O 3º Trail Rota da Telha 2027 (III TRT) realiza-se no dia 17 de Janeiro de 2027 (Domingo), tendo como centro nevrálgico a aldeia das Lajes, no concelho de Seia, distrito da Guarda. Situada na encosta beirã entre a margem direita do rio Seia e a margem esquerda do rio Mondego, a prova percorre trilhos rurais e de montanha com vistas privilegiadas para a Serra da Estrela.\n\nO programa desportivo integra três distâncias com meta comum no Campo de Futebol do GDCR Lajes: o Trail Longo de 28 km (950 m D+), com partida às 08:45 junto ao Santuário de Santa Eufémia em Paranhos da Beira (transporte assegurado pela organização às 08:00 desde a sede do GDCRL); o Trail Curto de 18 km (750 m D+), com partida às 09:30 junto ao Salão Paroquial de Tazem (transporte às 08:45); e a Caminhada de 8 km, que arranca às 09:30 na sede do GDCRL. A inscrição inclui par de manguitos alusivo ao evento (no trail), medalha de finisher, abastecimentos, banhos e almoço convívio para todos os participantes.\n\nOrganizado pelo Grupo Desportivo Cultural e Recreativo das Lajes (GDCRL) com o apoio da União de Freguesias de Tourais e Lajes e da Câmara Municipal de Seia, o evento está limitado a 500 atletas e atribui troféus aos três primeiros da geral M/F, medalhas por escalão, prémios às três equipas mais numerosas e prémios monetários às três melhores equipas (150 €, 100 € e 50 €, apurados pelos 4 melhores atletas). Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 3º Trail Rota da Telha 2027?",
+      "answer": "O 3º Trail Rota da Telha realiza-se no domingo, dia 17 de Janeiro de 2027, na aldeia das Lajes, concelho de Seia, distrito da Guarda. O secretariado funciona na sede do GDCR Lajes no sábado (16/01, das 19:00 às 21:00) e no domingo (17/01, das 07:30 às 09:00), sendo a meta, banhos e almoço no Campo de Futebol do GDCR Lajes."
+    },
+    {
+      "question": "Quais são os horários de partida e como funciona o transporte dos atletas?",
+      "answer": "O Trail Longo de 28 km (950 m D+) parte às 08:45 junto ao Santuário de Santa Eufémia em Paranhos da Beira (transporte gratuito desde a sede do GDCRL às 08:00). O Trail Curto de 18 km (750 m D+) parte às 09:30 junto ao Salão Paroquial de Tazem (transporte desde a sede do GDCRL às 08:45). A Caminhada de 8 km inicia-se às 09:30 diretamente na sede do GDCRL."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para o 3º Trail Rota da Telha?",
+      "answer": "Na 1ª Fase (1 de novembro a 31 de dezembro de 2026), os valores são de 16,00 € no Trail Longo 28 km, 14,00 € no Trail Curto 18 km e 12,00 € na Caminhada 8 km. Na 2ª Fase (1 a 12 de janeiro de 2027), os preços passam para 18,00 € (28 km), 16,00 € (18 km) e 14,00 € (Caminhada). O almoço para acompanhantes custa 7,00 € e o evento está limitado a 500 atletas."
+    },
+    {
+      "question": "O que inclui a inscrição e que material é obrigatório no trail?",
+      "answer": "A inscrição inclui dorsal, par de manguitos alusivo ao evento (nas provas de trail), medalha finisher, seguro desportivo, abastecimentos sólidos e líquidos, reforço final, banhos e almoço para todos os participantes. Nas provas de trail é obrigatório transportar telemóvel, apito, reservatório de líquidos com capacidade mínima de 1 litro e manta térmica."
+    },
+    {
+      "question": "Quem organiza o evento e que prémios são atribuídos?",
+      "answer": "A prova é organizada pelo Grupo Desportivo Cultural e Recreativo das Lajes (GDCRL), com o apoio da União de Freguesias de Tourais e Lajes e da Câmara Municipal de Seia. São atribuídos troféus ao Top 3 Geral M/F, medalhas por escalão, prémios às 3 equipas mais numerosas e prémios monetários de 150 €, 100 € e 50 € às 3 melhores equipas (soma dos 4 melhores atletas)."
+    }
+  ],
   "short_description": "O 3º Trail Rota da Telha 2027 realiza-se a 17 de janeiro nas Lajes, Seia, Guarda. Trail Longo 28 km, Trail Curto 18 km e Caminhada 8 km. Inscrições abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-rota-da-telha.webp",
   "images": [
@@ -41,6 +63,77 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10282/6ae321e64b5ff_Regulamento.pdf",
   "modified_at": "2026-11-11T07:45:43+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 28 km",
+      "date": "2027-01-17",
+      "time": "08:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "16,00 €",
+          "after": "2026-11-01",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "18,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-12",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 950m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto 18 km",
+      "date": "2027-01-17",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "14,00 €",
+          "after": "2026-11-01",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "16,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-12",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 750m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2027-01-17",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,00 €",
+          "after": "2026-11-01",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "14,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-12",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.48433199999999,
     "longitude": -7.7185755

@@ -1,0 +1,136 @@
+{
+  "id": 53523,
+  "slug": "corrida-dos-galos",
+  "url": "https://www.portugalrunning.com/eventos/corrida-dos-galos/",
+  "title": "Corrida dos Galos 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "A Corrida dos Galos 2026 regressa à cidade de Barcelos no dia 4 de Outubro de 2026, organizada pelo Gil Vicente Futebol Clube em parceria com a Fundista e o apoio do município. Com partida e chegada junto ao emblemático Estádio Cidade de Barcelos, a iniciativa promove o desporto e o convívio em pleno coração do Minho.\n\nO evento apresenta uma corrida cronometrada de 10 km para atletas competitivos, uma caminhada de 7 km para todos os ritmos e a divertida corrida de crianças gratuita. Garante o teu dorsal oficial, aproveita o kit de participante com t-shirt técnica e vem correr num ambiente festivo inesquecível.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida dos Galos 2026?",
+      "answer": "A prova realiza-se no domingo, 4 de Outubro de 2026, com partida e chegada no Lugar do Faial, junto ao Estádio Cidade de Barcelos."
+    },
+    {
+      "question": "Quais são os horários de partida das provas?",
+      "answer": "A corrida de 10 km e a caminhada de 7 km têm partida marcada para as 09:00. A corrida de crianças inicia-se às 11:00."
+    },
+    {
+      "question": "Qual é a distância e o formato da caminhada?",
+      "answer": "A caminhada tem a extensão aproximada de 7 km, sem fins competitivos, ideal para participantes de todas as idades e famílias."
+    },
+    {
+      "question": "A prova para crianças tem algum custo?",
+      "answer": "Não, a participação na Corrida de Crianças é gratuita, embora requeira inscrição obrigatória dentro dos prazos regulamentares."
+    },
+    {
+      "question": "Onde decorre o levantamento dos dorsais e kit de atleta?",
+      "answer": "O secretariado e levantamento de dorsais funcionam nas bilheteiras do Estádio Cidade de Barcelos nos dias 3 e 4 de Outubro."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da Corrida dos Galos 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-dos-galos-2.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-dos-galos-2.webp"
+  ],
+  "categories": [
+    "10k",
+    "kids",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Gil Vicente Futebol Clube",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Lugar do Faial (Estádio Cidade de Barcelos)",
+    "street_address": null,
+    "locality": "Barcelos",
+    "region": "Braga",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/corrida-dos-galos-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/corrida-dos-galos-2026",
+  "regulations_url": "https://stopandgo.net/storage/events/corrida-dos-galos-2026/regulamento_pt_1783614215.pdf",
+  "modified_at": "2026-10-19T11:21:17+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 Km",
+      "date": "2026-10-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "8.00 €",
+          "until": "2026-07-12"
+        },
+        {
+          "name": "Fase 2",
+          "price": "10.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "12.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 4",
+          "price": "14.00 €",
+          "until": "2026-09-27"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 7 Km",
+      "date": "2026-10-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "5.00 €",
+          "until": "2026-07-12"
+        },
+        {
+          "name": "Fase 2",
+          "price": "6.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "7.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 4",
+          "price": "8.00 €",
+          "until": "2026-09-27"
+        }
+      ]
+    },
+    {
+      "name": "Corrida de Crianças",
+      "date": "2026-10-04",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Gratuita",
+          "price": "0.00 €",
+          "until": "2026-09-27"
+        }
+      ]
+    }
+  ]
+}

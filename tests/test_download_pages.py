@@ -31,7 +31,7 @@ def sitemap(entries):
 
 
 def event_data(slug):
-    return {"id": 123, "title": "Race", "slug": slug, "coordinates": "unknown", "image": None, "images": [], "regulations_url": None}
+    return {"id": 123, "title": "Race", "slug": slug, "faq": [], "coordinates": "unknown", "image": None, "images": [], "regulations_url": None}
 
 
 class DownloadPagesTests(unittest.TestCase):
@@ -119,6 +119,9 @@ class DownloadPagesTests(unittest.TestCase):
             (target / missing).unlink()
             self.assertEqual(download.sync_event(self.event, self.root, self.builder), "updated")
         self.assertEqual(download.sync_event(self.event, self.root, self.builder, force=True), "updated")
+        data = event_data("race"); del data["faq"]
+        (target / "data.json").write_text(json.dumps(data))
+        self.assertFalse(download.is_current(target, self.event))
         data = event_data("race"); del data["coordinates"]
         (target / "data.json").write_text(json.dumps(data))
         self.assertFalse(download.is_current(target, self.event))
@@ -267,11 +270,22 @@ class DownloadPagesTests(unittest.TestCase):
         target = self.root / self.event.slug
         path = target / "data.json"
         data = json.loads(path.read_text())
-        data["regulations_url"] = ORIGIN + "/new-rules"
-        path.write_text(json.dumps(data))
+        raw = target / "regulations.pdf"
+        self.assertEqual(raw.read_bytes(), b"%PDF-1.7\n%%EOF\n")
+        raw.unlink()
+        record_invalid_pdf(target, data["regulations_url"], "Legacy rejection is not a downloaded file")
         self.assertFalse(download.is_current(target, self.event))
-        self.assertEqual(download.sync_event(self.event, self.root, self.builder, force=True), "updated")
+        self.assertEqual(download.sync_event(self.event, self.root, self.builder), "updated")
         self.assertFalse((target / "regulations.invalid-pdf.json").exists())
+
+    def test_unrecognized_or_empty_raw_regulations_count_as_downloaded(self):
+        target = self.seed(NEW)
+        data = json.loads((target / "data.json").read_text())
+        data["regulations_url"] = ORIGIN + "/rules"
+        (target / "data.json").write_text(json.dumps(data))
+        self.assertFalse(download.is_current(target, self.event))
+        (target / "regulations.bin").write_bytes(b"")
+        self.assertTrue(download.is_current(target, self.event))
 
     def check_full_pipeline(self, asset_status, *, invalid_pdf=False):
         image_url, rules_url = ORIGIN + "/image.png", ORIGIN + "/rules"
@@ -307,7 +321,8 @@ class DownloadPagesTests(unittest.TestCase):
         target = self.root / "race"
         self.assertEqual((target / "cover.png").is_file(), asset_status == 200)
         self.assertEqual((target / "regulations.html").is_file(), asset_status == 200 and not invalid_pdf)
-        self.assertEqual((target / "regulations.invalid-pdf.json").is_file(), invalid_pdf)
+        self.assertEqual((target / "regulations.pdf").is_file(), invalid_pdf)
+        self.assertFalse((target / "regulations.invalid-pdf.json").exists())
         self.assertEqual((target / "cover.not-found.json").is_file(), asset_status == 404)
         self.assertEqual((target / "regulations.not-found.json").is_file(), asset_status == 404)
         self.assertEqual(json.loads((target / "data.json").read_text())["coordinates"], "unknown")

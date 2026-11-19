@@ -7,6 +7,28 @@
   "date_start": "2027-01-17",
   "date_end": "2027-01-17",
   "description": "O Lousa Mountain Trail 2027 (5ª edição) realiza-se no dia 17 de janeiro de 2027 (domingo), na freguesia de Lousa, concelho de Loures (distrito de Lisboa). Com concentração, secretariado (a partir das 07:00) e partida na Sede do Grupo Desportivo de Lousa (Rua Heróis do Ultramar), o evento integra a 3ª etapa do circuito Merrell Trail Running Series 2026/27 e contempla três distâncias: Trail Longo 23 km (partida às 09:00), Trail Curto 13 km (partida às 09:00) e Caminhada 10 km (partida às 09:05).\n\nOs percursos serpenteiam pelas encostas e cabeços vulcanizados da freguesia saloia de Lousa e pelos trilhos florestais e caminhos rurais do norte do concelho de Loures, oferecendo vistas panorâmicas sobre a várzea e as serras da região de Lisboa. A prova inclui ainda o segmento cronometrado de subida Merrell Power Zone (registado no Strava) para o Trail Longo e Trail Curto.\n\nOrganizado pela Junta de Freguesia de Lousa em colaboração com a Trail4U, o evento atribui gola oficial, dorsal com chip (nas provas competitivas), seguro desportivo, abastecimentos sólidos e líquidos e prémios aos 3 primeiros da geral M/F (vouchers de 150 €, 80 € e 40 €), escalões etários e maior equipa às 12:30. Prepara os teus ritmos na nossa Calculadora de Pace. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data, local e horários de partida do Lousa Mountain Trail 2027?",
+      "answer": "A 5ª edição do Lousa Mountain Trail realiza-se no domingo, dia 17 de janeiro de 2027, com partida na Sede do Grupo Desportivo de Lousa (Rua Heróis do Ultramar, 2670-759 Lousa, concelho de Loures, distrito de Lisboa). O secretariado abre às 07:00, o Trail Longo 23 km e o Trail Curto 13 km partem em simultâneo às 09:00, a Caminhada 10 km parte às 09:05 e a entrega de prémios decorre às 12:30."
+    },
+    {
+      "question": "Quais são as distâncias e idades mínimas de participação?",
+      "answer": "O evento é composto pelo Trail Longo de 23 km (destinado a atletas com 18 ou mais anos), pelo Trail Curto de 13 km (a partir dos 16 anos, com autorização do encarregado de educação) e pela Caminhada não competitiva de 10 km."
+    },
+    {
+      "question": "O que está incluído na inscrição e como consultar a tabela de preços?",
+      "answer": "A inscrição inclui gola alusiva ao evento, dorsal com chip integrado (no Trail Longo e Trail Curto; dorsal sem chip na Caminhada), seguro desportivo, apoio médico, abastecimentos sólidos e líquidos durante e no final da prova. As inscrições decorrem até 11 de janeiro de 2027 (ou limite de vagas) através do formulário oficial, onde são apresentados os valores atualizados por escalão/modalidade."
+    },
+    {
+      "question": "Quais são os prémios e como funciona o circuito Merrell Trail Running Series?",
+      "answer": "O Lousa Mountain Trail é a 3ª das 5 etapas do Merrell Trail Running Series 2026/27. Em cada prova são premiados os 3 primeiros da Geral M/F do Trail Longo e Trail Curto (com vouchers de 150 €, 80 € e 40 €), os vencedores dos escalões etários (Sub-23 a V70+ M/F), a maior equipa e o vencedor do segmento de subida Merrell Power Zone no Strava (voucher de 50 €)."
+    },
+    {
+      "question": "Quem é a entidade organizadora do Lousa Mountain Trail 2027?",
+      "answer": "A prova é organizada pela Junta de Freguesia de Lousa (concelho de Loures) em colaboração técnica e desportiva com a entidade promotora Trail4U."
+    }
+  ],
   "short_description": "O 5º Lousa Mountain Trail 2027 realiza-se a 17 de janeiro em Lousa, Loures (Lisboa). Provas de Trail 23 km, 13 km e Caminhada 10 km. Consulta o guia e inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-lousa-mountain-trail.webp",
   "images": [
@@ -41,6 +63,26 @@
   "results_url": null,
   "regulations_url": "https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/regulamento-merrell-trail-running-series-20262027.pdf",
   "modified_at": "2026-11-11T07:45:47+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 23 km (K23)",
+      "date": "2027-01-17",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "Trail Curto 13 km (K13)",
+      "date": "2027-01-17",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada 10 km (K10)",
+      "date": "2027-01-17",
+      "time": "09:05",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 38.8898021,
     "longitude": -9.207754999999999

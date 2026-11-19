@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O 4º Duatlo Ílhavo 2026 realiza-se no dia 15 de novembro de 2026 (Domingo), com partida e centro neválgico no aprazível Jardim Henriqueta Maia, em Ílhavo, no distrito de Aveiro. Inserido no prestigiado circuito do Desafio do Norte, o evento traz à capital do bacalhau e da tradição marítima uma vibrante jornada de superação desportiva no formato de prova aberta.\n\nA competição disputa-se no formato de Duatlo Sprint, combinando três segmentos dinâmicos e desafiantes em piso urbano: um primeiro segmento de corrida de 5 km (duas voltas ao circuito), a transição para 20 km de ciclismo de estrada (três voltas rápidas) e um derradeiro segmento de corrida de 2,5 km rumo à consagração na meta. O percurso plano convida a andamentos vivos e acolhe atletas individuais (Solos) ou formações em equipa (Duplas Masculinas, Femininas e Mistas).\n\nA organização é assegurada pela ADI – Associação Desportiva de Ílhavo em estreita parceria com o Município de Ílhavo e a Junta de Freguesia de São Salvador. Todos os inscritos contam com cronometragem eletrónica por chip, abastecimentos ao longo do traçado e na meta, segurança rodoviária, balneários com banhos quentes e a garantia de um ambiente competitivo memorável.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 4º Duatlo Ílhavo 2026?",
+      "answer": "A prova realiza-se no domingo, 15 de novembro de 2026, com partida às 10h00 no Jardim Henriqueta Maia, em Ílhavo, distrito de Aveiro."
+    },
+    {
+      "question": "Qual é a estrutura dos segmentos e distâncias do duatlo?",
+      "answer": "O formato sprint é composto por 5 km de corrida inicial (2 voltas), 20 km de ciclismo de estrada (3 voltas) e 2,5 km de corrida final (1 volta)."
+    },
+    {
+      "question": "É possível participar em equipa no Duatlo de Ílhavo?",
+      "answer": "Sim, além da vertente individual (Solos), a competição inclui categorias específicas para Duplas Masculinas, Duplas Femininas e Duplas Mistas."
+    },
+    {
+      "question": "Quais os serviços de apoio disponíveis para os atletas?",
+      "answer": "O evento disponibiliza controlo eletrónico de tempos por chip, abastecimentos sólidos e líquidos, assistência médica e acesso a balneários com duches quentes."
+    },
+    {
+      "question": "Onde e até quando podem ser feitas as inscrições oficiais?",
+      "answer": "As inscrições oficiais decorrem online através da ligação oficial do evento até às 23h59 de 8 de novembro de 2026, com valores bonificados na primeira fase até 1 de novembro."
+    }
+  ],
   "short_description": "O 4º Duatlo Ílhavo realiza-se a 15 de novembro de 2026. Percurso sprint de 5 km de corrida, 20 km de ciclismo e 2,5 km. Consulta o regulamento e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-duatlo-ilhavo-2.webp",
   "images": [
@@ -39,6 +61,84 @@
   "results_url": "https://sinctime.com/evento/511",
   "regulations_url": "https://sinctime.com/storage/files/eventos/0e6e/01a8/56bf/44c6/a953/e6a8/4d92/0eef.pdf",
   "modified_at": "2026-11-12T06:18:56+00:00",
+  "subevents": [
+    {
+      "name": "Duatlo Sprint – Solos (Individual) (5 km + 20 km + 2,5 km)",
+      "date": "2026-11-15",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 01 de novembro",
+          "price": "20,00 €",
+          "until": "2026-11-01"
+        },
+        {
+          "name": "De 02 a 08 de novembro",
+          "price": "30,00 €",
+          "after": "2026-11-02",
+          "until": "2026-11-08",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Duatlo Sprint – Duplas Masculinas (5 km + 20 km + 2,5 km)",
+      "date": "2026-11-15",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 01 de novembro",
+          "price": "17,50 € / atleta",
+          "until": "2026-11-01"
+        },
+        {
+          "name": "De 02 a 08 de novembro",
+          "price": "20,00 € / atleta",
+          "after": "2026-11-02",
+          "until": "2026-11-08",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Duatlo Sprint – Duplas Femininas (5 km + 20 km + 2,5 km)",
+      "date": "2026-11-15",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 01 de novembro",
+          "price": "12,50 € / atleta",
+          "until": "2026-11-01"
+        },
+        {
+          "name": "De 02 a 08 de novembro",
+          "price": "17,50 € / atleta",
+          "after": "2026-11-02",
+          "until": "2026-11-08",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Duatlo Sprint – Duplas Mistas (5 km + 20 km + 2,5 km)",
+      "date": "2026-11-15",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 01 de novembro",
+          "price": "12,50 € / atleta",
+          "until": "2026-11-01"
+        },
+        {
+          "name": "De 02 a 08 de novembro",
+          "price": "17,50 € / atleta",
+          "after": "2026-11-02",
+          "until": "2026-11-08",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.601565,
     "longitude": -8.668918

@@ -1,0 +1,110 @@
+{
+  "id": 59214,
+  "slug": "corrida-decathlon",
+  "url": "https://www.portugalrunning.com/eventos/corrida-decathlon/",
+  "title": "Corrida Decathlon 2026",
+  "date": "2026-10-25",
+  "date_start": "2026-10-25",
+  "date_end": null,
+  "description": "A Corrida Decathlon 2026 regressa à capital no dia 25 de Outubro de 2026 para celebrar o desporto para todos. Com um traçado citadino concebido tanto para quem procura bater o seu recorde pessoal como para quem se quer estrear na distância, o evento oferece um ambiente festivo e dinâmico pelas ruas de Lisboa.\n\nPara além da prova principal de 10 km cronometrada, o programa inclui uma caminhada de 5 km aberta a toda a família e as animadas provas para a pequenada. Prepara o teu equipamento, desfruta do convívio e garante o teu dorsal oficial na plataforma da prova.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Corrida Decathlon 2026?",
+      "answer": "O evento realiza-se no domingo, 25 de Outubro de 2026, na cidade de Lisboa."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis na prova?",
+      "answer": "O programa conta com uma corrida de 10 km em estrada, uma caminhada de 5 km e a Kids Race dedicada aos escalões jovens."
+    },
+    {
+      "question": "Qual é o valor da inscrição na Corrida Decathlon?",
+      "answer": "A corrida de 10 km tem um custo de 10,00 €, enquanto a caminhada de 5 km e as provas Kids Race têm o valor de 5,00 € por participante."
+    },
+    {
+      "question": "Onde decorrem as partidas e percursos do evento?",
+      "answer": "As provas desenrolam-se em Lisboa, com partida e traçado integralmente em piso urbano de asfalto."
+    },
+    {
+      "question": "Como posso garantir o meu dorsal oficial?",
+      "answer": "As inscrições oficiais são efetuadas online através da plataforma de cronometragem Lap2Go no link oficial do evento."
+    }
+  ],
+  "short_description": "A Corrida Decathlon Coimbra 2026 realiza-se a 25 de outubro de 2026. Participa na corrida de 10 km, caminhada de 5 km ou Kids Race com inscrição gratuita já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-decathlon-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-decathlon-2026.webp"
+  ],
+  "categories": [
+    "10k",
+    "kids",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Decathlon Portugal",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Lisboa",
+    "street_address": null,
+    "locality": "Lisboa",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/corrida-decathlon-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/corrida-decathlon-2026",
+  "regulations_url": "https://experiencia.decathlon.pt/evento-desportivo/corrida-decathlon-coimbra-2026_e4124",
+  "modified_at": "2026-10-19T23:29:20+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 Km",
+      "date": "2026-10-25",
+      "time": null,
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "10.00 €",
+          "until": "2026-10-24"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 Km",
+      "date": "2026-10-25",
+      "time": null,
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "5.00 €",
+          "until": "2026-10-24"
+        }
+      ]
+    },
+    {
+      "name": "Kids Race",
+      "date": "2026-10-25",
+      "time": null,
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "5.00 €",
+          "until": "2026-10-24"
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 38.7222524,
+    "longitude": -9.1393366
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": 49970,
+  "slug": "corrida-do-centenario",
+  "url": "https://www.portugalrunning.com/eventos/corrida-do-centenario/",
+  "title": "Corrida do Centenário 2026",
+  "date": "2026-09-20",
+  "date_start": "2026-09-20",
+  "date_end": null,
+  "description": "A Corrida do Centenário 2026 (Centenário da Freguesia da Silveira 1926–2026) realiza-se no domingo, 20 de setembro de 2026, na freguesia da Silveira, concelho de Torres Vedras, distrito de Lisboa. Com partida na Avenida Joaquim Agostinho e organização da Comissão do Centenário e Junta de Freguesia da Silveira, o evento celebra um século de história e comunidade da região Oeste.\n\nO programa desportivo contempla a competitiva Corrida de 10 km às 09:15 e a Caminhada de 10 km às 09:30. O percurso percorre as paisagens agrícolas e costeiras da terra natal do mítico ciclista Joaquim Agostinho, incluindo t-shirt oficial do evento, dorsal personalizado com chip, abastecimentos e seguro desportivo.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida do Centenário 2026?",
+      "answer": "A corrida realiza-se no domingo, 20 de setembro de 2026, com partida na Avenida Joaquim Agostinho, na Silveira, concelho de Torres Vedras."
+    },
+    {
+      "question": "Quais são as modalidades e distâncias da prova?",
+      "answer": "O evento conta com a Corrida de 10 km cronometrada às 09:15 e a Caminhada de 10 km sem carácter competitivo às 09:30."
+    },
+    {
+      "question": "Qual é o motivo da realização desta prova?",
+      "answer": "A prova assinala o Centenário da Freguesia da Silveira (1926–2026), integrando o calendário comemorativo oficial da autarquia."
+    },
+    {
+      "question": "Qual é o valor da taxa de inscrição?",
+      "answer": "A inscrição tem o valor simbólico de 5,00 € para a Corrida de 10 km e 3,00 € para a Caminhada de 10 km."
+    },
+    {
+      "question": "Onde posso garantir a inscrição no evento?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma QueroIr.pt até à data limite regulamentar."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da Corrida do Centenário 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-do-centenario-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-do-centenario-1.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Comissão do Centenário / Junta de Freguesia da Silveira / QueroIr",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Torres Vedras, Lisboa",
+    "street_address": null,
+    "locality": "Torres Vedras",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.queroir.pt/evento/corrida-do-centenario",
+  "registration_url": null,
+  "results_url": "https://www.queroir.pt/evento/corrida-do-centenario",
+  "regulations_url": "https://www.queroir.pt/ficheiros/2026/regulamento-3.pdf",
+  "modified_at": "2026-10-19T11:06:19+00:00",
+  "subevents": [
+    {
+      "name": "Corrida do Centenário 10 km",
+      "date": "2026-09-20",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "5.00 €",
+          "until": "2026-08-15"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada do Centenário 10 km",
+      "date": "2026-09-20",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "3.00 €",
+          "until": "2026-08-15"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2027-02-27",
   "date_end": "2027-02-27",
   "description": "A TRACN4 Elands Marathon 2027 realiza-se no dia 27 de fevereiro de 2027 (sábado), na província de Mpumalanga, África do Sul, com chegada unificada no Sappi Skills Training Centre (SSTC), em Ngodwana (931 m de altitude). Reconhecida como a maratona mais rápida de Mpumalanga e uma das mais rápidas da África do Sul, a prova serve como qualificatória oficial de excelência para a Two Oceans Marathon e para a Comrades Marathon, decorrendo ao longo do pitoresco vale do Rio Elands na corredor rodoviário N4 (com encerramento total da via ao trânsito automóvel a partir das 03:00).\n\nO programa competitivo integra três distâncias homologadas sob as regras da Athletics South Africa (ASA), World Athletics e Athletics Mpumalanga (AMPU): a Maratona (42,2 km), com partida às 05:30 na Laerskool Oosterlijn em eMgwenya (Waterval Boven, a 1 468 m de altitude, num traçado ponto a ponto com 343 m D+ e 874 m D−, declive médio de −2,7% e passagem pelo famoso Túnel de Waterval Boven); a Meia Maratona (21,1 km), com partida às 06:00 junto ao Malaga Hotel na N4; e a Corrida de 10 km, com tiro de partida às 06:30 em Ngodwana SSTC num percurso plano pelos terrenos da Sappi Ngodwana Cattle Farm.\n\nOrganizada pelo Nedbank Mpumalanga LVCC Running Club com o patrocínio principal da Trans African Concessions (TRAC), a competição garante postos de hidratação a cada 3 km, transporte oficial de autocarro para os pontos de partida dos 42,2 km e 21,1 km (entre as 03:00 e as 04:30 a partir de Ngodwana SSTC), medalha oficial para todos os finalistas dentro do tempo limite (encerramento da meta às 11:30) e prémios monetários para os primeiros classificados.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a TRACN4 Elands Marathon 2027?",
+      "answer": "A TRACN4 Elands Marathon 2027 realiza-se no sábado, 27 de fevereiro de 2027, na província de Mpumalanga, África do Sul. A meta de todas as distâncias situa-se no Sappi Skills Training Centre (SSTC) em Ngodwana, enquanto a Maratona (42,2 km) parte às 05:30 da Laerskool Oosterlijn em eMgwenya (Waterval Boven), a Meia Maratona (21,1 km) parte às 06:00 do Malaga Hotel na N4 e os 10 km partem às 06:30 de Ngodwana SSTC."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição?",
+      "answer": "As inscrições oficiais encerram a 10 de fevereiro de 2027 (ou quando for atingido o limite de vagas). Os valores são de R360 (~18,50 €) para a Maratona 42,2 km, R210 (~10,80 €) para a Meia Maratona 21,1 km e R150 (~7,70 €) para os 10 km. Nos percursos de 42,2 km e 21,1 km acresce o bilhete obrigatório de autocarro (R90) para transporte até à partida. As encomendas de t-shirt oficial (R200) estão disponíveis até 26 de janeiro de 2027, não existindo inscrições no dia da prova."
+    },
+    {
+      "question": "Quando e onde funciona o secretariado para levantamento de dorsais?",
+      "answer": "A Expo e o levantamento do kit de atleta (race pack collection) decorrem na sexta-feira, 26 de fevereiro de 2027, nos locais oficiais indicados pela organização em Mpumalanga. Não são aceites novas inscrições no dia do evento."
+    },
+    {
+      "question": "Qual é a idade mínima e o tempo limite das provas?",
+      "answer": "De acordo com o regulamento oficial da ASA, a idade mínima no dia da prova é de 20 anos para a Maratona (42,2 km), 16 anos para a Meia Maratona (21,1 km) e 14 anos para os 10 km. O encerramento oficial da meta em Ngodwana SSTC ocorre às 11:30 (6h00 de tempo limite para a Maratona)."
+    },
+    {
+      "question": "A TRACN4 Elands Marathon 2027 é qualificatória para a Comrades Marathon?",
+      "answer": "Sim. Graças ao seu percurso maioritariamente descendente ao longo do vale do Rio Elands (343 m de subida acumulada e 874 m de descida acumulada, com declive médio de −2,7%) e estrada N4 totalmente encerrada ao trânsito, a Maratona de 42,2 km é amplamente utilizada como qualificatória oficial para a Comrades Marathon e para a Two Oceans Marathon."
+    }
+  ],
   "short_description": "A TRACN4 Elands Marathon 2027 realiza-se a 27 de fevereiro em Mpumalanga, África do Sul. Provas de 42,2 km, 21,1 km e 10 km. Consulta percurso e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-tracn4-elands-marathon.webp",
   "images": [
@@ -43,6 +65,44 @@
   "results_url": null,
   "regulations_url": "https://elandsmarathon.co.za/race-rules/",
   "modified_at": "2026-11-11T07:46:28+00:00",
+  "subevents": [
+    {
+      "name": "Maratona 42,2 km",
+      "date": "2027-02-27",
+      "time": "05:30",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "18,50 € (R360 + R90 autocarro)",
+          "until": "2027-02-10"
+        }
+      ]
+    },
+    {
+      "name": "Meia Maratona 21,1 km",
+      "date": "2027-02-27",
+      "time": "06:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "10,80 € (R210 + R90 autocarro)",
+          "until": "2027-02-10"
+        }
+      ]
+    },
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-02-27",
+      "time": "06:30",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "7,70 € (R150)",
+          "until": "2027-02-10"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": -25.565336,
     "longitude": 30.5279096

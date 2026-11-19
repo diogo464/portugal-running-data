@@ -7,6 +7,32 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O Grande Prémio de Atletismo de São Martinho 2026 (oficialmente XVI Grande Prémio S. Martinho / ACT) realiza-se no domingo, 15 de novembro de 2026, na freguesia de Travanca, no concelho de Oliveira de Azeméis, distrito de Aveiro. Integrada no circuito de provas de atletismo de Oliveira de Azeméis, a competição abre às 09h30 com os escalões jovens e tem a partida da corrida principal marcada para as 11h05.\n\nO programa desportivo contempla seis partidas para os escalões de formação — Infantis F/M (1.300 m) às 09h30 e 09h45, Iniciados e Juvenis F/M (2.500 m) às 10h00 e 10h20, e Benjamins A e B F/M (500 m) às 10h40 e 10h50 — culminando às 11h05 na Prova Principal de 7.500 metros (7,5 km) destinada a Juniores, Seniores e Veteranos (M/F).\n\nA organização está a cargo da Associação Cultural de Travanca (ACT), com ajuizamento e delegação técnica do Conselho de Arbitragem da Associação de Atletismo de Aveiro. A prova atribui prémios monetários, medalhas individuais, troféus coletivos para as 3 primeiras equipas (classificação Jovem e Principal) e lembranças com t-shirt para todos os participantes.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Grande Prémio de Atletismo de São Martinho 2026?",
+      "answer": "A 16ª edição do Grande Prémio de Atletismo de São Martinho (XVI Grande Prémio S. Martinho / ACT) realiza-se no domingo, 15 de novembro de 2026, em Travanca, concelho de Oliveira de Azeméis (distrito de Aveiro), com início das provas jovens às 09h30 e partida da prova principal de 7,5 km às 11h05."
+    },
+    {
+      "question": "Qual é o programa completo de horários e distâncias por escalão?",
+      "answer": "O programa oficial é o seguinte: 09h30 – Infantis Femininos (1.300 m); 09h45 – Infantis Masculinos (1.300 m); 10h00 – Iniciados e Juvenis Femininos (2.500 m); 10h20 – Iniciados e Juvenis Masculinos (2.500 m); 10h40 – Benjamins A e B Femininos (500 m); 10h50 – Benjamins A e B Masculinos (500 m); e 11h05 – Corrida Principal de 7.500 m (Juniores, Seniores e Veteranos M/F)."
+    },
+    {
+      "question": "Quais são os preços e a data limite de inscrição?",
+      "answer": "As inscrições decorrem até às 23h59 do dia 12 de novembro de 2026. A participação é gratuita para todos os escalões jovens (Benjamins a Juvenis). Na prova principal de 7.500 m, o valor de inscrição é de 5,00 € para atletas federados e de 7,50 € para atletas não federados."
+    },
+    {
+      "question": "Como funciona o levantamento de dorsais e a entrega do chip?",
+      "answer": "Os dorsais e respetivos chips de cronometragem são entregues no secretariado da prova até meia hora antes do início de cada corrida, devendo os atletas apresentar-se na linha de partida 15 minutos antes do tiro de saída. O chip é de devolução obrigatória no final da prova (a não devolução implica o pagamento de 5,00 €)."
+    },
+    {
+      "question": "Que prémios e classificações coletivas existem na prova?",
+      "answer": "São atribuídos prémios monetários, medalhas individuais e lembranças (incluindo t-shirt) a todos os participantes. Coletivamente, são atribuídos troféus às 3 primeiras equipas da classificação Jovem (Benjamins a Juvenis) e da classificação Principal (Juniores a Veteranos), pontuando os atletas classificados nos 12 primeiros lugares de cada escalão."
+    },
+    {
+      "question": "Quem organiza e ajuíza o Grande Prémio de Atletismo de São Martinho?",
+      "answer": "O evento é organizado pela Associação Cultural de Travanca (ACT), integrado no circuito de provas de Oliveira de Azeméis, com arbitragem e delegação técnica da Associação de Atletismo de Aveiro."
+    }
+  ],
   "short_description": "O Grande Prémio de Atletismo de São Martinho 2026 realiza-se a 15 de novembro em Travanca, Oliveira de Azeméis. Prova de 7,5 km e jovens. Inscrições abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-grande-premio-de-atletismo-de-sao-martinho.webp",
   "images": [
@@ -42,6 +68,84 @@
   "results_url": "https://lap2go.com/pt/event/gp-atletismo-sao-martinho-travanca-2026",
   "regulations_url": "https://s3.lap2go.com/events/2026/gp-atletismo-sao-martinho-travanca/Regulamento-gp-atletismo-sao-martinho-travanca-2026-min.pdf",
   "modified_at": "2026-11-12T06:18:49+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Principal – Juniores, Seniores e Veteranos (7.500 m)",
+      "date": "2026-11-15",
+      "time": "11:05",
+      "pricing": [
+        {
+          "name": "Atletas Federados (até 12 de novembro de 2026)",
+          "price": "5,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Atletas Não Federados / Populares (até 12 de novembro de 2026)",
+          "price": "7,50 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Iniciados e Juvenis Femininos / Masculinos (2.500 m)",
+      "date": "2026-11-15",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Femininos às 10h00",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Masculinos às 10h20 (nascidos 2009 a 2012)",
+          "price": "Gratuita",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Infantis Femininos / Masculinos (1.300 m)",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Femininos às 09h30",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Masculinos às 09h45 (nascidos 2013/2014)",
+          "price": "Gratuita",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Benjamins A e B Femininos / Masculinos (500 m)",
+      "date": "2026-11-15",
+      "time": "10:40",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Femininos às 10h40",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Masculinos às 10h50 (nascidos 2015 e posteriores)",
+          "price": "Gratuita",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.8143652,
     "longitude": -8.4794356

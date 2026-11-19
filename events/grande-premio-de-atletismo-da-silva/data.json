@@ -1,0 +1,101 @@
+{
+  "id": 67584,
+  "slug": "grande-premio-de-atletismo-da-silva",
+  "url": "https://www.portugalrunning.com/eventos/grande-premio-de-atletismo-da-silva/",
+  "title": "Grande Prémio de Atletismo da Silva 2026",
+  "date": "2026-10-25",
+  "date_start": "2026-10-25",
+  "date_end": null,
+  "description": "O Grande Prémio de Atletismo da Silva 2026 (43ª edição) realiza-se no domingo, 25 de Outubro de 2026, com partida agendada para as 10:00 na freguesia da Silva, no concelho de Barcelos, distrito de Braga. Promovido pelo histórico Núcleo Desportivo da Silva, o evento desportivo decorre desde 1977 e afirma-se como uma das competições de atletismo popular mais emblemáticas e antigas do país.\n\nO programa oficial integra a prova rainha de 10 km (10.000 metros) em piso de asfalto e pavimento urbano — com passagem pelas artérias da freguesia da Silva em direção a Barcelos, cruzando Vila Boa, o Jardim Velho, a Avenida da Liberdade e a Igreja do Senhor Bom Jesus — e uma Caminhada de 7 km com início às 09:00. A organização disponibiliza levantamento de dorsais a partir das 08:30, abastecimentos regulares, cronometragem eletrónica, segurança viária e prémios monetários para os escalões gerais e veteranos.\n\nA realização técnica e logística está a cargo do Núcleo Desportivo da Silva, em estreita cooperação com as entidades autárquicas e associações desportivas locais, assegurando uma experiência desportiva segura, rigorosa e festiva para todos os participantes.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Grande Prémio de Atletismo da Silva 2026?",
+      "answer": "A 43ª edição do evento realiza-se no domingo, 25 de Outubro de 2026, com partidas e chegadas concentradas na freguesia da Silva, em Barcelos (Braga). A Caminhada de 7 km arranca às 09:00 e a Corrida de 10 km tem partida marcada para as 10:00."
+    },
+    {
+      "question": "Quais são as distâncias e o percurso da prova?",
+      "answer": "O programa inclui a Corrida de 10 km (10.000 m) em asfalto e a Caminhada de 7 km. O traçado liga a freguesia da Silva à cidade de Barcelos, passando por Vila Boa, Jardim Velho, Avenida da Liberdade e Igreja do Senhor Bom Jesus."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial FPA Competições em https://beta.fpacompeticoes.pt/inscriptions/6447 e no portal do Núcleo Desportivo da Silva em https://prova.nucleodesportivodasilva.pt/."
+    },
+    {
+      "question": "Onde e a que horas é feito o levantamento de dorsais?",
+      "answer": "O secretariado e levantamento de dorsais funciona no dia do evento, 25 de Outubro de 2026, a partir das 08:30 no recinto de partida na Silva."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A organização técnica e logística está a cargo do Núcleo Desportivo da Silva, clube com atividade desportiva continuada desde a fundação da prova em 1977."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Grande Prémio de Atletismo da Silva 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-grande-premio-de-atletismo-da-silva-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-grande-premio-de-atletismo-da-silva-2026.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Núcleo Desportivo da Silva",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Barcelos, Braga",
+    "street_address": null,
+    "locality": "Barcelos",
+    "region": "Braga",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://prova.nucleodesportivodasilva.pt/informacoes-da-prova/",
+  "registration_url": null,
+  "results_url": "https://prova.nucleodesportivodasilva.pt/informacoes-da-prova/",
+  "regulations_url": "https://drive.google.com/file/d/13pKIxaE2oDMBr_fxHAZixuQtxS9CTELS/view?usp=drive_link",
+  "modified_at": "2026-10-26T09:16:13+00:00",
+  "subevents": [
+    {
+      "name": "Grande Prémio de Atletismo da Silva (10 km)",
+      "date": "2026-10-25",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 31/08",
+          "price": "10.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Setembro",
+          "price": "12.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Até 15/10",
+          "price": "14.00 €",
+          "until": "2026-10-15"
+        },
+        {
+          "name": "Última Fase",
+          "price": "16.00 €",
+          "until": "2026-10-25"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada da Silva (7 km)",
+      "date": "2026-10-25",
+      "time": "09:00",
+      "pricing": []
+    }
+  ]
+}

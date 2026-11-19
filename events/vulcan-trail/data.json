@@ -7,6 +7,28 @@
   "date_start": "2027-01-03",
   "date_end": "2027-01-03",
   "description": "O Vulcan Trail 2027 (5ª edição) realiza-se no dia 3 de janeiro de 2027 (domingo), com partida e chegada no Campo de Futebol do Grupo Desportivo de Igreja Nova, na freguesia de Igreja Nova, concelho de Mafra (distrito de Lisboa). Esta prova de abertura do ano desportivo integra três vertentes em natureza: Trail Longo 20 km (partida às 09:00), Trail Curto 12 km (partida às 09:30) e Caminhada (partida às 09:35).\n\nOs percursos percorrem os trilhos rurais e formações geológicas de origem vulcânica que caracterizam a paisagem de Igreja Nova e os vales encaixados da região saloia de Mafra, atravessando caminhos agrícolas, single-tracks e aldeias tradicionais. Com tempo limite global de 4 horas e limite de 1000 participantes, o evento decorre em regime de semi-autossuficiência ambiental (sem copos descartáveis nos abastecimentos), promovendo o património natural do oeste de Lisboa.\n\nOrganizado pelo Grupo Desportivo de Igreja Nova, o evento inclui dorsal com chip, medalha finisher, seguro e abastecimentos, disponibilizando como opções a t-shirt técnica (+5,00 € até 13/12/2026) e o tradicional almoço quente com sopa, sandes de peru no espeto em pão de Mafra e fatia de bolo-rei (+7,00 €). Planeia os teus ritmos na nossa Calculadora de Pace. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data, local e horários de partida do Vulcan Trail 2027?",
+      "answer": "A 5ª edição do Vulcan Trail realiza-se no domingo, dia 3 de janeiro de 2027, com partida e chegada no Campo de Futebol do Grupo Desportivo de Igreja Nova (Rua do Campo da Bola, Igreja Nova, Mafra). O secretariado abre às 07:00, o Trail Longo 20 km parte às 09:00 (controlo zero às 08:45), o Trail Curto 12 km parte às 09:30 (controlo zero às 09:15) e a Caminhada parte às 09:35."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição do Vulcan Trail 2027?",
+      "answer": "As inscrições decorrem em 3 fases (até ao limite de 1000 vagas): Fase 1 (até 02/09/2026): 20 km por 17,00 €, 12 km por 14,00 € e Caminhada por 12,00 €; Fase 2 (03/09 a 02/11/2026): 20 km por 19,00 €, 12 km por 16,00 € e Caminhada por 13,00 €; Fase 3 (03/11 a 27/12/2026): 20 km por 21,00 €, 12 km por 18,00 € e Caminhada por 14,00 €. Opcionalmente, é possível adquirir t-shirt técnica (+5,00 € até 13/12/2026) e almoço quente (+7,00 €)."
+    },
+    {
+      "question": "Qual é o tempo limite (cut-off) e que material devo levar?",
+      "answer": "O tempo limite máximo para concluir a prova é de 4 horas. Não existe material obrigatório, mas como a prova decorre em semi-autossuficiência ambiental sem distribuição de copos nos abastecimentos, cada atleta deve transportar o seu próprio copo ou reservatório de líquidos, telemóvel e alfinetes ou porta-dorsal."
+    },
+    {
+      "question": "Que escalões e prémios estão previstos no Vulcan Trail 2027?",
+      "answer": "A entrega de prémios realiza-se às 12:00 junto à meta, contemplando os 3 primeiros da Geral M/F do Trail Longo (20 km) e Trail Curto (12 km), os vencedores dos escalões etários (Sub-23, Seniores, V40, V45, V50, V55, V60, V65 e V70+ M/F) e as 3 equipas com maior número de participantes."
+    },
+    {
+      "question": "Quem é a entidade organizadora do Vulcan Trail 2027?",
+      "answer": "O Vulcan Trail 2027 é organizado pelo Grupo Desportivo de Igreja Nova (contacto oficial: vulcantrail.gdin@gmail.com), na freguesia de Igreja Nova, concelho de Mafra, distrito de Lisboa."
+    }
+  ],
   "short_description": "O 5º Vulcan Trail 2027 realiza-se a 3 de janeiro em Igreja Nova, Mafra. Provas de Trail 20 km, 12 km e Caminhada. Consulta o regulamento, preços e inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-vulcan-trail.webp",
   "images": [
@@ -40,6 +62,86 @@
   "results_url": null,
   "regulations_url": "https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/vulcan-trail-2027-regulamento.pdf",
   "modified_at": "2026-11-11T07:45:14+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 20 km (K20+)",
+      "date": "2027-01-03",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "17.00 €",
+          "until": "2026-09-02"
+        },
+        {
+          "name": "Fase 2",
+          "price": "19.00 €",
+          "after": "2026-09-03",
+          "until": "2026-11-02",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "21.00 €",
+          "after": "2026-11-03",
+          "until": "2026-12-27",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 12 km (K12+)",
+      "date": "2027-01-03",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "14.00 €",
+          "until": "2026-09-02"
+        },
+        {
+          "name": "Fase 2",
+          "price": "16.00 €",
+          "after": "2026-09-03",
+          "until": "2026-11-02",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "18.00 €",
+          "after": "2026-11-03",
+          "until": "2026-12-27",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2027-01-03",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12.00 €",
+          "until": "2026-09-02"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13.00 €",
+          "after": "2026-09-03",
+          "until": "2026-11-02",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "14.00 €",
+          "after": "2026-11-03",
+          "until": "2026-12-27",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.9166877,
     "longitude": -9.317321999999999

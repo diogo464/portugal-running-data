@@ -1,0 +1,131 @@
+{
+  "id": 47402,
+  "slug": "trilhos-herois-sunset-trail",
+  "url": "https://www.portugalrunning.com/eventos/trilhos-herois-sunset-trail/",
+  "title": "Trilhos dos Heróis Sunset Trail 2026",
+  "date": "2026-09-26",
+  "date_start": "2026-09-26",
+  "date_end": null,
+  "description": "O Trilhos dos Heróis Sunset Trail 2026 (2ª edição) realiza-se no sábado, 26 de setembro de 2026, com concentração, partida e chegada no Quartel dos Bombeiros Voluntários de Vila Franca das Naves, concelho de Trancoso, distrito da Guarda. Organizado pelo corpo de bombeiros local com cronometragem eletrónica, o evento integra oficialmente o Circuito Nacional de Trail (31 km) e o Circuito Nacional de Trail Sprint (19 km) da ATRP.\n\nSob as cores do crepúsculo da Beira Alta, a prova alia o desafio desportivo à solidariedade e ao convívio comunitário. As partidas têm início às 15:00 com a Corrida Pequenos Heróis, seguida da Caminhada dos Heróis (12 km) às 16:00, do Trail dos Super Heróis (31 km com 1.000m D+) às 16:30 e do Trail dos Heróis (19 km com 650m D+) às 17:00. O regulamento estipula uso obrigatório de lanterna frontal, telemóvel e manta térmica.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trilhos dos Heróis Sunset Trail 2026?",
+      "answer": "O evento realiza-se no sábado, 26 de setembro de 2026, com partida e chegada no Quartel dos Bombeiros Voluntários de Vila Franca das Naves, Trancoso, Guarda."
+    },
+    {
+      "question": "Quais são as distâncias e desníveis acumulados?",
+      "answer": "O programa conta com o Trail Longo de 31 km (1000m D+), o Trail Curto de 19 km (650m D+), a Caminhada dos Heróis de 12 km (400m D+) e o Trail Kids."
+    },
+    {
+      "question": "As provas pontuam para os circuitos oficiais de Trail?",
+      "answer": "Sim, as distâncias de 31 km e 19 km integram oficialmente a Taça e os Circuitos Nacionais de Trail da ATRP."
+    },
+    {
+      "question": "Qual é a entidade organizadora e a causa apoiada?",
+      "answer": "O evento é promovido pelo Corpo de Bombeiros Voluntários de Vila Franca das Naves, revertendo o apoio para a sua missão de proteção civil e socorro."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online na plataforma Wait a Start até ao prazo regulamentar."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trilhos dos Heróis Sunset Trail 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trilhos-herois-sunset-trail.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trilhos-herois-sunset-trail.webp"
+  ],
+  "categories": [
+    "kids",
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "kids-trail",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Bombeiros Voluntários de Vila Franca das Naves",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Vila Franca das Naves, Guarda",
+    "street_address": null,
+    "locality": "Trancoso",
+    "region": "Guarda",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://waitastart.com/trilhos-dos-herois-sunset-trail-2026/",
+  "registration_url": null,
+  "results_url": "https://waitastart.com/trilhos-dos-herois-sunset-trail-2026/",
+  "regulations_url": "https://waitastart.com/regulamentos/reg_sunset_trail26_v2.pdf",
+  "modified_at": "2026-10-19T11:07:35+00:00",
+  "subevents": [
+    {
+      "name": "Trail Super Heróis 31 km (ATRP)",
+      "date": "2026-09-26",
+      "time": "16:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "16 € a 20 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "1.000m D+"
+      ]
+    },
+    {
+      "name": "Trail dos Heróis 19 km (ATRP)",
+      "date": "2026-09-26",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "11 € a 15 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "650m D+"
+      ]
+    },
+    {
+      "name": "Caminhada dos Heróis 12 km",
+      "date": "2026-09-26",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "8 € a 12 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "400m D+"
+      ]
+    },
+    {
+      "name": "Corrida Pequenos Heróis (Kids)",
+      "date": "2026-09-26",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuito a 4 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

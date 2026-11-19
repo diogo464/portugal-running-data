@@ -7,6 +7,28 @@
   "date_start": "2027-07-15",
   "date_end": "2027-07-15",
   "description": "A PT281 Ultramarathon 2027 realiza-se de 15 a 18 de julho de 2027 (quinta-feira a domingo), afirmando-se como uma das mais lendárias e extremas ultramaratonas de endurance contínuo do mundo, percorrendo uma travessia linear de 281 km ao longo do território histórico da Beira Baixa. Com partida solene no imponente Castelo de Belmonte e chegada triunfal em Proença-a-Nova (distrito de Castelo Branco), a prova desafia atletas de elite internacional em regime de semiautossuficiência e navegação exclusiva por GPS, enfrentando as temperaturas exigentes do verão ibérico.\n\nOrganizada pela Horizontes em conjunto com a Associação Interior Convida, a jornada conta com um desnível positivo acumulado de cerca de 6 500 m D+ e um exigente tempo limite de 66 horas. O itinerário atravessa castelos medievais, aldeias históricas e geomonumentos únicos em concelhos como Sabugal, Penamacor, Penha Garcia, Idanha-a-Nova, Castelo Branco e Vila Velha de Ródão, dispondo de 8 Bases de Apoio (BA) com suporte logístico, alimentação e assistência médica para coroar os finalistas do ultra endurance. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data oficial e o horário de partida da PT281 Ultramarathon 2027?",
+      "answer": "A prova realiza-se entre 15 e 18 de julho de 2027. A receção aos atletas ocorre a 14 de julho e a partida oficial tem lugar na quinta-feira, 15 de julho, às 18:00, junto ao Castelo de Belmonte."
+    },
+    {
+      "question": "Onde começa e onde termina o percurso da PT281?",
+      "answer": "Trata-se de um percurso estritamente linear com partida histórica no concelho de Belmonte e meta final instalada em Proença-a-Nova, atravessando grande parte da Beira Baixa."
+    },
+    {
+      "question": "Qual é a distância, desnível acumulado e tempo limite para concluir a prova?",
+      "answer": "A prova tem a extensão oficial de 281 km com cerca de 6 500 metros de desnível positivo acumulado (6 500 m D+) e uma barreira horária máxima de 66 horas para cruzar a meta."
+    },
+    {
+      "question": "Como funciona a navegação e o regime de autonomia dos participantes?",
+      "answer": "A prova disputa-se em semiautossuficiência. O percurso não possui marcações físicas no terreno, sendo obrigatório o uso de equipamento de navegação GPS e o cumprimento rigoroso da lista de material obrigatório."
+    },
+    {
+      "question": "Existem bases de apoio ao longo dos 281 km da corrida?",
+      "answer": "Sim, a organização disponibiliza 8 Bases de Apoio (BA) estrategicamente distribuídas (Sabugal, Penamacor, Penha Garcia, Idanha-a-Nova, Lentiscais, Vila Velha de Ródão, Montes da Senhora e Proença-a-Nova) para descanso, alimentação quente e assistência médica."
+    }
+  ],
   "short_description": "A PT281 Ultramarathon 2027 realiza-se de 15 a 18 de julho na Beira Baixa (Belmonte a Proença-a-Nova). Prova de 281 km (6500m D+) com limite de 66h. Inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/pt281-ultramarathon.webp",
   "images": [
@@ -38,6 +60,17 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:55:55+00:00",
+  "subevents": [
+    {
+      "name": "PT281 Ultramarathon (281 km | 6 500 m D+)",
+      "date": "2027-07-15",
+      "time": "18:00",
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 6500m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.7582894,
     "longitude": -7.828636800000001

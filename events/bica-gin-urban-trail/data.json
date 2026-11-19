@@ -7,6 +7,28 @@
   "date_start": "2026-12-19",
   "date_end": "2026-12-19",
   "description": "O Bica Gin Urban Trail 2026 (também apresentado como Bica Gin Urban Night Trail) realiza-se na noite de sábado, 19 de dezembro de 2026, com partida e chegada na Praça da República, na vila de Lavre, concelho de Montemor-o-Novo (distrito de Évora). Com secretariado aberto a partir das 18:00, o evento arranca às 20:00 com a Caminhada de 2 km (1 volta) e prossegue às 20:30 com a partida conjunta do Mini-Trail de 4 km (2 voltas) e do Trail de 8 km (4 voltas).\n\nDesenhado num circuito circular de 2 km por volta pelas artérias históricas e caminhos envolventes de Lavre — pitoresca vila alentejana banhada pela ribeira homónima, na transição entre o montado de Montemor-o-Novo e a charneca ribatejana — o traçado desafia-te a correr sob a iluminação noturna num ambiente próximo do público a cada passagem pela Praça da República. Com tempo limite global de 2 horas para as distâncias competitivas, a prova junta o espírito do Trail Running em Portugal à energia das Corridas Noturnas em Portugal.\n\nA iniciativa é promovida pela Pérola do Alentejo, com o apoio institucional da Junta de Freguesia de Lavre e do Município de Montemor-o-Novo. A organização assegura assistência médica no local e atribui prémios aos três primeiros classificados masculinos e femininos de cada escalão etário no Trail (8 km) e no Mini-Trail (4 km), devendo os participantes apresentar equipamento adequado à visibilidade noturna e ter em conta que a inscrição não inclui seguro desportivo.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realiza o Bica Gin Urban Trail 2026?",
+      "answer": "O Bica Gin Urban Trail 2026 realiza-se no sábado, 19 de dezembro de 2026, com partida e chegada na Praça da República, em Lavre (concelho de Montemor-o-Novo, distrito de Évora). O secretariado abre às 18:00, a Caminhada de 2 km parte às 20:00 e o Mini-Trail de 4 km e o Trail de 8 km partem às 20:30."
+    },
+    {
+      "question": "Como funciona o percurso por voltas e qual é o tempo limite de prova?",
+      "answer": "O evento disputa-se num circuito circular de 2 km por volta com partida e meta na Praça da República: a Caminhada cumpre 1 volta (2 km), o Mini-Trail percorre 2 voltas (4 km) e o Trail completa 4 voltas (8 km). Os atletas do Trail e do Mini-Trail dispõem de um tempo limite máximo de 2 horas."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição no Bica Gin Urban Trail 2026?",
+      "answer": "A pré-inscrição é obrigatória em todas as modalidades, com pagamentos até às 23:59 de 14 de dezembro de 2026: o Trail de 8 km custa 14,00 €, o Mini-Trail de 4 km tem o valor de 12,00 € e a Caminhada de 2 km custa 10,00 €."
+    },
+    {
+      "question": "A inscrição inclui seguro desportivo e que equipamento é exigido à noite?",
+      "answer": "A organização assegura assistência médica durante todo o evento, mas, nos termos expressos do Ponto 9 do regulamento oficial, a inscrição não inclui seguro desportivo, sendo recomendado que cada participante verifique a sua cobertura pessoal. Por se tratar de uma prova noturna, todos os participantes devem usar vestuário e equipamento que garantam identificação e visibilidade no percurso."
+    },
+    {
+      "question": "Que escalões etários e prémios existem nas provas de 8 km e 4 km?",
+      "answer": "São atribuídos prémios aos três primeiros classificados masculinos e femininos de cada escalão: no Trail de 8 km competem Seniores (16–34 anos), Veteranos A (35–44), Veteranos B (45–54) e Veteranos C (55+); no Mini-Trail de 4 km competem Seniores (até 34 anos), Veteranos A (35–44) e Veteranos B (45+). A Caminhada de 2 km não tem caráter competitivo."
+    }
+  ],
   "short_description": "O Bica Gin Urban Trail 2026 realiza-se a 19 de dezembro em Lavre, Montemor-o-Novo, com Trail 8 km, Mini-Trail 4 km e Caminhada 2 km noturnos. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-bica-gin-urban-trail-2026.webp",
   "images": [
@@ -41,6 +63,47 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10414/6af701b1ef630_Regulamento.pdf",
   "modified_at": "2026-11-13T16:14:47+00:00",
+  "subevents": [
+    {
+      "name": "Trail 8 km (4 voltas)",
+      "date": "2026-12-19",
+      "time": "20:30",
+      "pricing": [
+        {
+          "name": "Pré-inscrição Obrigatória (até 14 Dez 2026)",
+          "price": "14,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini-Trail 4 km (2 voltas)",
+      "date": "2026-12-19",
+      "time": "20:30",
+      "pricing": [
+        {
+          "name": "Pré-inscrição Obrigatória (até 14 Dez 2026)",
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 2 km (1 volta)",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "pricing": [
+        {
+          "name": "Pré-inscrição Obrigatória (até 14 Dez 2026)",
+          "price": "10,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7755789,
     "longitude": -8.3665862

@@ -7,6 +7,28 @@
   "date_start": "2027-02-27",
   "date_end": "2027-02-27",
   "description": "A Europarque Meia Maratona 2027 realiza-se no fim de semana de 27 e 28 de Fevereiro de 2027 (Sábado e Domingo), com partidas e chegadas centradas no moderno complexo do Europarque, no concelho de Santa Maria da Feira, distrito de Aveiro. O evento afirma-se como uma das grandes festas de atletismo de estrada entre o Douro e o Vouga, estendendo o seu programa a dois dias de competição e convívio familiar.\n\nA edição de 2027 confirma oficialmente quatro vertentes desportivas: a prova rainha de Meia Maratona (21,1 km), o competitivo Troféu Europarque Running, uma Caminhada aberta a todas as idades e a prova infantil Junior Run. Prepara a tua estratégia de corrida na calculadora de ritmo de corrida, consulta o calendário nacional de provas de meia maratona e explora mais corridas em Aveiro.\n\nA organização está a cargo da Feira Viva Cultura e Desporto, E.M. em parceria com a Câmara Municipal de Santa Maria da Feira, garantindo uma logística de excelência nas amplas avenidas e espaços verdes envolventes ao Europarque.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Europarque Meia Maratona 2027?",
+      "answer": "A prova realiza-se nos dias 27 e 28 de fevereiro de 2027 (sábado e domingo), com partida e chegada no complexo do Europarque, em Santa Maria da Feira, distrito de Aveiro."
+    },
+    {
+      "question": "Quais são as provas confirmadas no programa de 2027?",
+      "answer": "O programa oficial integra quatro atividades: a Meia Maratona (21,1 km), o Troféu Europarque Running, uma Caminhada não competitiva de lazer e a Junior Run destinada aos escalões mais jovens."
+    },
+    {
+      "question": "Quando abrem as inscrições e onde consultar o regulamento, horários e preços de 2027?",
+      "answer": "As datas oficiais (27 e 28 de fevereiro de 2027) e as quatro modalidades no Europarque já estão confirmadas pela organização. O regulamento definitivo de 2027, os horários individuais de partida de cada dia e a tabela de fases de preço serão disponibilizados aquando da abertura oficial das inscrições."
+    },
+    {
+      "question": "Quem organiza a Europarque Meia Maratona 2027?",
+      "answer": "O evento é organizado pela empresa municipal Feira Viva Cultura e Desporto, E.M., em parceria institucional com a Câmara Municipal de Santa Maria da Feira."
+    },
+    {
+      "question": "Existe limitação de stock nos tamanhos das t-shirts oficiais?",
+      "answer": "Sim, conforme nota oficial já divulgada pela organização para a edição de 2027, a escolha de tamanhos das t-shirts técnicas encontra-se limitada ao stock existente, recomendando-se a inscrição atempada assim que abrir o processo."
+    }
+  ],
   "short_description": "A Europarque Meia Maratona 2027 realiza-se a 27 e 28 de fevereiro em Santa Maria da Feira. Meia Maratona, Troféu Running, Caminhada e Junior Run. Vê tudo aqui!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-santa-maria-da-feira-2027-1.webp",
   "images": [
@@ -43,6 +65,36 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-12T14:02:07+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona (21,1 km)",
+      "date": "2027-02-27",
+      "date_end": "2027-02-28",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Troféu Europarque Running",
+      "date": "2027-02-27",
+      "date_end": "2027-02-28",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Caminhada",
+      "date": "2027-02-27",
+      "date_end": "2027-02-28",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Junior Run",
+      "date": "2027-02-27",
+      "date_end": "2027-02-28",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 40.9358646,
     "longitude": -8.5779298

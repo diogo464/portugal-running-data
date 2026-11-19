@@ -1,0 +1,107 @@
+{
+  "id": 55276,
+  "slug": "trail-jose-costa",
+  "url": "https://www.portugalrunning.com/eventos/trail-jose-costa/",
+  "title": "Trail José Costa 2026",
+  "date": "2026-09-20",
+  "date_start": "2026-09-20",
+  "date_end": null,
+  "description": "O Trail José Costa 2026 realiza-se no domingo, 20 de Setembro de 2026, na pitoresca localidade de Moimenta de Maceira Dão, no concelho de Mangualde, distrito de Viseu. Trata-se de uma organização da União de Freguesias de Moimenta de Maceira Dão e Lobelhe do Mato com cronometragem eletrónica oficial.\n\nCom concentração e partidas a partir das 09:00 no centro da localidade, os participantes podem escolher entre o exigente Trail Longo de 22 km, o acessível Mini-Trail de 11 km ou a aprazível Caminhada de 8 km. O traçado serpenteia por trilhos de pinhal, vinhedos tradicionais do Dão e linhas de água, com direito ao tradicional almoço convívio para todos os inscritos.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail José Costa 2026?",
+      "answer": "O evento realiza-se no domingo, 20 de Setembro de 2026, com partidas no centro de Moimenta de Maceira Dão, no concelho de Mangualde (Viseu)."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O Trail Longo de 22 km parte às 09:00, o Mini-Trail de 11 km arranca às 09:15 e a Caminhada de 8 km tem início às 09:30."
+    },
+    {
+      "question": "A inscrição inclui almoço convívio?",
+      "answer": "Sim, a inscrição em qualquer uma das distâncias inclui dorsal, t-shirt técnica, seguro, abastecimentos e senha para o almoço convívio."
+    },
+    {
+      "question": "Onde funciona o secretariado da prova?",
+      "answer": "O secretariado funciona no centro social no sábado anterior e na zona de partida a partir das 07:30 no próprio domingo."
+    },
+    {
+      "question": "Onde posso consultar o regulamento e realizar a inscrição?",
+      "answer": "O regulamento oficial completo em PDF e as inscrições estão disponíveis online na plataforma Acorrer.pt."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail José Costa 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-jose-costa.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-jose-costa.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "UF Moimenta de Maceira Dão e Lobelhe do Mato / ACorrer",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Moimenta de Maceira Dão, Mangualde",
+    "street_address": null,
+    "locality": "Mangualde",
+    "region": "Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/trail-jose-costa",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/trail-jose-costa",
+  "regulations_url": "https://assets.acorrer.pt/media/9758/6a68e36ab18aa_Regulamento.pdf",
+  "modified_at": "2026-10-31T20:42:23+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 22K",
+      "date": "2026-09-20",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "15.00 € (com almoço convívio e reforço incluídos)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini-Trail 11K",
+      "date": "2026-09-20",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "12.00 € (com almoço convívio e reforço incluídos)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8K",
+      "date": "2026-09-20",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "10.00 € (com almoço incluído)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

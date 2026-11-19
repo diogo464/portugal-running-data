@@ -7,6 +7,28 @@
   "date_start": "2027-02-21",
   "date_end": "2027-02-21",
   "description": "A Zurich Maratona de Sevilha 2027 (42ª edição) realiza-se no domingo, 21 de Fevereiro de 2027, na ensolarada capital da Andaluzia, em Sevilha, Espanha. Reconhecida internacionalmente como o percurso mais plano da Europa com apenas 10 metros de desnível e distinguida com o prestigiado selo World Athletics Gold Label, a prova reúne 20.000 maratonistas e atrai anualmente milhares de atletas portugueses à procura de novos recordes pessoais e índices de qualificação internacional.\n\nCom organização a cargo do Instituto Municipal de Deportes de Sevilla em parceria com a Sport Life Ibérica / Motorpress, a prova de 42.195 metros tem partida na Avenida de María Luisa e meta no icónico Paseo de las Delicias. O traçado urbano, totalmente protegido do vento e sem desníveis acentuados, atravessa o coração histórico da cidade, incluindo passagens emblemáticas pela Plaza de España, Torre del Oro, Real Maestranza, muralhas da Macarena e a imponente Catedral com a Giralda.\n\nPlaneia os teus ritmos de passagem aos 42,195 km na Tabela de Paces de Corrida e compara todas as datas nacionais e internacionais no Calendário de Maratonas em Portugal.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Maratona de Sevilha 2027?",
+      "answer": "A prova principal realiza-se no domingo, 21 de Fevereiro de 2027, com partida marcada para as 08h30 na Avenida de María Luisa e encerramento da meta às 15h00 no Paseo de las Delicias, em Sevilha."
+    },
+    {
+      "question": "Por que razão o percurso de Sevilha é considerado o mais plano da Europa?",
+      "answer": "O traçado apresenta uma diferença de apenas 10 metros entre o ponto mais baixo e o mais alto de toda a corrida, curvas muito suaves ao nível do mar e excelente abrigo de vento, tornando-o no cenário de eleição mundial para bater recordes pessoais nos 42.195 km."
+    },
+    {
+      "question": "Qual é o tempo limite (cut-off) para concluir a maratona?",
+      "answer": "O tempo limite oficial é de 6 horas a contar da partida do último pelotão de atletas, fechando a linha de meta impreterivelmente às 15h00."
+    },
+    {
+      "question": "Onde se realiza o levantamento de dorsais e a Expo Marathon?",
+      "answer": "A Feira do Corredor (Expo Marathon) decorre na sexta-feira e sábado anteriores à prova no Palácio de Exposições e Congressos FIBES de Sevilha, local onde todos os atletas devem levantar o dorsal e o saco oficial."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e efetuar a inscrição?",
+      "answer": "As inscrições oficiais e o regulamento normativo completo estão disponíveis no portal oficial da organização em www.zurichmaratonsevilla.es."
+    }
+  ],
   "short_description": "A Zurich Maratona de Sevilha 2027 realiza-se a 21 de fevereiro em Espanha. Corre os 42,195 km num dos percursos mais planos da Europa e garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/maratona-de-sevilha-2027.webp",
   "images": [
@@ -40,6 +62,27 @@
   "results_url": null,
   "regulations_url": "https://www.zurichmaratonsevilla.es/zms-reglamento",
   "modified_at": "2026-11-11T07:46:26+00:00",
+  "subevents": [
+    {
+      "name": "Zurich Maratón de Sevilla",
+      "date": "2027-02-21",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "82,10 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Breakfast Run",
+      "date": "2027-02-20",
+      "time": "09:00",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 40.46366700000001,
     "longitude": -3.74922

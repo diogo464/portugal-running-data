@@ -7,6 +7,32 @@
   "date_start": "2027-01-10",
   "date_end": "2027-01-10",
   "description": "O Trail dos Reis – Baltar, Paredes 2027 (IV edição) realiza-se no domingo, dia 10 de janeiro de 2027, com partidas e chegadas instaladas no quartel dos Bombeiros Voluntários de Baltar (Avenida dos Bombeiros Voluntários, nº 1443), na freguesia de Baltar, concelho de Paredes, distrito do Porto. O secretariado abre às 07:30 para levantamento de dorsais e as partidas decorrem de forma escalonada às 08:30 (Trail Longo), 08:45 (Trail Curto) e 09:00 (Caminhada).\n\nA prova integra três distâncias desenhadas nos trilhos e caminhos serranos envolventes de Baltar: o Trail Longo de 25 km (reservado a maiores de 18 anos), o Trail Curto de 15 km (aberto a maiores de 16 anos) e a Caminhada de 10 km de índole não competitiva. O evento estabelece um tempo limite global de 4 horas, sendo obrigatório o porte de telemóvel operacional e apelando-se à utilização de copo próprio nos postos de abastecimento por responsabilidade ambiental.\n\nOrganizado pela Associação Humanitária dos Bombeiros Voluntários de Baltar segundo o regulamento-tipo da ATRP, o evento inclui no valor da inscrição um kit completo (mochila saco, dorsal e t-shirt técnica), seguro desportivo, reforços durante o percurso, serviço de duche nas instalações da Escola Secundária de Baltar e almoço convívio no final da manhã, culminando na entrega de prémios por escalão (Geral, Sub-29, 30–39, 40–49, 50–59 e +60 M/F) e prémio à equipa mais numerosa pelas 12:00. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail dos Reis – Baltar, Paredes 2027?",
+      "answer": "O IV Trail dos Reis realiza-se no domingo, dia 10 de janeiro de 2027, com secretariado, partidas e chegadas no quartel dos Bombeiros Voluntários de Baltar (Avenida dos Bombeiros Voluntários, nº 1443, 4585-015 Baltar, Paredes)."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida de cada prova?",
+      "answer": "O secretariado abre às 07:30 no quartel. O Trail Longo (cerca de 25 km, maiores de 18 anos) parte às 08:30, o Trail Curto (cerca de 15 km, maiores de 16 anos) parte às 08:45 e a Caminhada não competitiva (cerca de 10 km) parte às 09:00."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição do Trail dos Reis 2027?",
+      "answer": "As inscrições abrem a 15 de novembro de 2026 e encerram a 3 de janeiro de 2027: na 1ª Fase (15/11) custam 15,00€ (Trail Longo), 12,00€ (Trail Curto) e 10,00€ (Caminhada); na 2ª Fase (16/11 a 20/12) passam a 18,00€, 15,00€ e 10,00€; e na 3ª Fase (21/12 a 03/01/2027) fixam-se em 20,00€, 17,00€ e 10,00€, online ou presencialmente na Central de Comunicações dos Bombeiros Voluntários de Baltar."
+    },
+    {
+      "question": "O que está incluído no valor da inscrição e onde são os banhos?",
+      "answer": "Todas as inscrições incluem kit de participante (mochila saco, dorsal e t-shirt), seguro de acidentes pessoais, abastecimentos durante o percurso, serviço de duche nas instalações da Escola Secundária de Baltar e almoço no final da prova."
+    },
+    {
+      "question": "Qual é o tempo limite e o material obrigatório?",
+      "answer": "O tempo limite global para concluir o IV Trail dos Reis é de 4 horas. Nos percursos de Trail é obrigatório levar telemóvel totalmente operacional, sendo apelado o transporte de copo próprio para os abastecimentos e recomendado o uso de corta-vento, chapéu ou gorro."
+    },
+    {
+      "question": "Quem organiza o evento e que escalões têm direito a prémio?",
+      "answer": "A prova é organizada pela Associação Humanitária dos Bombeiros Voluntários de Baltar. São atribuídos prémios pelas 12:00 aos 3 primeiros classificados M/F da Geral e dos escalões Sub-29, 30–39, 40–49, 50–59 e +60 anos tanto no Trail Longo como no Trail Curto, além de prémio para a equipa mais numerosa."
+    }
+  ],
   "short_description": "Participa no Trail dos Reis 2027 a 10 de janeiro em Baltar, Paredes. Trail Longo 25 km, Trail Curto 15 km e Caminhada 10 km. Vê o regulamento e inscreve-te!",
   "image": null,
   "images": [],
@@ -39,6 +65,71 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2027/trail-reis/Regulamento-trail-reis-2027-min.pdf",
   "modified_at": "2026-11-11T07:45:18+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 25 km",
+      "date": "2027-01-10",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (Abertura)",
+          "price": "15,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "18,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase",
+          "price": "20,00€",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 15 km",
+      "date": "2027-01-10",
+      "time": "08:45",
+      "pricing": [
+        {
+          "name": "1ª Fase (Abertura)",
+          "price": "12,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase",
+          "price": "17,00€",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2027-01-10",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase Única (1ª a 3ª Fase)",
+          "price": "10,00€",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.1927238,
     "longitude": -8.3882625

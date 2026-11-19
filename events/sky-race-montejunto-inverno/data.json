@@ -7,6 +7,28 @@
   "date_start": "2026-11-22",
   "date_end": "2026-11-22",
   "description": "O Sky Race Montejunto Inverno 2026 realiza-se no dia 22 de novembro de 2026 (domingo), com partida única agendada para as 10:00 no Centro de Interpretação Ambiental da Serra de Montejunto, no concelho do Cadaval (distrito de Lisboa). Integrada no Campeonato Nacional de Sky Race 2026 sob a tutela da Federação de Campismo e Montanhismo de Portugal (FCMP), esta edição de inverno desafia-te num percurso circular de montanha com características técnicas de elevada exigência.\n\nA prova percorre as cristas calcárias e os trilhos técnicos da Paisagem Protegida da Serra de Montejunto, o ponto mais alto da região do Oeste, onde o relevo escarpado e as condições meteorológicas de inverno colocam à prova a tua resistência física e destreza técnica. Tens à disposição três distâncias competitivas em regime de semi-autossuficiência: o Sky Race de 26 km (2000m D+, tempo limite de 6 horas e barreira horária ao km 12 às 3 horas), o percurso de 16 km (1100m D+, limite de 4 horas) e a prova de 12 km (800m D+, limite de 4 horas).\n\nOrganizado pelo Turres Trail Clube com o apoio da Área Protegida da Serra de Montejunto e da Câmara Municipal do Cadaval, o evento garante dorsal, abastecimentos sólidos e líquidos, seguro desportivo, medalha finisher, banhos no Parque de Campismo de Montejunto e refeição ligeira final oferecida pelo município. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário de partida do Sky Race Montejunto Inverno 2026?",
+      "answer": "O Sky Race Montejunto Inverno 2026 realiza-se no dia 22 de novembro de 2026 (domingo), com partida às 10:00 no Centro de Interpretação Ambiental da Serra de Montejunto. O secretariado funciona no local das 08:00 às 09:30."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e tempos limite da prova?",
+      "answer": "O evento disponibiliza três distâncias: 26 km com cerca de 2000m D+ (tempo limite de 6 horas e corte ao km 12 às 3 horas), 16 km com 1100m D+ (tempo limite de 4 horas) e 12 km com 800m D+ (tempo limite de 4 horas)."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição no Sky Race Montejunto Inverno 2026?",
+      "answer": "As inscrições encerram a 15 de novembro de 2026 e dividem-se em três fases: até 30 de setembro (22 € nos 26 km, 12 € nos 16 km e 10 € nos 12 km), de 1 a 31 de outubro (26 € nos 26 km, 16 € nos 16 km e 12 € nos 12 km) e de 1 a 15 de novembro (28 € nos 26 km, 18 € nos 16 km e 14 € nos 12 km)."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido aos atletas?",
+      "answer": "Todos os participantes devem transportar manta térmica, telemóvel operacional, copo mínimo de 15 cl, impermeável com capuz e reservatório de água (mínimo de 1,0 litro para os 26 km e 0,5 litro para os 16 km e 12 km)."
+    },
+    {
+      "question": "Quem organiza o Sky Race Montejunto Inverno 2026 e que serviços estão incluídos?",
+      "answer": "A prova é organizada pelo Turres Trail Clube sob a tutela da FCMP e com o apoio da Câmara Municipal do Cadaval. A inscrição inclui dorsal, seguro, abastecimentos, medalha finisher, refeição ligeira após a prova e banhos no Parque de Campismo de Montejunto."
+    }
+  ],
   "short_description": "O Sky Race Montejunto Inverno 2026 realiza-se a 22 de novembro no Cadaval, Lisboa. Percursos de 26 km, 16 km e 12 km na Serra de Montejunto. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/sky-race-montejunto-inverno-2026.webp",
   "images": [
@@ -41,6 +63,95 @@
   "results_url": null,
   "regulations_url": "https://www.turresevents.com/eventos/sky-race-montejunt-inverno-2026/regulamento",
   "modified_at": "2026-11-11T07:40:38+00:00",
+  "subevents": [
+    {
+      "name": "Sky Race 26 km",
+      "date": "2026-11-22",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "22.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "26.00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "28.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "2000m D+"
+      ]
+    },
+    {
+      "name": "Sky 16 km (TC)",
+      "date": "2026-11-22",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "16.00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "18.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "1100m D+"
+      ]
+    },
+    {
+      "name": "Sky 12 km",
+      "date": "2026-11-22",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "14.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "800m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.171369,
     "longitude": -9.0510179

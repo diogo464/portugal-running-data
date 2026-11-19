@@ -7,6 +7,28 @@
   "date_start": "2027-04-04",
   "date_end": "2027-04-04",
   "description": "A Maratona de Milão 2027 (25ª edição da Wizz Air Milano Marathon) realiza-se no domingo, 4 de abril de 2027, consolidando-se como a maratona mais rápida em solo italiano (com marcas de referência de 2:06:35 no setor masculino e 2:20:15 no setor feminino). Com partida e chegada no coração monumental da Piazza del Duomo, em Milão, Itália, o evento mobiliza anualmente mais de 40.000 participantes no âmbito do Milano Running Festival.\n\nO percurso em anel de 42,195 km combina o património histórico lombardo — passando pelo Teatro alla Scala, Castello Sforzesco, Parco Sempione e Arco della Pace — com a arquitetura contemporânea de CityLife e Porta Nuova. Em paralelo com a maratona individual (partida às 08:30), realiza-se às 09:00 a UniCredit Relay Marathon, estafeta para equipas de 4 corredores ligada ao maior programa de angariação de fundos solidários de Itália (mais de 140 organizações não lucrativas apoiadas).\n\nOrganizada pela RCS Sports & Events e pela RCS Active Team sob a égide da FIDAL e da World Athletics, a competição assegura postos de abastecimento a cada 5 km, tempo limite regulamentar de 6h30, pacemakers e animação musical ao longo das avenidas milanesas. Consulta também o guia completo das principais Maratonas em Portugal e planeia o teu ritmo na nossa Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Maratona de Milão 2027?",
+      "answer": "A 25ª edição da Wizz Air Milano Marathon realiza-se no domingo, 4 de abril de 2027, com partida e chegada na Piazza del Duomo, no centro histórico de Milão (Itália). A maratona individual parte às 08:30 e a estafeta Relay Marathon às 09:00."
+    },
+    {
+      "question": "Qual é o tempo limite (cut-off) e o perfil do percurso de 42,195 km?",
+      "answer": "O traçado urbano em anel de 42,195 km é plano, rápido e fluido, sendo considerado o mais veloz de Itália. O tempo limite máximo regulamentar para concluir a maratona é de 6h30, com postos de abastecimento distribuídos a cada 5 km."
+    },
+    {
+      "question": "Quais são os preços de inscrição na Maratona e na Relay Marathon?",
+      "answer": "Na maratona individual (42,195 km) as inscrições evoluem por fases entre 89,00 € (fase inicial), 109,00 € (fase regular) e 129,00 € (fase final até 31/03/2027). Na UniCredit Relay Marathon (equipas de 4 elementos), a inscrição processa-se através das 140 organizações sem fins lucrativos do Charity Program (a partir de 220,00 € por equipa)."
+    },
+    {
+      "question": "Quais são os requisitos médicos e federativos para participar?",
+      "answer": "De acordo com as normas da FIDAL, os atletas participantes na maratona competitiva devem possuir filiação em federação nacional reconhecida pela World Athletics ou subscrição de RunCard FIDAL acompanhada do certificado médico agonístico específico para atletismo (ou inscrição no regime turístico-desportivo para cidadãos estrangeiros residentes fora de Itália)."
+    },
+    {
+      "question": "Quem organiza a Maratona de Milão e onde levantar o dorsal?",
+      "answer": "A prova é organizada pela RCS Sports & Events Srl e pela RCS Active Team (grupo RCS MediaGroup). O levantamento do dorsal, chip e kit de atleta realiza-se nos dias que antecedem a corrida no Milano Running Festival."
+    }
+  ],
   "short_description": "A 25ª Maratona de Milão 2027 (Wizz Air Milano Marathon) realiza-se a 4 de abril às 08:30 na Piazza del Duomo, Itália. Consulta o regulamento e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/maratona-de-milao-2026.webp",
   "images": [
@@ -39,6 +61,45 @@
   "results_url": null,
   "regulations_url": "https://www.milanomarathon.it/wizz-air-milano-marathon/regolamento/",
   "modified_at": "2026-11-11T07:54:22+00:00",
+  "subevents": [
+    {
+      "name": "Wizz Air Milano Marathon (42,195 km)",
+      "date": "2027-04-04",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "89,00 € (lote inicial)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "109,00 € (fase regular)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3",
+          "price": "129,00 €",
+          "until": "2027-03-31"
+        }
+      ]
+    },
+    {
+      "name": "UniCredit Relay Marathon (Estafetas 4x)",
+      "date": "2027-04-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Equipa Solidária (4 atletas)",
+          "price": "220,00 € (Charity Program)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 45.4637188,
     "longitude": 9.1906043

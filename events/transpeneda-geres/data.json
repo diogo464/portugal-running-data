@@ -7,6 +7,28 @@
   "date_start": "2027-05-28",
   "date_end": "2027-05-30",
   "description": "O TransPeneda-Gerês 2027 (TPG) realiza-se de 28 a 30 de maio de 2027 (sexta-feira a domingo), tendo como palco o coração do Parque Nacional da Peneda-Gerês, entre a Vila do Gerês (Terras de Bouro) e o Castelo de Montalegre, no concelho de Montalegre, distrito de Vila Real. Organizado pela Carlos Sá Nature Events em colaboração com os Municípios de Terras de Bouro e de Montalegre, este emblemático evento nasceu do Campeonato do Mundo de Trail de 2016 e integra o circuito Best Trail Series, o Circuito Nacional da ATRP e a pontuação internacional ITRA e UTMB.\n\nA competição estende-se por quatro desafios de montanha em regime de semi-autonomia: o TPG 110 km (partida às 06:00 de sábado na Vila do Gerês rumo a Montalegre, com tempo limite de 26h00 e bases de vida na Vila do Gerês ao Km 40 e em Paradela ao Km 80), o TPG 60 km (partida às 10:00 de sábado em Fafião com chegada a Montalegre), o TPG 40 km (percurso circular com início e fim na Vila do Gerês, partida às 06:00 e tempo limite de 11h00) e o TPG 17 km (partida às 16:00 na aldeia histórica de Pitões das Júnias até ao Castelo de Montalegre).\n\nO secretariado abre na sexta-feira (28 de maio, das 18:00 às 21:00) no centro da Vila do Gerês para todas as distâncias, prosseguindo no sábado na Vila do Gerês (05:00–06:00 para os 110 km e 40 km) e no Pavilhão Multiusos de Montalegre (07:00–08:00 para os 60 km e 13:00–15:00 para os 17 km). A inscrição inclui dorsal, brinde oficial, abastecimentos sólidos e líquidos sem copos descartáveis, medalha de finalista, refeição pós-prova, banhos e seguro desportivo, existindo ainda transferes opcionais de autocarro a partir de Montalegre para as partidas na Vila do Gerês (+10 €), Fafião (+10 €) e Pitões das Júnias (+5 €). Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o TransPeneda-Gerês 2027?",
+      "answer": "O TransPeneda-Gerês 2027 realiza-se de 28 a 30 de maio de 2027 no Parque Nacional da Peneda-Gerês, ligando os municípios de Terras de Bouro (Vila do Gerês e Fafião) e Montalegre (Pitões das Júnias e Castelo de Montalegre)."
+    },
+    {
+      "question": "Quais são os horários e locais de partida das quatro distâncias?",
+      "answer": "Todas as provas partem no sábado, 29 de maio de 2027: os 110 km (rumo a Montalegre) e os 40 km (circular) partem às 06:00 no centro da Vila do Gerês; os 60 km partem às 10:00 em Fafião (rumo a Montalegre); e os 17 km partem às 16:00 em Pitões das Júnias com chegada ao Castelo de Montalegre."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "Após a Fase Promocional (15 a 30 de setembro de 2026), decorre a 1ª Fase (1 de outubro de 2026 a 25 de abril de 2027: 115 € nos 110 km, 70 € nos 60 km, 50 € nos 40 km e 25 € nos 17 km) e a 2ª Fase (26 de abril a 21 de maio de 2027: 120 €, 75 €, 55 € e 30 €, respetivamente)."
+    },
+    {
+      "question": "Onde funciona o secretariado e existem autocarros para as partidas?",
+      "answer": "O secretariado abre na sexta-feira (28 de maio, 18:00–21:00) na Vila do Gerês para todas as provas, e no sábado funciona na Vila do Gerês (05:00–06:00 para 110 km e 40 km) e no Pavilhão Multiusos de Montalegre (07:00–08:00 para 60 km e 13:00–15:00 para 17 km). Existem transferes opcionais desde Montalegre para a Vila do Gerês (+10 €), Fafião (+10 €) e Pitões das Júnias (+5 €)."
+    },
+    {
+      "question": "Que material obrigatório é exigido aos atletas?",
+      "answer": "Em todas as distâncias é obrigatório transportar telemóvel operacional, manta de sobrevivência, apito, reserva alimentar e copo reutilizável. Nos 60 km acrescem 2 frontais operacionais, e nos 110 km são ainda exigidos sistema GPS com track, casaco impermeável com capuz, camisola térmica de mangas compridas, banda elástica adesiva e drop bag."
+    }
+  ],
   "short_description": "O TransPeneda-Gerês 2027 realiza-se de 28 a 30 de maio entre o Gerês e Montalegre, com provas de trail de 110 km, 60 km, 40 km e 17 km. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-transpeneda-geres.webp",
   "images": [
@@ -47,6 +69,120 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/transpeneda-geres-2027/regulamento_pt_1789516813.pdf",
   "modified_at": "2026-11-13T18:35:26+00:00",
+  "subevents": [
+    {
+      "name": "TPG 110 km",
+      "date": "2027-05-29",
+      "time": "06:00",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "105.00 €",
+          "after": "2026-09-15",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "115.00 €",
+          "after": "2026-10-01",
+          "until": "2027-04-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "120.00 €",
+          "after": "2027-04-26",
+          "until": "2027-05-21",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "TPG 60 km",
+      "date": "2027-05-29",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "60.00 €",
+          "after": "2026-09-15",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "70.00 €",
+          "after": "2026-10-01",
+          "until": "2027-04-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "75.00 €",
+          "after": "2027-04-26",
+          "until": "2027-05-21",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "TPG 40 km",
+      "date": "2027-05-29",
+      "time": "06:00",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "40.00 €",
+          "after": "2026-09-15",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "50.00 €",
+          "after": "2026-10-01",
+          "until": "2027-04-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "55.00 €",
+          "after": "2027-04-26",
+          "until": "2027-05-21",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "TPG 17 km",
+      "date": "2027-05-29",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "20.00 €",
+          "after": "2026-09-15",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "25.00 €",
+          "after": "2026-10-01",
+          "until": "2027-04-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "30.00 €",
+          "after": "2027-04-26",
+          "until": "2027-05-21",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.7282173,
     "longitude": -8.1626317

@@ -1,0 +1,134 @@
+{
+  "id": 66725,
+  "slug": "trail-aldeia-da-granja",
+  "url": "https://www.portugalrunning.com/eventos/trail-aldeia-da-granja/",
+  "title": "3º Trail Aldeia da Granja 2026",
+  "date": "2026-11-08",
+  "date_start": "2026-11-08",
+  "date_end": "2026-11-08",
+  "description": "O 3º Trail Aldeia da Granja 2026 realiza-se a 8 de Novembro em Vialonga, Vila Franca de Xira. Com organização da Equipa de Atletismo da Sociedade Recreativa da Granja, a prova promove a prática desportiva aliada à natureza.\n\nEstão disponíveis três desafios para diferentes níveis: um Trail Longo competitivo de 24 km, um Trail Curto de 12 km e uma Caminhada lúdica de 8 km, com percursos pelas paisagens rurais que circundam a localidade.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Trail Aldeia da Granja 2026?",
+      "answer": "A prova decorre no dia 8 de Novembro de 2026. As partidas têm início às 09:00 com o Trail Longo."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis?",
+      "answer": "O evento conta com um Trail Longo de 24 km, um Trail Curto de 12 km e uma Caminhada não competitiva de 8 km."
+    },
+    {
+      "question": "Onde é o local de partida e chegada?",
+      "answer": "Todas as distâncias têm início e fim na Sociedade Recreativa da Granja, em Vialonga (Vila Franca de Xira)."
+    },
+    {
+      "question": "Quais são os prazos de inscrição?",
+      "answer": "As inscrições oficiais dividem-se em várias fases, com a 2ª fase a terminar a 18 de Outubro e a 3ª fase a 1 de Novembro de 2026. Acede à plataforma de inscrições para garantir o teu lugar."
+    },
+    {
+      "question": "Onde posso descarregar o regulamento oficial?",
+      "answer": "O documento PDF com as regras completas da prova está disponível para consulta e download nesta página."
+    }
+  ],
+  "short_description": "O 3º Trail Aldeia da Granja realiza-se a 8 de Novembro em Vialonga, Vila Franca de Xira. Consulta os horários, percursos, regulamento e inscreve-te já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-aldeia-da-granja-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-aldeia-da-granja-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Equipa de Atletismo da Sociedade Recreativa da Granja",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Vila Franca de Xira, Lisboa",
+    "street_address": null,
+    "locality": "Vila Franca de Xira",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/3-trail-aldeia-da-granja",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/3-trail-aldeia-da-granja",
+  "regulations_url": "https://assets.acorrer.pt/media/9896/6a98437b501ae_Regulamento.pdf",
+  "modified_at": "2026-11-06T07:58:28+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo (24 Km)",
+      "date": "2026-11-08",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "16.00 €",
+          "until": "2026-09-20"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "17.00 €",
+          "until": "2026-10-18"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "19.00 €",
+          "until": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto (12 Km)",
+      "date": "2026-11-08",
+      "time": "09:10",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "until": "2026-09-20"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13.00 €",
+          "until": "2026-10-18"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "15.00 €",
+          "until": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada (8 Km)",
+      "date": "2026-11-08",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "9.00 €",
+          "until": "2026-09-20"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "until": "2026-10-18"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "12.00 €",
+          "until": "2026-11-01"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2027-01-17",
   "date_end": "2027-01-17",
   "description": "O Pirâmide Radical Trail 2027 realiza-se no dia 17 de Janeiro de 2027 (Domingo), com partida às 09:00 junto à Sede da Junta de Freguesia da Gandra, no concelho de Ponte de Lima, distrito de Viana do Castelo. O evento é organizado pelo Pirâmide Radical Clube e tem lotação limitada a 300 participantes.\n\nO programa desportivo é disputado em três distâncias pelos trilhos florestais e serranos de Ponte de Lima: o Trail Longo (25 km, 1000 m D+) com partida às 09:00 (09:15 no programa do regulamento), o Trail Curto (16 km, 600 m D+) com partida às 09:15 (09:20 no regulamento) e a Caminhada (10 km, 350 m D+) com início às 09:20 (09:25 no regulamento).\n\nAs inscrições incluem dorsal com chip de cronometragem eletrónica, abastecimentos líquidos e sólidos (em regime de semiautonomia sem copos descartáveis), prémio de participação Finisher, seguro desportivo, transporte em caso de abandono e banhos. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Pirâmide Radical Trail 2027?",
+      "answer": "O Pirâmide Radical Trail 2027 realiza-se no domingo, 17 de Janeiro de 2027, na freguesia da Gandra, concelho de Ponte de Lima (Viana do Castelo), com secretariado e partida junto à Sede da Junta de Freguesia da Gandra."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e tempos limite de cada prova?",
+      "answer": "O evento compreende três percursos: Trail Longo de 25 km com 1000 m D+ (tempo limite de 4h00), Trail Curto de 16 km com 600 m D+ (tempo limite de 3h00) e Caminhada não cronometrada de 10 km com 350 m D+ (tempo limite de 3h00)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "Até 3 de janeiro de 2027 (1ª fase), o Trail Longo (25 km) custa 13,00€, o Trail Curto (16 km) custa 10,00€ e a Caminhada (10 km) custa 8,00€. De 4 a 10 de janeiro de 2027 (2ª fase), o Trail Longo passa para 15,00€, o Trail Curto para 13,00€ e a Caminhada mantém-se nos 8,00€. O evento está limitado a 300 vagas."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona na Sede da Junta de Freguesia da Gandra (Ponte de Lima) no sábado, 16 de janeiro de 2027, das 15:00 às 18:00, e no domingo, dia da prova (17 de janeiro de 2027), das 08:00 às 09:00."
+    },
+    {
+      "question": "Que prémios e escalões estão previstos no regulamento?",
+      "answer": "Todos os atletas que concluam a prova dentro do tempo limite recebem prémio Finisher. Há troféus para os 3 primeiros classificados da geral masculina e feminina, para os 3 primeiros de cada escalão (Seniores 16-39 anos, M/F40, M/F50 e M/F60+) no Trail Longo e Trail Curto, e troféu para a equipa mais numerosa. A entrega de prémios decorre às 12:00."
+    }
+  ],
   "short_description": "O Pirâmide Radical Trail 2027 realiza-se a 17 de janeiro na Gandra, Ponte de Lima. Provas de Trail 25 km (1000 m D+), 16 km (600 m D+) e Caminhada 10 km.",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-piramide-radical-trail.webp",
   "images": [
@@ -41,6 +63,68 @@
   "results_url": null,
   "regulations_url": "https://sinctime.com/storage/files/eventos/3d32/0fc5/0403/4a6f/aacf/93ab/3413/786c.pdf",
   "modified_at": "2026-11-11T07:45:40+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 25 km",
+      "date": "2027-01-17",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "13,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,00€",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 4h00"
+      ]
+    },
+    {
+      "name": "Trail Curto 16 km",
+      "date": "2027-01-17",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13,00€",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 3h00"
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2027-01-17",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "8,00€",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 3h00"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.7809537,
     "longitude": -8.502332599999999

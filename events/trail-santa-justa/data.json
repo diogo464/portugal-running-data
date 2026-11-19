@@ -1,0 +1,118 @@
+{
+  "id": 50927,
+  "slug": "trail-santa-justa",
+  "url": "https://www.portugalrunning.com/eventos/trail-santa-justa/",
+  "title": "Trail Santa Justa 2026",
+  "date": "2026-09-27",
+  "date_start": "2026-09-27",
+  "date_end": null,
+  "description": "O Trail Santa Justa 2026 (14ª edição) realiza-se a 27 de setembro de 2026 na cidade de Valongo, integrando os prestigiados circuitos da ATRP. Com partida e chegada junto à icónica Igreja de Santa Justa, o evento percorre os emblemáticos trilhos e cumes das serras de Santa Justa e de Pias, no coração do Parque das Serras do Porto.\n\nOrganizado pela ATAD – Amigos do Trail em parceria com o Município de Valongo, o programa é composto pelo Trail Longo (31 km), pelo Trail Curto (15 km) e por uma prova aberta de 10 km a correr ou a andar, proporcionando uma experiência imersiva de pura montanha e convívio desportivo.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Trail Santa Justa 2026?",
+      "answer": "O evento realiza-se no domingo, 27 de setembro de 2026, com início das primeiras partidas às 08h00 em Valongo."
+    },
+    {
+      "question": "Onde fica situada a partida e chegada das provas?",
+      "answer": "A concentração, partidas e chegadas decorrem junto à Igreja de Santa Justa, na Rua Padre Santos Loureiro, em Valongo."
+    },
+    {
+      "question": "Quais são as distâncias e horários do programa?",
+      "answer": "O evento integra o Trail Longo de 31 km (partida às 08h00), o Trail Curto de 15 km (às 09h00) e a prova aberta de 10 km a correr ou a andar (às 09h15)."
+    },
+    {
+      "question": "As provas pontuam para circuitos nacionais oficiais?",
+      "answer": "Sim, o Trail Longo de 31 km integra o Circuito Nacional de Trail da ATRP e o Trail Curto de 15 km pontua para o Circuito Nacional de Trail Sprint da ATRP."
+    },
+    {
+      "question": "Quais são os prazos e valores de inscrição?",
+      "answer": "As inscrições oficiais decorrem online até 23 de setembro, variando entre 10,00 € (10 km) e 13,00 € a 21,00 € para as provas de trail running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail Santa Justa 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-santa-justa.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-santa-justa.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [
+    "atrp"
+  ],
+  "circuit_slugs": [
+    "circuito-atrp"
+  ],
+  "organizer": "ATAD – Amigos do Trail e Município de Valongo",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Igreja de Santa Justa, Valongo",
+    "street_address": null,
+    "locality": "Valongo",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/trail-santa-justa-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/trail-santa-justa-2026",
+  "regulations_url": "https://stopandgo.net/storage/events/trail-santa-justa-2026/69f1ec996e49d_regulamento_2026.pdf",
+  "modified_at": "2026-10-19T11:08:59+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo",
+      "date": "2026-09-27",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 31/08)",
+          "price": "18.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "2ª Fase (até 23/09)",
+          "price": "21.00 €",
+          "until": "2026-09-23"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto",
+      "date": "2026-09-27",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 31/08)",
+          "price": "13.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "2ª Fase (até 23/09)",
+          "price": "15.00 €",
+          "until": "2026-09-23"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada / Corrida",
+      "date": "2026-09-27",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "10.00 €",
+          "until": "2026-09-23"
+        }
+      ]
+    }
+  ]
+}

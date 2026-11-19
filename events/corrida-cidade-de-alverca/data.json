@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "A Corrida Cidade de Alverca 2026 (9ª edição) realiza-se no dia 15 de Novembro de 2026 (Domingo), com partidas a partir das 09:15 em frente ao Centro de Estágio do FC Alverca, na freguesia de Alverca do Ribatejo e Sobralinho, concelho de Vila Franca de Xira, distrito de Lisboa. Esta prova popular celebra o desporto e o património aeronáutico da cidade.\n\nO programa inclui a rápida Corrida de 10 km (com partida às 10:00 e cronometragem por chip no dorsal) e a participativa Caminhada de 6 km (com partida às 09:15). O percurso citadino e plano percorre a Avenida Vilar Queiroz, o viaduto ferroviário, as imediações da OGMA e o agradável passeio ribeirinho junto ao Tejo, culminando no tradicional convívio final com bifana.\n\nA organização do evento é promovida pela Associação Portugal Talentus, com o apoio da Câmara Municipal de Vila Franca de Xira, da Junta de Freguesia de Alverca, da Força Aérea Portuguesa e da OGMA.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida Cidade de Alverca 2026?",
+      "answer": "A 9ª edição realiza-se no domingo, 15 de novembro de 2026, com partidas às 09:15 (caminhada) e 10:00 (corrida 10 km) junto ao Centro de Estágio do FC Alverca, concelho de Vila Franca de Xira."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis e quem pode participar?",
+      "answer": "O evento dispõe da Corrida de 10 km (para participantes a partir dos 18 anos) e da Caminhada de 6 km (aberta a participantes a partir dos 6 anos e famílias)."
+    },
+    {
+      "question": "O que inclui o kit de participante da prova?",
+      "answer": "O kit inclui t-shirt técnica unissexo, saco/mochila, dorsal oficial, chip eletrónico (apenas para a corrida de 10 km), medalha de finalista e convívio final com bifana."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento dos dorsais?",
+      "answer": "O levantamento decorre no Alverca Padel Club a 13 de novembro (20h00 às 22h30) e 14 de novembro (09h30 às 12h30), ou no próprio dia da prova entre as 08h00 e 09h00 apenas para residentes a mais de 20 km."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento oficial pode ser consultado no documento oficial da organização: https://xistarca.pt/wp-content/uploads/Regulamento-9Corrida-Cidade-de-Alverca.pdf."
+    }
+  ],
   "short_description": "A Corrida Cidade de Alverca 2026 realiza-se a 15 de novembro em Alverca do Ribatejo. Corrida de 10 km e caminhada de 5 km. Consulta o percurso e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corrida-cidade-de-alverca.webp",
   "images": [
@@ -41,6 +63,58 @@
   "results_url": "https://xistarca.pt/eventos/corrida-cidade-de-alverca-2026",
   "regulations_url": "https://xistarca.pt/wp-content/uploads/Regulamento-9Corrida-Cidade-de-Alverca.pdf",
   "modified_at": "2026-11-12T06:20:20+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-11-15",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1º Prazo",
+          "price": "10.00 € (31/08/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2º Prazo",
+          "price": "12.50 € (09/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Última Hora",
+          "price": "20.00 € (14/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 6 km",
+      "date": "2026-11-15",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "1º Prazo",
+          "price": "8.00 € (31/08/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2º Prazo",
+          "price": "10.00 € (09/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Última Hora",
+          "price": "20.00 € (14/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.89788,
     "longitude": -9.0350158

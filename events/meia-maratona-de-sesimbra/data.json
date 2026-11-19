@@ -7,6 +7,28 @@
   "date_start": "2027-02-21",
   "date_end": "2027-02-21",
   "description": "A Meia Maratona de Sesimbra 2027 realiza-se no dia 21 de fevereiro de 2027 (Domingo), com concentração, partida e chegada no emblemático Sesimbra Natura Park, no concelho de Sesimbra, distrito de Setúbal. Promovida pela Xistarca num cenário privilegiado rodeado de pinhais, charcas e natureza preservada, a prova proporciona uma experiência atlética revigorante às portas da Área Metropolitana de Lisboa.\n\nO programa desportivo inicia-se às 09:30 com a Kids Race (500 m) dedicada aos jovens praticantes, seguindo-se a Meia Maratona (21 km) às 10:00, a Corrida de 10 km às 10:30 e a Caminhada de 5 km às 10:35. Desenhados em piso de terra batida e caminhos rurais no interior da herdade, os percursos contam com postos de abastecimento aos 5 km, 10 km, 15 km e na meta, marcadores de ritmo (pacers dos 4:00 min/km aos 6:00 min/km), cronometragem eletrónica com chip no dorsal (21 km e 10 km), t-shirt técnica e medalha de finalista.\n\nAs inscrições oficiais decorrem online em cinco fases de antecipação (até 7 de dezembro, 25 de janeiro, 15 de fevereiro, 18 de fevereiro e última hora). A organização assegura parque de estacionamento gratuito no interior do recinto, serviço de guarda-roupa e entrega prévia do kit de participante nos dias 19 de fevereiro (em Lisboa, das 10:00 às 20:00) e 20 de fevereiro (no Sesimbra Natura Park, das 10:00 às 18:00), não existindo levantamento de dorsais no próprio dia do evento. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Meia Maratona de Sesimbra 2027?",
+      "answer": "A prova realiza-se no dia 21 de fevereiro de 2027 (Domingo), com concentração, partida e chegada no Sesimbra Natura Park, no concelho de Sesimbra, distrito de Setúbal."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida das corridas?",
+      "answer": "O programa inicia-se às 09:30 com a Kids Race de 500 m, seguindo-se a Meia Maratona de 21 km às 10:00, a Corrida de 10 km às 10:30 e a Caminhada de 5 km às 10:35."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento dos dorsais e kit de participante?",
+      "answer": "A entrega decorre na sexta-feira, 19 de fevereiro de 2027 (das 10:00 às 20:00), nas instalações da Xistarca em Lisboa (Calçada da Tapada, 71A), e no sábado, 20 de fevereiro (das 10:00 às 18:00), no Sesimbra Natura Park. Não existe levantamento de dorsais no próprio dia do evento."
+    },
+    {
+      "question": "Existe estacionamento, pacers e guarda-roupa no local?",
+      "answer": "Sim, os participantes dispõem de estacionamento gratuito no interior do Sesimbra Natura Park, serviço de guarda-roupa junto à partida/meta e marcadores de ritmo (pacers entre 4:00 min/km e 6:00 min/km) nas provas de 21 km e 10 km."
+    },
+    {
+      "question": "Como efetuar a inscrição e quais os valores da Meia Maratona de Sesimbra?",
+      "answer": "As inscrições oficiais decorrem online através da ligação oficial de inscrição disponível no topo desta página, com valores escalonados em cinco fases: 14,00 € a 28,00 € na Meia Maratona (21 km), 10,00 € a 20,00 € na Corrida (10 km), 8,00 € a 18,00 € na Caminhada (5 km) e 4,00 € a 10,00 € na Kids Race (500 m)."
+    }
+  ],
   "short_description": "A Meia Maratona de Sesimbra realiza-se a 21 de fevereiro de 2027. Percursos de 21 km, 10 km, 5 km e Kids Race no Sesimbra Natura Park. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-de-sesimbra.webp",
   "images": [
@@ -47,6 +69,32 @@
   "results_url": null,
   "regulations_url": "https://meiamaratonasesimbra.pt/informacoes/",
   "modified_at": "2026-11-11T07:46:22+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona – 21 km",
+      "date": "2027-02-21",
+      "time": "10:00",
+      "pricing": []
+    },
+    {
+      "name": "Corrida – 10 km",
+      "date": "2027-02-21",
+      "time": "10:30",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada – 5 km",
+      "date": "2027-02-21",
+      "time": "10:35",
+      "pricing": []
+    },
+    {
+      "name": "Kids Race – 500 m",
+      "date": "2027-02-21",
+      "time": "09:30",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 38.5245048,
     "longitude": -9.100766

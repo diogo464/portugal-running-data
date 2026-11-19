@@ -7,6 +7,28 @@
   "date_start": "2026-11-30",
   "date_end": "2026-11-30",
   "description": "A Corrida dos Restauradores 2026 (6ª edição) realiza-se na noite de segunda-feira, 30 de Novembro de 2026, com partida e chegada na emblemática Praça do Município, no coração da cidade do Fundão (distrito de Castelo Branco). Esta prova noturna de estrada antecede e celebra uma das mais antigas e singulares tradições fundanenses: a histórica Arruada do 1º de Dezembro, em que à meia-noite a população percorre as ruas em surdina para assinalar a Restauração da Independência de 1640.\n\nEmoldurada pela encosta norte da Serra da Gardunha e pela riqueza histórica da Cova da Beira, a competição desenrola-se num traçado urbano que atravessa as principais artérias do centro do Fundão. O programa arranca às 19:00 com a Corrida da Pequenada (Sub-7, 280 m) e as Corridas Jovens (Sub-10 a Sub-16, entre 280 m e 2,2 km), seguindo-se às 21:00 o tiro de partida para a prova rainha de 10 km (Sub-20 a Veteranos), a corrida de 5 km para Sub-18 e a Caminhada de 5 km aberta a toda a comunidade.\n\nOrganizada conjuntamente pela Câmara Municipal do Fundão e pelo Grupo Convívio e Amizade nas Donas, com direção técnica e arbitragem em articulação com a Associação de Atletismo de Castelo Branco, a prova assegura cronometragem eletrónica por chip, t-shirt técnica oficial e o tradicional reforço alimentar quente no final (sopa, sandes e bebida) antes do arranque da Arruada à meia-noite. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida dos Restauradores 2026?",
+      "answer": "A 6ª Corrida dos Restauradores realiza-se na noite de segunda-feira, 30 de novembro de 2026, com partida e chegada na Praça do Município, na cidade do Fundão (distrito de Castelo Branco). As provas jovens iniciam-se às 19:00 e a corrida principal de 10 km, os 5 km Sub-18 e a caminhada de 5 km partem às 21:00."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição?",
+      "answer": "As inscrições decorrem até 22 de novembro de 2026 (com tamanho de t-shirt garantido para inscritos até 10 de novembro). A prova de 10 km tem um custo de 10,00 €, a Caminhada de 5 km custa 10,00 € para adultos (18 anos ou mais) e 5,00 € para menores de 18 anos, enquanto todas as provas jovens dos escalões Sub-7 a Sub-18 são gratuitas."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento do kit de atleta e dorsal?",
+      "answer": "O kit de participação (composto por t-shirt técnica oficial, dorsal com chip nas provas cronometradas e reforço alimentar final com sopa, sandes e bebida) pode ser levantado no Casino Fundanense, na Praça do Município (6230-338 Fundão), nos dias 29 e 30 de novembro de 2026."
+    },
+    {
+      "question": "Qual é o tempo limite da prova e que prémios são atribuídos?",
+      "answer": "O tempo limite para concluir a prova principal de 10 km é de 01h40. São atribuídos troféus aos 3 primeiros classificados da geral masculina e feminina dos 10 km e à 1ª equipa coletiva M/F (soma dos 4 primeiros atletas), além de medalhas aos 3 primeiros de cada escalão (Sub-10 a Veteranos M65/F65) e a todos os participantes da Corrida da Pequenada (Sub-7)."
+    },
+    {
+      "question": "Quem organiza a Corrida dos Restauradores no Fundão?",
+      "answer": "O evento é organizado pela Câmara Municipal do Fundão e pelo Grupo Convívio e Amizade nas Donas, contando com direção técnica e arbitragem em articulação com a Associação de Atletismo de Castelo Branco."
+    }
+  ],
   "short_description": "A Corrida dos Restauradores 2026 realiza-se a 30 de novembro no Fundão. Corrida noturna de 10 km, 5 km, jovens e caminhada. Consulta percurso e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corrida-dos-restauradores.webp",
   "images": [
@@ -44,6 +66,61 @@
   "results_url": null,
   "regulations_url": "https://waitastart.com/wp-content/uploads/eventos/75514/regulamento-20261023195843-4a738e.pdf",
   "modified_at": "2026-11-13T18:35:43+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Principal 10 km (Sub-20 a Veteranos)",
+      "date": "2026-11-30",
+      "time": "21:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "10,00 €",
+          "until": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "name": "Corrida Jovem Sub-18 (5 km)",
+      "date": "2026-11-30",
+      "time": "21:00",
+      "pricing": [
+        {
+          "name": "Escalão Sub-18 (2009-2010)",
+          "price": "0,00 €",
+          "until": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada (5 km)",
+      "date": "2026-11-30",
+      "time": "21:00",
+      "pricing": [
+        {
+          "name": "Menores de 18 anos",
+          "price": "5,00 €",
+          "until": "2026-11-22"
+        },
+        {
+          "name": "18 anos ou mais",
+          "price": "10,00 €",
+          "until": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "name": "Corridas Jovens & Pequenada (Sub-7 a Sub-16)",
+      "date": "2026-11-30",
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "Sub-7 (19:00), Sub-10 (19:05), Sub-12 (19:10), Sub-14 (19:15) e Sub-16 (19:30)",
+          "price": "0,00 €",
+          "until": "2026-11-22"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.1377574,
     "longitude": -7.5007514

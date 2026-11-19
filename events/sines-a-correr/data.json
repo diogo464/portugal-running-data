@@ -1,0 +1,112 @@
+{
+  "id": 49221,
+  "slug": "sines-a-correr",
+  "url": "https://www.portugalrunning.com/eventos/sines-a-correr/",
+  "title": "Sines a Correr 2026",
+  "date": "2026-09-26",
+  "date_start": "2026-09-26",
+  "date_end": null,
+  "description": "O Sines a Correr 2026 (2ª edição) realiza-se no dia 26 de Setembro de 2026 na emblemática cidade costeira de Sines, no distrito de Setúbal. Promovida numa sólida parceria entre a HMS Sports e a Câmara Municipal de Sines, a iniciativa convida milhares de entusiastas do atletismo de estrada e do pedestrianismo a viverem uma manhã repleta de desporto, superação e convívio junto à costa alentejana.\n\nCom o centro nevrálgico, partida e meta instalados na panorâmica Avenida Vasco da Gama, em frente à baía marítima, o evento apresenta um percurso plano e veloz na Corrida de 10 km (com cronometragem eletrónica de chips e classificações por escalão) e uma participativa Caminhada de 5 km aberta a todas as faixas etárias. Ambas as distâncias partem em simultâneo às 10:00, incluindo a oferta de t-shirt técnica oficial, abastecimentos de água e uma medalha comemorativa de conclusão para todos os atletas.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Sines a Correr 2026?",
+      "answer": "A segunda edição realiza-se no sábado, 26 de Setembro de 2026, com partida e chegada situadas na Avenida Vasco da Gama, em Sines."
+    },
+    {
+      "question": "Quais são as distâncias e os horários de partida?",
+      "answer": "O evento integra a Corrida de 10 km e a Caminhada de 5 km, ambas com partida em simultâneo marcada para as 10:00."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial e quais os valores?",
+      "answer": "As inscrições oficiais decorrem no website oficial sinesacorrer.pt com valores em três fases: até 30 de Junho (10€ corrida / 8€ caminhada), até 31 de Agosto (11€ corrida / 9€ caminhada) e até 25 de Setembro (12€ corrida / 10€ caminhada)."
+    },
+    {
+      "question": "A prova de 10 km tem classificação e cronometragem?",
+      "answer": "Sim, a Corrida de 10 km dispõe de cronometragem eletrónica através de chip integrado no dorsal, com publicação de classificações individuais e por equipas."
+    },
+    {
+      "question": "A que têm direito os participantes inscritos?",
+      "answer": "Todos os inscritos recebem dorsal oficial, seguro desportivo, t-shirt técnica do evento, abastecimentos líquidos e medalha finisher após cruzar a meta."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Sines a Correr 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sines-a-correr.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sines-a-correr.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "HMS Sports e Câmara Municipal de Sines",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Avenida Vasco da Gama, Sines",
+    "street_address": null,
+    "locality": "Sines",
+    "region": "Setúbal",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://sinesacorrer.pt/",
+  "registration_url": null,
+  "results_url": "https://sinesacorrer.pt/",
+  "regulations_url": "https://sinesacorrer.pt/?local=regulations",
+  "modified_at": "2026-10-31T20:42:39+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 Km",
+      "date": "2026-09-26",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10,00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "11,00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "12,00 €",
+          "until": "2026-09-25"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 Km",
+      "date": "2026-09-26",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "8,00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "9,00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "10,00 €",
+          "until": "2026-09-25"
+        }
+      ]
+    }
+  ]
+}

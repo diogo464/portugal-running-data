@@ -7,6 +7,28 @@
   "date_start": "2027-04-04",
   "date_end": "2027-04-04",
   "description": "O Stc Ocr 2027 (7ª edição do STC Ultimate Obstacle Challenge) realiza-se no domingo, 4 de Abril de 2027, na cidade de Santiago do Cacém, distrito de Setúbal. Com concentração de atletas a partir das 08:00 e início das partidas por vagas às 09:00 (com saídas de 15 em 15 minutos) junto à Capela de São Pedro no Passeio das Romeirinhas, esta prova de obstáculos combina resistência em corrida, força e destreza técnica.\n\nO traçado tem uma extensão aproximada de 8 km e desafia os participantes com cerca de 38 obstáculos naturais e artificiais — incluindo transposição de muros, subida a cordas e árvores, transporte e arrasto de cargas, rastejamento e natação — distribuídos entre a zona histórica da cidade, o Parque do Rio da Figueira e a encosta envolvente ao Castelo de Santiago do Cacém. O evento divide-se em duas vertentes: STC Elite (competitiva com chip e colete obrigatório, limitada a 170 vagas nas duas primeiras vagas de partida para Masculinos e Femininos, onde a falha num obstáculo implica eliminação competitiva) e STC Fun (participação individual ou em equipa, sem cronometragem nem obrigatoriedade de transpor todos os obstáculos).\n\nOrganizado pela Os Chaparros BTT Team Associação, o evento dispõe de dois postos de abastecimento (a meio do percurso e na meta), kit de atleta com t-shirt técnica, serviço de bengaleiro no recinto e banhos nos balneários do Pavilhão Municipal de Desportos de Santiago do Cacém, premiando a Geral e 10 escalões etários (dos 16 aos +60 anos) na vertente Elite, bem como a Equipa Mais Numerosa.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Stc Ocr 2027?",
+      "answer": "A 7ª edição do STC Ultimate Obstacle Challenge (Stc Ocr 2027) realiza-se no domingo, 4 de Abril de 2027, com partida e chegada junto à Capela de São Pedro no Passeio das Romeirinhas, na cidade de Santiago do Cacém (distrito de Setúbal). A concentração inicia-se às 08:00 e as partidas arrancam às 09:00 por vagas de atletas a cada 15 minutos."
+    },
+    {
+      "question": "Qual é a diferença entre as vertentes STC Elite e STC Fun?",
+      "answer": "Ambas percorrem os cerca de 8 km com 38 obstáculos naturais e artificiais. A vertente STC Elite é estritamente individual e competitiva (limitada a 170 vagas, com partida na 1ª vaga para Masculinos e 2ª vaga para Femininas), tem cronometragem por chip e uso obrigatório de colete STC, sendo obrigatória a superação integral de todos os obstáculos sob pena de recolha do chip/colete. A vertente STC Fun (individual ou em equipa) não é cronometrada e privilegia a entreajuda, sem obrigação de completar todos os obstáculos."
+    },
+    {
+      "question": "Quais são os preços e as 4 fases de inscrição no Stc Ocr 2027?",
+      "answer": "As inscrições dividem-se em 4 fases: 1ª Fase (01/11/2026 a 07/01/2027) — 24,00 € em STC Elite e 19,00 € em STC Fun; 2ª Fase (08/01 a 17/02/2027) — 28,00 € em Elite e 23,00 € em Fun; 3ª Fase (18/02 a 17/03/2027) — 32,00 € em Elite e 27,00 € em Fun; 4ª Fase (18/03 a 01/04/2027) — 36,00 € em Elite e 31,00 € em Fun. A transferência de inscrição para outro atleta é permitida até 17 de março de 2027."
+    },
+    {
+      "question": "Qual é a idade mínima e que escalões são premiados?",
+      "answer": "A idade mínima de participação é de 16 anos (menores de 18 anos devem entregar o termo de responsabilidade assinado pelo representante legal). Na vertente STC Elite são atribuídos prémios individuais masculinos e femininos à Geral e aos escalões 16-19, 20-24, 25-29, 30-34, 35-39, 40-44, 45-49, 50-54, 55-59 e +60 anos, além de troféu para a Equipa Mais Numerosa."
+    },
+    {
+      "question": "O que inclui o kit de atleta e onde estão disponíveis bengaleiro e banhos?",
+      "answer": "O kit de atleta inclui t-shirt técnica oficial (tamanhos S a XXXL), dorsal identificativo, seguro desportivo, ofertas de parceiros e dois abastecimentos (a meio do percurso e na meta). O evento dispõe de bengaleiro no recinto da prova e de balneários com duches disponíveis no Pavilhão Municipal de Desportos de Santiago do Cacém."
+    }
+  ],
   "short_description": "O Stc Ocr 2027 (STC Ultimate Obstacle Challenge) realiza-se a 4 de abril em Santiago do Cacém. Prova OCR de 8 km com 38 obstáculos. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-stc-ocr.webp",
   "images": [
@@ -37,6 +59,85 @@
   "results_url": null,
   "regulations_url": "https://waitastart.com/wp-content/uploads/eventos/74963/regulamento-20261026143403-b38ad8.pdf",
   "modified_at": "2026-11-11T07:54:17+00:00",
+  "subevents": [
+    {
+      "name": "STC Elite — 8 km + 38 Obstáculos (Competitiva • Limite 170 vagas)",
+      "date": "2027-04-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "24,00 €",
+          "after": "2026-11-01",
+          "until": "2027-01-07",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "28,00 €",
+          "after": "2027-01-08",
+          "until": "2027-02-17",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "32,00 €",
+          "after": "2027-02-18",
+          "until": "2027-03-17",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "36,00 €",
+          "after": "2027-03-18",
+          "until": "2027-04-01",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: 1 abastecimento a meio do percurso (~Km 4) + 1 abastecimento final na meta",
+        "🎒 Material Obrigatório: Dorsal identificativo, colete STC e chip eletrónico (fornecidos pela organização)"
+      ]
+    },
+    {
+      "name": "STC Fun — 8 km + 38 Obstáculos (Individual ou Grupo • Lazer)",
+      "date": "2027-04-04",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "19,00 €",
+          "after": "2026-11-01",
+          "until": "2027-01-07",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "23,00 €",
+          "after": "2027-01-08",
+          "until": "2027-02-17",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "27,00 €",
+          "after": "2027-02-18",
+          "until": "2027-03-17",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "31,00 €",
+          "after": "2027-03-18",
+          "until": "2027-04-01",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: 1 abastecimento a meio do percurso (~Km 4) + 1 abastecimento final na meta"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.0158454,
     "longitude": -8.6996335

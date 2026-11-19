@@ -1,0 +1,138 @@
+{
+  "id": 55214,
+  "slug": "sem-limites-trail",
+  "url": "https://www.portugalrunning.com/eventos/sem-limites-trail/",
+  "title": "Sem Limites Trail 2026",
+  "date": "2026-10-18",
+  "date_start": "2026-10-18",
+  "date_end": null,
+  "description": "O Sem Limites Trail 2026 realiza-se no domingo, 18 de Outubro de 2026, no concelho de Amarante, distrito do Porto, com partida e chegada na emblemática freguesia de Fridão. Promovido pela Associação Fridão Sem Limites, o evento percorre os encantos selvagens da Serra da Meia Via e as deslumbrantes vertentes do Vale do Rio Ôlo.\n\nO programa desportivo inclui o Trail Longo (31 km) com partida às 09:00, o Trail Curto (17 km) às 09:25 e a Caminhada (12 km) às 09:45. Cruzando as freguesias de Vila Chã do Marão, a união de Olo e Canadelo e Rebordelo, a prova oferece um percurso exigente com single tracks, caminhos florestais e paisagens naturais no coração do Marão.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Sem Limites Trail 2026?",
+      "answer": "A prova realiza-se no domingo, 18 de Outubro de 2026, com centro de operações e meta na freguesia de Fridão, Amarante."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O Trail Longo de 31 km parte às 09:00, o Trail Curto de 17 km às 09:25 e a Caminhada de 12 km às 09:45."
+    },
+    {
+      "question": "Qual é o tempo limite para conclusão das provas?",
+      "answer": "A meta encerra oficialmente às 15:00, existindo também uma barreira horária intermédia no posto de Vieiros às 13:00."
+    },
+    {
+      "question": "Até quando estão disponíveis as inscrições?",
+      "answer": "As inscrições encerram a 11 de Outubro de 2026 às 23:59 na plataforma oficial Stop and Go."
+    },
+    {
+      "question": "Onde posso consultar o regulamento e realizar a inscrição?",
+      "answer": "Podes consultar o regulamento oficial e efetuar a tua inscrição diretamente na plataforma oficial da Stop and Go através do Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Sem Limites Trail 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sem-limites-trail.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sem-limites-trail.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Fridão Sem Limites",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Amarante, Porto",
+    "street_address": null,
+    "locality": "Amarante",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/sem-limites-trail-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/sem-limites-trail-2026",
+  "regulations_url": "https://stopandgo.net/storage/events/sem-limites-trail-2026/regulamento_pt_1784984920.pdf",
+  "modified_at": "2026-10-19T11:28:14+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 31 km",
+      "date": "2026-10-18",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "12.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "1ª Fase",
+          "price": "18.00 €",
+          "until": "2026-09-13"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "22.00 €",
+          "until": "2026-10-11"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 17 km",
+      "date": "2026-10-18",
+      "time": "09:25",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "10.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "1ª Fase",
+          "price": "14.00 €",
+          "until": "2026-09-13"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "16.00 €",
+          "until": "2026-10-11"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 12 km",
+      "date": "2026-10-18",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Fase Promocional",
+          "price": "8.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2026-09-13"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12.00 €",
+          "until": "2026-10-11"
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 41.2732068,
+    "longitude": -8.0822829
+  }
+}

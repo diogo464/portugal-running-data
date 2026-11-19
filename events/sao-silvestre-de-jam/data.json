@@ -1,0 +1,105 @@
+{
+  "id": 67435,
+  "slug": "sao-silvestre-de-jam",
+  "url": "https://www.portugalrunning.com/eventos/sao-silvestre-de-jam/",
+  "title": "São Silvestre de JAM 2026",
+  "date": "2026-12-05",
+  "date_start": "2026-12-05",
+  "date_end": "2026-12-05",
+  "description": "A São Silvestre de JAM 2026 (8ª edição) realiza-se no sábado, 5 de Dezembro de 2026, na vila de Mozelos, concelho de Santa Maria da Feira, distrito de Aveiro. Organizada pela Juventude Atlética Mozelense (JAM) com a colaboração do Município de Santa Maria da Feira e da Junta de Freguesia de Mozelos, a prova alia o espírito desportivo de fim de ano à solidariedade e ao convívio comunitário.\n\nCom centro nevrálgico junto ao Pavilhão Desportivo de Mozelos (Travessa José Santos Cardoso), o programa desportivo oferece a Corrida de 8,6 km às 18:00 (2 voltas a um circuito urbano rápido) e a Caminhada Solidária de 4,3 km às 18:15 (1 volta ao circuito), revertendo parte do valor da caminhada (2€) para uma causa social da comunidade.\n\nA organização disponibiliza balneários com duches quentes no pavilhão desportivo, entrega de prémios individuais e coletivos, bem como um acolhedor convívio pós-prova com caldo verde e fêvera para todos os atletas inscritos.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre de JAM 2026?",
+      "answer": "A prova realiza-se no sábado, 5 de Dezembro de 2026, com partida e chegada na Travessa José Santos Cardoso, junto ao Pavilhão Desportivo de Mozelos, Santa Maria da Feira."
+    },
+    {
+      "question": "Quais são as distâncias e horários das provas?",
+      "answer": "A Corrida de 8,6 km (2 voltas ao percurso) tem início marcado para as 18:00 e a Caminhada Solidária de 4,3 km (1 volta) arranca às 18:15."
+    },
+    {
+      "question": "Onde e quando posso levantar o kit de atleta e dorsal?",
+      "answer": "O secretariado e levantamento de dorsais funcionam no dia do evento, 5 de Dezembro, a partir das 16:00, no Pavilhão Desportivo de Mozelos."
+    },
+    {
+      "question": "O que inclui o kit de participação?",
+      "answer": "O kit da corrida inclui saco, garrafa de água, t-shirt técnica unissexo, medalha de finalista e senhas de fêvera e caldo verde. A caminhada inclui saco, água e camisola (limitada às primeiras 150 inscrições)."
+    },
+    {
+      "question": "Estão disponíveis balneários para os atletas?",
+      "answer": "Sim, os balneários e duches do Pavilhão Desportivo de Mozelos estarão abertos e disponíveis para todos os participantes no final da competição."
+    }
+  ],
+  "short_description": "A São Silvestre de JAM 2026 realiza-se a 5 de dezembro em Mozelos, Santa Maria da Feira. Provas de 8,6 km e 4,3 km solidária. Consulta o percurso e inscreve-te!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sao-silvestre-de-jam-2.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sao-silvestre-de-jam-2.webp"
+  ],
+  "categories": [
+    "run",
+    "saint-silvester",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corridas-inferior-10",
+    "sao-silvestre"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Juventude Atlética Mozelense",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Santa Maria da Feira, Aveiro",
+    "street_address": "Pavilhão Desportivo de Mozelos",
+    "locality": "Santa Maria da Feira",
+    "region": "Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://lap2go.com/pt/event/sao-silvestre-de-mozelos-2026",
+  "results_url": null,
+  "regulations_url": "https://lap2go.com/pt/event/sao-silvestre-de-mozelos-2026/regulamento.html",
+  "modified_at": "2026-10-27T14:29:20+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 8.6 km",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "8.00 €",
+          "until": "2026-12-02"
+        },
+        {
+          "name": "No Dia da Prova",
+          "price": "18.00 € (05/12 (sujeito a vagas))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Solidária 4.3 km",
+      "date": "2026-12-05",
+      "time": "18:15",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "5.00 €",
+          "until": "2026-12-02"
+        },
+        {
+          "name": "No Dia da Prova",
+          "price": "5.00 € (05/12 (no secretariado))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

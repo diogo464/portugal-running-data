@@ -7,6 +7,28 @@
   "date_start": "2026-11-14",
   "date_end": "2026-11-14",
   "description": "A Benquerenças Backyard Ultra 2026 realiza-se a 14 de Novembro de 2026 na acolhedora aldeia de Benquerenças, no concelho e distrito de Castelo Branco. Organizada conjuntamente pela Junta de Freguesia de Benquerenças e pelo Vitória Clube Benquerenças, o evento traz à Beira Baixa a mítica fórmula internacional de superação individual criada por Lazarus Lake.\n\nCom partida às 09h00, cada participante deve percorrer a volta regulamentar de 6.706 metros dentro de cada hora, alinhando impreterivelmente na partida a cada 60 minutos até restar apenas o vencedor. Paralelamente à prova ilimitada, a organização disponibiliza o Desafio 10 Voltas (67 km), uma ultra de distância fixa para quem pretende testar os seus limites num formato controlado.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Benquerenças Backyard Ultra 2026 e onde é a partida?",
+      "answer": "A prova realiza-se no sábado, 14 de Novembro de 2026, com início marcado para as 09h00 em Benquerenças (Castelo Branco)."
+    },
+    {
+      "question": "Como se desenrola a competição de Backyard Ultra?",
+      "answer": "A cada 60 minutos em ponto é dada uma partida para uma volta de 6.706 km. Os atletas que não concluam a volta dentro da hora ou não alinhem na partida seguinte são eliminados, vencendo o último atleta que complete uma volta sozinho."
+    },
+    {
+      "question": "Existe alguma distância fixa para quem não quer fazer a prova ilimitada?",
+      "answer": "Sim, podes participar no Desafio 10 Voltas, totalizando 67 km de corrida divididos pelas 10 primeiras horas do evento."
+    },
+    {
+      "question": "Quais são os valores de inscrição na prova?",
+      "answer": "A inscrição na Backyard Ultra (Ilimitada) tem o valor de 50,00 €, enquanto o Desafio 10 Voltas (67 km) tem o custo de 20,00 €."
+    },
+    {
+      "question": "Onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais estão disponíveis no portal Acorrer.pt até ao dia 10 de Novembro de 2026."
+    }
+  ],
   "short_description": "Guia oficial do Benquerenças Backyard Ultra 2026 a 14 de novembro de 2026. Consulta os percursos, horários, regulamento e inscrições oficiais abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-berquerencas-backyard-ultra.webp",
   "images": [
@@ -39,6 +61,32 @@
   "results_url": "https://acorrer.pt/eventos/benquerencas-backyard-ultra-2026",
   "regulations_url": "https://assets.acorrer.pt/media/9690/6a57a46a8af00_regulamento.pdf",
   "modified_at": "2026-11-11T07:42:38+00:00",
+  "subevents": [
+    {
+      "name": "Benquerenças Backyard Ultra (Ilimitada)",
+      "date": "2026-11-14",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "50.00 €",
+          "until": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "name": "Desafio 10 Voltas (67 km)",
+      "date": "2026-11-14",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "20.00 €",
+          "until": "2026-11-10"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.7922707,
     "longitude": -7.582816800000001

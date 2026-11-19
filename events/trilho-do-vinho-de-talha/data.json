@@ -7,6 +7,28 @@
   "date_start": "2026-12-01",
   "date_end": "2026-12-01",
   "description": "O Trilho do Vinho de Talha 2026 realiza-se no feriado de 1 de Dezembro de 2026 (Terça-feira), com partida às 10:00 junto à Junta de Freguesia de Vila de Frades, no concelho de Vidigueira, distrito de Beja. O evento integra simultaneamente a 7ª edição da histórica Subida à Ermida de Santo António e é organizado pela Câmara Municipal de Vidigueira em colaboração com a Junta de Freguesia de Vila de Frades e a Associação de Atletismo de Beja.\n\nO programa contempla quatro vertentes com partida no pórtico junto à Junta de Freguesia de Vila de Frades: o Trail Sprint (20 km) e o Mini Trail (10 km) com partida às 10:00, bem como duas opções de Caminhada (10 km e 5 km) com início às 10:05, percorrendo vinhas, caminhos rurais e a subida à Ermida de Santo António na capital do Vinho de Talha.\n\nAs inscrições incluem dorsal, t-shirt técnica unisexo, medalha finisher, abastecimentos líquidos e sólidos, seguro desportivo, transporte de ida e volta para duches nas Piscinas Municipais de Vidigueira e opção de almoço convívio com animação musical. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trilho do Vinho de Talha 2026?",
+      "answer": "O Trilho do Vinho de Talha 2026 realiza-se no feriado de 1 de Dezembro de 2026 (Terça-feira), em Vila de Frades, concelho de Vidigueira (Beja). A partida do Trail Sprint (20 km) e do Mini Trail (10 km) ocorre às 10:00 e a partida das Caminhadas (10 km e 5 km) às 10:05, junto à Junta de Freguesia de Vila de Frades."
+    },
+    {
+      "question": "Quais são os preços e o prazo limite de inscrição?",
+      "answer": "As inscrições decorrem até às 23:59 de 25 de novembro de 2026 e têm o custo de 5,00€ sem almoço ou 10,00€ com almoço convívio em qualquer uma das distâncias (almoço para acompanhantes: 5,00€)."
+    },
+    {
+      "question": "O que está incluído na inscrição?",
+      "answer": "Todos os inscritos têm direito a dorsal, t-shirt técnica unisexo, medalha Finisher, cronometragem eletrónica (nas provas de corrida), abastecimentos líquidos e sólidos, seguro de acidentes pessoais e transporte a partir das 11:30 para banhos nas Piscinas Municipais de Vidigueira."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para entrega de dorsais?",
+      "answer": "O secretariado funciona no Salão Nobre da Junta de Freguesia de Vila de Frades na segunda-feira, 30 de novembro de 2026, das 15:00 às 18:00, e no próprio dia da prova (1 de dezembro de 2026) a partir das 08:00."
+    },
+    {
+      "question": "Quais são os prémios atribuídos no Trail Sprint e Mini Trail?",
+      "answer": "O Trail Sprint 20 km atribui prémios monetários aos 3 primeiros da geral masculina e feminina (150€, 100€ e 50€), troféus aos 3 primeiros de cada escalão, prémio especial de subida aos primeiros (M/F) a passar no alto da Ermida de Santo António e prémios monetários às 5 melhores equipas (150€, 125€, 75€, 50€ e 50€). O Mini Trail 10 km atribui troféus ao pódio geral masculino e feminino."
+    }
+  ],
   "short_description": "O Trilho do Vinho de Talha 2026 realiza-se a 1 de dezembro em Vila de Frades, Vidigueira. Provas de Trail 20 km e 10 km e Caminhadas de 10 km e 5 km.",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-trilho-do-vinho-de-talha.webp",
   "images": [
@@ -40,6 +62,84 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10092/6abe3238af5b0_Regulamento.pdf",
   "modified_at": "2026-11-11T07:41:35+00:00",
+  "subevents": [
+    {
+      "name": "Trail Sprint 20 km",
+      "date": "2026-12-01",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "5,00€ (sem almoço)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "10,00€ (com almoço)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail 10 km",
+      "date": "2026-12-01",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "5,00€ (sem almoço)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "10,00€ (com almoço)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-12-01",
+      "time": "10:05",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "5,00€ (sem almoço)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "10,00€ (com almoço)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-12-01",
+      "time": "10:05",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "5,00€ (sem almoço)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "10,00€ (com almoço)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.2288062,
     "longitude": -7.834075700000001

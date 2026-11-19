@@ -7,6 +7,28 @@
   "date_start": "2027-03-06",
   "date_end": "2027-03-06",
   "description": "O Montalegre Urban Fit 2027 realiza-se no sábado, 6 de março de 2027, a partir das 15:00, na vila histórica de Montalegre, em pleno coração das terras do Barroso, no distrito de Vila Real. Integrada na Liga oficial da Federação Portuguesa de Corrida de Obstáculos (FPOCR), a competição alia o desafio do OCR urbano à paisagem granítica dominada pelo imponente Castelo de Montalegre.\n\nCom partida instalada na Praça do Município e linha de meta no Pavilhão Multiusos de Montalegre, vais enfrentar um traçado de 9 km com 30 obstáculos de diferentes níveis de dificuldade e um tempo limite de 2 horas e 30 minutos. As partidas decorrem por blocos a partir das 15:00 nas categorias Elite Liga FPOCR (3 pulseiras), Elite Internacional (3 pulseiras), Liga Competitive (6 pulseiras) e no escalão aberto Guerreiro (individual ou por equipas, com opção de 20 burpees em caso de falha no obstáculo).\n\nOrganizada pela Urban Fit Race (Alfredo Leandro Vieira Unipessoal Lda) com o apoio da Câmara Municipal de Montalegre, a prova assume igualmente um cariz solidário a favor de uma instituição local, atribuindo na chegada os troféus Montalegre Man, Women e Team Fit 2027 e o prémio Finisher a todos os atletas que superem o desafio.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza o Montalegre Urban Fit 2027?",
+      "answer": "A prova realiza-se no sábado, 6 de março de 2027, com início das várias vagas de partida às 15:00 na Praça do Município e meta instalada no Pavilhão Multiusos de Montalegre."
+    },
+    {
+      "question": "Qual é a distância, o número de obstáculos e o tempo limite?",
+      "answer": "O percurso tem cerca de 9 km e 30 obstáculos urbanos de diferentes graus de exigência, dispondo os participantes de um tempo limite máximo de 2 horas e 30 minutos para concluir a prova."
+    },
+    {
+      "question": "Quais são os escalões disponíveis e as diferenças regulamentares?",
+      "answer": "Existem 4 categorias: Elite Liga FPOCR e Elite Internacional (competição com 3 pulseiras anti-violação), Liga Competitive FPOCR (competição com 6 pulseiras) e Guerreiro (escalão aberto individual ou equipas de mínimo 3 atletas, onde a recusa de obstáculo implica 20 burpees)."
+    },
+    {
+      "question": "Quais são os preços de inscrição e o que inclui o kit de atleta?",
+      "answer": "Nos escalões Elite e Competitive os valores individuais variam entre 34 € (até 08/11/2026) e 40 € (até 28/02/2027), enquanto no escalão Guerreiro variam entre 28 € e 34 € (com desconto de 2 € por atleta em inscrições por equipa). O kit inclui dorsal, chip obrigatório, seguro e prémio Finisher, sendo a camisola de manga comprida opcional (15 €)."
+    },
+    {
+      "question": "Onde e em que horário funciona o secretariado para entrega de kits?",
+      "answer": "A entrega dos kits decorre exclusivamente no dia da prova, 6 de março de 2027, entre as 10:00 e as 14:00, no Pavilhão Multiusos de Montalegre."
+    }
+  ],
   "short_description": "O Montalegre Urban Fit 2027 realiza-se a 6 de março em Montalegre, com 9 km e 30 obstáculos nas vagas Elite, Competitive e Guerreiro. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-montalegre-urban-fit.webp",
   "images": [
@@ -37,6 +59,164 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2027/montalegre-urban-fit/Regulamento-montalegre-urban-fit-2027_Rev20261007-min.pdf",
   "modified_at": "2026-11-11T07:46:43+00:00",
+  "subevents": [
+    {
+      "name": "Elite Liga FPOCR (9 km • 30 Obstáculos)",
+      "date": "2027-03-06",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Até 08/11/2026",
+          "price": "34.00 €",
+          "after": "2026-09-14",
+          "until": "2026-11-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 27/12/2026",
+          "price": "36.00 €",
+          "after": "2026-11-09",
+          "until": "2026-12-27",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 07/02/2027",
+          "price": "38.00 €",
+          "after": "2026-12-28",
+          "until": "2027-02-07",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 28/02/2027",
+          "price": "40.00 €",
+          "after": "2027-02-08",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h30",
+        "🎒 Material Obrigatório: Dorsal, chip obrigatório e 3 pulseiras anti-violação (atletas licenciados FPOCR)"
+      ]
+    },
+    {
+      "name": "Elite Internacional (9 km • 30 Obstáculos)",
+      "date": "2027-03-06",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Até 08/11/2026",
+          "price": "34.00 €",
+          "after": "2026-09-14",
+          "until": "2026-11-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 27/12/2026",
+          "price": "36.00 €",
+          "after": "2026-11-09",
+          "until": "2026-12-27",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 07/02/2027",
+          "price": "38.00 €",
+          "after": "2026-12-28",
+          "until": "2027-02-07",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 28/02/2027",
+          "price": "40.00 €",
+          "after": "2027-02-08",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h30",
+        "🎒 Material Obrigatório: Dorsal, chip obrigatório e 3 pulseiras anti-violação"
+      ]
+    },
+    {
+      "name": "Liga Competitive FPOCR (9 km • 30 Obstáculos)",
+      "date": "2027-03-06",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Até 08/11/2026",
+          "price": "34.00 €",
+          "after": "2026-09-14",
+          "until": "2026-11-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 27/12/2026",
+          "price": "36.00 €",
+          "after": "2026-11-09",
+          "until": "2026-12-27",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 07/02/2027",
+          "price": "38.00 €",
+          "after": "2026-12-28",
+          "until": "2027-02-07",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 28/02/2027",
+          "price": "40.00 €",
+          "after": "2027-02-08",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h30",
+        "🎒 Material Obrigatório: Dorsal, chip obrigatório e 6 pulseiras anti-violação (atletas licenciados FPOCR)"
+      ]
+    },
+    {
+      "name": "Guerreiro – Open Individual e Equipas (9 km • 30 Obstáculos)",
+      "date": "2027-03-06",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Até 08/11/2026",
+          "price": "28.00 €",
+          "after": "2026-09-14",
+          "until": "2026-11-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 27/12/2026",
+          "price": "30.00 €",
+          "after": "2026-11-09",
+          "until": "2026-12-27",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 07/02/2027",
+          "price": "32.00 €",
+          "after": "2026-12-28",
+          "until": "2027-02-07",
+          "after_inclusive": true
+        },
+        {
+          "name": "Até 28/02/2027",
+          "price": "34.00 €",
+          "after": "2027-02-08",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h30",
+        "🎒 Material Obrigatório: Dorsal e chip obrigatório (penalização de 20 burpees por obstáculo recusado)"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.8243527,
     "longitude": -7.7893014

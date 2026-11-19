@@ -1,0 +1,156 @@
+{
+  "id": 51741,
+  "slug": "viseu-trail-running",
+  "url": "https://www.portugalrunning.com/eventos/viseu-trail-running/",
+  "title": "Viseu Trail Running 2026",
+  "date": "2026-11-08",
+  "date_start": "2026-11-08",
+  "date_end": "2026-11-08",
+  "description": "O Viseu Trail Running 2026 regressa no dia 8 de Novembro para afirmar-se como o maior evento de trail do distrito de Viseu. A prova arranca na freguesia de Côta e explora as paisagens rurais, florestais e de mato da região.\n\nNesta 9ª edição, os atletas podem escolher entre o Ultra Trail Médio (52 km), o Trail Longo (32 km), o Trail Curto (17 km) e ainda uma Caminhada relaxante de 6 km. A prova faz parte do Circuito Distrital de Viseu de Trail Running.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Viseu Trail Running 2026?",
+      "answer": "O evento decorre no domingo, 8 de Novembro de 2026, com as partidas principais agendadas para as 08:00 (UTM e TL)."
+    },
+    {
+      "question": "Onde é o local de partida das provas?",
+      "answer": "A partida e chegada do Viseu Trail Running têm lugar na freguesia de Côta, concelho de Viseu."
+    },
+    {
+      "question": "Quais são os percursos disponíveis?",
+      "answer": "O programa conta com um Ultra Trail Médio (52 km / 2100D+), Trail Longo (32 km / 1100D+), Trail Curto (17 km / 600D+) e uma Caminhada (6 km)."
+    },
+    {
+      "question": "O evento integra algum circuito oficial?",
+      "answer": "Sim. As provas competitivas pontuam para o Circuito Distrital de Viseu de Trail Running (AAV)."
+    },
+    {
+      "question": "Como posso fazer a inscrição?",
+      "answer": "Podes inscrever-te diretamente através da plataforma Stop and Go. O link oficial encontra-se disponível nesta página."
+    }
+  ],
+  "short_description": "O Viseu Trail Running 2026 realiza-se a 8 de novembro em Viseu. Provas de Ultra Trail, Trail Longo, Curto e Caminhada. Consulta o percurso e inscreve-te já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/viseu-trail-running-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/viseu-trail-running-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo",
+    "trail-ultra"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Brave Viriathvs Runners",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Viseu",
+    "street_address": null,
+    "locality": "Viseu",
+    "region": "Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/viseu-trail-running-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/viseu-trail-running-2026",
+  "regulations_url": "https://stopandgo.net/events/viseu-trail-running-2026/rules",
+  "modified_at": "2026-11-06T07:58:51+00:00",
+  "subevents": [
+    {
+      "name": "Ultra Trail Médio (52 Km)",
+      "date": "2026-11-08",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "22.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "26.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "30.00 €",
+          "until": "2026-11-02"
+        }
+      ],
+      "schedule_notes": [
+        "2100D+"
+      ]
+    },
+    {
+      "name": "Trail Longo (32 Km)",
+      "date": "2026-11-08",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "16.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "20.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "24.00 €",
+          "until": "2026-11-02"
+        }
+      ],
+      "schedule_notes": [
+        "1100D+"
+      ]
+    },
+    {
+      "name": "Trail Curto (17 Km)",
+      "date": "2026-11-08",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "13.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "18.00 €",
+          "until": "2026-11-02"
+        }
+      ],
+      "schedule_notes": [
+        "600D+"
+      ]
+    },
+    {
+      "name": "Caminhada (6 Km)",
+      "date": "2026-11-08",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "10.00 €",
+          "until": "2026-11-02"
+        }
+      ]
+    }
+  ]
+}

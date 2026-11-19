@@ -1,0 +1,117 @@
+{
+  "id": 47605,
+  "slug": "trail-das-vindimas",
+  "url": "https://www.portugalrunning.com/eventos/trail-das-vindimas/",
+  "title": "Trail das Vindimas 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "O Trail das Vindimas 2026 cumpre a sua 2ª edição no dia 4 de Outubro de 2026, convidando os amantes do trail running a explorarem os trilhos rurais e vinhedos do Jerumelo, no concelho de Mafra. Organizado pelo CF Jerumelo, o evento combina a paixão pelo desporto de montanha com a tradição secular das vindimas da região oeste.\n\nA competição conta com um Trail Longo de 22 km, um acessível e dinâmico Trail Curto de 12 km e uma magnífica caminhada de 10 km para lazer e convívio. Com abastecimentos dedicados, almoço de convívio opcional e ambiente acolhedor, garante o teu dorsal oficial na plataforma do evento.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Trail das Vindimas 2026?",
+      "answer": "A 2ª edição realiza-se no domingo, 4 de Outubro de 2026, na localidade do Jerumelo, Mafra."
+    },
+    {
+      "question": "Quais são as distâncias e os horários de partida?",
+      "answer": "O Trail Longo de 22 km parte às 09:00, o Trail Curto de 12 km às 09:15 e a Caminhada de 10 km inicia-se às 09:30."
+    },
+    {
+      "question": "Qual é a entidade organizadora do evento?",
+      "answer": "A prova é organizada pelo Clube de Futebol Jerumelo (CF Jerumelo) com cronometragem da plataforma Trilho Perdido."
+    },
+    {
+      "question": "Existe opção de almoço de convívio pós-prova?",
+      "answer": "Sim, a organização disponibiliza almoço opcional por 8,50 €, que pode ser adquirido durante a inscrição online."
+    },
+    {
+      "question": "Qual é o limite de vagas disponíveis para as provas?",
+      "answer": "O evento tem um limite global conjunto fixado em 500 participantes para todas as distâncias."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail das Vindimas 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": null,
+  "images": [],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "CF Jerumelo",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Jerumelo",
+    "street_address": null,
+    "locality": "Mafra",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.trilhoperdido.com/evento/2-Trail-das-Vindimas",
+  "registration_url": null,
+  "results_url": "https://www.trilhoperdido.com/evento/2-Trail-das-Vindimas",
+  "regulations_url": "https://www.trilhoperdido.com/evento/2-Trail-das-Vindimas",
+  "modified_at": "2026-10-19T11:22:16+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo",
+      "date": "2026-10-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "19.00 €",
+          "until": "2026-09-06"
+        },
+        {
+          "name": "Fase 2",
+          "price": "21.00 €",
+          "until": "2026-09-27"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto",
+      "date": "2026-10-04",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "16.00 €",
+          "until": "2026-09-06"
+        },
+        {
+          "name": "Fase 2",
+          "price": "18.00 €",
+          "until": "2026-09-27"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-10-04",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11.00 €",
+          "until": "2026-09-06"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13.00 €",
+          "until": "2026-09-27"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2026-12-08",
   "date_end": "2026-12-08",
   "description": "Os II Trilhos de Perre Paris & Londres 2026 realizam-se no feriado de 8 de Dezembro de 2026 (Terça-feira), com partida e meta junto à sede da Junta de Freguesia de Perre, no concelho e distrito de Viana do Castelo. Inspirada na singular toponímia rural de Perre — onde arruamentos locais ostentam nomes curiosos como Paris e Londres —, esta segunda edição convida-te a descobrir a riqueza paisagística da encosta minhota em pleno inverno.\n\nO evento integra duas vertentes em circuito pelas manchas de floresta autóctone, caminhos rurais e encostas das freguesias de Perre e Outeiro, com vistas amplas sobre o vale do Lima e o Atlântico: um Trail Cronometrado de 17 km (partida às 08:45, para maiores de 16 anos) e uma Caminhada de 10 km (partida às 09:00, aberta a todas as idades). Prepara a tua prova consultando o nosso guia sobre material obrigatório no trail running, explora o calendário nacional de provas de trail e descobre mais eventos na região em corridas em Viana do Castelo.\n\nA organização técnica e logística está a cargo da Escola de Música de Perre, contando com o apoio institucional da Câmara Municipal de Viana do Castelo, da Junta de Freguesia de Perre e assistência médica da Cruz Vermelha Portuguesa. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realizam os II Trilhos de Perre Paris & Londres 2026?",
+      "answer": "A prova realiza-se na terça-feira feriado, 8 de dezembro de 2026, com partida e chegada junto à sede da Junta de Freguesia de Perre (Viana do Castelo). O Trail de 17 km parte às 08:45 e a Caminhada de 10 km às 09:00, com encerramento geral às 12:30."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição?",
+      "answer": "Online (até 1 de dezembro às 23:59), o Trail 17 km custa 15,00 € até 24 de novembro e 16,00 € de 25 de novembro a 1 de dezembro; a Caminhada 10 km custa 11,00 € até 24 de novembro e 12,00 € até 1 de dezembro (crianças menores de 12 anos não pagam na caminhada). Até 24 de novembro podes adicionar a t-shirt técnica oficial por 3,50 €."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento de dorsais?",
+      "answer": "A entrega de dorsais decorre na antiga sede da Junta de Freguesia de Perre (atualmente cedida à Escola de Música de Perre) no sábado, 5 de dezembro, das 15:00 às 19:00, e no dia da prova, 8 de dezembro, das 07:30 às 08:30."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido aos participantes?",
+      "answer": "No Trail de 17 km é obrigatório transportar manta térmica, apito, corta-vento, telemóvel com bateria e reservatório ou copo de hidratação. Na Caminhada de 10 km é obrigatório telemóvel com bateria e depósito/copo de líquidos, pois não existem copos descartáveis nos abastecimentos."
+    },
+    {
+      "question": "Quem organiza o evento e o que está incluído na inscrição?",
+      "answer": "O evento é organizado pela Escola de Música de Perre, com o apoio da Câmara Municipal de Viana do Castelo e da Junta de Freguesia de Perre. A inscrição inclui dorsal (com chip no Trail 17 km), seguro de acidentes pessoais (para inscritos até 5 de dezembro), abastecimentos líquidos/sólidos e senha para reforço final na meta."
+    }
+  ],
   "short_description": "Os II Trilhos de Perre Paris &#038; Londres 2026 realizam-se a 8 de dezembro em Perre, Viana do Castelo. Trail 17 km e Caminhada 10 km. Regulamento e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trilhos-de-perre-paris-londres-2026.webp",
   "images": [
@@ -41,6 +63,70 @@
   "results_url": null,
   "regulations_url": "https://www.cyclonessports.com/provas/20261208TrailPerre/20261208_regulamento.pdf",
   "modified_at": "2026-11-12T09:07:53+00:00",
+  "subevents": [
+    {
+      "name": "Trail 17 km",
+      "date": "2026-12-08",
+      "time": "08:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "15,00 € (25/10 a 24/11/2026 (+3,50 € t-shirt opcional))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "16,00 € (25/11 a 01/12/2026 (fecho online))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Secretariado (05/12)",
+          "price": "17,00 € (presencial a 05/12)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Dia da Prova (08/12)",
+          "price": "18,00 € (presencial sem seguro)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-12-08",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "11,00 € (25/10 a 24/11/2026 (+3,50 € t-shirt opcional))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12,00 € (25/11 a 01/12/2026 (fecho online))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Secretariado (05/12)",
+          "price": "13,00 € (presencial a 05/12)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Dia da Prova (08/12)",
+          "price": "14,00 € (presencial (menores de 12 anos grátis))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.7218829,
     "longitude": -8.7821938

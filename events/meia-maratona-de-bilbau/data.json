@@ -7,6 +7,28 @@
   "date_start": "2027-10-16",
   "date_end": "2027-10-16",
   "description": "A Meia Maratona de Bilbau 2027 (oficialmente integrada no Bilbao Night Running Fest, 19ª edição) realiza-se no dia 16 de outubro de 2027 (sábado), na cidade de Bilbau, no País Basco (Espanha). Reconhecida como uma das corridas noturnas mais vibrantes da Europa, a prova reúne até 20.000 corredores nas distâncias da Meia Maratona (21,097 km) e da popular Carrera Pirata (10 km).\n\nCom um traçado urbano plano e rápido ao longo das margens da Ria de Bilbau, o evento une dois dos mais emblemáticos ícones arquitetónicos da capital biscainha: a esplanada do Estádio San Mamés e o Museu Guggenheim Bilbao. Todo o percurso é acompanhado por espetáculos de fogo de artifício, atuações de música ao vivo e milhares de espetadores nas principais avenidas da cidade.\n\nOrganizada pelo Club de Atletismo Bilbao Bilborun em parceria com a Streetmarketing Event Company, a edição de 2027 abre inscrições a 24 de novembro de 2026 no portal oficial do evento. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Qual é a data oficial da Meia Maratona de Bilbau 2027?",
+      "answer": "A 19ª edição do Bilbao Night Running Fest (Meia Maratona de Bilbau) realiza-se no sábado, dia 16 de outubro de 2027, na cidade de Bilbau, País Basco, Espanha."
+    },
+    {
+      "question": "Quais são as distâncias do Bilbao Night Running Fest 2027?",
+      "answer": "O evento noturno integra duas provas de estrada homologadas em circuito urbano plano: a Meia Maratona oficial de 21,097 km e a Carrera Pirata de 10 km, entre a zona do Estádio San Mamés e o Museu Guggenheim Bilbao."
+    },
+    {
+      "question": "Quando abrem as inscrições e quando serão divulgados o regulamento e os preços de 2027?",
+      "answer": "A data de 16 de outubro de 2027 já foi confirmada oficialmente pela organização (com abertura de inscrições anunciada para 24 de novembro de 2026 e limite de 20.000 participantes). O regulamento definitivo de 2027, os horários exatos de partida e a tabela de preços serão publicados aquando da abertura oficial das inscrições em bilbaonightrun.com."
+    },
+    {
+      "question": "Onde decorre o percurso da prova em Bilbau?",
+      "answer": "A corrida decorre em asfalto no centro de Bilbau, percorrendo as duas margens da Ria de Bilbau, com partida junto ao Estádio San Mamés e meta junto ao Museu Guggenheim Bilbao."
+    },
+    {
+      "question": "Quem é a entidade organizadora da Meia Maratona de Bilbau?",
+      "answer": "A prova é organizada pelo Club de Atletismo Bilbao Bilborun em conjunto com a Streetmarketing Event Company."
+    }
+  ],
   "short_description": "A Meia Maratona de Bilbau 2027 (Bilbao Night Running Fest) realiza-se a 16 de outubro em Bilbau, Espanha. Provas noturnas de 21,1 km e 10 km. Consulta o guia!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-de-bilbau-2.webp",
   "images": [
@@ -41,6 +63,20 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:56:14+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona Noturna de Bilbau (21,097 km)",
+      "date": "2027-10-16",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Carrera Pirata (10 km)",
+      "date": "2027-10-16",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 43.2633799,
     "longitude": -2.9348121

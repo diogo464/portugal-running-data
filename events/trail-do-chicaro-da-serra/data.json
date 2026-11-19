@@ -7,6 +7,28 @@
   "date_start": "2026-11-29",
   "date_end": "2026-11-29",
   "description": "O Trail do Chícharo da Serra 2026 realiza-se no dia 29 de novembro de 2026 (domingo), em Santa Catarina da Serra, no concelho e distrito de Leiria. Nascida em estreita ligação com a tradição do emblemático Festival Gastronómico «Chícharo da Serra», esta prova de trail running concentra as partidas e a meta no Complexo Desportivo da União Desportiva da Serra (Rua da Portela, nº 21), situado na fronteira sudeste do município, a apenas 6 km do Santuário de Fátima.\n\nOs percursos desenvolvem-se maioritariamente (cerca de 95%) por trilhos técnicos, carreiros e caminhos antigos da União das Freguesias de Santa Catarina da Serra e Chainça, explorando o relevo calcário e os vales florestados da região. O programa competitivo arranca às 08:30 com o exigente Trail de 32 km (1600m D+ e meta volante aos 5,6 km), seguindo-se o Trail Sprint de 19 km (850m D+ e meta volante aos 2,6 km) às 09:15, o Mini-Trail de 13 km (550m D+) às 09:30 e a Caminhada guiada de 10 km (300m D+) às 09:40.\n\nA organização está a cargo do SerranosRun Team / União Desportiva da Serra, contando com o apoio da Câmara Municipal de Leiria, da União das Freguesias de Santa Catarina da Serra e Chainça e da Forserra. Todos os participantes inscritos beneficiam de seguro desportivo, abastecimentos sólidos e líquidos, lembrança finisher, banhos, massagem de recuperação, refeição convívio e entrada no certame gastronómico. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data e os horários de partida do Trail do Chícharo da Serra 2026?",
+      "answer": "O Trail do Chícharo da Serra 2026 realiza-se no domingo, 29 de novembro de 2026, com partidas escalonadas no Complexo Desportivo da União Desportiva da Serra: Trail 32 km às 08:30, Trail Sprint 19 km às 09:15, Mini-Trail 13 km às 09:30 e Caminhada 10 km às 09:40."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e tempos limite de cada prova?",
+      "answer": "O evento é composto por quatro percursos (95% em trilhos e caminhos rurais): Trail de 32 km com 1600m D+ (tempo limite de 5 horas), Trail Sprint de 19 km com 850m D+ (limite de 4 horas), Mini-Trail de 13 km com 550m D+ (limite de 3 horas) e uma Caminhada não competitiva de 10 km com 300m D+."
+    },
+    {
+      "question": "Quais são os preços, fases de inscrição e o que está incluído?",
+      "answer": "As inscrições dividem-se em duas fases: na 1ª fase (1 de agosto a 15 de setembro) custam 20 € (32 km), 18 € (19 km), 16 € (13 km) e 12 € (Caminhada); na 2ª fase (16 de setembro a 22 de novembro) passam para 22 € (32 km), 20 € (19 km), 18 € (13 km) e 14 € (Caminhada). Atletas filiados na ADAL têm 1 € de desconto no Trail e Trail Sprint. A inscrição inclui t-shirt técnica (até 22/11), refeição, entrada no Festival do Chícharo da Serra, prémio finisher, seguro, banhos e massagem."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido aos atletas das provas de trail?",
+      "answer": "Para os percursos competitivos (32 km, 19 km e 13 km) é obrigatório transportar dorsal visível com chip, reservatório de água (mínimo de 1 litro no Trail 32 km e 0,50 litro no Trail Sprint e Mini-Trail), copo reutilizável, manta térmica, apito e telemóvel operacional. A falta de qualquer item implica 15 minutos de penalização."
+    },
+    {
+      "question": "Onde funciona o secretariado e quem organiza o Trail do Chícharo da Serra 2026?",
+      "answer": "A prova é organizada pelo SerranosRun Team / União Desportiva da Serra, com o apoio do Município de Leiria, da União das Freguesias de Santa Catarina da Serra e Chainça e da Forserra. O levantamento de dorsais decorre no Complexo Desportivo da União Desportiva da Serra (Rua da Portela, nº 21) no sábado (28 de novembro) das 16:00 às 19:00 e no domingo (29 de novembro) a partir das 07:00."
+    }
+  ],
   "short_description": "O Trail do Chícharo da Serra 2026 realiza-se a 29 de novembro em Santa Catarina da Serra, Leiria. Provas de 32 km, 19 km, 13 km e caminhada. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-trail-do-chicaro-da-serra.webp",
   "images": [
@@ -41,6 +63,115 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/file/d/1l0ghkNA4FlNtFrXb-Pk3M-yLMW6N1Xrg/view?usp=sharing",
   "modified_at": "2026-11-11T07:41:23+00:00",
+  "subevents": [
+    {
+      "name": "Trail 32 km",
+      "date": "2026-11-29",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "20.00 €",
+          "after": "2026-08-01",
+          "until": "2026-09-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "22.00 €",
+          "after": "2026-09-16",
+          "until": "2026-11-22",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1600m D+",
+        "⏱️ Limite: 5h00",
+        "💧 Abastecimentos: 3 postos no percurso + abastecimento final",
+        "🎒 Material Obrigatório: Dorsal visível, reservatório de água (1 L), copo, manta térmica, apito e telemóvel operacional"
+      ]
+    },
+    {
+      "name": "Trail Sprint 19 km",
+      "date": "2026-11-29",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "18.00 €",
+          "after": "2026-08-01",
+          "until": "2026-09-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "20.00 €",
+          "after": "2026-09-16",
+          "until": "2026-11-22",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 850m D+",
+        "⏱️ Limite: 4h00",
+        "💧 Abastecimentos: 2 postos no percurso + abastecimento final",
+        "🎒 Material Obrigatório: Dorsal visível, reservatório de água (0,50 L), copo, manta térmica, apito e telemóvel operacional"
+      ]
+    },
+    {
+      "name": "Mini-Trail 13 km",
+      "date": "2026-11-29",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "16.00 €",
+          "after": "2026-08-01",
+          "until": "2026-09-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "18.00 €",
+          "after": "2026-09-16",
+          "until": "2026-11-22",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 550m D+",
+        "⏱️ Limite: 3h00",
+        "💧 Abastecimentos: 1 posto no percurso + abastecimento final",
+        "🎒 Material Obrigatório: Dorsal visível, reservatório de água (0,50 L), copo, manta térmica, apito e telemóvel operacional"
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-11-29",
+      "time": "09:40",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "after": "2026-08-01",
+          "until": "2026-09-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "14.00 €",
+          "after": "2026-09-16",
+          "until": "2026-11-22",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 300m D+",
+        "💧 Abastecimentos: 1 posto no percurso + abastecimento final",
+        "🎒 Material Obrigatório: Dorsal visível e telemóvel operacional (recomendado reservatório de 0,20 L e copo)"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.667766,
     "longitude": -8.6824464

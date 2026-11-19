@@ -7,6 +7,28 @@
   "date_start": "2026-12-13",
   "date_end": "2026-12-13",
   "description": "A São Silvestre da Guarda 2026 (3ª edição e 48º Grande Prémio de Atletismo Cidade da Guarda) realiza-se no domingo, 13 de dezembro de 2026, com partidas e chegadas na Avenida dos Bombeiros Egitanienses, junto ao piso 3 do Centro Comercial La Vie, na Guarda. As provas decorrem a partir das 15:00 (com tiro de partida da corrida principal às 17:10), desafiando-te a correr na cidade mais alta de Portugal.\n\nO programa desportivo desenha-se num circuito urbano circular de 3 km (com 70 m D+ por volta) pelas artérias históricas da famosa Cidade dos 5 F’s (Forte, Farta, Fria, Fiel e Formosa), no flanco nordeste da Serra da Estrela. Podes alinhar na prova rainha de 9 km (3 voltas para Juniores, Seniores e Veteranos), na Caminhada Pedestre de 3 km (1 volta às 15:00) ou acompanhar as provas jovens de Juvenis (3 km), Iniciados (2 km), Infantis (1,2 km) e Benjamins (400 m).\n\nOrganizada pelo Município da Guarda em parceria com a Associação de Atletismo da Guarda, a competição tem inscrição gratuita (até 8 de dezembro) com direito a dorsal com chip, medalha finisher e acesso aos balneários do Estádio Municipal, distribuindo prémios monetários na corrida de 9 km até ao 30º lugar da geral e um bónus de 300 € para quem superar os recordes de Rui Teixeira (27:57) e Rita Figueiredo (31:45).",
+  "faq": [
+    {
+      "question": "Qual é a data, os horários e o local de partida da São Silvestre da Guarda 2026?",
+      "answer": "A 3ª São Silvestre da Guarda (48º Grande Prémio de Atletismo da Guarda) realiza-se no domingo, 13 de dezembro de 2026, com partidas e chegadas na Avenida dos Bombeiros Egitanienses (junto ao piso 3 do CC La Vie). O programa arranca às 15:00 com a Caminhada (3 km), seguindo-se os Benjamins 400 m (16:00), Infantis 1,2 km (16:15), Iniciados 2 km (16:30), Juvenis 3 km (16:45) e a Corrida Principal de 9 km às 17:10."
+    },
+    {
+      "question": "Qual é o valor da inscrição e o que está incluído?",
+      "answer": "A inscrição é 100% gratuita (0,00 €) em todas as distâncias e escalões até às 23:59 de 8 de dezembro de 2026, incluindo dorsal com chip, seguro desportivo, abastecimento líquido final, medalha de finisher e acesso aos balneários do Estádio Municipal da Guarda. Opcionalmente, podes adquirir a t-shirt personalizada do evento por 10,00 € (para inscrições pagas até 1 de dezembro)."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no 3º piso do Centro Comercial La Vie Guarda em dois períodos: no sábado, 12 de dezembro, das 15:00 às 19:00, e no domingo, dia da prova, das 10:00 às 14:30."
+    },
+    {
+      "question": "Como é o percurso e que prémios monetários estão em disputa nos 9 km?",
+      "answer": "A volta base de 3 km (70 m D+) percorre a Av. dos Bombeiros Egitanienses, Rua Dr. Lopo de Carvalho, Rua Alves Roçadas, Av. Alexandre Herculano, Av. Dr. Afonso Costa e Rua 31 de Janeiro (3 voltas na corrida de 9 km). A prova de 9 km distribui prémios monetários até ao 30º da geral (500 € ao 1º classificado M/F), prémios por escalão/equipas e um bónus de 300 € para quem bater o recorde da prova. Calcula já o teu ritmo na nossa Calculadora de Pace."
+    },
+    {
+      "question": "Quem organiza a 3ª São Silvestre da Guarda?",
+      "answer": "O evento é organizado pelo Município da Guarda (Divisão de Desporto e Saúde) em parceria técnica com a Associação de Atletismo da Guarda, integrando o calendário de corridas na Guarda."
+    }
+  ],
   "short_description": "A 3ª São Silvestre da Guarda 2026 realiza-se a 13 de dezembro na Guarda. Corrida de 9 km, caminhada de 3 km, escalões jovens e inscrições gratuitas abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-da-guarda.webp",
   "images": [
@@ -46,6 +68,89 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10085/6abd3e8547e6f_Regulamento.pdf",
   "modified_at": "2026-11-11T07:43:33+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 9 km (Absolutos e Veteranos)",
+      "date": "2026-12-13",
+      "time": "17:10",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (T-shirt opcional: 10,00 € até 01/12)",
+          "price": "0,00 €",
+          "until": "2026-12-08"
+        }
+      ],
+      "schedule_notes": [
+        "210m D+"
+      ]
+    },
+    {
+      "name": "Sub-18 Juvenis (3 km)",
+      "date": "2026-12-13",
+      "time": "16:45",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (Nascidos 2009 e 2010)",
+          "price": "0,00 €",
+          "until": "2026-12-08"
+        }
+      ],
+      "schedule_notes": [
+        "70m D+"
+      ]
+    },
+    {
+      "name": "Sub-16 Iniciados (2 km)",
+      "date": "2026-12-13",
+      "time": "16:30",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (Nascidos 2011 e 2012)",
+          "price": "0,00 €",
+          "until": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "name": "Sub-14 Infantis (1,2 km)",
+      "date": "2026-12-13",
+      "time": "16:15",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (Nascidos 2013 e 2014)",
+          "price": "0,00 €",
+          "until": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "name": "Benjamins (400 m)",
+      "date": "2026-12-13",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (Nascidos 2015 a 2019)",
+          "price": "0,00 €",
+          "until": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Pedestre (3 km)",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita (Aberta a todos)",
+          "price": "0,00 €",
+          "until": "2026-12-08"
+        }
+      ],
+      "schedule_notes": [
+        "70m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.40176,
     "longitude": -7.7167422

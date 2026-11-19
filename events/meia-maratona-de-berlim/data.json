@@ -7,6 +7,28 @@
   "date_start": "2027-04-04",
   "date_end": "2027-04-04",
   "description": "A Meia Maratona de Berlim 2027 (46ª edição da Generali Berliner Halbmarathon) realiza-se no domingo, 4 de abril de 2027, com partida às 10h05 (e às 09h15 para patinadores e 09h55 para atletas em cadeira de rodas e handbikers) na icónica Straße des 17. Juni, em Berlim, Alemanha. Integrada no prestigiado circuito europeu SuperHalfs e distinguida com o selo World Athletics Label Road Race, esta prova organizada pela SCC EVENTS GmbH (Sport-Club Charlottenburg e.V.) reúne cerca de 40.000 participantes num dos traçados de 21,0975 km mais planos e rápidos do mundo.\n\nO percurso de volta única liga o coração monumental da capital alemã a partir da zona entre a Porta de Brandemburgo e a Coluna da Vitória (Siegessäule), passando pelo Castelo de Charlottenburg, pela elegante avenida Kurfürstendamm (Ku’damm), pela Potsdamer Platz, pelo Checkpoint Charlie e pela Catedral de Berlim e Alexanderplatz, antes do regresso triunfal sob as colunas da Porta de Brandemburgo até à meta na Straße des 17. Juni. Os atletas dispõem de um tempo limite máximo de 3h15 após transporem o tapete de partida, devendo ter pelo menos 16 anos de idade (nascidos em 2011 ou antes) de acordo com as condições gerais de participação (Teilnahmebedingungen) da SCC EVENTS. Na véspera, sábado, 3 de abril, o antigo Aeroporto de Tempelhof acolhe a feira do corredor (GENERALI BERLIN HALF MARATHON EXPO), a Garmin Berlin Mile (1,6 km às 15h00) e as corridas infantis Bambini Run. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realiza a Meia Maratona de Berlim 2027?",
+      "answer": "A 46ª edição da Generali Berlin Half Marathon realiza-se no domingo, 4 de abril de 2027, na Straße des 17. Juni, em Berlim. Os patinadores (Inline Skaters) partem às 09h15, os atletas em cadeira de rodas e handbikers às 09h55, e a corrida de 21,0975 km parte por vagas a partir das 10h05."
+    },
+    {
+      "question": "Qual é o tempo limite e a idade mínima de participação na Meia Maratona de Berlim?",
+      "answer": "De acordo com o regulamento e as condições gerais (Teilnahmebedingungen) da SCC EVENTS GmbH, o tempo limite oficial para concluir os 21,0975 km é de 3 horas e 15 minutos após cruzar a linha de partida. A idade mínima obrigatória para a meia maratona é de 16 anos (nascidos em 2011 ou antes)."
+    },
+    {
+      "question": "A Meia Maratona de Berlim faz parte do circuito SuperHalfs?",
+      "answer": "Sim, a Meia Maratona de Berlim é uma das 6 meias maratonas europeias que compõem o circuito oficial SuperHalfs (juntamente com Lisboa, Praga, Copenhaga, Cardiff e Valência), garantindo carimbo digital no SuperPassport a todos os finalistas."
+    },
+    {
+      "question": "Onde decorre o levantamento do dorsal e a Expo do corredor?",
+      "answer": "O levantamento obrigatório e presencial do kit de atleta (mediante apresentação do Start Card e documento de identificação oficial) realiza-se na GENERALI BERLIN HALF MARATHON EXPO, instalada nos históricos hangares do antigo Aeroporto de Tempelhof (Platz der Luftbrücke 5, Berlim), na sexta-feira e no sábado anteriores à corrida."
+    },
+    {
+      "question": "Como funcionam as inscrições para a Meia Maratona de Berlim 2027?",
+      "answer": "Devido à elevada procura, os dorsais individuais para a corrida são atribuídos através de sorteio oficial (ballot) organizado pela SCC EVENTS, sendo também possível garantir inscrição direta através de instituições solidárias parceiras ou operadores turísticos desportivos oficiais."
+    }
+  ],
   "short_description": "A Meia Maratona de Berlim 2027 realiza-se a 4 de abril na Alemanha. Corre os 21,1 km das SuperHalfs pela Porta de Brandemburgo e garante já a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-de-berlim.webp",
   "images": [
@@ -43,6 +65,26 @@
   "results_url": null,
   "regulations_url": "https://www.scc-events.com/teilnahmebedingungen",
   "modified_at": "2026-11-11T07:54:24+00:00",
+  "subevents": [
+    {
+      "name": "Generali Berlin Half Marathon (Corrida)",
+      "date": "2027-04-04",
+      "time": "10:05",
+      "pricing": []
+    },
+    {
+      "name": "Generali Berlin Half Marathon (Inline Skating / Cadeiras de Rodas)",
+      "date": "2027-04-04",
+      "time": "09:15",
+      "pricing": []
+    },
+    {
+      "name": "Garmin Berlin Mile",
+      "date": "2027-04-03",
+      "time": "15:00",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 52.5162746,
     "longitude": 13.377704

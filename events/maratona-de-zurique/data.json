@@ -1,0 +1,130 @@
+{
+  "id": 57917,
+  "slug": "maratona-de-zurique",
+  "url": "https://www.portugalrunning.com/eventos/maratona-de-zurique/",
+  "title": "Maratona de Zurique 2027",
+  "date": "2027-04-11",
+  "date_start": "2027-04-11",
+  "date_end": "2027-04-11",
+  "description": "A Maratona de Zurique 2027 (Zürich Marathon) é uma das maratonas mais panorâmicas e de organização mais refinada da Europa, disputada na maior cidade da Suíça. Com partida e chegada no Mythenquai, o percurso de 42,195 km serpenteia ao longo das águas cristalinas do Lago de Zurique e pelo centro histórico medieval de Bahnhofstrasse e Limmatquai.\n\nCom homologação World Athletics e perfil altimétrico favorável a grandes tempos, o evento oferece a Maratona, a concorrida Meia Maratona (21,097 km) e a Cityrun de 10 km. A organização da Verein Zürich Marathon e da Ochsner Sport disponibiliza bilhete de comboio gratuito em toda a rede suíça no dia da prova, abastecimentos premium, medalha finisher e suporte médico rigoroso.\n\nPlaneia os teus ritmos de passagem aos 42,195 km na Tabela de Paces de Corrida e compara todas as datas nacionais e internacionais no Calendário de Maratonas em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data, horário e local de partida da Maratona de Zurique 2027?",
+      "answer": "A prova realiza-se no domingo, 11 de abril de 2027, com partida às 08:00 no Mythenquai, junto ao Lago de Zurique (Suíça)."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O evento disponibiliza a Maratona (42,195 km), a Meia Maratona (21,097 km) e a Cityrun de 10 km."
+    },
+    {
+      "question": "Como é a altimetria e o traçado da prova?",
+      "answer": "O traçado é praticamente plano e asfaltado, acompanhando a orla do Lago de Zurique com vistas para os Alpes e passagem pelo centro histórico."
+    },
+    {
+      "question": "O que inclui a inscrição oficial?",
+      "answer": "Inclui dorsal com chip de cronometragem, t-shirt técnica oficial de alta qualidade, medalha de finalista, abastecimentos e passe de transporte público Swiss Runners Ticket."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online no portal zuerichmarathon.ch, com acompanhamento de dicas e novidades no Portugal Running."
+    }
+  ],
+  "short_description": "A Maratona de Zurique 2027 realiza-se a 11 de abril de 2027 em Suíça. Consulta o percurso, horários, regulamento oficial e garante já a tua inscrição!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/08/web_zuerich_MarathonZurich_wide_01.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/08/web_zuerich_MarathonZurich_wide_01.webp"
+  ],
+  "categories": [
+    "10k",
+    "half-marathon",
+    "marathon",
+    "run"
+  ],
+  "category_slugs": [
+    "corrida",
+    "corrida-10-km",
+    "maratona",
+    "meiamaratona"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Verein Zürich Marathon / Ochsner Sport",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Zurique, Suíça",
+    "street_address": "Mythenquai / Lago de Zurique",
+    "locality": "Suíça",
+    "region": "Suíça",
+    "country": "CH"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://www.zuerich.com/en/events-nightlife/sports-events/zurich-marathon",
+  "results_url": null,
+  "regulations_url": null,
+  "modified_at": "2026-10-27T14:55:41+00:00",
+  "subevents": [
+    {
+      "name": "Zürich Marathon",
+      "date": "2027-04-11",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "120.00 CHF (Fase Inicial)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "135.00 CHF (Fase Regular)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3",
+          "price": "160.00 CHF (Fase Final)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "Percurso Plano nas Margens do Lago de Zurique"
+      ]
+    },
+    {
+      "name": "Half Marathon Zürich",
+      "date": "2027-04-11",
+      "time": "08:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "80.00 CHF (Fase Inicial)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "95.00 CHF (Fase Regular)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Cityrun 10 km",
+      "date": "2027-04-11",
+      "time": "13:45",
+      "pricing": [
+        {
+          "name": "Fase Geral",
+          "price": "65.00 CHF (até fecho)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

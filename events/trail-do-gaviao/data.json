@@ -1,0 +1,122 @@
+{
+  "id": 56084,
+  "slug": "trail-do-gaviao",
+  "url": "https://www.portugalrunning.com/eventos/trail-do-gaviao/",
+  "title": "Trail do Gavião 2026",
+  "date": "2026-11-08",
+  "date_start": "2026-11-08",
+  "date_end": "2026-11-08",
+  "description": "O Trail do Gavião 2026 realiza-se no dia 8 de Novembro de 2026 (Domingo), com partidas na vila de Gavião, distrito de Portalegre. Percorrendo paisagens soberbas e trilhos técnicos junto às margens e encostas da região, o evento afirma-se como uma grande referência do trail running no Alto Alentejo.\n\nA competição integra o desafiante Trail Longo de 25 km (partida às 09:00), o competitivo Trail Curto de 15 km (partida às 09:30), a Caminhada de 10 km (partida às 10:00) e a divertida prova Trail Kids gratuita às 12:00. Todas as inscrições pagas incluem t-shirt técnica oficial, dorsal, seguro e abastecimentos.\n\nA organização do evento está a cargo do Clube Gavionense, contando com o apoio institucional do Município de Gavião.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail do Gavião 2026?",
+      "answer": "O evento realiza-se no domingo, 8 de novembro de 2026, com concentração e partidas na vila de Gavião, no distrito de Portalegre."
+    },
+    {
+      "question": "Quais são as distâncias e os horários de partida?",
+      "answer": "O Trail Longo de 25 km arranca às 09:00, o Trail Curto de 15 km às 09:30, a Caminhada de 10 km às 10:00 e o Trail Kids tem início marcado para as 12:00."
+    },
+    {
+      "question": "Quais são as taxas de inscrição nas várias provas?",
+      "answer": "A inscrição no Trail Longo é de 18,00 €, no Trail Curto é de 16,00 € e na Caminhada é de 10,00 € (todas incluindo t-shirt técnica). O Trail Kids é de participação gratuita."
+    },
+    {
+      "question": "Existem limites de idade para participar nas provas?",
+      "answer": "O Trail Longo exige idade mínima de 18 anos, o Trail Curto destina-se a atletas com 16 ou mais anos e o Trail Kids acolhe crianças a partir dos 5 anos com autorização parental."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial completo?",
+      "answer": "O regulamento oficial detalhado pode ser consultado na plataforma Trilho Perdido através da hiperligação: https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/regulamento-trail-do-gaviao-2026.pdf."
+    }
+  ],
+  "short_description": "O Trail do Gavião 2026 realiza-se a 8 de Novembro em Gavião, Portalegre. Provas de 25 km, 15 km, caminhada e trail kids. Consulta o regulamento e inscreve-te!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-do-gaviao.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-do-gaviao.webp"
+  ],
+  "categories": [
+    "kids",
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "kids-trail",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Clube Gavionense",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Gavião, Portalegre",
+    "street_address": null,
+    "locality": "Gavião",
+    "region": "Portalegre",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.trilhoperdido.com/evento/Trail-do-Gaviao-2026",
+  "registration_url": null,
+  "results_url": "https://www.trilhoperdido.com/evento/Trail-do-Gaviao-2026",
+  "regulations_url": "https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/regulamento-trail-do-gaviao-2026.pdf",
+  "modified_at": "2026-11-06T07:58:40+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 25 km",
+      "date": "2026-11-08",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "18.00 € (inclui T-shirt) (Inscrições abertas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 15 km",
+      "date": "2026-11-08",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "16.00 € (inclui T-shirt) (Inscrições abertas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-11-08",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "10.00 € (inclui T-shirt) (Inscrições abertas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids",
+      "date": "2026-11-08",
+      "time": "12:00",
+      "pricing": [
+        {
+          "name": "Gratuita",
+          "price": "0.00 € (No secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

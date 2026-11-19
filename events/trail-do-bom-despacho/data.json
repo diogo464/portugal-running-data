@@ -1,0 +1,134 @@
+{
+  "id": 52950,
+  "slug": "trail-do-bom-despacho",
+  "url": "https://www.portugalrunning.com/eventos/trail-do-bom-despacho/",
+  "title": "Trail do Bom Despacho 2026",
+  "date": "2026-10-18",
+  "date_start": "2026-10-18",
+  "date_end": null,
+  "description": "O Trail do Bom Despacho 2026 (3ª edição) realiza-se no domingo, 18 de Outubro de 2026, em São Pedro de Penaferrim, no concelho de Sintra, distrito de Lisboa. Promovido pela Associação Cultural e Recreativa – ATEPS com o apoio da Câmara Municipal de Sintra, o evento tem partida e chegada na histórica Quinta do Bom Despacho, junto ao Estabelecimento Prisional de Sintra.\n\nO programa desportivo apresenta o Trail Longo K22+ (22 km) com partida às 09:00, o Trail Curto K14+ (14 km) às 09:30 e uma acessível Caminhada (8 km) com arranque às 09:35. Desenhada no Parque Natural de Sintra-Cascais, a prova proporciona trilhos desafiantes, passagens florestais e recantos de grande valor paisagístico na serra mística.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail do Bom Despacho 2026?",
+      "answer": "A prova realiza-se a 18 de Outubro de 2026, com partida e chegada na Quinta do Bom Despacho, Sintra."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O Trail Longo 22 km parte às 09:00, o Trail Curto 14 km às 09:30 e a Caminhada 8 km às 09:35."
+    },
+    {
+      "question": "Qual é o tempo limite para conclusão das provas?",
+      "answer": "O tempo limite global para a realização das provas é de 5 horas, com controlo na meta final."
+    },
+    {
+      "question": "Existe material obrigatório para os atletas?",
+      "answer": "Não há material obrigatório por imposição inicial, mas a organização recomenda vivamente recipiente de hidratação (copo reutilizável) e telemóvel carregado."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online na plataforma oficial Acorrer através do Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail do Bom Despacho 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-do-bom-despacho.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-do-bom-despacho.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Cultural e Recreativa - ATEPS e Município de Sintra",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Quinta do Bom Despacho, Sintra",
+    "street_address": null,
+    "locality": "Sintra",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/3-trail-do-bom-despacho",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/3-trail-do-bom-despacho",
+  "regulations_url": "https://assets.acorrer.pt/media/9632/6a44e90dbe21b_Regulamento.pdf",
+  "modified_at": "2026-10-19T11:28:23+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 22 km",
+      "date": "2026-10-18",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "14.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "16.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "18.00 €",
+          "until": "2026-10-13"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 14 km",
+      "date": "2026-10-18",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "14.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "16.00 €",
+          "until": "2026-10-13"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2026-10-18",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "11.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "13.00 €",
+          "until": "2026-10-13"
+        }
+      ]
+    }
+  ]
+}

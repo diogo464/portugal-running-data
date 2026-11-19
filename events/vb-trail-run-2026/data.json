@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O VB Trail Run 2026 (5ª edição do Vila Baleeira Trail Run) realiza-se no domingo, 15 de novembro de 2026, no concelho das Lajes do Pico, na Ilha do Pico (Açores). Organizado pelo Gabinete de Desporto da Câmara Municipal das Lajes do Pico, o evento percorre trilhos vulcânicos, caminhos agrícolas, zonas florestais e linhas de água da histórica Vila Baleeira, acolhendo nesta edição a prestigiada Final da Taça de Portugal de Trail da ATRP (época 2025/2026) na distância rainha de 30 km.\n\nCom partida e chegada no emblemático Jardim da Baleia, nas Lajes do Pico, o programa competitivo integra três distâncias cronometradas: o exigente VBT Trail 30 km (2500m D+, Grau 3 ATRP, partida às 08:30), o VBT Trail Sprint 18 km (1100m D+, Grau 3 ATRP, partida às 10:00, que atribui prémios monetários de 300 €, 150 € e 100 € ao top 3 absoluto masculino e feminino) e o VBT Trail Curto 10 km (400m D+, Grau 2 ATRP, partida às 10:00), acompanhados pela SLOW VBT Caminhada de 8 km (200m D+, partida às 10:00).\n\nLimitado a 500 participantes no conjunto das quatro provas, o Vila Baleeira Trail Run inclui no valor de inscrição t-shirt técnica oficial, saco de atleta, dorsal com chip, seguro desportivo, abastecimentos sólidos e líquidos, lembrança finisher, duches e o tradicional Jantar Convívio e Cerimónia de Entrega de Prémios às 19:00 no Jardim da Baleia. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o VB Trail Run 2026?",
+      "answer": "A 5ª edição do Vila Baleeira Trail Run realiza-se no domingo, 15 de novembro de 2026, com partida e chegada no Jardim da Baleia, nas Lajes do Pico (Ilha do Pico, Açores). O VBT Trail 30 km parte às 08:30 e o Trail Sprint 18 km, Trail Curto 10 km e Caminhada 8 km partem às 10:00."
+    },
+    {
+      "question": "Quais são os preços de inscrição e o que está incluído no kit de atleta?",
+      "answer": "As inscrições decorrem até 31 de outubro de 2026 (limitadas a 500 vagas) com taxas únicas: 15,00 € no VBT Trail 30 km, 10,00 € no VBT Trail Sprint 18 km, 5,00 € no VBT Trail Curto 10 km e 1,00 € na Caminhada de 8 km. Inclui t-shirt técnica, saco de atleta, dorsal com chip, seguro, abastecimentos, duches, lembrança finisher e jantar convívio às 19:00."
+    },
+    {
+      "question": "Quais são os tempos limite e barreiras horárias das provas?",
+      "answer": "O VBT Trail 30 km (2500m D+) tem um tempo limite total de 7h30 e uma barreira horária intermédia às 5h30 de prova (14:00 locais) no PA3 – Salão das Terras. As provas de 18 km (1100m D+), 10 km (400m D+) e 8 km (200m D+) têm um tempo limite de 5h00, encerrando a meta às 16:00."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido aos atletas?",
+      "answer": "Todos os participantes devem transportar dorsal visível, mochila ou cinto de hidratação, telemóvel operacional, manta térmica, apito e impermeável/corta-vento. No VBT Trail 30 km é exigido depósito de água de 1 litro e frontal de luz ou lanterna; nas provas de 18 km, 10 km e 8 km o depósito mínimo é de 250/500 ml (não há copos nos abastecimentos)."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona na Galeria Municipal (Jardim da Baleia, Lajes do Pico) no sábado, 14 de novembro, das 10:00 às 19:00, e no domingo, 15 de novembro, das 07:00 às 08:00."
+    }
+  ],
   "short_description": "O VB Trail Run 2026 realiza-se a 15 de novembro nas Lajes do Pico, Açores. Provas de Trail 30 km (Taça ATRP), 18 km, 10 km e caminhada 8 km. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-vb-trail-run.webp",
   "images": [
@@ -41,6 +63,68 @@
   "results_url": "https://stopandgo.net/events/vb-trail-run-2026",
   "regulations_url": "https://stopandgo.net/storage/events/vb-trail-run-2026/69a24624edebb_REGULAMENTO%20VBT%202026%20-%20Versa%CC%83o%201.0.pdf",
   "modified_at": "2026-11-12T06:20:34+00:00",
+  "subevents": [
+    {
+      "name": "VBT Trail 30 km (Final Taça Portugal ATRP)",
+      "date": null,
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "Inscrição Única",
+          "price": "15,00 €",
+          "until": "2026-10-31"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 2500m D+"
+      ]
+    },
+    {
+      "name": "VBT Trail Sprint 18 km",
+      "date": null,
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Única",
+          "price": "10,00 €",
+          "until": "2026-10-31"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1100m D+"
+      ]
+    },
+    {
+      "name": "VBT Trail Curto 10 km",
+      "date": null,
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Única",
+          "price": "5,00 €",
+          "until": "2026-10-31"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 400m D+"
+      ]
+    },
+    {
+      "name": "SLOW VBT Caminhada 8 km",
+      "date": null,
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Única",
+          "price": "1,00 €",
+          "until": "2026-10-31"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 200m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.39976770000001,
     "longitude": -28.2519641

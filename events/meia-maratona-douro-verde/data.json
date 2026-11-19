@@ -7,6 +7,28 @@
   "date_start": "2027-03-21",
   "date_end": "2027-03-21",
   "description": "A Meia Maratona Douro Verde 2027 (6ª edição) realiza-se no domingo, dia 21 de março de 2027, com partida e chegada agendadas para as 10:00 em Ribadouro, no concelho de Baião (distrito do Porto), junto ao Douro Royal Valley Hotel & SPA. Tendo as paisagens ribeirinhas do Douro Verde como palco principal, o evento junta atletas de estrada, duplas de estafetas e entusiastas de caminhada num percurso que une três municípios.\n\nO traçado principal de 21 km parte de Ribadouro pela EN 211 em direção à Ponte de Mosteiró, atravessa para a margem sul do rio Douro (concelho de Cinfães) seguindo pela CM 1022 até à imponente Barragem do Carrapatelo, onde regressa à margem norte para percorrer a estrada marginal sempre junto ao espelho de água até à meta. Além da prova individual, podes participar na Meia Maratona em Estafeta para duplas (dividida em dois troços de 11.000 m e 10.000 m, com transporte de autocarro assegurado às 09:00 e 09:30) ou na Caminhada panorâmica. Planeia o teu ritmo na Tabela de Paces de Meia Maratona, utiliza a Calculadora de Pace e explora mais provas de Meia Maratona ou em corridas no Porto.\n\nOrganizada pelo Clube Náutico de Ribadouro, Eventsport e Portocargo Runners com o apoio dos municípios de Baião, Cinfães e Marco de Canaveses, a competição distribui um total de 6.845 € em prémios monetários (pagos em cartão) para o Top 10 da geral masculina e feminina, os três primeiros de cada escalão etário, o pódio das estafetas e as três equipas mais numerosas.",
+  "faq": [
+    {
+      "question": "Qual é a data, hora e local de partida da Meia Maratona Douro Verde 2027?",
+      "answer": "A 6ª Meia Maratona Douro Verde realiza-se no domingo, dia 21 de março de 2027, com concentração a partir das 08:30 e partida oficial às 10:00 junto ao Douro Royal Valley Hotel & SPA, no Lugar de Portela do Rio, em Ribadouro (Baião)."
+    },
+    {
+      "question": "Como funciona a Meia Maratona em Estafeta e o transporte dos atletas?",
+      "answer": "Na Estafeta de 21 km (Masculina, Feminina ou Mista), o Atleta 1 parte às 10:00 e percorre 11.000 metros até à zona de transição a meio do percurso, onde entrega o chip de velcro ao Atleta 2, que completa os restantes 10.000 metros até à meta. A organização disponibiliza autocarros junto à meta às 09:00 e às 09:30 para levar o segundo elemento ao ponto de transição e trazer de volta o primeiro atleta."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição nas várias provas?",
+      "answer": "Para os 21 km individuais: 16,00 € até 31/10/2026; 19,00 € até 31/12/2026; 22,00 € até 28/02/2027; 25,00 € até 19/03/2027 (30,00 € última hora). Para a Estafeta 21K (valor por atleta): 13,00 €, 15,00 €, 18,00 €, 20,00 € e 25,00 € nas respetivas fases. Para a Caminhada: 10,00 €, 11,00 €, 12,50 €, 15,00 € e 17,50 €. O kit inclui t-shirt técnica, dorsal, medalha finisher, seguro e diploma."
+    },
+    {
+      "question": "Qual é o percurso, os abastecimentos e o tempo limite da prova?",
+      "answer": "O percurso parte de Ribadouro (Baião) pela N211, atravessa a Ponte de Mosteiró para a margem sul do rio Douro (Cinfães), segue pela CM 1022 até à Barragem do Carrapatelo e regressa pela margem norte sempre junto ao rio até ao Douro Royal Valley Hotel & SPA. Existem abastecimentos de água aos 5 km, 10 km, 15 km e meta, sendo o tempo limite (cut-off) de 3 horas."
+    },
+    {
+      "question": "Quem organiza o evento e qual é o valor dos prémios monetários?",
+      "answer": "A prova é organizada pelo Clube Náutico de Ribadouro, Eventsport e Portocargo Runners, com o apoio dos municípios de Baião, Cinfães e Marco de Canaveses. Atribui 6.845 € em prémios monetários (pagos em cartão), premiando o Top 10 da geral M/F (1º lugar: 500 €), o Top 3 de cada escalão etário, o Top 3 das Estafetas M/F/Mista e as 3 equipas mais numerosas."
+    }
+  ],
   "short_description": "A 6ª Meia Maratona Douro Verde realiza-se a 21 de março de 2027 em Ribadouro, Baião. Provas de 21 km, estafetas e caminhada 10 km. Consulta o guia e alinha!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-douro-verde-1.webp",
   "images": [
@@ -41,6 +63,89 @@
   "results_url": null,
   "regulations_url": "https://eventsport.pt/wp-content/uploads/2026/10/Regulamento-6a-MM-Douro-Verde.pdf",
   "modified_at": "2026-11-11T07:47:08+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona 21 km",
+      "date": "2027-03-21",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "16.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "19.00 €",
+          "until": "2026-12-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "22.00 €",
+          "until": "2027-02-28"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "25.00 €",
+          "until": "2027-03-19"
+        }
+      ]
+    },
+    {
+      "name": "Meia Maratona Estafeta (2 segmentos)",
+      "date": "2027-03-21",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (p/ atleta)",
+          "price": "13.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase (p/ atleta)",
+          "price": "15.00 €",
+          "until": "2026-12-31"
+        },
+        {
+          "name": "3ª Fase (p/ atleta)",
+          "price": "18.00 €",
+          "until": "2027-02-28"
+        },
+        {
+          "name": "4ª Fase (p/ atleta)",
+          "price": "20.00 €",
+          "until": "2027-03-19"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Douro Verde",
+      "date": "2027-03-21",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "11.00 €",
+          "until": "2026-12-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "12.50 €",
+          "until": "2027-02-28"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "15.00 €",
+          "until": "2027-03-19"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.1016255,
     "longitude": -8.0900845

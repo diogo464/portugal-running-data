@@ -1,0 +1,104 @@
+{
+  "id": 50830,
+  "slug": "trail-airorun",
+  "url": "https://www.portugalrunning.com/eventos/trail-airorun/",
+  "title": "Trail Airôrun 2026",
+  "date": "2026-09-20",
+  "date_start": "2026-09-20",
+  "date_end": null,
+  "description": "O Trail Airôrun 2026 (6ª edição – VI Trail AiróRun) realiza-se no domingo, 20 de setembro de 2026, na freguesia de Airó, concelho de Barcelos, distrito de Braga. Com partida e chegada no Campo de Futebol Leões da Serra e organização a cargo da equipa AiróRun com cronometragem Cyclones Sports, o evento convida a explorar a beleza natural e os recantos florestais do Minho.\n\nO programa desportivo inicia-se às 09:00 com o Trail Longo 22 km, seguindo-se o Trail Curto 14 km às 09:15 e a Caminhada 10 km às 09:30. O percurso percorre os montes de Airó e zonas ribeirinhas, incluindo t-shirt técnica oficial, dorsal personalizado com chip, abastecimentos e seguro desportivo.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Airôrun 2026?",
+      "answer": "O evento realiza-se no domingo, 20 de setembro de 2026, com partida e chegada no Campo de Futebol Leões da Serra, em Airó, Barcelos."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O programa integra o Trail Longo de 22 km às 09:00, o Trail Curto de 14 km às 09:15 e a Caminhada de 10 km às 09:30."
+    },
+    {
+      "question": "Qual é o tipo de terreno da prova?",
+      "answer": "O traçado é composto por caminhos rurais, single tracks florestais e passagens por zonas ribeirinhas com desnível moderado."
+    },
+    {
+      "question": "O que inclui o kit de atleta?",
+      "answer": "A inscrição inclui dorsal com chip de cronometragem, t-shirt técnica oficial, abastecimentos ao longo do percurso e seguro desportivo."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online na plataforma Cyclones Sports até ao termo do prazo regulamentar."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail Airôrun 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-airorun.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-airorun.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Equipa AiróRun / Cyclones Sports / Município de Barcelos",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Campo de Futebol Leões da Serra, Airó",
+    "street_address": null,
+    "locality": "Barcelos",
+    "region": "Braga",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://cyclonessports.com/index.php/360-vi-trail-airorun",
+  "registration_url": null,
+  "results_url": "https://cyclonessports.com/index.php/360-vi-trail-airorun",
+  "regulations_url": "https://www.cyclonessports.com/provas/20260920TrailAiroRun/20260920_regulamento_v2.pdf",
+  "modified_at": "2026-10-19T11:06:03+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 22 km",
+      "date": "2026-09-20",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "14.00 €",
+          "until": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 14 km",
+      "date": "2026-09-20",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "12.00 €",
+          "until": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-09-20",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "8.00 €",
+          "until": "2026-09-15"
+        }
+      ]
+    }
+  ]
+}

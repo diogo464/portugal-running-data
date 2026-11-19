@@ -7,6 +7,32 @@
   "date_start": "2026-12-08",
   "date_end": "2026-12-08",
   "description": "A mítica 69ª Volta a Paranhos 2026 realiza-se no feriado de 8 de Dezembro (Terça-feira), com partida agendada para as 10:45 nas emblemáticas ruas do Porto. Considerada a prova de atletismo mais antiga e tradicional de Portugal sem interrupções, este evento histórico organizado pelo Sport Comércio e Salgueiros reúne anualmente milhares de atletas na cidade invicta. Seja para bater recordes pessoais ou simplesmente cumprir a tradição do feriado, a cidade veste-se de gala para celebrar o desporto com um ambiente ímpar de apoio popular.\n\nPara esta 69ª edição, a organização preparou a clássica e rapidíssima Corrida de 10 km, ideal para quem procura marcas rápidas, e uma Caminhada de 4 km para toda a família participar na festa. O percurso inteiramente traçado em asfalto percorre as principais artérias do polo universitário e da zona de Paranhos. Todos os inscritos terão direito a t-shirt técnica oficial, abastecimentos ao longo do percurso, seguro desportivo, cronometragem por chip e a já icónica medalha *finisher* no final.\n\nA realização está a cargo de Eventsport, com o compromisso de assegurar uma experiência desportiva segura, rigorosa e festiva para todos os atletas, caminheiros e acompanhantes presentes.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 69ª Volta a Paranhos 2026?",
+      "answer": "O evento realiza-se no dia 8 de Dezembro de 2026 (Terça-feira) com partida marcada para as 10:45, em Paranhos, Porto, no concelho de Porto, Porto."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no 69ª Volta a Paranhos 2026?",
+      "answer": "O programa inclui os percursos oficiais de 10 km e 4 km."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial em https://eventsport.pt/evento/69a-volta-a-paranhos/."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A organização técnica e logística está a cargo de Eventsport."
+    },
+    {
+      "question": "O que inclui a inscrição e que serviços estão disponíveis?",
+      "answer": "A inscrição assegura dorsal oficial, seguro desportivo, abastecimentos ao longo do percurso e na meta, apoio médico e medalha ou lembrança de participação a todos os finalistas."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento oficial detalhado e informações de percurso podem ser consultados através da ligação oficial de regulamento indicada nesta página."
+    }
+  ],
   "short_description": "69ª Volta a Paranhos 2026 realiza-se a 8 de Dezembro de 2026 em Porto, Porto. Percursos de 10 km e 4 km. Consulta o regulamento e inscrições abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-volta-a-paranhos.webp",
   "images": [
@@ -41,6 +67,20 @@
   "results_url": null,
   "regulations_url": "https://eventsport.pt/wp-content/uploads/2026/09/Regulamento-Volta-a-Paranhos-Versao-Final.pdf",
   "modified_at": "2026-11-11T07:42:18+00:00",
+  "subevents": [
+    {
+      "name": "69ª Volta a Paranhos 2026 – 10 km",
+      "date": "2026-12-08",
+      "time": "10:45",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada – 4 km",
+      "date": "2026-12-08",
+      "time": "10:45",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.1753626,
     "longitude": -8.6084753

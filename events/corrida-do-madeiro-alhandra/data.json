@@ -7,6 +7,28 @@
   "date_start": "2027-01-16",
   "date_end": "2027-01-16",
   "description": "A Corrida do Madeiro – Alhandra 2027 (1ª edição) realiza-se no dia 16 de Janeiro de 2027 (Sábado), com partida às 18:00 na Zona Ribeirinha de Alhandra (junto à Estátua, ao lado da sede da Sociedade Euterpe Alhandrense), no concelho de Vila Franca de Xira, distrito de Lisboa. O evento é organizado pela União das Freguesias de Alhandra, São João dos Montes e Calhandriz e tem um limite máximo de 1.500 participantes.\n\nO programa desportivo é composto por três vertentes ao final da tarde: a Corrida Kids que abre o evento às 17:15, a prova principal de Corrida de Estrada (10 km) com partida às 18:00 (destinada a atletas a partir dos 15 anos) e a Caminhada (5 km) com partida às 18:10, dispondo de um tempo limite global de 2 horas.\n\nAs inscrições incluem dorsal (com chip RFID nos 10 km), t-shirt técnica na Corrida de 10 km e t-shirt de algodão na Caminhada de 5 km, medalha Finisher, abastecimento aos 5 km e na meta, seguro desportivo, banhos e opção de jantar convívio (Sopa da Pedra e Bifana). Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida do Madeiro – Alhandra 2027?",
+      "answer": "A 1ª Corrida do Madeiro de Alhandra realiza-se no sábado, 16 de Janeiro de 2027, na Zona Ribeirinha de Alhandra (junto à Estátua, ao lado da sede da Sociedade Euterpe Alhandrense), no concelho de Vila Franca de Xira (Lisboa). A Corrida Kids parte às 17:15, a Corrida de 10 km às 18:00 e a Caminhada de 5 km às 18:10."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "Na Corrida de 10 km, os valores são de 11,00€ até 23 de novembro de 2026, 13,00€ até 14 de dezembro de 2026, 15,00€ até 10 de janeiro de 2027 e 17,00€ à última hora. Na Caminhada de 5 km, os valores são de 8,00€ (1ª fase), 10,00€ (2ª fase), 12,00€ (3ª fase) e 14,00€ à última hora. A Corrida Kids é gratuita quando acompanhada por um familiar pagante. Há ainda opção de jantar (Sopa da Pedra + Bifana + Bebida) por 5,00€ para atletas e 7,00€ para acompanhantes."
+    },
+    {
+      "question": "Onde e a que horas funciona o secretariado para entrega do kit de atleta?",
+      "answer": "A recolha do kit de atleta realiza-se no próprio dia da prova (16 de janeiro de 2027), das 12:30 às 16:45, no local da partida (junto à Estátua, ao lado da sede da Sociedade Euterpe Alhandrense, na zona ribeirinha de Alhandra)."
+    },
+    {
+      "question": "O que está incluído no kit de participação?",
+      "answer": "Todos os participantes que cortem a meta recebem medalha Finisher, água e fruta, além de t-shirt técnica (para a Corrida de 10 km) ou t-shirt de algodão (para a Caminhada de 5 km), dorsal (com chip RFID nos 10 km), seguro desportivo, diploma eletrónico e acesso a banhos."
+    },
+    {
+      "question": "Quais são os escalões e prémios na Corrida de 10 km?",
+      "answer": "Serão atribuídos troféus aos 3 primeiros classificados da geral masculina e feminina, aos 3 primeiros de cada escalão (Juniores 15-22 anos, Seniores 23-34, Veteranos I 35-44, Veteranos II 45-54, Veteranos III 55-64 e Veteranos IV +65 anos), às 3 melhores equipas e à maior equipa. A cerimónia de entrega de prémios decorre às 20:00."
+    }
+  ],
   "short_description": "A 1ª Corrida do Madeiro – Alhandra 2027 realiza-se a 16 de janeiro na zona ribeirinha de Alhandra. Corrida de 10 km, Caminhada de 5 km e Corrida Kids.",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-corrida-do-madeiro-alhandra.webp",
   "images": [
@@ -44,6 +66,89 @@
   "results_url": null,
   "regulations_url": "https://werun.pt/eventos/1-corrida-do-madeiro-alhandra/",
   "modified_at": "2026-11-11T07:45:31+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-01-16",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "11,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase",
+          "price": "15,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Última Hora",
+          "price": "17,00€",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h00"
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2027-01-16",
+      "time": "18:10",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase",
+          "price": "12,00€",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Última Hora",
+          "price": "14,00€",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h00"
+      ]
+    },
+    {
+      "name": "Corrida Kids",
+      "date": "2027-01-16",
+      "time": "17:15",
+      "pricing": [
+        {
+          "name": "Inscrição Kids",
+          "price": "Gratuita (com familiar pagante inscrito)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.9273718,
     "longitude": -9.009136999999999

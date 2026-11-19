@@ -1,0 +1,112 @@
+{
+  "id": 51532,
+  "slug": "thomar-urban-race",
+  "url": "https://www.portugalrunning.com/eventos/thomar-urban-race/",
+  "title": "Thomar Urban Race 2026",
+  "date": "2026-10-17",
+  "date_start": "2026-10-17",
+  "date_end": null,
+  "description": "O Thomar Urban Race 2026 (1ª Edição) estreia-se no dia 17 de Outubro de 2026, integrado no ambiente festivo da tradicional Feira de Santa Iria, em Tomar, distrito de Santarém. Organizado pelo Thomar Events (Associação Thomar Athletics) com o apoio da Câmara Municipal de Tomar, o evento propõe um empolgante Trail Urbano pelos recantos mais emblemáticos da mítica Cidade Templária.\n\nCom partidas a partir das 17h00 no coração da Praça da República, o percurso de 15 km e a Caminhada de 5 km levam os atletas a descobrir o Aqueduto dos Pegões, a Mata dos Sete Montes, as escadarias do Castelo dos Templários e o Jardim do Mouchão. Com 4 boxes de partida e limite global de 3000 dorsais, a prova alia património, espetáculo e superação desportiva.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Thomar Urban Race 2026 e onde é a partida?",
+      "answer": "A 1ª edição do Thomar Urban Race realiza-se no sábado, 17 de Outubro de 2026, com partida e meta na Praça da República em Tomar às 17h00 (Caminhada) e 17h30 (Trail 15 km)."
+    },
+    {
+      "question": "Quais são os pontos turísticos e patrimoniais do percurso?",
+      "answer": "O percurso de 15 km percorre a Várzea Grande, o Aqueduto dos Pegões, a Mata dos Sete Montes, as muralhas do Castelo dos Templários, a Ermida de Nossa Senhora da Conceição e o Jardim do Mouchão."
+    },
+    {
+      "question": "Como funcionam as boxes de partida?",
+      "answer": "O evento dispõe de 4 boxes de partida organizadas por ritmo de 10 km (Sub-Elite, Box A, Box B e Box C), permitindo partidas fluídas e seguras para todos os níveis de participantes."
+    },
+    {
+      "question": "Qual é a data limite e valor das inscrições?",
+      "answer": "As inscrições estão abertas na Lap2Go até 10 de Outubro de 2026 (ou até esgotar as 3000 vagas), com preços faseados entre 12€ e 20€ para os 15 km e 10€ para a Caminhada de 5 km."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "A inscrição é efetuada online através da plataforma oficial da Lap2Go."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Thomar Urban Race 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-thomar-urban-race-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-thomar-urban-race-1.webp"
+  ],
+  "categories": [
+    "15k",
+    "run",
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida-de-15-km",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Thomar Events / Thomar Athletics e Município de Tomar",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Tomar, Santarém",
+    "street_address": null,
+    "locality": "Tomar",
+    "region": "Santarém",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/thomar-urban-race-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/thomar-urban-race-2026",
+  "regulations_url": "https://lap2go.com/pt/event/thomar-urban-race-2026/regulamento.html",
+  "modified_at": "2026-10-19T11:27:03+00:00",
+  "subevents": [
+    {
+      "name": "Trail Urbano 15 km",
+      "date": "2026-10-17",
+      "time": "17:30",
+      "pricing": [
+        {
+          "name": "Promocional (1ºs 500)",
+          "price": "12.00 € (1ºs 500)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 (500 a 1500)",
+          "price": "14.00 € (1500 dorsais)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3 (1500 a 2000)",
+          "price": "16.00 € (2000 dorsais)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 4 (Últimos 500)",
+          "price": "20.00 €",
+          "until": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-10-17",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "10.00 €",
+          "until": "2026-10-10"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2027-11-14",
   "date_end": "2027-11-14",
   "description": "O VB Trail Run 2027 – Vila Baleeira Trail Run (6ª edição) realiza-se no domingo, 14 de novembro de 2027, no concelho das Lajes do Pico, na Ilha do Pico (Açores). Com centro nevrálgico, partidas e meta no emblemático Jardim da Baleia, o evento é limitado a 500 participantes e percorre trilhos vulcânicos, caminhos florestais, currais de pedra negra e ribeiras sob o olhar da montanha mais alta de Portugal.\n\nA jornada competitiva arranca às 08h30 com o exigente VBT Trail de 30 km (+1.649 m D+, Grau 3), seguindo-se às 10h00 a partida conjunta do VBT Trail Sprint de 18 km (+1.100 m D+, Grau 3) — que atribui prémios monetários de 300 €, 150 € e 100 € ao top 3 geral masculino e feminino —, do VBT Trail Curto de 10 km (+400 m D+, Grau 2) e da caminhada Slow VBT de 8 km (+200 m D+).\n\nOrganizado pelo Gabinete de Desporto da Câmara Municipal das Lajes do Pico, o evento inclui nas taxas acessíveis (entre 1 € e 15 €) t-shirt técnica, dorsal com chip, abastecimentos, guarda de saco na Galeria Municipal, duches, lembrança de finalista e o tradicional jantar convívio com entrega de prémios às 19h00. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o VB Trail Run 2027?",
+      "answer": "A 6ª edição do Vila Baleeira Trail Run realiza-se no domingo, 14 de novembro de 2027, com partidas, meta e cerimónia final no Jardim da Baleia, na vila das Lajes do Pico (Ilha do Pico, Açores)."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis positivos e horários de partida?",
+      "answer": "Às 08h30 parte o VBT Trail de 30 km (+1.649 m D+, limite 8h30 com barreira ao km 19 às 13h30). Às 10h00 partem o VBT Trail Sprint de 18 km (+1.100 m D+), o VBT Trail Curto de 10 km (+400 m D+) e a caminhada Slow VBT de 8 km (+200 m D+), todos com limite de 5h00."
+    },
+    {
+      "question": "Quais são os preços de inscrição e o que inclui o kit de atleta?",
+      "answer": "Até 31 de outubro de 2027 (ou esgotar as 500 vagas), os valores são de 15,00 € no VBT30, 10,00 € no VBT18, 5,00 € no VBT10 e 1,00 € na Caminhada. A inscrição inclui t-shirt técnica, dorsal, chip (nos 3 trails), seguro, abastecimentos, saco de meta, duches, lembrança finisher e jantar convívio."
+    },
+    {
+      "question": "Que material obrigatório é exigido na Ilha do Pico?",
+      "answer": "Em todas as distâncias é obrigatório levar depósito de água (mínimo 1 L nos 30 km; 250–500 ml nas restantes, pois não há copos nos abastecimentos), mochila/cinto, telemóvel operacional, manta térmica, apito e impermeável/corta-vento, acrescendo frontal ou lanterna nos 30 km."
+    },
+    {
+      "question": "Quando funciona o secretariado e existem prémios monetários?",
+      "answer": "O secretariado abre na Galeria Municipal (Jardim da Baleia) no sábado, 13 de novembro, das 10h00 às 19h00, e no domingo das 07h00 às 09h30. O VBT Trail Sprint 18 km atribui Prize Money aos 3 primeiros da geral masculina e feminina (300 €, 150 € e 100 €) durante o jantar convívio às 19h00."
+    }
+  ],
   "short_description": "O 6º VB Trail Run 2027 realiza-se a 14 de novembro nas Lajes do Pico, Açores: trilhos de 30 km, 18 km, 10 km e caminhada de 8 km. Garante já a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-vb-trail-run-2027.webp",
   "images": [
@@ -53,6 +75,9 @@
           "price": "15.00 €",
           "until": "2027-10-31"
         }
+      ],
+      "schedule_notes": [
+        "⛰️ +1649m D+ / Grau 3"
       ]
     },
     {
@@ -65,6 +90,9 @@
           "price": "10.00 €",
           "until": "2027-10-31"
         }
+      ],
+      "schedule_notes": [
+        "⛰️ +1100m D+ / Grau 3"
       ]
     },
     {
@@ -77,6 +105,9 @@
           "price": "5.00 €",
           "until": "2027-10-31"
         }
+      ],
+      "schedule_notes": [
+        "⛰️ +400m D+ / Grau 2 ATRP"
       ]
     },
     {
@@ -89,6 +120,9 @@
           "price": "1.00 €",
           "until": "2027-10-31"
         }
+      ],
+      "schedule_notes": [
+        "⛰️ +200m D+"
       ]
     }
   ],

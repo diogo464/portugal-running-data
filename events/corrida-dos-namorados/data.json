@@ -7,6 +7,28 @@
   "date_start": "2027-02-14",
   "date_end": "2027-02-14",
   "description": "A Corrida dos Namorados 2027 (2ª edição) realiza-se no dia 14 de Fevereiro de 2027 (Domingo), às 09:30, com partida e chegada na Praça do Município, em Vila Verde, no distrito de Braga. Celebrada em pleno Dia de São Valentim e enquadrada na tradição minhota da terra dos Lenços dos Namorados, esta prova de estrada homologada pela Federação Portuguesa de Atletismo (FPA) e com Certificado Internacional da World Athletics integra igualmente o Campeonato Regional de 5 km de Estrada da Associação de Atletismo de Braga.\n\nO programa desportivo reúne uma Corrida de 5 km competitiva (para participantes nascidos até 2011) e uma Caminhada de 5 km de lazer (para participantes nascidos até 2022), ambas com tiro de partida às 09:30 na Praça do Município e tempo limite de 1h20. Ao longo do percurso urbano pelo centro de Vila Verde, entre o vale do rio Homem e a paisagem minhota do concelho, dispões de abastecimentos, assistência médica, seguro desportivo, acesso gratuito a zona de banhos e kit de atleta com t-shirt alusiva ao evento, além de medalha de finisher para todos os que cortem a meta na corrida.\n\nOrganizada pela Fundista – Agência de Marketing Desportivo com o apoio do Município de Vila Verde e arbitragem do Conselho Regional de Arbitragem da Associação de Atletismo de Braga, a competição tem um limite máximo de 1.500 participantes e atribui prémios monetários aos cinco primeiros da geral masculina e feminina (100 €, 75 €, 50 €, 25 € e 15 €), troféus aos três primeiros de cada escalão (Seniores e Veteranos 1 a 5) e prémio à equipa com mais inscrições.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida dos Namorados 2027?",
+      "answer": "A 2ª edição da Corrida dos Namorados realiza-se no dia 14 de Fevereiro de 2027 (Domingo), com partida e chegada às 09:30 na Praça do Município, em Vila Verde, no distrito de Braga."
+    },
+    {
+      "question": "Quais são as distâncias, escalões etários e tempo limite da prova?",
+      "answer": "O evento compreende uma Corrida de 5 km (homologada pela FPA e World Athletics, aberta a participantes nascidos até 2011 e integrando o Campeonato Regional de 5 km de Estrada da AA Braga) e uma Caminhada de 5 km não competitiva (para nascidos até 2022). Ambas as provas têm o tempo limite de 1 hora e 20 minutos."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para a edição de 2027?",
+      "answer": "Na Corrida de 5 km, a inscrição custa 9,00 € de 1 a 30 de novembro de 2026, 10,00 € em dezembro de 2026, 12,00 € em janeiro de 2027 e 14,00 € de 1 a 7 de fevereiro de 2027 (atletas federados na AA Braga no Campeonato Regional têm 1,00 € de desconto em todas as fases). Na Caminhada de 5 km, os valores são de 6,00 € (novembro), 7,00 € (dezembro), 8,00 € (janeiro) e 9,00 € (1 a 7 de fevereiro). O evento está limitado a 1.500 participantes."
+    },
+    {
+      "question": "O que inclui o kit de participante e quais são os prémios em disputa?",
+      "answer": "O kit de atleta inclui t-shirt alusiva ao evento, dorsal oficial e brindes de patrocinadores, além de medalha de finisher para todos os participantes que concluam a corrida, seguro desportivo, abastecimentos e acesso gratuito a zona de banhos. Na classificação geral masculina e feminina são atribuídos prémios monetários aos 5 primeiros (100 €, 75 €, 50 €, 25 € e 15 €), troféus aos 3 primeiros de cada escalão (Seniores e Veteranos 1 a 5) e prémio à maior equipa."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização da Corrida dos Namorados 2027?",
+      "answer": "A prova é organizada pela Fundista – Agência de Marketing Desportivo, com o apoio institucional do Município de Vila Verde e arbitragem do Conselho Regional de Arbitragem da Associação de Atletismo de Braga."
+    }
+  ],
   "short_description": "A Corrida dos Namorados 2027 realiza-se a 14 de fevereiro em Vila Verde, Braga, com Corrida 5 km homologada e Caminhada de 5 km. Consulta o guia e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corrida-dos-namorados.webp",
   "images": [
@@ -40,6 +62,78 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/corrida-dos-namorados-2027/regulamento_pt_1793182494.pdf",
   "modified_at": "2026-11-11T07:46:16+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 5 km",
+      "date": "2027-02-14",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "9,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "12,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "14,00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-07",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2027-02-14",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "6,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "7,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "8,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "9,00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-07",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.6485711,
     "longitude": -8.4360362

@@ -7,6 +7,28 @@
   "date_start": "2027-11-07",
   "date_end": "2027-11-07",
   "description": "A Maratona de Nova Iorque 2027 (oficialmente TCS New York City Marathon) realiza-se no domingo, 7 de novembro de 2027, na cidade de Nova Iorque, nos Estados Unidos da América. Joia histórica do circuito mundial Abbott World Marathon Majors e uma das maiores maratonas do planeta, a prova une os cinco distritos nova-iorquinos (Staten Island, Brooklyn, Queens, Bronx e Manhattan) ao longo de 42,195 km perante milhões de espetadores.\n\nA partida no tabuleiro da imponente ponte Verrazzano-Narrows dá início a um traçado seletivo marcado pelas subidas das pontes Queensboro, Willis Avenue e Madison Avenue, pela longa inclinação da Fifth Avenue e pelas ondulações finais até à meta lendária junto ao Tavern on the Green, em Central Park. Dada a exigência muscular específica deste perfil de pontes, prepara a tua prova com o nosso treinador de corrida online, segue um plano de treino de maratona ajustado à tabela de paces de maratona e consulta também o calendário de corridas de estrada, outras corridas em novembro e o calendário de maratonas.\n\nOrganizada pela New York Road Runners (NYRR), a edição de 2027 disponibiliza várias vias oficiais de acesso em nyrr.org/tcsnycmarathon/run-in-2027: o sorteio geral não garantido (Entry Drawing, dividido em três bolsas geográficas incluindo atletas internacionais, com datas da candidatura a anunciar), tempos mínimos de qualificação obtidos entre 1 de janeiro e 31 de dezembro de 2026 (garantidos em provas elegíveis da NYRR e sujeitos aos melhores tempos por escalão em maratonas certificadas USATF/AIMS/World Athletics fora da NYRR), pacotes com dorsal garantido através de Operadores Turísticos Internacionais Oficiais (lista anunciada no início de 2027) e dorsais solidários como o NYRR Team for Kids.",
+  "faq": [
+    {
+      "question": "Em que data se realiza a Maratona de Nova Iorque 2027?",
+      "answer": "A TCS New York City Marathon 2027 realiza-se oficialmente no domingo, 7 de novembro de 2027, atravessando os cinco distritos da cidade de Nova Iorque (Estados Unidos da América)."
+    },
+    {
+      "question": "Como podem os corredores portugueses conseguir dorsal para Nova Iorque em 2027?",
+      "answer": "Os residentes fora dos EUA dispõem de quatro vias principais: 1) candidatura ao sorteio internacional não garantido (2027 Entry Drawing, em datas a anunciar pela NYRR); 2) submissão de tempo mínimo líquido (Time Qualifier) obtido numa maratona certificada entre 1 de janeiro e 31 de dezembro de 2026; 3) reserva de pacote de viagem com dorsal garantido num Operador Turístico Internacional Oficial (anunciados no início de 2027); ou 4) angariação solidária (como o programa NYRR Team for Kids, já aberto)."
+    },
+    {
+      "question": "Um tempo mínimo fora das provas NYRR garante entrada automática?",
+      "answer": "De acordo com o regulamento Time Qualifiers da NYRR, os tempos obtidos em meias maratonas não são elegíveis fora do calendário NYRR: apenas contam maratonas completas certificadas (World Athletics, AIMS ou federação nacional) corridas de 1 de janeiro a 31 de dezembro de 2026. Caso o número de candidatos exceda a quota disponível, o acesso é atribuído aos tempos mais rápidos de cada escalão etário e género, transitando os restantes automaticamente para o sorteio geral."
+    },
+    {
+      "question": "Quais são os cinco distritos atravessados pelos 42,195 km?",
+      "answer": "O percurso de 42,195 km parte de Staten Island (ponte Verrazzano-Narrows), percorre uma longa extensão por Brooklyn, entra em Queens pela ponte Pulaski, cruza a ponte Queensboro para Manhattan (First Avenue), visita o Bronx pelas pontes Willis Avenue e Madison Avenue e regressa a Manhattan pela Fifth Avenue até à meta em Central Park."
+    },
+    {
+      "question": "A Maratona de Nova Iorque integra as Abbott World Marathon Majors?",
+      "answer": "Sim. A TCS New York City Marathon é uma das provas fundadoras do circuito mundial Abbott World Marathon Majors, pontuando igualmente para o ranking mundial de escalões etários AbbottWMM."
+    }
+  ],
   "short_description": "A Maratona de Nova Iorque 2027 realiza-se a 7 de novembro nos EUA: 42,2 km Abbott World Marathon Majors pelos 5 bairros. Consulta o sorteio e tempos mínimos!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-maratona-de-nova-iorque-2027.webp",
   "images": [
@@ -44,6 +66,14 @@
   "results_url": null,
   "regulations_url": "https://www.nyrr.org/tcsnycmarathon/time-qualifiers",
   "modified_at": "2026-11-14T08:49:36+00:00",
+  "subevents": [
+    {
+      "name": "TCS New York City Marathon (42,195 km)",
+      "date": "2027-11-07",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 40.7127753,
     "longitude": -74.0059728

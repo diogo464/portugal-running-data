@@ -1,0 +1,138 @@
+{
+  "id": 55162,
+  "slug": "corrida-da-agua",
+  "url": "https://www.portugalrunning.com/eventos/corrida-da-agua/",
+  "title": "Corrida da Água 2026",
+  "date": "2026-11-01",
+  "date_start": "2026-11-01",
+  "date_end": "2026-11-01",
+  "description": "A Corrida da Água 2026 (14ª edição) realiza-se no dia 1 de Novembro de 2026 (Domingo), no pulmão verde do Parque Florestal de Monsanto, em Lisboa. Este emblemático evento desportivo proporciona a oportunidade única de percorrer o interior do histórico Aqueduto das Águas Livres, monumento nacional e extraordinária obra da engenharia hidráulica portuguesa.\n\nO programa desportivo é composto pela competitiva Corrida de 10 km (com partida às 10:15 na Estrada da Serafina) e pela Caminhada de 4 km (com partida às 09:30 no Parque do Calhau). Ambos os percursos atravessam a monumental arcada do Aqueduto e celebram a consagração na meta instalada no Parque do Calhau.\n\nA organização está a cargo da EPAL e da Câmara Municipal de Lisboa, contando com apoio técnico da Xistarca.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida da Água 2026?",
+      "answer": "A prova realiza-se no domingo, 1 de novembro de 2026, no Parque Florestal de Monsanto, em Lisboa. A caminhada de 4 km parte às 09:30 do Parque do Calhau e a corrida de 10 km arranca às 10:15 na Estrada da Serafina."
+    },
+    {
+      "question": "O percurso atravessa mesmo o Aqueduto das Águas Livres?",
+      "answer": "Sim, tanto a corrida de 10 km como a caminhada de 4 km têm passagem exclusiva pelo interior do Aqueduto das Águas Livres, proporcionando vistas panorâmicas sobre a cidade de Lisboa."
+    },
+    {
+      "question": "Existe limite de inscrições para o evento?",
+      "answer": "Sim, as vagas estão limitadas para garantir a segurança e a preservação do património histórico do aqueduto."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "As inscrições progridem por fases até 31 de agosto, 5 de outubro, 26 de outubro e 29 de outubro. Os valores iniciam-se em 10,00 € na corrida e 8,00 € na caminhada, com opção presencial de última hora caso não esgote."
+    },
+    {
+      "question": "Onde e quando se realiza o levantamento do kit de participante?",
+      "answer": "Os kits podem ser levantados previamente nas instalações da Xistarca a 30 de outubro (10h00 às 20h00) e 31 de outubro (10h00 às 14h00). No dia da prova, o levantamento junto à meta (Parque do Calhau) é exclusivo mediante taxa adicional de entrega."
+    }
+  ],
+  "short_description": "A Corrida da Água 2026 realiza-se a 1 de Novembro em Monsanto, Lisboa. Provas de 10 km e 4 km com travessia do Aqueduto. Garante já a tua inscrição oficial!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-da-agua-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-da-agua-2026.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "EPAL e Câmara Municipal de Lisboa",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Lisboa",
+    "street_address": null,
+    "locality": "Lisboa",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://xistarca.pt/eventos/corrida-da-agua-2026",
+  "registration_url": null,
+  "results_url": "https://xistarca.pt/eventos/corrida-da-agua-2026",
+  "regulations_url": "https://xistarca.pt/eventos/corrida-da-agua-2026",
+  "modified_at": "2026-11-02T08:10:58+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-11-01",
+      "time": "10:15",
+      "pricing": [
+        {
+          "name": "Até 31 de Agosto",
+          "price": "10.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Até 05 de Outubro",
+          "price": "12.00 €",
+          "until": "2026-10-05"
+        },
+        {
+          "name": "Até 26 de Outubro",
+          "price": "14.00 €",
+          "until": "2026-10-26"
+        },
+        {
+          "name": "Até 29 de Outubro",
+          "price": "17.00 €",
+          "until": "2026-10-29"
+        },
+        {
+          "name": "Última Hora",
+          "price": "22.00 € (01/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 4 km",
+      "date": "2026-11-01",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Até 31 de Agosto",
+          "price": "8.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Até 05 de Outubro",
+          "price": "10.00 €",
+          "until": "2026-10-05"
+        },
+        {
+          "name": "Até 26 de Outubro",
+          "price": "12.00 €",
+          "until": "2026-10-26"
+        },
+        {
+          "name": "Até 29 de Outubro",
+          "price": "15.00 €",
+          "until": "2026-10-29"
+        },
+        {
+          "name": "Última Hora",
+          "price": "20.00 € (01/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 38.7222524,
+    "longitude": -9.1393366
+  }
+}

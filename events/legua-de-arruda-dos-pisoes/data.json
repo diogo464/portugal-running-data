@@ -7,6 +7,28 @@
   "date_start": "2026-11-22",
   "date_end": "2026-11-22",
   "description": "A Légua de Arruda dos Pisões 2026 realiza-se no dia 22 de novembro de 2026 (domingo), com início das provas às 10:00 na Rua das Faias, nº 14, em Arruda dos Pisões, no concelho de Rio Maior, distrito de Santarém. Integrada no Torneio de Atletismo das Freguesias de Rio Maior «Jorge Miguel» (Edição 2026/2027) e organizada em parceria pela Junta de Freguesia de Arruda dos Pisões, coletividades locais e Câmara Municipal de Rio Maior, a competição é aberta a atletas federados e não federados com inscrições 100% gratuitas.\n\nA manhã desportiva arranca com os escalões de formação — Benjamins A (520 m às 10:00), Benjamins B (770 m às 10:10), Infantis (1 km às 10:20) e Iniciados/Juvenis (2 km às 10:30) —, culminando às 10:50 com a partida da prova principal de 5,2 km (Légua) destinada aos escalões de Juniores, Seniores e Veteranos I a IV (masculinos e femininos). O evento atribui prémios aos 5 primeiros de cada escalão e às 5 melhores equipas, encerrando às 13:00 com almoço convívio.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Légua de Arruda dos Pisões 2026?",
+      "answer": "A Légua de Arruda dos Pisões realiza-se no domingo, 22 de novembro de 2026, entre as 10:00 e as 13:00, com partida e meta na Rua das Faias, nº 14, na freguesia de Arruda dos Pisões, concelho de Rio Maior (Santarém)."
+    },
+    {
+      "question": "Quais são os horários e distâncias por escalão?",
+      "answer": "O programa inicia-se às 10:00 com os Benjamins A (520 m), seguidos dos Benjamins B às 10:10 (770 m), Infantis às 10:20 (1 km), Iniciados/Juvenis às 10:30 (2 km) e a corrida principal de 5,2 km para Juniores, Seniores e Veteranos às 10:50. Às 13:00 realiza-se o almoço convívio."
+    },
+    {
+      "question": "Qual é o custo e o prazo limite de inscrição?",
+      "answer": "As inscrições são 100% gratuitas (0,00 €) para todos os escalões, incluindo seguro desportivo e dorsal do Torneio de Atletismo das Freguesias de Rio Maior «Jorge Miguel». O registo online decorre até às 23:59 de quarta-feira, 18 de novembro de 2026."
+    },
+    {
+      "question": "Como funcionam os prémios e a pontuação no Torneio «Jorge Miguel»?",
+      "answer": "São premiados os 5 primeiros classificados de cada escalão (masculino e feminino) e as 5 melhores equipas (apuradas pelo somatório de pontos de pelo menos 3 atletas concluídos). Todos os participantes pontuam para o Torneio Municipal."
+    },
+    {
+      "question": "Quem organiza o evento e qual o contacto de apoio?",
+      "answer": "A prova é organizada pela Junta de Freguesia e movimento associativo de Arruda dos Pisões com o apoio técnico da Câmara Municipal de Rio Maior, disponibilizando o contacto oficial desporto@cm-riomaior.pt."
+    }
+  ],
   "short_description": "A Légua de Arruda dos Pisões 2026 realiza-se a 22 de novembro em Rio Maior (Santarém). Provas de 5,2 km e escalões jovens com inscrições gratuitas já abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-legua-de-arruda-dos-pisoes.webp",
   "images": [
@@ -40,6 +62,83 @@
   "results_url": null,
   "regulations_url": "https://www.queroir.pt/ficheiros/2022/anexo_ii_torneio_atlet._freg._rm_jorge_miguel_26-27_condicoes_de_organizacao_e_participacao-3.pdf",
   "modified_at": "2026-11-11T07:40:27+00:00",
+  "subevents": [
+    {
+      "name": "Légua Principal (Juniores, Seniores e Veteranos)",
+      "date": "2026-11-22",
+      "time": "10:50",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuita",
+          "until": "2026-11-18"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 13h00"
+      ]
+    },
+    {
+      "name": "Iniciados e Juvenis",
+      "date": "2026-11-22",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuita",
+          "until": "2026-11-18"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 13h00"
+      ]
+    },
+    {
+      "name": "Infantis",
+      "date": "2026-11-22",
+      "time": "10:20",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuita",
+          "until": "2026-11-18"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 13h00"
+      ]
+    },
+    {
+      "name": "Benjamins B",
+      "date": "2026-11-22",
+      "time": "10:10",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuita",
+          "until": "2026-11-18"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 13h00"
+      ]
+    },
+    {
+      "name": "Benjamins A",
+      "date": "2026-11-22",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuita",
+          "until": "2026-11-18"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 13h00"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.3157413,
     "longitude": -8.844788699999999

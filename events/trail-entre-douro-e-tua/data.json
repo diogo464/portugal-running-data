@@ -1,0 +1,132 @@
+{
+  "id": 48020,
+  "slug": "trail-entre-douro-e-tua",
+  "url": "https://www.portugalrunning.com/eventos/trail-entre-douro-e-tua/",
+  "title": "Trail entre Douro e Tua 2026",
+  "date": "2026-09-13",
+  "date_start": "2026-09-13",
+  "date_end": null,
+  "description": "O Trail entre Douro e Tua 2026 realiza-se no domingo, 13 de setembro de 2026, no concelho de Carrazeda de Ansiães, no distrito de Bragança. Promovido pelo Clube Desportivo Entre Douro e Tua com o apoio do Município de Carrazeda de Ansiães e das Juntas de Freguesia locais, a prova percorre os imponentes vales encaixados entre as bacias hidrográficas dos rios Douro e Tua.\n\nCom centro no CAECA (Centro de Apoio Empresarial de Carrazeda de Ansiães) e partidas em Castanheiro do Norte (com transporte assegurado pela organização), o evento oferece o Trail Longo 32 Km (1480m D+), o Trail Curto 21 Km (970m D+), o Mini Trail 13 Km (500m D+) e a Caminhada (13 Km). Todos os inscritos contam com cronometragem eletrónica com chip, t-shirt técnica oficial, abastecimentos sólidos e líquidos, prémio finisher, banhos e seguro desportivo.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de concentração da prova?",
+      "answer": "O evento realiza-se no domingo, 13 de setembro de 2026, com secretariado e meta no CAECA, em Carrazeda de Ansiães, distrito de Bragança."
+    },
+    {
+      "question": "Quais são as distâncias e desníveis acumulados?",
+      "answer": "O programa inclui o Trail Longo de 32 Km (+1480m D+), Trail Curto de 21 Km (+970m D+), Mini Trail de 13 Km (+500m D+) e a Caminhada de 13 Km (+500m D+)."
+    },
+    {
+      "question": "Como funciona o transporte para o local de partida?",
+      "answer": "A organização assegura transporte de autocarro a partir das 08h05 do CAECA até à zona de partida em Castanheiro do Norte para todas as distâncias."
+    },
+    {
+      "question": "O que inclui o kit de participante?",
+      "answer": "A inscrição garante dorsal com chip de cronometragem, seguro desportivo, t-shirt alusiva, reforço nos postos de abastecimento, banhos quentes e medalha/prémio finisher."
+    },
+    {
+      "question": "Onde e como posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem através da plataforma Stop and Go, acessível diretamente pelo link disponível no portal Portugal Running."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações do Trail entre Douro e Tua 2026. Vê os tempos dos atletas e o resumo da prova realizada a 2026-09-13!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-entre-douro-e-tua-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-entre-douro-e-tua-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Clube Desportivo Entre Douro e Tua",
+  "organizer_slugs": [],
+  "location": {
+    "name": "CAECA, Carrazeda de Ansiães",
+    "street_address": null,
+    "locality": "Carrazeda de Ansiães",
+    "region": "Bragança",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/trail-entre-douro-e-tua-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/trail-entre-douro-e-tua-2026",
+  "regulations_url": null,
+  "modified_at": "2026-09-13T11:33:47+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 32 Km",
+      "date": "2026-09-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "17.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "1480m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto 21 Km",
+      "date": "2026-09-13",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "15.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "970m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail 13 Km",
+      "date": "2026-09-13",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "12.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "500m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 13 Km",
+      "date": "2026-09-13",
+      "time": "10:05",
+      "pricing": [
+        {
+          "name": null,
+          "price": "12.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "500m D+"
+      ]
+    }
+  ]
+}

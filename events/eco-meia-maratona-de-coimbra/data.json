@@ -1,0 +1,126 @@
+{
+  "id": 53203,
+  "slug": "eco-meia-maratona-de-coimbra",
+  "url": "https://www.portugalrunning.com/eventos/eco-meia-maratona-de-coimbra/",
+  "title": "Eco Meia Maratona de Coimbra 2026",
+  "date": "2026-10-11",
+  "date_start": "2026-10-11",
+  "date_end": null,
+  "description": "A Eco Meia Maratona de Coimbra 2026 realiza-se no domingo, 11 de outubro de 2026, tendo como palco nevrálgico o Parque de Estacionamento da Mata Nacional do Choupal, em Coimbra. Aliando o atletismo popular à sustentabilidade ambiental, a prova decorre num dos pulmões verdes mais emblemáticos do país, em percursos totalmente planos e fora de asfalto.\n\nO programa oficial do evento promovido pela Associação Desportiva 4 Estações com o apoio do município é composto pela Corrida 10 km Eco e pela Caminhada de 7 km, ambas com partida às 10h00. O secretariado e levantamento de dorsais funciona no sábado das 15h00 às 18h00 e no domingo das 08h00 às 09h30 no Parque do Choupal.\n\nAs inscrições oficiais decorrem através da plataforma GoinOnline, garantindo aos participantes dorsal personalizado, cronometragem eletrónica com chip, medalhão finisher oficial, seguro desportivo e reforço de abastecimento na mata e na meta.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Eco Meia Maratona de Coimbra 2026?",
+      "answer": "O evento realiza-se no domingo, 11 de outubro de 2026, com partidas da corrida de 10 km e da caminhada de 7 km às 10h00 na Mata Nacional do Choupal, Coimbra."
+    },
+    {
+      "question": "Qual é o tipo de piso e percurso da prova?",
+      "answer": "O percurso é 100% plano e decorre em caminhos de terra batida compacta e alamedas sombreadas no interior da Mata Nacional do Choupal e margens do rio Mondego, fora de asfalto."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis nesta edição de 2026?",
+      "answer": "O programa oficial conta com a Corrida 10 km Eco (competitiva com cronometragem por chip) e a Caminhada de 7 km (sem caráter competitivo)."
+    },
+    {
+      "question": "Onde e quando posso levantar o dorsal e kit de atleta?",
+      "answer": "O secretariado funciona no Parque de Estacionamento do Choupal no dia 10 de outubro (15h00 às 18h00) e no dia da prova, 11 de outubro (08h00 às 09h30)."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e fazer a inscrição?",
+      "answer": "As inscrições oficiais decorrem online na plataforma GoinOnline e o regulamento completo com normas e escalões está disponível no portal oficial da organização."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da Eco Meia Maratona de Coimbra 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/eco-meia-maratona-de-coimbra-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/eco-meia-maratona-de-coimbra-2026.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Desportiva 4 Estações",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Coimbra",
+    "street_address": null,
+    "locality": "Coimbra",
+    "region": "Coimbra",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://ecomeiamaratonacoimbra.wordpress.com/",
+  "registration_url": null,
+  "results_url": "https://ecomeiamaratonacoimbra.wordpress.com/",
+  "regulations_url": "https://ecomeiamaratonacoimbra.wordpress.com/regulamento/",
+  "modified_at": "2026-10-19T11:24:53+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km Eco",
+      "date": "2026-10-11",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11.50 €",
+          "until": "2026-07-23"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.50 €",
+          "after": "2026-07-24",
+          "until": "2026-08-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "14.50 €",
+          "after": "2026-08-26",
+          "until": "2026-09-27",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Ecológica",
+      "date": "2026-10-11",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11.50 €",
+          "until": "2026-07-23"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.50 €",
+          "after": "2026-07-24",
+          "until": "2026-08-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "14.50 €",
+          "after": "2026-08-26",
+          "until": "2026-09-27",
+          "after_inclusive": true
+        },
+        {
+          "name": "Crianças (<12 anos)",
+          "price": "3.00 € (fase única)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

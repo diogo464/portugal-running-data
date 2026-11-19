@@ -7,6 +7,28 @@
   "date_start": "2027-10-31",
   "date_end": "2027-10-31",
   "description": "A Mizuno Meia Maratona de Amesterdão 2027 (oficialmente Mizuno Half Marathon, a maior meia maratona dos Países Baixos) realiza-se no domingo, 31 de outubro de 2027, com partida por vagas a partir das 13:20 (até às 14:00) em Stadionweg, na cidade de Amesterdão. Integrada no programa oficial de domingo da TCS Maratona de Amesterdão 2027, esta prova de 21,1 km partilha a mesma chegada icónica na pista de atletismo do histórico Estádio Olímpico de 1928, com tempo limite de 3 horas.\n\nApós a partida em Stadionweg (Start Area B), o traçado segue por Churchilllaan e Rijnstraat, atravessa a ponte Utrechtse sobre o rio Amstel, percorre os bairros de Watergraafsmeer e Zeeburg e junta-se ao segmento monumental da maratona pelo centro histórico de Amesterdão, incluindo a passagem sob o arco do Rijksmuseum e o Vondelpark rumo à meta no Estádio Olímpico. Se queres preparar um recorde pessoal de outono nos 21,1 km num percurso plano ao nível do mar, treina com o nosso treinador de corrida online, segue um plano de treino de meia maratona guiado pela tabela de paces de meia maratona e consulta mais provas em corridas em outubro e no calendário de meias maratonas.\n\nA organização pertence à Le Champion, com levantamento do dorsal na International Marathon Expo de quinta-feira, 28 de outubro, a sábado, 30 de outubro de 2027, e bengaleiro gratuito no dia da prova na praça em frente ao Sporthallen Zuid (12:00–17:00). As inscrições para a edição de 2027 abrem oficialmente no sábado, 19 de dezembro de 2026, em tcsamsterdammarathon.eu/registration.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Mizuno Meia Maratona de Amesterdão 2027 e a que horas parte?",
+      "answer": "A prova realiza-se na tarde de domingo, 31 de outubro de 2027, em Amesterdão (Países Baixos), com partidas por vagas (baseadas no tempo previsto de chegada) entre as 13:20 e as 14:00 na Start Area B (Stadionweg)."
+    },
+    {
+      "question": "Quando abrem as inscrições para os 21,1 km em Amesterdão para 2027?",
+      "answer": "As inscrições oficiais para a Mizuno Half Marathon 2027 (bem como para a maratona e os 7,5 km) abrem no sábado, 19 de dezembro de 2026, no portal oficial tcsamsterdammarathon.eu."
+    },
+    {
+      "question": "Qual é o tempo limite e onde termina a Mizuno Half Marathon?",
+      "answer": "O tempo limite oficial é de 3 horas (com encerramento da meta às 17:00) e a chegada tem lugar na pista de atletismo no interior do histórico Estádio Olímpico de Amesterdão, perante as bancadas cheias de público."
+    },
+    {
+      "question": "Onde e quando é feito o levantamento do dorsal?",
+      "answer": "O levantamento do dorsal realiza-se exclusivamente na International Marathon Expo na quinta-feira 28 de outubro (13:00–20:00), sexta-feira 29 de outubro (10:00–20:00) e sábado 30 de outubro de 2027 (09:00–19:00)."
+    },
+    {
+      "question": "Há serviço de guarda-roupa disponível para a meia maratona?",
+      "answer": "Sim. No domingo, 31 de outubro, funciona um serviço gratuito de guarda-roupa em tendas instaladas na praça diante do Sporthallen Zuid, aberto das 12:00 às 17:00."
+    }
+  ],
   "short_description": "A Mizuno Meia Maratona de Amesterdão 2027 realiza-se a 31 de outubro às 13:20 nos Países Baixos: 21,1 km com meta no Estádio Olímpico. Abre a 19 de dezembro!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-de-amesterdao-2027.webp",
   "images": [
@@ -40,6 +62,14 @@
   "results_url": null,
   "regulations_url": "https://www.tcsamsterdammarathon.eu/program",
   "modified_at": "2026-11-14T08:18:44+00:00",
+  "subevents": [
+    {
+      "name": "Mizuno Half Marathon Amsterdam (21,1 km)",
+      "date": "2027-10-31",
+      "time": "13:20",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 52.3675734,
     "longitude": 4.9041389

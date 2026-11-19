@@ -1,0 +1,127 @@
+{
+  "id": 68938,
+  "slug": "trail-sao-goncalo-madonu",
+  "url": "https://www.portugalrunning.com/eventos/trail-sao-goncalo-madonu/",
+  "title": "6º Trail São Gonçalo Madonu 2026",
+  "date": "2026-11-08",
+  "date_start": "2026-11-08",
+  "date_end": "2026-11-08",
+  "description": "O 6º Trail São Gonçalo Madonu 2026 (Edição às Cegas) realiza-se no dia 8 de Novembro de 2026 (Domingo) em Carapeços, no concelho de Barcelos, distrito de Braga. Esta edição especial introduz um conceito inovador de aventura e estratégia onde os participantes não têm conhecimento prévio do percurso completo e enfrentam Pontos de Decisão no terreno.\n\nO programa oficial contempla as provas de Trail Sprint às Cegas (17 a 20 km), Trail Jovem às Cegas (10 a 12 km) e a Caminhada Mistério (6 a 9 km). Nos Pontos de Decisão, cada participante opta no momento entre uma variante mais curta e exigente ou outra mais longa e rolante. O evento conta com cronometragem eletrónica, abastecimentos, apoio de segurança e oferta de jersey oficial.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 6º Trail São Gonçalo Madonu 2026?",
+      "answer": "O 6º Trail São Gonçalo Madonu 2026 realiza-se no domingo, 8 de Novembro de 2026, com concentração e secretariado em Carapeços, no concelho de Barcelos, distrito de Braga."
+    },
+    {
+      "question": "Quais são as distâncias e horários das provas?",
+      "answer": "O programa inclui o Trail Sprint às Cegas (17 a 20 km) às 09:30, o Trail Jovem às Cegas (10 a 12 km) às 09:45 e a Caminhada Mistério (6 a 9 km) às 09:50."
+    },
+    {
+      "question": "Como funciona o conceito de Edição às Cegas e os Pontos de Decisão?",
+      "answer": "Na Edição às Cegas não há ficheiro GPX prévio. Durante a corrida, os participantes encontram Pontos de Decisão devidamente sinalizados, escolhendo entre uma variante mais curta com maior desnível ou mais longa com menor desnível."
+    },
+    {
+      "question": "Quais são os valores de inscrição e o que está incluído?",
+      "answer": "O Trail tem o valor de 14,00 € até 25 de Outubro e 18,00 € até 4 de Novembro. A Caminhada custa 8,00 € até 25 de Outubro e 10,00 € até 4 de Novembro. Todas as inscrições incluem oferta do jersey oficial do evento."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e efetuar a inscrição?",
+      "answer": "O regulamento oficial integral em PDF pode ser consultado nesta página e as inscrições decorrem através da plataforma oficial em https://sinctime.com/evento/555."
+    }
+  ],
+  "short_description": "O 6º Trail São Gonçalo Madonu 2026 realiza-se a 8 de novembro em Barcelos. Provas de 17-20 km, 10-12 km e caminhada. Consulta o regulamento e inscreve-te aqui!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-sao-goncalo-madonu.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-sao-goncalo-madonu.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": null,
+  "organizer_slugs": [],
+  "location": {
+    "name": "Barcelos, Braga",
+    "street_address": null,
+    "locality": "Barcelos",
+    "region": "Braga",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://sinctime.com/evento/555",
+  "registration_url": null,
+  "results_url": "https://sinctime.com/evento/555",
+  "regulations_url": "https://sinctime.com/storage/files/eventos/b769/66ba/251d/44d6/8575/797b/f5ae/920e.pdf",
+  "modified_at": "2026-11-06T07:58:18+00:00",
+  "subevents": [
+    {
+      "name": "Trail Sprint às Cegas",
+      "date": "2026-11-08",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "14.00 € (até 25 de Outubro (com jersey))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "18.00 €",
+          "after": "2026-10-26",
+          "until": "2026-11-04",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Trail Jovem às Cegas",
+      "date": "2026-11-08",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "14.00 € (até 25 de Outubro (com jersey))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "18.00 €",
+          "after": "2026-10-26",
+          "until": "2026-11-04",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Mistério",
+      "date": "2026-11-08",
+      "time": "09:50",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8.00 € (até 25 de Outubro (com jersey))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "10.00 €",
+          "after": "2026-10-26",
+          "until": "2026-11-04",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ]
+}

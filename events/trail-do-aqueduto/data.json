@@ -1,0 +1,132 @@
+{
+  "id": 51190,
+  "slug": "trail-do-aqueduto",
+  "url": "https://www.portugalrunning.com/eventos/trail-do-aqueduto/",
+  "title": "Trail do Aqueduto 2026",
+  "date": "2026-10-11",
+  "date_start": "2026-10-11",
+  "date_end": null,
+  "description": "O Trail do Aqueduto 2026 (5ª edição) realiza-se no domingo, 11 de outubro de 2026, no concelho de Paredes, distrito do Porto. Tendo como quartel-general o Campo de Golfe do Aqueduto, a prova percorre trilhos florestais, linhas de cumeada e vales verdejantes por freguesias históricas como Vila Cova, Duas Igrejas, Vandoma, Astromil, Vilela, Rebordosa e Baltar.\n\nOrganizado pela Associação Nocturnos de Paredes com cronometragem oficial, o evento disponibiliza quatro percursos desafiantes: Trail Longo (33 km com 1250m D+), Trail (23 km com 930m D+), Trail Curto (13 km com 470m D+) e a Caminhada (9 km).",
+  "faq": [
+    {
+      "question": "Quando se realiza o Trail do Aqueduto 2026?",
+      "answer": "A 5ª edição realiza-se no domingo, 11 de outubro de 2026, com partidas às 08h30 (Trail Longo 33 km), 09h00 (Trail 23 km), 09h15 (Trail Curto 13 km) e 09h30 (Caminhada 9 km)."
+    },
+    {
+      "question": "Onde decorrem as partidas e chegadas?",
+      "answer": "A concentração, secretariado, partidas e meta localizam-se no Campo de Golfe do Aqueduto, em Paredes."
+    },
+    {
+      "question": "Quais são as distâncias e altimetrias disponíveis?",
+      "answer": "O programa conta com o Trail Longo de 33 km (1250m D+), o Trail de 23 km (930m D+), o Trail Curto de 13 km (470m D+) e a Caminhada de 9 km (320m D+)."
+    },
+    {
+      "question": "Existe material obrigatório para os atletas?",
+      "answer": "Sim, nas provas competitivas é obrigatório dorsal visível, telemóvel operacional, apito, copo próprio e manta térmica (no Trail Longo e Trail)."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem através da plataforma Lap2Go (www.lap2go.com)."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail do Aqueduto 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-do-aqueduto-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-do-aqueduto-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Nocturnos de Paredes",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Campo de Golfe do Aqueduto, Paredes",
+    "street_address": null,
+    "locality": "Paredes",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/trail-do-aqueduto-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/trail-do-aqueduto-2026",
+  "regulations_url": "https://s3.lap2go.com/events/2026/trail-do-aqueduto/Regulamento-trail-do-aqueduto-2026-min.pdf",
+  "modified_at": "2026-10-19T11:26:03+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 33 km",
+      "date": "2026-10-11",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "16.00 € a 27.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "1250m D+"
+      ]
+    },
+    {
+      "name": "Trail 23 km",
+      "date": "2026-10-11",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "13.00 € a 23.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "930m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto 13 km",
+      "date": "2026-10-11",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": null,
+          "price": "11.00 € a 18.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "470m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 9 km",
+      "date": "2026-10-11",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "10.00 € a 13.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "320m D+"
+      ]
+    }
+  ]
+}

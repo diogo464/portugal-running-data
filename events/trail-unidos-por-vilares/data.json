@@ -1,0 +1,134 @@
+{
+  "id": 51122,
+  "slug": "trail-unidos-por-vilares",
+  "url": "https://www.portugalrunning.com/eventos/trail-unidos-por-vilares/",
+  "title": "Trail Unidos por Vilares 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "O Trail Unidos por Vilares 2026 (1ª edição) realiza-se a 4 de outubro de 2026 na localidade de Vilares, no concelho de Baião, distrito do Porto. Organizada pela Associação Cultural Recreativa Unidos por Vilares, a prova convida os atletas a percorrer os recantos selvagens e trilhos técnicos da Serra de Matos, promovendo a superação pessoal e o contacto puro com a natureza circundante.\n\nO evento integra o Trail Longo 25 Km (partida às 09h00), o Trail Curto 16 Km (partida às 09h15) e uma Caminhada de 8 Km (partida às 09h20, sem vertente competitiva). Com secretariado e zona de partida e meta em Vilares, a organização assegura cronometragem eletrónica por chip, seguro desportivo, abastecimentos sólidos e líquidos e toda a segurança no percurso.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Unidos por Vilares 2026?",
+      "answer": "A prova realiza-se no domingo, 4 de outubro de 2026, com partida e chegada no centro de Vilares, no concelho de Baião, explorando a envolvente montanhosa da Serra de Matos."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O programa conta com o Trail Longo de 25 km com arranque às 09h00, o Trail Curto de 16 km às 09h15 e a Caminhada de 8 km às 09h20."
+    },
+    {
+      "question": "Como posso efetuar a inscrição e quais são os valores?",
+      "answer": "As inscrições oficiais decorrem online na plataforma SincTime até 25 de setembro de 2026. Os valores iniciam-se nos 14,00 € (25K), 11,00 € (16K) e 7,00 € (Caminhada) na primeira fase promocional até 31 de maio."
+    },
+    {
+      "question": "O que inclui a inscrição no evento?",
+      "answer": "A inscrição inclui dorsal personalizado com chip eletrónico de controlo (para as corridas), seguro desportivo oficial, abastecimentos ao longo do percurso e assistência técnica da organização."
+    },
+    {
+      "question": "Existe idade mínima para participar no Trail Unidos por Vilares?",
+      "answer": "Sim. Para o Trail Longo de 25 km a idade mínima é de 18 anos e para o Trail Curto de 16 km é de 16 anos (com autorização parental). A caminhada é aberta a todas as idades."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail Unidos por Vilares 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-unidos-por-vilares.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-unidos-por-vilares.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Cultural Recreativa Unidos por Vilares",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Vilares",
+    "street_address": null,
+    "locality": "Baião",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.sinctime.com/evento/496",
+  "registration_url": null,
+  "results_url": "https://www.sinctime.com/evento/496",
+  "regulations_url": "https://www.sinctime.com/storage/files/eventos/8ecb/3d70/dd57/429f/8c6c/953c/4e08/c742.pdf",
+  "modified_at": "2026-10-19T11:22:02+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 25 Km",
+      "date": "2026-10-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "14.00 €",
+          "until": "2026-05-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "16.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "18.00 €",
+          "until": "2026-09-25"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 16 Km",
+      "date": "2026-10-04",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11.00 €",
+          "until": "2026-05-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "15.00 €",
+          "until": "2026-09-25"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 Km",
+      "date": "2026-10-04",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "7.00 €",
+          "until": "2026-05-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "8.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 3",
+          "price": "10.00 €",
+          "until": "2026-09-25"
+        }
+      ]
+    }
+  ]
+}

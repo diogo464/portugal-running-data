@@ -7,6 +7,28 @@
   "date_start": "2027-03-20",
   "date_end": "2027-03-20",
   "description": "O Backyard Ultra Ansião 2027 (3ª edição) realiza-se a partir do dia 20 de março de 2027 (sábado), com a primeira partida marcada para as 09:00 no Parque Empresarial do Camporês (Centro de Negócios de Ansião), em Chão de Couce, no concelho de Ansião, distrito de Leiria. Esta competição oficial do circuito mundial Backyard Ultra ostenta o estatuto de Bronze Ticket, dando ao vencedor acesso direto à disputa pela seleção nacional portuguesa.\n\nInspirado no lendário formato criado por Lazarus Lake, o evento desafia-te a percorrer um circuito circular de exatamente 6.706 metros (4,167 milhas) e 80m D+ de desnível positivo a cada hora, nos trilhos e caminhos rurais da região de Ansião e da Serra de Sicó. A cada 60 minutos em ponto, ao toque do sino, inicia-se uma nova volta (perfazendo 100 milhas / 160,9 km a cada 24 horas de prova): o tempo que sobrar no final de cada loop serve para recuperação e assistência na arena, vencendo exclusivamente o último atleta capaz de concluir uma volta final em solitário dentro da hora regulamentar.\n\nA organização está a cargo da equipa 100 Gás Trail Team, com o apoio institucional do Município de Ansião. A prova garante zona de assistência dedicada no Centro de Negócios do Camporês (permitindo até 2 elementos de apoio por participante), abastecimento líquido desde a primeira volta e reforço sólido a partir das 14:30, dorsal personalizado e t-shirt oficial do evento. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Backyard Ultra Ansião 2027?",
+      "answer": "A 3ª edição do Backyard Ultra Ansião começa no sábado, 20 de março de 2027, às 09:00, no Parque Empresarial do Camporês (Centro de Negócios de Ansião), em Chão de Couce, concelho de Ansião (distrito de Leiria), prolongando-se ininterruptamente de hora a hora até restar apenas um vencedor."
+    },
+    {
+      "question": "Como funciona o formato Backyard Ultra e qual a distância por volta?",
+      "answer": "Cada volta (loop) tem a distância oficial de 6.706 metros (4,167 milhas) com 80m D+, sinalizada com fitas e balizagem noturna. Há uma partida a cada hora em ponto ao toque do sino (com avisos aos 3, 2 e 1 minuto antes). O atleta tem de completar a volta em menos de 60 minutos, usando o tempo restante para descansar na arena até à hora seguinte. Vence o último atleta a completar uma volta dentro do tempo; todos os restantes são declarados DNF."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição do Backyard Ultra Ansião 2027?",
+      "answer": "As inscrições dividem-se em duas fases: a 1ª Fase decorre até 24 de janeiro de 2027 às 22:59 com o valor de 55,00 €; a 2ª Fase decorre de 24 de janeiro a 28 de fevereiro de 2027 com o custo de 70,00 €. A inscrição inclui dorsal personalizado, t-shirt oficial, abastecimentos líquidos desde a 1ª volta, abastecimento sólido a partir das 14:30 e seguro desportivo."
+    },
+    {
+      "question": "Onde e em que horários funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no Centro de Negócios de Ansião (Parque Empresarial do Camporês) na sexta-feira, 19 de março de 2027, das 19:00 às 21:00, e no sábado, 20 de março de 2027 (dia da prova), das 07:00 às 08:30 (encerrando estritamente 30 minutos antes da primeira partida)."
+    },
+    {
+      "question": "Qual é o material obrigatório e as regras de assistência na arena?",
+      "answer": "Durante o período noturno é obrigatório o uso de luz frontal e luz traseira vermelha. O uso de bastões ou apoios artificiais é estritamente proibido. A assistência externa é permitida apenas na zona de descanso da arena (cada atleta pode ter uma equipa de apoio de até 2 pessoas)."
+    }
+  ],
   "short_description": "O Backyard Ultra Ansião 2027 arranca a 20 de março no Camporês, Ansião. Loops de 6,7 km (80m D+) a cada hora com Bronze Ticket oficial. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-backyard-ultra-ansiao.webp",
   "images": [
@@ -39,6 +61,33 @@
   "results_url": null,
   "regulations_url": "https://www.queroir.pt/ficheiros/2021/regulamento_bua27.pdf",
   "modified_at": "2026-11-11T07:47:06+00:00",
+  "subevents": [
+    {
+      "name": "Backyard Ultra Ansião (Bronze Ticket Oficial)",
+      "date": "2027-03-20",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "55.00 €",
+          "until": "2027-01-24"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "70.00 €",
+          "after": "2027-01-24",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 80m D+ / volta",
+        "⏱️ Limite: 60 min / volta",
+        "💧 Abastecimentos: Líquidos desde a 1ª volta e sólidos a partir das 14:30 na Arena",
+        "🎒 Material Obrigatório: Luz frontal e luz traseira vermelha durante o período noturno (proibido uso de bastões)"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.9158841,
     "longitude": -8.3981307

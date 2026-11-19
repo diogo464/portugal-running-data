@@ -7,6 +7,28 @@
   "date_start": "2026-12-05",
   "date_end": "2026-12-05",
   "description": "A 2ª Corrida/Caminhada Sal Silvestre 2026 realiza-se no sábado, 5 de dezembro de 2026, com partida no Parque Urbano 25 de Abril, em Alcácer do Sal (distrito de Setúbal). Esta prova noturna de ambiente natalício convida atletas e entusiastas a percorrerem as artérias iluminadas da histórica cidade sadina através de duas vertentes: a Corrida de 10 km (com partida às 18:00) e a Caminhada de 5 km (com partida às 18:15).\n\nO percurso desenvolve-se ao longo das margens do Rio Sado e sobe até ao emblemático Castelo de Alcácer do Sal, proporcionando vistas privilegiadas sobre o centro histórico e as decorações de Natal da cidade. A prova principal de 10 km apresenta um perfil maioritariamente plano intercalado com subidas suaves (inclinação média de 2,4% e desnível positivo acumulado de cerca de 150 m D+), dispondo de abastecimento líquido intermédio ao quilómetro 5 e tempo limite de 1h30, sendo recomendado o uso de frontal ou lanterna individual.\n\nOrganizada pelos Serviços Sociais da Câmara Municipal de Alcácer do Sal, a competição garante t-shirt técnica unissexo, seguro desportivo e abastecimento final a todos os inscritos, além de cronometragem eletrónica por chip, medalha finisher e troféus por escalão (Sub-23 a Veteranos M65/F65) e geral para os participantes da corrida de 10 km, cuja cerimónia de pódio decorre às 20:00.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 2ª Corrida/Caminhada Sal Silvestre 2026?",
+      "answer": "O evento realiza-se no sábado, 5 de dezembro de 2026, com secretariado, partida, chegada e cerimónia de entrega de prémios no Parque Urbano 25 de Abril, em Alcácer do Sal (distrito de Setúbal)."
+    },
+    {
+      "question": "Quais são os horários de partida da Corrida de 10 km e da Caminhada de 5 km?",
+      "answer": "O secretariado funciona entre as 15:00 e as 17:30. A Corrida de 10 km parte às 18:00 (com tempo limite de 1h30) e a Caminhada de 5 km parte às 18:15. A entrega de prémios realiza-se às 20:00."
+    },
+    {
+      "question": "Quais são os preços e o prazo limite de inscrição na Sal Silvestre 2026?",
+      "answer": "As inscrições decorrem até 23 de novembro de 2026 às 23:59. A Corrida de 10 km tem o valor de 10,00 € para não sócios (8,00 € para sócios dos Serviços Sociais da CM Alcácer do Sal) e a Caminhada de 5 km custa 8,00 € para não sócios (6,00 € para sócios), destinando-se a participantes a partir dos 16 anos."
+    },
+    {
+      "question": "Como é o percurso e que equipamento é recomendado?",
+      "answer": "O traçado percorre as margens do Rio Sado e sobe ao Castelo de Alcácer do Sal entre as iluminações de Natal, somando cerca de 150 m de desnível positivo nos 10 km (inclinação média de 2,4%). Por se tratar de uma prova noturna, a organização recomenda a utilização de frontal ou lanterna."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização da prova?",
+      "answer": "A 2ª Corrida/Caminhada Sal Silvestre 2026 é organizada pelos Serviços Sociais da Câmara Municipal de Alcácer do Sal."
+    }
+  ],
   "short_description": "A 2ª Corrida/Caminhada Sal Silvestre 2026 realiza-se a 5 de Dezembro em Alcácer do Sal. Provas noturnas de 10 km e 5 km junto ao Sado. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corridacaminhada-sal-silvestre-1.webp",
   "images": [
@@ -43,6 +65,45 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10022/6ab548a73353b_Regulamento.pdf",
   "modified_at": "2026-11-11T07:41:58+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Sal Silvestre 10 km",
+      "date": "2026-12-05",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Geral (Não Sócios)",
+          "price": "10,00 €",
+          "until": "2026-11-23"
+        },
+        {
+          "name": "Sócios SSCMAS",
+          "price": "8,00 €",
+          "until": "2026-11-23"
+        }
+      ],
+      "schedule_notes": [
+        "150m D+"
+      ]
+    },
+    {
+      "name": "Caminhada Sal Silvestre 5 km",
+      "date": "2026-12-05",
+      "time": "18:15",
+      "pricing": [
+        {
+          "name": "Geral (Não Sócios)",
+          "price": "8,00 €",
+          "until": "2026-11-23"
+        },
+        {
+          "name": "Sócios SSCMAS",
+          "price": "6,00 €",
+          "until": "2026-11-23"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.3689458,
     "longitude": -8.5016322

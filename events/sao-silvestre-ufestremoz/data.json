@@ -7,6 +7,28 @@
   "date_start": "2026-12-19",
   "date_end": "2026-12-19",
   "description": "A 5ª São Silvestre Ufestremoz 2026 realiza-se no dia 19 de Dezembro de 2026 (Sábado), com partida agendada para as 17:00 no coração do Alentejo, em Estremoz (distrito de Évora). Como é tradição nesta época festiva, a cidade iluminada ganha vida com uma das clássicas corridas de fim de ano da região.\n\nO evento convida todos os atletas a desfrutarem de um ambiente natalício, oferecendo um circuito competitivo de 10 km para os corredores e uma Caminhada de 5 km totalmente gratuita para as famílias. A organização conta com o apoio da União de Freguesias de Estremoz para garantir um excelente convívio desportivo pelas ruas da cidade branca.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 5ª São Silvestre Ufestremoz 2026?",
+      "answer": "O evento realiza-se no dia 19 de Dezembro de 2026 (Sábado) com partida marcada para as 17:00, em ESTREMOZ , Évora, no concelho de Estremoz, Evora."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no 5ª São Silvestre Ufestremoz 2026?",
+      "answer": "O programa inclui os percursos oficiais de 10 km, 5 km e 2.5 km."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial em https://acorrer.pt/eventos/5-sao-silvestre-ufestremoz."
+    },
+    {
+      "question": "O que inclui a inscrição e que serviços estão disponíveis?",
+      "answer": "A inscrição assegura dorsal oficial, seguro desportivo, abastecimentos ao longo do percurso e na meta, apoio médico e medalha ou lembrança de participação a todos os finalistas."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento oficial detalhado e informações de percurso podem ser consultados através da ligação oficial de regulamento indicada nesta página."
+    }
+  ],
   "short_description": "5ª São Silvestre Ufestremoz 2026 realiza-se a 19 de Dezembro de 2026 em Estremoz. Percursos de 10 km, 5 km e 2.5 km. Inscrições abertas e regulamento!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-ufestremoz.webp",
   "images": [
@@ -43,6 +65,34 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10145/6ac8a86b3860c_Regulamento.pdf",
   "modified_at": "2026-11-11T07:44:03+00:00",
+  "subevents": [
+    {
+      "name": "Circuito 10km",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "8,50 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5km",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuita",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.8425123,
     "longitude": -7.588837799999999

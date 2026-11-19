@@ -7,6 +7,28 @@
   "date_start": "2026-11-14",
   "date_end": "2026-11-14",
   "description": "O Grifo 24h 2026 (3ª edição) realiza-se nos dias 14 e 15 de novembro de 2026 no interior do quartel da Unidade de Intervenção da GNR, na Pontinha (Lisboa). A encerrar o Circuito Nacional de Provas de Corrida de Resistência de 24 Horas de 2026 (após as etapas de Sintra e Santa Maria da Feira), o evento desafia a resiliência física e mental dos atletas ao longo de cinco competições: 24 Horas Individual, 24 Horas por Equipas de 4 atletas, 12 Horas Individual, Maratona Noturna (42,195 km) e 3 Horas Individual.\n\nAs provas disputam-se num circuito fechado com 2.235,03 metros de perímetro oficialmente certificado pela Federação Portuguesa de Atletismo (FPA), situado na Rua Regimento de Engenharia Um (1675-161 Lisboa), combinando maioritariamente piso de alcatrão com um setor de terra batida no perímetro histórico do quartel da Pontinha. O programa competitivo arranca no sábado, 14 de novembro, às 11:00 com as provas de 24 Horas (Individual e Equipas), prossegue às 19:00 com a Maratona Noturna (tempo limite de 8 horas até às 03:00) e às 23:00 com as 12 Horas, encerrando na manhã de domingo, 15 de novembro, com a partida das 3 Horas às 08:00 e o toque de buzina final comum às 11:00.\n\nOrganizado pela Unidade de Intervenção da GNR em parceria com o Clube de Praticantes Real Academia – Atletismo, o Grifo 24h 2026 inclui zona de paddock para descanso e trocas de equipa, refeições quentes (sopa, bifana, jantar de sábado e pequeno-almoço de domingo), t-shirt técnica, seguro e apoio médico permanente, associando-se ainda de forma solidária à iniciativa “Todos os Passos Contam” (Fundação Galp / Rede de Emergência Alimentar) e à recolha de alimentos para o Banco Alimentar.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 3ª edição do Grifo 24h 2026?",
+      "answer": "O Grifo 24h 2026 realiza-se nos dias 14 e 15 de novembro de 2026 no quartel da Unidade de Intervenção da GNR, situado na Rua Regimento de Engenharia Um (1675-161 Pontinha, Lisboa), num circuito fechado de 2.235,03 metros certificado pela FPA."
+    },
+    {
+      "question": "Quais são os horários de partida de cada prova do Grifo 24h?",
+      "answer": "No sábado, 14 de novembro, as provas de 24 Horas (Individual e Equipas de 4) partem às 11:00, a Maratona Noturna (42,195 km, limite de 8h) parte às 19:00 e as 12 Horas partem às 23:00. No domingo, 15 de novembro, a prova de 3 Horas parte às 08:00, terminando todas as provas de duração às 11:00."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição do Grifo 24h 2026?",
+      "answer": "As inscrições (limitadas a 400 vagas até 08/11/2026 em 24hlx.com/GRIFO24h) dividem-se em 3 fases (até 30/09, de 01/10 a 31/10 e de 01/11 a 09/11): 24h Individual (50€ / 60€ / 75€), 24h Equipa de 4 (135€ / 165€ / 200€), 12h Individual (40€ / 45€ / 60€), Maratona Noturna (30€ / 35€ / 45€) e 3h Individual (15€ / 20€ / 25€, ou 10€ fixos para menores de 18 anos acompanhados)."
+    },
+    {
+      "question": "O que está incluído na inscrição e como funciona o serviço de refeições?",
+      "answer": "Todas as provas incluem dorsal, t-shirt técnica, seguro desportivo, abastecimento permanente, medalha/troféu de participação, local de descanso e banhos. Os atletas das 24h, 12h e Maratona Noturna têm ainda incluído sopa e bifana (a partir das 15:00 de sábado), jantar (18:00 às 24:00) e pequeno-almoço (05:00 às 08:00 de domingo)."
+    },
+    {
+      "question": "Quem organiza o Grifo 24h e qual é a sua vertente solidária?",
+      "answer": "O evento é organizado pela Unidade de Intervenção da GNR em parceria com o Clube de Praticantes Real Academia – Atletismo, associando-se à iniciativa “Todos os Passos Contam” (Fundação Galp / Rede de Emergência Alimentar) e à recolha de bens alimentares não perecíveis para o Banco Alimentar no levantamento do dorsal."
+    }
+  ],
   "short_description": "O Grifo 24h 2026 realiza-se a 14 de novembro na Pontinha, Odivelas. Desafios de 24h, 12h, 3h e maratona noturna em pista. Consulta o regulamento e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-grifo-24h.webp",
   "images": [
@@ -39,6 +61,138 @@
   "results_url": "https://24hlx.com/GRIFO24h",
   "regulations_url": "https://24hlx.com/media/gnr/Regulamento%20GRIFO24h_2026.pdf",
   "modified_at": "2026-11-11T07:42:40+00:00",
+  "subevents": [
+    {
+      "name": "24 Horas Individual",
+      "date": "2026-11-14",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "50,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "60,00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "75,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-09",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "24 Horas Equipas (4 Atletas – M / F / Mista)",
+      "date": "2026-11-14",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "135,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "165,00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "200,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-09",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "12 Horas Individual",
+      "date": "2026-11-14",
+      "time": "23:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "40,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "45,00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "60,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-09",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Maratona Noturna (42,195 km)",
+      "date": "2026-11-14",
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "30,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "35,00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "45,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-09",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "3 Horas Individual (Adultos e Sub-18 acompanhados)",
+      "date": "2026-11-15",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "15,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "20,00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "25,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-09",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7806709,
     "longitude": -9.2083161

@@ -7,6 +7,28 @@
   "date_start": "2027-01-31",
   "date_end": "2027-01-31",
   "description": "O Grande Prémio de Atletismo Acd os Ilhavos 2027 (42ª edição) realiza-se no domingo, 31 de janeiro de 2027, nas artérias urbanas de Ílhavo, distrito de Aveiro, assinalando simultaneamente o Campeonato Distrital de Estrada de 5 km e as comemorações do 50º aniversário da histórica coletividade ilhavense. O programa matinal abre às 09:30 com os escalões de formação e culmina às 11:15 com a corrida principal junto à sede na Avenida Senhora do Pranto.\n\nCom medição oficial homologada pela Federação Portuguesa de Atletismo (FPA) e perfil plano propício a marcas rápidas na região da Ria de Aveiro, a prova principal de 5 km (5.000 m) reúne atletas juniores, seniores e veteranos. Antes da corrida absoluta, disputam-se sete provas dedicadas aos escalões jovens — desde as Escolinhas e Benjamins (400 m e 800 m) até aos Infantis (1.600 m), Iniciados (2.100 m) e Juvenis (3.400 m).\n\nOrganizado pela Associação Cultural e Desportiva “Os Ílhavos” (Instituição de Utilidade Pública fundada em 1977) em parceria com o Município de Ílhavo e sob ajuizamento do Conselho Regional de Arbitragem da Associação de Atletismo de Aveiro, o evento dispõe de cronometragem eletrónica por chip em todos os escalões, prémios monetários individuais até ao 10º lugar da geral e balneários de apoio nas instalações do clube.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Grande Prémio de Atletismo Acd os Ilhavos 2027?",
+      "answer": "O 42º Grande Prémio de Atletismo de Estrada ACD Os Ílhavos realiza-se no domingo, 31 de janeiro de 2027, em Ílhavo (junto à sede do clube na Avenida Senhora do Pranto, nº 20), integrando o Campeonato Distrital de Estrada de 5 km da Associação de Atletismo de Aveiro."
+    },
+    {
+      "question": "Quais são os horários e distâncias de cada escalão?",
+      "answer": "As provas jovens arrancam às 09:30 com os Juvenis (3.400 m), seguindo-se Iniciados às 10:00 (2.100 m), Infantis às 10:15 (1.600 m), Benjamins B às 10:25 (800 m), Benjamins A às 10:30 (400 m), Escolinhas 3º/4º ano às 10:35 (800 m) e Escolinhas 1º/2º ano às 10:45 (400 m). A Prova Principal de 5.000 m (Juniores, Seniores e Veteranos) parte às 11:15."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição para federados e não federados?",
+      "answer": "As inscrições decorrem até às 23:59 de 27 de janeiro de 2027. Nos escalões de Escolinhas, Benjamins, Infantis, Iniciados e Juvenis a inscrição é gratuita. Na prova principal de 5 km, até 20 de janeiro de 2027 o valor é de 5,00 € para atletas federados e 8,00 € para não federados; de 21 a 27 de janeiro de 2027 passa para 8,00 € (federados) e 11,00 € (não federados)."
+    },
+    {
+      "question": "Que lembranças, prémios monetários e serviços de apoio estão disponíveis?",
+      "answer": "Os atletas juniores, seniores e veteranos recebem uma T-shirt técnica, enquanto os escalões jovens recebem um pin oficial do clube. Há prémios monetários até ao 10º lugar em Juniores/Seniores M/F (150 € ao 1º classificado) e aos 3 primeiros em Veteranos, além de banhos disponíveis nos balneários da ACD Os Ílhavos e serviço de bar."
+    },
+    {
+      "question": "Quem organiza e arbitra o 42º Grande Prémio de Atletismo ACD Os Ílhavos?",
+      "answer": "A prova é organizada pela Associação Cultural e Desportiva “Os Ílhavos” em parceria com o Município de Ílhavo, contando com medição oficial da Federação Portuguesa de Atletismo e arbitragem do Conselho Regional de Arbitragem da Associação de Atletismo de Aveiro."
+    }
+  ],
   "short_description": "O 42º Grande Prémio de Atletismo ACD Os Ílhavos 2027 realiza-se a 31 de janeiro em Ílhavo. Prova de 5 km homologada e corridas jovens. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/grande-premio-de-atletismo-acd-os-ilhavos-2-2027.webp",
   "images": [
@@ -40,6 +62,75 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2027/gp-atletismo-os-ilhavos/Regulamento-gp-atletismo-os-ilhavos-2027-min.pdf",
   "modified_at": "2026-11-13T18:34:39+00:00",
+  "subevents": [
+    {
+      "name": "Juvenis Masc. e Fem. (3,4 km)",
+      "date": "2027-01-31",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Escalões Jovens (2010–2011)",
+          "price": "Grátis",
+          "until": "2027-01-27"
+        }
+      ]
+    },
+    {
+      "name": "Iniciados Masc. e Fem. (2,1 km)",
+      "date": "2027-01-31",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Escalões Jovens (2012–2013)",
+          "price": "Grátis",
+          "until": "2027-01-27"
+        }
+      ]
+    },
+    {
+      "name": "Infantis Masc. e Fem. (1,6 km)",
+      "date": "2027-01-31",
+      "time": "10:15",
+      "pricing": [
+        {
+          "name": "Escalões Jovens (2014–2015)",
+          "price": "Grátis",
+          "until": "2027-01-27"
+        }
+      ]
+    },
+    {
+      "name": "Benjamins A/B e Escolinhas (400 m / 800 m)",
+      "date": "2027-01-31",
+      "time": "10:25",
+      "pricing": [
+        {
+          "name": "Partidas às 10:25, 10",
+          "price": "30, 10:35 e 10:45: Grátis",
+          "until": "2027-01-27"
+        }
+      ]
+    },
+    {
+      "name": "Prova Principal 5 km (Juniores, Seniores e Veteranos)",
+      "date": "2027-01-31",
+      "time": "11:15",
+      "pricing": [
+        {
+          "name": "1ª Fase (Federados / Não Federados)",
+          "price": "5,00 € / 8,00 €",
+          "until": "2027-01-20"
+        },
+        {
+          "name": "2ª Fase (Federados / Não Federados)",
+          "price": "8,00 € / 11,00 €",
+          "after": "2027-01-21",
+          "until": "2027-01-27",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.5983916,
     "longitude": -8.6633405

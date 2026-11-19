@@ -7,6 +7,28 @@
   "date_start": "2027-04-18",
   "date_end": "2027-04-18",
   "description": "A Maratona de Viena 2027 (44ª edição do Vienna City Marathon) realiza-se no domingo, 18 de abril de 2027, com partida por vagas a partir das 09h00 em Wagramer Straße / Ponte Reichsbrücke (junto à sede das Nações Unidas – UNO-City), em Viena, Áustria. Organizada pela Enterprise Sport Promotion GmbH e distinguida com o selo World Athletics Elite Label Road Race e membro fundador das European Marathon Classics, a maior festa desportiva austríaca reúne cerca de 45.000 a 50.000 atletas num fim de semana dedicado à corrida e à música clássica.\n\nAo som da célebre valsa O Danúbio Azul de Johann Strauss II, o pelotão atravessa o rio Danúbio rumo à roda-gigante do parque Prater e à histórica avenida Hauptallee (palco do sub-2 horas de Eliud Kipchoge), seguindo depois até ao Palácio Imperial de Schönbrunn, à Ópera Estatal e à monumental Ringstraße, com meta instalada em frente ao Burgtheater e à Câmara Municipal (Wiener Rathausplatz). Além da Maratona de 42,195 km (tempo limite de 6h00 / fecho da meta às 15h30 e idade mínima de 18 anos), o programa integra a Wiener Städtische Halbmarathon (21,0975 km às 09h00), o Powerade Staffelmarathon (estafetas de 4 atletas: 15,5 km + 6,0 km + 9,3 km + 11,4 km), o Tchibo Coffee Run 10K (domingo às 08h00) e as provas de sábado, 17 de abril, na Ringstraße (Vienna 5K às 18h15, The Daily Mile 1600/800 e Coca-Cola Inclusion Run). Consulta também o guia completo das principais Maratonas em Portugal e planeia o teu ritmo na nossa Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Qual é a data, horários e local de partida da Maratona de Viena 2027?",
+      "answer": "A 44ª edição do Vienna City Marathon realiza-se no domingo, 18 de abril de 2027. O Tchibo Coffee Run 10K parte às 08h00 e a Maratona (42,195 km), Meia Maratona (21,0975 km) e Estafetas (Powerade Staffelmarathon) partem por vagas a partir das 09h00 na Wagramer Straße / Ponte Reichsbrücke, terminando na Ringstraße (em frente ao Burgtheater e Rathausplatz). No sábado, 17 de abril, realiza-se o Vienna 5K às 18h15."
+    },
+    {
+      "question": "Qual é o tempo limite e a idade mínima na Maratona de Viena?",
+      "answer": "Segundo as condições gerais de participação (Allgemeine Teilnahmebedingungen) da Enterprise Sport Promotion GmbH, o tempo máximo para concluir os 42,195 km é de 6 horas (com encerramento oficial da meta às 15h30), sendo exigida a idade mínima de 18 anos (nascidos em 2009 ou antes) para a Maratona e 16 anos para a Meia Maratona."
+    },
+    {
+      "question": "Quais são as regras sobre cadeiras de rodas, bicicletas ou equipamentos auxiliares?",
+      "answer": "Nos termos do § 2.3 do regulamento oficial (ATB), por motivos técnicos e de segurança na rota, não é permitida a participação com cadeiras de rodas ou handbikes na Maratona, Meia Maratona e Estafetas, nem o acompanhamento por bicicletas, patins ou trotinetes ou a presença de animais no percurso."
+    },
+    {
+      "question": "Onde decorre o levantamento do dorsal para a Maratona de Viena?",
+      "answer": "O levantamento do dorsal e kit de participante realiza-se na feira desportiva Vienna Sports World (VCM Expo), na sexta-feira (16 de abril) e no sábado (17 de abril de 2027), mediante apresentação da confirmação de inscrição e documento de identificação oficial (ou procuração oficial assinada para recolha por terceiros nos termos do § 4.1 das ATB)."
+    },
+    {
+      "question": "Como funcionam as inscrições e a lista de espera oficial?",
+      "answer": "As inscrições são efetuadas exclusivamente online em vienna-marathon.com por escalões de vagas. Caso um escalão ou distância esgote, a organização disponibiliza uma lista de espera oficial (Warteliste) e o sistema oficial de transferência de dorsal até à data-limite regulamentar, sendo estritamente proibida a revenda em plataformas externas (§ 3.1 e § 4.2 das ATB)."
+    }
+  ],
   "short_description": "A Maratona de Viena 2027 realiza-se a 18 de abril na Áustria. Corre os 42,2 km, 21,1 km ou 10 km entre a Reichsbrücke e a Ringstraße e garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-maratona-de-viena.webp",
   "images": [
@@ -44,6 +66,65 @@
   "results_url": null,
   "regulations_url": "https://www.vienna-marathon.com/?go=teilnahmebedingungen",
   "modified_at": "2026-11-11T07:54:39+00:00",
+  "subevents": [
+    {
+      "name": "Vienna City Marathon (42,195 km)",
+      "date": "2027-04-18",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "115,00 € a 155,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Wiener Städtische Halbmarathon (21,0975 km)",
+      "date": "2027-04-18",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "75,00 € a 99,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Powerade Staffelmarathon (Estafetas 4x)",
+      "date": "2027-04-18",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "190,00 € a 220,00 € / equipa",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Tchibo Coffee Run 10K & Vienna 5K",
+      "date": "2027-04-17",
+      "date_end": "2027-04-18",
+      "dates": [
+        "2027-04-17",
+        "2027-04-18"
+      ],
+      "time": "08:00 (10K Dom) | 18:15 (5K Sáb)",
+      "pricing": [
+        {
+          "name": null,
+          "price": "35,00 € a 48,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 48.2107143,
     "longitude": 16.3583004

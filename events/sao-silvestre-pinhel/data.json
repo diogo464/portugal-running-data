@@ -7,6 +7,28 @@
   "date_start": "2026-12-31",
   "date_end": "2026-12-31",
   "description": "A Corrida de São Silvestre de Pinhel 2026 realiza-se no dia 31 de Dezembro de 2026 (Quinta-feira), com início marcado para as 09:00 em Pinhel, no distrito da Guarda. Cumprindo a tradição de despedida do ano civil na Beira Interior, a prova convoca atletas de todas as idades para fechar o calendário desportivo em pleno centro urbano da histórica Cidade Falcão.\n\nO programa contempla a prova rainha de 10 km (Absolutos e Veteranos), complementada pelos escalões jovens de 5 km (Juvenis), 3,8 km (Iniciados), 1,6 km (Infantis), 600 m (Benjamins) e pela Corrida da Família de 300 m. O percurso urbano desenvolve-se sob o olhar das torres do Castelo de Pinhel e do património amuralhado que caracteriza esta cidade raiana situada entre os vales do rio Côa e da ribeira das Cabras.\n\nA organização está a cargo do Município de Pinhel, assegurando inscrições gratuitas para todos os atletas participantes e promovendo o desporto para todos no último dia do ano. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida de São Silvestre de Pinhel 2026?",
+      "answer": "A prova realiza-se na quinta-feira, dia 31 de Dezembro de 2026, a partir das 09:00, na cidade de Pinhel, distrito da Guarda."
+    },
+    {
+      "question": "Quais são os escalões e distâncias disponíveis?",
+      "answer": "O programa integra a corrida principal de 10 km (Absolutos e Veteranos), Juvenis (5 km), Iniciados (3,8 km), Infantis (1,6 km), Benjamins (600 m) e a Corrida da Família (300 m)."
+    },
+    {
+      "question": "Qual é o valor da inscrição na São Silvestre de Pinhel?",
+      "answer": "A inscrição para os atletas em todas as distâncias é 100% gratuita (0,00 €), existindo apenas uma taxa opcional de 5,00 € para acompanhantes, com registo aberto até 26 de dezembro de 2026 às 23:59."
+    },
+    {
+      "question": "Quem organiza a Corrida de São Silvestre de Pinhel 2026?",
+      "answer": "A prova é organizada pelo Município de Pinhel (contacto oficial 271 410 000)."
+    },
+    {
+      "question": "O regulamento em PDF já está disponível?",
+      "answer": "A data (31 de dezembro de 2026), horário (09:00), escalões e gratuitidade das inscrições já estão confirmados na página oficial; o documento regulamentar detalhado será disponibilizado pela autarquia junto ao canal de inscrições."
+    }
+  ],
   "short_description": "A Corrida de São Silvestre de Pinhel 2026 realiza-se a 31 de dezembro em Pinhel (Guarda). Provas gratuitas de 10 km, jovens e família. Faz a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/sao-silvestre-pinhel-2026.webp",
   "images": [
@@ -44,6 +66,80 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:44:58+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 10 km (Absolutos e Veteranos)",
+      "date": "2026-12-31",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0,00 €",
+          "until": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "name": "Escalão Juvenis 5 km",
+      "date": "2026-12-31",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0,00 €",
+          "until": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "name": "Escalão Iniciados 3,8 km",
+      "date": "2026-12-31",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0,00 €",
+          "until": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "name": "Escalão Infantis 1,6 km",
+      "date": "2026-12-31",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0,00 €",
+          "until": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "name": "Escalão Benjamins 600 m",
+      "date": "2026-12-31",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0,00 €",
+          "until": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "name": "Corrida da Família 300 m",
+      "date": "2026-12-31",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0,00 €",
+          "until": "2026-12-26"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.778586,
     "longitude": -7.135937699999999

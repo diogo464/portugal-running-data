@@ -7,6 +7,28 @@
   "date_start": "2026-12-05",
   "date_end": "2026-12-05",
   "description": "A 9ª Corrida São Silvestre de Alqueidão da Serra 2026 realiza-se no sábado, 5 de Dezembro de 2026, com partida às 17:15 (precedida de sessão de aquecimento às 16:30) no Parque de Desporto e Lazer da Chã, na freguesia de Alqueidão da Serra, concelho de Porto de Mós, distrito de Leiria. O evento integra oficialmente o programa festivo do Mercado de Natal de Alqueidão da Serra 2026 (de 5 a 8 de dezembro).\n\nDisputada num percurso de estrada com aproximadamente 10 km, a prova apura classificações individuais masculinas e femininas (Juniores, Seniores e Veteranos M/F35 a M/F65) e classificação coletiva por equipas (mínimo de 5 atletas finalistas, vencendo a equipa com menor soma de lugares na geral). Planeia o teu ritmo na calculadora de ritmo de corrida, consulta o guia das Corridas de São Silvestre em Portugal e descobre mais corridas em Leiria.\n\nA organização pertence ao Centro Cultural e Recreativo de Alqueidão da Serra (CCR Alqueidão da Serra) em parceria com a Junta de Freguesia de Alqueidão da Serra. Todos os participantes recebem peça de vestuário alusiva ao evento, kit de atleta São Silvestre, senha de 2,50 € para compras no Mercadinho de Natal, medalha de conclusão, seguro desportivo e acesso a instalações de banhos, encerrando a jornada com a cerimónia de entrega de prémios às 19:30. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e a que horas parte a 9ª Corrida São Silvestre de Alqueidão da Serra 2026?",
+      "answer": "A prova realiza-se no sábado, 5 de dezembro de 2026, no Parque de Desporto e Lazer da Chã, em Alqueidão da Serra (Porto de Mós, Leiria). O aquecimento decorre às 16:30, o tiro de partida dos 10 km é dado às 17:15 e a cerimónia de entrega de prémios tem início às 19:30."
+    },
+    {
+      "question": "Quais são os preços e os prazos limite de inscrição?",
+      "answer": "A inscrição na corrida de 10 km custa 11,00 € na 1ª fase (até 30 de novembro de 2026) e 13,00 € na 2ª fase (de 1 a 4 de dezembro de 2026). As inscrições encerram às 23:59 de sexta-feira, 4 de dezembro de 2026, com pagamento por referência Multibanco."
+    },
+    {
+      "question": "O que inclui o kit de participação e onde funciona o secretariado?",
+      "answer": "O secretariado funciona no Parque de Desporto e Lazer da Chã no próprio dia da prova (5 de dezembro), das 15:00 às 16:30. Todos os inscritos recebem peça de vestuário alusiva ao evento, kit de atleta São Silvestre, senha de 2,50 € para compras no Mercadinho de Natal de Alqueidão da Serra, medalha de conclusão, seguro de acidentes pessoais e acesso a balneários com banhos."
+    },
+    {
+      "question": "Quais são os escalões competitivos e como funciona a classificação por equipas?",
+      "answer": "A prova atribui prémios aos 3 primeiros da Geral Masculina e Feminina, aos 3 primeiros Juniores M/F e aos 3 primeiros de cada escalão de Veteranos (M/F35, M/F40, M/F45, M/F50, M/F55, M/F60 e M/F65). Há ainda troféus para as 3 melhores equipas (apuradas pela menor soma de lugares na geral das equipas com pelo menos 5 finalistas) e prémio para a equipa mais numerosa."
+    },
+    {
+      "question": "Quem organiza a São Silvestre de Alqueidão da Serra?",
+      "answer": "O evento é organizado pelo Centro Cultural e Recreativo de Alqueidão da Serra (CCR Alqueidão da Serra) e pela Junta de Freguesia de Alqueidão da Serra, integrado no Mercado de Natal local (5 a 8 de dezembro) e regido pelas normas da Federação Portuguesa de Atletismo."
+    }
+  ],
   "short_description": "A 9ª Corrida São Silvestre de Alqueidão da Serra 2026 realiza-se a 5 de dezembro em Porto de Mós. Prova de estrada de 10 km às 17:15. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sao-silvestre-alqueidao-da-serra-2026-1.webp",
   "images": [
@@ -42,6 +64,27 @@
   "results_url": null,
   "regulations_url": "https://www.runmanager.net/Files/120261111_145832_Regulamento9SaoSilvestre2026.pdf",
   "modified_at": "2026-11-12T14:01:33+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre (10 km)",
+      "date": "2026-12-05",
+      "time": "17:15",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 30 de novembro de 2026)",
+          "price": "11,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (1 a 4 de dezembro de 2026)",
+          "price": "13,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.6207646,
     "longitude": -8.7843571

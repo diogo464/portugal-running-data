@@ -7,6 +7,28 @@
   "date_start": "2027-04-10",
   "date_end": "2027-04-10",
   "description": "O XV Piódão Trail Running 2027 realiza-se no dia 10 de abril de 2027 (sábado), com partidas e chegadas no pitoresco largo da Aldeia Histórica do Piódão, no coração da Serra do Açor, atravessando freguesias dos concelhos de Arganil e Oliveira do Hospital, no distrito de Coimbra. Celebrando a sua 15ª edição, esta clássica de montanha é pontuável para a ITRA (3 pontos nos 53 km e 1 ponto nos 25 km) e integra o Circuito Distrital de Coimbra da ADAC na distância de Trail Longo.\n\nO evento compreende três provas competitivas e uma vertente de lazer, limitadas a 700 vagas globais: o exigente Trail Ultra de 53 km com 2950 m D+ (tempo limite de 10h30, 200 vagas e abastecimentos em Aldeia das Dez, Chão Sobral, Chã d’Égua, Malhada Chã e Piódão), o Trail Longo de 25 km com 1500 m D+ (limite de 7h00, 200 vagas), o Trail Curto / Mini de 13 km com 670 m D+ (limite de 4h00, 200 vagas) e a Caminhada / Corrida não competitiva de 13 km com 670 m D+ (limite de 4h00, 100 vagas). A cronometragem é efetuada por sistema eletrónico MyLaps e todos os atletas competitivos devem transportar telemóvel carregado, manta térmica, apito e copo próprio.\n\nOrganizada pela Associação Desportiva O Mundo da Corrida com o apoio da Câmara Municipal de Arganil, da GNR e dos Bombeiros locais, a prova inclui peitoral com chip, prémio de finalista, abastecimentos e massagem na meta. O secretariado funciona no Posto de Turismo do Piódão (sexta-feira das 16:00 às 21:00 e sábado das 07:30 às 09:35), com banhos na antiga escola do Piódão, opção de almoço por 3,50 € (4,50 € para acompanhantes) e t-shirt técnica opcional por 5,00 €. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o XV Piódão Trail Running 2027?",
+      "answer": "O XV Piódão Trail Running realiza-se no sábado, 10 de abril de 2027, com partidas e chegadas no largo da Aldeia Histórica do Piódão (Serra do Açor), percorrendo trilhos dos concelhos de Arganil e Oliveira do Hospital, no distrito de Coimbra."
+    },
+    {
+      "question": "Quais são os horários de partida, distâncias e altimetrias?",
+      "answer": "O Trail Ultra de 53 km (2950 m D+, limite de 10h30) parte às 08:30; o Trail Longo de 25 km (1500 m D+, limite de 7h00) parte às 09:00; o Trail Curto de 13 km (670 m D+, limite de 4h00) parte às 09:30; e a Caminhada / Corrida não competitiva de 13 km (670 m D+, limite de 4h00) inicia-se às 09:40. A entrega de prémios está agendada para as 15:30."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "As inscrições decorrem até 4 de abril de 2027 (limitadas a 200 vagas nos 53 km, 200 nos 25 km, 200 nos 13 km e 100 na Caminhada): até 31 de outubro de 2026 custam 42,00 € (53 km), 26,00 € (25 km), 12,00 € (13 km) e 10,00 € (Caminhada); de 1 de novembro a 31 de dezembro custam 45,00 €, 27,00 €, 13,00 € e 10,00 €; e de 1 de janeiro a 4 de abril de 2027 fixam-se em 47,00 €, 29,00 €, 14,00 € e 12,00 €. Associados ADAC têm 1,50 € de desconto nos 25 km."
+    },
+    {
+      "question": "Qual é o material obrigatório e onde estão os postos de abastecimento?",
+      "answer": "Nas provas competitivas é obrigatório transportar telemóvel carregado, manta térmica, apito e copo próprio (a organização não fornece copos). Os abastecimentos localizam-se em Aldeia das Dez, Chão Sobral, Chã d’Égua, Malhada Chã e Piódão (nos 53 km), Chã d’Égua, Malhada Chã e Piódão (nos 25 km) e Chã d’Égua e Piódão (nos 13 km)."
+    },
+    {
+      "question": "Onde funciona o secretariado e que serviços adicionais estão disponíveis?",
+      "answer": "O secretariado funciona no Posto de Turismo do Piódão na sexta-feira (9 de abril, das 16:00 às 21:00) e no sábado (10 de abril, das 07:30 às 09:35). A inscrição inclui dorsal com chip MyLaps, prémio de finalista, massagem na chegada e banhos na antiga escola do Piódão. O almoço opcional custa 3,50 € (4,50 € para acompanhantes) e a t-shirt técnica opcional custa 5,00 €."
+    }
+  ],
   "short_description": "O XV Piódão Trail Running 2027 realiza-se a 10 de abril na Aldeia Histórica do Piódão, Arganil. Provas de 53 km, 25 km e 13 km. Consulta o regulamento já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-piodao-trail-running.webp",
   "images": [
@@ -46,6 +68,137 @@
   "results_url": null,
   "regulations_url": "https://www.ultrapiodao.com/index.php/piodao-2027/regulamento",
   "modified_at": "2026-11-11T07:54:28+00:00",
+  "subevents": [
+    {
+      "name": "Trail Ultra 53 Km (3 Pontos ITRA)",
+      "date": "2027-04-10",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "42,00 €",
+          "after": "2026-10-15",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "45,00 €",
+          "after": "2026-11-01",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "47,00 €",
+          "after": "2027-01-01",
+          "until": "2027-04-04",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 2950m D+",
+        "⏱️ Limite: 10 horas e 30 minutos",
+        "💧 Abastecimentos: Aldeia das Dez, Chão Sobral, Chã d’Égua, Malhada Chã e Piódão",
+        "🎒 Material Obrigatório: Telemóvel carregado, manta térmica, apito e copo próprio"
+      ]
+    },
+    {
+      "name": "Trail Longo 25 Km (1 Ponto ITRA / Circuito ADAC)",
+      "date": "2027-04-10",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "26,00 €",
+          "after": "2026-10-15",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "27,00 €",
+          "after": "2026-11-01",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "29,00 €",
+          "after": "2027-01-01",
+          "until": "2027-04-04",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1500m D+",
+        "⏱️ Limite: 7 horas",
+        "💧 Abastecimentos: Chã d’Égua, Malhada Chã e Piódão",
+        "🎒 Material Obrigatório: Telemóvel carregado, manta térmica, apito e copo próprio"
+      ]
+    },
+    {
+      "name": "Trail Curto / Mini 13 Km",
+      "date": "2027-04-10",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,00 €",
+          "after": "2026-10-15",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13,00 €",
+          "after": "2026-11-01",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "14,00 €",
+          "after": "2027-01-01",
+          "until": "2027-04-04",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 670m D+",
+        "⏱️ Limite: 4 horas",
+        "💧 Abastecimentos: Chã d’Égua e Piódão",
+        "🎒 Material Obrigatório: Telemóvel carregado, manta térmica, apito e copo próprio"
+      ]
+    },
+    {
+      "name": "Caminhada / Corrida 13 Km (Não Competitiva)",
+      "date": "2027-04-10",
+      "time": "09:40",
+      "pricing": [
+        {
+          "name": "1ª e 2ª Fase",
+          "price": "10,00 €",
+          "after": "2026-10-15",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "12,00 €",
+          "after": "2027-01-01",
+          "until": "2027-04-04",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 670m D+",
+        "⏱️ Limite: 4 horas",
+        "💧 Abastecimentos: Chã d’Égua e Piódão",
+        "🎒 Material Obrigatório: Telemóvel carregado e copo próprio"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.2197311,
     "longitude": -8.0542138

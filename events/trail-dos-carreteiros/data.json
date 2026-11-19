@@ -1,0 +1,121 @@
+{
+  "id": 51838,
+  "slug": "trail-dos-carreteiros",
+  "url": "https://www.portugalrunning.com/eventos/trail-dos-carreteiros/",
+  "title": "Trail dos Carreteiros 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "O IX Trail dos Carreteiros 2026 realiza-se na manhã de domingo, 4 de outubro de 2026, na histórica vila de Roriz, concelho de Santo Tirso, distrito do Porto. Promovido com grande espírito desportivo pela Associação RorizAventura, o evento homenageia os bravos carreteiros de outrora, convidando atletas e caminheiros a percorrer os caminhos rurais e florestais que moldaram a identidade da região.\n\nCom partida e chegada instaladas no acolhedor Parque de Lazer da Vila de Roriz, os participantes enfrentam trilhos panorâmicos, single tracks técnicos e linhas de água cristalina. O evento disponibiliza o Trail Longo de 20 km, o Trail Curto de 12 km (ambos cronometrados com dorsal personalizado) e uma Caminhada de lazer com t-shirt incluída, num ambiente de pura confraternização e desfrute da natureza.",
+  "faq": [
+    {
+      "question": "Quando se realiza o IX Trail dos Carreteiros 2026?",
+      "answer": "O evento realiza-se no domingo, 4 de outubro de 2026, com início das provas de trail às 09:15 e da caminhada às 10:00."
+    },
+    {
+      "question": "Onde se localizam a partida e chegada?",
+      "answer": "Todas as partidas e chegadas estão centralizadas no Parque de Lazer da Vila de Roriz, em Santo Tirso."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis?",
+      "answer": "O programa dispõe de Trail Longo de 20 km, Trail Curto de 12 km (ambos com cronometragem eletrónica e classificação) e Caminhada de lazer."
+    },
+    {
+      "question": "O que inclui a inscrição oficial?",
+      "answer": "A inscrição inclui dorsal, cronometragem eletrónica (trails), abastecimentos líquidos e sólidos de reforço, balneários com duches no final e seguros desportivos."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições realizam-se online através da plataforma oficial SincTime até ao dia 27 de setembro de 2026 ou até esgotar o limite de 800 participantes."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail dos Carreteiros 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-dos-carreteiros.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-dos-carreteiros.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida-10-km",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação RorizAventura",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Parque de Lazer da Vila de Roriz, Santo Tirso",
+    "street_address": null,
+    "locality": "Santo Tirso",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.sinctime.com/evento/520",
+  "registration_url": null,
+  "results_url": "https://www.sinctime.com/evento/520",
+  "regulations_url": "https://www.sinctime.com/storage/files/eventos/5618/62f4/4acd/478e/9b38/9062/4ac0/06a0.pdf",
+  "modified_at": "2026-10-19T11:21:31+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo (20 km)",
+      "date": "2026-10-04",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "13.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "14.00 €",
+          "until": "2026-09-27"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto (12 km)",
+      "date": "2026-10-04",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.00 €",
+          "until": "2026-09-27"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-10-04",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "5.00 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "6.00 €",
+          "until": "2026-09-27"
+        }
+      ]
+    }
+  ]
+}

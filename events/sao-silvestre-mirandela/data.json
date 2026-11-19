@@ -7,6 +7,28 @@
   "date_start": "2026-12-26",
   "date_end": "2026-12-26",
   "description": "A São Silvestre de Mirandela 2026 (8ª edição) realiza-se no dia 26 de dezembro de 2026 (sábado), com partida marcada para as 19:00 na Praça do Mercado, junto ao Mercado Municipal de Mirandela, no distrito de Bragança. Esta clássica corrida noturna de fim de ano reúne um pelotão limitado a 600 atletas num ambiente festivo que culmina com a tradicional merenda transmontana e animação musical.\n\nO traçado competitivo de 10 km em estrada percorre as principais artérias de Mirandela, desenvolvendo-se ao longo de ambas as margens do rio Tua e destacando-se pela travessia da histórica Ponte Velha de Mirandela, monumento nacional e ex-libris da cidade. Podes preparar a tua estratégia de ritmo na nossa Calculadora de Pace e explorar outras provas de Corridas 10 km ou o calendário de corridas em Bragança.\n\nOrganizada pelo Clube Mirandela a Correr em parceria com a Câmara Municipal de Mirandela e a Junta de Freguesia de Mirandela, a prova dispõe de cronometragem eletrónica por chip, abastecimento líquido ao quilómetro 5 e prémios monetários para os cinco primeiros classificados da geral masculina e feminina (entre 100 € e 300 €).",
+  "faq": [
+    {
+      "question": "Qual é a data e a hora de partida da São Silvestre de Mirandela 2026?",
+      "answer": "A São Silvestre de Mirandela 2026 realiza-se no sábado, dia 26 de dezembro de 2026, com concentração às 18:45 e partida oficial às 19:00 junto ao Mercado Municipal de Mirandela."
+    },
+    {
+      "question": "Qual é a distância, o percurso e o tempo limite da prova?",
+      "answer": "A prova é constituída por uma corrida de estrada de 10 km que percorre ambas as margens do rio Tua e atravessa a Ponte Velha de Mirandela, com início e meta na Praça do Mercado. O tempo limite (cut-off) é de 90 minutos (encerramento da meta às 20:30)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição na São Silvestre de Mirandela 2026?",
+      "answer": "As inscrições decorrem em três fases até ao limite de 600 participantes: 13,00 € até 1 de novembro; 15,00 € de 2 a 29 de novembro (data limite para garantir tamanho de t-shirt); e 17,00 € de 30 de novembro a 20 de dezembro de 2026. O kit inclui t-shirt, dorsal com chip, medalha finisher, seguro, banhos e merenda transmontana."
+    },
+    {
+      "question": "Onde e a que horas funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no próprio dia da prova (26 de dezembro de 2026) em dois horários: das 10:00 às 13:00 e das 15:00 às 18:30."
+    },
+    {
+      "question": "Quem organiza a São Silvestre de Mirandela 2026 e que prémios são atribuídos?",
+      "answer": "O evento é organizado pelo Clube Mirandela a Correr com o apoio do Município e da Junta de Freguesia de Mirandela. Atribui troféus aos 3 primeiros da geral e de cada escalão (Seniores a Veteranos D) e prémios monetários ao Top 5 da geral masculina e feminina (300 €, 250 €, 200 €, 150 € e 100 €)."
+    }
+  ],
   "short_description": "A São Silvestre de Mirandela 2026 realiza-se a 26 de dezembro em Mirandela. Corrida noturna de 10 km junto ao rio Tua. Consulta o percurso e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-mirandela-1.webp",
   "images": [
@@ -41,6 +63,34 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/sao-silvestre-mirandela-2026/regulamento_pt_1791540311.pdf",
   "modified_at": "2026-11-11T07:44:44+00:00",
+  "subevents": [
+    {
+      "name": "São Silvestre de Mirandela 10K",
+      "date": "2026-12-26",
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "13.00 €",
+          "until": "2026-11-01"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "after": "2026-11-02",
+          "until": "2026-11-29",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "17.00 €",
+          "after": "2026-11-30",
+          "until": "2026-12-20",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.4875367,
     "longitude": -7.1806812

@@ -7,6 +7,28 @@
   "date_start": "2026-12-23",
   "date_end": "2026-12-23",
   "description": "O São Silvestre Vila Madeiro 2026 realiza-se na noite de quarta-feira, 23 de dezembro de 2026, com partidas e chegadas centradas no Jardim da República / Praça da República, no coração histórico de Penamacor, distrito de Castelo Branco. A estreia desta prova noturna decorre na data mais emblemática do concelho — a noite em que milhares de visitantes se reúnem para o tradicional acender do Maior Madeiro de Portugal à meia-noite, logo após a cerimónia de entrega de prémios.\n\nO programa competitivo arranca às 19:30 com a Labaredas One Mile (1609 metros) destinada aos escalões de Infantis, Iniciados e Juvenis (nascidos entre 2009 e 2014), seguida às 19:45 pela Fagulhas Run de 400 metros para a Pequenada e Benjamins A/B (nascidos a partir de 2015). Às 20:15 é dado o tiro de partida para a prova rainha, a Corrida São Silvestre “Vila Madeiro” de 8,6 km (8600 metros) para Juniores, Seniores e Veteranos I, II e III, contando com cronometragem eletrónica por chip no dorsal e posto de abastecimento intermédio.\n\nOrganizada conjuntamente pelo Município de Penamacor e pela PTN – Eventos Desportivos, com a colaboração da ADEP – Associação Desportiva Penamacorense e do Agrupamento de Escolas Ribeiro Sanches, a iniciativa assume um forte cariz solidário: parte do valor das inscrições reverte para a aquisição de material desportivo a doar a uma instituição de apoio a crianças do concelho. Os residentes em Penamacor usufruem de 50% de desconto e os atletas alojados em hotéis ou alojamentos locais do concelho beneficiam de 25% de desconto na prova principal. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre Vila Madeiro 2026?",
+      "answer": "A São Silvestre Vila Madeiro realiza-se na quarta-feira, 23 de dezembro de 2026, com partidas e chegadas no Jardim da República / Praça da República, em Penamacor (distrito de Castelo Branco), na mesma noite em que se acende à meia-noite o Maior Madeiro de Portugal."
+    },
+    {
+      "question": "Quais são os horários de partida e distâncias de cada escalão?",
+      "answer": "O programa inicia-se às 19:30 com a Labaredas One Mile (1609 m para Infantis, Iniciados e Juvenis, nascidos entre 2009 e 2014), seguida às 19:45 pela Fagulhas Run (400 m para Pequenada e Benjamins A/B, nascidos a partir de 2015). A prova principal São Silvestre Vila Madeiro de 8,6 km (8600 m para Juniores, Seniores e Veteranos I, II e III) parte às 20:15."
+    },
+    {
+      "question": "Quais são os preços de inscrição e que descontos existem?",
+      "answer": "As inscrições decorrem até 16 de dezembro de 2026 (limitadas a 300 vagas na prova principal e 50 vagas nos escalões de formação) com os seguintes valores: 10,00 € na Corrida Vila Madeiro (8,6 km), 4,00 € na Labaredas One Mile (1609 m) e 2,00 € na Fagulhas Run (400 m). Residentes no concelho de Penamacor têm 50% de desconto e atletas com reserva comprovada em hotéis ou alojamentos locais do concelho usufruem de 25% de desconto na prova principal."
+    },
+    {
+      "question": "Qual é o objetivo solidário da prova e que prémios são atribuídos?",
+      "answer": "Parte do valor das inscrições reverte para a compra de material desportivo a doar a uma instituição de apoio a crianças do concelho de Penamacor. São atribuídos medalhões aos 3 primeiros de cada escalão e género, troféus coletivos, troféu para a equipa mais numerosa, troféu para o melhor atleta M/F residente em Penamacor e prémios de participação com subida ao pódio para toda a Pequenada."
+    },
+    {
+      "question": "Onde e quando podem ser levantados os dorsais?",
+      "answer": "Os dorsais podem ser recolhidos na véspera (22 de dezembro, das 10:00 às 18:00) e no dia do evento (23 de dezembro, impreterivelmente até às 19:00) no secretariado instalado junto ao local de partida, no Jardim da República em Penamacor."
+    }
+  ],
   "short_description": "A São Silvestre Vila Madeiro 2026 realiza-se a 23 de dezembro em Penamacor, noite do Maior Madeiro de Portugal. Provas de 8,6 km, Milha e 400 m. Inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-vila-madeiro.webp",
   "images": [
@@ -42,6 +64,47 @@
   "results_url": null,
   "regulations_url": "https://waitastart.com/regulamentos/reg_ssvilamadeiro26_v3.pdf",
   "modified_at": "2026-11-13T18:34:30+00:00",
+  "subevents": [
+    {
+      "name": "São Silvestre “Vila Madeiro” 8,6 Km (Juniores, Seniores e Veteranos)",
+      "date": "2026-12-23",
+      "time": "20:15",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "10,00 €",
+          "until": "2026-12-16"
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: 1 posto ao longo do percurso + meta"
+      ]
+    },
+    {
+      "name": "Labaredas One Mile — 1609 m (Infantis, Iniciados e Juvenis)",
+      "date": "2026-12-23",
+      "time": "19:30",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "4,00 €",
+          "until": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "name": "Fagulhas Run — 400 m (Pequenada e Benjamins A/B)",
+      "date": "2026-12-23",
+      "time": "19:45",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "2,00 €",
+          "until": "2026-12-16"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.8197117,
     "longitude": -7.4964662

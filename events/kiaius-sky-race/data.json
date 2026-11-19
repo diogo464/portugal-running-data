@@ -7,6 +7,28 @@
   "date_start": "2026-12-20",
   "date_end": "2026-12-20",
   "description": "A 2ª Kiaius Sky Race 2026 decorre no domingo, 20 de dezembro de 2026, na encantadora vila costeira da Praia de Quiaios, concelho da Figueira da Foz e distrito de Coimbra. Sob organização da associação Talentos Objetivos Clube de Enduro e Recreio, em cooperação com a Junta de Freguesia de Quiaios e o Município da Figueira da Foz, a prova tem centro nevrálgico no Ecomuseu da Praia de Quiaios e pontua para os quadros oficiais de skyrunning da FCMP.\n\nCom trilhos técnicos e desafiantes desenhados pelas escarpas e cumeadas da Serra da Boa Viagem, o evento acolhe a Sky Run de 22 km (1320m D+, Campeonato Nacional e Centro-Sul de Skyrunning com partida às 09:30) e a vertiginosa Sky Sprint de 13 km (900m D+, Troféu Nacional SkySprint com partida às 10:00). A inscrição inclui cronometragem eletrónica com chip no peitoral pela BTT Manager, seguro desportivo, abastecimentos dedicados com recolha de resíduos obrigatória, dorsal personalizado e convívio desportivo final.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de realização da 2ª Kiaius Sky Race 2026?",
+      "answer": "A prova realiza-se no domingo, 20 de dezembro de 2026, com secretariado, partida e meta instalados no Ecomuseu da Praia de Quiaios, na Figueira da Foz."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e competições oficiais?",
+      "answer": "O evento integra a Sky Run de 22 km com 1320m D+ (Campeonato Nacional e Centro-Sul de Skyrunning) e a Sky Sprint de 13 km com 900m D+ (Troféu Nacional de SkySprint)."
+    },
+    {
+      "question": "Quais são os valores de inscrição e prazos limite?",
+      "answer": "A prova de 22 km tem o custo de 24,00 € para filiados FCMP e 25,00 € para não federados. A prova de 13 km custa 14,00 € para filiados e 15,00 € para outros atletas. As inscrições encerram a 14 de dezembro de 2026."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido aos atletas?",
+      "answer": "É obrigatório o uso de dorsal visível, manta térmica, telemóvel operacional, apito, corta-vento/impermeável e recipiente próprio com capacidade mínima de 0,5 litros para líquidos."
+    },
+    {
+      "question": "Quais são as barreiras horárias para terminar a prova?",
+      "answer": "O tempo limite estabelecido é de 4 horas para a Sky Run de 22 km e de 3 horas para a Sky Sprint de 13 km."
+    }
+  ],
   "short_description": "A 2ª Kiaius Sky Race 2026 realiza-se a 20 de dezembro na Figueira da Foz. Provas de skyrunning de 22 km e 13 km na Serra da Boa Viagem. Inscreve-te já online!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/kiaius-sky-race-2026.webp",
   "images": [
@@ -41,6 +63,52 @@
   "results_url": null,
   "regulations_url": "https://bttmanager.com/Files/1202671_14208_RegulamentoKiaiusskyrace2026Signed.pdf",
   "modified_at": "2026-11-11T07:44:31+00:00",
+  "subevents": [
+    {
+      "name": "Sky Run 22 km",
+      "date": "2026-12-20",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Filiado FCMP",
+          "price": "24.00 € (14/12/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Não Federado",
+          "price": "25.00 € (14/12/2026)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "1320m D+"
+      ]
+    },
+    {
+      "name": "Sky Sprint 13 km",
+      "date": "2026-12-20",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Filiado FCMP",
+          "price": "14.00 € (14/12/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Não Federado",
+          "price": "15.00 € (14/12/2026)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "900m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.2163161,
     "longitude": -8.8936938

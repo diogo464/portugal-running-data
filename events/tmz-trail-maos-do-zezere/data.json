@@ -1,0 +1,128 @@
+{
+  "id": 51196,
+  "slug": "tmz-trail-maos-do-zezere",
+  "url": "https://www.portugalrunning.com/eventos/tmz-trail-maos-do-zezere/",
+  "title": "TMZ – Trail Mãos do Zêzere 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "O TMZ – Trail Mãos do Zêzere 2026 (2ª edição) realiza-se no dia 4 de outubro de 2026 na localidade de Pederneira, freguesia de Serra, no concelho de Tomar. O evento decorre na deslumbrante Serra de Tomar, oferecendo trilhos desafiantes e estradões panorâmicos com vistas privilegiadas sobre a Albufeira da Barragem de Castelo do Bode, com partida e chegada no Campo de Futebol da Serra de Tomar.\n\nCom organização conjunta da Junta de Freguesia de Serra e do Clube de Trilhos Mãos do Zêzere, a prova integra os percursos competitivos de Trail 22 km (1000m D+) e Mini Trail 13 km (350m D+), além de uma acessível Caminhada de 12 km (300m D+), promovendo a prática desportiva em plena harmonia e respeito pela natureza.",
+  "faq": [
+    {
+      "question": "Quando se realiza o TMZ – Trail Mãos do Zêzere 2026?",
+      "answer": "A 2ª edição do evento realiza-se no domingo, 4 de outubro de 2026, com partidas às 09h00 (Trail 22 km), 09h15 (Mini Trail 13 km) e 09h20 (Caminhada 12 km)."
+    },
+    {
+      "question": "Onde é feita a concentração e partida da prova?",
+      "answer": "O secretariado, partida e chegada localizam-se no Campo de Futebol da Serra de Tomar, na aldeia de Pederneira, freguesia de Serra, concelho de Tomar."
+    },
+    {
+      "question": "Quais são as distâncias e desníveis acumulados?",
+      "answer": "O programa conta com o Trail de 22 km (+1000m D+), o Mini Trail de 13 km (+350m D+) e a Caminhada de 12 km (+300m D+)."
+    },
+    {
+      "question": "Qual é o tempo limite para a conclusão das provas?",
+      "answer": "O tempo limite global para a conclusão das provas competitivas é de 5 horas a partir da hora de partida."
+    },
+    {
+      "question": "Onde e como posso consultar o regulamento oficial e fazer a inscrição?",
+      "answer": "As inscrições oficiais e consulta do regulamento completo em PDF realizam-se online na plataforma da Portimer."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do TMZ – Trail Mãos do Zêzere 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/tmz-trail-maos-do-zezere-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/tmz-trail-maos-do-zezere-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Junta de Freguesia de Serra e Clube de Trilhos Mãos do Zêzere",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Tomar, Santarém",
+    "street_address": null,
+    "locality": "Tomar, Santarém",
+    "region": "Tomar, Santarém",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.portimer.pt/eventos/tmz2026",
+  "registration_url": null,
+  "results_url": "https://www.portimer.pt/eventos/tmz2026",
+  "regulations_url": "https://drive.google.com/file/d/1hWgf7UM-nODLRsPa1ED3U94SXEcOrwdv/view",
+  "modified_at": "2026-10-19T11:21:57+00:00",
+  "subevents": [
+    {
+      "name": "Trail 22 km",
+      "date": "2026-10-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª fase",
+          "price": "16.00 €",
+          "until": "2026-09-06"
+        },
+        {
+          "name": "2ª fase",
+          "price": "19.00 €",
+          "until": "2026-09-27"
+        }
+      ],
+      "schedule_notes": [
+        "1000m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail 13 km",
+      "date": "2026-10-04",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "1ª fase",
+          "price": "16.00 €",
+          "until": "2026-09-06"
+        },
+        {
+          "name": "2ª fase",
+          "price": "19.00 €",
+          "until": "2026-09-27"
+        }
+      ],
+      "schedule_notes": [
+        "350m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 12 km",
+      "date": "2026-10-04",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "1ª fase",
+          "price": "16.00 €",
+          "until": "2026-09-06"
+        },
+        {
+          "name": "2ª fase",
+          "price": "19.00 €",
+          "until": "2026-09-27"
+        }
+      ],
+      "schedule_notes": [
+        "300m D+"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": 51268,
+  "slug": "trail-do-paimouro",
+  "url": "https://www.portugalrunning.com/eventos/trail-do-paimouro/",
+  "title": "Trail do Paimouro 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "O Trail do Paimouro 2026 realiza-se no dia 4 de Outubro de 2026 (Domingo), com concentração e partida agendadas para as 09:00 na pitoresca vila de Canas de Senhorim, concelho de Nelas, distrito de Viseu. A organização está a cargo da Associação Desportiva e Cultural Anti Social Social Run Club, contando com o apoio da Junta de Freguesia local e do Município de Nelas.\n\nPodes escolher entre três desafios à medida do teu ritmo nas deslumbrantes paisagens do coração da Região Demarcada do Dão: o desafiante Trail Longo de 26 km (+1000m D+), o competitivo Trail Curto de 16 km (+600m D+) ou a Caminhada de 10 km não competitiva, com percursos enriquecidos por caminhos florestais, passadiços e single tracks ribeirinhos.\n\nTodos os atletas inscritos têm direito a dorsal oficial, cronometragem eletrónica, seguro desportivo, t-shirt técnica comemorativa, medalha finisher, abastecimentos fartos e acesso a banhos quentes no final da corrida.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail do Paimouro 2026?",
+      "answer": "O evento realiza-se no domingo, 4 de outubro de 2026, com partida marcada para as 09:00 em Canas de Senhorim, concelho de Nelas, distrito de Viseu."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis na prova?",
+      "answer": "O programa inclui o Trail Longo de 26 km (+1000m D+), o Trail Curto de 16 km (+600m D+) e a Caminhada de 10 km para todos os ritmos."
+    },
+    {
+      "question": "Qual é a data limite para inscrição e pagamento?",
+      "answer": "As inscrições e pagamentos encerram às 23:59 de segunda-feira, 28 de setembro de 2026, através da plataforma oficial Acorrer."
+    },
+    {
+      "question": "Existem balneários e duches após a prova?",
+      "answer": "Sim, a organização assegura balneários e banhos quentes para todos os atletas no final do evento nas instalações desportivas da freguesia."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial?",
+      "answer": "O regulamento oficial detalhado pode ser consultado na plataforma Acorrer em https://assets.acorrer.pt/media/9434/6a044021748fb_Regulamento.pdf."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail do Paimouro 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-do-paimouro-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-do-paimouro-1.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Desportiva e Cultural Anti Social Social Run Club",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Canas de Senhorim",
+    "street_address": null,
+    "locality": "Nelas",
+    "region": "Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/4350/info",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/4350/info",
+  "regulations_url": "https://assets.acorrer.pt/media/9434/6a044021748fb_Regulamento.pdf",
+  "modified_at": "2026-10-19T11:21:47+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo",
+      "date": "2026-10-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "17.00 €",
+          "until": "2026-08-01"
+        },
+        {
+          "name": "Fase 2",
+          "price": "19.00 €",
+          "until": "2026-09-01"
+        },
+        {
+          "name": "Fase 3",
+          "price": "22.00 €",
+          "until": "2026-09-28"
+        }
+      ],
+      "schedule_notes": [
+        "1000m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto",
+      "date": "2026-10-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "14.00 €",
+          "until": "2026-08-01"
+        },
+        {
+          "name": "Fase 2",
+          "price": "16.00 €",
+          "until": "2026-09-01"
+        },
+        {
+          "name": "Fase 3",
+          "price": "19.00 €",
+          "until": "2026-09-28"
+        }
+      ],
+      "schedule_notes": [
+        "600m D+"
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-10-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10.00 €",
+          "until": "2026-08-01"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.00 €",
+          "until": "2026-09-01"
+        },
+        {
+          "name": "Fase 3",
+          "price": "15.00 €",
+          "until": "2026-09-28"
+        }
+      ]
+    }
+  ]
+}

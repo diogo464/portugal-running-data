@@ -7,6 +7,28 @@
   "date_start": "2027-05-22",
   "date_end": "2027-05-22",
   "description": "A Meia Maratona de Gotemburgo 2027 (oficialmente Göteborgsvarvet, reconhecida como a maior meia maratona do mundo com 55 000 corredores inscritos) realiza-se no sábado, 22 de maio de 2027, na cidade de Gotemburgo, na Suécia. Integrada na Varvet Week 2027 (18 a 23 de maio), a competição principal de 21,1 km tem partida de elite às 13:00 em Margretebergsgatan — com vagas escalonadas por sistema de seeding até às 16:05 — e é acompanhada no mesmo dia pela prova urbana Cityvarvet de 4,2 km (partida às 13:00 em Götaplatsen).\n\nO traçado histórico segue a linha azul ao longo de 21,1 km, atravessa o parque arbóreo de Slottsskogen (com a exigente subida de Säldammsbacken logo na fase inicial), percorre os cais panorâmicos da ilha de Hisingen através de duas pontes sobre o porto, sobe a emblemática avenida Avenyn perante mais de 200 000 espetadores e 50 pontos musicais e termina na pista do histórico estádio Slottsskogsvallen. Para chegares na melhor forma a um percurso rápido e ondulado de 21,1 km, treina com o nosso treinador de corrida online, segue um plano de treino de meia maratona calibrado na tabela de paces de meia maratona e descobre mais provas no calendário de meias maratonas.\n\nA organização oficial pertence à Göteborgs Friidrottsförbund (Associação de Atletismo de Gotemburgo), revertendo as receitas para os clubes locais de atletismo e formação jovem através do fundo Arvet, com levantamento do dorsal na Göteborgsvarvet Expo (em Friidrottens Hus). Embora os dorsais gerais dos 21,1 km tenham esgotado em tempo recorde (com 48% de participação feminina), mantém-se aberta e gratuita a Lista de Espera Oficial em goteborgsvarvet.se para aquisição segura de dorsais cedidos por atletas inscritos (com prazo de 72 horas após notificação por email), bem como as inscrições diretas na Cityvarvet (4,2 km) e os dorsais solidários oficiais.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Meia Maratona de Gotemburgo 2027 e a que horas é a partida?",
+      "answer": "A Göteborgsvarvet 2027 realiza-se no sábado, 22 de maio de 2027, em Gotemburgo (Suécia). A partida de elite dos 21,1 km acontece às 13:00 em Margretebergsgatan, seguindo-se vagas escalonadas por tempo de qualificação (seeding) até às 16:05. A Cityvarvet (4,2 km) parte igualmente às 13:00 em Götaplatsen."
+    },
+    {
+      "question": "Como funciona a Lista de Espera Oficial da Göteborgsvarvet 2027?",
+      "answer": "Os dorsais gerais de 21,1 km esgotaram poucos dias após a abertura, mas o registo na Lista de Espera Oficial (goteborgsvarvet.se/en/waiting-list) é gratuito e aberto a qualquer atleta. Sempre que um participante inscrito coloca o seu dorsal à venda na plataforma oficial, o lugar é atribuído por ordem de entrada na fila e o candidato recebe um email com 72 horas (3 dias) para concluir a inscrição ao preço em vigor."
+    },
+    {
+      "question": "Ainda há inscrições diretas abertas para correr no sábado, 22 de maio de 2027?",
+      "answer": "Sim. Além da Lista de Espera Oficial e das opções solidárias nos 21,1 km, a prova paralela Cityvarvet (4,2 km, limitada a 1500 participantes, com partida em Avenyn/Götaplatsen e meta no estádio Slottsskogsvallen) tem inscrições diretas abertas por 399 SEK até 31 de janeiro de 2027 e 499 SEK a partir de 1 de fevereiro de 2027."
+    },
+    {
+      "question": "Onde decorre o levantamento do dorsal da Göteborgsvarvet?",
+      "answer": "O levantamento do dorsal realiza-se durante o fim de semana da prova na Göteborgsvarvet Expo, instalada no complexo Friidrottens Hus, a poucos minutos a pé da zona de partida e meta (Göteborgsvarvet Arena / Slottsskogsvallen)."
+    },
+    {
+      "question": "Quem organiza a Meia Maratona de Gotemburgo?",
+      "answer": "A competição é organizada pela Göteborgs Friidrottsförbund (Associação de Atletismo de Gotemburgo) desde 1980, destinando os resultados operacionais ao financiamento dos clubes de atletismo da região e à iniciativa jovem Arvet."
+    }
+  ],
   "short_description": "A Meia Maratona de Gotemburgo 2027 (Göteborgsvarvet) realiza-se a 22 de maio na Suécia: 21,1 km e Cityvarvet 4,2 km. Consulta lista de espera oficial e info!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-de-gotemburgo-2027.webp",
   "images": [
@@ -41,6 +63,33 @@
   "results_url": null,
   "regulations_url": "https://www.goteborgsvarvet.se/en/information",
   "modified_at": "2026-11-14T07:46:56+00:00",
+  "subevents": [
+    {
+      "name": "Göteborgsvarvet (Meia Maratona — Lista de Espera Oficial) (21,1 km)",
+      "date": "2027-05-22",
+      "time": "13:00",
+      "pricing": []
+    },
+    {
+      "name": "Cityvarvet (4,2 km)",
+      "date": "2027-05-22",
+      "time": "13:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "399 SEK",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase",
+          "price": "499 SEK",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 57.70887,
     "longitude": 11.97456

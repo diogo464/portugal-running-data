@@ -7,6 +7,28 @@
   "date_start": "2026-12-26",
   "date_end": "2026-12-26",
   "description": "A São Silvestre Praia da Tocha 2026 (5ª edição) realiza-se no sábado, 26 de dezembro de 2026, levando o ambiente festivo do final de ano ao litoral do concelho de Cantanhede, no distrito de Coimbra. Com um traçado rápido, homologado internacionalmente pela World Athletics / AIMS (Grau B) e pela Federação Portuguesa de Atletismo, a prova afirma-se como uma das grandes referências de estrada da região Centro para fechares o calendário competitivo à beira-mar.\n\nA corrida principal de 10 km apresenta um perfil linear único, com partida às 18:00 junto à Escola EB 2/3 João Garcia Bacelar, na Vila da Tocha, e meta instalada no Largo da Fonte, em plena Praia da Tocha, antecedida às 17:57 pelo arranque da vertente inclusiva em Cadeira de Rodas. Para quem prefere um desafio de convívio, a Caminhada de 8 km parte às 16:30 num circuito circular que cruza a malha urbana dos antigos palheiros piscatórios e os trilhos florestais da mata dunar da Gândara.\n\nOrganizada pelo Atletismo Clube da Tocha, em parceria com a Junta de Freguesia da Tocha, o Município de Cantanhede e a Associação Distrital de Atletismo de Coimbra, a prova assegura uma logística exemplar que inclui autocarros de transfer gratuitos da meta para a partida (entre as 16:00 e as 17:00), sistema de boxes por tempos desde a Box Elite (Sub-35M / Sub-40F), bengaleiro móvel e reforço final com doçaria tradicional natalícia. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre Praia da Tocha 2026?",
+      "answer": "A 5ª edição da São Silvestre Praia da Tocha 2026 realiza-se no sábado, 26 de dezembro de 2026, no concelho de Cantanhede (distrito de Coimbra). A caminhada de 8 km parte às 16:30 no Largo da Fonte (Praia da Tocha), enquanto a corrida linear de 10 km parte da Escola EB 2/3 João Garcia Bacelar, na Vila da Tocha (17:57 para Cadeira de Rodas e 18:00 para a partida geral), terminando na Praia da Tocha."
+    },
+    {
+      "question": "Como funciona o transporte (transfer) de atletas entre a Praia da Tocha e a partida?",
+      "answer": "A organização disponibiliza transporte gratuito de autocarro para os atletas inscritos nos 10 km, ligando a zona de meta (Largo da Fonte, Praia da Tocha) à zona de partida (Escola EB 2/3 João Garcia Bacelar, Vila da Tocha). Os autocarros circulam continuamente entre as 16:00 e as 17:00 (horário do último transfer), mediante apresentação do dorsal."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição?",
+      "answer": "As inscrições encerram a 12 de dezembro de 2026 e dividem-se em 3 períodos: nos 10 km custam 10,00 € sem T-shirt (15,00 € com T-shirt técnica de manga comprida) até às 400 inscrições, 12,00 € / 17,00 € até 31 de outubro e 15,00 € / 20,00 € até 12 de dezembro. Na Caminhada de 8 km (com T-shirt incluída) o valor é de 13,00 € até 31 de outubro e 16,00 € até 12 de dezembro. A participação em Cadeira de Rodas é gratuita."
+    },
+    {
+      "question": "Onde e quando posso levantar o meu dorsal e kit de atleta?",
+      "answer": "O secretariado funciona na Praia da Tocha na quarta-feira, 23 de dezembro de 2026, das 18:00 às 21:00, e no dia da prova, sábado, 26 de dezembro de 2026, das 10:00 às 17:30 no Largo da Fonte (Praia da Tocha). Para o levantamento é necessária a apresentação do documento de identificação."
+    },
+    {
+      "question": "Quem organiza a prova e que serviços de apoio estão disponíveis?",
+      "answer": "O evento é organizado pelo Atletismo Clube da Tocha, com o apoio da Junta de Freguesia da Tocha, Município de Cantanhede e ADAC. Os participantes dispõem de bengaleiro gratuito com transporte da partida (16:30–17:30) para a chegada (18:30–20:30), balneários no Complexo Desportivo da Tocha com transporte assegurado, medalha de finisher e reforço final com doçaria natalícia."
+    }
+  ],
   "short_description": "A São Silvestre Praia da Tocha 2026 realiza-se a 26 de dezembro em Cantanhede, com corrida de 10 km e caminhada de 8 km. Consulta o percurso e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-praia-da-tocha.webp",
   "images": [
@@ -43,6 +65,78 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/5-sao-silvestre-praia-da-tocha/regulamento_pt_1787597313.pdf",
   "modified_at": "2026-11-11T07:44:48+00:00",
+  "subevents": [
+    {
+      "name": "São Silvestre 10 km",
+      "date": "2026-12-26",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Fase 1 (s/ T-shirt | c/ T-shirt)",
+          "price": "10,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "15,00 € (até 400 inscrições)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 (s/ T-shirt | c/ T-shirt)",
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "17,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "Fase 3 (s/ T-shirt | c/ T-shirt)",
+          "price": "15,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "20,00 €",
+          "until": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "name": "Corrida em Cadeira de Rodas 10 km",
+      "date": "2026-12-26",
+      "time": "17:57",
+      "pricing": [
+        {
+          "name": "Inscrição Inclusiva (c/ T-shirt)",
+          "price": "Gratuito",
+          "until": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2026-12-26",
+      "time": "16:30",
+      "pricing": [
+        {
+          "name": "Fase 1 e 2 (c/ T-shirt)",
+          "price": "13,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "Fase 3 (c/ T-shirt)",
+          "price": "16,00 €",
+          "until": "2026-12-12"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.329199,
     "longitude": -8.8418814

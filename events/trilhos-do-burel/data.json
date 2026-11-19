@@ -1,0 +1,144 @@
+{
+  "id": 52929,
+  "slug": "trilhos-do-burel",
+  "url": "https://www.portugalrunning.com/eventos/trilhos-do-burel/",
+  "title": "Trilhos do Burel 2026",
+  "date": "2026-11-08",
+  "date_start": "2026-11-08",
+  "date_end": "2026-11-08",
+  "description": "Os Trilhos do Burel 2026 (7ª edição) realizam-se no dia 8 de Novembro de 2026 (Domingo), no emblemático concelho de Manteigas, em pleno coração da Serra da Estrela, distrito da Guarda. Criado com o propósito de valorizar o deslumbrante Vale da Castanheira e as tradições serranas, o evento proporciona uma imersão profunda na natureza de montanha.\n\nO programa divide-se em quatro desafios: a exigente prova rainha Trilhos do Burel 33K (partida às 09:05 com tempo limite de 7 horas), A Penitência 18K (partida às 09:15), o Mini Burel 12K (partida às 09:35) e a caminhada guiada Passos do Burel (arranque às 09:45). Todos os percursos oferecem trilhos técnicos renovados, encostas desafiantes e abastecimentos reforçados.\n\nA organização está a cargo da ManteigasbyHeart, contando com o apoio institucional do Município de Manteigas e a cooperação das freguesias e associações desportivas locais.",
+  "faq": [
+    {
+      "question": "Quando e onde se realizam os Trilhos do Burel 2026?",
+      "answer": "O evento realiza-se no domingo, 8 de novembro de 2026, no concelho de Manteigas, no coração da Serra da Estrela, distrito da Guarda."
+    },
+    {
+      "question": "Quais são as distâncias e os horários de partida?",
+      "answer": "A prova de 33K parte às 09:05, a de 18K às 09:15, a de 12K às 09:35 e a caminhada Passos do Burel arranca às 09:45."
+    },
+    {
+      "question": "Quais são as fases de inscrição e preços?",
+      "answer": "Na 1ª fase (até 13 de outubro), os valores são de 25,00 € (33K), 15,00 € (18K) e 10,00 € (12K e caminhada). A partir de 14 de outubro os valores sobem para 30,00 €, 20,00 € e 12,00 €, respetivamente."
+    },
+    {
+      "question": "Qual é o tempo limite da prova de 33 km?",
+      "answer": "A prova de 33 km dispõe de um tempo limite de 7 horas para conclusão (encerramento às 17:05), sendo acompanhada por atletas vassoura."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento completo pode ser consultado através da plataforma Acorrer na hiperligação: https://assets.acorrer.pt/media/9630/6a43e9494b764_Regulamento.pdf."
+    }
+  ],
+  "short_description": "Os Trilhos do Burel 2026 realizam-se a 8 de Novembro em Manteigas, Serra da Estrela. Provas de 33 km, 18 km, 12 km e caminhada. Inscreve-te já online!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trilhos-do-burel.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trilhos-do-burel.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "ManteigasbyHeart e Câmara Municipal de Manteigas",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Manteigas, Guarda",
+    "street_address": null,
+    "locality": "Manteigas",
+    "region": "Guarda",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/trilhos-do-burel",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/trilhos-do-burel",
+  "regulations_url": "https://assets.acorrer.pt/media/9630/6a43e9494b764_Regulamento.pdf",
+  "modified_at": "2026-11-06T07:58:48+00:00",
+  "subevents": [
+    {
+      "name": "Trilhos do Burel 33K",
+      "date": "2026-11-08",
+      "time": "09:05",
+      "pricing": [
+        {
+          "name": "Até 13 de Outubro",
+          "price": "25.00 €",
+          "until": "2026-10-13"
+        },
+        {
+          "name": "A partir de 14 de Outubro",
+          "price": "30.00 € (01/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "A Penitência 18K",
+      "date": "2026-11-08",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Até 13 de Outubro",
+          "price": "15.00 €",
+          "until": "2026-10-13"
+        },
+        {
+          "name": "A partir de 14 de Outubro",
+          "price": "20.00 € (01/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini Burel 12K",
+      "date": "2026-11-08",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "Até 13 de Outubro",
+          "price": "10.00 €",
+          "until": "2026-10-13"
+        },
+        {
+          "name": "A partir de 14 de Outubro",
+          "price": "12.00 € (01/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Passos do Burel (Caminhada)",
+      "date": "2026-11-08",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Até 13 de Outubro",
+          "price": "10.00 €",
+          "until": "2026-10-13"
+        },
+        {
+          "name": "A partir de 14 de Outubro",
+          "price": "12.00 € (01/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 40.4022206,
+    "longitude": -7.538339300000001
+  }
+}

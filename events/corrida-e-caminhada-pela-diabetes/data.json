@@ -7,6 +7,28 @@
   "date_start": "2026-11-14",
   "date_end": "2026-11-14",
   "description": "A Corrida e Caminhada pela Diabetes 2026 (5º Encontro a Correr e a Caminhar pela Diabetes) realiza-se no sábado, dia 14 de novembro de 2026, na emblemática Praça da Canção, em Coimbra. Depois de passar por Lisboa na edição anterior, a iniciativa que assinala o Dia Mundial da Diabetes chega à cidade dos estudantes com inscrições 100% gratuitas para promover estilos de vida ativos junto de toda a comunidade.\n\nO programa desportivo arranca às 15:00 com as provas jovens PTN One Mile (1600 m) para atletas dos 12 aos 17 anos e PTN Kids Run (300 m) às 15:10 para crianças dos 4 aos 11 anos, culminando às 15:15 com a partida da Corrida competitiva de 5 km (escalões Absolutos e Masters) e da Caminhada de 5 km. Os percursos tiram partido das ciclovias e ecovias planas nas margens do Rio Mondego, oferecendo vistas privilegiadas sobre o centro histórico e a colina da Universidade de Coimbra.\n\nPromovido pela Direção-Geral da Saúde (através do Programa Nacional para a Diabetes) em parceria com a Câmara Municipal de Coimbra, suporte técnico da PTN Eventos Desportivos e ajuizamento da Associação de Atletismo de Coimbra, o evento está limitado a 1.500 participantes e oferece gratuitamente kit de atleta completo com T-shirt oficial, saco, dorsal personalizado, medalha finisher, seguro e abastecimento de água e fruta na meta.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida e Caminhada pela Diabetes 2026?",
+      "answer": "A 5ª edição da Corrida e Caminhada Pela Diabetes realiza-se no sábado, 14 de novembro de 2026, com partidas e chegadas na Praça da Canção, em Coimbra, junto às margens do Rio Mondego. O aquecimento decorre às 14:45, seguido das partidas às 15:00 (PTN One Mile 1600 m), 15:10 (PTN Kids Run 300 m) e 15:15 (Corrida e Caminhada de 5 km)."
+    },
+    {
+      "question": "A inscrição tem algum custo e qual é o limite de participantes?",
+      "answer": "A inscrição é 100% gratuita em todas as vertentes (Corrida 5 km, Caminhada 5 km, One Mile e Kids Run), devendo ser efetuada online até ao dia 1 de novembro de 2026 ou até ser atingido o limite máximo de 1.500 participantes."
+    },
+    {
+      "question": "O que está incluído no kit de participação gratuito?",
+      "answer": "Todos os participantes inscritos dentro do prazo regulamentar têm direito a um kit de participação gratuito que inclui T-shirt oficial, saco oficial, dorsal personalizado (com chip eletrónico na corrida de 5 km), medalha finisher, diploma oficial, seguro desportivo e abastecimento líquido e sólido (água e fruta) na meta."
+    },
+    {
+      "question": "Quais são os escalões e prémios em disputa na Corrida de 5 km?",
+      "answer": "A corrida principal de 5 km atribui prémios individuais aos 3 primeiros classificados masculinos e femininos da Geral Absoluta (18 aos 34 anos) e Masters (35 anos em diante), além de troféus coletivos para a equipa mais numerosa masculina e feminina (mínimo de 10 elementos)."
+    },
+    {
+      "question": "Onde e quando posso levantar o dorsal e o kit de atleta?",
+      "answer": "O secretariado funciona junto à zona de partida, no edifício municipal na Praça da Canção, em Coimbra, na sexta-feira, 13 de novembro, das 17:00 às 19:30, e no próprio sábado da prova, 14 de novembro, impreterivelmente das 08:00 às 12:30."
+    }
+  ],
   "short_description": "A Corrida e Caminhada pela Diabetes 2026 realiza-se a 14 de novembro na Praça da Canção, em Coimbra. Provas grátis de 5 km e kids. Garante já a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corrida-e-caminhada-pela-diabetes.webp",
   "images": [
@@ -42,6 +64,58 @@
   "results_url": "https://waitastart.com/5a-corrida-diabetes-2026/",
   "regulations_url": "https://waitastart.com/regulamentos/reg_ptndiabetes2026.pdf",
   "modified_at": "2026-11-11T07:59:05+00:00",
+  "subevents": [
+    {
+      "name": "Corrida pela Diabetes",
+      "date": "2026-11-14",
+      "time": "15:15",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "Grátis (até 01/11/2026 (limite 1.500 vagas))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada pela Diabetes",
+      "date": "2026-11-14",
+      "time": "15:15",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "Grátis (até 01/11/2026 (limite 1.500 vagas))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida PTN One Mile (12–17 anos)",
+      "date": "2026-11-14",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "Grátis",
+          "until": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "name": "Corrida PTN Kids Run (4–11 anos)",
+      "date": "2026-11-14",
+      "time": "15:10",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "Grátis",
+          "until": "2026-11-01"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.2039608,
     "longitude": -8.4308967

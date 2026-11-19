@@ -7,6 +7,28 @@
   "date_start": "2027-04-01",
   "date_end": "2027-04-01",
   "description": "O Ultra Trail do Marão 2027 realiza-se no dia 1 de Abril de 2027, com partida agendada em Amarante, Porto. Este evento é considerado um dos desafios mais épicos e duros do panorama nacional, atraindo atletas que procuram superar os seus limites em alta montanha.\n\nO programa desportivo conta com distâncias de 120 km, 60 km, 40 km, 25 km, 15 km e uma Caminhada de 6 km. O traçado explora a grandiosidade e a dureza da Serra do Marão (o sexto ponto mais alto de Portugal), com trilhos altamente técnicos, calçadas romanas, refúgios de pastores e a mítica passagem na Capela da Senhora da Serra, a mais de 1400 metros de altitude.\n\nA organização está a cargo da Associação Desportiva Marão Trail (ADMT), uma entidade dedicada que tem projetado Amarante e a Serra do Marão como destinos de excelência para o Trail Running nacional e internacional.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Ultra Trail do Marão 2027?",
+      "answer": "O evento realiza-se no dia 1 de Abril de 2027 (Quinta-feira), em Amarante, Porto, no concelho de Amarante, Porto."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no Ultra Trail do Marão 2027?",
+      "answer": "O programa inclui os percursos oficiais de 120 km, 60 km, 40 km, 25 km, 15 km e 6 km."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial em https://stopandgo.net/events/ultra-trail-do-marao-2027."
+    },
+    {
+      "question": "O que inclui a inscrição e que serviços estão disponíveis?",
+      "answer": "A inscrição assegura dorsal oficial, seguro desportivo, abastecimentos ao longo do percurso e na meta, apoio médico e medalha ou lembrança de participação a todos os finalistas."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e percursos?",
+      "answer": "O regulamento oficial detalhado e informações de percurso podem ser consultados através da ligação oficial de regulamento indicada nesta página."
+    }
+  ],
   "short_description": "Ultra Trail do Marão 2027 realiza-se a 1 de Abril de 2027 em Amarante. Percursos de Percursos de Trail Running e Caminhada. Inscrições abertas e regulamento!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-ultra-trail-do-marao.webp",
   "images": [
@@ -43,6 +65,44 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/events/ultra-trail-do-marao-2027/rules",
   "modified_at": "2026-11-11T07:54:07+00:00",
+  "subevents": [
+    {
+      "name": "UTM 120",
+      "date": "2027-04-01",
+      "time": "00:00",
+      "pricing": []
+    },
+    {
+      "name": "UTM 60",
+      "date": "2027-04-01",
+      "time": "06:00",
+      "pricing": []
+    },
+    {
+      "name": "UTM 40",
+      "date": "2027-04-01",
+      "time": "08:00",
+      "pricing": []
+    },
+    {
+      "name": "UTM 25",
+      "date": "2027-04-01",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "UTM 15",
+      "date": "2027-04-01",
+      "time": "10:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada",
+      "date": "2027-04-01",
+      "time": "10:00",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.2732068,
     "longitude": -8.0822829

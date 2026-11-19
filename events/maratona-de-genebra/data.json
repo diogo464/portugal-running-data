@@ -7,6 +7,28 @@
   "date_start": "2027-05-09",
   "date_end": "2027-05-09",
   "description": "A Maratona de Genebra 2027 (21ª edição do Generali Genève Marathon) realiza-se no fim de semana de 8 e 9 de maio de 2027, com as provas principais de domingo, 9 de maio de 2027, a partirem às 07h45 (Meia Maratona) e às 09h00 (Maratona e Estafetas) em Chemin Frank-Thomas, Cologny, rumo à emblemática meta na Pont du Mont-Blanc, em Genebra, Suíça. Organizado pela Association Genève Marathon (filiada na Swiss Athletics) e pela OC Sport Outdoor Suisse Sàrl, o evento detém o selo World Athletics Label e o estatuto inclusivo Unified by Swiss Inclusive Sport, acolhendo em 2027 os Campeonatos Suíços de Maratona.\n\nReconhecido como um dos percursos mais rápidos da Suíça e mais panorâmicos da Europa, o traçado de volta única combina as estradas campestres e vinhas do cantão de Genebra, com vista para os cumes alpinos do Monte Branco, e as margens do Lago Léman em frente ao famoso Jet d’Eau. Nos termos do regulamento oficial de 2027, o programa completo compreende oito formatos: no sábado, 8 de maio, realizam-se as Courses Juniors (500 m a 2,5 km para crianças dos 3 aos 13 anos a partir das 15h30), os 5 km by Always (18h00, limite de 50 minutos) e os 10 km Corrida, Walking e Nordic Walking (19h00, limite de 2h00, chegada no Quai Gustave-Ador); no domingo, 9 de maio, disputam-se a Meia Maratona e Semi Fauteuil (21,0975 km às 07h45, limite de 3h00, idade mínima 17 anos), a Maratona (42,195 km às 09h00, limite de 6h00 com barreiras horárias de 3h10 ao km 22 e 4h35 ao km 32, idade mínima 18 anos) e o Marathon Relais by Core Lean (equipas de 4 a 6 atletas a partir dos 14 anos). Consulta também o guia completo das principais Maratonas em Portugal e planeia o teu ritmo na nossa Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e a que horas se realizam as provas da Maratona de Genebra 2027?",
+      "answer": "A 21ª edição do Generali Genève Marathon decorre a 8 e 9 de maio de 2027. No sábado (8 de maio) partem as Courses Juniors (15h30), os 5 km by Always (18h00) e os 10 km Corrida, Walking e Nordic Walking (19h00). No domingo (9 de maio) partem a Meia Maratona e Semi Fauteuil às 07h45 e a Maratona (42,195 km) e Marathon Relais às 09h00."
+    },
+    {
+      "question": "Onde se situam os locais de partida e chegada em Genebra?",
+      "answer": "As partidas da Maratona, Meia Maratona, Estafetas, 10 km e 5 km localizam-se no Chemin Frank-Thomas, em Cologny (junto ao centro desportivo de Frontenex). As provas de sábado terminam no Quai Gustave-Ador, enquanto a Maratona, Meia Maratona e Estafetas de domingo têm chegada triunfal sobre a Pont du Mont-Blanc, no coração de Genebra."
+    },
+    {
+      "question": "Quais são os tempos limite (cut-off) e as idades mínimas de cada distância?",
+      "answer": "De acordo com os Artigos 3 e 6 do regulamento oficial de 2027, a Maratona (mínimo 18 anos, nascidos em 2009 ou antes) e o Marathon Relais (mínimo 14 anos) têm tempo limite de 6h00 (com fecho intermédio às 3h10 no km 22 e 4h35 no km 32); a Meia Maratona (mínimo 17 anos) tem limite de 3h00; os 10 km (mínimo 14 anos) têm limite de 2h00; e os 5 km (mínimo 14 anos) têm limite de 50 minutos."
+    },
+    {
+      "question": "Onde e quando é efetuado o levantamento do dorsal?",
+      "answer": "Nos termos do Artigo 5 do regulamento, o levantamento obrigatório do dorsal realiza-se exclusivamente na sexta-feira, 7 de maio, e no sábado, 8 de maio de 2027, na Village do Evento instalada no Jardin Anglais, em Genebra, mediante apresentação do voucher (bon de retrait) e documento de identificação. Não há entrega de dorsais no domingo, 9 de maio, nem envio por correio."
+    },
+    {
+      "question": "Como funcionam as inscrições, prazos e política de gravidez?",
+      "answer": "As inscrições decorrem online em generaligenevemarathon.com até às 23h59 de 6 de maio de 2027 (ou até esgotarem os lotes Starter, Early Bird, Regular e Last Chance). O regulamento (Artigo 4.3) prevê seguro opcional de cancelamento, plataforma oficial de transferência de dorsal e o adiamento excecional da inscrição para 2028 em caso de gravidez da atleta (extensível ao respetivo cônjuge)."
+    }
+  ],
   "short_description": "A Maratona de Genebra 2027 realiza-se a 8 e 9 de maio na Suíça. Corre os 42,2 km, 21,1 km, 10 km ou 5 km até à Pont du Mont-Blanc e garante a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/maratona-de-genebra-2027.webp",
   "images": [
@@ -48,6 +70,38 @@
   "results_url": null,
   "regulations_url": "https://www.generaligenevemarathon.com/rules",
   "modified_at": "2026-11-11T07:55:08+00:00",
+  "subevents": [
+    {
+      "name": "Generali Genève Marathon (42,195 km)",
+      "date": "2027-05-09",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "Semi-Marathon & Semi Fauteuil (21,0975 km)",
+      "date": "2027-05-09",
+      "time": "07:45",
+      "pricing": []
+    },
+    {
+      "name": "Marathon Relais by Core Lean (Estafeta 4 a 6 atletas)",
+      "date": "2027-05-09",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "10 km (Corrida, Walking & Nordic Walking)",
+      "date": "2027-05-08",
+      "time": "19:00",
+      "pricing": []
+    },
+    {
+      "name": "5 km by Always & Courses Juniors (500 m a 2,5 km)",
+      "date": "2027-05-08",
+      "time": "18:00 (5K) | 15:30 (Juniors)",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 46.20324,
     "longitude": 6.17226

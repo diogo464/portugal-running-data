@@ -1,0 +1,93 @@
+{
+  "id": 72975,
+  "slug": "trail-sao-goncalo",
+  "url": "https://www.portugalrunning.com/eventos/trail-sao-goncalo/",
+  "title": "Trail Solidário São Gonçalo 2026",
+  "date": "2026-11-29",
+  "date_start": "2026-11-29",
+  "date_end": "2026-11-29",
+  "description": "O Trail Solidário São Gonçalo 2026 realiza-se no dia 29 de novembro de 2026 (domingo), com partida e chegada na Capela de São Gonçalo, na freguesia de Monte Córdova, concelho de Santo Tirso (distrito do Porto). Co-organizado pelo NAST — Núcleo Associativo de Santo Tirso e pela associação Amigos de São Gonçalo, com o apoio da Câmara Municipal de Santo Tirso e da Junta de Freguesia de Monte Córdova, o evento reverte a favor das obras de beneficiação do recinto da Capela de São Gonçalo.\n\nSob o lema «Natureza, Comunidade e Solidariedade», a iniciativa de caráter solidário e não competitivo integra duas distâncias pelos trilhos e caminhos florestais de Monte Córdova: o Trail de 15 km (+600 m D+), com partida às 09h30 (idade mínima de 18 anos), e a Caminhada de 8 km (+400 m D+), com início às 09h45 (aberta a maiores de 14 anos, sendo que menores de 18 anos devem ir acompanhados por um adulto responsável).\n\nO secretariado funciona no recinto da Capela de São Gonçalo entre as 07h00 e as 09h00, encerrando a manhã desportiva com reforço final e um arraial convívio a partir das 12h00. No Trail de 15 km é obrigatório transportar manta térmica, apito e telemóvel operacional. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Solidário São Gonçalo 2026?",
+      "answer": "O evento realiza-se no domingo, 29 de novembro de 2026, com partida e chegada na Capela de São Gonçalo, em Monte Córdova, concelho de Santo Tirso (distrito do Porto)."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e horários de partida?",
+      "answer": "O programa inclui o Trail de 15 km (+600 m D+) com partida às 09h30 e a Caminhada de 8 km (+400 m D+) com partida às 09h45. O secretariado funciona das 07h00 às 09h00 e o arraial convívio inicia-se às 12h00."
+    },
+    {
+      "question": "Quais são os preços de inscrição e qual é a causa solidária?",
+      "answer": "A inscrição custa 12,00 € para o Trail de 15 km e 8,00 € para a Caminhada de 8 km, revertendo os fundos angariados para as obras de beneficiação do recinto da Capela de São Gonçalo."
+    },
+    {
+      "question": "O que está incluído na inscrição e qual é o material obrigatório?",
+      "answer": "A inscrição inclui dorsal, lembranças, medalha de finalista, abastecimentos, reforço no final e seguro desportivo. No Trail de 15 km é obrigatório o uso de manta térmica, telemóvel operacional e apito (na caminhada é obrigatório telemóvel operacional)."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial do Trail Solidário São Gonçalo 2026?",
+      "answer": "O regulamento oficial completo em formato PDF pode ser descarregado diretamente através do botão de regulamento disponível nesta página."
+    }
+  ],
+  "short_description": "O Trail Solidário São Gonçalo 2026 realiza-se a 29 de novembro em Monte Córdova, Santo Tirso, com Trail de 15 km (600m D+) e Caminhada de 8 km. Inscreve-te já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-trail-sao-goncalo.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-trail-sao-goncalo.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "NAST - Núcleo Associativo de Santo Tirso / Amigos de São Gonçalo",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Capela de São Gonçalo, Monte Córdova, Santo Tirso",
+    "street_address": "Capela de São Gonçalo",
+    "locality": "Santo Tirso",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": "Montanhoso (+600 m D+ nos 15 km | +400 m D+ nos 8 km)",
+  "surface_type": "Trilhos naturais, caminhos rurais e estradões florestais",
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://stopandgo.net/events/trail-solidario-sao-goncalo-2026",
+  "results_url": null,
+  "regulations_url": "https://stopandgo.net/storage/events/trail-solidario-sao-goncalo-2026/regulamento_pt_1793804315.pdf",
+  "modified_at": "2026-11-07T06:45:52+00:00",
+  "subevents": [
+    {
+      "name": "Trail Solidário São Gonçalo 15 km (+600 m D+)",
+      "date": "2026-11-29",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Inscrição Geral (até 29 de novembro de 2026)",
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Solidária 8 km (+400 m D+)",
+      "date": "2026-11-29",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Inscrição Geral (até 29 de novembro de 2026)",
+          "price": "8,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

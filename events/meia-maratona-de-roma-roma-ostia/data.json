@@ -7,6 +7,28 @@
   "date_start": "2027-02-28",
   "date_end": "2027-02-28",
   "description": "A Meia Maratona de Roma (Roma-Ostia) 2027 (52ª edição da histórica RomaOstia Half Marathon) realiza-se no domingo, 28 de fevereiro de 2027, com concentração às 07:30 e partidas por vagas a partir das 09:00. Inserida no calendário internacional da World Athletics e da FIDAL, é a meia maratona mais participada e emblemática de Itália, ligando a capital italiana à costa do Mar Tirreno.\n\nO percurso linear de 21,097 km parte junto à arquitetura monumental do PalaEUR, no bairro racionalista do EUR em Roma, e percorre a ampla Via Cristoforo Colombo — incluindo a famosa subida do Camping a meio da prova seguida de uma rápida descida final — até à meta instalada na Piazzale Cristoforo Colombo (Rotonda), frente à praia de Ostia. Com recorde da prova na casa dos 58:00, o traçado oferece condições de excelência para bateres o teu recorde pessoal nos 21,1 km.\n\nOrganizada pelo GSBRun (Gruppo Sportivo Bancari Romani) em parceria com a RCS Sports & Events e com o patrocínio de Roma Capitale e da Regione Lazio, a prova garante transporte gratuito de bagagem da partida para a meta (entrega até às 07:45), pacemakers oficiais, três postos de abastecimento e levantamento de dorsais na aldeia Casa RomaOstia. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Meia Maratona de Roma (Roma-Ostia) 2027?",
+      "answer": "A 52ª edição da RomaOstia Half Marathon realiza-se no domingo, 28 de fevereiro de 2027, em Roma, Itália. A concentração no PalaEUR começa às 07:30 (com entrega de sacos de guarda-roupa até às 07:45) e as partidas por ondas arrancam às 09:00 rumo à Rotonda de Ostia (Piazzale Cristoforo Colombo)."
+    },
+    {
+      "question": "Qual é o tempo limite (cut-off) e o perfil do percurso de 21,097 km?",
+      "answer": "O percurso de 21,097 km é linear ao longo da Via Cristoforo Colombo, ligando o bairro do EUR ao Mar Tirreno. O tempo limite máximo é de 3h30, com duas barreiras horárias intermédias: passagem ao km 10 até 1h40 e ao km 15 até 2h30."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição?",
+      "answer": "As inscrições encerram a 15 de fevereiro de 2027 e evoluem por fases: 35,00 € até 10/11/2026, 40,00 € até 19/01/2027, 45,00 € até 04/02/2027 e 50,00 € até 15/02/2027. O valor inclui camisola oficial de corrida, gymbag, saco numerado para transporte de bagagem e dorsal com chip."
+    },
+    {
+      "question": "Quais são os requisitos para atletas portugueses e estrangeiros?",
+      "answer": "Os atletas residentes fora de Itália podem participar apresentando filiação numa federação nacional afiliada à World Athletics, Runcard FIDAL com certificado médico, ou de forma simplificada no regime Turístico-Desportivo (cidadãos estrangeiros não federados), bastando assinar o termo de responsabilidade (liability waiver) e submeter documento de identificação."
+    },
+    {
+      "question": "Onde é levantado o dorsal e quem organiza a prova?",
+      "answer": "O levantamento do dorsal e pacco gara decorre exclusivamente nos dias anteriores à prova na aldeia Casa RomaOstia (não há entrega no domingo de manhã). O evento é organizado pelo GSBRun (Gruppo Sportivo Bancari Romani) e pela RCS Sports & Events, sob a égide da World Athletics e da FIDAL."
+    }
+  ],
   "short_description": "A 52ª Meia Maratona de Roma (Roma-Ostia) 2027 realiza-se a 28 de fevereiro às 09:00, de Roma (PalaEUR) até ao mar em Ostia. Consulta o guia e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-de-roma-roma-ostia.webp",
   "images": [
@@ -39,6 +61,35 @@
   "results_url": null,
   "regulations_url": "https://romaostia.it/regolamento/",
   "modified_at": "2026-11-11T07:46:36+00:00",
+  "subevents": [
+    {
+      "name": "RomaOstia Half Marathon (21,097 km)",
+      "date": "2027-02-28",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "35,00 €",
+          "until": "2026-11-10"
+        },
+        {
+          "name": "Fase 2",
+          "price": "40,00 €",
+          "until": "2027-01-19"
+        },
+        {
+          "name": "Fase 3",
+          "price": "45,00 €",
+          "until": "2027-02-04"
+        },
+        {
+          "name": "Fase 4",
+          "price": "50,00 €",
+          "until": "2027-02-15"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.8252534,
     "longitude": 12.4665412

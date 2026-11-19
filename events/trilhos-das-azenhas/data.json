@@ -7,6 +7,28 @@
   "date_start": "2027-04-03",
   "date_end": "2027-04-03",
   "description": "O Trilhos das Azenhas 2027 realiza-se nos dias 3 e 4 de abril de 2027, tendo como centro nevrálgico o Centro Cultural e Recreativo do Dianteiro (Largo 25 de Abril, Dianteiro), no concelho e distrito de Coimbra. O evento leva-te a percorrer trilhos naturais, ribeiras de azenhas tradicionais e caminhos rurais que ligam várias aldeias históricas da periferia norte de Coimbra.\n\nA programação arranca no sábado, 3 de abril, às 16:00 com os escalões jovens do Trail Kids (400 m a 2.000 m), seguindo-se no domingo, 4 de abril, o Trilhos das Azenhas Sprint (19 km) às 09:00, o Trilhos das Azenhas Mini (14 km) às 09:30 — prova integrante do Circuito Distrital de Mini Trail de Coimbra (ADAC) — e a Caminhada de 10 km às 10:00.\n\nOrganizado pelo Clube de Praticantes Roda Dianteira BTT, o evento inclui cronometragem eletrónica por chip, abastecimentos sólidos e líquidos (aos km 7, 15 e meta), seguro desportivo, registo fotográfico, prémio finisher ou brinde alusivo e almoço convívio final para todos os inscritos. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trilhos das Azenhas 2027?",
+      "answer": "O Trilhos das Azenhas 2027 decorre nos dias 3 e 4 de abril de 2027, com centro operacional, partidas e chegadas no Centro Cultural e Recreativo do Dianteiro (Largo 25 de Abril, Dianteiro, 3030-227 Coimbra)."
+    },
+    {
+      "question": "Quais são os horários de partida de cada distância?",
+      "answer": "No sábado, 3 de abril, o Trail Kids (400 m a 2.000 m) inicia-se às 16:00. No domingo, 4 de abril, o Trail Sprint (19 km) parte às 09:00, o Trail Mini (14 km) às 09:30 e a Caminhada (10 km) às 10:00."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "Até 31 de janeiro de 2027: 19 € (Sprint 19K), 16 € (Mini 14K), 13 € (Caminhada 10K) e 5 € (Trail Kids). De 1 de fevereiro a 24 de março de 2027: 23 € (Sprint 19K), 19 € (Mini 14K), 15 € (Caminhada 10K) e 5 € (Trail Kids), incluindo almoço final nas provas de domingo. Atletas filiados na ADAC beneficiam de 1,50 € de desconto no Mini 14K."
+    },
+    {
+      "question": "Qual é o tempo limite e o equipamento obrigatório?",
+      "answer": "O tempo limite é de 4h00 para o Trail Sprint 19K e de 3h00 para o Trail Mini 14K. Nas duas provas competitivas é obrigatório transportar telemóvel operacional, apito, reservatório de água e manta de sobrevivência."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "O evento é organizado pelo Clube de Praticantes Roda Dianteira BTT, integrando o Circuito Distrital de Mini Trail de Coimbra da ADAC na distância de 14 km."
+    }
+  ],
   "short_description": "O Trilhos das Azenhas 2027 realiza-se a 3 e 4 de abril em Dianteiro, Coimbra. Trail 19 km, 14 km, Caminhada 10 km e Kids. Consulta horários e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trilhos-das-azenhas-2027.webp",
   "images": [
@@ -46,6 +68,77 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/trilhos-das-azenhas-2027/regulamento_pt_1793125131.pdf",
   "modified_at": "2026-11-11T07:54:11+00:00",
+  "subevents": [
+    {
+      "name": "Trilhos das Azenhas Sprint 19K",
+      "date": "2027-04-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "19,00 € (1 Dez 2026 a 31 Jan 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "23,00 € (1 Fev a 24 Mar 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trilhos das Azenhas Mini 14K (Circuito ADAC)",
+      "date": "2027-04-04",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "16,00 € (1 Dez 2026 a 31 Jan 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "19,00 € (1 Fev a 24 Mar 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Trilhos das Azenhas",
+      "date": "2027-04-04",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "13,00 € (1 Dez 2026 a 31 Jan 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "15,00 € (1 Fev a 24 Mar 2027 (c/ almoço))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids (Bambis a Iniciados)",
+      "date": "2027-04-03",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "Inscrição Única",
+          "price": "5,00 €",
+          "until": "2027-03-24"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.2355613,
     "longitude": -8.3637914

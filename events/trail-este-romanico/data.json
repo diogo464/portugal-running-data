@@ -1,0 +1,118 @@
+{
+  "id": 68347,
+  "slug": "trail-este-romanico",
+  "url": "https://www.portugalrunning.com/eventos/trail-este-romanico/",
+  "title": "Trail Este Romanico 2026",
+  "date": "2026-12-01",
+  "date_start": "2026-12-01",
+  "date_end": "2026-12-01",
+  "description": "O Trail Este Românico 2026 realiza-se na terça-feira, 1 de dezembro de 2026 (feriado nacional), na freguesia de Arcos, concelho de Vila do Conde, distrito do Porto. A prova é organizada pela Associação Cultural Movimento Vive Mais Arcos em parceria com a Câmara Municipal de Vila do Conde e a Junta de Freguesia de Arcos, promovendo a prática desportiva em contacto estreito com a natureza e o património este-românico.\n\nO evento integra três percursos com partidas desfasadas: o Trail Curto (16 km) às 09h30, o Mini Trail (11 km) às 09h45 e a Caminhada (8 km) às 10h00. Os trajetos combinam estradões florestais, veredas rurais e passagens históricas da região, contando com postos de abastecimento, cronometragem eletrónica por chip nas provas competitivas e medalha de finalista.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Este Românico 2026?",
+      "answer": "A prova realiza-se no feriado de 1 de dezembro de 2026 (terça-feira), na freguesia de Arcos, no concelho de Vila do Conde."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O programa dispõe de Trail Curto de 16 km (partida às 09h30), Mini Trail de 11 km (partida às 09h45) e Caminhada de 8 km (partida às 10h00)."
+    },
+    {
+      "question": "Qual é o valor das inscrições?",
+      "answer": "Na primeira fase (até 15 de novembro), o Trail de 16 km tem o valor de 17,00 €, o Mini Trail de 11 km é 15,00 € e a Caminhada de 8 km é 13,00 €."
+    },
+    {
+      "question": "Quem é a entidade organizadora da prova?",
+      "answer": "A organização está a cargo da Associação Cultural Movimento Vive Mais Arcos, em parceria com a Câmara Municipal de Vila do Conde e a Junta de Freguesia de Arcos."
+    },
+    {
+      "question": "Qual é o tempo limite (cut-off) para a conclusão das provas?",
+      "answer": "O tempo limite de conclusão estabelecido no regulamento oficial é de 4 horas."
+    }
+  ],
+  "short_description": "O Trail Este Românico realiza-se a 1 de dezembro de 2026 em Vila do Conde. Participa nos percursos de 16 km, 11 km ou na caminhada de 8 km. Inscrições abertas!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-este-romanico.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-este-romanico.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Cultural Movimento Vive Mais Arcos, CM Vila do Conde e JF Arcos",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Vila do Conde, Porto",
+    "street_address": "Arcos",
+    "locality": "Vila do Conde",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://stopandgo.net/events/trail-este-romanico-2026",
+  "results_url": null,
+  "regulations_url": "https://stopandgo.net/storage/events/trail-este-romanico-2026/regulamento_pt_1790085479.pdf",
+  "modified_at": "2026-10-27T14:27:39+00:00",
+  "subevents": [
+    {
+      "name": "Trail Curto 16 km",
+      "date": "2026-12-01",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "17.00 €",
+          "until": "2026-11-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "19.00 €",
+          "until": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail 11 km",
+      "date": "2026-12-01",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "15.00 €",
+          "until": "2026-11-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "17.00 €",
+          "until": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2026-12-01",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "13.00 €",
+          "until": "2026-11-15"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15.00 €",
+          "until": "2026-11-22"
+        }
+      ]
+    }
+  ]
+}

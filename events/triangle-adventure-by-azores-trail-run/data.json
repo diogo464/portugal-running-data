@@ -1,0 +1,109 @@
+{
+  "id": 60525,
+  "slug": "triangle-adventure-by-azores-trail-run",
+  "url": "https://www.portugalrunning.com/eventos/triangle-adventure-by-azores-trail-run/",
+  "title": "Azores Triangle Adventure 2026",
+  "date": "2026-10-23",
+  "date_start": "2026-10-23",
+  "date_end": null,
+  "description": "O Azores Triangle Adventure 2026 realiza-se de 23 a 25 de outubro de 2026, percorrendo o emblemático Triângulo dos Açores através das ilhas do Pico, São Jorge e Faial. Organizada pelo Clube Independente de Atletismo Ilha Azul (CIAIA) sob a chancela da prestigiada equipa da Azores Trail Run, esta corrida de montanha por etapas (Stage Race) qualificante para o UTMB constitui uma das experiências de trail running mais exclusivas e cobiçadas do mundo, com um limite estrito de 80 participantes.\n\nAo longo de 3 dias consecutivos, os atletas completam um total acumulado de 85,9 km num cenário vulcânico ímpar: a Etapa 1 no Pico (25 km) partindo do Clube Naval da Madalena até à mística Casa da Montanha; a Etapa 2 em São Jorge (27,8 km) atravessando arribas oceânicas e fajãs lendárias até à Fajã dos Cubres; e a Etapa 3 no Faial (33 km) cruzando a paisagem lunar do Vulcão dos Capelinhos até à Ribeirinha. A inscrição inclui travessias de barco entre ilhas, transporte de bagagens, seguro desportivo e a medalha oficial de finalista.",
+  "faq": [
+    {
+      "question": "Qual é a data e o formato do Azores Triangle Adventure 2026?",
+      "answer": "O evento realiza-se de 23 a 25 de outubro de 2026, disputado num formato de corrida de montanha por 3 etapas consecutivas (Stage Race) com um total acumulado de 85,9 km."
+    },
+    {
+      "question": "Quais são as 3 etapas e ilhas que compõem o percurso?",
+      "answer": "A Etapa 1 decorre no Pico (25 km, da Madalena à Casa da Montanha), a Etapa 2 em São Jorge (27,8 km, pelas fajãs até à Fajã dos Cubres) e a Etapa 3 no Faial (33 km, dos Capelinhos à Ribeirinha)."
+    },
+    {
+      "question": "Como funciona a logística e o transporte entre as ilhas?",
+      "answer": "A inscrição inclui transfers de ferryboat entre o Pico, São Jorge e Faial, autocarros exclusivos para partidas e metas, e transporte assegurado de bagagens entre ilhas."
+    },
+    {
+      "question": "O que está incluído no valor da taxa de inscrição?",
+      "answer": "Inclui peitoral com cronometragem, seguro desportivo, transferes marítimos e terrestres da prova, abastecimentos, t-shirt técnica oficial e medalha de finisher para quem concluir as 3 etapas."
+    },
+    {
+      "question": "Onde e até quando posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online na plataforma Stop and Go até 5 de outubro de 2026, com limite rigoroso de 80 participantes."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Azores Triangle Adventure 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-triangle-adventure-by-azores-trail-run.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-triangle-adventure-by-azores-trail-run.webp"
+  ],
+  "categories": [
+    "trail"
+  ],
+  "category_slugs": [
+    "trail",
+    "trail-endurance",
+    "trail-longo",
+    "trail-ultra"
+  ],
+  "circuits": [
+    "atrp"
+  ],
+  "circuit_slugs": [
+    "circuito-atrp"
+  ],
+  "organizer": "Clube Independente de Atletismo Ilha Azul (CIAIA) / Azores Trail Run",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Açores",
+    "street_address": null,
+    "locality": "Açores",
+    "region": "Açores",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/triangle-adventure-by-azores-trail-run-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/triangle-adventure-by-azores-trail-run-2026",
+  "regulations_url": "https://stopandgo.net/events/triangle-adventure-by-azores-trail-run-2026/rules",
+  "modified_at": "2026-10-24T07:42:37+00:00",
+  "subevents": [
+    {
+      "name": "Azores Triangle Adventure (3 Etapas Globais)",
+      "date": "2026-10-23",
+      "date_end": "2026-10-25",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "395.00 €",
+          "until": "2026-09-14"
+        },
+        {
+          "name": "Fase 2",
+          "price": "495.00 €",
+          "after": "2026-09-15",
+          "until": "2026-10-05",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Etapa 1: From Vineyards to The Mountain (Pico)",
+      "date": "2026-10-23",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "Etapa 2: Fajãs Trail (São Jorge)",
+      "date": "2026-10-24",
+      "time": "11:30",
+      "pricing": []
+    },
+    {
+      "name": "Etapa 3: Volcanoes Trail (Faial)",
+      "date": "2026-10-25",
+      "time": "11:30",
+      "pricing": []
+    }
+  ]
+}

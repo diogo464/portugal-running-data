@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O I Skyrunning Vila de Nisa 2026 realiza-se no dia 15 de novembro de 2026 (domingo), com partidas e chegadas centradas na histórica Praça da República, no coração da vila de Nisa, distrito de Portalegre. Esta edição inaugural afirma-se de imediato no calendário competitivo nacional sob a égide da Federação de Campismo e Montanhismo de Portugal (FCMP), integrando o Campeonato Centro-Sul (individual e de clubes) na distância rainha e o Troféu Nacional de SkySprint na prova de 15 km.\n\nO evento desafia os atletas nos relevos escarpados do Alto Alentejo entre a Serra de São Miguel e o vale do rio Tejo, disponibilizando três percursos técnicos: o SKY Race 30 km (SKY30) com 1450 m D+ (2900 m de desnível acumulado), o explosivo SKY Sprint 15 km (SKY15) com 600 m D+ (1200 m acumulados) e a Caminhada Vila de Nisa de 12 km com 300 m D+. Por motivos ambientais não são fornecidos copos nem garrafas nos postos de abastecimento, sendo obrigatório o porte de telemóvel operacional, apito e manta térmica.\n\nA organização está a cargo da Inijovem, em parceria com a Câmara Municipal de Nisa e a União de Freguesias do Espírito Santo, Nossa Senhora da Graça e São Simão. Limitada a 400 participantes, a prova oferece secretariado na Biblioteca Municipal de Nisa, prémio finisher, banhos, dormida em solo duro e serviço gratuito de babysitting para os filhos dos atletas. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o I Skyrunning Vila de Nisa 2026?",
+      "answer": "O I Skyrunning Vila de Nisa realiza-se no domingo, 15 de novembro de 2026, com partidas e chegadas na Praça da República, no centro de Nisa (distrito de Portalegre). O secretariado funciona na Biblioteca Municipal de Nisa no sábado (14 de novembro, das 17:00 às 22:00) e no domingo (das 07:30 às 09:30)."
+    },
+    {
+      "question": "Quais são os horários de partida, distâncias e altimetrias?",
+      "answer": "O SKY Race 30 km (1450 m D+, tempo limite de 7 horas) parte às 09:00 com controlo zero às 08:45; o SKY Sprint 15 km (600 m D+, tempo limite de 3 horas) parte às 09:30 com controlo zero às 09:15; e a Caminhada Vila de Nisa de 12 km (300 m D+) inicia-se às 09:35."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "As inscrições decorrem até 8 de novembro (limitadas a 400 vagas) em 3 fases: no SKY30 custam 16,00 € (23 a 25/10), 17,50 € (26 a 31/10) e 19,00 € (1 a 8/11); no SKY15 custam 15,00 €, 16,50 € e 18,00 €; e na Caminhada custam 14,00 €, 15,50 € e 17,00 €. Sócios da Inijovem beneficiam de 2,00 € de desconto e o almoço opcional tem o valor de 6,00 € para participantes (8,00 € para acompanhantes)."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido pelo regulamento?",
+      "answer": "Todos os atletas devem transportar obrigatoriamente telemóvel operacional, apito e manta térmica (a falta de qualquer item implica penalização de 30 minutos). Como não são distribuídos copos nem garrafas nos abastecimentos, cada participante deve levar o seu próprio reservatório ou copo reutilizável."
+    },
+    {
+      "question": "Que circuitos oficiais e serviços integram a prova?",
+      "answer": "Organizado pela Inijovem e pela Câmara Municipal de Nisa, o SKY30 integra o Campeonato Centro-Sul da FCMP e o SKY15 integra o Troféu Nacional de SkySprint. O evento disponibiliza banhos, dormida em solo duro, prémio finisher e serviço gratuito de babysitting para filhos dos participantes."
+    }
+  ],
   "short_description": "O I Skyrunning Vila de Nisa 2026 realiza-se a 15 de novembro em Nisa. Provas de 30 km (1450m D+), 15 km e caminhada de 12 km. Regulamento e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-skyrunning-vila-de-nisa.webp",
   "images": [
@@ -41,6 +63,105 @@
   "results_url": "https://www.omdceventos.com/evento/i-skyrunning-vila-de-nisa",
   "regulations_url": "https://www.inijovem.pt/images/documentos/Regulamento_Sky_2026_20out.pdf",
   "modified_at": "2026-11-12T06:18:38+00:00",
+  "subevents": [
+    {
+      "name": "SKY Race 30 Km (SKY30)",
+      "date": "2026-11-15",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "16,00 €",
+          "after": "2026-10-23",
+          "until": "2026-10-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "17,50 €",
+          "after": "2026-10-26",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "19,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-08",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1450m D+",
+        "⏱️ Limite: 7 horas",
+        "🎒 Material Obrigatório: Telemóvel operacional, apito, manta térmica e reservatório próprio para líquidos (Controlo Zero às 08:45)"
+      ]
+    },
+    {
+      "name": "SKY Sprint 15 Km (SKY15)",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "15,00 €",
+          "after": "2026-10-23",
+          "until": "2026-10-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "16,50 €",
+          "after": "2026-10-26",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "18,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-08",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 600m D+",
+        "⏱️ Limite: 3 horas",
+        "🎒 Material Obrigatório: Telemóvel operacional, apito, manta térmica e reservatório próprio para líquidos (Controlo Zero às 09:15)"
+      ]
+    },
+    {
+      "name": "Caminhada Vila de Nisa (CVN) 12 Km",
+      "date": "2026-11-15",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "14,00 €",
+          "after": "2026-10-23",
+          "until": "2026-10-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,50 €",
+          "after": "2026-10-26",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "17,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-08",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 300m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.5152954,
     "longitude": -7.6490125

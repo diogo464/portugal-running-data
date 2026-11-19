@@ -7,6 +7,28 @@
   "date_start": "2026-12-12",
   "date_end": "2026-12-12",
   "description": "A São Silvestre de Castelo de Paiva 2026 realiza-se no sábado, 12 de dezembro de 2026, com concentração e partida no emblemático Largo do Conde, na freguesia de Sobrado, concelho de Castelo de Paiva, distrito de Aveiro. A prova é coorganizada pelo Município de Castelo de Paiva, pelo Centro Sol Nascente, pela Associação Desportiva Aventuras do Paiva, pela ADC da C.J. Clarks e pelo GDC de Castelo de Paiva.\n\nO programa noturno apresenta duas vertentes: a prova competitiva de Corrida 10 km (com partida às 19h15) e a Caminhada 5 km de cariz lúdico (com início às 19h20). O circuito percorre as principais artérias iluminadas da vila, contando com cronometragem eletrónica por chip, abastecimento, t-shirt técnica oficial e prémios para os primeiros classificados gerais e por escalões.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre de Castelo de Paiva 2026?",
+      "answer": "O evento realiza-se no sábado, 12 de dezembro de 2026, com partida e chegada no Largo do Conde, em Sobrado, Castelo de Paiva."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "A Corrida de 10 km tem partida agendada para as 19h15, enquanto a Caminhada de 5 km arranca às 19h20."
+    },
+    {
+      "question": "Qual é o valor das inscrições?",
+      "answer": "A Corrida de 10 km tem o custo de 10,00 € (1ª fase até 6 de dezembro) e a Caminhada de 5 km tem o valor acessível de 5,00 €."
+    },
+    {
+      "question": "Quem são as entidades organizadoras da prova?",
+      "answer": "A prova é uma coorganização do Município de Castelo de Paiva com o Centro Sol Nascente, AD Aventuras do Paiva, ADC C.J. Clarks e GDC Castelo de Paiva."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial da prova?",
+      "answer": "O regulamento oficial completo em PDF está disponível para consulta e download na ligação dedicada nesta página."
+    }
+  ],
   "short_description": "A São Silvestre de Castelo de Paiva realiza-se a 12 de dezembro de 2026. Participa na corrida de 10 km ou caminhada de 5 km. Garante já o teu dorsal oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sao-silvestre-de-castelo-de-paiva.webp",
   "images": [
@@ -43,6 +65,42 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/sao-silvestre-de-castelo-de-paiva-2026/regulamento_pt_1790137285.pdf",
   "modified_at": "2026-11-11T07:42:56+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-12-12",
+      "time": "19:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10.00 €",
+          "until": "2026-12-06"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.00 €",
+          "until": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-12-12",
+      "time": "19:20",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "5.00 €",
+          "until": "2026-12-06"
+        },
+        {
+          "name": "Fase 2",
+          "price": "7.00 €",
+          "until": "2026-12-09"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.0410744,
     "longitude": -8.2712454

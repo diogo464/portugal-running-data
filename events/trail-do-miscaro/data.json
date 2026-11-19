@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O Trail do Míscaro 2026 (12ª edição) realiza-se no dia 15 de Novembro de 2026 (Domingo), com partida agendada para as 09:30 em Aguiar da Beira, distrito da Guarda. Este conceituado evento de trail running e caminhada na natureza celebra as paisagens beirãs e a rica tradição micológica da região.\n\nO programa desportivo apresenta as provas competitivas de Trail Longo (22 km) e Trail Curto (15 km), a par das vertentes recreativas de Mini Trail (10 km) e Caminhada (10 km). A organização disponibiliza cronometragem eletrónica, postos de abastecimento, segurança, almoço convívio incluído na inscrição para atletas e plantação de árvores autóctones.\n\nA realização está a cargo do Jornal +Aguiar da Beira (Pinto & Gonçalves – Mais Comunicação e Eventos, Lda.) e do Município de Aguiar da Beira, com o apoio de instituições locais para assegurar uma organização técnica exemplar e acolhedora.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail do Míscaro 2026?",
+      "answer": "O evento realiza-se no dia 15 de Novembro de 2026 (Domingo) com partida às 09:30 em Aguiar da Beira, no distrito da Guarda."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no Trail do Míscaro 2026?",
+      "answer": "O programa inclui o Trail Longo (22 km), o Trail Curto (15 km), o Mini Trail (10 km) e a Caminhada (10 km)."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial em https://acorrer.pt/eventos/trail-do-miscaro-2026."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "A coorganização está a cargo do Jornal +Aguiar da Beira e da Câmara Municipal de Aguiar da Beira."
+    },
+    {
+      "question": "O que inclui a inscrição e que serviços estão disponíveis?",
+      "answer": "A inscrição assegura dorsal oficial, seguro desportivo, abastecimentos no percurso e meta, apoio médico, lembrança de participação e almoço convívio para os atletas."
+    }
+  ],
   "short_description": "O Trail do Míscaro 2026 realiza-se a 15 de Novembro em Aguiar da Beira. Consulta percursos de 22 km, 15 km e 10 km, almoço e garante o teu dorsal oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-do-miscaro.webp",
   "images": [
@@ -41,6 +63,112 @@
   "results_url": "https://acorrer.pt/eventos/trail-do-miscaro-2026",
   "regulations_url": "https://assets.acorrer.pt/media/10044/6aba5b1a3f79b_Regulamento.pdf",
   "modified_at": "2026-11-12T06:19:04+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 22 km",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "16,00 €",
+          "until": "2026-10-04"
+        },
+        {
+          "name": "Fase 2",
+          "price": "18,00 €",
+          "after": "2026-10-05",
+          "until": "2026-10-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "20,00 €",
+          "after": "2026-10-31",
+          "until": "2026-11-09",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 15 km",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "14,00 €",
+          "until": "2026-10-04"
+        },
+        {
+          "name": "Fase 2",
+          "price": "16,00 €",
+          "after": "2026-10-05",
+          "until": "2026-10-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "18,00 €",
+          "after": "2026-10-31",
+          "until": "2026-11-09",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail 10 km",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10,00 €",
+          "until": "2026-10-04"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12,00 €",
+          "after": "2026-10-05",
+          "until": "2026-10-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "14,00 €",
+          "after": "2026-10-31",
+          "until": "2026-11-09",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "8,00 €",
+          "until": "2026-10-04"
+        },
+        {
+          "name": "Fase 2",
+          "price": "10,00 €",
+          "after": "2026-10-05",
+          "until": "2026-10-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "12,00 €",
+          "after": "2026-10-31",
+          "until": "2026-11-09",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.816453,
     "longitude": -7.5454104

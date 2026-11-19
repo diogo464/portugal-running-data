@@ -7,6 +7,28 @@
   "date_start": "2027-01-31",
   "date_end": "2027-01-31",
   "description": "A Corrida Fim da Europa 2027 (36ª edição) realiza-se no domingo, 31 de janeiro de 2027, ligando a histórica Volta do Duche, junto ao Palácio Nacional da Vila de Sintra, ao emblemático Cabo da Roca, o ponto mais ocidental do continente europeu, no distrito de Lisboa. Esta mítica prova de atletismo figura entre as mais belas e prestigiadas corridas de estrada do panorama internacional.\n\nO traçado desenvolve-se ao longo de aproximadamente 17 km em estrada asfaltada pelo coração do Parque Natural de Sintra-Cascais, desafiando os atletas com o perfil sinuoso e exigente da Serra de Sintra antes da descida panorâmica em direção à falésia atlântica do Cabo da Roca. O percurso cruza paisagens classificadas como Património Mundial da UNESCO, exigindo gestão criteriosa de esforço nas subidas iniciais e nos quilómetros finais junto ao oceano.\n\nO evento é organizado pela Câmara Municipal de Sintra em parceria técnica com a Podium Events, mantendo viva desde 1987 uma tradição desportiva de excelência que reúne milhares de corredores nacionais e estrangeiros onde a terra acaba e o mar começa.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida Fim da Europa 2027?",
+      "answer": "A 36ª edição realiza-se no domingo, 31 de janeiro de 2027, com partida na Volta do Duche (junto ao Palácio Nacional da Vila de Sintra) e meta instalada junto ao farol do Cabo da Roca, no concelho de Sintra."
+    },
+    {
+      "question": "Qual é a distância e a exigência técnica do percurso?",
+      "answer": "A prova tem uma distância aproximada de 17 km integralmente em asfalto através da Serra de Sintra e do Parque Natural de Sintra-Cascais, combinando um início em subida constante na serra com uma descida final acentuada até ao Cabo da Roca."
+    },
+    {
+      "question": "Qual é a idade mínima de participação na Corrida Fim da Europa?",
+      "answer": "Por se tratar de uma prova de fundo de 17 km com elevado grau de exigência física e altimétrica, a participação é destinada a atletas com idade igual ou superior a 18 anos."
+    },
+    {
+      "question": "Onde posso consultar o regulamento e formalizar a inscrição?",
+      "answer": "O registo de participantes e a consulta das normas regulamentares da 36ª edição realizam-se através da ligação oficial do evento e dos canais institucionais da Câmara Municipal de Sintra."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização da prova?",
+      "answer": "A Corrida Fim da Europa é organizada pela Câmara Municipal de Sintra em parceria técnica com a Podium Events."
+    }
+  ],
   "short_description": "A Corrida Fim da Europa 2027 realiza-se a 31 de janeiro ligando a Vila de Sintra ao Cabo da Roca num percurso mítico de 17 km. Consulta o guia oficial da prova!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-corrida-fim-da-europa-2027-v2.webp",
   "images": [
@@ -44,11 +66,7 @@
     {
       "name": "Corrida Fim da Europa – 17 km",
       "date": "2027-01-31",
-      "time": null,
-      "times": [
-        "10:00",
-        "10:15"
-      ],
+      "time": "10:00 e 10:15",
       "pricing": [
         {
           "name": "1ª Fase",
@@ -61,6 +79,9 @@
           "price": "23,00 €",
           "until": "2027-01-17"
         }
+      ],
+      "schedule_notes": [
+        "Limite: 3.000 vagas"
       ]
     }
   ],

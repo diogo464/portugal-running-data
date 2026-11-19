@@ -7,6 +7,28 @@
   "date_start": "2026-11-22",
   "date_end": "2026-11-22",
   "description": "O V Trail Veredas de Nexe 2026 realiza-se no domingo, 22 de novembro de 2026, na freguesia de Santa Bárbara de Nexe, no concelho e distrito de Faro, em pleno Barrocal algarvio.\n\nCom partida e chegada junto à Junta de Freguesia de Santa Bárbara de Nexe (Estrada da Relva 8, Poço de Mouro), os trilhos sobem pelas encostas da Serra de Monte Figo e do Cerro do Guilhim, oferecendo vistas panorâmicas sobre a Ria Formosa e o Oceano Atlântico, além de passarem pela histórica Igreja Matriz, moinhos de vento e pela Ermida de Santa Catarina dos Gorjões. O programa inclui Trail 35+ km (1200m D+), Trail Sprint 18+ km (650m D+), Mini Trail 10 km (300m D+), Caminhada 6 km (60m D+) e Trail Kids (1 km e 2 km).\n\nOrganizado pela Algarviana Team – Associação Cultural e Desportiva, com o apoio da Câmara Municipal de Faro e da Junta de Freguesia de Santa Bárbara de Nexe, o evento pontua para a Taça Alengarve e para os Circuitos Regionais da Associação de Atletismo do Algarve (AAAlgarve), atribuindo ainda pontos ITRA e qualificação UTMB Index. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o V Trail Veredas de Nexe 2026?",
+      "answer": "A 5ª edição realiza-se no domingo, 22 de novembro de 2026, com partida, chegada e secretariado no edifício da Junta de Freguesia de Santa Bárbara de Nexe (Estrada da Relva 8, Poço de Mouro), no concelho de Faro."
+    },
+    {
+      "question": "Quais são os horários de partida, distâncias e tempos limite?",
+      "answer": "No domingo, 22 de novembro: Trail 35+ km (1200m D+, limite 7h) parte às 08:00; Trail Sprint 18+ km (650m D+, limite 5h) às 08:30; Mini Trail 10 km (300m D+, limite 3h) às 09:00; Caminhada 6 km (60m D+, limite 2h) às 09:30; e Trail Kids (1 km e 2 km) às 12:15."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "As inscrições decorrem em 3 fases (até 17/09, até 31/10 e de 01/11 a 15/11/2026): Trail 35+ km (20 € / 25 € / 30 €, ou 17 € / 22 € / 27 € para filiados AAAlgarve), Trail Sprint 18+ km (15 € / 20 € / 25 €, ou 12 € / 17 € / 22 € para filiados), Mini Trail 10 km (10 € / 13 € / 18 €), Caminhada 6 km (6 € / 7 € / 9 €) e Trail Kids (2 € e 4 €). O almoço opcional custa 7 € para atletas."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido nas provas de trail?",
+      "answer": "Nas três distâncias competitivas (Trail 35+ km, Trail Sprint 18+ km e Mini Trail 10 km) é obrigatório passar pelo Controlo Zero e transportar reservatório de líquidos de pelo menos 1 litro, copo reutilizável, telemóvel operacional, apito, manta térmica e dorsal visível."
+    },
+    {
+      "question": "Quem organiza o evento e onde funcionam o secretariado e os banhos?",
+      "answer": "A organização pertence à Algarviana Team – Associação Cultural e Desportiva, com homologação da AAAlgarve. O secretariado funciona na Junta de Freguesia no sábado (21/11, das 14:00 às 20:00) e no domingo (22/11, das 06:30 às 09:15). Os banhos têm lugar no Polidesportivo de Santa Bárbara de Nexe (Rua João Baleizão)."
+    }
+  ],
   "short_description": "O V Trail Veredas de Nexe 2026 realiza-se a 22 de novembro em Santa Bárbara de Nexe, Faro. Provas de 35 km, 18 km, 10 km, Caminhada e Kids. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/trail-veredas-de-nexe-2026.webp",
   "images": [
@@ -43,6 +65,125 @@
   "results_url": null,
   "regulations_url": "https://crono.aaalgarve.org/uploads/ficheiros/eventos/bcceb63.pdf",
   "modified_at": "2026-11-11T07:40:32+00:00",
+  "subevents": [
+    {
+      "name": "Trail 35+ Km",
+      "date": "2026-11-22",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (03/09 a 17/09)",
+          "price": "20,00 €",
+          "until": "2026-09-17"
+        },
+        {
+          "name": "2ª Fase (18/09 a 31/10)",
+          "price": "25,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "3ª Fase (01/11 a 15/11)",
+          "price": "30,00 €",
+          "until": "2026-11-15"
+        }
+      ],
+      "schedule_notes": [
+        "1200m D+"
+      ]
+    },
+    {
+      "name": "Trail Sprint 18+ Km",
+      "date": "2026-11-22",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (03/09 a 17/09)",
+          "price": "15,00 €",
+          "until": "2026-09-17"
+        },
+        {
+          "name": "2ª Fase (18/09 a 31/10)",
+          "price": "20,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "3ª Fase (01/11 a 15/11)",
+          "price": "25,00 €",
+          "until": "2026-11-15"
+        }
+      ],
+      "schedule_notes": [
+        "650m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail 10 Km",
+      "date": "2026-11-22",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (03/09 a 17/09)",
+          "price": "10,00 €",
+          "until": "2026-09-17"
+        },
+        {
+          "name": "2ª Fase (18/09 a 31/10)",
+          "price": "13,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "3ª Fase (01/11 a 15/11)",
+          "price": "18,00 €",
+          "until": "2026-11-15"
+        }
+      ],
+      "schedule_notes": [
+        "300m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 6 Km",
+      "date": "2026-11-22",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (03/09 a 17/09)",
+          "price": "6,00 €",
+          "until": "2026-09-17"
+        },
+        {
+          "name": "2ª Fase (18/09 a 31/10)",
+          "price": "7,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "3ª Fase (01/11 a 15/11)",
+          "price": "9,00 €",
+          "until": "2026-11-15"
+        }
+      ],
+      "schedule_notes": [
+        "60m D+"
+      ]
+    },
+    {
+      "name": "Trail Kids (Sub10 1K e Sub12/14/16 2K)",
+      "date": "2026-11-22",
+      "time": "12:15",
+      "pricing": [
+        {
+          "name": "Trail Kids Curto Sub10 (1 km)",
+          "price": "2,00 €",
+          "until": "2026-11-15"
+        },
+        {
+          "name": "Trail Kids Longo Sub12/14/16 (2 km)",
+          "price": "4,00 €",
+          "until": "2026-11-15"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 37.1036155,
     "longitude": -7.959675099999999

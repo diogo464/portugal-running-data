@@ -7,6 +7,28 @@
   "date_start": "2026-11-29",
   "date_end": "2026-11-29",
   "description": "O Bonito Christmas Trail 2026 (2ª edição) realiza-se no dia 29 de novembro de 2026 (domingo), com centro logístico, partidas e chegadas no Pavilhão Municipal do Entroncamento, no concelho do Entroncamento, distrito de Santarém. Integrado no calendário competitivo do CTR – Circuito de Trail do Ribatejo e no Campeonato Regional de Santarém de Trail Sprint (Associação de Atletismo de Santarém), o evento alia a competição nos trilhos ribatejanos ao espírito festivo da quadra natalícia.\n\nO programa desportivo desenrola-se na envolvente natural do Parque Verde do Bonito e nas paisagens rurais da cidade ferroviária do Entroncamento, apresentando quatro opções ajustadas a diferentes níveis de preparação: o Trail de 25 km (cerca de 500m D+) e o Trail Curto de 16 km (cerca de 300m D+), ambos com partida conjunta às 09:00, seguidos às 09:30 pelo Mini Trail de 12 km a correr e pela Caminhada de 12 km (ambos com cerca de 200m D+).\n\nOrganizada pelo CLAC – Clube de Lazer, Aventura e Competição do Entroncamento, a prova assegura cronometragem eletrónica por chip, abastecimentos líquidos e sólidos, buff oficial alusivo ao evento, prémio finisher para todos os participantes, balneários para banhos e possibilidade de alojamento em regime de solo duro no Pavilhão Municipal do Entroncamento na véspera da competição. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data e os horários de partida do Bonito Christmas Trail 2026?",
+      "answer": "O Bonito Christmas Trail 2026 realiza-se no domingo, 29 de novembro de 2026, com partidas e chegadas no Pavilhão Municipal do Entroncamento (Rua Júlio Dinis). O Trail 25 km e o Trail Curto 16 km partem às 09:00, enquanto o Mini Trail 12 km e a Caminhada 12 km partem às 09:30."
+    },
+    {
+      "question": "Quais são as distâncias, altimetrias e circuitos oficiais da prova?",
+      "answer": "O evento inclui o Trail de 25 km (500m D+, pontuável para o Circuito de Trail do CTR – Circuito de Trail do Ribatejo), o Trail Curto de 16 km (300m D+, pontuável para o Circuito de Trail Curto do CTR e Campeonato Regional de Santarém de Trail Sprint da AA Santarém) e os 12 km a Correr (Mini Trail) ou a Caminhar (200m D+)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição do Bonito Christmas Trail 2026?",
+      "answer": "As inscrições decorrem em 3 fases (15 a 31 de agosto; 1 de setembro a 31 de outubro; e 1 a 15 de novembro de 2026): o Trail 25 km custa 17,00 € / 20,00 € / 23,00 €; o Trail Curto 16 km custa 15,00 € / 18,00 € / 20,00 €; e o Mini Trail 12 km e a Caminhada 12 km custam 12,00 € / 14,00 € / 15,00 €. Há opção de almoço convívio por 8,00 €."
+    },
+    {
+      "question": "Onde funciona o secretariado e que serviços estão incluídos na inscrição?",
+      "answer": "O secretariado funciona no Pavilhão Municipal do Entroncamento no sábado, 28 de novembro (17:00 às 20:00, com receção para solo duro), e no domingo, 29 de novembro (07:00 às 08:30). A inscrição inclui peitoral personalizado, buff alusivo à prova, prémio finisher, abastecimentos, seguro desportivo e banhos nos balneários do pavilhão."
+    },
+    {
+      "question": "Qual é o material obrigatório exigido aos participantes?",
+      "answer": "Por motivos de segurança e auto-suficiência (a organização não fornece copos descartáveis nos postos de abastecimento), é obrigatório transportar dorsal visível, telemóvel operacional, sistema próprio de hidratação/água (porta-bidon, camelbak ou copo), manta térmica e apito."
+    }
+  ],
   "short_description": "O Bonito Christmas Trail 2026 realiza-se a 29 de novembro no Entroncamento. Provas de Trail 25 km, 16 km, Mini Trail e Caminhada 12 km. Inscreve-te já aqui!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-bonito-christmas-trail.webp",
   "images": [
@@ -41,6 +63,139 @@
   "results_url": null,
   "regulations_url": "https://www.queroir.pt/ficheiros/2021/regulamento_bonito_christmas_trail_2026.pdf",
   "modified_at": "2026-11-11T07:40:58+00:00",
+  "subevents": [
+    {
+      "name": "Trail 25K (Circuito CTR Ribatejo)",
+      "date": "2026-11-29",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "17.00 €",
+          "after": "2026-08-15",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "20.00 €",
+          "after": "2026-09-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "23.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 500m D+",
+        "💧 Abastecimentos: 3 PA’s (2 no percurso + 1 na meta)",
+        "🎒 Material Obrigatório: Dorsal visível, telemóvel operacional, reservatório de água, manta térmica e apito"
+      ]
+    },
+    {
+      "name": "Trail Curto 16K (CTR & Camp. Regional Trail Sprint)",
+      "date": "2026-11-29",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "15.00 €",
+          "after": "2026-08-15",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "18.00 €",
+          "after": "2026-09-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "20.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 300m D+",
+        "💧 Abastecimentos: 2 PA’s (1 no percurso + 1 na meta)",
+        "🎒 Material Obrigatório: Dorsal visível, telemóvel operacional, reservatório de água, manta térmica e apito"
+      ]
+    },
+    {
+      "name": "Mini Trail 12K (12 km a Correr)",
+      "date": "2026-11-29",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "after": "2026-08-15",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "14.00 €",
+          "after": "2026-09-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "15.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 200m D+",
+        "💧 Abastecimentos: 2 PA’s (1 no percurso + 1 na meta)",
+        "🎒 Material Obrigatório: Dorsal visível, telemóvel operacional, reservatório de água, manta térmica e apito"
+      ]
+    },
+    {
+      "name": "Caminhada 12K",
+      "date": "2026-11-29",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "after": "2026-08-15",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "14.00 €",
+          "after": "2026-09-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "15.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 200m D+",
+        "💧 Abastecimentos: 2 PA’s (1 no percurso + 1 na meta)"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.470606,
     "longitude": -8.4678788

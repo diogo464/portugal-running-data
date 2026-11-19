@@ -7,6 +7,28 @@
   "date_start": "2026-12-11",
   "date_end": "2026-12-11",
   "description": "A I Caminhada de São Silvestre 2026 realiza-se na sexta-feira, 11 de dezembro de 2026, com partida noturna agendada para as 20h30 junto à sede da Associação Recreativa do Carvalhal de Turquel, na freguesia de Turquel, concelho de Alcobaça, distrito de Leiria. O evento convida a comunidade a celebrar a época festiva num ambiente de desporto e convívio, estando limitado a 300 vagas.\n\nO percurso tem uma distância aproximada de 7 km, percorrendo caminhos rurais e urbanos da região do Carvalhal de Turquel. Por se tratar de uma atividade noturna, é obrigatória a utilização da lanterna de cabeça fornecida no kit de participante (ou equipamento de iluminação equivalente).\n\nA organização está a cargo da Associação Recreativa do Carvalhal de Turquel (ARCT), com o apoio institucional da Junta de Freguesia de Turquel. A inscrição tem o valor fixo de 7,00 € e inclui a oferta de uma lanterna de cabeça, seguro de responsabilidade civil e sopa quente servida no convívio final.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realiza a I Caminhada de São Silvestre 2026?",
+      "answer": "A I Caminhada de São Silvestre realiza-se na sexta-feira, 11 de dezembro de 2026, com concentração e partida oficial às 20h30 junto à sede da Associação Recreativa do Carvalhal de Turquel, em Turquel, concelho de Alcobaça (distrito de Leiria)."
+    },
+    {
+      "question": "Qual é a distância e a tipologia do percurso?",
+      "answer": "A caminhada tem uma extensão aproximada de 7 km em regime não competitivo, percorrendo caminhos rurais e urbanos da zona do Carvalhal de Turquel."
+    },
+    {
+      "question": "Qual é o preço de inscrição e o que está incluído?",
+      "answer": "A inscrição tem um custo fixo de 7,00 € por participante (limitada a 300 vagas) e inclui a oferta de uma lanterna de cabeça, seguro de responsabilidade civil e acesso a sopa quente servida no final da caminhada."
+    },
+    {
+      "question": "Que equipamento é obrigatório para participar na caminhada noturna?",
+      "answer": "Por se realizar em horário noturno (20h30), é obrigatório o uso da lanterna de cabeça fornecida no kit de inscrição ou equipamento de iluminação equivalente, recomendando-se vestuário adequado ao frio e calçado confortável."
+    },
+    {
+      "question": "Quem organiza a I Caminhada de São Silvestre de Turquel?",
+      "answer": "O evento é organizado pela Associação Recreativa do Carvalhal de Turquel, contando com o apoio da Junta de Freguesia de Turquel."
+    }
+  ],
   "short_description": "A I Caminhada de São Silvestre 2026 realiza-se a 11 de dezembro às 20h30 em Carvalhal de Turquel, Alcobaça. Percurso noturno de 7 km. Inscrições abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-caminhada-de-sao-silvestre.webp",
   "images": [
@@ -37,6 +59,21 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/uc?export=download&id=1ZupjABS9TN0IG2cHqxkK38x-IOkO6Hrk",
   "modified_at": "2026-11-11T07:42:21+00:00",
+  "subevents": [
+    {
+      "name": "I Caminhada Noturna de São Silvestre (7 km)",
+      "date": "2026-12-11",
+      "time": "20:30",
+      "pricing": [
+        {
+          "name": "Inscrição Geral (limite de 300 participantes)",
+          "price": "7,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.5118642,
     "longitude": -8.9941868

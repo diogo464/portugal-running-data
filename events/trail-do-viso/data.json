@@ -1,0 +1,105 @@
+{
+  "id": 67416,
+  "slug": "trail-do-viso",
+  "url": "https://www.portugalrunning.com/eventos/trail-do-viso/",
+  "title": "Trail do Viso 2026",
+  "date": "2026-10-25",
+  "date_start": "2026-10-25",
+  "date_end": null,
+  "description": "O Trail do Viso 2026 realiza-se no dia 25 de outubro de 2026 em Guisande, no concelho de Santa Maria da Feira, distrito de Aveiro. Organizado pela Associação Guisande Futebol Clube com o apoio do município e da Run4Feira, o evento convida os apaixonados pelo trail e natureza a partir da emblemática Capela do Viso para descobrir os mais belos trilhos e caminhos rurais da região.\n\nCom partida às 09h00 para o competitivo Trail de 16 km e às 09h15 para a recreativa Caminhada de 8 km, a iniciativa assegura cronometragem eletrónica por chip no trail, abastecimentos completos, seguro desportivo, t-shirt técnica oficial, medalha de finalista e balneários com duches quentes no Campo de Jogos Oliveira e Santos.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail do Viso 2026?",
+      "answer": "O evento realiza-se no domingo, 25 de outubro de 2026, com partida e chegada na Capela do Viso, em Guisande, concelho de Santa Maria da Feira (distrito de Aveiro)."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida disponíveis?",
+      "answer": "O programa inclui o Trail de 16 km com partida às 09:00 e a Caminhada de 8 km com início às 09:15."
+    },
+    {
+      "question": "Quais são os prazos e valores de inscrição no Trail do Viso 2026?",
+      "answer": "As inscrições decorrem online até 21 de outubro de 2026. O Trail situa-se entre 10,00 € e 13,00 €, enquanto a Caminhada varia entre 8,00 € e 10,00 € conforme a fase de inscrição."
+    },
+    {
+      "question": "Onde é efetuada a entrega dos kits de participante e dorsais?",
+      "answer": "O levantamento dos dorsais e kit de participação decorre no Centro Social S. Mamede de Guisande (Rua Nossa Senhora da Boa Fortuna)."
+    },
+    {
+      "question": "O evento disponibiliza balneários e banhos para os atletas?",
+      "answer": "Sim, os balneários e banhos estarão disponíveis no Campo de Jogos Oliveira e Santos (Rua Guisande Futebol Clube)."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail do Viso 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-do-viso-2.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-do-viso-2.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Guisande Futebol Clube",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Santa Maria da Feira, Aveiro",
+    "street_address": null,
+    "locality": "Santa Maria da Feira",
+    "region": "Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/trail-do-viso-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/trail-do-viso-2026",
+  "regulations_url": "https://s3.lap2go.com/events/2026/trail-do-viso/Regulamento-trail-do-viso-2026-min.pdf",
+  "modified_at": "2026-10-26T09:16:17+00:00",
+  "subevents": [
+    {
+      "name": "Trail 16 km",
+      "date": "2026-10-25",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10.00 €",
+          "until": "2026-09-27"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13.00 €",
+          "until": "2026-10-21"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 8 km",
+      "date": "2026-10-25",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "8.00 €",
+          "until": "2026-09-27"
+        },
+        {
+          "name": "Fase 2",
+          "price": "10.00 €",
+          "until": "2026-10-21"
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 40.9257594,
+    "longitude": -8.5478589
+  }
+}

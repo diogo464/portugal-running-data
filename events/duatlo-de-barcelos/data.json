@@ -7,6 +7,28 @@
   "date_start": "2027-01-24",
   "date_end": "2027-01-24",
   "description": "O Duatlo de Barcelos 2027 (2ª edição) realiza-se no domingo, dia 24 de janeiro de 2027, com partida e chegada na Rua de Olivença, em Barcelos (distrito de Braga), e início oficial marcado para as 10:00. Integrado no Desafio Norte de Triatlo e limitado a 500 participantes, este Duatlo Sprint permite competir a solo ou em estafetas (duplas masculinas, femininas e mistas).\n\nO desafio na emblemática Cidade do Galo e Cidade Criativa da UNESCO em Artesanato divide-se em três segmentos: um 1º segmento de 5 km de corrida (1 volta pela Rua de Olivença, Circular de Barcelos e Avenida João Duarte), seguido de 20 km de ciclismo de estrada (4 voltas de 5 km na Rua Pedro Álvares Cabral e Circular de Barcelos, com drafting permitido) e um 3º segmento final de 2,5 km de corrida até à meta na Rua de Olivença. Podes calcular os teus ritmos de corrida na nossa Calculadora de Pace e explorar mais provas de Corridas 5 km ou o calendário de corridas em Braga.\n\nOrganizado pela Fundista – Agência de Marketing Desportivo com o apoio do Município de Barcelos, o evento dispõe de parque de transição na Rua Pedro Álvares Cabral, cronometragem por chip, abastecimentos líquidos nos segmentos de atletismo e final líquido e sólido na meta, premiando os três primeiros de cada escalão (incluindo Paratletas e estafetas) e as três melhores equipas.",
+  "faq": [
+    {
+      "question": "Qual é a data, hora de partida e programa do Duatlo de Barcelos 2027?",
+      "answer": "O Duatlo de Barcelos 2027 realiza-se no domingo, dia 24 de janeiro de 2027, na Rua de Olivença, em Barcelos. O secretariado abre às 07:30 e fecha às 09:30; o parque de transição (na Rua Pedro Álvares Cabral) abre às 08:00 e encerra às 09:40; a partida oficial (Solo e Duplas) dá-se às 10:00 e a entrega de prémios está prevista para as 12:00."
+    },
+    {
+      "question": "Quais são as distâncias e os 3 segmentos do Duatlo Sprint de Barcelos?",
+      "answer": "A prova disputa-se na distância Sprint (tempo limite de 2 horas): 1º segmento de 5 km de corrida (1 volta), 2º segmento de 20 km de ciclismo de estrada (4 voltas de 5 km na Circular de Barcelos e Rua Pedro Álvares Cabral, com drafting permitido) e 3º segmento de 2,5 km de corrida até à meta na Rua de Olivença."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para Solo e Duplas?",
+      "answer": "As inscrições estão limitadas a 500 participantes (idade mínima de 16 anos) e dividem-se em duas fases: até 10 de janeiro de 2027 custam 20,00 € a Solo e 25,00 € por Dupla (12,50 € por atleta); de 11 a 17 de janeiro de 2027 custam 30,00 € a Solo e 35,00 € por Dupla (17,50 € por atleta). Inclui t-shirt, seguro, cronometragem e abastecimentos."
+    },
+    {
+      "question": "Que tipos de bicicleta são permitidos no segmento de ciclismo?",
+      "answer": "Apenas são permitidas bicicletas de estrada convencionais e uso obrigatório de capacete rígido afivelado. Não são permitidas bicicletas de contrarrelógio (‘cabras’), bicicletas de BTT nem extensores que ultrapassem as manetes."
+    },
+    {
+      "question": "Quem organiza o Duatlo de Barcelos 2027 e como funcionam as estafetas?",
+      "answer": "O evento é organizado pela Fundista – Agência de Marketing Desportivo com o apoio do Município de Barcelos. Nas Duplas (Masculinas, Femininas ou Mistas), 2 atletas dividem livremente os 3 segmentos, efetuando a passagem do testemunho (dorsal) exclusivamente na zona definida no parque de transição."
+    }
+  ],
   "short_description": "O Duatlo de Barcelos 2027 realiza-se a 24 de janeiro em Barcelos. Desafio Sprint com 5 km de corrida, 20 km de ciclismo e 2,5 km. Consulta o guia e alinha!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-duatlo-de-barcelos-1.webp",
   "images": [
@@ -39,6 +61,46 @@
   "results_url": null,
   "regulations_url": "https://sinctime.com/storage/files/eventos/f057/60c2/d4d6/481b/b3b9/2e67/68b4/33f3.pdf",
   "modified_at": "2026-11-11T07:45:52+00:00",
+  "subevents": [
+    {
+      "name": "Duatlo Sprint – Solo",
+      "date": "2027-01-24",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "20.00 €",
+          "until": "2027-01-10"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "30.00 €",
+          "after": "2027-01-11",
+          "until": "2027-01-17",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Duatlo Sprint – Duplas (Estafetas)",
+      "date": "2027-01-24",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (Dupla)",
+          "price": "25.00 € (até 10/01/2027 (12.50 €/atleta))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (Dupla)",
+          "price": "35.00 € (11/01 a 17/01/2027 (17.50 €/atleta))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.5396614,
     "longitude": -8.6122755

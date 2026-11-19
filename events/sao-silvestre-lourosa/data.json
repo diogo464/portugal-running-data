@@ -7,6 +7,28 @@
   "date_start": "2026-12-19",
   "date_end": "2026-12-19",
   "description": "A São Silvestre de Lourosa 2026 (4ª edição) realiza-se no dia 19 de dezembro de 2026 (sábado), com partida agendada a partir das 15h00 no centro da cidade de Lourosa, concelho de Santa Maria da Feira, distrito de Aveiro. O evento convida toda a comunidade atlética a celebrar o encerramento do ano desportivo num ambiente festivo.\n\nO programa desportivo integra a corrida jovem Kids Race às 15h00, a competitiva Corrida de 10 km e a Corrida de 5 km Sub-18 com partida às 18h00, e a Caminhada de 5 km às 18h10. O percurso urbano é rápido e fluido, ideal para a obtenção de recordes pessoais ou participação em família.\n\nPromovida pela associação Lourosa em Movimento em parceria com as autarquias locais, a prova oferece cronometragem eletrónica com chip, abastecimentos regulares, segurança no percurso e a medalha oficial de finalista para todos os participantes que cruzem a meta.",
+  "faq": [
+    {
+      "question": "Quando se realiza a São Silvestre de Lourosa 2026?",
+      "answer": "O evento realiza-se no sábado, 19 de dezembro de 2026, com o programa de provas a iniciar-se às 15h00."
+    },
+    {
+      "question": "Onde decorre a partida e chegada das provas?",
+      "answer": "As provas têm como centro nevrálgico o centro da cidade de Lourosa, no concelho de Santa Maria da Feira."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O evento disponibiliza a Corrida de 10 km, a Corrida de 5 km para escalões juvenis, a Caminhada de 5 km e a Kids Race."
+    },
+    {
+      "question": "Qual é a duração máxima permitida para o percurso?",
+      "answer": "A prova dispõe de um tempo limite oficial de 2 horas a contar da partida."
+    },
+    {
+      "question": "Onde posso consultar o regulamento e formalizar a inscrição?",
+      "answer": "As inscrições oficiais e o regulamento encontram-se disponíveis através do portal oficial do evento."
+    }
+  ],
   "short_description": "A São Silvestre de Lourosa 2026 realiza-se a 19 de dezembro em Santa Maria da Feira. Consulta percursos de 10k e 5k, horários e inscrições oficiais abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sao-silvestre-lourosa.webp",
   "images": [
@@ -46,6 +68,65 @@
   "results_url": null,
   "regulations_url": "https://lap2go.com/pt/event/ss-lourosa-2026",
   "modified_at": "2026-11-11T07:44:23+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 Km",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11.00 €",
+          "until": "2026-10-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "14.00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "Fase 3",
+          "price": "17.00 €",
+          "until": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "name": "Corrida 5 Km Sub 18",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "Gratuito (até 14/12 (Juvenis))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 Km",
+      "date": "2026-12-19",
+      "time": "18:10",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "6.50 €",
+          "until": "2026-10-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "8.50 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "Fase 3",
+          "price": "10.00 €",
+          "until": "2026-12-14"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.9886399,
     "longitude": -8.5453131

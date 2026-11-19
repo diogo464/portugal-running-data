@@ -7,6 +7,16 @@
   "date_start": "2026-10-11",
   "date_end": "2026-10-11",
   "description": null,
+  "faq": [
+    {
+      "question": "Qual é a data e o horário de partida do Meia Maratona Lisboa 2026 – Ponte Vasco da Gama?",
+      "answer": "A prova realiza-se no dia 11 de Outubro de 2026, com início agendado para as 00:00."
+    },
+    {
+      "question": "Onde se realiza o Meia Maratona Lisboa 2026 – Ponte Vasco da Gama?",
+      "answer": "O evento tem como centro nevrálgico a localidade de Lisboa."
+    }
+  ],
   "short_description": "Consulta já os resultados da Meia Maratona Lisboa – Ponte Vasco da Gama 2026: pódios masculinos e femininos, tempos dos 7.862 atletas e classificações!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-lisboa-ponte-vasco-da-gama-2.webp",
   "images": [
@@ -40,6 +50,21 @@
   "results_url": "https://www.portugalrunning.com/resultados-meia-maratona-lisboa-ponte-vasco-da-gama-2026/",
   "regulations_url": null,
   "modified_at": "2026-11-10T22:59:57+00:00",
+  "subevents": [],
+  "source_offers": {
+    "source": "json-ld",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Hyundai Meia Maratona de Lisboa",
+        "price": "73.00",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://maratonaclubedeportugal.com/prova/hyundai-meia-maratona-2026/",
+        "validFrom": "2026-01-01"
+      }
+    ]
+  },
   "coordinates": {
     "latitude": 38.7222524,
     "longitude": -9.1393366

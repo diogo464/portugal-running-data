@@ -1,0 +1,116 @@
+{
+  "id": 66734,
+  "slug": "vila-wild-trail",
+  "url": "https://www.portugalrunning.com/eventos/vila-wild-trail/",
+  "title": "Vila Wild Trail 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "O Vila Wild Trail 2026 realiza-se no dia 4 de Outubro de 2026 (Domingo), com centro nevrálgico, partida e meta instalados no imponente Castelo de Vilar Maior, no concelho do Sabugal, distrito da Guarda. Organizado pela Associação Muralhas de Vilar Maior, com o apoio da Câmara Municipal do Sabugal e da Rewilding Portugal, o evento convida os atletas a explorar os cenários rurais e a paisagem selvagem raiana.\n\nPodes optar entre quatro distâncias com partidas desfasadas na manhã desportiva: o exigente Trail Longo de 24 km (partida às 09:00), o dinâmico Trail Curto de 14 km (partida às 09:10), o acessível Mini Trail de 9 km cronometrado (partida às 09:20) ou a Caminhada de 9 km (partida às 09:30). A organização dinamiza também o Trail das Crianças para participantes dos 3 aos 8 anos.\n\nOs participantes têm direito a abastecimentos líquidos e sólidos, reforço final, dorsal oficial com chip, t-shirt técnica comemorativa, medalha finisher e balneários para duches na aldeia histórica.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Vila Wild Trail 2026?",
+      "answer": "O evento realiza-se no domingo, 4 de outubro de 2026, com partida e chegada no emblemático Castelo de Vilar Maior, concelho do Sabugal, distrito da Guarda."
+    },
+    {
+      "question": "Quais são as distâncias e os horários de partida?",
+      "answer": "O programa inclui o Trail Longo de 24 km às 09:00, o Trail Curto de 14 km às 09:10, o Mini Trail de 9 km às 09:20 e a Caminhada de 9 km às 09:30."
+    },
+    {
+      "question": "Qual é a data limite para inscrição e pagamento?",
+      "answer": "As inscrições e respetivos pagamentos devem ser efetuados até às 23:59 de terça-feira, 29 de setembro de 2026, através da plataforma Acorrer."
+    },
+    {
+      "question": "Há prova para os escalões infantis?",
+      "answer": "Sim, a organização promove o Trail das Crianças para crianças dos 3 aos 8 anos, monitorizado e integrado na manhã do evento."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial da prova?",
+      "answer": "O regulamento oficial detalhado pode ser consultado diretamente na plataforma oficial de inscrições em https://assets.acorrer.pt/media/9902/6a99859b20715_Regulamento.pdf."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Vila Wild Trail 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-vila-wild-trail-2.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-vila-wild-trail-2.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Muralhas de Vilar Maior e Município do Sabugal",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Sabugal, Guarda",
+    "street_address": null,
+    "locality": "Sabugal",
+    "region": "Guarda",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/vila-wild-trail",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/vila-wild-trail",
+  "regulations_url": "https://assets.acorrer.pt/media/9902/6a99859b20715_Regulamento.pdf",
+  "modified_at": "2026-10-19T11:10:27+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo",
+      "date": "2026-10-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "16.00 €",
+          "until": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto",
+      "date": "2026-10-04",
+      "time": "09:10",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "16.00 €",
+          "until": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail",
+      "date": "2026-10-04",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "14.00 €",
+          "until": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-10-04",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "12.00 €",
+          "until": "2026-09-29"
+        }
+      ]
+    }
+  ]
+}

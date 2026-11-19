@@ -7,6 +7,28 @@
   "date_start": "2027-03-21",
   "date_end": "2027-03-21",
   "description": "A Meia Maratona de Nova Iorque 2027 (oficialmente denominada United Airlines NYC Half) realiza-se no domingo, 21 de março de 2027, com primeira partida por vagas às 07:00, na cidade de Nova Iorque, nos Estados Unidos da América. Esta prova emblemática de corrida de estrada de 21,1 km (13,1 milhas) liga dois distritos históricos da metrópole nova-iorquina — Brooklyn e Manhattan — e inclui a tradicional feira do corredor (United Airlines NYC Half Expo Presented by New Balance) para levantamento do dorsal durante a semana antecedente.\n\nO percurso parte de Brooklyn, nas imediações do Prospect Park, atravessa o East River até Manhattan, percorre a via rápida FDR Drive, cruza em pleno coração de Times Square — uma das raras ocasiões do ano em que esta artéria fica totalmente reservada aos corredores — e termina no interior do icónico Central Park. Se vais preparar este objetivo internacional de 21,1 km, trabalha com o nosso treinador de corrida online, segue um plano de treino de meia maratona ajustado ao teu ritmo na tabela de paces de meia maratona e consulta outras provas no calendário de meias maratonas.\n\nA organização oficial pertence aos New York Road Runners (NYRR), a mesma instituição responsável pela TCS New York City Marathon. Após o período de candidaturas ao sorteio geral (21 de outubro a 11 de novembro de 2026, com sorteio em três bolsas independentes — área metropolitana de Nova Iorque, nacional EUA e internacional — no dia 18 de novembro de 2026), os atletas portugueses e internacionais sem dorsal sorteado podem garantir participação através dos Operadores Turísticos Internacionais Oficiais (ITO) ou dos programas solidários oficiais da NYRR, como o Team for Kids e o NYRR Team for Climate.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Meia Maratona de Nova Iorque 2027 e a que horas é a partida?",
+      "answer": "A edição de 2027 da United Airlines NYC Half realiza-se no domingo, 21 de março de 2027, com início das partidas por vagas (Wave Starts) às 07:00 da manhã."
+    },
+    {
+      "question": "Como funciona o sorteio e como garantir dorsal internacional para 2027?",
+      "answer": "As candidaturas ao sorteio geral (Non-Guaranteed Entry Drawing, com bolsa específica para residentes fora dos EUA) decorreram de 21 de outubro a 11 de novembro de 2026, com sorteio oficial marcado para 18 de novembro de 2026. Após essa data, é possível obter dorsal garantido através de pacotes de viagem dos Operadores Turísticos Internacionais Oficiais (ITOs) ou através dos parceiros solidários oficiais da NYRR (incluindo Team for Kids)."
+    },
+    {
+      "question": "Qual é o preço da inscrição na United Airlines NYC Half 2027?",
+      "answer": "No portal oficial de registo da NYRR (events.nyrr.org), as taxas de inscrição situam-se até $169,20 USD consoante o escalão e estatuto de membro NYRR; nos pacotes de operadores turísticos internacionais ou dorsais solidários aplicam-se as condições específicas de cada operador ou instituição."
+    },
+    {
+      "question": "Por onde passa o percurso da Meia Maratona de Nova Iorque?",
+      "answer": "O traçado de 21,1 km (13,1 milhas) arranca em Brooklyn junto ao Prospect Park, atravessa a ponte sobre o East River em direção a Manhattan, segue pela FDR Drive, atravessa Times Square sem trânsito automóvel e corta a meta no Central Park."
+    },
+    {
+      "question": "Quem organiza a Meia Maratona de Nova Iorque e onde é o levantamento do dorsal?",
+      "answer": "A prova é organizada pelos New York Road Runners (NYRR). O levantamento presencial do dorsal e equipamento oficial decorre durante a semana da corrida na United Airlines NYC Half Expo Presented by New Balance, em Nova Iorque."
+    }
+  ],
   "short_description": "A Meia Maratona de Nova Iorque 2027 (United Airlines NYC Half) realiza-se a 21 de março: 21,1 km de Brooklyn ao Central Park. Consulta sorteio e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-de-nova-iorque-2027.webp",
   "images": [
@@ -40,6 +62,27 @@
   "results_url": null,
   "regulations_url": "https://www.nyrr.org/run/united-airlines-nyc-half",
   "modified_at": "2026-11-14T07:30:28+00:00",
+  "subevents": [
+    {
+      "name": "United Airlines NYC Half (21,1 km)",
+      "date": "2027-03-21",
+      "time": "07:00",
+      "pricing": [
+        {
+          "name": "Reclamação de Dorsal Garantido (4 Out of 6 / Diferimento / Tempos)",
+          "price": "Até $169,20 USD",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Candidatura ao Sorteio Geral (Pool Internacional incluído)",
+          "price": "Até $169,20 USD",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.7825547,
     "longitude": -73.9655834

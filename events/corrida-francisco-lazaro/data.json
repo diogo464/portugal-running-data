@@ -7,6 +7,28 @@
   "date_start": "2027-04-10",
   "date_end": "2027-04-10",
   "description": "A Corrida Francisco Lázaro Bairro de Benfica 2027 regressa na tarde de sábado, 10 de Abril de 2027, com partida na Rua General Morais Sarmento e chegada em ambiente de festa (Sunset e After Party) no Campo do Clube Futebol Benfica, em Benfica, Lisboa. O evento presta tributo ao lendário maratonista olímpico português de Estocolmo 1912, unindo as artérias emblemáticas do bairro ao ar puro do Parque Florestal de Monsanto.\n\nO programa desportivo arranca às 17:00 com a Kids Race de 500 m (até aos 12 anos), seguindo-se a Corrida de 10 km às 17:30 e, às 17:35, a Mini-Corrida cronometrada de 6 km e a Caminhada / Cãominhada de 6 km. Afina o teu ritmo alvo na nossa calculadora de ritmo de corrida, consulta os planos de treino para 10 km e explora mais corridas em Lisboa.\n\nA prova é uma organização conjunta do Clube Futebol Benfica e da Junta de Freguesia de Benfica, assegurando t-shirt técnica, medalha de finalista, serviço de bengaleiro e abastecimentos líquidos e sólidos. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas se realiza a Corrida Francisco Lázaro Bairro de Benfica 2027?",
+      "answer": "O evento realiza-se na tarde de sábado, 10 de abril de 2027, com partida na Rua General Morais Sarmento e chegada no Campo do Clube Futebol Benfica (Lisboa), seguida de Sunset e After Party. A Kids Race 500 m parte às 17:00, a Corrida 10 km às 17:30 e a Mini-Corrida 6 km e Caminhada/Cãominhada 6 km às 17:35."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para 2027?",
+      "answer": "Até 1 de março: 11,00 € (10 km), 9,00 € (Mini-Corrida 6 km) e 8,00 € (Caminhada 6 km). Até 29 de março: 13,00 €, 12,00 € e 11,00 €. Até 7 de abril: 15,00 €, 14,00 € e 13,00 €. A Kids Race custa 5,00 € até 7 de abril. Existem ainda inscrições presenciais de última hora no secretariado (20,00 €, 18,00 €, 17,00 € e 8,00 €)."
+    },
+    {
+      "question": "Onde e quando posso levantar o kit de participante?",
+      "answer": "O levantamento do kit decorre na sexta-feira, 9 de abril, das 10:00 às 18:30 (nas instalações da entidade cronometradora), e no sábado da prova, 10 de abril, das 14:30 às 16:30, nas instalações do Clube Futebol Benfica, mediante apresentação de documento de identificação e número de dorsal."
+    },
+    {
+      "question": "Como é o percurso e que idades mínimas são exigidas?",
+      "answer": "Os percursos de 10 km e 6 km combinam ruas emblemáticas de Benfica (Av. Gomes Pereira, Rua da Venezuela, Calhariz de Benfica) com as estradas florestais de Monsanto (Estrada de Monsanto e Estrada do Outeiro). As corridas de 10 km e 6 km destinam-se a maiores de 18 anos, a Caminhada/Cãominhada é aberta a todas as idades e a Kids Race a crianças até aos 12 anos."
+    },
+    {
+      "question": "O que está incluído no kit de atleta e que serviços de apoio existem?",
+      "answer": "O kit inclui dorsal (com chip eletrónico na Corrida 10 km e Mini-Corrida 6 km), t-shirt técnica, medalha de finalista e seguro desportivo. Há serviço de bengaleiro na partida (apenas sacos fechados) e abastecimentos líquidos aos 5 km (nos 10 km) e líquido/sólido na meta."
+    }
+  ],
   "short_description": "A Corrida Francisco Lázaro Bairro de Benfica 2027 realiza-se a 10 de abril em Lisboa e Monsanto. Corridas 10 km e 6 km, Caminhada e Kids. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-corrida-francisco-lazaro-2027-1.webp",
   "images": [
@@ -45,6 +67,110 @@
   "results_url": null,
   "regulations_url": "https://xistarca.pt/eventos/corrida-francisco-lazaro-bairro-de-benfica-2027",
   "modified_at": "2026-11-12T14:04:41+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-04-10",
+      "time": "17:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "11,00 €",
+          "until": "2027-03-01"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13,00 €",
+          "until": "2027-03-29"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "15,00 €",
+          "until": "2027-04-07"
+        },
+        {
+          "name": "Última Hora",
+          "price": "20,00 € (presencial no secretariado (09 e 10 de abril))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini-Corrida 6 km",
+      "date": "2027-04-10",
+      "time": "17:35",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "9,00 €",
+          "until": "2027-03-01"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12,00 €",
+          "until": "2027-03-29"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "14,00 €",
+          "until": "2027-04-07"
+        },
+        {
+          "name": "Última Hora",
+          "price": "18,00 € (presencial no secretariado (09 e 10 de abril))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada / Cãominhada 6 km",
+      "date": "2027-04-10",
+      "time": "17:35",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8,00 €",
+          "until": "2027-03-01"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "11,00 €",
+          "until": "2027-03-29"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "13,00 €",
+          "until": "2027-04-07"
+        },
+        {
+          "name": "Última Hora",
+          "price": "17,00 € (presencial no secretariado (09 e 10 de abril))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Kids Race 500 m",
+      "date": "2027-04-10",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Inscrição Online",
+          "price": "5,00 €",
+          "until": "2027-04-07"
+        },
+        {
+          "name": "Última Hora",
+          "price": "8,00 € (presencial no secretariado (09 e 10 de abril))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7486919,
     "longitude": -9.1989935

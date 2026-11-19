@@ -7,6 +7,28 @@
   "date_start": "2026-12-26",
   "date_end": "2026-12-26",
   "description": "A São Silvestre de Amares 2026 (12ª edição) realiza-se no sábado, 26 de dezembro de 2026, trazendo uma grande novidade no seu traçado: pela primeira vez na história do evento, a prova terá partida no centro de Amares e chegada na histórica vila termal de Caldelas (distrito de Braga). Limitada a 1.500 participantes, a festa de encerramento do ano desportivo minhoto integra três vertentes: a Corrida de Estrada de 9 km (partida às 17:00), a Caminhada de 9 km (partida às 17:05) e a São Silvestre da Pequenada dedicada aos escalões infantis.\n\nA ligação em linha entre a sede do concelho de Amares e as célebres Termas de Caldelas percorre a paisagem verdejante entre os vales dos rios Homem e Cávado, sob a iluminação festiva da quadra natalícia. Para total comodidade logística num percurso ponto a ponto (com duração máxima regulamentar de 2 horas), a organização assegura o serviço de bengaleiro (transporte de roupa) desde a zona de partida até à meta e disponibiliza transporte de regresso de Caldelas para Amares após o término da competição.\n\nOrganizada pelo Ginásio Pro Energy em parceria com o CDRC Amarense e com o apoio institucional da Câmara Municipal de Amares e do ISAVE – Instituto Superior de Saúde, a corrida de 9 km distribui prémios monetários aos três primeiros classificados da geral masculina e feminina (300 €, 150 € e 50 €), acumuláveis com os troféus dos escalões Veteranos (40+, 50+ e 60+) e com os troféus para as três melhores equipas da classificação coletiva.",
+  "faq": [
+    {
+      "question": "Quando se realiza a 12ª São Silvestre de Amares 2026 e qual é o percurso?",
+      "answer": "A 12ª edição realiza-se no sábado, 26 de dezembro de 2026. Pela primeira vez, a corrida e a caminhada (aproximadamente 9 km) terão partida em Amares e chegada na vila termal de Caldelas."
+    },
+    {
+      "question": "Quais são os horários de partida e de levantamento do kit de atleta?",
+      "answer": "No dia da prova (26 de dezembro), o levantamento de kits decorre em Amares entre as 13:00 e as 16:00. A Corrida de 9 km parte às 17:00 e a Caminhada de 9 km parte às 17:05 (ambas com duração máxima de 2 horas)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição da São Silvestre de Amares 2026?",
+      "answer": "As inscrições (limitadas a 1.500 vagas) dividem-se em duas fases (até 1 de dezembro e de 2 a 22 de dezembro de 2026): Corrida 9 km (12,00 € na 1ª fase / 15,00 € na 2ª fase), Caminhada 9 km (5,00 € / 7,00 €) e São Silvestre da Pequenada (5,00 € em ambas as fases)."
+    },
+    {
+      "question": "Existe transporte de regresso de Caldelas para Amares e guarda-roupa?",
+      "answer": "Sim. A organização assegura o serviço de bengaleiro (transporte de roupa) entregues na zona de partida em Amares até à meta em Caldelas, bem como o transporte de regresso dos participantes de Caldelas para Amares após a conclusão da prova."
+    },
+    {
+      "question": "Quem organiza o evento e quais são os prémios atribuídos?",
+      "answer": "A prova é organizada pelo Ginásio Pro Energy em parceria com o CDRC Amarense, com o apoio da Câmara Municipal de Amares e do ISAVE. Na corrida principal são atribuídos prémios monetários à geral masculina e feminina (1º: 300 €, 2º: 150 €, 3º: 50 €), além de troféus para os 3 primeiros dos escalões Veteranos (40+, 50+ e 60+) e para as 3 melhores equipas coletivas."
+    }
+  ],
   "short_description": "A 12ª São Silvestre de Amares 2026 realiza-se a 26 de Dezembro entre Amares e Caldelas. Corrida de 9 km, Caminhada e Pequenada. Garante já a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-amares-2.webp",
   "images": [
@@ -45,6 +67,65 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2026/ss-amares/Regulamento-ss-amares-2026_Rev20261015-min.pdf",
   "modified_at": "2026-11-11T07:44:42+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 9 km (Amares → Caldelas)",
+      "date": "2026-12-26",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12,00 €",
+          "until": "2026-12-01"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15,00 €",
+          "after": "2026-12-02",
+          "until": "2026-12-22",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 9 km (Amares → Caldelas)",
+      "date": "2026-12-26",
+      "time": "17:05",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "5,00 €",
+          "until": "2026-12-01"
+        },
+        {
+          "name": "Fase 2",
+          "price": "7,00 €",
+          "after": "2026-12-02",
+          "until": "2026-12-22",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "São Silvestre da Pequenada (Kids)",
+      "date": "2026-12-26",
+      "time": null,
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "5,00 €",
+          "until": "2026-12-01"
+        },
+        {
+          "name": "Fase 2",
+          "price": "5,00 €",
+          "after": "2026-12-02",
+          "until": "2026-12-22",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.6318252,
     "longitude": -8.3503217

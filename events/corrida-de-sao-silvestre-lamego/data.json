@@ -7,6 +7,28 @@
   "date_start": "2026-12-19",
   "date_end": "2026-12-19",
   "description": "A Corrida de São Silvestre – Lamego 2026 realiza-se no sábado, 19 de Dezembro de 2026, com partida e chegada na emblemática Avenida Viscondes Guedes Teixeira, em pleno centro de Lamego (distrito de Viseu). Organizada conjuntamente pela Associação Desportiva Lamaecus D’Ouro e pela Câmara Municipal de Lamego, a prova celebra a quadra natalícia num ambiente noturno vibrante pelas principais artérias históricas da cidade.\n\nO programa desportivo integra duas vertentes adaptadas a diferentes níveis de preparação: a Corrida de 10 km (com partida às 18:00, desnível positivo de 130m D+, limite de 200 participantes e aberta a maiores de 16 anos) e a Caminhada de 5 km (com partida às 18:10, desnível de 70m D+, limite de 300 participantes e carácter lúdico aberto a todas as idades). Ambas as distâncias dispõem de um tempo limite de 2h00.\n\nAs inscrições encerram a 13 de dezembro de 2026 às 23:59, com o valor único de 7,00 € na Corrida de 10 km e 5,00 € na Caminhada de 5 km, incluindo seguro desportivo, dorsal, t-shirt técnica e medalha finisher. A prova de 10 km atribui troféus e cartões-oferta aos 3 primeiros classificados masculinos e femininos de cada escalão (Sub23, Seniores, M/F40, M/F50 e M/F60), com secretariado aberto das 16:30 às 17:50 na partida e banhos nas Piscinas Municipais de Lamego. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida de São Silvestre – Lamego 2026?",
+      "answer": "A prova realiza-se no sábado, dia 19 de Dezembro de 2026, com partida e chegada na Avenida Viscondes Guedes Teixeira, em Lamego (distrito de Viseu). A Corrida de 10 km parte às 18:00 e a Caminhada de 5 km parte às 18:10."
+    },
+    {
+      "question": "Quais são os preços e o prazo limite de inscrição?",
+      "answer": "As inscrições decorrem até 13 de dezembro de 2026 às 23:59 (ou até esgotarem as 200 vagas na Corrida e 300 vagas na Caminhada), com o custo de 7,00 € para a Corrida de 10 km e 5,00 € para a Caminhada de 5 km."
+    },
+    {
+      "question": "Onde e a que horas funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona no dia da prova (19 de dezembro de 2026), entre as 16:30 e as 17:50, junto ao local de partida na Avenida Viscondes Guedes Teixeira, em Lamego."
+    },
+    {
+      "question": "Que escalões, prémios e apoio logístico estão disponíveis?",
+      "answer": "A Corrida de 10 km premeia com troféus e cartões-oferta os 3 primeiros classificados masculinos e femininos dos escalões Sub23 (16-22 anos), Seniores (23-39), M/F40, M/F50 e M/F60 (cerimónia prevista para as 20:00). Todos os inscritos recebem t-shirt técnica e medalha finisher, com banhos nas Piscinas Municipais de Lamego."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial da prova?",
+      "answer": "O regulamento oficial publicado pela Associação Desportiva Lamaecus D’Ouro e pela Câmara Municipal de Lamego pode ser consultado diretamente através do botão «Regulamento (PDF)» no topo desta página."
+    }
+  ],
   "short_description": "A Corrida de São Silvestre – Lamego 2026 realiza-se a 19 de dezembro em Lamego, Viseu, com Corrida 10 km e Caminhada 5 km. Consulta o regulamento e dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/sao-silvestre-lamego-2026-cartaz.webp",
   "images": [
@@ -43,6 +65,38 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10283/6ae328d83b17e_Regulamento.pdf",
   "modified_at": "2026-11-11T07:43:49+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "7,00 €",
+          "until": "2026-12-13"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h00"
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-12-19",
+      "time": "18:10",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "5,00 €",
+          "until": "2026-12-13"
+        }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 2h00"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.0964836,
     "longitude": -7.8077292

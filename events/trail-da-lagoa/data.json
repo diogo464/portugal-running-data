@@ -1,0 +1,114 @@
+{
+  "id": 51116,
+  "slug": "trail-da-lagoa",
+  "url": "https://www.portugalrunning.com/eventos/trail-da-lagoa/",
+  "title": "Trail da Lagoa 2026",
+  "date": "2026-09-27",
+  "date_start": "2026-09-27",
+  "date_end": null,
+  "description": "O Trail da Lagoa 2026 (3ª edição) realiza-se a 27 de setembro de 2026 na freguesia de Airão São João, em Guimarães. Percorrendo trilhos florestais de montanha, caminhos rurais e áreas naturais envolventes do concelho vimaranense, a prova desafia atletas de todos os níveis de experiência.\n\nCom organização a cargo do Grupo Desportivo Airão – Curviã, o evento apresenta percursos de 20 km (Trail Longo), 12 km (Mini Trail) e uma Caminhada de 8 km sem caráter competitivo, aliando a componente desportiva ao contacto com a natureza e convívio.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Trail da Lagoa 2026?",
+      "answer": "O evento realiza-se no domingo, 27 de setembro de 2026, com início das partidas às 09h00 na freguesia de Airão São João, em Guimarães."
+    },
+    {
+      "question": "Quais são as distâncias e horários do programa?",
+      "answer": "O programa conta com o Trail Longo de 20 km (09h00), o Mini Trail de 12 km (09h15) e a Caminhada de 8 km (09h20)."
+    },
+    {
+      "question": "Onde fica localizado o ponto de partida e meta?",
+      "answer": "A concentração, partida e chegada decorrem na Freguesia de Airão São João, no concelho de Guimarães."
+    },
+    {
+      "question": "O que inclui a inscrição no evento?",
+      "answer": "A inscrição inclui dorsal com chip de cronometragem eletrónica (provas de trail), seguro desportivo e abastecimentos sólidos e líquidos no percurso e meta."
+    },
+    {
+      "question": "Quais são os prazos e valores de inscrição?",
+      "answer": "As inscrições decorrem online até 20 de setembro, variando entre 10,00 € (caminhada) e 12,50 € a 17,00 € (provas de trail)."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail da Lagoa 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-da-lagoa-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-da-lagoa-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Grupo Desportivo Airão – Curviã",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Airão São João, Guimarães",
+    "street_address": null,
+    "locality": "Guimarães",
+    "region": "Braga",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.sinctime.com/evento/462",
+  "registration_url": null,
+  "results_url": "https://www.sinctime.com/evento/462",
+  "regulations_url": null,
+  "modified_at": "2026-10-19T11:08:54+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo",
+      "date": "2026-09-27",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "15.00 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "17.00 €",
+          "until": "2026-09-20"
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail",
+      "date": "2026-09-27",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12.50 €",
+          "until": "2026-06-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "14.00 €",
+          "until": "2026-09-20"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-09-27",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "10.00 €",
+          "until": "2026-09-20"
+        }
+      ]
+    }
+  ]
+}

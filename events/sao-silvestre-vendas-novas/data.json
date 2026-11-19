@@ -7,6 +7,28 @@
   "date_start": "2026-12-04",
   "date_end": "2026-12-04",
   "description": "A 12ª São Silvestre de Vendas Novas 2026 realiza-se na noite de sexta-feira, 4 de Dezembro de 2026, com partida única agendada para as 21:00 na Pista de Atletismo do Estádio Municipal de Vendas Novas, no distrito de Évora. Na sua décima segunda edição, esta clássica prova noturna alentejana junta atletas competitivos e famílias para celebrar o desporto em ambiente festivo de pré-quadra natalícia.\n\nEm pleno centro urbano de Vendas Novas — cidade alentejana marcada pelo histórico Palácio Real mandado erguer por D. João V no século XVIII (atual sede do Regimento de Artilharia Nº 5) e pela afamada tradição gastronómica das bifanas —, desafias-te numa Corrida de 7 km disputada em duas voltas planas e rápidas pelas artérias principais, passando pela Avenida 25 de Abril, Rua dos Bombeiros Voluntários, Rua José Pinto Ferreira, Rua Professor Morato e Rua Fernando Neves, em paralelo com uma Caminhada popular de 4 km aberta a todas as idades.\n\nA organização pertence à Casa do Sport Lisboa e Benfica em Vendas Novas, contando com o apoio institucional do Município de Vendas Novas, da Freguesia de Vendas Novas, da GNR, dos Bombeiros Voluntários de Vendas Novas, da Associação Desportiva Natura Trilhos e dos alunos do Curso Profissional Técnico de Desporto do Agrupamento de Escolas de Vendas Novas, premiando os três primeiros classificados de cada escalão e género e sorteando cabazes e lembranças pelos dorsais no final. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a 12ª São Silvestre de Vendas Novas 2026?",
+      "answer": "A 12ª São Silvestre de Vendas Novas realiza-se na sexta-feira, 4 de dezembro de 2026, às 21:00, com partida e chegada na Pista de Atletismo do Estádio Municipal de Vendas Novas, no distrito de Évora."
+    },
+    {
+      "question": "Quais são as distâncias, o percurso e os preços de inscrição?",
+      "answer": "O programa integra uma Corrida competitiva de 7 km (disputada num circuito urbano plano de 2 voltas, pelo valor de 7,50 €) e uma Caminhada lúdica de 4 km (5,00 €). As inscrições e respetivos pagamentos decorrem online até às 23:59 do dia 2 de dezembro de 2026."
+    },
+    {
+      "question": "Onde e a que horas funciona o secretariado para levantamento de dorsais?",
+      "answer": "Os dorsais e chips eletrónicos (pessoais e intransmissíveis) devem ser levantados no secretariado oficial, instalado no Estádio Municipal de Vendas Novas, a partir das 15:00 do próprio dia da prova (4 de dezembro de 2026)."
+    },
+    {
+      "question": "O que está incluído na inscrição e quais são os escalões premiados?",
+      "answer": "A inscrição inclui t-shirt técnica, dorsal, chip de cronometragem eletrónica (na corrida de 7 km), abastecimento líquido, seguro desportivo e participação no sorteio final de cabazes e lembranças. Na Corrida de 7 km recebem troféus os 3 primeiros classificados masculinos e femininos dos escalões Absolutos (18 a 39 anos), Veteranos 1 (40 a 49 anos) e Veteranos 2 (50 ou mais anos, idades consideradas à data da prova)."
+    },
+    {
+      "question": "Quem organiza a São Silvestre de Vendas Novas?",
+      "answer": "A prova é organizada pela Casa do Sport Lisboa e Benfica em Vendas Novas, com o apoio do Município de Vendas Novas, Freguesia de Vendas Novas, GNR, Bombeiros Voluntários de Vendas Novas, Associação Desportiva Natura Trilhos e alunos do Curso Profissional Técnico de Desporto do Agrupamento de Escolas de Vendas Novas."
+    }
+  ],
   "short_description": "A 12ª São Silvestre de Vendas Novas 2026 corre-se a 4 de dezembro às 21h00 em Évora, com corrida de 7 km e caminhada de 4 km. Consulta o guia e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-sao-silvestre-vendas-novas.webp",
   "images": [
@@ -42,6 +64,32 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/10249/6adf84ac72221_regulamento.pdf",
   "modified_at": "2026-11-11T14:07:39+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 7 km",
+      "date": "2026-12-04",
+      "time": "21:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "7,50 €",
+          "until": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 4 km",
+      "date": "2026-12-04",
+      "time": "21:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "5,00 €",
+          "until": "2026-12-02"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.6728853,
     "longitude": -8.463015

@@ -7,6 +7,28 @@
   "date_start": "2027-04-10",
   "date_end": "2027-04-10",
   "description": "A X Meia Maratona de Faro 2027 (10ª edição) realiza-se no sábado, dia 10 de abril de 2027, com tiro de partida marcado para as 17:00 na emblemática Praia de Faro e linha de meta instalada no coração da capital algarvia, no Jardim Manuel Bívar, em Faro. Limitada a 3.000 participantes (2.000 nas corridas competitivas e 1.000 na caminhada), esta clássica prova de fim de tarde oferece um cenário único ao pôr do sol.\n\nO evento compreende três distâncias em linha ligando o cordão dunar do Parque Natural da Ria Formosa à frente ribeirinha e marina da cidade de Faro: a Meia Maratona de 21,097 km (homologada pela Federação Portuguesa de Atletismo), a competitiva Mini Maratona de 10,5 km e uma Caminhada de 11 km. Podes preparar a tua estratégia de corrida na Tabela de Paces de Meia Maratona, calcular parciais na Calculadora de Pace e descobrir mais eventos de Meia Maratona ou no calendário de corridas em Faro.\n\nOrganizada pelo Município de Faro com o apoio técnico da Associação de Atletismo do Algarve, a prova disponibiliza serviço de bengaleiro móvel entre a Praia de Faro e a meta, transporte em autocarro a partir do Largo de São Francisco, abastecimentos de água e isotónico e prémios monetários para os cinco primeiros da geral masculina e feminina nos 21 km (1.000 € para os vencedores), escalões etários e sorteio final entre os finalistas.",
+  "faq": [
+    {
+      "question": "Qual é a data, a hora e os locais de partida e chegada da X Meia Maratona de Faro 2027?",
+      "answer": "A X Meia Maratona de Faro realiza-se no sábado, dia 10 de abril de 2027, com partida às 17:00 para todas as distâncias na Praia de Faro e chegada no Jardim Manuel Bívar, na baixa de Faro. O tempo limite (cut-off) é de 2h30, encerrando o controlo de meta às 19:30."
+    },
+    {
+      "question": "Quais são as distâncias e os preços de inscrição em cada fase?",
+      "answer": "O programa integra a Meia Maratona homologada de 21,097 km (18,00 € até 31/01/2027; 21,00 € de 01/02 a 06/04/2027; e 35,00 € no dia 9 de abril), a Mini Maratona de 10,5 km (13,00 € na 1ª fase; 16,00 € na 2ª fase) e a Caminhada de 11 km (6,00 € na 1ª fase; 8,00 € na 2ª fase). Não se realizam inscrições no dia da prova."
+    },
+    {
+      "question": "Como funciona o transporte de autocarro para a partida na Praia de Faro e o bengaleiro?",
+      "answer": "Os participantes que adquiram a opção de transporte (+2,00 € na inscrição) dispõem de autocarros a partir do Largo de São Francisco / Jardim Manuel Bívar para a Praia de Faro às 14:00, 14:30, 15:00 e 15:30 (250 lugares por horário). O bengaleiro móvel recolhe os sacos oficiais na partida (Praia de Faro) e entrega-os numa tenda junto à meta até às 20:00."
+    },
+    {
+      "question": "Onde e quando deve ser feito o levantamento dos dorsais e kits de atleta?",
+      "answer": "O levantamento do dorsal e kit decorre na véspera (sexta-feira, 9 de abril) das 16:00 às 20:00 na loja SportZone do Fórum Algarve, e no dia da prova (sábado, 10 de abril) impreterivelmente das 10:00 às 14:00 no secretariado situado no Jardim Manuel Bívar (não há entrega após as 14:00)."
+    },
+    {
+      "question": "Quem organiza a prova e quais são os abastecimentos e prémios monetários?",
+      "answer": "Organizada pelo Município de Faro com direção técnica da Associação de Atletismo do Algarve, a prova tem abastecimentos de água aos 4, 8, 10,5, 14 e 18 km (e isotónico aos 8, 10,5 e 14 km). Atribui prémios monetários nos 21 km ao Top 5 da geral M/F (1º: 1.000 €, 2º: 500 €, 3º: 300 €, 4º: 150 €, 5º: 75 €), ao Top 3 de cada escalão (35 €, 25 € e 20 €), 100 € à equipa federada com mais finalistas e sorteia 200 € + 150 € em vale entre todos os finalistas."
+    }
+  ],
   "short_description": "A X Meia Maratona de Faro 2027 realiza-se a 10 de abril entre a Praia de Faro e o Jardim Manuel Bívar. Provas de 21 km, 10,5 km e caminhada. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-de-faro.webp",
   "images": [
@@ -43,6 +65,71 @@
   "results_url": null,
   "regulations_url": "https://crono.aaalgarve.org/uploads/ficheiros/eventos/7b5f7ae.pdf",
   "modified_at": "2026-11-11T07:54:31+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona de Faro",
+      "date": "2027-04-10",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "18.00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "21.00 €",
+          "after": "2027-02-01",
+          "until": "2027-04-06",
+          "after_inclusive": true
+        },
+        {
+          "name": "Dia 9 Abril",
+          "price": "35.00 € (presencial no secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini Maratona de Faro",
+      "date": "2027-04-10",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "13.00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "16.00 €",
+          "after": "2027-02-01",
+          "until": "2027-04-06",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada de Faro",
+      "date": "2027-04-10",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "6.00 €",
+          "until": "2027-01-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "8.00 €",
+          "after": "2027-02-01",
+          "until": "2027-04-06",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 37.0082108,
     "longitude": -7.9947287

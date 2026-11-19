@@ -7,6 +7,28 @@
   "date_start": "2027-01-29",
   "date_end": "2027-01-29",
   "description": "O Linhas de Torres 100 2027 realiza-se nos dias 29 e 30 de janeiro de 2027 (sexta-feira e sábado), afirmando-se como uma das mais emblemáticas travessias de ultra-endurance em Portugal. Com secretariado geral e meta instalados na Expo Torres, em Torres Vedras, a competição desafia-te a percorrer o histórico sistema defensivo erguido entre 1809 e 1810 a norte de Lisboa para travar as invasões napoleónicas.\n\nA prova rainha de 100 km (LT100 – K100) — disputada a solo ou em estafetas de 2 e 4 elementos — parte na noite de sexta-feira às 22:00 junto ao Monumento a Hércules e aos Defensores das Linhas de Torres, em Alhandra (Vila Franca de Xira), atravessando caminhos militares e algumas das 152 fortificações que ligam o Tejo ao Atlântico. No sábado arrancam os desafios de 50 km (K50) no Forte do Alqueidão (08:15) e de 30 km (K30) em Pêro Negro (09:30), ambos no concelho de Sobral de Monte Agraço, seguidos das provas de 20 km (K20 e C20) no Furadouro (10:30), 10 km (K10 e C10) no Carvalhal (11:00/11:10) e do Trail Kids (TK) gratuito às 15:00 na Expo Torres.\n\nOrganizado pela Associação Desportiva Trilhos do Costume, em parceria com a Rota Histórica das Linhas de Torres e os municípios de Arruda dos Vinhos, Loures, Mafra, Sobral de Monte Agraço, Torres Vedras e Vila Franca de Xira, o evento é homologado pela Associação de Atletismo de Lisboa e certificado pela Federação Portuguesa de Atletismo (FPA), integrando os Circuitos Nacionais de Trail Ultra Endurance, Trail Ultra, Trail, Trail Sprint e Circuito Jovem, além de apoiar solidariamente a APSA – Associação Portuguesa de Síndrome de Asperger. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Linhas de Torres 100 2027?",
+      "answer": "O Linhas de Torres 100 2027 decorre nos dias 29 e 30 de janeiro de 2027. O secretariado, o centro logístico e a meta de todas as distâncias estão sediados na Expo Torres, em Torres Vedras."
+    },
+    {
+      "question": "Quais são os locais e horários de partida de cada distância?",
+      "answer": "Na sexta-feira (29 de janeiro), os 100 km (K100 a solo e estafetas K100/2 e K100/4) partem às 22:00 do Monumento a Hércules, em Alhandra (Vila Franca de Xira). No sábado (30 de janeiro), o K50 parte às 08:15 do Núcleo de Apoio ao Forte do Alqueidão (Sobral de Monte Agraço), o K30 às 09:30 de Pêro Negro (Sobral de Monte Agraço), o K20 e Caminhada C20 às 10:30 do Furadouro (Torres Vedras), o K10 (11:00) e Caminhada C10 (11:10) do Carvalhal (Torres Vedras) e o Trail Kids a partir das 15:00 na Expo Torres."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição do Linhas de Torres 100 2027?",
+      "answer": "As inscrições dividem-se em 4 fases (até 30/09, de 01/10 a 12/12, de 13/12 a 31/12 e de 01/01 a 24/01/2027): K100 Solo (70 € a 120 €), Estafeta Duplas K100/2 (40 € a 60 € por elemento), Estafeta K100/4 (18 € a 30 € por elemento), K50 (35 € a 50 €), K30 (24 € a 30 €), K20 (16 € a 22 €), Caminhada C20 (12 € a 18 €), K10 (10 € a 15 €) e Caminhada C10 (8 € a 12 €). As provas Trail Kids (7 aos 15 anos) são gratuitas."
+    },
+    {
+      "question": "Existe transporte da meta para os locais de partida e qual o tempo limite?",
+      "answer": "Sim, a organização disponibiliza autocarros a partir da Expo Torres (Torres Vedras) para as partidas mediante reserva no ato de inscrição (5 € para K100, 4 € para estafetas e K50, 3 € para K30/K20/C20 e 2 € para K10/C10). Os tempos limite máximos são de 24 horas (K100 e estafetas), 13 horas (K50), 9 horas (K30), 8 horas (K20), 10 horas (C20) e 4 horas (K10 e C10)."
+    },
+    {
+      "question": "Quem organiza o evento e qual a sua vertente solidária?",
+      "answer": "O evento é organizado pela Associação Desportiva Trilhos do Costume, com certificação da Federação Portuguesa de Atletismo (FPA) e homologação da Associação de Atletismo de Lisboa, revertendo fundos a favor da APSA – Associação Portuguesa de Síndrome de Asperger."
+    }
+  ],
   "short_description": "O Linhas de Torres 100 2027 realiza-se a 29 e 30 de janeiro em Torres Vedras. Provas de 100 km, 50 km, 30 km, 20 km, 10 km e caminhadas. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-linhas-de-torres-100.webp",
   "images": [
@@ -50,6 +72,318 @@
   "results_url": null,
   "regulations_url": "https://www.trilhoperdido.com/admin/upload/ficheiros/ficheirosMultimedia/regulamento-lt-100-v2.pdf",
   "modified_at": "2026-11-11T07:45:55+00:00",
+  "subevents": [
+    {
+      "name": "LT100 – K100 (Ultra Endurance Solo)",
+      "date": "2027-01-29",
+      "time": "22:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "70,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "75,00 €",
+          "after": "2026-10-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "90,00 €",
+          "after": "2026-12-13",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "120,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-24",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "LT100 – K100/2 (Estafetas de 2 Atletas)",
+      "date": "2027-01-29",
+      "time": "22:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "40,00 € / elem.",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "45,00 € / elem.",
+          "after": "2026-10-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "50,00 € / elem.",
+          "after": "2026-12-13",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "60,00 € / elem.",
+          "after": "2027-01-01",
+          "until": "2027-01-24",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "LT100 – K100/4 (Estafetas de até 4 Atletas)",
+      "date": "2027-01-29",
+      "time": "22:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "18,00 € / elem.",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "20,00 € / elem.",
+          "after": "2026-10-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "25,00 € / elem.",
+          "after": "2026-12-13",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "30,00 € / elem.",
+          "after": "2027-01-01",
+          "until": "2027-01-24",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "LT100 – K50 (Trail Ultra)",
+      "date": "2027-01-30",
+      "time": "08:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "35,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "40,00 €",
+          "after": "2026-10-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "45,00 €",
+          "after": "2026-12-13",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "50,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-24",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "LT100 – K30 (Trail Longo)",
+      "date": "2027-01-30",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "24,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "26,00 €",
+          "after": "2026-10-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "28,00 €",
+          "after": "2026-12-13",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "30,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-24",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "LT100 – K20 (Trail Sprint)",
+      "date": "2027-01-30",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "16,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "18,00 €",
+          "after": "2026-10-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "20,00 €",
+          "after": "2026-12-13",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "22,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-24",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "LT100 – C20 (Caminhada 20 km)",
+      "date": "2027-01-30",
+      "time": "10:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "14,00 €",
+          "after": "2026-10-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "16,00 €",
+          "after": "2026-12-13",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "18,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-24",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "LT100 – K10 (Trail Jovem / Curto)",
+      "date": "2027-01-30",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12,00 €",
+          "after": "2026-10-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "14,00 €",
+          "after": "2026-12-13",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "15,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-24",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "LT100 – C10 (Caminhada Ecológica)",
+      "date": "2027-01-30",
+      "time": "11:10",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "8,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "9,00 €",
+          "after": "2026-10-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "10,00 €",
+          "after": "2026-12-13",
+          "until": "2026-12-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "12,00 €",
+          "after": "2027-01-01",
+          "until": "2027-01-24",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "LT100 – TK (Trail Kids 7-15 anos)",
+      "date": "2027-01-30",
+      "time": "15:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuito",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7222524,
     "longitude": -9.1393366

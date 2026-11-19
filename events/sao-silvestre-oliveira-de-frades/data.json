@@ -1,0 +1,99 @@
+{
+  "id": 68316,
+  "slug": "sao-silvestre-oliveira-de-frades",
+  "url": "https://www.portugalrunning.com/eventos/sao-silvestre-oliveira-de-frades/",
+  "title": "V São Silvestre de Oliveira de Frades 2026",
+  "date": "2026-12-12",
+  "date_start": "2026-12-12",
+  "date_end": "2026-12-12",
+  "description": "A V São Silvestre de Oliveira de Frades 2026 realiza-se no sábado, 12 de dezembro de 2026, no concelho de Oliveira de Frades, distrito de Viseu. Organizada pela Associação Académica de Santa Cruz em estreita parceria com a Câmara Municipal de Oliveira de Frades, a prova celebra o espírito festivo da época natalícia com uma animada corrida noturna e caminhada de 10 km.\n\nO percurso de 10 km arranca às 18:00 na sede da Associação Académica de Santa Cruz, em Santa Cruz (freguesia de Arcozelo das Maias), terminando com grande animação no Parque Urbano de Oliveira de Frades. A organização disponibiliza serviço de autocarro para transfer dos participantes desde o Parque Urbano até ao ponto de partida. A inscrição inclui cronometragem eletrónica com chip, dorsal personalizado, brinde oficial, abastecimento no percurso (aos 5 km) e na meta, medalha finisher, acesso a balneários com duches quentes e o tradicional jantar de convívio com entrega de prémios monetários e troféus.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário de partida da São Silvestre de Oliveira de Frades 2026?",
+      "answer": "A prova realiza-se no sábado, 12 de dezembro de 2026, com o tiro de partida para a corrida de 10 km e a caminhada agendado para as 18:00 (após o briefing das 17:50)."
+    },
+    {
+      "question": "Onde se situam o local de partida e a meta?",
+      "answer": "A partida tem lugar na Associação Académica de Santa Cruz (Santa Cruz, Arcozelo das Maias) e a linha de meta está instalada no Parque Urbano de Oliveira de Frades."
+    },
+    {
+      "question": "Como funciona o transporte para a partida?",
+      "answer": "A organização assegura autocarros para transporte gratuito dos atletas entre as 16:30 e as 17:30, partindo da zona de concentração no Parque Urbano de Oliveira de Frades em direção à partida em Santa Cruz."
+    },
+    {
+      "question": "O que está incluído na taxa de inscrição?",
+      "answer": "A inscrição contempla jantar de convívio para todos os inscritos, brinde do evento, dorsal com chip (corrida), seguro desportivo, abastecimentos aos 5 km e meta, medalha finisher, banhos e prémios monetários e por escalões."
+    },
+    {
+      "question": "É exigido algum equipamento obrigatório?",
+      "answer": "Sim. Dado que a prova se realiza em período noturno, o uso de luz frontal (lanterna) é de caráter estritamente obrigatório para todos os atletas da corrida e da caminhada."
+    }
+  ],
+  "short_description": "A V São Silvestre de Oliveira de Frades 2026 realiza-se a 12 de dezembro em Viseu. Corrida e caminhada de 10 km com jantar incluído. Inscrições oficiais!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sao-silvestre-oliveira-de-frades-4.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sao-silvestre-oliveira-de-frades-4.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "saint-silvester",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "sao-silvestre"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Académica de Santa Cruz e Município de Oliveira de Frades",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Oliveira de Frades, Viseu",
+    "street_address": "Santa Cruz (Arcozelo das Maias) / Parque Urbano de Oliveira de Frades",
+    "locality": "Oliveira de Frades",
+    "region": "Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://stopandgo.net/events/va-sao-silvestre-de-oliveira-de-frades",
+  "results_url": null,
+  "regulations_url": "https://stopandgo.net/storage/events/va-sao-silvestre-de-oliveira-de-frades/regulamento_pt_1790062851.pdf",
+  "modified_at": "2026-10-27T14:40:29+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "14.00 €",
+          "until": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Preço Único",
+          "price": "12.00 €",
+          "until": "2026-12-07"
+        }
+      ]
+    }
+  ]
+}

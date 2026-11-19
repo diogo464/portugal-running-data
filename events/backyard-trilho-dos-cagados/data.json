@@ -7,6 +7,28 @@
   "date_start": "2027-05-22",
   "date_end": "2027-05-22",
   "description": "O Backyard Trilho dos Cágados 2027 realiza-se no dia 22 de Maio de 2027 (Sábado), com início marcado para as 09:00 em Vila Chã de Ourique, no concelho do Cartaxo, distrito de Santarém. Integrado no calendário nacional de resistência por eliminação horária, o evento desafia os atletas nos caminhos rurais do coração da lezíria e bairro ribatejano.\n\nA competição disputa-se num circuito circular segundo as regras de Backyard Ultra (partida a cada hora em ponto), disponibilizando quatro desafios distintos: a prova rainha Ultra (eliminação até restar o último atleta em prova), bem como os patamares de 12 Voltas, 6 Voltas e 3 Voltas. O traçado percorre a paisagem vinícola de Vila Chã de Ourique, terra de forte tradição vitivinícola nas encostas suaves que antecedem o vale do Tejo.\n\nA organização está a cargo da equipa Trilho dos Cágados, garantindo o suporte técnico de base de vida e cronometragem a cada volta completada. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Backyard Trilho dos Cágados 2027?",
+      "answer": "A prova realiza-se no sábado, dia 22 de Maio de 2027, com a primeira partida às 09:00 em Vila Chã de Ourique, no concelho do Cartaxo, distrito de Santarém."
+    },
+    {
+      "question": "Quais são os formatos e escalões disponíveis?",
+      "answer": "O evento disponibiliza quatro opções: Ultra (escalões Masculino e Feminino para maiores de 16 anos), 12 Voltas, 6 Voltas e 3 Voltas."
+    },
+    {
+      "question": "Quais são os preços de inscrição e até quando posso pagar?",
+      "answer": "Os preços são de 15,00 € (3 Voltas), 20,00 € (6 Voltas), 25,00 € (12 Voltas) e 50,00 € (Ultra), com data-limite de pagamento fixada para 17 de maio de 2027 às 23:59."
+    },
+    {
+      "question": "Quem organiza o Backyard Trilho dos Cágados?",
+      "answer": "A organização é da responsabilidade da equipa Trilho dos Cágados (contactos oficiais: 926 336 935 e trilhodoscagados@sapo.pt)."
+    },
+    {
+      "question": "O regulamento em PDF já se encontra disponível?",
+      "answer": "A data (22 de maio de 2027), hora de arranque (09:00), categorias por voltas e tabela de preços já são oficiais; o regulamento completo será disponibilizado junto ao canal oficial de inscrições."
+    }
+  ],
   "short_description": "O Backyard Trilho dos Cágados 2027 realiza-se a 22 de maio em Vila Chã de Ourique, Cartaxo (Santarém). Provas Ultra, 12, 6 e 3 Voltas. Garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/backyard-trilho-dos-cagados-2026.webp",
   "images": [
@@ -39,6 +61,56 @@
   "results_url": null,
   "regulations_url": null,
   "modified_at": "2026-11-11T07:55:23+00:00",
+  "subevents": [
+    {
+      "name": "Backyard Ultra (M/F 16+)",
+      "date": "2027-05-22",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "50,00 €",
+          "until": "2027-05-17"
+        }
+      ]
+    },
+    {
+      "name": "Desafio 12 Voltas",
+      "date": "2027-05-22",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "25,00 €",
+          "until": "2027-05-17"
+        }
+      ]
+    },
+    {
+      "name": "Desafio 6 Voltas",
+      "date": "2027-05-22",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "20,00 €",
+          "until": "2027-05-17"
+        }
+      ]
+    },
+    {
+      "name": "Desafio 3 Voltas",
+      "date": "2027-05-22",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial",
+          "price": "15,00 €",
+          "until": "2027-05-17"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.1715261,
     "longitude": -8.766620699999999

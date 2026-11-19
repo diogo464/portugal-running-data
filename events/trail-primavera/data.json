@@ -7,6 +7,32 @@
   "date_start": "2027-03-21",
   "date_end": "2027-03-21",
   "description": "O 8º Trail da Primavera 2027 realiza-se no dia 21 de Março de 2027 (Domingo), com partida e chegada na aldeia das Ademas, concelho de Santiago do Cacém, distrito de Setúbal. A prova convida atletas e caminheiros a explorar os deslumbrantes trilhos e paisagens rurais do litoral alentejano em plena celebração da chegada da primavera.\n\nO programa desportivo apresenta três desafios adaptados a diferentes níveis de preparação: o Trail Longo (25 km), o Trail Curto (15 km) e uma Caminhada (10 km) sem caráter competitivo. O evento integra abastecimentos sólidos e líquidos regulares, apoio de socorro, cronometragem eletrónica, dorsal personalizado e almoço-convívio solidário de apoio comunitário.\n\nA realização está a cargo da associação Os Kotas, em estreita colaboração com a Associação de Bem Estar das Ademas, assegurando rigor organizativo e um cariz beneficente cuja receita de refeições reverte integralmente para apoio social à comunidade local.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 8º Trail da Primavera 2027?",
+      "answer": "A prova realiza-se no dia 21 de Março de 2027 (Domingo), com partidas a partir das 09:30 na aldeia das Ademas, em Santiago do Cacém, distrito de Setúbal."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O evento disponibiliza três percursos oficiais: Trail Longo de 25 km, Trail Curto de 15 km e Caminhada pedestre de 10 km."
+    },
+    {
+      "question": "Como e até quando posso efetuar a minha inscrição?",
+      "answer": "As inscrições oficiais realizam-se online na plataforma oficial em https://acorrer.pt/eventos/8o-trail-da-primavera até 17 de Março de 2027."
+    },
+    {
+      "question": "Quem é a entidade organizadora da prova?",
+      "answer": "O evento é organizado pela associação desportiva Os Kotas em parceria com a Associação de Bem Estar das Ademas."
+    },
+    {
+      "question": "O evento tem caráter solidário?",
+      "answer": "Sim, o valor arrecadado com as refeições dos participantes reverte na totalidade a favor da Associação de Bem Estar das Ademas."
+    },
+    {
+      "question": "O que inclui a inscrição no Trail da Primavera?",
+      "answer": "A inscrição inclui dorsal com chip de cronometragem (para as distâncias de trail), seguro desportivo, abastecimentos ao longo do trajeto, brinde do evento e apoio médico."
+    }
+  ],
   "short_description": "O 8º Trail da Primavera realiza-se a 21 de Março de 2027 nas Ademas, Santiago do Cacém. Percursos de 25 km, 15 km e 10 km. Consulta o regulamento e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-primavera.webp",
   "images": [
@@ -45,6 +71,44 @@
   "results_url": null,
   "regulations_url": "https://assets.acorrer.pt/media/9966/6aa8158f83348_Regulamento.pdf",
   "modified_at": "2026-11-11T07:47:10+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 25 km",
+      "date": "2027-03-21",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "13.00 €",
+          "until": "2027-03-17"
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 15 km",
+      "date": "2027-03-21",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "12.00 €",
+          "until": "2027-03-17"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2027-03-21",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "10.00 €",
+          "until": "2027-03-17"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.0162314,
     "longitude": -8.6956768

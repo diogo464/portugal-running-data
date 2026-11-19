@@ -7,6 +7,28 @@
   "date_start": "2026-11-21",
   "date_end": "2026-11-21",
   "description": "O Trail Carreiros do Pastor Arrimalano 2026 (10ª edição) realiza-se nos dias 21 e 22 de novembro de 2026 (sábado e domingo), com partida, secretariado e chegada junto ao Centro Cultural Recreativo e Desportivo de Arrimal (Rua do Outeiro, nº 15, Arrimal), na União de Freguesias de Arrimal e Mendiga, concelho de Porto de Mós (distrito de Leiria). No sábado, 21 de novembro, disputa-se o Kids Run às 15:00, enquanto no domingo, 22 de novembro, após o briefing às 08:50, partem o Trail Sprint de 20 km às 09:00, o Mini-Trail de 12 km às 09:15 e a Caminhada de 10 km às 09:20.\n\nInserido no coração do Parque Natural das Serras de Aire e Candeeiros, o evento percorre os trilhos calcários, carreiros pastoris e paisagens emblemáticas da Serra dos Candeeiros em redor das lagoas do Arrimal. O Trail Sprint (20 km, 910m D+) é reservado a maiores de 18 anos (tempo limite de 4h00 e dois abastecimentos), o Mini-Trail (12 km, 350m D+) admite atletas a partir dos 16 anos (tempo limite de 3h00 e um abastecimento), ambos pontuáveis para o Troféu Trail Porto de Mós, e a Caminhada lúdica de 10 km dispõe de 4h00 de tempo limite. O Kids Run (3 aos 17 anos) divide-se em seis escalões: Bambis (100 m), Sub-10 (300 m), Sub-12 (600 m), Sub-14 (1000 m), Sub-16 (2000 m) e Sub-18 (3000 m).\n\nOrganizado pelo CCRD Arrimal e a sua secção de Atletismo/Trail (Os Morcegos), com parecer técnico favorável da Associação Distrital de Atletismo de Leiria (ADAL) e apoio do Município de Porto de Mós, o evento inclui saco com brindes, dorsal com chip, seguro desportivo, abastecimentos sólidos e líquidos, massagem final, balneários e opção de almoço convívio às 13:00, além de prémios monetários (300 €, 200 € e 100 €) para as três equipas mais numerosas. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o 10º Trail Carreiros do Pastor Arrimalano 2026?",
+      "answer": "O 10º Trail Carreiros do Pastor Arrimalano realiza-se nos dias 21 e 22 de novembro de 2026, com centro nevrálgico, secretariado, partida e chegada no Centro Cultural Recreativo e Desportivo de Arrimal (Rua do Outeiro, nº 15, 2480-043 Arrimal), no concelho de Porto de Mós, distrito de Leiria."
+    },
+    {
+      "question": "Quais são os horários de partida, distâncias e desníveis de cada prova?",
+      "answer": "No sábado, 21 de novembro, realiza-se o Kids Run às 15:00 (escalões dos 3 aos 17 anos, entre 100 m e 3000 m). No domingo, 22 de novembro, após o briefing às 08:50, partem o Trail Sprint de 20 km (~910m D+, tempo limite 4h00) às 09:00, o Mini-Trail de 12 km (~350m D+, tempo limite 3h00) às 09:15 e a Caminhada de 10 km (tempo limite 4h00) às 09:20."
+    },
+    {
+      "question": "Quais são os preços e períodos de inscrição?",
+      "answer": "As inscrições decorrem até 17 de novembro de 2026 (limite global de 600 vagas, com desconto de 1 € para atletas federados): na Inscrição Relâmpago (primeiras 72h), o Trail Sprint custa 13 € s/ refeição (18 € c/ refeição) e o Mini-Trail 11 € s/ refeição (16 € c/ refeição); até 200 inscritos por distância, o Trail Sprint custa 18 € s/ refeição (23 € c/ refeição) e o Mini-Trail 16 € s/ refeição (21 € c/ refeição); após 200 inscritos, o Trail Sprint passa a 23 € s/ refeição (28 € c/ refeição) e o Mini-Trail a 21 € s/ refeição (26 € c/ refeição). A Caminhada custa 8 € s/ refeição (13 € c/ refeição) em todas as fases e o Kids Run é gratuito."
+    },
+    {
+      "question": "Onde e em que horários funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona na sede do CCRD Arrimal em três períodos: na sexta-feira (20 de novembro) das 20:00 às 23:00, no sábado (21 de novembro) das 14:00 às 19:00 e no domingo (22 de novembro) das 07:00 às 09:10."
+    },
+    {
+      "question": "Qual é o material obrigatório e que prémios coletivos existem?",
+      "answer": "Em todas as provas é obrigatório usar sapatilhas adequadas e telemóvel operacional; no Trail Sprint e no Mini-Trail é também obrigatório transportar reservatório de água (não há copos nos abastecimentos), manta térmica e apito (sob pena de 15 minutos de penalização). Além dos troféus individuais (Top 3 Geral e Escalões) e por equipas (soma dos 4 primeiros atletas), são atribuídos prémios monetários de 300 € (1º), 200 € (2º) e 100 € (3º) às três equipas com maior número de atletas inscritos no conjunto do Trail Sprint e Mini-Trail."
+    }
+  ],
   "short_description": "O 10º Trail Carreiros do Pastor Arrimalano 2026 realiza-se a 21 e 22 de novembro em Arrimal, Porto de Mós. Provas de 20 km, 12 km, 10 km e Kids. Inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-carreiros-do-pastor-arrimalano.webp",
   "images": [
@@ -65,6 +87,9 @@
           "price": "23.00 €",
           "until": "2026-11-17"
         }
+      ],
+      "schedule_notes": [
+        "910m D+"
       ]
     },
     {
@@ -89,6 +114,9 @@
           "price": "21.00 €",
           "until": "2026-11-17"
         }
+      ],
+      "schedule_notes": [
+        "350m D+"
       ]
     },
     {

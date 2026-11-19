@@ -1,0 +1,110 @@
+{
+  "id": 51830,
+  "slug": "trail-dos-catrinos",
+  "url": "https://www.portugalrunning.com/eventos/trail-dos-catrinos/",
+  "title": "4º Trail dos Catrinos 2026",
+  "date": "2026-10-11",
+  "date_start": "2026-10-11",
+  "date_end": null,
+  "description": "O 4º Trail dos Catrinos 2026 realiza-se no dia 11 de Outubro de 2026 (domingo) em Santa Catarina de Sítimos, no concelho de Alcácer do Sal, distrito de Setúbal. Organizada pelo Santa Catarina Futebol Clube, a prova convida os atletas a desfrutar da beleza natural do montado e das veredas alentejanas num percurso repleto de aventura e superação.\n\nCom secretariado no Centro Comunitário de Santa Catarina (abertura às 07h30), as partidas iniciam-se às 09h00 para o Trail de 27 km e a Caminhada de 11 km, e às 09h15 para o Trail Curto de 16 km (500m D+). Os traçados decorrem em caminhos de terra batida, trilhos rurais e paisagens típicas da região, com tempo limite de conclusão fixado até às 14h00.\n\nA organização técnica assegura dorsal oficial com contactos de emergência, seguro de acidentes pessoais, postos de abastecimento intermédios e finais, apoio logístico e a tradicional entrega de troféus e convívio alentejano.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local do 4º Trail dos Catrinos 2026?",
+      "answer": "O 4º Trail dos Catrinos 2026 realiza-se no dia 11 de Outubro de 2026 (Domingo) em Santa Catarina de Sítimos, no concelho de Alcácer do Sal (distrito de Setúbal)."
+    },
+    {
+      "question": "A que horas têm início as provas?",
+      "answer": "O Trail Longo (27 km) e a Caminhada (11 km) têm início às 09:00, enquanto o Trail Curto (16 km) parte às 09:15."
+    },
+    {
+      "question": "Quais são os percursos e distâncias disponíveis?",
+      "answer": "O evento disponibiliza o Trail Longo de 27 km, o Trail Curto de 16 km (500m D+) e a Caminhada pedestre de 11 km por trilhos do montado alentejano."
+    },
+    {
+      "question": "Quais são os valores de inscrição no evento?",
+      "answer": "Os valores de inscrição são de 13,00 € para o Trail Longo (27 km), 12,00 € para o Trail Curto (16 km) e 9,00 € para a Caminhada (11 km)."
+    },
+    {
+      "question": "Onde posso realizar a inscrição e consultar os resultados?",
+      "answer": "As inscrições oficiais realizam-se online na plataforma oficial de bilheteira. As classificações oficiais e tempos finais são publicados no portal Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do 4º Trail dos Catrinos 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-dos-catrinos-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-dos-catrinos-1.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Santa Catarina Futebol Clube",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Centro Comunitário de Santa Catarina, Alcácer do Sal, Setúbal",
+    "street_address": null,
+    "locality": "Alcácer do Sal",
+    "region": "Setúbal",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/4o-trail-dos-catrinos",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/4o-trail-dos-catrinos",
+  "regulations_url": "https://assets.acorrer.pt/media/9610/6a3a5bfae3def_Regulamento.pdf",
+  "modified_at": "2026-10-19T11:25:38+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 27km",
+      "date": "2026-10-11",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "13.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 16km",
+      "date": "2026-10-11",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": null,
+          "price": "12.00 €",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "500m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 11km",
+      "date": "2026-10-11",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "9.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O Grande Prémio da Vinha e do Vinho 2026 (1ª edição) realiza-se no domingo, 15 de novembro de 2026, na nobre cidade de Borba, no distrito de Évora. Organizada pelo Município de Borba com o apoio técnico e arbitragem da Associação de Atletismo de Évora (AAE), a prova celebra a tradição vitivinícola do Alentejo e integra as afamadas festividades da Festa da Vinha e do Vinho.\n\nCom concentração e partidas junto ao Pavilhão de Eventos de Borba, a manhã desportiva arranca às 08:40 com as provas dos escalões jovens (Sub10 a Sub18), culminando às 09:30 com a Corrida Principal de 10 km e às 09:35 com a Caminhada de 5 km. O evento é de participação 100% gratuita, contemplando prémios monetários para os primeiros classificados, t-shirt técnica oficial, medalha finisher e seguro para todos os atletas.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Grande Prémio da Vinha e do Vinho 2026?",
+      "answer": "O evento realiza-se no domingo, 15 de novembro de 2026, com partidas e concentração junto ao Pavilhão de Eventos de Borba (Évora)."
+    },
+    {
+      "question": "Quanto custa a inscrição e o que inclui?",
+      "answer": "A participação é totalmente gratuita e inclui dorsal com chip, seguro desportivo, t-shirt técnica, medalha finisher e abastecimento."
+    },
+    {
+      "question": "Quais são as provas e horários do programa?",
+      "answer": "As provas jovens (1km a 3km) partem entre as 08:40 e as 09:10, a Corrida de 10 km parte às 09:30 e a Caminhada de 5 km às 09:35."
+    },
+    {
+      "question": "Existem prémios monetários na Corrida de 10 km?",
+      "answer": "Sim, a organização atribui prémios monetários para os três primeiros da geral masculina e feminina, vencedores por escalão e equipa mais numerosa."
+    },
+    {
+      "question": "Até quando decorre o prazo de inscrição?",
+      "answer": "As inscrições encerram a 10 de novembro de 2026 no portal ACorrer, estando limitadas a um total de 400 vagas."
+    }
+  ],
   "short_description": "Guia do Grande Prémio da Vinha e do Vinho 2026 em Borba (15 nov). Corrida de 10 km e caminhada de 5 km gratuitas com prémios e dorsais. Inscrições abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-grande-premio-da-vinha-e-do-vinho.webp",
   "images": [
@@ -41,6 +63,45 @@
   "results_url": "https://acorrer.pt/eventos/1o-grande-premio-da-vinha-e-do-vinho",
   "regulations_url": "https://assets.acorrer.pt/media/9809/6a74753198f39_Regulamento.pdf",
   "modified_at": "2026-11-12T06:20:09+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Principal 10K",
+      "date": "2026-11-15",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "Grátis (até 10 Nov (limite 400 vagas))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada da Vinha e do Vinho 5K",
+      "date": "2026-11-15",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "Grátis",
+          "until": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "name": "Provas Jovens (Sub10 a Sub18)",
+      "date": "2026-11-15",
+      "time": "08:40",
+      "pricing": [
+        {
+          "name": "Escalões de Formação",
+          "price": "Grátis",
+          "until": "2026-11-10"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.8100677,
     "longitude": -7.456280599999999

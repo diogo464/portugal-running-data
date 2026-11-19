@@ -7,6 +7,28 @@
   "date_start": "2026-12-19",
   "date_end": "2026-12-19",
   "description": "A São Silvestre Vila do Conde 2026 realiza-se no sábado, 19 de dezembro de 2026, percorrendo a frente marítima e o centro histórico de Vila do Conde, no distrito do Porto. Promovida pela ProEvents em cooperação com o Município de Vila do Conde, a prova integra o prestigiado circuito ProEvents Running Series.\n\nCom partida e meta instaladas nos Jardins da Avenida Júlio Graça pelas 17h00, o programa oficial conta com a competitiva Corrida de 10 km cronometrada eletronicamente com chip e com a participativa Caminhada de 5 km. O tempo limite da prova é de duas horas.\n\nAs inscrições oficiais decorrem online, incluindo dorsal oficial com chip, abastecimentos ao longo do percurso e na meta, t-shirt técnica comemorativa e medalha oficial de participação para todos os finalistas.",
+  "faq": [
+    {
+      "question": "Quando se realiza a São Silvestre de Vila do Conde 2026?",
+      "answer": "O evento realiza-se no sábado, 19 de dezembro de 2026, com início agendado para as 17h00."
+    },
+    {
+      "question": "Onde é o local de partida e chegada da prova?",
+      "answer": "A partida e a meta estão localizadas nos Jardins da Avenida Júlio Graça, em Vila do Conde."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa inclui a Corrida de 10 km (competitiva com chip) e a Caminhada de 5 km (lúdica e familiar)."
+    },
+    {
+      "question": "Qual é a duração máxima permitida para concluir o percurso?",
+      "answer": "O tempo limite global da prova é de 2 horas a contar da partida oficial."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e fazer a inscrição?",
+      "answer": "As inscrições e o regulamento oficial detalhado encontram-se disponíveis na plataforma oficial do evento."
+    }
+  ],
   "short_description": "A São Silvestre de Vila do Conde 2026 realiza-se a 19 de dezembro nos Jardins Júlio Graça. Consulta percurso de 10k, caminhada e inscrições oficiais abertas!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/sao-silvestre-vila-do-conde-2026.webp",
   "images": [
@@ -43,6 +65,45 @@
   "results_url": null,
   "regulations_url": "https://ssilvestreviladoconde2026.statusmarathon.run/uploads/ssilvestreviladoconde2026/editor/Regulamento_Sao_Silvestre_Vila_do_Conde_2026.pdf",
   "modified_at": "2026-11-11T07:44:16+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 Km",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Fase Inicial",
+          "price": "10.00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "Fase Geral",
+          "price": "12.00 €",
+          "until": "2026-12-16"
+        }
+      ],
+      "schedule_notes": [
+        "Plano e rápido à beira-mar e zona ribeirinha"
+      ]
+    },
+    {
+      "name": "Caminhada 5 Km",
+      "date": "2026-12-19",
+      "time": "17:05",
+      "pricing": [
+        {
+          "name": "Caminhada sem Medalha",
+          "price": "8.00 €",
+          "until": "2026-12-16"
+        },
+        {
+          "name": "Caminhada com Medalha",
+          "price": "10.00 €",
+          "until": "2026-12-16"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.3494104,
     "longitude": -8.7473951

@@ -7,6 +7,28 @@
   "date_start": "2027-03-06",
   "date_end": "2027-03-06",
   "description": "O Sharish Monsaraz Natur Trail 2027 (12ª edição) realiza-se no sábado, 6 de março de 2027, tendo como palco a histórica vila medieval de Monsaraz, no concelho de Reguengos de Monsaraz, distrito de Évora. Sob o lema «Correr entre o Céu e a Terra», o evento integra o calendário do circuito Best Trail Series e mantém a certificação junto da ATRP/FPA, ITRA e UTMB Index.\n\nCom partida e meta instaladas no emblemático Castelo de Monsaraz, vais percorrer trilhos panorâmicos que ligam as muralhas seculares, a Serra dos Motrinos e as margens do Grande Lago Alqueva. O programa competitivo divide-se entre o Trail 50K (2000m D+, partida às 08:30, limite de 10 horas), o Trail 30K (1500m D+, 08:30), o Trail 20K (1000m D+, 09:00), o Trail 10K (600m D+, 09:30) e a Caminhada de 10 km (09:30).\n\nCoorganizada pelo GD Piranhas do Alqueva / Sharish Gin e pela Carlos Sá Nature Events, a prova arranca na véspera (5 de março) com a abertura do secretariado e a tertúlia oficial na Destilaria Sharish Gin, em Reguengos de Monsaraz, garantindo abastecimentos estruturados em regime de semiautossuficiência e acompanhamento de tempos em direto. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Sharish Monsaraz Natur Trail 2027 e onde funciona o secretariado?",
+      "answer": "As provas realizam-se no sábado, 6 de março de 2027. O secretariado funciona na sexta-feira (5 de março, das 14:00 às 18:00) na Destilaria Sharish Gin, em Reguengos de Monsaraz, e no sábado a partir das 06:30 no Castelo de Monsaraz."
+    },
+    {
+      "question": "Quais são os horários de partida e as distâncias oficiais no Castelo de Monsaraz?",
+      "answer": "Todas as distâncias partem do Castelo de Monsaraz: o Trail 50K (2000m D+) e o Trail 30K (1500m D+) arrancam às 08:30; o Trail 20K (1000m D+) parte às 09:00; e o Trail 10K (600m D+) juntamente com a Caminhada (10 km) partem às 09:30."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição para a edição de 2027?",
+      "answer": "De 1 a 8 de setembro de 2026 os valores são de 35 € (50K), 28 € (30K), 22 € (20K), 18 € (10K) e 15 € (Caminhada). Até 30 de novembro passam para 40 €, 30 €, 25 €, 20 € e 15 €, e até 31 de janeiro de 2027 fixam-se em 45 €, 35 €, 30 €, 25 € e 20 €."
+    },
+    {
+      "question": "Qual é o tempo limite e o material obrigatório exigido no percurso?",
+      "answer": "O Trail 50K tem um tempo limite de 10 horas. Para as provas de 50K, 30K e 20K é obrigatório transportar reservatório com mínimo de 1L de líquidos, telemóvel funcional, manta térmica e apito, além de copo ou recipiente próprio pois não há copos nos abastecimentos."
+    },
+    {
+      "question": "Quem organiza o evento e que certificações atribui?",
+      "answer": "A prova é coorganizada pelo GD Piranhas do Alqueva / Sharish Gin e pela Carlos Sá Nature Events, integrando o circuito Best Trail Series, com atribuição de pontos ITRA (2 pontos nos 50K e 1 ponto nos 30K), UTMB Index e candidatura aos circuitos da ATRP/FPA."
+    }
+  ],
   "short_description": "O Sharish Monsaraz Natur Trail 2027 realiza-se a 6 de março em Monsaraz, com Trail de 50K, 30K, 20K, 10K e Caminhada. Inscreve-te na prova oficial do Alqueva!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-sharish-monsaraz-natur-trail-3.webp",
   "images": [
@@ -48,6 +70,144 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/sharish-monsaraz-natur-trail-2027/regulamento_pt_1787614067.pdf",
   "modified_at": "2026-11-11T07:46:40+00:00",
+  "subevents": [
+    {
+      "name": "Trail 50K (Trail Ultra) (50 km)",
+      "date": "2027-03-06",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "Lançamento",
+          "price": "35.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 1",
+          "price": "40.00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "45.00 €",
+          "until": "2027-01-31"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 2000m D+",
+        "⏱️ Limite: 10h00",
+        "💧 Abastecimentos: 6 PACs (Coutada, Serra dos Motrinos, Porteira do Demo, São Gens, Dona Amada e M514)",
+        "🎒 Material Obrigatório: Reservatório mín. 1L de líquidos, telemóvel funcional, manta térmica e apito"
+      ]
+    },
+    {
+      "name": "Trail 30K (Trail Longo) (30 km)",
+      "date": "2027-03-06",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "Lançamento",
+          "price": "28.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 1",
+          "price": "30.00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "35.00 €",
+          "until": "2027-01-31"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1500m D+",
+        "💧 Abastecimentos: 4 PACs ao longo do percurso",
+        "🎒 Material Obrigatório: Reservatório mín. 1L de líquidos, telemóvel funcional, manta térmica e apito"
+      ]
+    },
+    {
+      "name": "Trail 20K (Trail Curto) (20 km)",
+      "date": "2027-03-06",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Lançamento",
+          "price": "22.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 1",
+          "price": "25.00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "30.00 €",
+          "until": "2027-01-31"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1000m D+",
+        "💧 Abastecimentos: 3 PACs ao longo do percurso",
+        "🎒 Material Obrigatório: Reservatório mín. 1L de líquidos, telemóvel funcional, manta térmica e apito"
+      ]
+    },
+    {
+      "name": "Trail 10K (10 km)",
+      "date": "2027-03-06",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Lançamento",
+          "price": "18.00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 1",
+          "price": "20.00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "25.00 €",
+          "until": "2027-01-31"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 600m D+",
+        "💧 Abastecimentos: 1 PAC no percurso"
+      ]
+    },
+    {
+      "name": "Caminhada (10 km)",
+      "date": "2027-03-06",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "15.00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "Fase 2",
+          "price": "20.00 €",
+          "until": "2027-01-31"
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: 1 PAC no percurso"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.4422826,
     "longitude": -7.381724899999999

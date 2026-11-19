@@ -7,6 +7,28 @@
   "date_start": "2027-05-23",
   "date_end": "2027-05-23",
   "description": "A Maratona de Cidade do Cabo 2027 (Sanlam Cape Town Marathon) realiza-se no fim de semana de 22 e 23 de maio de 2027, com a prova rainha dos 42,195 km agendada para a manhã de domingo, 23 de maio de 2027, na deslumbrante metrópole da Cidade do Cabo, África do Sul. A edição de 2027 assinala um marco histórico no atletismo mundial: após superar com distinção a segunda fase de avaliação em maio de 2026, a prova estreia-se oficialmente como o 8º membro das Abbott World Marathon Majors e a primeira Major de sempre realizada no continente africano.\n\nCom partida na Fritz Sonnenberg Road e chegada junto ao icónico DHL Stadium em Green Point, o percurso homologado de 42,195 km (tempo limite de 6 horas e 30 minutos) combina vistas panorâmicas sobre o Oceano Atlântico em Sea Point com o cenário monumental da Table Mountain, passando pelos principais marcos históricos e culturais da chamada Mother City. O programa de sábado, 22 de maio, integra as populares corridas de estrada Peace Run de 10 km e 5 km, bem como as exigentes provas de montanha do Cape Town Trail Marathon (43 km, 22 km e 11 km) nos trilhos do Parque Nacional da Table Mountain.\n\nOrganizada sob a égide da Western Province Athletics, Athletics South Africa e ASEM Running com o patrocínio principal da Sanlam, a prova atribui a cobiçada estrela oficial no caminho para a Six Star / Nine Star Finisher das AbbottWMM. Após o encerramento do sorteio geral (Ballot) para os 42,2 km, os atletas internacionais e portugueses podem garantir dorsal oficial através dos Operadores Turísticos Internacionais Oficiais (ITO) — incluindo agências acreditadas para a Península Ibérica — ou através dos programas solidários oficiais (Run for Charity). Consulta também o guia completo das principais Maratonas em Portugal e planeia o teu ritmo na nossa Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Maratona de Cidade do Cabo 2027?",
+      "answer": "O fim de semana da Sanlam Cape Town Marathon decorre a 22 e 23 de maio de 2027 na Cidade do Cabo, África do Sul. As provas Peace Run (10 km e 5 km) e o Cape Town Trail (43 km, 22 km e 11 km) realizam-se no sábado, 22 de maio, enquanto a Maratona principal de 42,195 km parte na manhã de domingo, 23 de maio de 2027."
+    },
+    {
+      "question": "A Maratona de Cidade do Cabo 2027 faz parte das Abbott World Marathon Majors?",
+      "answer": "Sim. Confirmada oficialmente em junho de 2026 após aprovar a segunda fase de avaliação, a edição de 2027 estreia a Maratona da Cidade do Cabo como a 8ª prova do circuito Abbott World Marathon Majors e a primeira Major da história no continente africano."
+    },
+    {
+      "question": "Como funcionam as inscrições para atletas portugueses e internacionais?",
+      "answer": "O acesso à Maratona de 42,195 km faz-se através do sorteio oficial (Ballot, encerrado em junho de 2026) ou com dorsal garantido através do Programa Internacional de Operadores Turísticos Oficiais (ITO — que conta com operadores acreditados em Portugal e Espanha, como a Endeavor Maratones e a Travelmarathon) e de vagas solidárias (Run for Charity)."
+    },
+    {
+      "question": "Onde é a partida e chegada e qual é o tempo limite da maratona?",
+      "answer": "A partida e a chegada situam-se no complexo desportivo de Green Point, junto ao DHL Stadium (Fritz Sonnenberg Road / Beach Road), na Cidade do Cabo. O tempo limite oficial para concluir os 42,195 km é de 6 horas e 30 minutos."
+    },
+    {
+      "question": "Que outras distâncias integram o evento além dos 42,195 km?",
+      "answer": "Além da maratona de estrada no domingo, o programa de sábado inclui duas corridas urbanas abertas a todos os ritmos — a Peace Run 10 km e a Peace Run 5 km — e três provas de trail running nas encostas da Table Mountain e Signal Hill: Trail Marathon de 43 km, Trail de 22 km e Trail de 11 km."
+    }
+  ],
   "short_description": "A Maratona de Cidade do Cabo 2027 realiza-se a 23 de maio na África do Sul. Estreia da 1ª World Marathon Major em África (42,2 km, 10 km e Trail). Inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-maratona-de-cidade-do-cabo.webp",
   "images": [
@@ -48,6 +70,72 @@
   "results_url": null,
   "regulations_url": "https://capetownmarathon.com/international-travel-program/",
   "modified_at": "2026-11-11T07:55:35+00:00",
+  "subevents": [
+    {
+      "name": "Sanlam Cape Town Marathon 42,2 Km (Abbott World Marathon Major)",
+      "date": "2027-05-23",
+      "time": "06:15",
+      "pricing": [
+        {
+          "name": "Sorteio Internacional (Ballot) / ITO",
+          "price": "160,00 USD (Via Ballot ou Operadores Oficiais)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: Abastecimentos a cada 2,5 km + meta"
+      ]
+    },
+    {
+      "name": "Peace Run 10 Km",
+      "date": "2027-05-22",
+      "time": "07:00",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "330 ZAR (até esgotar vagas)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: Postos intermédios + meta"
+      ]
+    },
+    {
+      "name": "Peace Run 5 Km",
+      "date": "2027-05-22",
+      "time": "08:15",
+      "pricing": [
+        {
+          "name": "Inscrição Geral",
+          "price": "170 ZAR (até esgotar vagas)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: Abastecimento na meta"
+      ]
+    },
+    {
+      "name": "Cape Town Trail Marathon (43 Km / 22 Km / 11 Km)",
+      "date": "2027-05-22",
+      "time": "06:00",
+      "pricing": [
+        {
+          "name": "Trail 11 km / 22 km / 43 km",
+          "price": "450 a 1450 ZAR (até esgotar vagas)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: Postos de montanha + meta"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": -33.922087,
     "longitude": 18.4231418

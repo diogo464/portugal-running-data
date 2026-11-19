@@ -1,0 +1,105 @@
+{
+  "id": 50112,
+  "slug": "legua-diario-de-coimbra",
+  "url": "https://www.portugalrunning.com/eventos/legua-diario-de-coimbra/",
+  "title": "27ª Légua Diário de Coimbra 2026",
+  "date": "2026-10-05",
+  "date_start": "2026-10-05",
+  "date_end": null,
+  "description": "A 27ª Légua Diário de Coimbra 2026 realiza-se na segunda-feira, 5 de outubro de 2026 (feriado nacional), afirmando-se como uma das mais carismáticas e tradicionais provas de atletismo da cidade dos estudantes. Fruto de uma coorganização entre o Diário de Coimbra, a Câmara Municipal de Coimbra e a Associação Distrital de Atletismo de Coimbra (ADAC), o evento percorre artérias históricas e monumentais da cidade, com tiro de partida na emblemática Rua da Sofia e chegada triunfal na Praça 8 de Maio.\n\nCom um percurso rápido de 5 quilómetros devidamente homologados pela World Athletics, a corrida competitiva integra o calendário internacional oficial e conta com cronometragem eletrónica por chip, desafiando atletas federados e populares a superarem as suas melhores marcas pessoais. Em simultâneo, a Caminhada de 5 km mobiliza famílias e entusiastas de todas as idades num ambiente festivo de promoção da saúde e do património conimbricense, incluindo abastecimento a meio do percurso, reforço na meta, medalha comemorativa para todos os finalistas e t-shirt oficial técnica do evento.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário de partida da 27ª Légua Diário de Coimbra 2026?",
+      "answer": "A prova realiza-se no feriado nacional de 5 de outubro de 2026 (segunda-feira). A partida da Corrida de 5 km dá-se às 09:30 e a partida da Caminhada de 5 km às 09:31, após sessão de aquecimento às 09:05."
+    },
+    {
+      "question": "Onde se localizam os pontos de partida e de meta da prova?",
+      "answer": "A partida tem lugar na histórica Rua da Sofia e a linha de meta está instalada na emblemática Praça 8 de Maio, no coração da Baixa de Coimbra."
+    },
+    {
+      "question": "O percurso de 5 km da corrida é homologado oficialmente?",
+      "answer": "Sim. O traçado de 5 km possui homologação internacional oficial e integra o calendário global da World Athletics, garantindo marcas oficiais com cronometragem eletrónica por chip da Lap2Go."
+    },
+    {
+      "question": "Quais são os prazos e valores de inscrição no evento?",
+      "answer": "As inscrições estão abertas na plataforma Lap2Go até 30 de setembro de 2026 (ou até esgotar o limite de 500 vagas por prova). Na 1ª fase o valor foi de 4,96 €; na 2ª fase e última hora é de 8,96 € para a Corrida e 6,96 € para a Caminhada."
+    },
+    {
+      "question": "O que inclui a inscrição e quais são os abastecimentos previstos?",
+      "answer": "A inscrição dá direito a dorsal com chip (na corrida), t-shirt oficial técnica (obrigatória na caminhada), medalha de finalista, seguro desportivo, abastecimento de água intermédio e reforço final na meta da Praça 8 de Maio."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da 27ª Légua Diário de Coimbra 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/legua-diario-de-coimbra-2026-1.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/legua-diario-de-coimbra-2026-1.webp"
+  ],
+  "categories": [
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Diário de Coimbra, Câmara Municipal de Coimbra e ADAC",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Rua da Sofia (Partida) e Praça 8 de Maio (Meta), Coimbra",
+    "street_address": null,
+    "locality": "Coimbra",
+    "region": "Coimbra",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/legua-diario-coimbra-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/legua-diario-coimbra-2026",
+  "regulations_url": "https://s3.lap2go.com/events/2026/legua-diario-coimbra/Regulamento-legua-diario-coimbra-2026_Rev20260324_v2-min.pdf",
+  "modified_at": "2026-10-19T11:22:53+00:00",
+  "subevents": [
+    {
+      "name": "Corrida da Légua Diário de Coimbra",
+      "date": "2026-10-05",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "4.96 € (24/05/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase e Última Hora",
+          "price": "8.96 € (30/09/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Légua Diário de Coimbra",
+      "date": "2026-10-05",
+      "time": "09:31",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "4.96 € (24/05/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase e Última Hora",
+          "price": "6.96 € (30/09/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

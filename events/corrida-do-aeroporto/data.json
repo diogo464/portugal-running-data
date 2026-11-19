@@ -1,0 +1,95 @@
+{
+  "id": 67595,
+  "slug": "corrida-do-aeroporto",
+  "url": "https://www.portugalrunning.com/eventos/corrida-do-aeroporto/",
+  "title": "II Corrida do Aeroporto 2026",
+  "date": "2026-09-27",
+  "date_start": "2026-09-27",
+  "date_end": null,
+  "description": "A II Corrida do Aeroporto 2026 realiza-se no dia 27 de Setembro de 2026 (Domingo), com partidas a partir das 09:00 em Santa Cruz, na Ilha da Madeira. Organizada em parceria conjunta pela ANA, Aeroportos de Portugal S.A. e pela AARAM (Associação de Atletismo da Região Autónoma da Madeira), a prova proporciona uma experiência atlética única em redor das instalações e marginal do Aeroporto Internacional da Madeira Cristiano Ronaldo.\n\nO programa oficial integra a prova principal de 3,1 km (com partida às 09h05 para atletas nascidos em 2010 ou antes) e uma caminhada solidária e popular de 1,6 km (às 09h00, acessível a todas as idades). O traçado decorre em asfalto junto à Av. Marginal, edifícios de manutenção e terminal de carga, com meta instalada junto ao parque de estacionamento das Rent-a-Car. A inscrição tem um cariz beneficente (2€), revertendo a totalidade do valor a favor da Associação Pegadas do Coração, contemplando ainda o sorteio de viagens aéreas entre os participantes e trabalhadores da comunidade aeroportuária.\n\nA realização e coordenação técnica estão a cargo da ANA, Aeroportos de Portugal S.A. / AARAM, assegurando cronometragem com chip, seguro desportivo, segurança viária policial e apoio de primeiros socorros para todos os inscritos.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a II Corrida do Aeroporto 2026?",
+      "answer": "A prova realiza-se no domingo, 27 de Setembro de 2026, em Santa Cruz, junto ao Aeroporto Internacional da Madeira, com a caminhada às 09h00 e a corrida de 3,1 km às 09h05."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O evento é composto por duas distâncias oficiais: a Corrida Principal de 3,1 km e a Caminhada Solidária de 1,6 km."
+    },
+    {
+      "question": "Quem é a entidade organizadora da prova?",
+      "answer": "A organização conjunta está a cargo da ANA, Aeroportos de Portugal S.A. e da Associação de Atletismo da Região Autónoma da Madeira (AARAM)."
+    },
+    {
+      "question": "Onde posso consultar o regulamento e programa oficial?",
+      "answer": "O regulamento oficial em PDF e o programa detalhado podem ser consultados diretamente no link oficial da AARAM disponibilizado na ficha técnica do evento."
+    },
+    {
+      "question": "Como funciona a inscrição e qual o seu valor?",
+      "answer": "A inscrição tem o custo simbólico de 2€ (revertendo integralmente para a Associação Pegadas do Coração) e é efetuada online através do formulário oficial da organização até ao limite de 300 participantes."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da II Corrida do Aeroporto 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/rfm-performance-manz-games.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/rfm-performance-manz-games.webp"
+  ],
+  "categories": [
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "AARAM",
+  "organizer_slugs": [
+    "aaram"
+  ],
+  "location": {
+    "name": "Santa Cruz, Ilha da Madeira",
+    "street_address": null,
+    "locality": "Ilha da Madeira",
+    "region": "Madeira",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://atletismodamadeira.pt/event/corrida-do-aeroporto-2/",
+  "registration_url": null,
+  "results_url": "https://atletismodamadeira.pt/event/corrida-do-aeroporto-2/",
+  "regulations_url": "https://atletismodamadeira.pt/wp-content/uploads/2026/07/E26-51_Corrida-Aeroporto-1.pdf",
+  "modified_at": "2026-10-19T11:07:48+00:00",
+  "subevents": [
+    {
+      "name": "Prova Principal – 3,1 km",
+      "date": "2026-09-27",
+      "time": "09:05",
+      "pricing": [
+        {
+          "name": "Inscrição Solidária",
+          "price": "2€ (14 de setembro)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Solidária – 1,6 km",
+      "date": "2026-09-27",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Solidária",
+          "price": "2€ (14 de setembro)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

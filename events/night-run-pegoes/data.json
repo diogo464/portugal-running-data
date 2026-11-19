@@ -1,0 +1,106 @@
+{
+  "id": 57489,
+  "slug": "night-run-pegoes",
+  "url": "https://www.portugalrunning.com/eventos/night-run-pegoes/",
+  "title": "1ª Night Run Pegões 2026",
+  "date": "2026-10-24",
+  "date_start": "2026-10-24",
+  "date_end": null,
+  "description": "A 1ª Night Run Pegões 2026 é um evento desportivo noturno de corrida e caminhada organizado pela Associação para a Formação e Desenvolvimento Desportivo (AFDD), em protocolo com a Câmara Municipal do Montijo e a União das Freguesias de Pegões e Santo Isidro de Pegões, integrado nas celebrações oficiais do aniversário da freguesia. Com partida e chegada em frente ao edifício da Junta de Freguesia de Pegões, a iniciativa conjuga animação desportiva, espírito comunitário e convívio popular sob o ambiente noturno.\n\nO programa integra a veloz Corrida de 10 km (com cronometragem por chip eletrónico e tempo limite de 3 horas), a participativa Caminhada de 5 km e a entusiasta Kids Race de 400 m para os mais jovens (4 aos 12 anos). Os participantes contam com apoio logístico completo, dorsal, seguro desportivo, abastecimentos na meta, medalha finisher, balneários com duches quentes na Escola EB 2,3 de Pegões e opção de jantar convívio de encerramento.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário da 1ª Night Run Pegões 2026?",
+      "answer": "O evento decorre na tarde e noite de sábado, 24 de outubro de 2026. A Kids Race de 400 m parte às 18:00, a Corrida de 10 km inicia-se às 18:10 e a Caminhada de 5 km arranca às 18:15."
+    },
+    {
+      "question": "Onde se localizam a partida, a chegada e o secretariado?",
+      "answer": "Todo o centro nevrálgico do evento, incluindo secretariado (abertura às 16:00), pórtico de partida e meta, está concentrado junto ao edifício da Junta de Freguesia de Pegões, concelho do Montijo."
+    },
+    {
+      "question": "Quais são os preços de inscrição e até quando é possível participar?",
+      "answer": "A Corrida de 10 km tem o custo de 13,00 €, a Caminhada de 5 km tem o valor de 8,00 € e a Kids Race é gratuita (t-shirt opcional por 4,00 €). As inscrições terminam a 22 de outubro de 2026 na plataforma Acorrer.pt."
+    },
+    {
+      "question": "Que serviços e balneários estão assegurados aos participantes?",
+      "answer": "A organização disponibiliza dorsal, cronometragem por chip na corrida, seguro desportivo, abastecimentos, medalha de finalista e balneários com duches quentes nas instalações da Escola EB 2,3 de Pegões."
+    },
+    {
+      "question": "Existe opção de jantar ou convívio pós-prova?",
+      "answer": "Sim. Os participantes e acompanhantes podem adquirir antecipadamente a senha para o jantar convívio pelo valor de 8,00 €, proporcionando um momento de confraternização comunitária no final das entregas de prémios."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da 1ª Night Run Pegões 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-night-run-pegoes.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-night-run-pegoes.webp"
+  ],
+  "categories": [
+    "10k",
+    "kids",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação para a Formação e Desenvolvimento Desportivo (AFDD) e Município do Montijo",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Pegões, Setúbal",
+    "street_address": null,
+    "locality": "Pegões",
+    "region": "Setúbal",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/night-run-pegoes",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/night-run-pegoes",
+  "regulations_url": "https://assets.acorrer.pt/media/9807/6a74316d0c87f_regulamento.pdf",
+  "modified_at": "2026-10-24T23:17:34+00:00",
+  "subevents": [
+    {
+      "name": "Kids Race 400 m",
+      "date": "2026-10-24",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "Gratuito",
+          "until": "2026-10-22"
+        }
+      ]
+    },
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-10-24",
+      "time": "18:10",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "13,00 €",
+          "until": "2026-10-22"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-10-24",
+      "time": "18:15",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "8,00 €",
+          "until": "2026-10-22"
+        }
+      ]
+    }
+  ]
+}

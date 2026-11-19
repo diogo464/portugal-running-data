@@ -1,0 +1,118 @@
+{
+  "id": 66906,
+  "slug": "trail-solidario-trata-me-bem",
+  "url": "https://www.portugalrunning.com/eventos/trail-solidario-trata-me-bem/",
+  "title": "Trail Solidário Trata-me bem 2026",
+  "date": "2026-11-07",
+  "date_start": "2026-11-07",
+  "date_end": "2026-11-07",
+  "description": "O Trail Solidário Trata-me bem 2026 realiza-se no sábado, 7 de novembro de 2026, no Polivalente do Bacelo em Évora. Esta iniciativa desportiva e beneficente nasce do sonho da mentora Ana Dias para angariar fundos vitais para a construção de um santuário animal com capacidade para acolher com segurança e carinho mais de 60 gatos ao encargo da associação.\n\nTrata-se de um evento informal e festivo que convida toda a comunidade a correr ou caminhar por uma causa nobre. O programa inclui as provas de corrida de 20 km (08:00) e 10 km (11:00), bem como as caminhadas populares de 2 km (14:00) e 5 km (15:30), com reforços de água e fruta. Os participantes são convidados a vestir uma camisola branca e a levantar o identificador prévio no Polivalente do Bacelo.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Solidário Trata-me bem 2026?",
+      "answer": "O evento desportivo e solidário realiza-se no sábado, 7 de novembro de 2026, com ponto de encontro e partidas junto ao Polivalente do Bacelo, em Évora."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "O programa conta com a Corrida de 20 km às 08:00, Corrida de 10 km às 11:00, Caminhada de 2 km às 14:00 e Caminhada de 5 km às 15:30."
+    },
+    {
+      "question": "Qual é o objetivo e causa solidária da iniciativa?",
+      "answer": "Todos os fundos angariados revertem diretamente para a criação de um santuário animal dedicado aos mais de 60 gatos acolhidos pela associação Trata-me bem."
+    },
+    {
+      "question": "Quando e onde devem ser levantados os identificadores?",
+      "answer": "A entrega de identificadores realiza-se na porta principal do Polivalente do Bacelo a 5 de novembro (17h–20h) e 6 de novembro (18h–20h)."
+    },
+    {
+      "question": "Como posso realizar a inscrição na prova?",
+      "answer": "A inscrição pode ser formalizada através do formulário oficial no Google Forms disponibilizado pela organização e acompanhado no portal Portugal Running."
+    }
+  ],
+  "short_description": "O Trail Solidário Trata-me Bem 2026 realiza-se a 7 de novembro no Funchal, Madeira. Participa no trail noturno de 11 km ou caminhada de 7 km e inscreve-te já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-solidario-trata-me-bem.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-solidario-trata-me-bem.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Trata-me bem / Ana Dias",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Évora",
+    "street_address": null,
+    "locality": "Évora",
+    "region": "Évora",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://forms.gle/CvQx4QQQRVEpSYMo8",
+  "registration_url": null,
+  "results_url": "https://forms.gle/CvQx4QQQRVEpSYMo8",
+  "regulations_url": "https://forms.gle/CvQx4QQQRVEpSYMo8",
+  "modified_at": "2026-11-04T08:09:07+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 20 Km",
+      "date": "2026-11-07",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Inscrição Solidária",
+          "price": "Donativo",
+          "until": "2026-11-05"
+        }
+      ]
+    },
+    {
+      "name": "Corrida 10 Km",
+      "date": "2026-11-07",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Inscrição Solidária",
+          "price": "Donativo",
+          "until": "2026-11-05"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 2 Km",
+      "date": "2026-11-07",
+      "time": "14:00",
+      "pricing": [
+        {
+          "name": "Inscrição Solidária",
+          "price": "Donativo",
+          "until": "2026-11-05"
+        }
+      ],
+      "schedule_notes": [
+        "Percurso Familiar"
+      ]
+    },
+    {
+      "name": "Caminhada 5 Km",
+      "date": "2026-11-07",
+      "time": "15:30",
+      "pricing": [
+        {
+          "name": "Inscrição Solidária",
+          "price": "Donativo",
+          "until": "2026-11-05"
+        }
+      ]
+    }
+  ]
+}

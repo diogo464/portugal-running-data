@@ -1,0 +1,125 @@
+{
+  "id": 69033,
+  "slug": "sao-silvestre-alcochete",
+  "url": "https://www.portugalrunning.com/eventos/sao-silvestre-alcochete/",
+  "title": "VI Corrida São Silvestre de Alcochete 2026",
+  "date": "2026-12-12",
+  "date_start": "2026-12-12",
+  "date_end": "2026-12-12",
+  "description": "A VI Corrida São Silvestre de Alcochete 2026 realiza-se no dia 12 de Dezembro de 2026 (Sábado), com partida agendada para as 18:00 no Largo de São João em Alcochete, distrito de Setúbal. Esta emblemática corrida noturna celebra a época natalícia pelas artérias históricas e margem ribeirinha da vila.\n\nO programa desportivo contempla a prova principal de 10 km, uma corrida acessível de 5 km e uma Caminhada de 5 km para todas as idades, além da São Silvestre Kids (400m e 700m). O evento conta com abastecimentos no percurso e meta, cronometragem eletrónica por chip e t-shirt técnica e medalha a todos os finalistas.\n\nA iniciativa é organizada pela Câmara Municipal de Alcochete, com o apoio do movimento associativo e forças de segurança, garantindo rigor logístico e um ambiente de festa para toda a família.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a VI Corrida São Silvestre de Alcochete 2026?",
+      "answer": "O evento realiza-se no dia 12 de Dezembro de 2026 (Sábado) com partida às 18:00 no Largo de São João, junto à Igreja Matriz de Alcochete."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis na prova?",
+      "answer": "O programa inclui a Corrida de 10 km, Corrida de 5 km, Caminhada de 5 km e a São Silvestre Kids (400m e 700m)."
+    },
+    {
+      "question": "Como e onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online através da plataforma oficial em https://acorrer.pt/eventos/6-corrida-sao-silvestre-de-alcochete."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "O evento é uma iniciativa e organização da Câmara Municipal de Alcochete."
+    },
+    {
+      "question": "O que inclui a inscrição no evento?",
+      "answer": "A inscrição inclui t-shirt técnica oficial, dorsal com chip de cronometragem, seguro desportivo, abastecimentos e medalha de participação."
+    }
+  ],
+  "short_description": "A VI Corrida São Silvestre de Alcochete 2026 realiza-se a 12 de Dezembro. Consulta percursos de 10 km, 5 km, Kids, horários e garante o teu dorsal oficial!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-alcochete.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-sao-silvestre-alcochete.webp"
+  ],
+  "categories": [
+    "10k",
+    "kids",
+    "run",
+    "saint-silvester",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10",
+    "kids",
+    "sao-silvestre"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Câmara Municipal de Alcochete",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Alcochete, Setúbal",
+    "street_address": "Largo de São João",
+    "locality": "Alcochete",
+    "region": "Setúbal",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://acorrer.pt/eventos/6-corrida-sao-silvestre-de-alcochete",
+  "results_url": null,
+  "regulations_url": "https://assets.acorrer.pt/media/10083/6abd31082e41f_Regulamento.pdf",
+  "modified_at": "2026-10-27T14:39:54+00:00",
+  "subevents": [
+    {
+      "name": "Corrida de São Silvestre 10 km",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "10,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida 5 km",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "8,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "7,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "São Silvestre Kids",
+      "date": "2026-12-12",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "1,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2027-03-14",
   "date_end": "2027-03-14",
   "description": "Os Trilhos do Paleozóico 2027 (14ª edição) realizam-se no domingo, 14 de março de 2027, no concelho de Valongo, distrito do Porto. Com partida e chegada centralizadas no emblemático Largo do Centenário, no coração de Valongo, o evento desafia os atletas a percorrer os trilhos técnicos e cristas quartzíticas das Serras de Santa Justa e de Pias, integrando o Parque Paleozóico de Valongo e o Centro de Trail municipal.\n\nOs percursos atravessam um património geológico e mineiro milenar, passando pela pitoresca Aldeia de Couce, pelos vales do rio Ferreira, por Pias e pela Ponte de São Simão. A oferta competitiva e de lazer desdobra-se em quatro provas com partidas faseadas: o exigente Trail Ultra de 48 km (2.600 m D+, Grau 3 ATRP/ITRA, partida às 08:00), o Trail Sprint de 23 km (1.150 m D+, Grau 2 ATRP/ITRA, às 09:00), o Mini Trail / Trail Jovem de 12 km (300 m D+, às 09:30) e a Caminhada do Paleozóico de 12 km (às 09:35), pontuando as distâncias de 12 km e 23 km também para o Circuito Trilhos de Valongo.\n\nOrganizada pelo Grupo Dramático e Recreativo da Retorta em coorganização com a Câmara Municipal de Valongo, a prova garante secretariado na Junta de Freguesia de Valongo, abastecimentos sólidos e líquidos, t-shirt técnica, medalha de finisher e banhos nas Piscinas de Valongo, premiando ainda as primeiras 900 inscrições pagas com uma forma tradicional da A Metalúrgica Bakeware. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Qual é a data, local de partida e horários dos Trilhos do Paleozóico 2027?",
+      "answer": "A 14ª edição dos Trilhos do Paleozóico realiza-se no domingo, 14 de março de 2027, com partida e chegada no Largo do Centenário, no centro de Valongo. O Trail Ultra 48 km parte às 08:00, o Trail Sprint 23 km às 09:00, o Mini Trail 12 km às 09:30 e a Caminhada 12 km às 09:35. O secretariado funciona na Junta de Freguesia de Valongo no sábado (14:30–18:00) e no domingo (06:30–09:00)."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis positivos e graus ATRP/ITRA?",
+      "answer": "O evento compreende quatro distâncias nas serras de Santa Justa e Pias: Trail Ultra 48 km (~2.600 m D+, TU-M Grau 3 ATRP/ITRA), Trail Sprint 23 km (~1.150 m D+, TL Grau 2 ATRP/ITRA), Mini Trail / Trail Jovem 12 km (~300 m D+, TC Grau 2 ATRP/ITRA, aberto a maiores de 15 anos) e Caminhada do Paleozóico 12 km (não competitiva)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição dos Trilhos do Paleozóico 2027?",
+      "answer": "Após a fase promocional de 10 a 16 de novembro de 2026 (-5% sobre a 1ª fase), os valores na 1ª Fase (17/11/2026 a 03/01/2027) são: 45 € (48 km), 22 € (23 km), 13 € (Mini Trail 12 km) e 12 € (Caminhada 12 km). Na 2ª Fase (04/01 a 28/02/2027), os preços passam para 48 € (48 km), 25 € (23 km), 15 € (Mini Trail 12 km) e 13 € (Caminhada 12 km). As primeiras 900 inscrições pagas recebem ainda uma forma para bolos da A Metalúrgica Bakeware."
+    },
+    {
+      "question": "Quais são os tempos limite, barreiras horárias e material obrigatório?",
+      "answer": "O tempo limite geral é de 10 horas (5 horas para a Caminhada). No Trail Ultra 48 km existem duas barreiras horárias: 5 horas no Abastecimento de Pias (~km 25) e 8 horas na Ponte de São Simão (~km 39). É obrigatório transportar telemóvel operacional, apito, manta térmica e recipiente/reservatório de água (não há copos descartáveis nos abastecimentos de Aldeia de Couce, Pias e Bustelo)."
+    },
+    {
+      "question": "Quem organiza o evento e onde funcionam os banhos e resultados?",
+      "answer": "A prova é organizada pelo Grupo Dramático e Recreativo da Retorta em parceria com a Câmara Municipal de Valongo. Os atletas têm acesso aos balneários das Piscinas de Valongo (~500 metros da meta) entre as 11:30 e as 18:00, e todas as classificações oficiais poderão ser consultadas no portal Portugal Running."
+    }
+  ],
   "short_description": "A 14ª edição dos Trilhos do Paleozóico 2027 decorre a 14 de março nas serras de Valongo (48 km, 23 km e 12 km). Consulta o regulamento oficial e inscreve-te!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/trilhos-do-paleozoico-2027.webp",
   "images": [
@@ -46,6 +68,132 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/trilhos-do-paleozoico-2027/regulamento_pt_1794222179.pdf",
   "modified_at": "2026-11-11T07:46:52+00:00",
+  "subevents": [
+    {
+      "name": "Trail Ultra – 48 km",
+      "date": "2027-03-14",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Promo (-5%)",
+          "price": "42.75 €",
+          "after": "2026-11-10",
+          "until": "2026-11-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "45.00 €",
+          "after": "2026-11-17",
+          "until": "2027-01-03",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "48.00 €",
+          "after": "2027-01-04",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 2600m D+"
+      ]
+    },
+    {
+      "name": "Trail Sprint – 23 km",
+      "date": "2027-03-14",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Promo (-5%)",
+          "price": "20.90 €",
+          "after": "2026-11-10",
+          "until": "2026-11-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "22.00 €",
+          "after": "2026-11-17",
+          "until": "2027-01-03",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "25.00 €",
+          "after": "2027-01-04",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1150m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail / Trail Jovem – 12 km",
+      "date": "2027-03-14",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Promo (-5%)",
+          "price": "12.35 €",
+          "after": "2026-11-10",
+          "until": "2026-11-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "13.00 €",
+          "after": "2026-11-17",
+          "until": "2027-01-03",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "after": "2027-01-04",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 300m D+"
+      ]
+    },
+    {
+      "name": "Caminhada do Paleozóico – 12 km",
+      "date": "2027-03-14",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "Promo (-5%)",
+          "price": "11.40 €",
+          "after": "2026-11-10",
+          "until": "2026-11-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "1ª Fase",
+          "price": "12.00 €",
+          "after": "2026-11-17",
+          "until": "2027-01-03",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13.00 €",
+          "after": "2027-01-04",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 300m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.1897735,
     "longitude": -8.499191

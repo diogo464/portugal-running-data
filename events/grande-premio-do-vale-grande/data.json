@@ -1,0 +1,129 @@
+{
+  "id": 51618,
+  "slug": "grande-premio-do-vale-grande",
+  "url": "https://www.portugalrunning.com/eventos/grande-premio-do-vale-grande/",
+  "title": "Grande Prémio do Vale Grande 2026",
+  "date": "2026-10-05",
+  "date_start": "2026-10-05",
+  "date_end": null,
+  "description": "O Grande Prémio do Vale Grande 2026 (10ª edição) realiza-se no feriado de 5 de outubro de 2026 na localidade da Pontinha, no concelho de Odivelas, distrito de Lisboa. Promovido pela Associação Vale Grande e pela Câmara Municipal de Odivelas, com apoio dos Bombeiros Voluntários da Pontinha e organização técnica da WeRun, o evento comemora uma década de tradição com partida e meta instaladas na sede da associação.\n\nA jornada desportiva arranca às 09h00 com a jovem Corrida do Valentim (bambis a juvenis, gratuita), seguindo-se a Corrida 10 Km às 09h45, a Corrida 5 Km às 09h50 e a Caminhada 5 Km às 09h55 (de participação gratuita). O evento culmina com o famoso e tradicional convívio gastronómico com porco no espeto e bebida oferecido pela Associação Vale Grande a todos os atletas.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Grande Prémio do Vale Grande 2026?",
+      "answer": "A prova realiza-se na segunda-feira de feriado nacional, 5 de outubro de 2026, com partida e chegada na sede da Associação Vale Grande, na Pontinha, concelho de Odivelas."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida?",
+      "answer": "A Corrida do Valentim (jovens) arranca às 09h00, a Corrida de 10 km parte às 09h45, a Corrida de 5 km às 09h50 e a Caminhada de 5 km às 09h55."
+    },
+    {
+      "question": "Como funcionam as inscrições e valores?",
+      "answer": "As inscrições oficiais decorrem no portal da WeRun até 2 de outubro de 2026. A Caminhada e a Corrida do Valentim são gratuitas. A Corrida de 10 km tem o custo de 14,00 € e a de 5 km tem o custo de 9,00 € na fase final."
+    },
+    {
+      "question": "Haverá convívio ou almoço no final da prova?",
+      "answer": "Sim. Como é tradição consolidada, a Associação Vale Grande oferece a todos os participantes um convívio festivo de encerramento com porco no espeto e imperial."
+    },
+    {
+      "question": "O que inclui o kit de atleta?",
+      "answer": "O kit contempla t-shirt técnica unissexo oficial, dorsal personalizado com chip eletrónico de cronometragem (para as corridas) e abastecimentos de percurso e meta."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Grande Prémio do Vale Grande 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-grande-premio-do-vale-grande.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-grande-premio-do-vale-grande.webp"
+  ],
+  "categories": [
+    "10k",
+    "kids",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10",
+    "kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação Vale Grande / CM Odivelas",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Sede da Associação Vale Grande, Pontinha",
+    "street_address": null,
+    "locality": "Odivelas",
+    "region": "Lisboa",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://werun.pt/eventos/10-grande-premio-do-vale-grande-2026/",
+  "registration_url": null,
+  "results_url": "https://werun.pt/eventos/10-grande-premio-do-vale-grande-2026/",
+  "regulations_url": "https://werun.pt/eventos/10-grande-premio-do-vale-grande-2026/",
+  "modified_at": "2026-10-19T11:22:47+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 Km",
+      "date": "2026-10-05",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "12.00 €",
+          "until": "2026-09-14"
+        },
+        {
+          "name": "Fase 2",
+          "price": "14.00 €",
+          "until": "2026-10-02"
+        }
+      ]
+    },
+    {
+      "name": "Corrida 5 Km",
+      "date": "2026-10-05",
+      "time": "09:50",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "7.00 €",
+          "until": "2026-09-14"
+        },
+        {
+          "name": "Fase 2",
+          "price": "9.00 €",
+          "until": "2026-10-02"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 Km",
+      "date": "2026-10-05",
+      "time": "09:55",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0.00 €",
+          "until": "2026-10-02"
+        }
+      ]
+    },
+    {
+      "name": "Corrida do Valentim (Jovens)",
+      "date": "2026-10-05",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrição Gratuita",
+          "price": "0.00 €",
+          "until": "2026-10-02"
+        }
+      ]
+    }
+  ]
+}

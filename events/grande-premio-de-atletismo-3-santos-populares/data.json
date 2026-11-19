@@ -1,0 +1,122 @@
+{
+  "id": 57320,
+  "slug": "grande-premio-de-atletismo-3-santos-populares",
+  "url": "https://www.portugalrunning.com/eventos/grande-premio-de-atletismo-3-santos-populares/",
+  "title": "XXVIII GP Atletismo 3 Santos Populares 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "O XXVIII Grande Prémio de Atletismo 3 Santos Populares 2026 (integrando a 3ª Corrida da Esperança Aristides de Sousa Mendes) realiza-se no domingo, 4 de outubro de 2026, no concelho de Carregal do Sal, distrito de Viseu. Organizado com paixão pelo Grupo Desportivo 3 Santos Populares de Póvoa de Santo Amaro, o evento celebra a tradição do atletismo de estrada na região da Beira Alta.\n\nA prova principal de 10.7 km tem partida simbólica junto à histórica Casa do Passal / Museu Aristides de Sousa Mendes (em Cabanas de Viriato) e chegada festiva na sede do clube na Póvoa de Santo Amaro. O programa inclui ainda uma corrida de 4.5 km para juvenis com partida junto à Câmara Municipal de Carregal do Sal, transporte de autocarro para os atletas e o habitual convívio com bifana e bebida para todos os participantes.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Grande Prémio de Atletismo 3 Santos Populares 2026?",
+      "answer": "A prova realiza-se no domingo, 4 de outubro de 2026, com início da prova principal às 10:00 e dos juvenis às 10:15."
+    },
+    {
+      "question": "Onde se localizam os pontos de partida e chegada?",
+      "answer": "A prova principal parte da Casa/Museu Aristides de Sousa Mendes e a prova de juvenis junto à Câmara de Carregal do Sal, terminando ambas na sede do clube na Póvoa de Santo Amaro."
+    },
+    {
+      "question": "Haverá transporte entre a chegada e as partidas?",
+      "answer": "Sim, a organização disponibiliza autocarros gratuitos para transporte dos atletas da zona de chegada (Póvoa de Santo Amaro) para os locais de partida a partir das 08:15."
+    },
+    {
+      "question": "O que inclui a inscrição oficial?",
+      "answer": "A inscrição inclui dorsal, cronometragem eletrónica por chip, t-shirt técnica oficial, abastecimentos de percurso e a tradicional bifana com bebida no final da prova."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online na plataforma Lap2Go até às 23h59 de 30 de setembro de 2026."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do XXVIII GP Atletismo 3 Santos Populares 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-grande-premio-de-atletismo-3-santos-populares.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-grande-premio-de-atletismo-3-santos-populares.webp"
+  ],
+  "categories": [
+    "10k",
+    "kids",
+    "run",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10",
+    "kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Grupo Desportivo 3 Santos Populares",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Carregal do Sal, Viseu",
+    "street_address": null,
+    "locality": "Carregal do Sal, Viseu",
+    "region": "Carregal do Sal, Viseu",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/gp-de-atletismo-3-santos-populares-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/gp-de-atletismo-3-santos-populares-2026",
+  "regulations_url": "https://s3.lap2go.com/events/2026/gp-de-atletismo-3-santos-populares/Regulamento-gp-de-atletismo-3-santos-populares-2026-min.pdf",
+  "modified_at": "2026-10-19T11:21:02+00:00",
+  "subevents": [
+    {
+      "name": "Prova Principal (10.7 km)",
+      "date": "2026-10-04",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "13.00 €",
+          "until": "2026-09-13"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15.00 €",
+          "until": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "name": "Prova de Juvenis (4.5 km)",
+      "date": "2026-10-04",
+      "time": "10:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "13.00 €",
+          "until": "2026-09-13"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15.00 €",
+          "until": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-10-04",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10.00 €",
+          "until": "2026-09-13"
+        },
+        {
+          "name": "Fase 2",
+          "price": "13.00 €",
+          "until": "2026-09-30"
+        }
+      ]
+    }
+  ]
+}

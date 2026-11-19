@@ -1,0 +1,121 @@
+{
+  "id": 54333,
+  "slug": "trail-vale-de-rans",
+  "url": "https://www.portugalrunning.com/eventos/trail-vale-de-rans/",
+  "title": "Trail Vale de Rans 2026",
+  "date": "2026-10-04",
+  "date_start": "2026-10-04",
+  "date_end": null,
+  "description": "O Trail Vale de Rans 2026 realiza-se no domingo, 4 de outubro de 2026, no concelho de Penafiel, com centro nevrálgico nas emblemáticas instalações da Quinta Vale de Rans. Organizada pelo Gang da Pedra – Associação de Atividades Desportivas, a prova convida-te a explorar os trilhos técnicos, caminhos florestais e vales verdejantes da freguesia de Rans, num ambiente de pura natureza e superação desportiva.\n\nCom um programa desenhado para todos os níveis, podes escolher entre o desafio competitivo do Trail 16 km, a velocidade e acessibilidade do Mini Trail 10 km ou o convívio em família na Caminhada 10 km. O evento assegura secretariado no local, abastecimentos sólidos e líquidos ao longo do percurso, seguro de acidentes pessoais, medalha de finalista e duches no final da prova.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Vale de Rans 2026?",
+      "answer": "O Trail Vale de Rans 2026 realiza-se no domingo, 4 de outubro de 2026, com partida e chegada na Quinta Vale de Rans, situada na Rua da Portela, 435, na freguesia de Rans, concelho de Penafiel."
+    },
+    {
+      "question": "Quais são as distâncias e horários de partida das provas?",
+      "answer": "O evento dispõe de três distâncias: o Trail de 16 km com partida às 09:00 (controlo zero às 08:45), o Mini Trail de 10 km com partida às 09:30 (controlo zero às 09:10) e a Caminhada de 10 km com partida logo a seguir às 09:30."
+    },
+    {
+      "question": "Onde posso fazer a inscrição e quais os valores?",
+      "answer": "As inscrições oficiais decorrem online na plataforma Portimer até ao dia 24 de setembro de 2026, com os valores de 14€ para o Trail 16 km, 11€ para o Mini Trail 10 km e 8€ para a Caminhada 10 km."
+    },
+    {
+      "question": "Onde e em que horários funciona o levantamento de dorsais?",
+      "answer": "O secretariado funciona na Quinta Vale de Rans no sábado, 3 de outubro, das 10:00 às 12:30 e das 14:00 às 18:00, e no domingo da prova, 4 de outubro, entre as 07:30 e as 08:15."
+    },
+    {
+      "question": "Que serviços e apoios estão incluídos na participação?",
+      "answer": "A inscrição inclui t-shirt oficial do evento, dorsal personalizado, seguro desportivo de acidentes pessoais, abastecimentos sólidos e líquidos, medalha de finalista e acesso a balneários com duche."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail Vale de Rans 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-vale-de-rans-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-vale-de-rans-2026.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Gang da Pedra – Associação de Atividades Desportivas",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Rans, Penafiel",
+    "street_address": null,
+    "locality": "Penafiel",
+    "region": "Porto",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.portimer.pt/eventos/trail_vale_rans_2026/",
+  "registration_url": null,
+  "results_url": "https://www.portimer.pt/eventos/trail_vale_rans_2026/",
+  "regulations_url": "https://drive.google.com/file/d/1gcPWCD8irAYI1cjeAh76C7vJ_UBrO1CB/preview",
+  "modified_at": "2026-10-19T11:21:12+00:00",
+  "subevents": [
+    {
+      "name": "Trail 16 km",
+      "date": "2026-10-04",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "14.00 €",
+          "until": "2026-09-24"
+        },
+        {
+          "name": "Última Hora",
+          "price": "16.50 € (secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail 10 km",
+      "date": "2026-10-04",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "11.00 €",
+          "until": "2026-09-24"
+        },
+        {
+          "name": "Última Hora",
+          "price": "13.50 € (secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-10-04",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Preço",
+          "price": "8.00 €",
+          "until": "2026-09-24"
+        },
+        {
+          "name": "Última Hora",
+          "price": "10.50 € (secretariado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

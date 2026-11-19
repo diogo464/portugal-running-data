@@ -7,6 +7,32 @@
   "date_start": "2026-12-26",
   "date_end": "2026-12-26",
   "description": "A São Silvestre Chaves 2026 realiza-se no dia 26 de dezembro de 2026 (sábado), às 18:00, com partida e chegada na Praça General Silveira, no centro histórico da cidade de Chaves (distrito de Vila Real). Esta clássica noturna transmontana reúne atletas federados e populares num ambiente festivo de fim de ano pelas principais artérias flavienses, com inscrições 100% gratuitas até 20 de dezembro de 2026.\n\nO programa desportivo integra a Corrida de São Silvestre de 10 km (destinada a participantes nascidos em 2008 e anteriores, com cronometragem eletrónica por chip, tempo limite de 90 minutos e abastecimentos de água aos 4 km e 7 km) e uma Caminhada de 7 km aberta a toda a população, com direito a medalha de finalista e refeição convívio no final. A prova é limitada a 500 vagas na corrida e 500 vagas na caminhada (com oferta de t-shirt técnica para as 1.000 inscrições) e distribui prémios monetários na geral e nos escalões Sub-23, Seniores, V40, V+40 e V+50. Podes planear o teu ritmo de prova na nossa Calculadora de Pace.\n\nO evento é organizado pelo Município de Chaves com a colaboração técnica e arbitragem da Associação de Atletismo de Vila Real. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre Chaves 2026?",
+      "answer": "A São Silvestre Chaves 2026 realiza-se no sábado, dia 26 de dezembro de 2026, com partida e chegada às 18:00 na Praça General Silveira (5400-516 Chaves, coordenadas 41.741023, -7.469569), no concelho de Chaves, distrito de Vila Real."
+    },
+    {
+      "question": "Quais são as distâncias, limites de inscrição e preços da São Silvestre Chaves 2026?",
+      "answer": "O evento é 100% gratuito (0,00 €) e dispõe de duas provas: a Corrida de 10 km (para nascidos em 2008 e anteriores, limitada a 500 participantes) e a Caminhada de 7 km (aberta a toda a população, limitada a 500 participantes). As inscrições decorrem até 20 de dezembro de 2026 e incluem t-shirt técnica para as 1.000 inscrições."
+    },
+    {
+      "question": "Onde e em que horário funciona o secretariado para levantamento do kit de atleta?",
+      "answer": "A credenciação e o levantamento dos kits de participação (dorsal, chip para os 10 km e t-shirt técnica) realizam-se na Biblioteca Municipal de Chaves no próprio dia da prova, 26 de dezembro de 2026, das 09:30 às 13:00 e das 14:00 às 17:30, mediante apresentação do Cartão de Cidadão."
+    },
+    {
+      "question": "Onde funcionam o guarda-roupa, os banhos e os postos de abastecimento?",
+      "answer": "O depósito de sacos de desporto (guarda-roupa) funciona na Biblioteca Municipal de Chaves (41.740950, -7.469671) e os banhos são disponibilizados na Piscina Municipal de Chaves (41.737001, -7.471250). Na corrida de 10 km existem dois postos de água aos 4 km e aos 7 km, enquanto na caminhada é entregue água no início e refeição no final."
+    },
+    {
+      "question": "Quais são os escalões etários e prémios monetários atribuídos na corrida de 10 km?",
+      "answer": "A corrida de 10 km atribui prémios monetários à Classificação Geral Masculina e Feminina (1º: 400 €, 2º: 200 €, 3º: 150 €) e aos 3 primeiros de cada escalão (Sub-23, Seniores, Veteranos V40, V+40 e V+50 M/F: 1º Troféu + 50 €, 2º Troféu + 25 €, 3º Troféu + 15 €), além de 150 € para a equipa mais numerosa e um sorteio de 150 € pelo número de dorsal entre os finalistas."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização da prova?",
+      "answer": "A Corrida e Caminhada de São Silvestre Chaves 2026 é organizada pelo Município de Chaves (Divisão de Juventude e Desporto) com a colaboração técnica e ajuizamento da Associação de Atletismo de Vila Real."
+    }
+  ],
   "short_description": "A São Silvestre Chaves 2026 realiza-se a 26 de dezembro em Chaves. Corrida de 10 km e Caminhada de 7 km gratuitas. Consulta horários, percurso e inscrições!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-sao-silvestre-chaves.webp",
   "images": [
@@ -43,6 +69,34 @@
   "results_url": null,
   "regulations_url": "https://waitastart.com/regulamentos/reg_sschaves2026.pdf",
   "modified_at": "2026-11-11T07:44:40+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre (10 km)",
+      "date": "2026-12-26",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial (até 20 de dezembro de 2026 — máx. 500 vagas)",
+          "price": "Gratuita (0,00 €)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada São Silvestre (7 km)",
+      "date": "2026-12-26",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Inscrição Oficial (até 20 de dezembro de 2026 — máx. 500 vagas)",
+          "price": "Gratuita (0,00 €)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.740843,
     "longitude": -7.4694547

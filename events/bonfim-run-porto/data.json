@@ -7,6 +7,32 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "A Bonfim Run Porto 2026 realiza-se no domingo, 15 de novembro de 2026, às 10:00, com partida e chegada na freguesia do Bonfim, na cidade do Porto. O evento integra oficialmente o circuito ProEvents Running Series 2026/2027 e é promovido pela ProEvents em parceria com a Câmara Municipal do Porto, a Junta de Freguesia do Bonfim e a Porto. Ágora – Cultura e Desporto.\n\nO programa desportivo contempla duas provas com partida às 10:00 e tempo máximo de duração de 2 horas: a competitiva Corrida de 10 km (aberta a atletas federados e não federados nos escalões Seniores 18-39 anos e Veteranos I a VI, com abastecimento intermédio e na meta) e a Caminhada de 5 km de caráter participativo. A Corrida de 10 km atribui prémios monetários aos três primeiros classificados da Geral Masculina e Feminina (50 € ao 1º, 30 € ao 2º e 20 € ao 3º), bem como troféus aos três primeiros de cada escalão.\n\nO secretariado oficial para levantamento dos kits e dorsais funciona na Junta de Freguesia do Bonfim no sábado, 14 de novembro de 2026, das 10h00 às 18h00, e no domingo, dia da prova, das 08h00 às 09h00. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Qual é a data, a hora e o local de partida da Bonfim Run Porto 2026?",
+      "answer": "A prova realiza-se no domingo, 15 de novembro de 2026, com partida às 10:00 para a Corrida de 10 km e para a Caminhada de 5 km, com partida e chegada na freguesia do Bonfim, no Porto. O tempo limite de duração é de 2 horas."
+    },
+    {
+      "question": "Quais são as distâncias e escalões disponíveis no evento?",
+      "answer": "O evento integra a Corrida de 10 km (com escalões Masculinos e Femininos: Seniores 18-39, Veteranos I 40-44, Veteranos II 45-49, Veteranos III 50-54, Veteranos IV 55-59, Veteranos V 60-69 e Veteranos VI 70+) e a Caminhada de 5 km aberta a todas as idades."
+    },
+    {
+      "question": "Quais são os preços das inscrições e as fases em vigor?",
+      "answer": "Na Corrida de 10 km, o valor é de 10,00 € até 31 de outubro de 2026 e de 12,00 € a partir de 1 de novembro. Na Caminhada de 5 km, a taxa é de 8,00 € (inscrição simples) ou 10,00 € (com medalha oficial incluída)."
+    },
+    {
+      "question": "Onde e em que horários decorre o levantamento dos dorsais?",
+      "answer": "O secretariado oficial da prova funciona na Junta de Freguesia do Bonfim, no Porto, no sábado, 14 de novembro de 2026, das 10h00 às 18h00, e no domingo, 15 de novembro, das 08h00 às 09h00."
+    },
+    {
+      "question": "A prova atribui prémios monetários e integra algum circuito?",
+      "answer": "Sim. A Corrida de 10 km pontua para o ProEvents Running Series 2026/2027 e atribui prémios monetários aos três primeiros classificados da Geral Masculina e Feminina (50 € ao 1º, 30 € ao 2º e 20 € ao 3º), além de troféus aos três primeiros de cada escalão."
+    },
+    {
+      "question": "Quem organiza a Bonfim Run Porto 2026?",
+      "answer": "A prova é organizada pela ProEvents, em parceria com a Câmara Municipal do Porto, a Junta de Freguesia do Bonfim e a Porto. Ágora – Cultura e Desporto."
+    }
+  ],
   "short_description": "A Bonfim Run Porto 2026 realiza-se a 15 de novembro no Bonfim, Porto, com Corrida de 10 km e Caminhada de 5 km. Consulta o regulamento e faz a tua inscrição!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-bonfim-run-porto-2026.webp",
   "images": [
@@ -41,6 +67,45 @@
   "results_url": "https://corridabonfim2026.statusmarathon.run",
   "regulations_url": "https://corridabonfim2026.statusmarathon.run/uploads/corridabonfim2026/editor/Regulamento_Bonfim_Run_Porto_2026_Atualizado.pdf",
   "modified_at": "2026-11-12T06:19:34+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-11-15",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Até 31 de Outubro",
+          "price": "10,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "A partir de 1 de Novembro",
+          "price": "12,00 € (15/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-11-15",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Inscrição Normal",
+          "price": "8,00 € (15/11/2026)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Inscrição com Medalha",
+          "price": "10,00 € (15/11/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.1508146,
     "longitude": -8.5941554

@@ -7,6 +7,28 @@
   "date_start": "2027-03-28",
   "date_end": "2027-03-28",
   "description": "A Meia Maratona de Braga 2027 realiza-se na manhã de domingo, 28 de março de 2027, afirmando-se como uma das grandes referências do atletismo de estrada no Norte de Portugal. Promovida em estreita cooperação com o Município de Braga, a prova junta milhares de corredores nacionais e internacionais nas largas avenidas da histórica Cidade dos Arcebispos.\n\nCom partida e chegada instaladas no coração da cidade na Avenida Central, o evento disponibiliza o percurso rápido e certificado da Meia Maratona (21,0975 km) e a participativa Mini Maratona / Caminhada de 6 km. O traçado com altimetria favorável atrai atletas em busca de recordes pessoais, dispondo de abastecimentos, camisola técnica oficial e medalha de finalista.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Meia Maratona de Braga 2027?",
+      "answer": "A clássica bracarense realiza-se no domingo, 28 de março de 2027, com o tiro de partida marcado para as 09h30."
+    },
+    {
+      "question": "Onde fica situado o local de partida e chegada?",
+      "answer": "A concentração, partida e chegada de todas as distâncias estão instaladas na emblemática Avenida Central de Braga."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa integra a Meia Maratona de 21,0975 km para competição e a Mini Maratona / Caminhada de 6 km para todos os públicos."
+    },
+    {
+      "question": "Como se caracteriza a altimetria do percurso?",
+      "answer": "O traçado é essencialmente plano e desenhado em asfalto regular pelas principais artérias da cidade, propício à obtenção de marcas de relevo."
+    },
+    {
+      "question": "Onde posso obter informações e realizar a inscrição oficial?",
+      "answer": "Todas as informações oficiais, regulamento técnico e inscrições encontram-se disponíveis antecipadamente na página oficial da organização."
+    }
+  ],
   "short_description": "A Meia Maratona de Braga 2027 realiza-se a 28 de março em Braga. Meia maratona de 21 km e caminhada. Consulta o percurso e garante o teu dorsal oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-meia-maratona-braga-2027.webp",
   "images": [
@@ -44,6 +66,20 @@
   "results_url": null,
   "regulations_url": "https://www.runporto.com/pt/eventos/meia-maratona-de-braga/",
   "modified_at": "2026-11-11T07:54:03+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona 21 km",
+      "date": "2027-03-28",
+      "time": "09:30",
+      "pricing": []
+    },
+    {
+      "name": "Mini Maratona / Caminhada 6 km",
+      "date": "2027-03-28",
+      "time": "09:30",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.5518126,
     "longitude": -8.4205687

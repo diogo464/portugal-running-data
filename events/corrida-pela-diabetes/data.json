@@ -7,6 +7,28 @@
   "date_start": "2026-11-28",
   "date_end": "2026-11-28",
   "description": "A Corrida pela Diabetes 2026 realiza-se na noite de 28 de Novembro de 2026 (Sábado), com partida agendada para as 19:00 no centro urbano de Caldas da Rainha, distrito de Leiria. O evento assume-se como uma grande manifestação de solidariedade e sensibilização desportiva para a prevenção da diabetes e promoção da saúde.\n\nCom concentração e partida na zona central da cidade, o programa desportivo integra a Corrida de 10 km noturna cronometrada e uma participativa Caminhada de 5 km aberta a todas as idades e famílias. Os percursos percorrem as principais artérias iluminadas de Caldas da Rainha num ambiente festivo e seguro.\n\nA iniciativa é promovida no âmbito da prevenção da diabetes pela Associação Protetora dos Diabéticos de Portugal (APDP) em cooperação com o Município de Caldas da Rainha e apoio técnico da Recorde Pessoal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida pela Diabetes 2026?",
+      "answer": "O evento realiza-se no sábado, 28 de Novembro de 2026, com partida às 19:00 no centro de Caldas da Rainha, distrito de Leiria."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa desportivo inclui a Corrida noturna de 10 km e a Caminhada solidária de 5 km aberta a participantes de todas as idades."
+    },
+    {
+      "question": "Qual é a duração máxima do percurso?",
+      "answer": "O tempo limite de prova é de 2 horas a contar do momento da partida oficial."
+    },
+    {
+      "question": "Quem é a entidade responsável pela organização?",
+      "answer": "O evento é uma iniciativa de solidariedade promovida pela Associação Protetora dos Diabéticos de Portugal (APDP) em parceria com a autarquia local."
+    },
+    {
+      "question": "O que inclui a inscrição oficial?",
+      "answer": "A inscrição assegura dorsal oficial, seguro de acidentes pessoais, abastecimentos na prova e meta, assistência médica e medalha oficial de participação."
+    }
+  ],
   "short_description": "A Corrida pela Diabetes 2026 realiza-se a 28 de novembro nas Caldas da Rainha. Provas de 10 km e caminhada de 5 km solidária. Garante o teu dorsal oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-corrida-pela-diabetes.webp",
   "images": [
@@ -41,6 +63,20 @@
   "results_url": null,
   "regulations_url": "https://www.recordepessoal.pt/evento/corridapeladiabetes2026",
   "modified_at": "2026-11-11T07:40:54+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Noturna 10K",
+      "date": "2026-11-28",
+      "time": "19:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada Solidária 5K",
+      "date": "2026-11-28",
+      "time": "19:05",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 39.4061871,
     "longitude": -9.1348206

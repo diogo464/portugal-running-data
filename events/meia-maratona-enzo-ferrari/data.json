@@ -7,6 +7,28 @@
   "date_start": "2027-03-14",
   "date_end": "2027-03-14",
   "description": "A Meia Maratona Enzo Ferrari 2027 (Mezza Maratona d’Italia) realiza-se no domingo, 14 de março de 2027, na emblemática cidade de Maranello, em Itália. Esta competição ímpar no panorama internacional homenageia a memória de Enzo Ferrari, unindo desporto, elegância e a mística da marca automóvel mais famosa do planeta.\n\nO programa desportivo contempla três distâncias oficiais: a Meia Maratona (21,097 km) às 09h30, a prova de 10 km às 09h45 e a caminhada popular de 5 km às 10h00. O trajeto atravessa as artérias circundantes ao Museu Ferrari, a fábrica histórica e as estradas panorâmicas da região de Emilia-Romagna, presenteando os atletas com medalha exclusiva e t-shirt oficial.\n\nA organização está a cargo da Mezza Maratona d’Italia com o apoio dos municípios de Maranello, Fiorano Modenese e Formigine, oferecendo cronometragem de alta precisão, abastecimentos a cada 5 km e zona de meta festiva.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Meia Maratona Enzo Ferrari 2027?",
+      "answer": "A prova realiza-se no domingo, 14 de março de 2027, com partida e chegada no centro de Maranello, junto aos complexos históricos da Ferrari, em Itália."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O evento dispõe de três modalidades: Meia Maratona de 21,097 km, prova de 10 km e caminhada familiar de 5 km."
+    },
+    {
+      "question": "O percurso passa pelo Museu Ferrari?",
+      "answer": "Sim. O percurso foi desenhado para ligar os pontos mais icónicos da história de Enzo Ferrari em Maranello e Fiorano Modenese."
+    },
+    {
+      "question": "Onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online no site oficial da organização em https://mezzamaratonaditalia.it/en/."
+    },
+    {
+      "question": "Qual é o tempo limite da prova de 21 km?",
+      "answer": "O tempo limite de conclusão da Meia Maratona é de 2 horas e 45 minutos."
+    }
+  ],
   "short_description": "A Meia Maratona Enzo Ferrari realiza-se a 14 de março de 2027 em Maranello, Itália. Provas de 21 km, 10 km e 5 km. Consulta o percurso e garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-enzo-ferrari.webp",
   "images": [
@@ -43,6 +65,47 @@
   "results_url": null,
   "regulations_url": "https://mezzamaratonaditalia.it/en/",
   "modified_at": "2026-11-11T07:47:01+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona Enzo Ferrari 21 km",
+      "date": "2027-03-14",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": null,
+          "price": "32.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-03-14",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": null,
+          "price": "18.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2027-03-14",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "10.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 44.5263024,
     "longitude": 10.8666834

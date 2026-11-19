@@ -1,0 +1,112 @@
+{
+  "id": 67591,
+  "slug": "corrida-a-c-s",
+  "url": "https://www.portugalrunning.com/eventos/corrida-a-c-s/",
+  "title": "XXXI Corrida do RG3 2026",
+  "date": "2026-09-26",
+  "date_start": "2026-09-26",
+  "date_end": null,
+  "description": "A XXXI Corrida do RG3 2026 realiza-se no sábado, 26 de Setembro de 2026, com partida e chegada no emblemático Regimento de Guarnição N.º 3 (RG3), na cidade do Funchal, Ilha da Madeira. A prova pontua para o prestigiado circuito regional Madeira a Correr da época desportiva.\n\nO programa competitivo inclui a prova principal de 5,5 km em circuito urbano de estrada (destinada a juniores, seniores e veteranos), complementada pelas corridas jovens de 2 km e 1 km disputadas inteiramente no interior do complexo militar do RG3, fomentando o atletismo de formação na região autónoma.\n\nA organização conjunta está a cargo do Regimento de Guarnição N.º 3 e da Associação de Atletismo da Região Autónoma da Madeira (AARAM), garantindo policiamento, cobertura médica de primeiros socorros, seguro desportivo integral e cronometragem oficial eletrónica por chip.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a XXXI Corrida do RG3 2026?",
+      "answer": "O evento realiza-se no sábado, 26 de Setembro de 2026, com partidas em frente à Porta D’armas do Regimento de Guarnição N.º 3 (RG3), no Funchal, Ilha da Madeira."
+    },
+    {
+      "question": "Quais são as distâncias e horários do evento?",
+      "answer": "A corrida principal de 5,5 km parte às 17h00. As provas jovens realizam-se a partir das 17h45 (1 km para sub-14) e 17h50 (2 km para sub-16 e sub-18)."
+    },
+    {
+      "question": "Como se inscrevem os atletas filiados e não filiados?",
+      "answer": "Os atletas com filiação na AARAM e dorsal com chip apenas necessitam de comparecer na partida. Os atletas não filiados devem inscrever-se online em fpacompeticoes.pt até 23 de setembro."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial da corrida?",
+      "answer": "O regulamento oficial em formato PDF da AARAM está disponível para consulta e download direto na ficha técnica do evento no portal Portugal Running."
+    },
+    {
+      "question": "Onde são entregues os dorsais e chips aos não filiados?",
+      "answer": "Os dorsais e chips dos atletas não filiados são levantados na sede da AARAM, no Funchal, entre os dias 24 e 25 de setembro durante o horário de expediente."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações da XXXI Corrida do RG3 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-a-c-s-2.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-corrida-a-c-s-2.webp"
+  ],
+  "categories": [
+    "kids",
+    "run"
+  ],
+  "category_slugs": [
+    "corrida",
+    "corridas-inferior-10",
+    "kids"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "AARAM / Regimento de Guarnição N.º 3",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Funchal, Madeira",
+    "street_address": null,
+    "locality": "Funchal",
+    "region": "Madeira",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://atletismodamadeira.pt/event/corrida-do-rg3-6/",
+  "registration_url": null,
+  "results_url": "https://atletismodamadeira.pt/event/corrida-do-rg3-6/",
+  "regulations_url": "https://atletismodamadeira.pt/wp-content/uploads/2026/07/E26-49_Corrida-RG3-1.pdf",
+  "modified_at": "2026-10-19T11:06:25+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Principal 5,5 km",
+      "date": "2026-09-26",
+      "time": "17:00",
+      "pricing": [
+        {
+          "name": "Filiados AARAM",
+          "price": "0.00 € (sem inscrição prévia)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Não Filiados (fpacompeticoes)",
+          "price": "Inscrição Gratuita",
+          "until": "2026-09-23"
+        }
+      ],
+      "schedule_notes": [
+        "65m D+"
+      ]
+    },
+    {
+      "name": "Corrida Sub-16 e Sub-18 (2 km)",
+      "date": "2026-09-26",
+      "time": "17:50",
+      "pricing": [
+        {
+          "name": "Inscrição Jovens",
+          "price": "0.00 €",
+          "until": "2026-09-23"
+        }
+      ]
+    },
+    {
+      "name": "Corrida Sub-14 (1 km)",
+      "date": "2026-09-26",
+      "time": "17:45",
+      "pricing": [
+        {
+          "name": "Inscrição Infantil",
+          "price": "0.00 €",
+          "until": "2026-09-23"
+        }
+      ]
+    }
+  ]
+}

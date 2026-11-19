@@ -7,6 +7,32 @@
   "date_start": "2027-01-31",
   "date_end": "2027-01-31",
   "description": "A Corrida 4 Estações Inverno Avelar 2027 realiza-se na manhã de domingo, 31 de janeiro de 2027, com partida simultânea às 10:30 na Praça Costa Rêgo, junto ao Jardim de Avelar, na vila de Avelar, concelho de Ansião e distrito de Leiria. Integrada na etapa de inverno do Circuito de Corrida 4 Estações Portugal, a prova é promovida pela Associação Desportiva 4 Estações com o apoio institucional da Junta de Freguesia de Avelar.\n\nSituada nas Terras de Sicó, numa localização com rápidos acessos rodoviários pelo IC8 e pela A13 a cerca de 20 minutos de Coimbra, a vila de Avelar acolhe duas propostas de corrida de estrada e convívio: a competitiva Corrida de 10 km — estruturada em três caixas de partida por tempos (Caixa A sub-40 min masculinos e sub-50 min femininos mediante comprovativo, Caixa B e Caixa C), com abastecimento líquido aos 5 km, barreira horária intermédia de 45 minutos aos 5 km e tempo limite de 1h20 — e a lúdica Caminhada de 5 km, aberta a participantes de todas as idades e com escalão especial para menores de 12 anos.\n\nA organização pela Associação Desportiva 4 Estações assegura dorsal oficial (personalizado com nome e equipa para inscrições concluídas até 16 de janeiro de 2027), seguro desportivo, diploma digital, medalhão finisher na corrida de 10 km, medalha alusiva na caminhada de 5 km, abastecimento na meta e balneários para banhos no Pavilhão Gimnodesportivo de Avelar, garantindo ainda inscrição gratuita para atletas com deficiência, mobilidade condicionada ou visão reduzida e respetivo guia. A entrega de prémios tem lugar às 12:00 e distingue o pódio geral, os escalões etários, as três primeiras equipas e a equipa com mais finalistas acima de 15 elementos nos 10 km. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Corrida 4 Estações Inverno Avelar 2027?",
+      "answer": "A prova realiza-se no domingo, 31 de janeiro de 2027, com partida e chegada na Praça Costa Rêgo, junto ao Jardim de Avelar, na vila de Avelar (concelho de Ansião, distrito de Leiria)."
+    },
+    {
+      "question": "Quais são as distâncias, o horário de partida e os tempos limite?",
+      "answer": "O evento integra uma Corrida de Estrada de 10 km e uma Caminhada lúdica de 5 km, ambas com partida simultânea às 10:30 e duração máxima de 1h20. Na corrida de 10 km existe uma barreira horária intermédia de 45 minutos na passagem pelo abastecimento dos 5 km."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição na corrida e na caminhada?",
+      "answer": "Na Corrida de 10 km a inscrição custa 12,51 € até 30 de novembro de 2026, 14,50 € de 1 a 20 de dezembro de 2026 e 16,50 € de 21 de dezembro de 2026 a 16 de janeiro de 2027. Na Caminhada de 5 km custa 10,51 € até 15 de dezembro de 2026 e 12,50 € até 16 de janeiro de 2027 (3,00 € para menores de 12 anos mediante contacto por email com a organização). A t-shirt oficial é opcional por 5,50 € e a inscrição é gratuita para atletas com deficiência, mobilidade condicionada ou visão reduzida e respetivo guia."
+    },
+    {
+      "question": "Onde e em que horários funcionam o levantamento do dorsal e os banhos?",
+      "answer": "O secretariado funciona na zona de partida, na Praça Costa Rêgo em Avelar, no sábado, 30 de janeiro, das 11:00 às 17:30, e no domingo, 31 de janeiro, das 08:00 às 10:00. No final da prova há balneários disponíveis para banhos no Pavilhão Gimnodesportivo de Avelar."
+    },
+    {
+      "question": "Como funcionam as caixas de partida, os prémios e a pontuação do Circuito 4 Estações?",
+      "answer": "A corrida de 10 km dispõe de Caixa A (sub-40 min masculinos e sub-50 min femininos, com upload obrigatório de diploma/classificação), Caixa B (40–45 min M / 50–55 min F) e Caixa C (restantes tempos). Às 12:00 são premiados os 3 primeiros da geral e de cada escalão (máquina de café + troféu aos vencedores da geral; vinho + medalhão aos restantes), as 3 melhores equipas M/F e a maior equipa com mais de 15 finalistas nos 10 km (1 leitão assado à Bairrada). Para pontuar na classificação final do Circuito 4 Estações são obrigatórias pelo menos 3 participações nas 4 etapas anuais."
+    },
+    {
+      "question": "Já foi divulgado o traçado das ruas do percurso em Avelar?",
+      "answer": "A partida e a chegada estão confirmadas na Praça Costa Rêgo, junto ao Jardim de Avelar, sendo o mapa e a lista detalhada de arruamentos divulgados pela organização antes da realização da prova."
+    }
+  ],
   "short_description": "A Corrida 4 Estações Inverno Avelar 2027 realiza-se a 31 de janeiro em Avelar, Ansião. Corrida de 10 km e caminhada de 5 km. Consulta preços e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-corrida-4-estacoes-inverno-avelar-2027.webp",
   "images": [
@@ -71,6 +97,10 @@
           "until": "2027-01-16",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 1h20 (45 min aos 5 km)",
+        "💧 Abastecimentos: Água aos 5 km e abastecimento final na meta"
       ]
     },
     {
@@ -96,6 +126,10 @@
           "until": null,
           "after": null
         }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 1h20",
+        "💧 Abastecimentos: Abastecimento final na meta"
       ]
     }
   ],

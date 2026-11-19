@@ -1,0 +1,130 @@
+{
+  "id": 50933,
+  "slug": "stone-race-ocr",
+  "url": "https://www.portugalrunning.com/eventos/stone-race-ocr/",
+  "title": "Stone Race OCR 2026",
+  "date": "2026-09-12",
+  "date_start": "2026-09-12",
+  "date_end": null,
+  "description": "A Stone Race OCR 2026 (Fun Edition) realiza-se no sábado, 12 de setembro de 2026, no concelho de Almeirim, capital gastronómica da afamada Sopa da Pedra, no distrito de Santarém. Organizada pela Secção de OCR da Associação dos 20 km de Almeirim, a prova consolida-se como um dos grandes eventos de corrida de obstáculos do Ribatejo.\n\nCom partida e chegada no Parque Urbano da Zona Norte (Avenida D. João I) a partir das 09:00, o percurso de 6 km conta com mais de 30 obstáculos naturais e artificiais — integrando zonas de suspensão com sino, passagens de água, muros, rastejos, cargas e combos de agilidade —, divididos pelas categorias Elite, Open e Team Building (equipas de 4 elementos com oferta de almoço tradicional de porco no espeto no final).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Stone Race OCR 2026?",
+      "answer": "A corrida realiza-se a 12 de setembro de 2026 (sábado), com partida e chegada no Parque Urbano da Zona Norte em Almeirim, distrito de Santarém."
+    },
+    {
+      "question": "Qual é a distância e que tipo de obstáculos inclui?",
+      "answer": "O percurso tem cerca de 6 km e mais de 30 obstáculos variados, incluindo suspensão com sino final, muros, carga, passagens por água e lama."
+    },
+    {
+      "question": "Quais são as categorias de participação?",
+      "answer": "A prova divide-se nas categorias Elite (competitiva), Open (amadores com superação individual) e Team Building (equipas de 4 elementos com pelo menos 1 elemento feminino)."
+    },
+    {
+      "question": "O que acontece se um participante não conseguir transpor um obstáculo?",
+      "answer": "Após até 5 tentativas, o participante pode continuar o percurso mediante o cumprimento de uma penalização de 20 burpees ou exercício indicado pelos juízes."
+    },
+    {
+      "question": "A inscrição inclui almoço e outros serviços?",
+      "answer": "Sim, todos os atletas inscritos têm direito a t-shirt técnica, medalha finisher, balneários com duche no Estádio Municipal e oferta de almoço com sandes de porco no espeto e bebida."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações do Stone Race OCR 2026. Vê os tempos dos atletas e o resumo da prova realizada a 2026-09-12!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/stone-race-ocr-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/stone-race-ocr-2026.webp"
+  ],
+  "categories": [
+    "run"
+  ],
+  "category_slugs": [
+    "obstaculos"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Associação dos 20 km de Almeirim (Secção OCR)",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Parque Urbano da Zona Norte, Avenida D. João I",
+    "street_address": null,
+    "locality": "Almeirim",
+    "region": "Santarém",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/stone-race-ocr-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/stone-race-ocr-2026",
+  "regulations_url": null,
+  "modified_at": "2026-09-13T11:08:29+00:00",
+  "subevents": [
+    {
+      "name": "Stone Race OCR Elite",
+      "date": "2026-09-12",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Early Bird",
+          "price": "17.50 €",
+          "until": "2026-05-01"
+        },
+        {
+          "name": "Challenger",
+          "price": "20.00 €",
+          "until": "2026-06-01"
+        },
+        {
+          "name": "Sprint",
+          "price": "25.00 €",
+          "until": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "name": "Stone Race OCR Open",
+      "date": "2026-09-12",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Early Bird",
+          "price": "17.50 €",
+          "until": "2026-05-01"
+        },
+        {
+          "name": "Challenger",
+          "price": "20.00 €",
+          "until": "2026-06-01"
+        },
+        {
+          "name": "Sprint",
+          "price": "25.00 €",
+          "until": "2026-07-01"
+        }
+      ]
+    },
+    {
+      "name": "Stone Race Team Building",
+      "date": "2026-09-12",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Early Bird",
+          "price": "17.50 € / atleta",
+          "until": "2026-05-01"
+        },
+        {
+          "name": "Challenger",
+          "price": "20.00 € / atleta",
+          "until": "2026-06-01"
+        },
+        {
+          "name": "Sprint",
+          "price": "25.00 € / atleta",
+          "until": "2026-07-01"
+        }
+      ]
+    }
+  ]
+}

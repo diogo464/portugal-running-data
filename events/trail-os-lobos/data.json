@@ -1,0 +1,101 @@
+{
+  "id": 50547,
+  "slug": "trail-os-lobos",
+  "url": "https://www.portugalrunning.com/eventos/trail-os-lobos/",
+  "title": "Trail Os Lobos 2026",
+  "date": "2026-09-27",
+  "date_start": "2026-09-27",
+  "date_end": null,
+  "description": "O Trail Os Lobos 2026 (2ª edição) realiza-se a 27 de setembro de 2026 na acolhedora freguesia de Nossa Senhora da Graça do Divor, no concelho de Évora. Tendo como cenário os trilhos rurais, montados e caminhos históricos do Alentejo central, o evento oferece uma experiência desportiva autêntica e próxima da natureza.\n\nPromovido pelo Grupo Desportivo Cultural e Recreativo da Graça do Divor em colaboração com a Câmara Municipal de Évora, o programa conta com um Trail Curto de 15 km competitivo e uma Caminhada de 10 km de lazer, com partida e meta instaladas no campo de futebol local.",
+  "faq": [
+    {
+      "question": "Quando se realiza o Trail Os Lobos 2026?",
+      "answer": "O evento realiza-se no domingo, 27 de setembro de 2026, com início do trail às 09h30 e da caminhada às 09h35."
+    },
+    {
+      "question": "Onde fica localizado o secretariado e as partidas?",
+      "answer": "A concentração, partidas e chegadas decorrem no campo de futebol da Graça do Divor, no concelho de Évora."
+    },
+    {
+      "question": "Quais são as distâncias e provas disponíveis?",
+      "answer": "O evento é composto por um Trail Curto de 15 km e uma Caminhada não competitiva de 10 km pelos trilhos da região."
+    },
+    {
+      "question": "Qual é o tempo limite das provas?",
+      "answer": "Ambas as provas têm uma duração máxima estipulada de 3 horas para conclusão do percurso."
+    },
+    {
+      "question": "Quais são os prazos e valores de inscrição?",
+      "answer": "As inscrições oficiais decorrem online até 22 de setembro, com valores de 10,00 € a 12,00 € para a caminhada e 14,00 € a 16,00 € para o trail."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Trail Os Lobos 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-os-lobos.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-os-lobos.webp"
+  ],
+  "categories": [
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "trail",
+    "trail-curto"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "GDCR Graça do Divor e CM Évora",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Campo de Futebol da Graça do Divor, Évora",
+    "street_address": null,
+    "locality": "Évora",
+    "region": "Évora",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://acorrer.pt/eventos/4269/info",
+  "registration_url": null,
+  "results_url": "https://acorrer.pt/eventos/4269/info",
+  "regulations_url": null,
+  "modified_at": "2026-10-19T11:09:09+00:00",
+  "subevents": [
+    {
+      "name": "Trail Curto",
+      "date": "2026-09-27",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "14.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "16.00 €",
+          "until": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2026-09-27",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "10.00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.00 €",
+          "until": "2026-09-22"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,28 @@
   "date_start": "2027-01-14",
   "date_end": "2027-01-14",
   "description": "A Terra de Gigantes 2027 realiza-se entre os dias 14 e 17 de janeiro de 2027, consagrando-se como a mais extrema e lendária prova de ultra endurance pedestre de Portugal e da Península Ibérica. Coorganizada pela Horizontes Turismo Desportivo e Viagens e pela Associação Interior Convida, a aventura linear une o ponto mais alto de Portugal continental na Torre da Serra da Estrela ao emblemático Santuário de Fátima.\n\nCom uma extensão brutal de 303,8 km e mais de 11.123 metros de desnível positivo acumulado, os atletas enfrentam as adversidades do rigor do inverno da montanha com um prazo limite estrito de 74 horas. A travessia non-stop exige sólida experiência em provas acima de 100 km, capacidade de auto-suficiência e navegação contínua por GPS, contando com bases de apoio estratégicas ao longo do maciço central.",
+  "faq": [
+    {
+      "question": "Quando se realiza a Terra de Gigantes 2027?",
+      "answer": "A prova realiza-se entre 14 e 17 de janeiro de 2027, com o tiro de partida marcado para as 11h00 de quinta-feira no topo da Torre da Serra da Estrela."
+    },
+    {
+      "question": "Qual é a distância total, desnível e tempo limite da travessia?",
+      "answer": "A corrida possui 303,8 km de extensão linear com 11.123 metros de desnível positivo acumulado (D+) e uma barreira temporal estrita de 74 horas para conclusão."
+    },
+    {
+      "question": "Onde ficam localizados os pontos de partida e de meta?",
+      "answer": "A partida ocorre na Torre da Serra da Estrela (concelho de Seia, distrito da Guarda) e a meta triunfal está situada em Fátima (concelho de Ourém)."
+    },
+    {
+      "question": "Quais são os requisitos de participação na prova?",
+      "answer": "É obrigatório ter idade igual ou superior a 20 anos, experiência prévia comprovada em provas de montanha de 100 km ou mais, certificado médico específico e domínio de navegação por GPS."
+    },
+    {
+      "question": "Como funciona a estrutura de lotes de inscrição?",
+      "answer": "As inscrições estão limitadas a 100 vagas base (sendo 25 reservadas a finalistas e 75 públicas), com valores escalonados desde 580,00 € no lote Early Bird através dos canais oficiais da organização."
+    }
+  ],
   "short_description": "A Terra de Gigantes 2027 realiza-se de 14 a 17 de janeiro na Serra da Estrela. Ultra trail de 303 km com 11.000m D+. Consulta o regulamento e garante o dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-terra-de-gigantes.webp",
   "images": [
@@ -38,6 +60,29 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/terra-de-gigantes-2027/697cf1c889f04_REG_TERRA_DE_GIGANTES_2027.pdf",
   "modified_at": "2026-11-11T07:45:29+00:00",
+  "subevents": [
+    {
+      "name": "Terra de Gigantes 303 km",
+      "date": "2027-01-14",
+      "time": "11:00",
+      "pricing": [
+        {
+          "name": "Early Bird (20 vagas)",
+          "price": "580,00 € (até esgotar)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Vagas Extra",
+          "price": "820,00 €",
+          "until": "2026-12-31"
+        }
+      ],
+      "schedule_notes": [
+        "11.123m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.3218821,
     "longitude": -7.612941399999999

@@ -108,7 +108,7 @@ class ExtractTests(unittest.TestCase):
             <p>Primeiro <strong>parágrafo</strong>, com pontuação.</p>
             <p>Segundo<br>parágrafo.</p>
             <h3>Ficha Técnica</h3><p>Not part of the introduction.</p>
-            <h3>Perguntas Frequentes</h3><p>Not part of the introduction either.</p>
+            <h3>Perguntas Frequentes</h3><details><summary>Q?</summary><p>Not part of the introduction either.</p></details>
         </div></div>"""
         self.assertEqual(
             extract.extract_event(html)["description"],
@@ -130,7 +130,7 @@ class ExtractTests(unittest.TestCase):
         html = """<div class="evo_event_content"><div class="eventon_desc_in">
             <p><script>ignored();</script></p>
             <div class="pr-results-module"><h2>Resultados</h2><p>Statistics</p></div>
-            <div class="pr-content-card"><h2>Perguntas Frequentes</h2><p>Answer</p></div>
+            <div class="pr-content-card"><h2>Perguntas Frequentes</h2><details><summary>Q?</summary><p>Answer</p></details></div>
         </div></div>"""
         self.assertIsNone(extract.extract_event(html)["description"])
 
@@ -232,7 +232,7 @@ class ExtractTests(unittest.TestCase):
 
     def test_missing_fields_are_null_or_empty_lists(self):
         data = extract.extract_event('<div class="evo_event_content"></div>')
-        list_fields = {"images", "categories", "category_slugs", "circuits", "circuit_slugs", "organizer_slugs", "subevents"}
+        list_fields = {"images", "categories", "category_slugs", "circuits", "circuit_slugs", "organizer_slugs", "subevents", "faq"}
         for key, value in data.items():
             with self.subTest(key=key):
                 self.assertEqual(value, [] if key in list_fields else None)

@@ -1,0 +1,103 @@
+{
+  "id": 49869,
+  "slug": "corrida-da-freguesia-de-castro-marim",
+  "url": "https://www.portugalrunning.com/eventos/corrida-da-freguesia-de-castro-marim/",
+  "title": "Corrida da Freguesia de Castro Marim 2026",
+  "date": "2026-07-05",
+  "date_start": "2026-07-05",
+  "date_end": null,
+  "description": "A Corrida da Freguesia de Castro Marim 2026 (6ª edição da Prova de Atletismo «Flor de Sal») realiza-se no dia 5 de Julho de 2026, no concelho de Castro Marim, distrito de Faro. A organização é da responsabilidade do Clube Leões do Sul Futebol Clube em estreita parceria com o Município de Castro Marim, a Junta de Freguesia de Castro Marim e com o apoio técnico e homologação da Associação de Atletismo do Algarve, proporcionando aos participantes um percurso panorâmico que liga as povoações rurais ao coração histórico da vila.\n\nO evento apresenta duas distâncias competitivas em piso de asfalto e ciclovia: a prova principal de 10 km com partida às 09:00 na Junqueira, e a corrida de 6 km com partida às 09:15 junto ao Castro Marim Golfe. Ambas as distâncias culminam na emblemática Praça 1º de Maio, em frente aos Paços do Concelho, premiando os atletas com troféus, vouchers de alojamento e as prestigiadas embalagens da tradicional Flor de Sal de Castro Marim.",
+  "faq": [
+    {
+      "question": "Qual é a data e o horário de partida da Corrida da Freguesia de Castro Marim 2026?",
+      "answer": "A prova realiza-se no domingo, 5 de Julho de 2026. A corrida dos 10 km parte às 09:00 da Junqueira e a prova de 6 km tem início às 09:15 no Castro Marim Golfe."
+    },
+    {
+      "question": "Onde se localizam os pontos de partida e a meta?",
+      "answer": "A partida dos 10 km situa-se junto à sede do Clube de Junqueira e a dos 6 km na receção do Castro Marim Golfe. Ambas as provas terminam na Praça 1º de Maio, em frente à Câmara Municipal de Castro Marim."
+    },
+    {
+      "question": "Quais são as distâncias e percursos da prova Flor de Sal?",
+      "answer": "O evento dispõe de duas distâncias oficiais: 10 km e 6 km, com traçado fácil e plano por estrada municipal, ciclovia e vias urbanas até ao centro histórico da vila."
+    },
+    {
+      "question": "Quais são as taxas de inscrição e onde posso inscrever-me?",
+      "answer": "A taxa é de 10,00 € até 1 de Julho através da plataforma www.crono.aaalgarve.org. No dia da competição são aceites inscrições de última hora por 15,00 €, mediante disponibilidade de dorsais."
+    },
+    {
+      "question": "A organização disponibiliza transporte para os locais de partida?",
+      "answer": "Sim, a organização assegura transporte gratuito em autocarro desde a Escola C+S de Castro Marim até aos locais de partida (Junqueira e Castro Marim Golfe), entre as 07:30 e as 08:15."
+    }
+  ],
+  "short_description": "Guia da Corrida da Freguesia de Castro Marim 2026 no Algarve. Provas de 10 km e 6 km a 5 de Julho com meta na Praça 1º de Maio. Informações e inscrições.",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-da-freguesia-de-castro-marim-2026.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-da-freguesia-de-castro-marim-2026.webp"
+  ],
+  "categories": [
+    "10k",
+    "run"
+  ],
+  "category_slugs": [
+    "corrida",
+    "corrida-10-km",
+    "corridas-inferior-10"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Grupo Desportivo, Recreativo e Cultural Leões do Sul Futebol Clube",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Junqueira / Castro Marim Golfe",
+    "street_address": null,
+    "locality": "Castro Marim",
+    "region": "Faro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://www.crono.aaalgarve.org/eventos/6-corrida-da-freguesia-de-castro-marim",
+  "registration_url": null,
+  "results_url": "https://www.crono.aaalgarve.org/eventos/6-corrida-da-freguesia-de-castro-marim",
+  "regulations_url": null,
+  "modified_at": "2026-09-03T11:58:07+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-07-05",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Inscrições Regulares",
+          "price": "10.00 €",
+          "until": "2026-07-01"
+        },
+        {
+          "name": "Última Hora",
+          "price": "15.00 € (dia da prova)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida 6 km",
+      "date": "2026-07-05",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Inscrições Regulares",
+          "price": "10.00 €",
+          "until": "2026-07-01"
+        },
+        {
+          "name": "Última Hora",
+          "price": "15.00 € (dia da prova)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ]
+}

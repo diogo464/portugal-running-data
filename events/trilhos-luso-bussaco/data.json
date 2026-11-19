@@ -7,6 +7,28 @@
   "date_start": "2027-05-09",
   "date_end": "2027-05-09",
   "description": "O 9º Trilhos Luso Bussaco 2027 regressa à vila termal do Luso, no concelho da Mealhada (distrito de Aveiro), no domingo 9 de Maio de 2027. Com centro nevrálgico, partidas e chegadas instalados no Centro de Estágios do Luso, esta nona edição desafia-te a correr em plena primavera pelos caminhos seculares da Serra do Bussaco, com horários escalonados entre as 08:30 e as 10:05 e um limite global de 1.300 dorsais.\n\nTens à escolha três provas cronometradas por chip — o exigente Trail de 31 km (1.300m D+), o Trail Curto de 18 km (800m D+) e o Mini Trail de 12 km (420m D+) — além de uma Caminhada de 10 km sem vertente competitiva. Os traçados atravessam o património botânico e arquitetónico da Mata Nacional do Bussaco, com passagem junto ao Palace Hotel do Bussaco, às emblemáticas Escadas da Fonte Fria, ao miradouro da Cruz Alta e ao Museu Militar, por entre cedros monumentais, fetos arbóreos, azevinhos, carvalhos e o raro bosque de adernos da serra. Podes planear os teus parciais na nossa Calculadora de Ritmo.\n\nOrganizada pela Associação Trilhos Luso Bussaco, com o apoio da Câmara Municipal da Mealhada, da Junta de Freguesia do Luso e da Fundação Mata do Bussaco, a prova mantém a sua identidade gastronómica bairradina: cada inscrição inclui t-shirt técnica, prémio finisher, fotografias gratuitas e a tradicional sandes de leitão com batata frita e bebida na meta, além de atribuir um leitão assado às equipas mistas vencedoras de cada distância competitiva e à equipa mais numerosa. Podes também consultar o histórico da edição de 2026 dos Trilhos Luso Bussaco. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando, onde e a que horas são as partidas do 9º Trilhos Luso Bussaco 2027?",
+      "answer": "O evento realiza-se no domingo, 9 de Maio de 2027, com partidas e chegadas no Centro de Estágios do Luso (vila do Luso, concelho da Mealhada, distrito de Aveiro). O Trail de 31 km parte às 08:30, o Trail Curto de 18 km às 09:15, o Mini Trail de 12 km às 10:00 e a Caminhada de 10 km às 10:05."
+    },
+    {
+      "question": "Quais são os prazos, limites de vagas e preços das inscrições?",
+      "answer": "As inscrições decorrem de 1 de Dezembro de 2026 até às 23:59 de 2 de Maio de 2027 (limitadas a 300 vagas nos 31 km, 400 nos 18 km, 300 nos 12 km e 300 na Caminhada). Os valores variam por fases entre 17 € e 23 € no Trail 31 km, 16 € e 22 € no Trail Curto 18 km, 14 € e 20 € no Mini Trail 12 km, e 12 € a 17 € na Caminhada 10 km, com opção de sandes de leitão extra por 4,00 €."
+    },
+    {
+      "question": "Onde e em que horários funciona o secretariado para levantamento do dorsal?",
+      "answer": "O secretariado funciona exclusivamente no Centro de Estágios do Luso no sábado, 8 de Maio de 2027, das 16:00 às 19:00, e no domingo, 9 de Maio de 2027, das 07:00 às 08:30. É obrigatória a apresentação do documento de identificação (e termo de responsabilidade assinado pelo encarregado de educação para menores de 18 anos no Mini Trail ou Caminhada)."
+    },
+    {
+      "question": "Qual é o material obrigatório e quais são as barreiras horárias?",
+      "answer": "Nos percursos de 31 km e 18 km é obrigatório transportar dorsal visível, telemóvel com bateria suficiente, manta térmica, apito e recipiente com capacidade mínima de 500 ml (nos 12 km dispensa-se a manta térmica e na Caminhada exige-se dorsal e recipiente >= 500 ml; cada item em falta implica 30 minutos de penalização). O Trail 31 km tem barreiras às 2h00 na Cruz Alta (10 km), às 4h00 no Cerquedo (21 km) e limite final de 5h30 na meta; o Trail Curto 18 km tem tempo limite de 4h00."
+    },
+    {
+      "question": "O que está incluído na inscrição e há banhos disponíveis no final?",
+      "answer": "Cada inscrição confirmada inclui dorsal pessoal (com chip nas três provas de trail), t-shirt técnica, prémio finisher, uma sandes de leitão com pacote de batata frita e uma bebida no final, abastecimentos líquidos e sólidos (sem copos nem garrafas descartáveis), fotografias gratuitas, seguro de acidentes pessoais, apoio de enfermagem e fisioterapia, e acesso aos balneários para banhos no Centro de Estágios do Luso."
+    }
+  ],
   "short_description": "Corre o 9º Trilhos Luso Bussaco 2027 a 9 de Maio no Luso, Mealhada: Trail 31K, 18K, 12K e Caminhada 10K na Mata do Bussaco. Vê o regulamento e inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trilhos-luso-bussaco-2027.webp",
   "images": [
@@ -46,6 +68,190 @@
   "results_url": null,
   "regulations_url": "https://www.runmanager.net/Files/12026112_225024_RegulamentoTlb27V111.pdf",
   "modified_at": "2026-11-12T13:45:59+00:00",
+  "subevents": [
+    {
+      "name": "Trail 31 km",
+      "date": "2027-05-09",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "17,00 €",
+          "after": "2026-12-01",
+          "until": "2027-01-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 2",
+          "price": "18,00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "19,00 €",
+          "after": "2027-03-01",
+          "until": "2027-03-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "20,00 €",
+          "after": "2027-04-01",
+          "until": "2027-04-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 5",
+          "price": "23,00 €",
+          "after": "2027-05-01",
+          "until": "2027-05-02",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1300m D+",
+        "⏱️ Limite: 5h30 (2h00 na Cruz Alta 10 km; 4h00 no Cerquedo 21 km)",
+        "💧 Abastecimentos: 10 km (Cruz Alta), 15 km, 21 km (Cerquedo), 23 km, 26 km e meta (sem copos descartáveis)",
+        "🎒 Material Obrigatório: Dorsal visível, telemóvel operacional, manta térmica, apito e recipiente >= 500 ml"
+      ]
+    },
+    {
+      "name": "Trail Curto 18 km",
+      "date": "2027-05-09",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "16,00 €",
+          "after": "2026-12-01",
+          "until": "2027-01-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 2",
+          "price": "17,00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "18,00 €",
+          "after": "2027-03-01",
+          "until": "2027-03-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "19,00 €",
+          "after": "2027-04-01",
+          "until": "2027-04-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 5",
+          "price": "22,00 €",
+          "after": "2027-05-01",
+          "until": "2027-05-02",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 800m D+",
+        "⏱️ Limite: 4h00 na meta",
+        "💧 Abastecimentos: 5 km, 9 km, 13 km, 15 km e meta (sem copos descartáveis)",
+        "🎒 Material Obrigatório: Dorsal visível, telemóvel operacional, manta térmica, apito e recipiente >= 500 ml"
+      ]
+    },
+    {
+      "name": "Mini Trail 12 km",
+      "date": "2027-05-09",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "14,00 €",
+          "after": "2026-12-01",
+          "until": "2027-01-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 2",
+          "price": "15,00 €",
+          "after": "2027-02-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "16,00 €",
+          "after": "2027-03-01",
+          "until": "2027-03-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "17,00 €",
+          "after": "2027-04-01",
+          "until": "2027-04-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 5",
+          "price": "20,00 €",
+          "after": "2027-05-01",
+          "until": "2027-05-02",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 420m D+",
+        "💧 Abastecimentos: 5 km, Museu Militar e meta (sem copos descartáveis)",
+        "🎒 Material Obrigatório: Dorsal visível, telemóvel operacional, apito e recipiente >= 500 ml"
+      ]
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2027-05-09",
+      "time": "10:05",
+      "pricing": [
+        {
+          "name": "Fase 1 e 2",
+          "price": "12,00 €",
+          "after": "2026-12-01",
+          "until": "2027-02-28",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3",
+          "price": "13,00 €",
+          "after": "2027-03-01",
+          "until": "2027-03-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4",
+          "price": "14,00 €",
+          "after": "2027-04-01",
+          "until": "2027-04-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 5",
+          "price": "17,00 €",
+          "after": "2027-05-01",
+          "until": "2027-05-02",
+          "after_inclusive": true
+        }
+      ],
+      "schedule_notes": [
+        "💧 Abastecimentos: 5 km, Museu Militar e meta (sem copos descartáveis)",
+        "🎒 Material Obrigatório: Dorsal visível e recipiente >= 500 ml"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.3763765,
     "longitude": -8.3880313

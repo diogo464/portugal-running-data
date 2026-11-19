@@ -1,0 +1,157 @@
+{
+  "id": 50777,
+  "slug": "douro-ultra-trail",
+  "url": "https://www.portugalrunning.com/eventos/douro-ultra-trail/",
+  "title": "Douro Ultra Trail 2026",
+  "date": "2026-10-09",
+  "date_start": "2026-10-09",
+  "date_end": null,
+  "description": "O Douro Ultra Trail 2026 (DUT) é uma das mais épicas e prestigiadas provas de trail running e ultra endurance de Portugal, disputada nas encostas esculpidas em socalcos do Alto Douro Vinhateiro (Património Mundial da UNESCO), com centro nevrálgico no Peso da Régua (distrito de Vila Real).\n\nCom partida e meta no Cais da Régua junto ao Rio Douro, o evento integra o circuito oficial da ATRP e oferece quatro desafios monumentais: DUT 100K (100 km com 5000m D+), DUT 50K (50 km), DUT 28K (28 km) e o DUT 15K (15 km), com participação individual ou em duplas. A organização da Nexplore garante pontos de abastecimento de excelência, medalhas gravadas exclusivas, live tracking por GPS e segurança em montanha.",
+  "faq": [
+    {
+      "question": "Qual é a data e o local de partida do Douro Ultra Trail 2026?",
+      "answer": "O evento decorre nos dias 9 e 10 de outubro de 2026, com partidas no Cais da Régua (Peso da Régua): DUT 100K na noite de 9 de outubro e restantes distâncias na manhã de 10 de outubro."
+    },
+    {
+      "question": "O evento faz parte dos circuitos oficiais de Trail?",
+      "answer": "Sim, o Douro Ultra Trail é uma prova certificada com pontuação ITRA / UTMB Index e integra o Circuito Nacional da ATRP."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no evento?",
+      "answer": "O programa conta com o DUT 100K (100 km com 5000m D+), DUT 50K (50 km), DUT 28K (28 km) e DUT 15K (15 km)."
+    },
+    {
+      "question": "É permitida a participação em equipas de duplas?",
+      "answer": "Sim, nas distâncias de 100 km e 50 km é permitida a inscrição em duplas masculinas, femininas ou mistas, devendo os atletas realizar a prova em conjunto."
+    },
+    {
+      "question": "Onde posso realizar a inscrição oficial?",
+      "answer": "As inscrições oficiais realizam-se online na plataforma StopAndGo até 20 de setembro de 2026, com acompanhamento de notícias no Portugal Running."
+    }
+  ],
+  "short_description": "Resultados oficiais e classificações do Douro Ultra Trail 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-douro-ultra-trail.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-douro-ultra-trail.webp"
+  ],
+  "categories": [
+    "trail"
+  ],
+  "category_slugs": [
+    "trail",
+    "trail-curto",
+    "trail-endurance",
+    "trail-longo",
+    "trail-ultra"
+  ],
+  "circuits": [
+    "atrp"
+  ],
+  "circuit_slugs": [
+    "circuito-atrp"
+  ],
+  "organizer": "Nexplore Lda. / Município de Peso da Régua / ATRP",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Cais da Régua, Peso da Régua",
+    "street_address": null,
+    "locality": "Peso da Régua",
+    "region": "Vila Real",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://stopandgo.net/events/douro-ultra-trail-2026",
+  "registration_url": null,
+  "results_url": "https://stopandgo.net/events/douro-ultra-trail-2026",
+  "regulations_url": "https://stopandgo.net/events/douro-ultra-trail-2026/rules",
+  "modified_at": "2026-10-19T11:23:02+00:00",
+  "subevents": [
+    {
+      "name": "DUT 100K (Ultra Trail Endurance)",
+      "date": "2026-10-09",
+      "date_end": "2026-10-10",
+      "time": "23:59",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "75.00 € (Fase Inicial)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "85.00 €",
+          "until": "2026-09-20"
+        }
+      ],
+      "schedule_notes": [
+        "+5000m D+ / Alto Douro Vinhateiro UNESCO"
+      ]
+    },
+    {
+      "name": "DUT 50K (Ultra Trail)",
+      "date": "2026-10-10",
+      "time": "07:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "45.00 € (Fase Inicial)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "55.00 €",
+          "until": "2026-09-20"
+        }
+      ],
+      "schedule_notes": [
+        "+2500m D+"
+      ]
+    },
+    {
+      "name": "DUT 28K (Trail Longo)",
+      "date": "2026-10-10",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "25.00 € (Fase Inicial)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "30.00 €",
+          "until": "2026-09-20"
+        }
+      ],
+      "schedule_notes": [
+        "+1400m D+"
+      ]
+    },
+    {
+      "name": "DUT 15K (Trail Curto)",
+      "date": "2026-10-10",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "18.00 € (Fase Inicial)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2",
+          "price": "22.00 €",
+          "until": "2026-09-20"
+        }
+      ],
+      "schedule_notes": [
+        "+700m D+"
+      ]
+    }
+  ]
+}

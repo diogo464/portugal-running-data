@@ -7,6 +7,28 @@
   "date_start": "2027-10-30",
   "date_end": "2027-10-30",
   "description": "A TCS Maratona de Amesterdão 2027 realiza-se nos dias 30 e 31 de outubro de 2027 em Amesterdão, nos Países Baixos. Distinguida com a prestigiada insígnia máxima World Athletics Platinum Label e classificada entre as sete cidades mais rápidas do mundo na distância de maratona, a competição abre no sábado, 30 de outubro, com a corrida urbana de 7,5 km (14:15), a Heroes Run (12:30) e a Kids Run (12:40 e 13:40), culminando no domingo, 31 de outubro de 2027, com a TCS Marathon (42,195 km, partida às 09:00) e a Mizuno Half Marathon (21,1 km, partida às 13:20).\n\nA maratona tem partida e meta em plena pista de atletismo do histórico Estádio Olímpico de 1928 perante bancadas repletas, atravessa o emblemático corredor sob o Rijksmuseum, percorre vários quilómetros rurais e planos junto aos moinhos e mansões das margens do rio Amstel (seguindo parte do traçado olímpico original de 1928) e cruza o Vondelpark antes do regresso triunfal ao estádio (tempo limite de 6h00). Para tirares máximo partido de um dos traçados mais planos da Europa, prepara-te com o nosso treinador de corrida online, segue um plano de treino de maratona ajustado à tabela de paces de maratona e explora mais desafios em corridas em outubro e no calendário de maratonas.\n\nA organização oficial pertence à associação neerlandesa Le Champion, com levantamento do dorsal na International Marathon Expo de quinta-feira, 28 de outubro, a sábado, 30 de outubro de 2027. A abertura oficial das inscrições para todas as distâncias da edição de 2027 está confirmada para sábado, 19 de dezembro de 2026, em tcsamsterdammarathon.eu, data em que serão igualmente disponibilizadas as taxas atualizadas da nova edição. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quais são as datas e os horários oficiais da TCS Maratona de Amesterdão 2027?",
+      "answer": "A edição de 2027 decorre no fim de semana de 30 e 31 de outubro de 2027. No sábado, 30 de outubro, partem a Heroes Run (12:30), a Kids Run (12:40 e 13:40) e os 7,5 km (14:15). No domingo, 31 de outubro, a TCS Marathon (42,195 km) parte às 09:00 (vagas até às 09:50) e a Mizuno Half Marathon (21,1 km) parte às 13:20."
+    },
+    {
+      "question": "Quando abrem as inscrições para a Maratona de Amesterdão 2027?",
+      "answer": "De acordo com o anúncio oficial da organização Le Champion, as inscrições para todas as distâncias da edição de 2027 abrem no sábado, 19 de dezembro de 2026, no portal oficial tcsamsterdammarathon.eu/registration."
+    },
+    {
+      "question": "Onde é a partida, a meta e o levantamento do dorsal?",
+      "answer": "A maratona parte da pista do Estádio Olímpico de Amesterdão (Start Area A) e de Stadionweg (Start Area B), e todas as distâncias cortam a meta no interior do Estádio Olímpico. O levantamento do dorsal decorre na International Marathon Expo na quinta-feira 28 (13:00–20:00), sexta-feira 29 (10:00–20:00) e sábado 30 de outubro de 2027 (09:00–19:00)."
+    },
+    {
+      "question": "Qual é o tempo limite das provas em Amesterdão?",
+      "answer": "O tempo limite oficial é de 6 horas para a TCS Marathon (42,195 km), 3 horas para a Mizuno Half Marathon (21,1 km, com encerramento global da meta às 17:00) e 1 hora para a corrida de 7,5 km."
+    },
+    {
+      "question": "Porque é que a Maratona de Amesterdão é considerada tão rápida?",
+      "answer": "Ostentando o selo máximo World Athletics Platinum Label, Amesterdão apresenta um perfil altimétrico praticamente plano ao nível do mar, longas retas protegidas ao longo do rio Amstel e temperaturas amenas de final de outubro, ocupando o 7º lugar mundial entre as cidades mais rápidas da história da maratona."
+    }
+  ],
   "short_description": "A TCS Maratona de Amesterdão 2027 decorre a 30 e 31 de outubro nos Países Baixos: 42,2 km, 21,1 km e 7,5 km no Estádio Olímpico. Inscrições a 19 de dezembro!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-maratona-de-amesterdao-2027.webp",
   "images": [
@@ -45,6 +67,32 @@
   "results_url": null,
   "regulations_url": "https://www.tcsamsterdammarathon.eu/program",
   "modified_at": "2026-11-14T08:18:11+00:00",
+  "subevents": [
+    {
+      "name": "TCS Amsterdam Marathon (42,195 km)",
+      "date": "2027-10-31",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "Mizuno Half Marathon (21,1 km)",
+      "date": "2027-10-31",
+      "time": "13:20",
+      "pricing": []
+    },
+    {
+      "name": "7.5K (7,5 km)",
+      "date": "2027-10-30",
+      "time": "14:15",
+      "pricing": []
+    },
+    {
+      "name": "Heroes Run & Kids Run (1000 m / 1600 m) (1 km | 1,6 km)",
+      "date": "2027-10-30",
+      "time": "12:30",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 52.3675734,
     "longitude": 4.9041389

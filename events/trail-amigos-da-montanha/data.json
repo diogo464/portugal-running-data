@@ -7,6 +7,28 @@
   "date_start": "2026-11-15",
   "date_end": "2026-11-15",
   "description": "O Trail Amigos da Montanha 2026 (16ª edição do Trail AM) realiza-se no dia 15 de Novembro de 2026 (Domingo), com partidas matinais a partir do Centro Histórico de Barcelos, concelho de Barcelos, distrito de Braga. Esta clássica prova minhota afirma-se há dezasseis edições como uma das grandes referências do trail running no Norte de Portugal.\n\nO evento disponibiliza percursos desafiantes desenhados pela riqueza natural e paisagística do Cávado, incluindo o exigente Ultra Trail de 45 km, o competitivo Trail Longo de 28 km, o dinâmico Trail Curto de 18 km e a popular Caminhada de 10 km. O coração histórico de Barcelos serve de cenário de partida e meta, proporcionando um ambiente festivo e acolhedor a todos os atletas.\n\nA organização do evento é promovida pela experiente Associação Amigos da Montanha, com o apoio do Município de Barcelos e juntas de freguesia parceiras para garantir total assistência logística e de segurança.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Amigos da Montanha 2026?",
+      "answer": "A 16ª edição realiza-se no domingo, 15 de novembro de 2026, com partida e chegada no emblemático Centro Histórico de Barcelos, distrito de Braga."
+    },
+    {
+      "question": "Quais são as distâncias previstas no programa do evento?",
+      "answer": "O programa integra as distâncias de Ultra Trail (45 km), Trail Longo (28 km), Trail Curto (18 km) e uma Caminhada lúdica de 10 km."
+    },
+    {
+      "question": "Como é caracterizado o piso e percurso da prova?",
+      "answer": "Os percursos combinam trilhos florestais de montanha, single-tracks em cotas panorâmicas do concelho de Barcelos e travessias em caminhos rurais minhotos."
+    },
+    {
+      "question": "Quem é a entidade organizadora do evento?",
+      "answer": "O evento é concebido e organizado pela conceituada Associação Amigos da Montanha, sediada em Barcelinhos, com apoio do Município de Barcelos."
+    },
+    {
+      "question": "Onde posso acompanhar as inscrições e o regulamento oficial?",
+      "answer": "A abertura de inscrições e os documentos regulamentares oficiais podem ser consultados diretamente no portal oficial dos Amigos da Montanha: https://www.amigosdamontanha.com/trail-am-12."
+    }
+  ],
   "short_description": "O Trail Amigos da Montanha realiza-se a 15 de Novembro em Barcelos, Braga. Provas de trail e caminhada no Minho. Consulta datas, distâncias e percurso oficial!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-amigos-da-montanha-2026.webp",
   "images": [
@@ -42,6 +64,32 @@
   "results_url": "https://www.amigosdamontanha.com/trail-am-12",
   "regulations_url": "https://www.amigosdamontanha.com/trail-am-12",
   "modified_at": "2026-11-12T06:21:00+00:00",
+  "subevents": [
+    {
+      "name": "Ultra Trail 45 km",
+      "date": "2026-11-15",
+      "time": "08:00",
+      "pricing": []
+    },
+    {
+      "name": "Trail Longo 28 km",
+      "date": "2026-11-15",
+      "time": "08:30",
+      "pricing": []
+    },
+    {
+      "name": "Trail Curto 18 km",
+      "date": "2026-11-15",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada 10 km",
+      "date": "2026-11-15",
+      "time": "09:15",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.5274907,
     "longitude": -8.6222751

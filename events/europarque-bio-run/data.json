@@ -7,7 +7,29 @@
   "date_start": "2026-11-22",
   "date_end": "2026-11-22",
   "description": "O Europarque Bio Run 2026 realiza-se no dia 22 de novembro de 2026 (domingo), no complexo do Europarque, em Santa Maria da Feira (distrito de Aveiro). Com partida e meta instaladas no interior do edifício do centro de congressos, o programa arranca às 09:00 com a Caminhada de 5 km e prossegue às 10:00 com a Corrida de 10 km, reunindo até 3.000 participantes.\n\nO traçado percorre toda a zona florestal e paisagística envolvente do Europarque de Santa Maria da Feira, combinando segmentos de asfalto, caminhos arborizados junto ao lago e a passagem marcante pelo interior do próprio centro de congressos. A Corrida de 10 km (duas voltas de 5 km, aberta a maiores de 18 anos) dispõe de cronometragem eletrónica por chip e troféus por escalões, enquanto a Caminhada de 5 km convida famílias e grupos a desfrutar da natureza ao seu próprio ritmo.\n\nOrganizado pela Associação Obra do Frei Gil em parceria com a Câmara Municipal de Santa Maria da Feira e com o apoio da Run4Feira, o evento inclui no kit de participante t-shirt técnica de running, saco mochila, dorsal, seguro desportivo e medalha finisher à chegada. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
-  "short_description": "O Europarque Bio Run 2026 realiza-se a 22 de novembro em Santa Maria da Feira (Aveiro). Corrida de 10 km e caminhada de 5 km no Europarque. Inscreve-te já!",
+  "faq": [
+    {
+      "question": "Qual é a data e os horários de partida do Europarque Bio Run 2026?",
+      "answer": "O Europarque Bio Run 2026 realiza-se no dia 22 de novembro de 2026 (domingo), com partida e meta no interior do edifício do Europarque, em Santa Maria da Feira. A Caminhada de 5 km parte às 09:00 e a Corrida de 10 km parte às 10:00."
+    },
+    {
+      "question": "Quais são as distâncias e características do percurso?",
+      "answer": "O evento integra uma Corrida de 10 km (duas voltas para participantes com 18 ou mais anos) e uma Caminhada de 5 km aberta a todas as idades, combinando asfalto, trilhos naturais da zona envolvente do Europarque e passagem pelo interior do centro de congressos."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição no Europarque Bio Run 2026?",
+      "answer": "As inscrições encerram a 18 de novembro de 2026 (ou aos 3.000 inscritos): na Corrida de 10 km variam entre 10 € (4-5 jul), 11 € (até 30 set), 12 € (1-25 out), 13 € (26 out-15 nov) e 15 € (16-18 nov); na Caminhada de 5 km variam entre 8 €, 8,50 €, 9 €, 9,50 € e 10 € nos mesmos prazos. Existe ainda a opção Premium com camisola de manga comprida por 26,90 €."
+    },
+    {
+      "question": "O que está incluído no Kit de Participante?",
+      "answer": "O kit inclui t-shirt técnica de running, medalha finisher (entregue no funil de chegada mediante apresentação do dorsal), saco TNT de alças, dorsal (com chip de cronometragem na corrida de 10 km) e seguro de acidentes pessoais."
+    },
+    {
+      "question": "Quem organiza o Europarque Bio Run 2026 e que prémios são atribuídos?",
+      "answer": "O evento é organizado pela Associação Obra do Frei Gil em parceria com a Câmara Municipal de Santa Maria da Feira e apoio da Run4Feira. Na Corrida de 10 km são atribuídos troféus e prémios em cartão aos 5 primeiros da geral masculina e feminina, além de troféus aos 3 primeiros de cada escalão (J/S, 40+, 50+, 60+) e às 3 melhores equipas."
+    }
+  ],
+  "short_description": "Resultados oficiais, classificações e percurso do Europarque Bio Run 2026. Consulta os tempos dos atletas finalistas, pódios e informação oficial da prova!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-europarque-bio-run.webp",
   "images": [
     "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-europarque-bio-run.webp"
@@ -45,6 +67,102 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2026/europarque-bio-run/Regulamento-europarque-bio-run-2026_Rev20261012-min.pdf",
   "modified_at": "2026-11-11T21:35:19+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2026-11-22",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "after": "2026-07-04",
+          "until": "2026-07-05",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "11.00 €",
+          "after": "2026-07-06",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "12.00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "13.00 €",
+          "after": "2026-10-26",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "5ª Fase",
+          "price": "15.00 €",
+          "after": "2026-11-16",
+          "until": "2026-11-18",
+          "after_inclusive": true
+        },
+        {
+          "name": "Premium (Manga Comprida)",
+          "price": "26.90 €",
+          "until": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2026-11-22",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8.00 €",
+          "after": "2026-07-04",
+          "until": "2026-07-05",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "8.50 €",
+          "after": "2026-07-06",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "9.00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "9.50 €",
+          "after": "2026-10-26",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "5ª Fase",
+          "price": "10.00 €",
+          "after": "2026-11-16",
+          "until": "2026-11-18",
+          "after_inclusive": true
+        },
+        {
+          "name": "Premium (Manga Comprida)",
+          "price": "26.90 €",
+          "until": "2026-11-18"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.9358646,
     "longitude": -8.5779298

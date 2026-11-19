@@ -9,10 +9,10 @@ its dataset have been removed; their history remains in Git.
 - [`OPERATIONS.md`](OPERATIONS.md): credentials, VM lifecycle, cleanup, and production rollout.
 - [`http_client.py`](http_client.py): shared proxy-aware HTTP transport and request rate limiter.
 - [`extract.py`](extract.py): extract each `events/<slug>/page.html` into a sibling `data.json`.
-- [`subevents.py`](subevents.py): strict race-card, date/time, and price-phase parsers.
+- [`subevents.py`](subevents.py): race-card/pricing parsers, validated dates, and free-text start times.
 - [`extract-coordinates.py`](extract-coordinates.py): cached Google geocoding enrichment.
 - [`extract-images.py`](extract-images.py): download cover/poster images, skipping existing files.
-- [`extract-regulations.py`](extract-regulations.py): download linked PDF/HTML regulations, skipping existing files.
+- [`extract-regulations.py`](extract-regulations.py): archive linked regulations as-is, skipping existing files.
 - [`location-cache/`](location-cache/): Git-friendly geocoding response cache.
 - [`EVENT_FIELDS.md`](EVENT_FIELDS.md): extracted fields, sources, and remaining work.
 - [`probe_sitemap.py`](probe_sitemap.py): sequential HTTP probe.
@@ -50,8 +50,8 @@ It saves the validated sitemap at `events/sitemap.xml`.
   and its path reported rather than silently deleted.
 - Event-page HTTP 404s are reported and skipped; any old event and marker remain
   untouched, and the page can be attempted again on a later run. Asset HTTP 404s
-  and invalid/unreadable regulation PDFs are recorded as described below and do
-  not prevent event completion.
+  are recorded as described below. Regulations are archived byte-for-byte,
+  including unreadable HTML and malformed PDFs; content readability does not block completion.
 - Processing stops on other errors; earlier completed events remain updated.
   Sitemap/geocoding failures remain fatal, including HTTP 404: they cannot provide
   the listing/coordinates. Events absent from the sitemap are not deleted.
@@ -74,7 +74,8 @@ Use those options after `python download-pages.py` in the SSH-proxy command too.
 Existing imported snapshots do **not** have completion markers: the first full
 sync will rebuild them, not assume they were fully extracted. Unsupported source
 formats, non-404 HTTP errors, and invalid images still fail hard; a proxy does not
-remove those validation errors. Unreadable regulation PDFs are reported and skipped.
+remove those validation errors. Regulation contents, unlike event metadata and images,
+are saved as-is without parsing, repairing, or rejecting them.
 
 ### Proxy configuration and lifecycle
 
@@ -157,8 +158,10 @@ invalid/conflicting explicit dates still raise. Shared-month ranges such as
 Additional date qualifiers/clock precision retain the full price text and null
 boundaries, after validating the explicit calendar dates/times. For example,
 `10 € (até 01/12 (s/ t-shirt))` is kept intact. This never hides an impossible date
-or a conflicting label. Not every saved page passes yet: unsupported schedule
-formats and contradictory source metadata still fail.
+or an explicitly conflicting cutoff. Each event also has an ordered `faq` list of
+plain-text question/answer pairs (empty if absent), separate from the introduction.
+All 2,599 pages in the audited archive passed offline extraction; fresh pages and
+transport failures can still stop a live update.
 To inspect a supported example independently:
 
 ```sh
@@ -257,56 +260,46 @@ python3 extract-regulations.py
 python3 extract-regulations.py events/6-cascatas-trail-running
 ```
 
-The script reads `regulations_url` from each `data.json` and writes beside it:
+The script reads `regulations_url` from each `data.json` and saves the complete
+HTTP 200 response **byte-for-byte**, without parsing, repairing, or validating its
+contents. Broken/encrypted PDFs, empty responses, JavaScript-only HTML, fragments,
+and HTTP 200 login/error pages are retained as received. Nothing is executed and
+embedded links are not followed. Regulations alone may accept a server-issued
+cookie during same-origin redirects within one download. Cookies are discarded
+on every origin change and before the next download.
 
-- `regulations.pdf` for a PDF, including extensionless download endpoints.
-- `regulations.html` for a linked HTML page. This is a **source-page snapshot**:
-  it may be a landing page rather than the rules themselves. Embedded PDF links,
-  buttons, JavaScript, and login forms are not followed or executed. Only normal
-  HTTP(S) redirects are followed.
+Filename hints are `regulations.pdf` or `regulations.html`, based on the response
+prefix, MIME type, or URL; unrecognized bodies use `regulations.bin`. These names
+do not guarantee a valid document or actual race rules. Mislabeled MIME types or
+HTML returned by a PDF link are not rejected. Treat saved files as untrusted
+downloads, not safe HTML to embed.
 
-Absent/null URLs are skipped without a request. Existing `regulations.pdf` or
-`regulations.html` files are also skipped without modification or revalidation;
-remove the file to refresh it if the source URL changes. Having both is an error.
-`data.json`, its coordinates, saved HTML, and images remain unchanged.
+Absent/null URLs are skipped. One existing `.pdf`, `.html`, or `.bin` is skipped
+without requests, revalidation, or overwrite; multiple saved regulation files are
+an error. `data.json`, coordinates, event HTML, and images remain unchanged.
 
-Downloads are sequential, with verified TLS, a 30-second request timeout, a
-50 MiB per-document limit, and no retries. PDF structure is checked using pypdf
-in strict mode. PDFs that fail validation (including parser repair warnings,
-missing pages/EOF markers, and password requirements) are **skipped**, not repaired
-or published. `regulations.invalid-pdf.json` records the source URL and rejection
-reason; it is distinct from a missing URL or HTTP 404. Matching markers suppress
-repeat requests. Changed URLs are requested again; successful downloads remove
-the old marker. Delete the marker, or use the updater's `--force`, to retry.
+Downloads still use verified TLS, HTTP(S)-only redirects, one-second request
+spacing, a 30-second timeout, a 50 MiB cap, and no automatic retries. HTTP errors
+other than 404, unsupported transfer encoding, length mismatches, interrupted
+transfers, invalid URLs, and filesystem failures stop processing. Complete
+responses are published atomically without overwriting existing files.
 
-Network/HTTP failures other than 404, incomplete transfers, filesystem failures,
-MIME mismatches, and non-PDF responses to PDF links still stop processing.
-HTML must be a complete page with readable text; recognized error,
-login, and challenge headings are rejected. HTML returned for an expected PDF
-is an error, never a PDF download or an automatic HTML fallback.
-
-Only validated, complete downloads are published, atomically and without an
-overwrite. HTTP 404s are reported separately from absent URLs and recorded as
-`regulations.not-found.json` with the source URL and status, without saving an
-error page as a regulation. Matching markers skip subsequent requests. Other HTTP
-errors, invalid URLs, unsupported formats, and invalid HTML still stop the script;
-failed transfers and rejected PDFs leave no final document or temporary file.
+Old `regulations.invalid-pdf.json` rejection markers no longer suppress downloads
+or satisfy updater completeness. A successful download (or real 404) removes the
+obsolete marker; PDF rejection markers are no longer created.
 
 ### Recorded asset 404s
 
-`missing_resources.py` manages the per-asset `*.not-found.json` files and the
-separate `regulations.invalid-pdf.json` rejection marker. Only actual HTTP 404
-responses qualify as not-found; PDF validation failures use the rejection marker,
-not a fabricated 404. An HTTP 200 error page or malformed image remains fatal. The original URLs in `data.json` are never removed or changed.
-A marker applies only to its exact URL; changed URLs are requested again, and a
-successful download removes the old marker. Malformed markers raise errors.
+Actual asset HTTP 404s are recorded as `*.not-found.json`, with the exact URL and
+status; their response bodies are not published as assets. Matching markers skip
+subsequent requests and satisfy updater completeness. Changed URLs are requested
+again, and successful downloads remove old markers. Malformed markers fail.
 
-A matching 404 or PDF-rejection marker satisfies the updater's asset-completeness
-check; the event can receive `lastmod` even with unavailable assets. A changed sitemap `lastmod`
-or `--force` rebuilds in a fresh directory and therefore retries missing assets.
-For a standalone downloader, remove the corresponding marker to retry. Existing
-real files still take precedence and are never overwritten. These markers should
-be kept with the event data; they do not mean an asset was downloaded.
+A changed sitemap `lastmod` or `--force` rebuilds in a fresh directory and retries
+missing assets. For standalone downloaders, remove a 404 marker to retry. Existing
+real files take precedence and are never overwritten. These markers do not mean
+an asset was downloaded. Image validation and event metadata parsing remain strict;
+the content-validation relaxation applies only to regulations.
 
 ## Run the probe
 

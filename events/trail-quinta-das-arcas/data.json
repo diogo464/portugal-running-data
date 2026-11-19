@@ -7,6 +7,28 @@
   "date_start": "2026-11-29",
   "date_end": "2026-11-29",
   "description": "O Trail Quinta das Arcas 2026 realiza-se no dia 29 de novembro de 2026 (domingo), com partida e chegada nas instalações da Quinta das Arcas, na Rua Central da Lomba, em Sobrado, no concelho de Valongo (distrito do Porto). Integrada no prestigiado Circuito dos Trilhos de Valongo, esta prova convida-te a correr entre vinhas e trilhos florestais da União de Freguesias de Campo e Sobrado.\n\nO programa desportivo é composto por três percursos distintos: o Trail (cerca de 20 km) com partida às 09:00, o Mini Trail (cerca de 12 km) com partida às 09:30 e uma Caminhada (12 km) não competitiva também às 09:30. Terás um tempo limite global de 4h00 (com barramento horário às 11:15 no último posto de abastecimento), sendo obrigatório transportar telemóvel operacional, apito, manta térmica, reservatório de água e copo próprio, já que o evento adota uma política ambiental sem copos descartáveis nos abastecimentos.\n\nOrganizado pela Candibyke – Associação de Ciclismo em parceria com a Quinta das Arcas e o Município de Valongo, o evento garante seguro desportivo, abastecimentos sólidos e líquidos, copo oficial de prémio finisher e serviço de duches no Pavilhão Municipal de Sobrado, culminando com a cerimónia de entrega de prémios a partir das 12:30. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Quinta das Arcas 2026?",
+      "answer": "O Trail Quinta das Arcas 2026 realiza-se no domingo, 29 de novembro de 2026, com partidas e chegadas nas instalações da Quinta das Arcas (Rua Central da Lomba, coordenadas 41°12’03.8″N 8°27’16.0″W), na freguesia de Sobrado, concelho de Valongo."
+    },
+    {
+      "question": "Quais são as distâncias, horários de partida e vagas disponíveis?",
+      "answer": "O evento dispõe de 2000 vagas distribuídas por três provas: Trail de 20 km (partida às 09:00, controlo zero às 08:45, 500 vagas, maiores de 18 anos), Mini Trail de 12 km (partida às 09:30, controlo zero às 09:10, 750 vagas, maiores de 16 anos) e Caminhada de 12 km não competitiva (partida às 09:30, 750 vagas)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição?",
+      "answer": "Na 1ª fase (1 de julho a 24 de outubro), os preços são de 17,50 € (Trail 20 km), 15,00 € (Mini Trail 12 km) e 12,50 € (Caminhada). Na 2ª fase (25 de outubro a 21 de novembro), os valores passam para 20,00 € (Trail), 17,50 € (Mini Trail) e 15,00 € (Caminhada). Em inscrições de última hora acresce 2,50 €, e a cada 10 inscrições de equipa é oferecida a 11ª em voucher."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado para levantamento de dorsais?",
+      "answer": "O secretariado funciona nas instalações da Quinta das Arcas, em Sobrado, no sábado (28 de novembro) das 10:00 às 12:30 e das 14:00 às 18:00, e no domingo (29 de novembro, dia da prova) das 07:00 às 08:15."
+    },
+    {
+      "question": "Qual é o tempo limite e o material obrigatório exigido?",
+      "answer": "O tempo limite máximo é de 4h00, existindo um barramento horário às 11:15 no último posto de controlo/abastecimento. Todos os participantes (Trail, Mini Trail e Caminhada) devem transportar obrigatoriamente telemóvel operacional, apito, manta térmica, depósito de água e copo próprio, visto que não são fornecidos copos nos abastecimentos."
+    }
+  ],
   "short_description": "O Trail Quinta das Arcas 2026 realiza-se a 29 de novembro em Sobrado, Valongo. Provas de Trail 20 km, Mini Trail 12 km e Caminhada. Garante já o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/cartaz-trail-quinta-das-arcas-1.webp",
   "images": [
@@ -44,6 +66,86 @@
   "results_url": null,
   "regulations_url": "https://drive.google.com/uc?export=download&id=1jVWsvrbM3gLBGL0M3B-gjcmQZrP6J0id",
   "modified_at": "2026-11-13T18:33:42+00:00",
+  "subevents": [
+    {
+      "name": "Trail 20 km",
+      "date": "2026-11-29",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "17,50 €",
+          "after": "2026-07-01",
+          "until": "2026-10-24",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "20,00 €",
+          "after": "2026-10-25",
+          "until": "2026-11-21",
+          "after_inclusive": true
+        },
+        {
+          "name": "Última Hora",
+          "price": "22,50 €",
+          "after": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail 12 km",
+      "date": "2026-11-29",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "15,00 €",
+          "after": "2026-07-01",
+          "until": "2026-10-24",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "17,50 €",
+          "after": "2026-10-25",
+          "until": "2026-11-21",
+          "after_inclusive": true
+        },
+        {
+          "name": "Última Hora",
+          "price": "20,00 €",
+          "after": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 12 km",
+      "date": "2026-11-29",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,50 €",
+          "after": "2026-07-01",
+          "until": "2026-10-24",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,00 €",
+          "after": "2026-10-25",
+          "until": "2026-11-21",
+          "after_inclusive": true
+        },
+        {
+          "name": "Última Hora",
+          "price": "17,50 €",
+          "after": "2026-11-21"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.200748,
     "longitude": -8.4549509

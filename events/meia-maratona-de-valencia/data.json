@@ -7,6 +7,28 @@
   "date_start": "2027-10-24",
   "date_end": "2027-10-24",
   "description": "A Meia Maratona de Valência 2027 (oficialmente 36º Medio Maratón Valencia Trinidad Alfonso Wizz Air) realiza-se no domingo, 24 de outubro de 2027, em Valência, Espanha, com partida da 1ª vaga às 08:25 (oito vagas escalonadas por marca acreditada até às 09:25). Distinguida com o selo World Athletics Gold Label e etapa emblemática do circuito internacional SuperHalfs, a prova de 21,0975 km é mundialmente reconhecida como uma das meias maratonas mais rápidas do planeta na Ciudad del Running.\n\nHomologado pela AIMS e RFEA em asfalto integralmente plano, o traçado parte e termina nas amplas avenidas junto à Universitat de València (Avenida dels Tarongers), percorre as margens do antigo leito do rio Túria e o centro monumental valenciano, exigindo idade mínima de 18 anos e um tempo limite estrito de 2 horas e 45 minutos a partir da passagem pelo tapete de partida (corte aos 10 km às 11:00 e fecho global da meta às 12:20). Para atacares um recorde pessoal neste traçado de topo mundial, trabalha com o nosso treinador de corrida online, segue um plano de treino de meia maratona guiado pela tabela de paces de meia maratona e consulta mais desafios em corridas em Espanha, corridas em outubro e no calendário de meias maratonas.\n\nA organização oficial pertence à S.D. Correcaminos com o apoio institucional do Ajuntament de València, fixando uma lotação máxima de 25 000 dorsais públicos. Após os 13 595 dorsais atribuídos na janela preferencial de fidelidade (40 € nos primeiros 10 000 dorsais e 80 € nos seguintes), os restantes 11 405 dorsais são atribuídos por sorteio público perante notário (registo de 10 a 16 de novembro de 2026 às 10:59 CET, sorteio a 17 de novembro, comunicação a 18 de novembro e formalização a 80 € até 25 de novembro de 2026; vagas da lista de espera a 100 €, acrescendo 4 € da licença diária RFEA para atletas não federados em Espanha).",
+  "faq": [
+    {
+      "question": "Quando se realiza a Meia Maratona de Valência 2027 e quais são os horários de partida?",
+      "answer": "O 36º Medio Maratón Valencia Trinidad Alfonso Wizz Air realiza-se no domingo, 24 de outubro de 2027, em Valência (Espanha). A partida decorre em oito vagas ordenadas por tempo acreditado: 08:25 (Sub 1h20), 08:30, 08:35, 08:45, 08:55, 09:05, 09:15 e 09:25 (+1h55). A acreditação de marca é obrigatória para quem pretende partir num bloco inferior a 1h34:00."
+    },
+    {
+      "question": "Como funciona o sorteio de dorsais e quanto custa a inscrição para 2027?",
+      "answer": "A quota pública está limitada a 25 000 dorsais. Após a fase de fidelidade (13 595 inscritos, com os primeiros 10 000 dorsais a 40 €), os restantes 11 405 dorsais são sorteados perante notário a 17 de novembro de 2026 (inscrição no sorteio entre 10 e 16 de novembro de 2026 às 10:59 CET). Os sorteados pagam 80 € entre 18 e 25 de novembro de 2026; eventuais vagas pós-sorteio na lista de espera custam 100 €. Acresce a licença diária RFEA de 4 € para atletas sem licença RFEA/FACV."
+    },
+    {
+      "question": "Qual é o tempo limite oficial da prova de 21,1 km em Valência?",
+      "answer": "O tempo máximo regulamentar para concluir os 21,0975 km é de 2 horas e 45 minutos desde a passagem pela linha de partida, com corte intermédio aos 10 km às 11:00 e encerramento definitivo da meta às 12:20."
+    },
+    {
+      "question": "A Meia Maratona de Valência 2027 pertence ao circuito SuperHalfs?",
+      "answer": "Sim. A prova de Valência integra o circuito europeu SuperHalfs (ao lado de Lisboa, Praga, Berlim, Copenhaga e Cardiff) e ostenta a distinção World Athletics Gold Label em percurso homologado pela AIMS e RFEA."
+    },
+    {
+      "question": "Qual é a idade mínima e até quando são permitidas alterações de titular ou de bloco?",
+      "answer": "A participação é exclusiva para atletas com idade igual ou superior a 18 anos no dia da prova (24 de outubro de 2027). Alterações de bloco de partida são gratuitas até 30 de setembro de 2027 (25 € de 1 a 17 de outubro para novas marcas) e a mudança de titular tem taxa administrativa de 5 € até 29 de setembro, na Área do Corredor oficial."
+    }
+  ],
   "short_description": "A Meia Maratona de Valência 2027 realiza-se a 24 de outubro às 08:25 em Espanha: 21,1 km SuperHalfs e Gold Label. Consulta o sorteio oficial e o regulamento!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-de-valencia-2027.webp",
   "images": [
@@ -44,6 +66,35 @@
   "results_url": null,
   "regulations_url": "https://www.valenciaciudaddelrunning.com/en/half/reglamento-21k-valencia-2027/",
   "modified_at": "2026-11-14T08:30:14+00:00",
+  "subevents": [
+    {
+      "name": "36º Medio Maratón Valencia Trinidad Alfonso Wizz Air (21,1 km)",
+      "date": "2027-10-24",
+      "time": "08:25",
+      "pricing": [
+        {
+          "name": "Escalão 1 (Dorsais 1 a 10 000)",
+          "price": "40 € (Fase fidelidade)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Escalão 2 e Sorteio Público (Ballot)",
+          "price": "80 €",
+          "after": "2026-11-18",
+          "until": "2026-11-25",
+          "after_inclusive": true
+        },
+        {
+          "name": "Lista de Espera / Pós-sorteio",
+          "price": "100 €",
+          "after": "2027-02-01",
+          "until": "2027-09-29",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 39.4738338,
     "longitude": -0.3756348

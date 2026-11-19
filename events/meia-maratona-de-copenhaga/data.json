@@ -7,6 +7,28 @@
   "date_start": "2027-09-19",
   "date_end": "2027-09-19",
   "description": "A Meia Maratona de Copenhaga 2027 (CPH Half) é uma das meias-maratonas mais rápidas e prestigiadas do atletismo mundial, integrando o conceituado circuito internacional SuperHalfs e detendo o selo de qualidade World Athletics Road Race. Com partida e chegada traçadas nas amplas avenidas de Copenhaga e Frederiksberg, na Dinamarca, a prova reúne 45.000 atletas de todo o mundo num ambiente festivo inigualável, com ruas repletas de música e entusiasmo.\n\nFamosa pelo seu traçado plano e veloz, a Meia Maratona de Copenhaga é o palco ideal para bater recordes pessoais e viver uma jornada atlética inesquecível pela capital dinamarquesa. Com forte procura global que ultrapassa as 100.000 inscrições em sorteio, a organização da Sparta Athletics & Running disponibiliza lebres de ritmo (pacers), múltiplos postos de abastecimento, segurança exemplar, transmissão mundial e a cobiçada medalha de finalista válida para o passaporte SuperHalfs.",
+  "faq": [
+    {
+      "question": "Qual é a data e horário oficial da Meia Maratona de Copenhaga 2027?",
+      "answer": "A prova realiza-se no domingo, 19 de setembro de 2027, com partida marcada para as 09:30 nas artérias centrais de Copenhaga e Frederiksberg, na Dinamarca."
+    },
+    {
+      "question": "Como funciona a inscrição e a lotaria de vagas da CPH Half 2027?",
+      "answer": "Devido à elevada procura internacional com mais de 100.000 interessados para 45.000 lugares, as inscrições decorrem através de uma lotaria oficial gratuita no portal cphhalf.dk, onde os atletas sorteados garantem o direito de compra do dorsal."
+    },
+    {
+      "question": "A prova faz parte do circuito europeu SuperHalfs?",
+      "answer": "Sim. A Meia Maratona de Copenhaga é uma das seis etapas fundadoras da série SuperHalfs, permitindo aos participantes carimbar o seu SuperPassport juntamente com Lisboa, Praga, Berlim, Cardiff e Valência rumo à SuperMedalha."
+    },
+    {
+      "question": "Qual é a distância oficial e o perfil altimétrico do percurso?",
+      "answer": "O percurso tem a distância oficial homologada de 21,0975 km. É amplamente reconhecido como um dos mais planos e rápidos do mundo, sendo recordista em marcas internacionais de elite e de atletas amadores."
+    },
+    {
+      "question": "O que inclui o kit de atleta e os serviços de apoio na prova?",
+      "answer": "O participante tem direito a dorsal com chip de cronometragem, seguro desportivo, t-shirt técnica oficial, abastecimentos energéticos e líquidos na prova e na meta, apoio médico e medalha oficial de finalista com gravação de tempo."
+    }
+  ],
   "short_description": "A Meia Maratona de Copenhaga 2027 (CPH Half) realiza-se a 19 de setembro na Dinamarca. Participa nos 21,0975 km do circuito SuperHalfs e garante o teu dorsal!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-de-copenhaga.webp",
   "images": [
@@ -43,6 +65,14 @@
   "results_url": null,
   "regulations_url": "https://cphhalf.dk/en/",
   "modified_at": "2026-11-11T07:56:07+00:00",
+  "subevents": [
+    {
+      "name": "Meia Maratona (21.0975K)",
+      "date": "2027-09-19",
+      "time": "09:30",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 55.70912939999999,
     "longitude": 12.5774444
