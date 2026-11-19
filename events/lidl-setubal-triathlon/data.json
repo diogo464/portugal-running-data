@@ -42,6 +42,52 @@
   "results_url": null,
   "regulations_url": "https://setubaltriathlon.pt/site/?local=regulations",
   "modified_at": "2026-11-15T22:39:41+00:00",
+  "subevents": [
+    {
+      "name": "Triatlo Média Distância — Individual (113 km) (1,9 km + 90 km + 21,1 km)",
+      "date": "2027-05-02",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (1 a 300 inscritos)",
+          "price": "140,00 € Fed. / 155,00 € Não Fed. (Esgotado)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (301 a 600 inscritos)",
+          "price": "160,00 € Fed. / 175,00 € Não Fed. (Esgotado)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (601 a 900 inscritos)",
+          "price": "180,00 € Fed. / 195,00 € Não Fed. (Esgotado)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "4ª Fase (901 a 1100 inscritos)",
+          "price": "200,00 € Fed. / 215,00 € Não Fed. (Esgotado)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Triatlo Média Distância — Estafetas (2 ou 3 elementos) (1,9 km + 90 km + 21,1 km)",
+      "date": "2027-05-02",
+      "time": "08:00",
+      "pricing": [
+        {
+          "name": "Fase Única (limite de 80 equipas)",
+          "price": "230,00 € (+15,00 € seguro não federados) (Inscrições abertas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.5227998,
     "longitude": -8.8913472

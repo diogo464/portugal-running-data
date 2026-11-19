@@ -41,6 +41,74 @@
   "results_url": null,
   "regulations_url": "https://cascaiscorridadenatal.pt/site/?local=rules",
   "modified_at": "2026-11-15T23:12:05+00:00",
+  "subevents": [
+    {
+      "name": "Corrida de Natal 5 km",
+      "date": "2026-12-01",
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12.00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "14.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "16.00 €",
+          "after": "2026-11-16",
+          "until": "2026-12-01",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada de Natal 5 km",
+      "date": "2026-12-01",
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12.00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "14.00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "16.00 €",
+          "after": "2026-11-16",
+          "until": "2026-12-01",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.6968936,
     "longitude": -9.4202998

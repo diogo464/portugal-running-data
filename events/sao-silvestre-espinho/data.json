@@ -50,6 +50,128 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2027/ss-espinho/Regulamento-ss-espinho-2027-min.pdf",
   "modified_at": "2026-11-15T23:12:53+00:00",
+  "subevents": [
+    {
+      "name": "São Silvestre 10 km",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "Fase 1 — 1 a 250 inscr. (s/ T-shirt | c/ T-shirt)",
+          "price": "10,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "16,00 € (vagas limitadas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 — 251 a 500 inscr. (s/ T-shirt | c/ T-shirt)",
+          "price": "11,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "17,00 € (vagas limitadas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 3 — 501 a 750 inscr. (s/ T-shirt | c/ T-shirt)",
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "18,00 € (vagas limitadas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 4 — 751 a 1.000 inscr. (s/ T-shirt | c/ T-shirt)",
+          "price": "13,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "19,00 € (vagas limitadas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 5 — 1.001 a 1.250 inscr. (s/ T-shirt | c/ T-shirt)",
+          "price": "14,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "20,00 € (vagas limitadas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 6 — 1.251 a 1.500 inscr. (s/ T-shirt | c/ T-shirt)",
+          "price": "15,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "21,00 €",
+          "until": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada",
+      "date": "2027-01-03",
+      "time": null,
+      "pricing": [
+        {
+          "name": "Fase 1 — 1 a 500 inscr. (s/ T-shirt | c/ T-shirt)",
+          "price": "8,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "14,00 € (vagas limitadas)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "Fase 2 — 501+ inscr. (s/ T-shirt | c/ T-shirt)",
+          "price": "9,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": null,
+          "price": "15,00 €",
+          "until": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "name": "São Silvestre Kids (Kids Race Experience)",
+      "date": "2027-01-03",
+      "time": null,
+      "pricing": [
+        {
+          "name": "Fase Única (1 a 250 inscr.)",
+          "price": "3,00 €",
+          "until": "2026-12-30"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.00896729999999,
     "longitude": -8.639388799999999

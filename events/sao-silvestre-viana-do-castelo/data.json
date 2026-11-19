@@ -44,6 +44,46 @@
   "results_url": null,
   "regulations_url": "https://sinctime.com/storage/files/eventos/1754/2dcf/fe91/4e80/8fc0/0d7d/8f7e/e27c.pdf",
   "modified_at": "2026-11-15T23:12:50+00:00",
+  "subevents": [
+    {
+      "name": "Corrida de São Silvestre 10K",
+      "date": "2026-12-26",
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (Primeiras 500)",
+          "price": "10.00 € (Kit T-shirt (15.00 € c/ Sweat))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (501 a 2000)",
+          "price": "13.00 € (até 20/12 (20.00 € c/ Sweat))",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5K",
+      "date": "2026-12-26",
+      "time": "18:40",
+      "pricing": [
+        {
+          "name": "1ª Fase (Primeiras 500)",
+          "price": "5.00 € (Kit T-shirt (10.00 € c/ Sweat))",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (501 a 2000)",
+          "price": "9.00 € (até 20/12 (15.00 € c/ Sweat))",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.6931965,
     "longitude": -8.8297337

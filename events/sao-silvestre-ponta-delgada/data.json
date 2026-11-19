@@ -45,6 +45,86 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2026/sao-silvestre-ponta-delgada/Regulamento-sao-silvestre-ponta-delgada-2026-min.pdf",
   "modified_at": "2026-11-15T23:12:12+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre de Ponta Delgada (6,2 km)",
+      "date": null,
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13,00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "16,00 €",
+          "after": "2026-10-31",
+          "until": "2026-12-10",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada São Silvestre (4 km)",
+      "date": null,
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13,00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "16,00 €",
+          "after": "2026-10-31",
+          "until": "2026-12-10",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Mini São Silvestre 1,3 km (Sub-10 a Sub-16 e Desporto Adaptado)",
+      "date": null,
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "8,00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "9,00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "10,00 €",
+          "after": "2026-10-31",
+          "until": "2026-12-10",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 37.7394207,
     "longitude": -25.6686725

@@ -45,6 +45,46 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2026/ss-famalicao/Regulamento-ss-famalicao-2026-min.pdf",
   "modified_at": "2026-11-15T23:12:47+00:00",
+  "subevents": [
+    {
+      "name": "São Silvestre de Famalicão 10 km",
+      "date": null,
+      "time": "21:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "12,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "17,50 €",
+          "after": "2026-12-01",
+          "until": "2026-12-10",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Mini / Caminhada 4 km",
+      "date": null,
+      "time": "21:30",
+      "pricing": [
+        {
+          "name": "Inscrição Única",
+          "price": "7,00 €",
+          "until": "2026-12-10"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.4116818,
     "longitude": -8.5224051

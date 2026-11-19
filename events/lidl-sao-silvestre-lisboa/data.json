@@ -42,6 +42,47 @@
   "results_url": null,
   "regulations_url": "https://www.saosilvestredelisboa.com/?local=regulations&ln=pt",
   "modified_at": "2026-11-15T23:12:25+00:00",
+  "subevents": [
+    {
+      "name": "Lidl São Silvestre de Lisboa 10 km",
+      "date": "2026-12-26",
+      "time": "21:30",
+      "pricing": [
+        {
+          "name": "Fase 1 (Kit Long-sleeve)",
+          "price": "18,00 €",
+          "until": "2026-08-15"
+        },
+        {
+          "name": "Fase 2 (Kit Long-sleeve)",
+          "price": "20,00 €",
+          "after": "2026-08-16",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 3 (Kit Long-sleeve)",
+          "price": "22,00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "Fase 4 (Kit Long-sleeve)",
+          "price": "24,00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "Inscrição GOLD (Pack VIP)",
+          "price": "70,00 € (vagas limitadas)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7205373,
     "longitude": -9.1459023

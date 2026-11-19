@@ -49,6 +49,160 @@
   "results_url": null,
   "regulations_url": "https://stopandgo.net/storage/events/vouga-trail-2027/regulamento_pt_1791414305.pdf",
   "modified_at": "2026-11-15T23:12:56+00:00",
+  "subevents": [
+    {
+      "name": "Vouga Trail Green Stages (3 Etapas: 5k + 38k + 22k)",
+      "date": "2027-01-08",
+      "date_end": "2027-01-10",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "60.00 €",
+          "after": "2026-07-23",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "70.00 €",
+          "after": "2026-09-01",
+          "until": "2026-12-26",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Vouga Trail Ultra (VTU)",
+      "date": "2027-01-09",
+      "time": "07:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "40.00 €",
+          "after": "2026-07-23",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "50.00 €",
+          "after": "2026-09-01",
+          "until": "2026-12-26",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Vouga Trail Longo (VTL)",
+      "date": "2027-01-09",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "34.00 €",
+          "after": "2026-07-23",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "39.00 €",
+          "after": "2026-09-01",
+          "until": "2026-12-26",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Vouga Trail Curto (VTC)",
+      "date": "2027-01-10",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "24.00 €",
+          "after": "2026-07-23",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "29.00 €",
+          "after": "2026-09-01",
+          "until": "2026-12-26",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Vouga Trail Mini (VTM)",
+      "date": "2027-01-10",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "18.00 €",
+          "after": "2026-07-23",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "23.00 €",
+          "after": "2026-09-01",
+          "until": "2026-12-26",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Uphill Vouga (UPV)",
+      "date": "2027-01-08",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "10.00 €",
+          "after": "2026-07-23",
+          "until": "2026-08-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "15.00 €",
+          "after": "2026-09-01",
+          "until": "2026-12-26",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Vouga Trail",
+      "date": "2027-01-10",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Preço Único",
+          "price": "14.00 €",
+          "until": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "name": "Vouga Kids (500m a 2000m)",
+      "date": "2027-01-09",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "Gratuito",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.7266385,
     "longitude": -8.3651087

@@ -46,6 +46,125 @@
   "results_url": null,
   "regulations_url": "https://saosilvestreelcorteingles.record.pt/regulamento/",
   "modified_at": "2026-11-15T23:12:15+00:00",
+  "subevents": [
+    {
+      "name": "Corrida São Silvestre 10 km",
+      "date": null,
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "11,00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12,00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "13,00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "15,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "5ª Fase",
+          "price": "17,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Dia da Prova",
+          "price": "25,00 € (13/12/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": null,
+      "time": "18:45",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "5,00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "6,00 €",
+          "after": "2026-09-01",
+          "until": "2026-09-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "7,00 €",
+          "after": "2026-10-01",
+          "until": "2026-10-31",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "9,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-30",
+          "after_inclusive": true
+        },
+        {
+          "name": "5ª Fase",
+          "price": "12,00 €",
+          "after": "2026-12-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Dia da Prova",
+          "price": "20,00 € (13/12/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Corrida das Crianças 500 m (até 12 anos)",
+      "date": null,
+      "time": "17:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "3,00 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "4,00 €",
+          "after": "2026-09-01",
+          "until": "2026-12-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "Dia da Prova",
+          "price": "5,00 € (13/12/2026)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7337323,
     "longitude": -9.1443745

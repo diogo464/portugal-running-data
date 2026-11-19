@@ -46,6 +46,92 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2026/sscoimbra/Regulamento-sscoimbra-2026_Rev20260710-min.pdf",
   "modified_at": "2026-11-15T23:12:08+00:00",
+  "subevents": [
+    {
+      "name": "48ª Corrida São Silvestre de Coimbra (10 km)",
+      "date": null,
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (300 vagas)",
+          "price": "11,00 €",
+          "after": "2026-07-10",
+          "until": "2026-07-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12,50 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "13,50 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "14,50 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "5ª Fase",
+          "price": "15,50 €",
+          "until": "2026-11-22"
+        },
+        {
+          "name": "6ª Fase",
+          "price": "17,00 €",
+          "until": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada São Silvestre de Coimbra (5 km)",
+      "date": null,
+      "time": "18:31",
+      "pricing": [
+        {
+          "name": "1ª Fase (300 vagas)",
+          "price": "11,00 €",
+          "after": "2026-07-10",
+          "until": "2026-07-12",
+          "after_inclusive": true
+        },
+        {
+          "name": "2ª Fase",
+          "price": "12,50 €",
+          "until": "2026-07-31"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "13,50 €",
+          "until": "2026-08-31"
+        },
+        {
+          "name": "4ª Fase",
+          "price": "14,50 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "5ª Fase",
+          "price": "15,50 €",
+          "until": "2026-11-22"
+        },
+        {
+          "name": "6ª Fase",
+          "price": "17,00 €",
+          "until": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "name": "Mini São Silvestre de Coimbra (Escalões Jovens)",
+      "date": null,
+      "time": "15:15",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 40.2033145,
     "longitude": -8.4102573

@@ -44,6 +44,48 @@
   "results_url": null,
   "regulations_url": "https://saosilvestredaamadora.pt/site/?local=rules",
   "modified_at": "2026-11-15T23:12:34+00:00",
+  "subevents": [
+    {
+      "name": "Corrida Principal",
+      "date": "2026-12-31",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Até 15 de setembro",
+          "price": "12.00 €",
+          "until": "2026-09-15"
+        },
+        {
+          "name": "Até 30 de novembro",
+          "price": "15.00 €",
+          "until": "2026-11-30"
+        },
+        {
+          "name": "Até 15 de dezembro",
+          "price": "18.00 €",
+          "until": "2026-12-15"
+        },
+        {
+          "name": "Até 31 de dezembro",
+          "price": "20.00 €",
+          "until": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "name": "Corrida das Crianças",
+      "date": "2026-12-31",
+      "time": "16:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "5.00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7577817,
     "longitude": -9.2187744

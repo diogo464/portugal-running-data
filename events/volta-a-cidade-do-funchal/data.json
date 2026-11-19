@@ -45,6 +45,97 @@
   "results_url": null,
   "regulations_url": "https://s3.lap2go.com/events/2026/volta-cidade-do-funchal/Regulamento-volta-cidade-do-funchal-2026-min.pdf",
   "modified_at": "2026-11-15T23:12:31+00:00",
+  "subevents": [
+    {
+      "name": "LXVII Volta à Cidade do Funchal (Sub-18 a V80)",
+      "date": "2026-12-28",
+      "time": "20:00",
+      "pricing": [
+        {
+          "name": "1ª Fase Online (c/ dorsal personalizado)",
+          "price": "16,50 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (Sede AARAM)",
+          "price": "20,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (Secretariado)",
+          "price": "25,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "4ª Fase (Secretariado)",
+          "price": "30,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Marcha da Saúde (Não Competitiva)",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "pricing": [
+        {
+          "name": "Inscrição Única (inclui T-shirt)",
+          "price": "5,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Volta Jovem Sub-16 (2011–2012)",
+      "date": "2026-12-28",
+      "time": "18:45",
+      "pricing": [
+        {
+          "name": "Inscrição Jovem (inclui T-shirt)",
+          "price": "5,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Volta Jovem Sub-14 (2013–2014)",
+      "date": "2026-12-28",
+      "time": "18:35",
+      "pricing": [
+        {
+          "name": "Inscrição Jovem (inclui T-shirt)",
+          "price": "5,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Volta Jovem Sub-10 (500 m às 18:15) e Sub-12 (775 m às 18:25)",
+      "date": "2026-12-28",
+      "time": "18:15",
+      "pricing": [
+        {
+          "name": "Inscrição Jovem (inclui T-shirt)",
+          "price": "5,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Prova Cadeira de Rodas (Inclusiva)",
+      "date": "2026-12-28",
+      "time": "18:00",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 32.6436397,
     "longitude": -16.9150503

@@ -45,6 +45,188 @@
   "results_url": null,
   "regulations_url": "https://gpnatal.pt/regulamento/",
   "modified_at": "2026-11-15T23:12:40+00:00",
+  "subevents": [
+    {
+      "name": "Grande Prémio de Natal – Corrida 10 km",
+      "date": null,
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "15,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "17,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-21",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "19,00 €",
+          "after": "2026-11-22",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "22,00 €",
+          "after": "2026-12-09",
+          "until": "2026-12-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "Última Hora",
+          "price": "25,00 €",
+          "after": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "name": "Grande Prémio de Natal – Caminhada 4 km",
+      "date": null,
+      "time": "10:40",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "11,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "13,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-21",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "15,00 €",
+          "after": "2026-11-22",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "17,00 €",
+          "after": "2026-12-09",
+          "until": "2026-12-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "Última Hora",
+          "price": "20,00 €",
+          "after": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "name": "GP Natal Jovem – Juvenis 4 km (16–17 anos)",
+      "date": null,
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "3,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "5,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-21",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "8,00 €",
+          "after": "2026-11-22",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "10,00 €",
+          "after": "2026-12-09",
+          "until": "2026-12-16",
+          "after_inclusive": true
+        },
+        {
+          "name": "Última Hora",
+          "price": "12,00 €",
+          "after": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "name": "GP Natal Jovem – Iniciados 1,8 km (14–15 anos)",
+      "date": null,
+      "time": "09:50",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "3,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "5,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-21",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "8,00 €",
+          "after": "2026-11-22",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "10,00 €",
+          "after": "2026-12-09",
+          "until": "2026-12-16",
+          "after_inclusive": true
+        }
+      ]
+    },
+    {
+      "name": "GP Natal Jovem – Infantis 1 km e Benjamins 500 m",
+      "date": null,
+      "time": "09:40",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "3,00 €",
+          "until": "2026-10-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "5,00 €",
+          "after": "2026-11-01",
+          "until": "2026-11-21",
+          "after_inclusive": true
+        },
+        {
+          "name": "3ª Fase",
+          "price": "8,00 €",
+          "after": "2026-11-22",
+          "until": "2026-12-08",
+          "after_inclusive": true
+        },
+        {
+          "name": "4ª Fase",
+          "price": "10,00 €",
+          "after": "2026-12-09",
+          "until": "2026-12-16",
+          "after_inclusive": true
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.7500023,
     "longitude": -9.1801834

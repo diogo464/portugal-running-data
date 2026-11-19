@@ -47,6 +47,114 @@
   "results_url": null,
   "regulations_url": "https://www.carlossanatureevents.com/pdfs/GEMA2026_3.pdf",
   "modified_at": "2026-11-15T23:12:37+00:00",
+  "subevents": [
+    {
+      "name": "Extreme Mile",
+      "date": "2026-11-27",
+      "time": "15:30",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "15.00 €",
+          "until": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "name": "Extreme 90K",
+      "date": "2026-11-28",
+      "time": "06:00",
+      "pricing": []
+    },
+    {
+      "name": "Race 12 KM",
+      "date": "2026-11-28",
+      "time": "11:30",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "18.00 €",
+          "until": "2025-12-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "23.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "28.00 €",
+          "until": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "name": "Marathon 42 KM",
+      "date": "2026-11-29",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "35.00 €",
+          "until": "2025-12-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "40.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "45.00 €",
+          "until": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "name": "Mini Race 14 KM",
+      "date": "2026-11-29",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "18.00 €",
+          "until": "2025-12-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "23.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "28.00 €",
+          "until": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "name": "Half Marathon 21 KM",
+      "date": "2026-11-29",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": "1ª Fase",
+          "price": "20.00 €",
+          "until": "2025-12-31"
+        },
+        {
+          "name": "2ª Fase",
+          "price": "25.00 €",
+          "until": "2026-09-30"
+        },
+        {
+          "name": "3ª Fase",
+          "price": "30.00 €",
+          "until": "2026-11-20"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 41.7296669,
     "longitude": -8.1616688
