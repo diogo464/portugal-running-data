@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jardim filipe jonas, quarteira, loulé, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Jardim Joaquim Filipe Jonas",
+            "short_name": "Jardim Joaquim Filipe Jonas",
+            "types": [
+              "town_square"
+            ]
+          },
+          {
+            "long_name": "Quarteira",
+            "short_name": "Quarteira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Quarteira",
+            "short_name": "Quarteira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "8125-406",
+            "short_name": "8125-406",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Jardim Joaquim Filipe Jonas, 8125-406 Quarteira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.0671894,
+              "lng": -8.0960725
+            },
+            "southwest": {
+              "lat": 37.0663297,
+              "lng": -8.097401999999999
+            }
+          },
+          "location": {
+            "lat": 37.06670039999999,
+            "lng": -8.096827
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.0681085302915,
+              "lng": -8.095388269708497
+            },
+            "southwest": {
+              "lat": 37.0654105697085,
+              "lng": -8.098086230291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJEVEHd6m1Gg0RF1ZV2-IC4xA",
+        "types": [
+          "town_square"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

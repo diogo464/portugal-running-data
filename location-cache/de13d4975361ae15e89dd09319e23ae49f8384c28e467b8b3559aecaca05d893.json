@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "junta de freguesia de vila cova à coelheira, vila nova de paiva, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "148",
+            "short_name": "148",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Capela",
+            "short_name": "R. Capela",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Cova À Coelheira",
+            "short_name": "Vila Cova À Coelheira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Paiva",
+            "short_name": "Vila Nova de Paiva",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3650-120",
+            "short_name": "3650-120",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Capela 148, 3650-120, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.880815,
+            "lng": -7.803153900000001
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8821932802915,
+              "lng": -7.801860919708496
+            },
+            "southwest": {
+              "lat": 40.8794953197085,
+              "lng": -7.804558880291501
+            }
+          }
+        },
+        "place_id": "ChIJMTS2ccFSIw0R6-pMaM0gyJ4",
+        "plus_code": {
+          "compound_code": "V5JW+8P Vila Cova à Coelheira, Portugal",
+          "global_code": "8CGJV5JW+8P"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

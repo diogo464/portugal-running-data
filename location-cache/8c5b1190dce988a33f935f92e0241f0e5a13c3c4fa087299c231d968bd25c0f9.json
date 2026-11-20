@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "jardim municipal (parque 25 de abril), rio maior, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Parque 25 de Abril",
+            "short_name": "Parque 25 de Abril",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio Maior",
+            "short_name": "Rio Maior",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Parque 25 de Abril, Rio Maior, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.3359644,
+            "lng": -8.9338487
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3372461802915,
+              "lng": -8.932719519708499
+            },
+            "southwest": {
+              "lat": 39.3345482197085,
+              "lng": -8.935417480291504
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJq6qqFs-4GA0RH1ICQgPptXM",
+        "plus_code": {
+          "compound_code": "83P8+9F Rio Maior, Portugal",
+          "global_code": "8CFH83P8+9F"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

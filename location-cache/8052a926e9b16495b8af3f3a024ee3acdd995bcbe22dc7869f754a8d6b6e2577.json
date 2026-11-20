@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "fortaleza de valença, valença, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "79",
+            "short_name": "79",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua de Mousinho de Albuquerque",
+            "short_name": "R. de Mousinho de Albuquerque",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Valença",
+            "short_name": "Valença",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Valença, Cristelo Covo e Arão",
+            "short_name": "União das freguesias de Valença, Cristelo Covo e Arão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valença",
+            "short_name": "Valença",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4930-733",
+            "short_name": "4930-733",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. de Mousinho de Albuquerque 79, 4930-733 Valença, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 42.0299659,
+            "lng": -8.645315499999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 42.0313281802915,
+              "lng": -8.643895069708497
+            },
+            "southwest": {
+              "lat": 42.0286302197085,
+              "lng": -8.646593030291502
+            }
+          }
+        },
+        "place_id": "ChIJWzlyDImaJQ0R0ha8AwhYZ3k",
+        "plus_code": {
+          "compound_code": "29H3+XV Valença, Portugal",
+          "global_code": "8CJH29H3+XV"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
