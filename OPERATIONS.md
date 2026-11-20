@@ -50,7 +50,9 @@ local temporary directory. The pinned host key is verified before the command
 runs: no `ssh-keyscan`/TOFU, disabled host-key checks, or agent forwarding. Pinned
 per-run identities do not consult the local SSH agent either. Bootstrap clears
 Hetzner's forced initial root-password change so PAM permits key-based commands;
-password and keyboard-interactive SSH authentication remain disabled. The
+password and keyboard-interactive SSH authentication remain disabled. Bootstrap
+creates the root-owned `/run/sshd` directory before testing the daemon config,
+even if systemd socket activation has not started sshd yet. The
 only SOCKS listener is on local loopback. No public proxy daemon is installed.
 An optional `--firewall-id` attaches an existing firewall without creating or
 deleting it. Allow inbound SSH from the runner and outbound DNS/HTTP(S).

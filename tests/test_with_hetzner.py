@@ -200,6 +200,8 @@ class HetznerTests(unittest.TestCase):
             bootstrap = config["runcmd"][0]
             self.assertEqual(bootstrap[:2], ["sh", "-c"])
             self.assertIn('chage -d "$(date +%Y-%m-%d)" -M -1 -E -1 root && ', bootstrap[2])
+            self.assertIn("install -d -o root -g root -m 0755 /run/sshd && /usr/sbin/sshd -t && "
+                          "systemctl restart ssh && touch /run/running-proxy-ready", bootstrap[2])
             self.assertLess(bootstrap[2].index("chage"), bootstrap[2].index("touch /run/running-proxy-ready"))
             self.assertEqual(config["ssh_genkeytypes"], [])
             self.assertEqual(config["ssh_keys"]["ed25519_public"], host.with_suffix(".pub").read_text().strip())

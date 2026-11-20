@@ -201,6 +201,8 @@ def cloud_config(client_key, host_key):
         # block key-based command execution too, despite PasswordAuthentication=no.
         "runcmd": [["sh", "-c",
                     'chage -d "$(date +%Y-%m-%d)" -M -1 -E -1 root && '
+                    # Ubuntu socket activation may not have created the runtime dir yet.
+                    "install -d -o root -g root -m 0755 /run/sshd && "
                     "/usr/sbin/sshd -t && systemctl restart ssh && touch /run/running-proxy-ready"]],
     }
     # JSON is valid YAML; avoid a YAML dependency and quoting mistakes in key material.
