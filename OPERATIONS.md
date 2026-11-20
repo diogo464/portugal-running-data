@@ -97,9 +97,11 @@ In the infrastructure repository:
   and deployment, even if the data checkpoint was pushed successfully.
   The daily CronJob explicitly opts into the redesigned website with
   `PORTUGAL_RUNNING_BUILD_CALENDAR=1` and `PORTUGAL_RUNNING_CALENDAR_BRANCH=main`.
-  A release requires a complete pass. An image/regulations HTTP 403 or 404 is a
-  warning, not an incomplete event; missing event pages, connection failures and
-  exhausted timeouts still block deployment.
+  A release requires valid event data, not every optional file. Image/regulation HTTP
+  403/404 responses are recorded. An exhausted asset connection error or timeout
+  logs the slug and asset, omits the failed file, and publishes without a completion
+  stamp so the next sync retries. Neither outcome blocks a release. Event-page,
+  sitemap, geocoding, TLS, validation and filesystem failures still block deployment.
   It builds the exact data commit pushed by that run, then verifies the served
   `events.json` checksum on `prod`. Unset the opt-in or set it to `0` for scraper-only mode.
 - The default VM configuration is `cx23` / `hel1`, configurable through

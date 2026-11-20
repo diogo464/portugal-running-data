@@ -40,8 +40,9 @@ It saves the validated sitemap at `events/sitemap.xml`.
 - A changed/missing marker or missing required output triggers a **fresh rebuild**.
   Nothing from the old event directory is reused. The shared `location-cache/`
   remains outside `events/` and can satisfy geocoding without another API call.
-- Rebuilding happens in a temporary directory. Only after **all stages succeed**
-  is `lastmod` written and the fresh directory published. The entire old directory
+- Rebuilding happens in a temporary directory. After all required stages succeed,
+  the fresh directory is published. A completion stamp is written only if no optional
+  asset remains deferred. The entire old directory
   is then deleted, including obsolete/unknown artifacts. A failed refresh leaves
   the previous event and marker untouched; failed new events are not published.
   A downloaded page that fails extraction/enrichment is copied to a reported
@@ -66,8 +67,11 @@ It saves the validated sitemap at `events/sitemap.xml`.
   A longer valid `Retry-After` takes precedence; over 120 seconds the run stops
   rather than retrying too soon. Each retry starts the transfer from byte zero.
   Paid geocoding, standalone commands, 404s, TLS/validation and filesystem
-  failures are not retried. An exhausted event transfer fails that event, not
-  the remaining queue.
+  failures are not retried. For optional images and regulation documents only, an
+  exhausted network connection error or timeout is a warning: the event publishes
+  with the other assets, without a partial file, fake HTTP status, or completion
+  stamp. The next pass retries the event, even with unchanged sitemap lastmod.
+  This does not excuse TLS, unexpected HTTP statuses, corrupt bodies or disk errors.
   A per-events-directory lock prevents simultaneous updater runs. Do not run the
   standalone extractors concurrently with an updater.
 

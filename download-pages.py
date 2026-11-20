@@ -184,7 +184,15 @@ def event_stage(name):
 
 
 def build_event(event, directory, client, geocoder):
+    """Build the fresh event; return the number of optional assets to retry next sync."""
     stages = extractors()
+    deferred = 0
+
+    def defer_asset(stem, error):
+        nonlocal deferred
+        deferred += 1
+        print(f"Warning: {event.slug}/{stem}: {error}; omitting asset until next sync.", flush=True)
+
     with use_client(client):
         page = directory / "page.html"
         with event_stage("page"):
@@ -197,9 +205,10 @@ def build_event(event, directory, client, geocoder):
             # Shared paid service/cache: do not fan out on a credential, quota or cache error.
             stages.coordinates.enrich_file(directory / "data.json", geocoder)
             with event_stage("images"):
-                stages.images.extract_file(directory / "data.json")
+                stages.images.extract_file(directory / "data.json", on_connection_error=defer_asset)
             with event_stage("regulations"):
-                stages.regulations.extract_file(directory / "data.json")
+                stages.regulations.extract_file(directory / "data.json", on_connection_error=defer_asset)
+            return deferred
         except (OSError, ValueError):
             # Keep the exact fresh input for debugging without publishing a failed event.
             try:
@@ -239,19 +248,20 @@ def sync_event(event, root, builder, *, force=False):
     staging.mkdir()
     try:
         try:
-            builder(event, staging)
+            deferred_assets = builder(event, staging)
         except ResourceNotFound:
             # The optional asset downloaders handle their own 403/404 responses.
             return "not_found"
-        # Completion marker: never mark a failed/partially extracted event current.
-        (staging / "lastmod").write_text(event.lastmod, encoding="utf-8")
+        # Release valid data without making a temporary network outage a permanent skip.
+        if not deferred_assets:
+            (staging / "lastmod").write_text(event.lastmod, encoding="utf-8")
         publish_event(staging, target, backup)
     finally:
         if backup.exists():
             print(f"Previous event backup retained at {backup}", file=sys.stderr)
         else:
             shutil.rmtree(work)
-    return "updated"
+    return "deferred_assets" if deferred_assets else "updated"
 
 
 @contextmanager
@@ -291,7 +301,7 @@ def run(args, client):
         temporary.unlink(missing_ok=True)
     stages = extractors()
     geocoder = stages.coordinates.GoogleGeocoder(args.cache_dir, os.environ.get("GOOGLE_MAPS_API_KEY"))
-    updated = skipped = not_found = failed = 0
+    updated = skipped = not_found = failed = deferred = 0
     for event in events:
         try:
             result = sync_event(event, args.events_dir, lambda entry, stage: build_event(entry, stage, client, geocoder), force=args.force)
@@ -301,13 +311,16 @@ def run(args, client):
             continue
         except (OSError, ValueError) as error:
             raise ValueError(f"{args.events_dir / event.slug}: {error}") from error
-        updated += result == "updated"
+        deferred += result == "deferred_assets"
+        updated += result in {"updated", "deferred_assets"}
         skipped += result == "skipped"
         not_found += result == "not_found"
-        label = "Missing page (HTTP 404)" if result == "not_found" else result.capitalize()
+        label = {"not_found": "Missing page (HTTP 404)", "deferred_assets": "Updated (assets deferred)"}.get(result, result.capitalize())
         print(f"{label}: {event.slug}", flush=True)
     print(f"Updated {updated}; skipped {skipped}; missing pages {not_found}; HTTP requests {client.requests}; "
           f"geocoding cache hits {geocoder.cache_hits}; Google API requests {geocoder.api_requests}.")
+    if deferred:
+        print(f"Published {deferred} event(s) with optional assets deferred until the next sync.")
     if failed or (args.require_complete and not_found):
         raise ValueError(f"Cannot release calendar: {failed} event refresh(es) failed; "
                          f"{not_found} sitemap event page(s) returned 404")

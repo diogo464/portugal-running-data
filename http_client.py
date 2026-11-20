@@ -40,6 +40,10 @@ class TransientTransferError(TransportError):
         self.retry_after = retry_after
 
 
+class AssetDeferrableConnectionError(TransientTransferError):
+    """A connection failure or timeout; only optional assets may be deferred."""
+
+
 RETRY_DELAYS = (2, 4, 8)
 MAX_RETRY_AFTER = 120
 TRANSIENT_STATUSES = {408, 429, 500, 502, 503, 504}
@@ -100,6 +104,9 @@ def transport_error(stage, error):
                                    ProtocolError, ReadTimeoutError, ConnectionError, TimeoutError))
     permanent = isinstance(error, (requests.exceptions.SSLError, requests.exceptions.ProxyError))
     kind = TransientTransferError if transient and not permanent else TransportError
+    if not permanent and isinstance(error, (requests.ConnectionError, requests.Timeout, ConnectionError,
+                                             TimeoutError, ReadTimeoutError)):
+        kind = AssetDeferrableConnectionError
     return kind(f"HTTP {stage} failed ({type(error).__name__})")
 
 

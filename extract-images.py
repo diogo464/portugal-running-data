@@ -18,7 +18,7 @@ import warnings
 
 from PIL import Image, ImageSequence
 
-from http_client import RetryAfterLimitError, TransportError, check_download_status, open_url as urlopen, retry_transfer, run_network_cli
+from http_client import AssetDeferrableConnectionError, RetryAfterLimitError, TransportError, check_download_status, open_url as urlopen, retry_transfer, run_network_cli
 from missing_resources import AssetUnavailable, clear_missing, known_missing, log_unavailable, record_missing
 
 
@@ -187,12 +187,18 @@ def download_image(directory: Path, stem: str, url: str) -> tuple[Path | None, b
         return destination, True
 
 
-def extract_file(path: Path) -> tuple[int, int]:
+def extract_file(path: Path, *, on_connection_error=None) -> tuple[int, int]:
     data = json.loads(path.read_text(encoding="utf-8"))
     downloaded = skipped = 0
     for stem, url in image_jobs(data):
         try:
             image_path, created = download_image(path.parent, stem, url)
+        except AssetDeferrableConnectionError as error:
+            if on_connection_error is None:
+                raise ImageDownloadError(f"{stem}: {error}") from error
+            on_connection_error(stem, error)
+            skipped += 1
+            continue  # Other images in this event are independent.
         except RetryAfterLimitError:
             raise
         except (TransportError, ValueError) as error:

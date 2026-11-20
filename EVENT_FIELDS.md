@@ -10,7 +10,10 @@ content does not prevent completion, but an old PDF-rejection marker is not an a
 marker or missing required artifact rebuilds the
 entire event in a fresh directory, then replaces/removes the old event directory.
 Failure before publication preserves the previous event. The shared location cache
-is not removed. Event-page HTTP 404s skip the event without advancing its marker.
+is not removed. When an optional image or regulation connection fails or times out
+after retries, the updater publishes the fresh event without that asset and without
+`lastmod`. This is releasable but not current: the next sync retries the event.
+Event-page HTTP 404s skip the event without advancing its marker.
 Imported probe snapshots have no completion markers yet.
 
 ## Current `data.json`
@@ -91,7 +94,7 @@ in `cover.not-found.json`, `image-001.not-found.json`, etc., or
 requests until removed or until the updater rebuilds the event. Successful downloads
 remove obsolete markers. Legacy `regulations.invalid-pdf.json` files no longer
 suppress requests or count as complete; they are removed after download or a real
-403/404. Transport, size, length, URL, and filesystem errors still fail. Image content
+403/404. Deferred connections are not given HTTP status markers. Size, length, URL, TLS, and filesystem errors still fail. Image content
 validation remains strict.
 
 ## Subevents and pricing

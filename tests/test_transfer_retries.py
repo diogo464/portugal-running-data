@@ -78,6 +78,20 @@ class RetryTests(unittest.TestCase):
         self.assertEqual([c.args[0] for c in self.sleep.call_args_list], [7,12])
         self.assertEqual(self.get.call_count, 3)
 
+    def test_optional_asset_policy_does_not_swallow_tls_proxy_or_length_errors(self):
+        path = self.directory / 'data.json'
+        path.write_text('{"image":"https://example.org/img", "regulations_url":"https://example.org/rules"}')
+        for stage in (self.stages.images, self.stages.regulations):
+            for failure in (requests.exceptions.SSLError('private-key'), requests.exceptions.ProxyError('private-key'),
+                            response(200, b'x', **{'Content-Length': '123'})):
+                with self.subTest(stage=stage.__name__, failure=type(failure).__name__):
+                    self.get.side_effect = [failure]
+                    deferred = MagicMock()
+                    with self.assertRaises((ValueError, http.TransportError)):
+                        stage.extract_file(path, on_connection_error=deferred)
+                    deferred.assert_not_called()
+                    self.assertEqual(list(self.directory.iterdir()), [path])
+
     def test_broken_stream_restarts_image_at_byte_zero_before_validation(self):
         png = io.BytesIO(); Image.new('RGB',(2,2)).save(png, format='PNG')
         data = png.getvalue()

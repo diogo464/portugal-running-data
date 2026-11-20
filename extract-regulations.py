@@ -17,7 +17,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import unquote, urlsplit, urlunsplit
 from urllib.request import Request
 
-from http_client import check_download_status, open_url as urlopen, retry_transfer, run_network_cli
+from http_client import AssetDeferrableConnectionError, check_download_status, open_url as urlopen, retry_transfer, run_network_cli
 from missing_resources import (
     AssetUnavailable, clear_invalid_pdf, clear_missing, known_missing, log_unavailable, record_missing,
 )
@@ -163,13 +163,19 @@ def reject_json_constant(value: str):
     raise RegulationsDownloadError(f"Invalid JSON constant: {value}")
 
 
-def extract_file(path: Path) -> str:
+def extract_file(path: Path, *, on_connection_error=None) -> str:
     data = json.loads(path.read_text(encoding="utf-8"), parse_constant=reject_json_constant)
     url = extract_regulations_url(data)
     if url is None:
         print(f"No regulations URL: {path}")
         return "missing"
-    output, created = download_regulations(path.parent, url)
+    try:
+        output, created = download_regulations(path.parent, url)
+    except AssetDeferrableConnectionError as error:
+        if on_connection_error is None:
+            raise
+        on_connection_error("regulations", error)
+        return "deferred"
     if output is None:
         status = log_unavailable(path.parent, "regulations", url, data.get("slug"))
         return "forbidden" if status == 403 else "not_found"

@@ -263,7 +263,7 @@ class DownloadPagesTests(unittest.TestCase):
                 body, mime = listing, 'application/xml'
             elif url == rules:
                 if failing:
-                    raise requests.ConnectTimeout('sensitive URL not to be logged')
+                    return MagicMock(status_code=503, url=url, headers={})
                 body, mime = b'complete rules', 'text/plain'
             else:
                 slug = next(slug for slug, page in pages.items() if page == url)
@@ -300,6 +300,51 @@ class DownloadPagesTests(unittest.TestCase):
             self.assertEqual([c.args[0] for c in get.call_args_list], [SITEMAP, pages['race'], rules, pages['bad-page']])
             self.assertEqual((old / 'regulations.pdf').read_bytes(), b'complete rules')
             self.assertEqual((old / 'lastmod').read_text(), NEW)
+
+    def test_release_with_asset_connection_failures_retries_unstamped_event_on_next_pass(self):
+        target = self.seed()
+        cover, extra, rules = [ORIGIN + '/' + s for s in ('cover.png', 'extra.png', 'rules.pdf')]
+        schema = json.dumps({'@type': 'SportsEvent', 'name': 'Race', 'startDate': '2026-11-29', 'image': [cover, extra]})
+        html = (f'<link rel="canonical" href="{self.event.url}"><script type="application/ld+json">{schema}</script>'
+                f'<div class="evo_event_content" id="post-123"><a href="{rules}">Ver Regulamento</a></div>').encode()
+        png = io.BytesIO(); Image.new("RGB", (2, 2)).save(png, format="PNG")
+        responses = {SITEMAP: (sitemap([(self.event.url, NEW)]), 'application/xml'),
+                     self.event.url: (html, 'text/html'), cover: (png.getvalue(), 'image/png'),
+                     extra: (png.getvalue(), 'image/png'), rules: (b'complete rules', 'application/pdf')}
+        failing = True
+
+        def respond(url, **kwargs):
+            if failing and url == cover:
+                raise requests.ConnectionError('private detail')
+            body, mime = responses[url]
+            res = MagicMock(status_code=200, url=url, headers={'Content-Type': mime})
+            stream = io.BytesIO(body)
+            res.raw.read.side_effect = (iter([b'partial', requests.ReadTimeout('private detail')])
+                                        if failing and url == rules else lambda size, decode_content: stream.read(size))
+            return res
+
+        with HttpClient() as client, patch.object(client.session, 'get', side_effect=respond) as get, \
+                patch('http_client.time.sleep'), contextlib.redirect_stdout(io.StringIO()) as out, \
+                contextlib.redirect_stderr(io.StringIO()) as err:
+            args = self.args(require_complete=True)
+            download.run(args, client)
+            self.assertEqual([c.args[0] for c in get.call_args_list], [SITEMAP, self.event.url, *[cover]*4, extra, *[rules]*4])
+            self.assertEqual({p.name for p in target.iterdir()}, {'page.html', 'data.json', 'image-001.png'})
+            self.assertEqual((target / 'image-001.png').read_bytes(), png.getvalue())
+            self.assertEqual((target / 'page.html').read_bytes(), html)
+            self.assertFalse(download.is_current(target, self.event))
+            for stem in ('cover', 'regulations'):
+                self.assertIn(f'Warning: race/{stem}', out.getvalue())
+            self.assertIn('1 event(s) with optional assets deferred', out.getvalue())
+            self.assertNotIn('private detail', out.getvalue() + err.getvalue())
+
+            failing = False
+            download.run(args, client)
+            self.assertTrue(download.is_current(target, self.event))
+            self.assertEqual((target / 'regulations.pdf').read_bytes(), b'complete rules')
+            get.reset_mock()
+            download.run(args, client)
+            self.assertEqual([c.args[0] for c in get.call_args_list], [SITEMAP])
 
     def test_event_stages_do_not_downgrade_disk_errors_or_long_retry_after(self):
         for err in (PermissionError('disk unavailable'), RetryAfterLimitError('back off')):
