@@ -63,7 +63,7 @@ class MissingResourceTests(unittest.TestCase):
 
     def test_invalid_markers_fail_instead_of_suppressing_requests(self):
         path = marker_path(self.root, "cover")
-        for data in ([], {}, {"url": self.url, "status": 403}, {"url": None, "status": 404},
+        for data in ([], {}, {"url": self.url, "status": 401}, {"url": None, "status": 404},
                      {"url": self.url, "status": True}, {"url": self.url, "status": 404, "extra": 1}):
             path.write_text(json.dumps(data))
             with self.subTest(data=data), self.assertRaises(ValueError):

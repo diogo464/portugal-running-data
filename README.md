@@ -49,8 +49,8 @@ It saves the validated sitemap at `events/sitemap.xml`.
   If directory publication/rollback cannot finish, any old backup is retained
   and its path reported rather than silently deleted.
 - Event-page HTTP 404s are reported and skipped; any old event and marker remain
-  untouched, and the page can be attempted again on a later run. Asset HTTP 404s
-  are recorded as described below. Regulations are archived byte-for-byte,
+  untouched, and the page can be attempted again on a later run. Asset HTTP 403 and 404 responses
+  are logged and recorded as described below; neither blocks a website release. Regulations are archived byte-for-byte,
   including unreadable HTML and malformed PDFs; content readability does not block completion.
 - A failed event page, HTML extraction, image or regulations file is reported by
   slug and stage. The updater continues with the next event but exits nonzero
@@ -84,7 +84,7 @@ Use those options after `python download-pages.py` in the SSH-proxy command too.
 `--sitemap`, `--interval` (minimum 1), and `--timeout` are configurable.
 Existing imported snapshots do **not** have completion markers: the first full
 sync will rebuild them, not assume they were fully extracted. Unsupported source
-formats, non-404 HTTP errors, and invalid images still fail hard; a proxy does not
+formats, other HTTP errors, and invalid images still fail hard; a proxy does not
 remove those validation errors. Regulation contents, unlike event metadata and images,
 are saved as-is without parsing, repairing, or rejecting them.
 
@@ -254,7 +254,7 @@ are skipped **without a request or overwrite**, even if the source URL changes;
 delete the old file to refresh it. Multiple files for the same stem are an error.
 
 Downloads are sequential, with a 30-second request timeout, a 25 MiB per-image
-limit, and no retries. HTTP 404s are skipped and recorded in
+limit, and no retries. HTTP 403/404 responses are skipped and recorded in
 `cover.not-found.json` / `image-001.not-found.json`, etc., containing the source
 URL and status (no error-page body or fake image). Matching markers skip requests
 on subsequent runs. Other HTTP errors, invalid metadata, MIME/type mismatches,
@@ -291,23 +291,25 @@ an error. `data.json`, coordinates, event HTML, and images remain unchanged.
 
 Downloads still use verified TLS, HTTP(S)-only redirects, one-second request
 spacing, a 30-second timeout, a 50 MiB cap, and no automatic retries. HTTP errors
-other than 404, unsupported transfer encoding, length mismatches, interrupted
+other than 403/404, unsupported transfer encoding, length mismatches, interrupted
 transfers, invalid URLs, and filesystem failures stop processing. Complete
 responses are published atomically without overwriting existing files.
 
 Old `regulations.invalid-pdf.json` rejection markers no longer suppress downloads
-or satisfy updater completeness. A successful download (or real 404) removes the
+or satisfy updater completeness. A successful download (or real 403/404) removes the
 obsolete marker; PDF rejection markers are no longer created.
 
-### Recorded asset 404s
+### Unavailable assets (HTTP 403/404)
 
-Actual asset HTTP 404s are recorded as `*.not-found.json`, with the exact URL and
-status; their response bodies are not published as assets. Matching markers skip
+For images and regulation documents only, an actual HTTP 403 or 404 logs a
+warning and is not a release failure. The filename `*.not-found.json` is retained
+for compatibility; its `status` field distinguishes forbidden (403) from not
+found (404). It records the exact asset URL, never the error body. Matching markers skip
 subsequent requests and satisfy updater completeness. Changed URLs are requested
 again, and successful downloads remove old markers. Malformed markers fail.
 
 A changed sitemap `lastmod` or `--force` rebuilds in a fresh directory and retries
-missing assets. For standalone downloaders, remove a 404 marker to retry. Existing
+missing assets. For standalone downloaders, remove its availability marker to retry. Existing
 real files take precedence and are never overwritten. These markers do not mean
 an asset was downloaded. Image validation and event metadata parsing remain strict;
 the content-validation relaxation applies only to regulations.

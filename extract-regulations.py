@@ -19,7 +19,7 @@ from urllib.request import Request
 
 from http_client import check_download_status, open_url as urlopen, retry_transfer, run_network_cli
 from missing_resources import (
-    ResourceNotFound, clear_invalid_pdf, clear_missing, known_missing, record_missing,
+    AssetUnavailable, clear_invalid_pdf, clear_missing, known_missing, log_unavailable, record_missing,
 )
 
 
@@ -82,8 +82,7 @@ def download_to_file(url: str, destination: Path) -> tuple[str | None, str]:
     try:
         with urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS, redirect_cookies=True) as response:
             check_download_status(response)
-            if response.status == 404:
-                raise ResourceNotFound()
+            AssetUnavailable.check(response.status)
             if response.status != 200:
                 raise RegulationsDownloadError(f"Unexpected HTTP status {response.status}")
             final_url = http_url(response.geturl())
@@ -108,8 +107,7 @@ def download_to_file(url: str, destination: Path) -> tuple[str | None, str]:
             return response.headers.get("Content-Type"), final_url
     except HTTPError as error:
         error.close()
-        if error.code == 404:
-            raise ResourceNotFound() from None
+        AssetUnavailable.check(error.code)
         raise RegulationsDownloadError(f"HTTP status {error.code}") from None
     except (URLError, TimeoutError, HTTPException) as error:
         raise RegulationsDownloadError(f"Regulations request failed ({type(error).__name__})") from None
@@ -131,7 +129,7 @@ def document_extension(path: Path, content_type: str | None, urls: tuple[str, st
 
 
 def download_regulations(directory: Path, url: str) -> tuple[Path | None, bool]:
-    """Archive the response bytes as-is; only recorded HTTP 404s skip a download."""
+    """Archive the response bytes as-is; recorded HTTP 403/404 outcomes skip a download."""
     existing = existing_regulations(directory)
     if existing is not None:
         return existing, False
@@ -141,8 +139,8 @@ def download_regulations(directory: Path, url: str) -> tuple[Path | None, bool]:
         temporary = Path(staging) / "download"
         try:
             content_type, final_url = download_to_file(url, temporary)
-        except ResourceNotFound:
-            record_missing(directory, "regulations", url)
+        except AssetUnavailable as error:
+            record_missing(directory, "regulations", url, error.status)
             clear_invalid_pdf(directory)
             return None, False
         extension = document_extension(temporary, content_type, (url, final_url))
@@ -173,8 +171,8 @@ def extract_file(path: Path) -> str:
         return "missing"
     output, created = download_regulations(path.parent, url)
     if output is None:
-        print(f"Missing (HTTP 404): {path.parent / 'regulations'}")
-        return "not_found"
+        status = log_unavailable(path.parent, "regulations", url, data.get("slug"))
+        return "forbidden" if status == 403 else "not_found"
     print(f"{'Downloaded' if created else 'Skipped'} {output}")
     return "downloaded" if created else "skipped"
 
@@ -195,7 +193,7 @@ def main() -> int:
             return 1
     print(f"Processed {len(files)} events; downloaded {counts['downloaded']}; "
           f"skipped {counts['skipped']}; no regulations URL {counts['missing']}; "
-          f"HTTP 404 {counts['not_found']}.")
+          f"HTTP 403 {counts['forbidden']}; HTTP 404 {counts['not_found']}.")
     return 0
 
 

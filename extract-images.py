@@ -19,7 +19,7 @@ import warnings
 from PIL import Image, ImageSequence
 
 from http_client import RetryAfterLimitError, TransportError, check_download_status, open_url as urlopen, retry_transfer, run_network_cli
-from missing_resources import ResourceNotFound, clear_missing, known_missing, record_missing
+from missing_resources import AssetUnavailable, clear_missing, known_missing, log_unavailable, record_missing
 
 
 REQUEST_TIMEOUT_SECONDS = 30
@@ -94,8 +94,7 @@ def download_to_file(url: str, destination: Path) -> str | None:
     try:
         with urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS) as response:
             check_download_status(response)
-            if response.status == 404:
-                raise ResourceNotFound()
+            AssetUnavailable.check(response.status)
             if response.status != 200:
                 raise ImageDownloadError(f"Unexpected HTTP status {response.status}")
             encoding = response.headers.get("Content-Encoding", "identity").lower()
@@ -122,8 +121,7 @@ def download_to_file(url: str, destination: Path) -> str | None:
             return content_type
     except HTTPError as error:
         error.close()
-        if error.code == 404:
-            raise ResourceNotFound() from None
+        AssetUnavailable.check(error.code)
         raise ImageDownloadError(f"HTTP status {error.code}") from None
     except (URLError, TimeoutError, HTTPException) as error:
         raise ImageDownloadError(f"Image request failed ({type(error).__name__})") from None
@@ -160,7 +158,7 @@ def validate_image(path: Path, content_type: str | None) -> str:
 
 
 def download_image(directory: Path, stem: str, url: str) -> tuple[Path | None, bool]:
-    """Return (path, created); a recorded HTTP 404 returns (None, False)."""
+    """Return (path, created); a recorded HTTP 403/404 returns (None, False)."""
     existing = existing_image(directory, stem)
     if existing is not None:
         return existing, False
@@ -170,8 +168,8 @@ def download_image(directory: Path, stem: str, url: str) -> tuple[Path | None, b
         temporary = Path(staging) / "download"
         try:
             content_type = download_to_file(url, temporary)
-        except ResourceNotFound:
-            record_missing(directory, stem, url)
+        except AssetUnavailable as error:
+            record_missing(directory, stem, url, error.status)
             return None, False
         extension = validate_image(temporary, content_type)
         destination = directory / f"{stem}{extension}"
@@ -201,7 +199,7 @@ def extract_file(path: Path) -> tuple[int, int]:
             raise ImageDownloadError(f"{stem}: {error}") from error
         if image_path is None:
             skipped += 1
-            print(f"Missing (HTTP 404): {path.parent / stem}")
+            log_unavailable(path.parent, stem, url, data.get("slug"))
         elif created:
             downloaded += 1
             print(f"Downloaded {image_path}")
@@ -227,7 +225,7 @@ def main() -> int:
             return 1
         downloaded += new_images
         skipped += existing_images
-    print(f"Processed {len(files)} events; downloaded {downloaded}; skipped {skipped} images (existing or HTTP 404).")
+    print(f"Processed {len(files)} events; downloaded {downloaded}; skipped {skipped} images (existing or HTTP 403/404).")
     return 0
 
 

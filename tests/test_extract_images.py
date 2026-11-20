@@ -174,7 +174,7 @@ class ImageTests(unittest.TestCase):
             path.unlink()
 
     def test_http_and_network_errors_are_not_retried_and_leave_no_files(self):
-        for error in (HTTPError("https://example.com/image.png", 403, "Denied", {}, None), URLError("unreachable")):
+        for error in (HTTPError("https://example.com/image.png", 401, "Unauthorized", {}, None), URLError("unreachable")):
             with self.subTest(error=type(error).__name__):
                 with patch.object(images, "urlopen", side_effect=error) as open_url:
                     with self.assertRaises(images.ImageDownloadError):
@@ -205,7 +205,7 @@ class ImageTests(unittest.TestCase):
     def test_missing_cover_does_not_prevent_additional_image_downloads(self):
         path = self.event(image="https://example.com/missing.png", images=["https://example.com/missing.png", "https://example.com/extra.png"])
         before = path.read_bytes()
-        error = HTTPError("https://example.com/missing.png", 404, "Not found", {}, None)
+        error = HTTPError("https://example.com/missing.png", 403, "Forbidden", {}, None)
         manager = MagicMock()
         manager.__enter__.return_value = response_for(image_bytes())
         with patch.object(images, "urlopen", side_effect=[error, manager]) as open_url, contextlib.redirect_stdout(io.StringIO()):

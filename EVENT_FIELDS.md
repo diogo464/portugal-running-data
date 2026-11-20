@@ -5,7 +5,7 @@
 `download-pages.py` compares each sitemap `lastmod` with `events/<slug>/lastmod`.
 The file contains the source timestamp, not HTML `modified_at`. It is written only
 when page extraction, coordinates, and asset processing have completed, including
-explicitly recorded asset HTTP 404s. Regulations are archived as-is; unreadable
+explicitly recorded asset HTTP 403/404 responses. Regulations are archived as-is; unreadable
 content does not prevent completion, but an old PDF-rejection marker is not an asset. A changed/missing
 marker or missing required artifact rebuilds the
 entire event in a fresh directory, then replaces/removes the old event directory.
@@ -85,13 +85,13 @@ unrecognized payloads use `regulations.bin`. Bad/encrypted PDFs, empty complete
 responses, JavaScript-only HTML, and HTTP 200 error/login pages are saved as-is.
 Nothing is repaired or executed; embedded links are not crawled.
 
-Missing URLs and existing files are skipped. Actual asset HTTP 404s are recorded
+Missing URLs and existing files are skipped. Actual asset HTTP 403/404 responses are recorded
 in `cover.not-found.json`, `image-001.not-found.json`, etc., or
-`regulations.not-found.json`, with `url` and `status: 404`. Matching markers suppress
+`regulations.not-found.json`, with `url` and the actual numeric `status` (403 or 404). Matching markers suppress
 requests until removed or until the updater rebuilds the event. Successful downloads
 remove obsolete markers. Legacy `regulations.invalid-pdf.json` files no longer
 suppress requests or count as complete; they are removed after download or a real
-404. Transport, size, length, URL, and filesystem errors still fail. Image content
+403/404. Transport, size, length, URL, and filesystem errors still fail. Image content
 validation remains strict.
 
 ## Subevents and pricing

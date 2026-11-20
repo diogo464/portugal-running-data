@@ -309,6 +309,9 @@ class DownloadPagesTests(unittest.TestCase):
     def test_full_pipeline_runs_all_stages_through_one_client_then_skips(self):
         self.check_full_pipeline(200)
 
+    def test_full_pipeline_completes_and_stays_current_with_asset_403s(self):
+        self.check_full_pipeline(403)
+
     def test_full_pipeline_completes_and_stays_current_with_asset_404s(self):
         self.check_full_pipeline(404)
         target = self.root / self.event.slug
@@ -361,7 +364,7 @@ class DownloadPagesTests(unittest.TestCase):
         def response(url, **kwargs):
             mime, body = bodies[url]
             status = 200 if url == self.event.url else asset_status
-            if status == 404:
+            if status in (403, 404):
                 mime, body = "text/html", b"<html><body>Not found</body></html>"
             result = MagicMock(status_code=status, url=url)
             result.headers = {"Content-Type": mime, "Content-Length": str(len(body))}
@@ -370,7 +373,7 @@ class DownloadPagesTests(unittest.TestCase):
             return result
         stages = download.extractors()
         geocoder = stages.coordinates.GoogleGeocoder(self.base / "cache")
-        with HttpClient() as client, patch.object(client.session, "get", side_effect=response) as get, contextlib.redirect_stdout(io.StringIO()):
+        with HttpClient() as client, patch.object(client.session, "get", side_effect=response) as get, contextlib.redirect_stdout(io.StringIO()) as output:
             build = lambda entry, folder: download.build_event(entry, folder, client, geocoder)
             self.assertEqual(download.sync_event(self.event, self.root, build), "updated")
             self.assertEqual(download.sync_event(self.event, self.root, build), "skipped")
@@ -380,8 +383,12 @@ class DownloadPagesTests(unittest.TestCase):
         self.assertEqual((target / "regulations.html").is_file(), asset_status == 200 and not invalid_pdf)
         self.assertEqual((target / "regulations.pdf").is_file(), invalid_pdf)
         self.assertFalse((target / "regulations.invalid-pdf.json").exists())
-        self.assertEqual((target / "cover.not-found.json").is_file(), asset_status == 404)
-        self.assertEqual((target / "regulations.not-found.json").is_file(), asset_status == 404)
+        for stem, url in (("cover", image_url), ("regulations", rules_url)):
+            marker = target / f"{stem}.not-found.json"
+            self.assertEqual(marker.is_file(), asset_status in (403, 404))
+            if marker.is_file():
+                self.assertEqual(json.loads(marker.read_text()), {"url": url, "status": asset_status})
+                self.assertIn(f"race/{stem} unavailable (HTTP {asset_status})", output.getvalue())
         self.assertEqual(json.loads((target / "data.json").read_text())["coordinates"], "unknown")
         self.assertEqual((target / "lastmod").read_text(), NEW)
         self.assertEqual(geocoder.api_requests, 0)

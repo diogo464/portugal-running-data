@@ -241,7 +241,7 @@ def sync_event(event, root, builder, *, force=False):
         try:
             builder(event, staging)
         except ResourceNotFound:
-            # Optional asset 404s are handled by their downloaders; this is the event page.
+            # The optional asset downloaders handle their own 403/404 responses.
             return "not_found"
         # Completion marker: never mark a failed/partially extracted event current.
         (staging / "lastmod").write_text(event.lastmod, encoding="utf-8")

@@ -280,7 +280,7 @@ class RegulationsTests(unittest.TestCase):
             self.assertEqual(list(self.root.iterdir()), [])
 
     def test_http_failures_and_timeouts_are_not_retried(self):
-        for error in (HTTPError(URL, 403, "Forbidden", {}, None), URLError("unreachable"), TimeoutError()):
+        for error in (HTTPError(URL, 401, "Unauthorized", {}, None), URLError("unreachable"), TimeoutError()):
             with self.subTest(error=type(error).__name__), patch.object(regulations, "urlopen") as open_url:
                 open_url.side_effect = error
                 with self.assertRaises(regulations.RegulationsDownloadError):
@@ -312,6 +312,13 @@ class RegulationsTests(unittest.TestCase):
         self.assertTrue(created)
         self.assertEqual(path.name, "regulations.pdf")
         self.assertFalse((self.root / "regulations.not-found.json").exists())
+
+    def test_urllib_403_is_nonfatal_and_logged_as_forbidden_not_not_found(self):
+        data = self.event(regulations_url=URL)
+        with patch.object(regulations, "urlopen", side_effect=HTTPError(URL, 403, "Forbidden", {}, None)), contextlib.redirect_stdout(io.StringIO()) as log:
+            self.assertEqual(regulations.extract_file(data), "forbidden")
+        self.assertIn("HTTP 403", log.getvalue())
+        self.assertEqual(json.loads((self.root / "regulations.not-found.json").read_text()), {"url": URL, "status": 403})
 
     def test_urllib_404_is_also_nonfatal(self):
         error = HTTPError(URL, 404, "Not found", {}, None)
