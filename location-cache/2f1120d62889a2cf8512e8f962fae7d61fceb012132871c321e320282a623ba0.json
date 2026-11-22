@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lagoa do vale do rossim (t1) e parque da várzea (t2 e meta), manteigas, guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "CC36+F7",
+            "short_name": "CC36+F7",
+            "types": [
+              "plus_code"
+            ]
+          },
+          {
+            "long_name": "Manteigas",
+            "short_name": "Manteigas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Aldeias e Mangualde da Serra",
+            "short_name": "União das freguesias de Aldeias e Mangualde da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gouveia",
+            "short_name": "Gouveia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "CC36+F7, Manteigas, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.4036875,
+            "lng": -7.589312499999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4049899302915,
+              "lng": -7.587991469708498
+            },
+            "southwest": {
+              "lat": 40.4022919697085,
+              "lng": -7.590689430291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJGYEIXznZPA0RsucFKBW4ZuU",
+        "types": [
+          "campground",
+          "establishment",
+          "lodging",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "CC37+2F",
+            "short_name": "CC37+2F",
+            "types": [
+              "plus_code"
+            ]
+          },
+          {
+            "long_name": "Manteigas",
+            "short_name": "Manteigas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Aldeias e Mangualde da Serra",
+            "short_name": "União das freguesias de Aldeias e Mangualde da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gouveia",
+            "short_name": "Gouveia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "CC37+2F, Manteigas, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.4025732,
+            "lng": -7.586273100000001
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4039872802915,
+              "lng": -7.585523519708498
+            },
+            "southwest": {
+              "lat": 40.4012893197085,
+              "lng": -7.588221480291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJGwmzDbLZPA0R3ZXeXMdgEX8",
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
