@@ -476,6 +476,13 @@ class SubeventTests(unittest.TestCase):
                 ))
                 self.assertEqual(data["subevents"], [{**expected[0], "schedule_notes": [elevation]}])
 
+    def test_estrela_xtreme_space_grouped_elevation_is_kept_verbatim(self):
+        note = "⛰️ 6 300 m D+"
+        race = extract.extract_event(race_page(schedule=note))["subevents"][0]
+        self.assertEqual(race["schedule_notes"], [note])
+        self.assertIsNone(race["date"])
+        self.assertIsNone(race["time"])
+
     def test_elevation_only_does_not_invent_a_date_or_time(self):
         race = extract.extract_event(race_page(schedule="87m / 145m D+"))["subevents"][0]
         self.assertIsNone(race["date"])
@@ -486,7 +493,7 @@ class SubeventTests(unittest.TestCase):
         for elevation in (
             "87m / unknown D+", "87m / 145 D+", "87m / 145km D+",
             "87m / 145m / 200m D+", "-87m / 145m D+", "87€ / 145€ D+",
-            "87m / 145m D+ extra text",
+            "87m / 145m D+ extra text", "⛰️ 6 30 m D+", "⛰️ 6300 000 m D+",
         ):
             with self.subTest(elevation=elevation):
                 with self.assertRaisesRegex(ValueError, "Unknown schedule component"):

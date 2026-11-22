@@ -119,7 +119,7 @@ def is_schedule_prose(value: str) -> bool:
 def is_elevation_annotation(value: str) -> bool:
     """Recognize source elevation formats without converting them to numbers."""
     value = value.removeprefix("⛰️ ")
-    metres = r"\+?\d+(?:[.,]\d+)?\s*m"
+    metres = r"\+?(?:\d+|\d{1,3}(?: \d{3})+)(?:[.,]\d+)?\s*m"
     gain = rf"{metres} D\+"
     patterns = (
         rf"(?:{metres}\s*/\s*)?{gain}(?:\s*/\s*volta| / Grau [1-9]\d*(?: ATRP)?| acumulado)?",
