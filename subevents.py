@@ -384,6 +384,9 @@ def pricing_date_prefix(value: str, *, shared_day: bool = False, end_of_day: boo
     if match is None:
         raise ValueError(f"Unsupported date {value!r}")
     suffix = value[match.end():].strip()
+    parenthesized_clock = re.fullmatch(r"\((\d+[:h][^()]*)\)", suffix)
+    if parenthesized_clock and not (end_of_day and parenthesized_clock[1] == "24:00"):
+        parse_pricing_clock(parenthesized_clock[1])
     if suffix == "a" or re.match(r"a \d", suffix):
         raise ValueError(f"Incomplete or ambiguous pricing range: {value!r}")
     if re.fullmatch(r"(?:as|pelas) \d{1,2}", suffix):
@@ -436,6 +439,15 @@ def pricing_label_core(name: str | None) -> tuple[str | None, bool]:
 def is_qualified_registration_note(note: str, reference: date | None) -> bool:
     """Validate named registration milestones; none alone defines a price window."""
     value = normalized(note)
+    opening = re.fullmatch(r"abertura a (.+?) \(([^()]+)\)", value)
+    if opening:
+        parse_portuguese_date(opening[1], reference, deadline=True)
+        parse_pricing_clock(opening[2])
+        return True
+    slot = re.fullmatch(r"a partir de (.+?) ou esgotar [1-9]\d*o slot", value)
+    if slot:
+        parse_portuguese_date(slot[1], reference, deadline=True)
+        return True
     ballot = re.fullmatch(r"(?:sorteio|candidaturas): (\d.*?) a (.+?)(?: \| resultados: (.+))?", value)
     if ballot:
         _, end = date_range_bounds(ballot[1], ballot[2], reference, deadline=True)

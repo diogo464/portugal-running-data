@@ -476,6 +476,21 @@ class SubeventTests(unittest.TestCase):
                 ))
                 self.assertEqual(data["subevents"], [{**expected[0], "schedule_notes": [elevation]}])
 
+    def test_estrela_xtreme_qualified_slot_prices(self):
+        ref = date(2027, 9, 11)
+        label = "1º Slot (equipas 1 a 3)"
+        for price in (
+            "150,00 € (75,00 € X2 / 50,00 € X3 por atleta) (Abertura a 27/11/2026 (21:00))",
+            "255,00 € (A partir de 25/12/2026 ou esgotar 1º Slot)",
+            "295,00 € (Até 29/08/2027 (23:59))",
+        ):
+            self.assertEqual(parse_pricing_phase(f"{label}: {price}", ref),
+                             {"name": label, "price": price, "until": None, "after": None})
+        for note in ("Abertura a 31/11/2026 (21:00)", "Abertura a 27/11/2026 (21:60)",
+                     "A partir de 35/12/2026 ou esgotar 1º Slot", "Até 29/08/2027 (25:00)"):
+            with self.subTest(note=note), self.assertRaises(ValueError):
+                parse_pricing_phase(f"{label}: 150,00 € ({note})", ref)
+
     def test_estrela_xtreme_space_grouped_elevation_is_kept_verbatim(self):
         note = "⛰️ 6 300 m D+"
         race = extract.extract_event(race_page(schedule=note))["subevents"][0]
