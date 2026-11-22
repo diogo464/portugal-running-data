@@ -111,17 +111,29 @@ Para visualizar esta página necessita de um browser com suporte JavaScript.
        <ul class="navbar-nav justify-content-end flex-grow-1">
         <li class="nav-item"> <a class="nav-link" href="?local=home">Início</a> </li>
                 <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" id="registrationDropdown" role="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">
-         Inscrições         </a>
+         Inscrições
+         </a>
          <ul class="dropdown-menu register" aria-labelledby="registrationDropdown">
-          <li><a class="dropdown-item" href="?local=register_marathon"><i class="bi bi-signpost-2 me-2" aria-hidden="true"></i>Meia Maratona 21,1 Km</a></li>
-          <li><a class="dropdown-item" href="?local=register_10K"><i class="bi bi-flag me-2" aria-hidden="true"></i>Corrida 10 Km</a></li>
-          <li><a class="dropdown-item" href="?local=register_5K"><i class="bi bi-arrow-right me-2" aria-hidden="true"></i>Caminhada 5 Km</a></li>
-          <li><a class="dropdown-item" href="?local=register_kids"><i class="bi bi-emoji-smile me-2" aria-hidden="true"></i>Run Kids</a></li>
-                   </ul>
+          <li><a class="dropdown-item" href="?local=register_marathon"><i class="bi bi-signpost-2 me-2" aria-hidden="true"></i>Meia Maratona 21,1 Km
+                         <span class="badge rounded-0 ms-2 text-uppercase" style="background-color: var(--color-primary)">Esgotado</span>
+                       </a></li>
+          <li><a class="dropdown-item" href="?local=register_10K"><i class="bi bi-flag me-2" aria-hidden="true"></i>Corrida 10 Km
+                         <span class="badge rounded-0 ms-2 text-uppercase" style="background-color: var(--color-primary)">Esgotado</span>
+                       </a></li>
+          <li><a class="dropdown-item" href="?local=register_5K"><i class="bi bi-arrow-right me-2" aria-hidden="true"></i>Caminhada 5 Km
+                         <span class="badge rounded-0 ms-2 text-uppercase" style="background-color: var(--color-primary)">Esgotado</span>
+                       </a></li>
+          <li>
+           <a class="dropdown-item" href="?local=register_kids"><i class="bi bi-emoji-smile me-2" aria-hidden="true"></i>Run Kids
+                         <span class="badge rounded-0 ms-2 text-uppercase" style="background-color: var(--color-primary)">Diplomas</span>
+                       </a>
+          </li>
+         </ul>
         </li>
         <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" id="informationDropdown" role="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">Informações</a>
          <ul class="dropdown-menu register information" aria-labelledby="informationDropdown">
-          <li><a class="dropdown-item" href="?local=info#top"><i class="bi bi-building me-2" aria-hidden="true"></i>Hotel Oficial</a></li>
+          <li><a class="dropdown-item" href="?local=info"><i class="bi bi-person-walking me-2" aria-hidden="true"></i>1 Caminhada, 2 Cidades</a></li>
+          <li><a class="dropdown-item" href="?local=info#01"><i class="bi bi-building me-2" aria-hidden="true"></i>Hotel Oficial</a></li>
           <li><a class="dropdown-item" href="?local=info#02"><i class="bi bi-activity me-2" aria-hidden="true"></i>Treinos</a></li>
           <li><a class="dropdown-item" href="?local=info#03"><i class="bi bi-shop me-2" aria-hidden="true"></i>Feira da Meia de Évora</a></li>
           <li><a class="dropdown-item" href="?local=info#04"><i class="bi bi-calendar-event me-2" aria-hidden="true"></i>Programa</a></li>
@@ -131,18 +143,18 @@ Para visualizar esta página necessita de um browser com suporte JavaScript.
           <li><a class="dropdown-item" href="?local=info#08"><i class="bi bi-speedometer2 me-2" aria-hidden="true"></i>Marcadores de Ritmo / Pacers</a></li>
           <li><a class="dropdown-item" href="?local=info#09"><i class="bi bi-bag me-2" aria-hidden="true"></i>Bengaleiro</a></li>
           <li><a class="dropdown-item" href="?local=info#10"><i class="bi bi-p-circle me-2" aria-hidden="true"></i>Estacionamento</a></li>
-          <li><a class="dropdown-item" href="?local=info#11"><i class="bi bi-music-note-list me-2" aria-hidden="true"></i>Animações no Percurso</a></li>
-          <li><a class="dropdown-item" href="?local=info#12"><i class="bi bi-map me-2" aria-hidden="true"></i>Percursos</a></li>
-          <li><a class="dropdown-item" href="?local=info#13"><i class="bi bi-droplet me-2" aria-hidden="true"></i>Abastecimentos</a></li>
-          <li><a class="dropdown-item" href="?local=info#14"><i class="bi bi-trophy me-2" aria-hidden="true"></i>Prémios</a></li>
-          <li><a class="dropdown-item" href="?local=info#15"><i class="bi bi-camera me-2" aria-hidden="true"></i>FOTOP</a></li>
-          <li><a class="dropdown-item" href="?local=info#16"><i class="bi bi-water me-2" aria-hidden="true"></i>Balneários</a></li>
-          <li><a class="dropdown-item" href="?local=info#17"><i class="bi bi-bank me-2" aria-hidden="true"></i>Pontos de Interesse Patrimonial</a></li>
+          <li><a class="dropdown-item" href="?local=info#11"><i class="bi bi-cone-striped me-2" aria-hidden="true"></i>Condicionamentos de Trânsito</a></li>
+          <li><a class="dropdown-item" href="?local=info#12"><i class="bi bi-music-note-list me-2" aria-hidden="true"></i>Animações no Percurso</a></li>
+          <li><a class="dropdown-item" href="?local=info#13"><i class="bi bi-map me-2" aria-hidden="true"></i>Percursos</a></li>
+          <li><a class="dropdown-item" href="?local=info#14"><i class="bi bi-droplet me-2" aria-hidden="true"></i>Abastecimentos</a></li>
+          <li><a class="dropdown-item" href="?local=info#15"><i class="bi bi-trophy me-2" aria-hidden="true"></i>Prémios</a></li>
+          <li><a class="dropdown-item" href="?local=info#16"><i class="bi bi-camera me-2" aria-hidden="true"></i>FOTOP</a></li>
+          <li><a class="dropdown-item" href="?local=info#17"><i class="bi bi-water me-2" aria-hidden="true"></i>Balneários</a></li>
+          <li><a class="dropdown-item" href="?local=info#18"><i class="bi bi-bank me-2" aria-hidden="true"></i>Pontos de Interesse Patrimonial</a></li>
          </ul>
         </li>
         <li class="nav-item"> <a class="nav-link current" href="?local=regulations">Regulamento</a> </li>
-        <li class="nav-item"> <a class="nav-link" href="?local=media">Multimédia</a> </li>
-       </ul>
+               </ul>
       </div>
      </div>
     </div>
@@ -1288,7 +1300,7 @@ Para visualizar esta página necessita de um browser com suporte JavaScript.
   <div class="gdpr-text site-mode-link-label">Link atual preservado:</div>
   <code class="site-mode-link">?local=regulations#edit</code>
  </aside>
- <script>window.siteRefreshAt = 1795284000000; window.siteServerNow = 1795080112000;</script> 
+ <script>window.siteRefreshAt = 1795352400000; window.siteServerNow = 1795327315000;</script> 
 <script src="js/site-mode.js?v=1"></script>
 </body>
 </html>

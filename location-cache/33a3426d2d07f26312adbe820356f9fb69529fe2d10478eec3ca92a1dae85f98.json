@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede do cscrd leões da beira (rua leões da beira), rio de loba, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Leões da Beira",
+            "short_name": "R. Leões da Beira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rio de Loba",
+            "short_name": "Rio de Loba",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3505-460",
+            "short_name": "3505-460",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Leões da Beira, 3505-460 Viseu, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6619977,
+              "lng": -7.877177100000001
+            },
+            "southwest": {
+              "lat": 40.660612,
+              "lng": -7.880153499999999
+            }
+          },
+          "location": {
+            "lat": 40.6613332,
+            "lng": -7.8786391
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6626538302915,
+              "lng": -7.877177100000001
+            },
+            "southwest": {
+              "lat": 40.6599558697085,
+              "lng": -7.880153499999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ08ydw3A2Iw0RfD6BNW0aFKY",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

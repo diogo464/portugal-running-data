@@ -2,15 +2,15 @@
   "id": 51528,
   "slug": "meia-maratona-evora",
   "url": "https://www.portugalrunning.com/eventos/meia-maratona-evora/",
-  "title": "Meia Maratona de Évora 2026",
+  "title": "Meia Maratona Évora 2026",
   "date": "2026-11-21",
   "date_start": "2026-11-21",
   "date_end": "2026-11-21",
-  "description": "A Meia Maratona de Évora 2026 realiza-se nos dias 21 e 22 de novembro de 2026 no coração histórico da cidade-museu de Évora, classificada como Património Mundial da UNESCO no Alentejo.\n\nO fim de semana desportivo arranca no sábado, às 15:00, com a Run Kids (dos 300 m aos 1.000 m) na emblemática Praça do Giraldo. No domingo de manhã, a partida junto ao monumental Aqueduto da Água de Prata dá o tiro de saída para a Caminhada de 5 km (09:15) e para as provas competitivas da Meia Maratona (21,1 km) e dos 10 km (10:00), ambas com meta instalada na Praça do Giraldo.\n\nOrganizada pela Câmara Municipal de Évora com direção técnica da HMS Sports e limitada a 6.000 participantes, a prova oferece t-shirt técnica (à escolha entre manga cava ou manga curta), medalha finisher e prémios monetários para o Top 20 geral e para os melhores atletas eborenses. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "description": "A Meia Maratona de Évora 2026 (oficialmente conhecida como Meia de Évora) realiza-se nos dias 21 e 22 de novembro de 2026 no coração histórico da cidade-museu de Évora, classificada como Património Mundial da UNESCO no Alentejo.\n\nO fim de semana desportivo arranca no sábado, às 15:00, com a Run Kids (dos 300 m aos 1.000 m) na emblemática Praça do Giraldo. No domingo de manhã, a partida junto ao monumental Aqueduto da Água de Prata dá o tiro de saída para a Caminhada de 5 km (09:15) e para as provas competitivas da Meia Maratona (21,1 km) e dos 10 km (10:00), ambas com meta instalada na Praça do Giraldo.\n\nOrganizada pela Câmara Municipal de Évora com direção técnica da HMS Sports e limitada a 6.000 participantes, a prova oferece t-shirt técnica (à escolha entre manga cava ou manga curta), medalha finisher e prémios monetários para o Top 20 geral e para os melhores atletas eborenses. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
   "faq": [
     {
       "question": "Quando e onde se realiza a Meia Maratona de Évora 2026?",
-      "answer": "O evento realiza-se nos dias 21 e 22 de novembro de 2026 em Évora. No sábado (21/11), a Run Kids parte e chega na Praça do Giraldo às 15:00. No domingo (22/11), a Caminhada de 5 km (09:15), a Meia Maratona de 21,1 km (10:00) e os 10 km (10:00) partem do Aqueduto da Água de Prata e terminam na Praça do Giraldo."
+      "answer": "A Meia Maratona de Évora 2026 (Meia de Évora) realiza-se nos dias 21 e 22 de novembro de 2026 em Évora. No sábado (21/11), a Run Kids parte e chega na Praça do Giraldo às 15:00. No domingo (22/11), a Caminhada de 5 km (09:15), a Meia Maratona de 21,1 km (10:00) e os 10 km (10:00) partem do Aqueduto da Água de Prata e terminam na Praça do Giraldo."
     },
     {
       "question": "Quais são os preços e as fases de inscrição?",
@@ -29,7 +29,7 @@
       "answer": "As provas de domingo têm a duração máxima de 3 horas (encerramento às 13:00). O evento é organizado pela Câmara Municipal de Évora em parceria técnica com a HMS Sports Consulting."
     }
   ],
-  "short_description": "A Meia Maratona de Évora 2026 realiza-se a 21 e 22 de novembro em Évora. Provas de 21,1 km, 10 km, Caminhada de 5 km e Run Kids. Garante já o teu dorsal!",
+  "short_description": "A Meia Maratona de Évora 2026 (Meia de Évora) realiza-se a 21 e 22 de novembro. Consulta horários, percurso de 21,1 km, 10 km, 5 km e onde ver os resultados!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-evora-2026-v3.webp",
   "images": [
     "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-evora-2026-v3.webp",
@@ -52,25 +52,27 @@
   "circuits": [],
   "circuit_slugs": [],
   "organizer": "Câmara Municipal de Évora / HMS Sports",
-  "organizer_slugs": [],
+  "organizer_slugs": [
+    "hms-sports"
+  ],
   "location": {
-    "name": "Praça do Giraldo, Évora",
+    "name": "Aqueduto da Água de Prata e Praça do Giraldo, Évora",
     "street_address": "Aqueduto da Água de Prata e Praça do Giraldo",
-    "locality": "Praça do Giraldo",
+    "locality": "Évora",
     "region": "Évora",
     "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": null,
-  "registration_url": "https://meiadeevora.pt/site/",
-  "results_url": null,
+  "event_url": "https://meiadeevora.pt/site/",
+  "registration_url": null,
+  "results_url": "https://meiadeevora.pt/site/",
   "regulations_url": "https://meiadeevora.pt/site/?local=regulations",
-  "modified_at": "2026-11-18T07:39:10+00:00",
+  "modified_at": "2026-11-21T16:58:31+00:00",
   "subevents": [
     {
-      "name": "Évora Meia Maratona 21,1K",
+      "name": "Évora Meia Maratona 21,1K (21,1 km)",
       "date": "2026-11-22",
       "time": "10:00",
       "pricing": [
@@ -151,7 +153,7 @@
       ]
     },
     {
-      "name": "Run Kids (300m a 1000m)",
+      "name": "Run Kids (300m a 1000m) (300m a 1 km)",
       "date": "2026-11-21",
       "time": "15:00",
       "pricing": [

@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida dr. luís ramos pereira, vila praia de âncora, caminha, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo Doutor Luís Ramos Pereira",
+            "short_name": "Largo Doutor Luís Ramos Pereira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Praia de Âncora",
+            "short_name": "Vila Praia de Âncora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Praia de Âncora",
+            "short_name": "Vila Praia de Âncora",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caminha",
+            "short_name": "Caminha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4910-547",
+            "short_name": "4910-547",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Doutor Luís Ramos Pereira, 4910-547 Vila Praia de Âncora, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.8126227,
+              "lng": -8.8621869
+            },
+            "southwest": {
+              "lat": 41.8121602,
+              "lng": -8.8627254
+            }
+          },
+          "location": {
+            "lat": 41.8123744,
+            "lng": -8.8622417
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.8137404302915,
+              "lng": -8.861107169708498
+            },
+            "southwest": {
+              "lat": 41.8110424697085,
+              "lng": -8.863805130291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ4zLZXzTHJQ0RBqaVcLj2T9I",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
