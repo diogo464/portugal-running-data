@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "luxexpo the box (kirchberg), cidade do luxemburgo, luxemburgo, lu",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "10",
+            "short_name": "10",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Circuit de La Foire Internationale",
+            "short_name": "Circuit de La Foire Internationale",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Kirchberg",
+            "short_name": "Kirchberg",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Luxembourg",
+            "short_name": "Luxembourg",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Luxembourg",
+            "short_name": "Luxembourg",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Luxemburgo",
+            "short_name": "LU",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1347",
+            "short_name": "1347",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "10 Circuit de La Foire Internationale, 1347 Kirchberg Luxembourg, Luxemburgo",
+        "geometry": {
+          "location": {
+            "lat": 49.636,
+            "lng": 6.17295
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 49.6374355302915,
+              "lng": 6.174402680291502
+            },
+            "southwest": {
+              "lat": 49.6347375697085,
+              "lng": 6.171704719708498
+            }
+          }
+        },
+        "place_id": "ChIJR2MoFsJPlUcRmac4gCr-zJc",
+        "plus_code": {
+          "compound_code": "J5PF+95 Luxemburgo",
+          "global_code": "8FX8J5PF+95"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

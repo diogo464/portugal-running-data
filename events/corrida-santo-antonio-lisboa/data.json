@@ -6,32 +6,33 @@
   "date": "2027-06-06",
   "date_start": "2027-06-06",
   "date_end": "2027-06-06",
-  "description": "A Corrida de Santo António 2027 – Lisboa (15ª edição) realiza-se no domingo, 6 de Junho de 2027, na histórica zona monumental de Belém, em Lisboa. Promovida pela HMS Sports com o apoio da Câmara Municipal de Lisboa, a prova é um dos momentos mais festivos do desporto nacional, abrindo em grande estilo as tradicionais Festas de Lisboa e o mês dos Santos Populares.\n\nCom partida e meta instaladas na prestigiada Praça do Império (junto ao Mosteiro dos Jerónimos), o tiro de partida para a Corrida 10 km é dado às 09h30, seguindo-se a Caminhada 4 km às 09h35. O circuito decorre integralmente na frente ribeirinha da Avenida da Índia e Avenida Brasília, oferecendo um traçado 100% plano para bater recordes pessoais, camisola técnica oficial com o famoso manjerico, dorsal com chip e a tradicional festa com sardinhas no final.",
+  "description": "A Corrida Santo António 2027 – Lisboa (15ª edição) tem data de referência apontada para o primeiro domingo de junho, 6 de junho de 2027, na zona monumental de Belém, em Lisboa. Integrada nas Festas de Lisboa, alia o espírito dos Santos Populares a um percurso rápido junto ao Rio Tejo.\n\nHabitualmente centrada na Praça do Império (junto ao Mosteiro dos Jerónimos), a prova combina uma Corrida de 10 km e uma Caminhada de 4 km num traçado plano em asfalto ao longo da frente ribeirinha de Belém e Alcântara.\n\nOrganizada pela HMS Sports em parceria com a Câmara Municipal de Lisboa e a EGEAC, a 15ª edição de 2027 aguarda ainda a publicação oficial do regulamento, horários exatos de partida, secretariado e abertura de inscrições no portal da prova. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
   "faq": [
     {
-      "question": "Quando e onde se realiza a Corrida de Santo António 2027 em Lisboa?",
-      "answer": "A prova realiza-se no domingo, 6 de Junho de 2027, com partida e chegada na Praça do Império, em Belém (Lisboa)."
+      "question": "Quando e onde se realiza a Corrida Santo António 2027 em Lisboa?",
+      "answer": "A 15ª edição tem data de referência no primeiro domingo de junho (6 de junho de 2027), na zona de Belém (Praça do Império), em Lisboa, aguardando confirmação formal pela organização."
     },
     {
-      "question": "Quais são as distâncias e horários?",
-      "answer": "A Corrida de 10 km parte às 09h30 e a Caminhada de 4 km às 09h35."
+      "question": "Quais são as distâncias habituais do programa?",
+      "answer": "O programa integra tradicionalmente uma Corrida competitiva de 10 km e uma Caminhada de 4 km num percurso plano pela frente ribeirinha de Belém e Alcântara."
     },
     {
-      "question": "Como é a altimetria do percurso?",
-      "answer": "O percurso é 100% plano, realizado em piso de asfalto ao longo da zona ribeirinha de Belém e Alcântara."
+      "question": "Já foram divulgados os horários, preços e regulamento de 2027?",
+      "answer": "Ainda não. O portal oficial da prova apresenta ainda os resultados da edição de 2026; assim que a HMS Sports publique o regulamento, horários de partida e fases de preço de 2027, esta ficha será atualizada."
     },
     {
-      "question": "O que inclui a inscrição?",
-      "answer": "A inscrição inclui t-shirt técnica oficial alusiva a Santo António, dorsal com chip na corrida de 10 km, seguro desportivo, abastecimentos e medalha finisher."
+      "question": "Quem organiza a Corrida de Santo António em Lisboa?",
+      "answer": "A prova é organizada pela HMS Sports em parceria com a Câmara Municipal de Lisboa e a EGEAC, no âmbito das Festas de Lisboa."
     },
     {
-      "question": "Onde posso realizar a inscrição oficial?",
-      "answer": "As inscrições realizam-se online no site oficial da Corrida de Santo António / HMS Sports."
+      "question": "Onde serão efetuadas as inscrições oficiais de 2027?",
+      "answer": "As inscrições oficiais serão disponibilizadas no site oficial da prova em corridadesantoantonio.com assim que a organização anuncie a abertura da 15ª edição."
     }
   ],
-  "short_description": "Guia oficial do Corrida Santo António 2027 – Lisboa a 2027-06-06. Provas de Corrida 10 km e Caminhada 4 km. Inscrições abertas e percursos completos. Participa!",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-santo-antonio-lisboa-2027.webp",
+  "short_description": "A Corrida Santo António 2027 em Lisboa (Belém) reúne 10 km e caminhada de 4 km nas Festas de Lisboa. Consulta o guia técnico, percurso plano e informações.",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-corrida-santo-antonio-lisboa-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-corrida-santo-antonio-lisboa-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-santo-antonio-lisboa-2027.webp"
   ],
   "categories": [
@@ -47,52 +48,40 @@
   "circuits": [],
   "circuit_slugs": [],
   "organizer": "HMS Sports e Câmara Municipal de Lisboa",
-  "organizer_slugs": [],
+  "organizer_slugs": [
+    "hms-sports"
+  ],
   "location": {
-    "name": "Praça do Império / Jardins de Belém, Lisboa",
-    "street_address": "Praça do Império / Jardins de Belém",
+    "name": "Praça do Império, Belém, Lisboa",
+    "street_address": "Praça do Império",
     "locality": "Lisboa",
     "region": "Lisboa",
     "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Plano junto ao Rio Tejo",
+  "surface_type": "Asfalto plano na frente ribeirinha de Belém e Alcântara",
   "logistics_support": null,
-  "event_url": "https://www.corridadesantoantonio.com/",
-  "registration_url": null,
+  "event_url": null,
+  "registration_url": "https://www.corridadesantoantonio.com/",
   "results_url": null,
   "regulations_url": null,
-  "modified_at": "2026-11-11T07:48:26+00:00",
+  "modified_at": "2026-11-22T19:35:06+00:00",
   "subevents": [
     {
       "name": "Corrida 10 km",
       "date": "2027-06-06",
-      "time": "09:30",
-      "pricing": [
-        {
-          "name": "Inscrições Abertas",
-          "price": "Oficial HMS Sports (até limite de vagas)",
-          "until": null,
-          "after": null
-        }
-      ]
+      "time": null,
+      "pricing": []
     },
     {
-      "name": "Caminhada de Santo António 4 km",
+      "name": "Caminhada 4 km",
       "date": "2027-06-06",
-      "time": "09:35",
-      "pricing": [
-        {
-          "name": "Inscrições Abertas",
-          "price": "Oficial HMS Sports (até limite de vagas)",
-          "until": null,
-          "after": null
-        }
-      ]
+      "time": null,
+      "pricing": []
     }
   ],
   "coordinates": {
-    "latitude": 38.6970076,
-    "longitude": -9.2024963
+    "latitude": 38.6971694,
+    "longitude": -9.2063788
   }
 }

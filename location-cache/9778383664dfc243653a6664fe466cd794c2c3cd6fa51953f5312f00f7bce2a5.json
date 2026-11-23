@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede do clube domus nostra, portomar, mira, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo da Feira",
+            "short_name": "Largo da Feira",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Portomar",
+            "short_name": "Portomar",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3070-353",
+            "short_name": "3070-353",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo da Feira, Portomar, 3070-353 Mira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.4518498,
+            "lng": -8.7330847
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4531595802915,
+              "lng": -8.731720869708496
+            },
+            "southwest": {
+              "lat": 40.4504616197085,
+              "lng": -8.734418830291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJQ9px3ruwIw0RJV-qbGiyiMc",
+        "plus_code": {
+          "compound_code": "F728+PQ Mira, Portugal",
+          "global_code": "8CGHF728+PQ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

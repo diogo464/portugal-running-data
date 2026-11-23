@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "avenida do porto de pesca à marina de peniche, peniche, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida do Porto de Pesca",
+            "short_name": "Av. do Porto de Pesca",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Peniche",
+            "short_name": "Peniche",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. do Porto de Pesca, Peniche, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.3591649,
+              "lng": -9.3686092
+            },
+            "southwest": {
+              "lat": 39.3558083,
+              "lng": -9.378409000000001
+            }
+          },
+          "location": {
+            "lat": 39.3580034,
+            "lng": -9.3735233
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3591649,
+              "lng": -9.3686092
+            },
+            "southwest": {
+              "lat": 39.3558083,
+              "lng": -9.378409000000001
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ7YeoEv5FHw0RF5I-lbOlNOs",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

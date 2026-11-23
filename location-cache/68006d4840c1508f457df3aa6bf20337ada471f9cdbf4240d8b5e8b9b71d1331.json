@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça brandão de vasconcelos, arouca, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça Brandão de Vasconcelos",
+            "short_name": "Pç Brandão de Vasconcelos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Arouca",
+            "short_name": "Arouca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Arouca e Burgo",
+            "short_name": "União das freguesias de Arouca e Burgo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arouca",
+            "short_name": "Arouca",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4540-118",
+            "short_name": "4540-118",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Pç Brandão de Vasconcelos, 4540-118 Arouca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.9290359,
+              "lng": -8.245567900000001
+            },
+            "southwest": {
+              "lat": 40.9284687,
+              "lng": -8.246251599999999
+            }
+          },
+          "location": {
+            "lat": 40.9288524,
+            "lng": -8.2456843
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9301012802915,
+              "lng": -8.244560769708498
+            },
+            "southwest": {
+              "lat": 40.9274033197085,
+              "lng": -8.247258730291502
+            }
+          }
+        },
+        "place_id": "ChIJbfxf_b5jIw0R7QmTS716l4w",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

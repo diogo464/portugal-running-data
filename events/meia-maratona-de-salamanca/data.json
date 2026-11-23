@@ -6,32 +6,33 @@
   "date": "2027-03-07",
   "date_start": "2027-03-07",
   "date_end": "2027-03-07",
-  "description": "A Meia Maratona de Salamanca 2027 realiza-se no dia 7 de Março de 2027 (Domingo), com partida agendada para as 10:30 em Salamanca, Espanha. Esta conceituada competição desportiva internacional reúne milhares de praticantes num traçado rápido e histórico que atravessa o centro monumental da cidade.\n\nO programa do evento contempla a distância oficial homologada de 21.097 km em asfalto e pavimento urbano. A organização assegura postos de abastecimento a cada 5 km, cronometragem eletrónica por chip, assistência médica integral, lebres de ritmo (pacemakers) e medalha de participação comemorativa a todos os finalistas.\n\nA realização está a cargo da organização oficial da Media Maratón Ciudad de Salamanca, com o apoio do Ayuntamiento de Salamanca, garantindo padrões de segurança e ambiente festivo para atletas nacionais e estrangeiros.",
+  "description": "A Meia Maratona de Salamanca 2027 (XV edição) realiza-se no domingo, 7 de março de 2027, na histórica cidade de Salamanca, em Espanha. Com um limite anunciado de 2 300 atletas, a prova destaca-se pelo percurso urbano de 21,0975 km que atravessa o centro monumental classificado como Património Mundial da UNESCO.\n\nA abertura oficial das inscrições está confirmada para o dia 7 de janeiro de 2027 às 10:00 (hora local espanhola) através do portal oficial da prova. A organização oferece ainda uma visita turística guiada gratuita pela cidade para corredores e acompanhantes no fim de semana do evento.\n\nOrganizada pela equipa da Media Maratón Ciudad de Salamanca com o apoio do Ayuntamiento de Salamanca, a competição tem transmissão em direto no YouTube e atrai habitualmente numerosos atletas portugueses pela proximidade geográfica à Beira Interior e Trás-os-Montes. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
   "faq": [
     {
       "question": "Quando e onde se realiza a Meia Maratona de Salamanca 2027?",
-      "answer": "O evento realiza-se no dia 7 de Março de 2027 (Domingo) com partida marcada para as 10:30, em Salamanca, Espanha."
+      "answer": "A XV edição realiza-se no domingo, 7 de março de 2027, nas ruas do centro histórico e urbano de Salamanca, Espanha."
     },
     {
-      "question": "Quais são as distâncias disponíveis na prova?",
-      "answer": "A prova principal tem a distância oficial e homologada de 21.097 km (Meia-Maratona)."
+      "question": "Quando abrem as inscrições para a edição de 2027?",
+      "answer": "A abertura oficial das inscrições está marcada para 7 de janeiro de 2027 às 10:00 (hora espanhola) no site oficial mediamaratonsalamanca.es, com limite de 2 300 participantes."
     },
     {
-      "question": "Quando e onde posso efetuar a inscrição oficial?",
-      "answer": "As inscrições oficiais abrem a 7 de Janeiro de 2027 através da plataforma oficial em https://www.mediamaratonsalamanca.es/."
+      "question": "Qual é a distância oficial da prova?",
+      "answer": "A prova disputa-se na distância oficial de Meia Maratona (21,0975 km)."
     },
     {
-      "question": "Quem é a entidade responsável pela organização?",
-      "answer": "A prova é organizada pelo Club Deportivo D拋it com a colaboração do Ayuntamiento de Salamanca e da Federação de Atletismo."
+      "question": "Já foi publicado o regulamento e o horário de partida de 2027?",
+      "answer": "A data oficial (7 de março de 2027), o limite de 2 300 dorsais e a data de abertura de inscrições (7 de janeiro de 2027 às 10:00) já estão confirmados. O regulamento definitivo, preços e horário exato de partida de 2027 serão atualizados assim que publicados pela organização."
     },
     {
-      "question": "O que inclui a inscrição no evento?",
-      "answer": "A inscrição assegura dorsal com chip eletrónico, seguro desportivo, abastecimentos líquidos e sólidos, lebres de ritmo, assistência médica e medalha exclusiva de finalista."
+      "question": "Quem organiza a Meia Maratona de Salamanca?",
+      "answer": "O evento é organizado pela Media Maratón Ciudad de Salamanca com o apoio institucional do Ayuntamiento de Salamanca."
     }
   ],
-  "short_description": "A Meia Maratona de Salamanca 2027 realiza-se a 7 de março de 2027 em europa. Provas de 21.097 km. Consulta percursos, horários e inscrições oficiais abertas!",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/meia-maratona-de-salamanca-2026.webp",
+  "short_description": "A Meia Maratona de Salamanca 2027 realiza-se a 7 de março em Espanha (21,097 km). Abertura de inscrições a 7 de janeiro às 10:00 (2 300 dorsais). Vê o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-de-salamanca-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-de-salamanca-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/meia-maratona-de-salamanca-2026.webp"
   ],
   "categories": [
@@ -44,28 +45,28 @@
   ],
   "circuits": [],
   "circuit_slugs": [],
-  "organizer": "Club Deportivo D拋it Meia Maratona",
+  "organizer": "Media Maratón Ciudad de Salamanca (com Ayuntamiento de Salamanca)",
   "organizer_slugs": [],
   "location": {
     "name": "Salamanca, Espanha",
-    "street_address": "Salamanca",
-    "locality": "Espanha",
+    "street_address": null,
+    "locality": "Salamanca",
     "region": "Espanha",
     "country": "ES"
   },
-  "terrain_profile": null,
+  "terrain_profile": "Urbano pelo centro monumental de Salamanca",
   "surface_type": null,
   "logistics_support": null,
   "event_url": null,
   "registration_url": "https://www.mediamaratonsalamanca.es/",
   "results_url": null,
   "regulations_url": null,
-  "modified_at": "2026-10-27T14:52:24+00:00",
+  "modified_at": "2026-11-22T19:09:36+00:00",
   "subevents": [
     {
-      "name": "Meia Maratona de Salamanca 2027 – 21.097 km",
+      "name": "Meia Maratona de Salamanca 21,1 km (21,0975 km)",
       "date": "2027-03-07",
-      "time": "10:30",
+      "time": null,
       "pricing": []
     }
   ],

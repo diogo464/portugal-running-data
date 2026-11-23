@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "reigoso, oliveira de frades, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Reigoso",
+            "short_name": "Reigoso",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Destriz e Reigoso",
+            "short_name": "União das freguesias de Destriz e Reigoso",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Frades",
+            "short_name": "Oliveira de Frades",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Reigoso, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7066119,
+              "lng": -8.2417076
+            },
+            "southwest": {
+              "lat": 40.6666586,
+              "lng": -8.2982901
+            }
+          },
+          "location": {
+            "lat": 40.6925888,
+            "lng": -8.2621601
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7066119,
+              "lng": -8.2417076
+            },
+            "southwest": {
+              "lat": 40.6666586,
+              "lng": -8.2982901
+            }
+          }
+        },
+        "place_id": "ChIJe3HVJ-NsIw0RlSDl3qjW5Uc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

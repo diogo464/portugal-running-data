@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "marginal de miramar, vila nova de gaia, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida de Diogo Leite",
+            "short_name": "Av. de Diogo Leite",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Gaia",
+            "short_name": "Vila Nova de Gaia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Santa Marinha e São Pedro da Afurada",
+            "short_name": "União das freguesias de Santa M.nha e São Pedro da Afurada",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Gaia",
+            "short_name": "Vila Nova de Gaia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4430-999",
+            "short_name": "4430-999",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. de Diogo Leite, 4430-999 Vila Nova de Gaia, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.1379278,
+            "lng": -8.6123656
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1392424302915,
+              "lng": -8.611003869708497
+            },
+            "southwest": {
+              "lat": 41.1365444697085,
+              "lng": -8.613701830291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJx1K-ON5kJA0RcOajuDEsjWE",
+        "plus_code": {
+          "compound_code": "49QQ+53 Vila Nova de Gaia, Portugal",
+          "global_code": "8CHH49QQ+53"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

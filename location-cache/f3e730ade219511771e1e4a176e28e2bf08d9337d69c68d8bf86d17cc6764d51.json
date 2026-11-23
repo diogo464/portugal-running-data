@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "hamburg messe (karolinenstrasse), hamburgo, alemanha, europa, de",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Karolinenstraße",
+            "short_name": "Karolinenstraße",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Hamburg-Mitte",
+            "short_name": "Hamburg-Mitte",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Hamburg",
+            "short_name": "Hamburg",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Hamburg",
+            "short_name": "Hamburg",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Hamburg",
+            "short_name": "HH",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alemanha",
+            "short_name": "DE",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Karolinenstraße, Hamburg, Alemanha",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 53.5624908,
+              "lng": 9.976336
+            },
+            "southwest": {
+              "lat": 53.55839959999999,
+              "lng": 9.975024999999999
+            }
+          },
+          "location": {
+            "lat": 53.5604733,
+            "lng": 9.9755722
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 53.5624908,
+              "lng": 9.977029480291502
+            },
+            "southwest": {
+              "lat": 53.55839959999999,
+              "lng": 9.974331519708498
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJsb1mYxWPsUcRUgvW9tDN1Ec",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

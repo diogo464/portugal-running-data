@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ponte 25 de abril → belém, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ponte 25 de Abril",
+            "short_name": "Ponte 25 de Abril",
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alcântara",
+            "short_name": "Alcântara",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1300-299",
+            "short_name": "1300-299",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Ponte 25 de Abril, 1300-299 Lisboa, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6995436,
+            "lng": -9.179240799999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7009638802915,
+              "lng": -9.177944119708497
+            },
+            "southwest": {
+              "lat": 38.6982659197085,
+              "lng": -9.180642080291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJX7XiBbA0GQ0RnfxJdAxrNSs",
+        "plus_code": {
+          "compound_code": "MRXC+R8 Lisboa, Portugal",
+          "global_code": "8CCGMRXC+R8"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

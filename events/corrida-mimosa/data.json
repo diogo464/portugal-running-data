@@ -6,32 +6,33 @@
   "date": "2027-05-16",
   "date_start": "2027-05-16",
   "date_end": "2027-05-16",
-  "description": "A Corrida Mimosa 2027 (Mimosa Corrida Pela Vida / Corrida da Mulher) realiza-se no domingo, 16 de Maio de 2027, na frente ribeirinha de Lisboa. Promovida pelo conceituado Maratona Clube de Portugal (MCP) com o apoio da Câmara Municipal de Lisboa, a prova é a maior celebração solidária e desportiva do país dedicada à saúde, à prevenção do cancro e à promoção do bem-estar.\n\nCom partida instalada em Santos (junto ao Kais) e chegada monumental nos jardins da Torre de Belém, a corrida e caminhada de 5 km parte às 10h30. O percurso é 100% plano pela Avenida Brasília junto ao Rio Tejo, acolhendo mais de 15.000 participantes numa grandiosa onda cor-de-rosa, oferecendo a tradicional t-shirt técnica oficial, medalha comemorativa para todas as finalistas e prémios especiais.",
+  "description": "A Corrida Mimosa 2027 (Mimosa Corrida Pela Vida) realiza-se no domingo, 16 de maio de 2027, às 09:30, na frente ribeirinha de Lisboa. Com limite de 15 000 participantes e receitas a reverter para a Liga Portuguesa Contra o Cancro, combina corrida cronometrada e caminhada solidária ao longo de 5 km planos.\n\nA partida tem lugar em Santos (nas traseiras do Restaurante Kais), seguindo pela Rua Cintura do Porto de Lisboa e pela Avenida Brasília junto ao Rio Tejo até à meta na Torre de Belém, com abastecimento ao km 2,5 e tempo limite de 2 horas. Os participantes têm acesso gratuito a Metro, Carris e CP Lisboa das 07:00 às 14:00 mediante apresentação do dorsal, bem como shuttle da meta para a partida das 07:00 às 09:00.\n\nOrganizada pelo Maratona Clube de Portugal (MCP), a prova disponibiliza o levantamento do kit de participação (dorsal, t-shirt oficial e saco) exclusivamente no sábado, 15 de maio de 2027, entre as 10:00 e as 20:00, na Sport Expo em Lisboa (não há entrega de dorsais no dia da prova).",
   "faq": [
     {
       "question": "Quando e a que horas se realiza a Corrida Mimosa 2027?",
-      "answer": "O evento realiza-se no domingo, 16 de Maio de 2027, com tiro de partida marcado para as 10h30."
+      "answer": "A prova realiza-se no domingo, 16 de maio de 2027, com partida marcada para as 09:30 e tempo limite oficial de 2 horas."
     },
     {
-      "question": "Onde fica o local de partida e a meta?",
-      "answer": "A partida realiza-se em Santos (junto ao Kais) e a meta fica instalada junto à Torre de Belém."
+      "question": "Qual é o percurso e onde ficam a partida e a meta?",
+      "answer": "O percurso tem 5 km totalmente planos junto ao Rio Tejo, com partida em Santos (traseiras do Restaurante Kais), passagem pela Rua Cintura do Porto de Lisboa e Avenida Brasília, e meta instalada junto à Torre de Belém."
     },
     {
-      "question": "Qual é a distância do percurso?",
-      "answer": "O percurso tem a distância de 5 km, sendo 100% plano e decorrendo ao longo da marginal do Rio Tejo (Av. Brasília)."
+      "question": "Quais são os preços de inscrição em 2027?",
+      "answer": "Segundo o regulamento oficial, a inscrição tem o valor de 17,00 € para dorsal com chip de cronometragem e de 15,00 € para dorsal sem chip, com limite máximo de 15 000 participantes e idade mínima de 8 anos."
     },
     {
-      "question": "O evento tem cariz solidário?",
-      "answer": "Sim, parte das receitas reverte anualmente a favor de causas solidárias de apoio e prevenção da saúde oncológica."
+      "question": "Quando é feito o levantamento do dorsal e do kit de participação?",
+      "answer": "A entrega dos kits (t-shirt oficial, dorsal e saco) realiza-se exclusivamente no sábado, 15 de maio de 2027, das 10:00 às 20:00, na Sport Expo em Lisboa. Não são entregues dorsais no domingo da prova."
     },
     {
-      "question": "Onde posso realizar a inscrição oficial?",
-      "answer": "As inscrições realizam-se online no site oficial do Maratona Clube de Portugal."
+      "question": "Existem transportes gratuitos para os participantes?",
+      "answer": "Sim. Mediante apresentação do dorsal, os participantes beneficiam de acesso gratuito ao Metropolitano de Lisboa, Carris e comboios urbanos da CP Lisboa entre as 07:00 e as 14:00, além de shuttle entre a meta e a partida das 07:00 às 09:00."
     }
   ],
-  "short_description": "Guia oficial do Corrida Mimosa 2027 a 16 de maio de 2027. Provas de Corrida e Caminhada Solidária 5 km. Inscrições abertas e percursos completos. Participa!",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-mimosa-2027.webp",
+  "short_description": "A Corrida Mimosa 2027 realiza-se a 16 de maio em Lisboa às 09:30 com 5 km solidários de Santos a Belém. Consulta preços oficiais, regulamento e inscrições.",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-corrida-mimosa-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-corrida-mimosa-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/corrida-mimosa-2027.webp"
   ],
   "categories": [
@@ -48,29 +49,29 @@
   "organizer": "Maratona Clube de Portugal (MCP)",
   "organizer_slugs": [],
   "location": {
-    "name": "Santos (Partida) à Torre de Belém (Meta), Lisboa",
-    "street_address": "Santos (Partida) à Torre de Belém (Meta)",
+    "name": "Santos (Kais) à Torre de Belém, Lisboa",
+    "street_address": "Santos (Kais) à Torre de Belém",
     "locality": "Lisboa",
     "region": "Lisboa",
     "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Totalmente plano junto ao Rio Tejo",
+  "surface_type": "Asfalto 100% plano pela Rua Cintura do Porto de Lisboa e Av. Brasília",
   "logistics_support": null,
   "event_url": null,
-  "registration_url": "https://maratonaclubedeportugal.com/en/corrida-mulher/mimosa-corrida-pela-vida/",
+  "registration_url": "https://maratonaclubedeportugal.com/corrida-mulher/mimosa-corrida-pela-vida/",
   "results_url": null,
-  "regulations_url": null,
-  "modified_at": "2026-11-06T08:37:46+00:00",
+  "regulations_url": "https://maratonaclubedeportugal.com/en/regulamento_mimosa_corrida_pela_vida_2027_pt/",
+  "modified_at": "2026-11-22T19:24:39+00:00",
   "subevents": [
     {
       "name": "Corrida Mimosa Pela Vida 5 km (com Chip)",
       "date": "2027-05-16",
-      "time": "10:30",
+      "time": "09:30",
       "pricing": [
         {
-          "name": "Inscrição com Chip",
-          "price": "17.00 € (até 15.000 vagas)",
+          "name": "Dorsal com Chip",
+          "price": "17,00 € (Limite 15 000 participantes)",
           "until": null,
           "after": null
         }
@@ -79,11 +80,11 @@
     {
       "name": "Caminhada Mimosa Pela Vida 5 km (sem Chip)",
       "date": "2027-05-16",
-      "time": "10:30",
+      "time": "09:30",
       "pricing": [
         {
-          "name": "Inscrição sem Chip",
-          "price": "15.00 € (até 15.000 vagas)",
+          "name": "Dorsal sem Chip",
+          "price": "15,00 € (Limite 15 000 participantes)",
           "until": null,
           "after": null
         }

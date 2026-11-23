@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio prof. dr. vieira de carvalho, maia, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Professor Doutor Marcelo Caetano",
+            "short_name": "Av. Prof. Dr. Marcelo Caetano",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Maia",
+            "short_name": "Maia",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moreira",
+            "short_name": "Moreira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Maia",
+            "short_name": "Maia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4470-596",
+            "short_name": "4470-596",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Prof. Dr. Marcelo Caetano, 4470-596 Maia, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.244312,
+            "lng": -8.663583299999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2456515302915,
+              "lng": -8.662477569708498
+            },
+            "southwest": {
+              "lat": 41.2429535697085,
+              "lng": -8.665175530291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJs52OK3hoJA0RP750wP7EHUA",
+        "plus_code": {
+          "compound_code": "68VP+PH Maia, Portugal",
+          "global_code": "8CHH68VP+PH"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "primary_school",
+          "school"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

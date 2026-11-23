@@ -6,7 +6,7 @@
   "date": "2027-03-14",
   "date_start": "2027-03-14",
   "date_end": "2027-03-14",
-  "description": "O Povoação Trail 2027 (7ª edição) realiza-se a 14 de março de 2027, tendo como palco as paisagens vulcânicas exuberantes e a natureza intocada do concelho da Povoação, na Ilha de São Miguel, Região Autónoma dos Açores. Organizado pelo prestigiado Clube de Praticantes de Atletismo HL Runners Club em estreita parceria com a Câmara Municipal da Povoação, o evento afirma-se como uma das mais emblemáticas e desafiantes referências de trail running do arquipélago açoriano.\n\nCom uma lotação limitada a cerca de 750 participantes no conjunto de todas as vertentes para salvaguarda dos ecossistemas locais, o programa integra quatro distâncias competitivas em formato linear non-stop — Povoação Ultra 50K (3600m D+), Povoação Trail 30K (2450m D+), Povoação Sprint 18K (1000m D+) e Mini Trail 9K (300m D+) — a que se junta uma caminhada guiada de lazer com 9 km, percorrendo falésias atlânticas e as famosas cumeeiras das Sete Lombas.\n\nO secretariado presencial funciona no Pavilhão Municipal da Povoação no sábado (13 de março) e na madrugada de domingo (14 de março). A organização assegura transporte oficial em autocarro para os atletas que partem de Nossa Senhora dos Remédios, balneários com duches, cronometragem eletrónica, assistência médica e a emblemática medalha de finisher para todos os atletas que alcancem a meta no Jardim Municipal.",
+  "description": "O Povoação Trail 2027 (7ª edição) realiza-se no domingo, 14 de março de 2027, nas paisagens vulcânicas do concelho da Povoação, na Ilha de São Miguel, Açores. Organizado pelo HL Runners Club em parceria com a Câmara Municipal da Povoação, o evento afirma-se como uma das principais provas de trail running do arquipélago açoriano.\n\nCom lotação limitada a cerca de 750 participantes para salvaguarda dos ecossistemas locais, o programa integra quatro distâncias competitivas em formato linear non-stop — Povoação Ultra 50K (+3600m D+), Povoação Trail 30K (+2450m D+), Povoação Sprint 18K (+1000m D+) e Mini Trail 9K (+300m D+) — além de uma Caminhada de 9 km pelas falésias atlânticas e cumeeiras das Sete Lombas.\n\nO secretariado presencial funciona no Pavilhão Municipal da Povoação no sábado (13 de março) e na madrugada de domingo (14 de março). A organização assegura transporte oficial em autocarro para os atletas que partem de Nossa Senhora dos Remédios, balneários com duches, cronometragem eletrónica, assistência médica e a emblemática medalha de finisher para todos os atletas que alcancem a meta no Jardim Municipal. Consulta o calendário nacional de provas de Trail Running em Portugal.",
   "faq": [
     {
       "question": "Quando e onde se realiza o Povoação Trail 2027?",
@@ -33,9 +33,10 @@
       "answer": "A inscrição inclui peitoral com chip integrado, brinde/prenda oficial, guia digital do atleta, transporte para as partidas de Nª Sra. dos Remédios, abastecimentos sólidos e líquidos, e medalha de finisher para todos os que concluam a sua distância."
     }
   ],
-  "short_description": "O Povoação Trail 2027 realiza-se a 14 de março de 2027. Consulta as distâncias, percurso, horários, regulamento oficial e garante já a tua inscrição na prova!",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-povoacao-trail.webp",
+  "short_description": "O Povoação Trail 2027 realiza-se a 14 de março na Ilha de São Miguel, Açores: Ultra 50K, Trail 30K, Sprint 18K, Mini 9K e Caminhada. Consulta preços e guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-povoacao-trail-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-povoacao-trail-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-povoacao-trail.webp"
   ],
   "categories": [
@@ -54,23 +55,23 @@
   "organizer": "HL Runners Club e Município da Povoação",
   "organizer_slugs": [],
   "location": {
-    "name": "Povoação, Açores",
-    "street_address": "Jardim Municipal da Povoação",
+    "name": "Povoação, Acores",
+    "street_address": null,
     "locality": "Povoação",
-    "region": "Açores",
+    "region": "Acores",
     "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Muito exigente com desnível acumulado acentuado e subidas técnicas contínuas",
+  "surface_type": "Trilhos vulcânicos, single tracks florestais, falésias costeiras e caminhos rurais das Lombas",
   "logistics_support": null,
   "event_url": null,
   "registration_url": "https://stopandgo.net/events/povoacao-trail-2027",
   "results_url": null,
-  "regulations_url": null,
-  "modified_at": "2026-10-27T14:53:23+00:00",
+  "regulations_url": "https://stopandgo.net/events/povoacao-trail-2027/rules",
+  "modified_at": "2026-11-22T19:22:54+00:00",
   "subevents": [
     {
-      "name": "Povoação Ultra 50K",
+      "name": "Povoação Ultra 50K (50 km)",
       "date": "2027-03-14",
       "time": "07:45",
       "pricing": [
@@ -102,10 +103,13 @@
           "until": "2027-02-14",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 11h00"
       ]
     },
     {
-      "name": "Povoação Trail 30K",
+      "name": "Povoação Trail 30K (30 km)",
       "date": "2027-03-14",
       "time": "08:30",
       "pricing": [
@@ -137,10 +141,13 @@
           "until": "2027-02-14",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 7h30"
       ]
     },
     {
-      "name": "Povoação Sprint 18K",
+      "name": "Povoação Sprint 18K (18 km)",
       "date": "2027-03-14",
       "time": "09:50",
       "pricing": [
@@ -172,10 +179,13 @@
           "until": "2027-02-14",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 5h00"
       ]
     },
     {
-      "name": "Mini Trail 9K",
+      "name": "Mini Trail 9K (9 km)",
       "date": "2027-03-14",
       "time": "10:00",
       "pricing": [
@@ -207,10 +217,13 @@
           "until": "2027-02-14",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: Sem barreira horária"
       ]
     },
     {
-      "name": "Caminhada 9K",
+      "name": "Caminhada 9K (9 km)",
       "date": "2027-03-14",
       "time": "10:00",
       "pricing": [
@@ -242,11 +255,14 @@
           "until": "2027-02-14",
           "after_inclusive": true
         }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: Sem barreira horária"
       ]
     }
   ],
   "coordinates": {
-    "latitude": 37.7482564,
-    "longitude": -25.2449982
+    "latitude": 37.7486524,
+    "longitude": -25.2390903
   }
 }

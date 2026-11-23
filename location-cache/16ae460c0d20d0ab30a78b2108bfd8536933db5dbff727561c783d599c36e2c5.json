@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "póvoa de varzim, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Póvoa de Varzim",
+            "short_name": "Póvoa de Varzim",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Póvoa de Varzim",
+            "short_name": "Póvoa de Varzim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Póvoa de Varzim",
+            "short_name": "Póvoa de Varzim",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Póvoa de Varzim, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3939518,
+              "lng": -8.7401017
+            },
+            "southwest": {
+              "lat": 41.3703361,
+              "lng": -8.7754273
+            }
+          },
+          "location": {
+            "lat": 41.3828815,
+            "lng": -8.759989299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3939518,
+              "lng": -8.7401017
+            },
+            "southwest": {
+              "lat": 41.3703361,
+              "lng": -8.7754273
+            }
+          }
+        },
+        "place_id": "ChIJnwa6NJBFJA0R29hwXPyZ1qY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
