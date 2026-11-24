@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 from contextlib import contextmanager
 from datetime import date, datetime
 import fcntl
@@ -60,13 +61,12 @@ def required_element(element, name):
 
 
 def parse_sitemap(body: bytes, source_url: str) -> list[Event]:
-    """Validate the entire sitemap, including safe unique slugs, before changing files."""
+    """Validate event entries in source order, without discarding duplicate evidence."""
     root = ET.fromstring(body)
     if root.tag.rsplit("}", 1)[-1] != "urlset":
         raise ValueError("Expected a URL sitemap (urlset), not a sitemap index or HTML")
     origin = urlsplit(validate_url(source_url))
     events = []
-    seen = set()
     for element in root.findall("{*}url"):
         url = required_element(element, "loc")
         validate_url(url)
@@ -81,14 +81,31 @@ def parse_sitemap(body: bytes, source_url: str) -> list[Event]:
         slug = unquote(match[1]) if match else ""
         if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", slug):
             raise ValueError(f"Unsafe or unsupported event URL: {url}")
-        if slug in seen:
-            raise ValueError(f"Duplicate event slug in sitemap: {slug}")
-        seen.add(slug)
         lastmod = validate_lastmod(required_element(element, "lastmod"))
         events.append(Event(url, slug, lastmod))
     if not events:
         raise ValueError("Sitemap contains no events")
     return events
+
+
+def resolve_sitemap_entries(entries: list[Event]) -> tuple[list[Event], int]:
+    """Collapse only exact repeats; never choose a version for an ambiguous directory."""
+    variants: dict[str, list[Event]] = {}
+    for event, count in Counter(entries).items():  # First occurrence order.
+        variants.setdefault(event.slug, []).append(event)
+        if count > 1:
+            print(f"Warning: exact sitemap entry repeated {count} times: {event.url} "
+                  f"(lastmod {event.lastmod})", file=sys.stderr)
+    events = []
+    conflicts = 0
+    for slug, group in variants.items():
+        if len(group) == 1:
+            events.append(group[0])
+        else:
+            conflicts += 1
+            details = "; ".join(f"{event.url} (lastmod {event.lastmod})" for event in group)
+            print(f"Sitemap conflict: {slug}: {details}; leaving event untouched.", file=sys.stderr)
+    return events, conflicts
 
 
 @retry_transfer
@@ -281,10 +298,11 @@ def event_lock(root):
 @retry_transient_downloads()
 def run(args, client):
     body = fetch_document(client, args.sitemap, MAX_SITEMAP_BYTES, {"application/xml", "text/xml"})
-    events = parse_sitemap(body, args.sitemap)
+    entries = parse_sitemap(body, args.sitemap)
+    events, conflicts = resolve_sitemap_entries(entries)
     if args.event:
         wanted = set(args.event)
-        missing = wanted - {event.slug for event in events}
+        missing = wanted - {entry.slug for entry in entries}
         if missing:
             raise ValueError(f"Events not in sitemap: {sorted(missing)}")
         events = [event for event in events if event.slug in wanted]
@@ -292,6 +310,8 @@ def run(args, client):
         for event in events:
             action = "refresh" if args.force or not is_current(args.events_dir / event.slug, event) else "skip"
             print(f"Would {action}: {event.slug} ({event.lastmod})")
+        if conflicts:
+            raise ValueError(f"Cannot release calendar: {conflicts} conflicting sitemap slug(s)")
         return
     temporary = args.events_dir / "sitemap.xml.tmp"
     try:
@@ -321,9 +341,9 @@ def run(args, client):
           f"geocoding cache hits {geocoder.cache_hits}; Google API requests {geocoder.api_requests}.")
     if deferred:
         print(f"Published {deferred} event(s) with optional assets deferred until the next sync.")
-    if failed or (args.require_complete and not_found):
-        raise ValueError(f"Cannot release calendar: {failed} event refresh(es) failed; "
-                         f"{not_found} sitemap event page(s) returned 404")
+    if conflicts or failed or (args.require_complete and not_found):
+        raise ValueError(f"Cannot release calendar: {conflicts} conflicting sitemap slug(s); "
+                         f"{failed} event refresh(es) failed; {not_found} sitemap event page(s) returned 404")
 
 
 def main():

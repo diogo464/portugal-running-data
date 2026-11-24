@@ -77,15 +77,60 @@ class DownloadPagesTests(unittest.TestCase):
             with self.subTest(body=body), self.assertRaises(ValueError):
                 download.parse_sitemap(body, SITEMAP)
 
-    def test_unsafe_foreign_or_duplicate_event_urls_and_bad_dates_are_rejected(self):
+    def test_unsafe_foreign_event_urls_and_bad_dates_are_rejected(self):
         for url in (ORIGIN + "/eventos/../", ORIGIN + "/eventos/%2e%2e/", ORIGIN + "/eventos/a%2fb/", ORIGIN + "/eventos/a/?x=1", ORIGIN + "/eventos/a/#x", "https://other.invalid/eventos/race/"):
             with self.subTest(url=url), self.assertRaises(ValueError):
                 download.parse_sitemap(sitemap([(url, NEW)]), SITEMAP)
-        with self.assertRaisesRegex(ValueError, "Duplicate"):
-            download.parse_sitemap(sitemap([(self.event.url, NEW), (self.event.url.rstrip('/'), NEW)]), SITEMAP)
         for value in ("", "yesterday", "2026-02-31", "2026-11-18T25:00:00Z", "2026-11-18T10:00:00"):
             with self.subTest(value=value), self.assertRaises(ValueError):
                 download.parse_sitemap(sitemap([(self.event.url, value)]), SITEMAP)
+
+    def test_exact_duplicates_process_once_in_source_order_and_preserve_raw_xml(self):
+        other = ORIGIN + "/eventos/other/"
+        body = sitemap([(self.event.url, NEW), (other, OLD), (self.event.url, NEW)]) + b"\r\n"
+        with patch.object(download, "fetch_document", return_value=body), \
+                patch.object(download, "build_event", side_effect=lambda event, path, *_: self.builder(event, path)) as build, \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()) as errors:
+            download.run(self.args(require_complete=True), MagicMock())
+        self.assertEqual([call.args[0].slug for call in build.call_args_list], ["race", "other"])
+        self.assertIn("exact sitemap entry repeated 2 times", errors.getvalue())
+        self.assertEqual((self.root / "race" / "lastmod").read_text(), NEW)
+        self.assertEqual((self.root / "sitemap.xml").read_bytes(), body)
+
+    def test_conflicting_variants_preserve_event_and_fail_after_other_updates(self):
+        target = self.seed()
+        previous = {p.name: p.read_bytes() for p in target.iterdir()}
+        for variant in ((self.event.url.rstrip("/"), NEW), (self.event.url, OLD)):
+            with self.subTest(variant=variant):
+                other = ORIGIN + "/eventos/other/"
+                body = sitemap([(self.event.url, NEW), (other, NEW), variant, (self.event.url, NEW)])
+                with patch.object(download, "fetch_document", return_value=body), \
+                        patch.object(download, "build_event", side_effect=lambda event, path, *_: self.builder(event, path)) as build, \
+                        contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()) as errors:
+                    with self.assertRaisesRegex(ValueError, "1 conflicting sitemap slug"):
+                        download.run(self.args(force=True), MagicMock())
+                self.assertEqual([call.args[0].slug for call in build.call_args_list], ["other"])
+                self.assertEqual((self.root / "other" / "lastmod").read_text(), NEW)
+                self.assertEqual({p.name: p.read_bytes() for p in target.iterdir()}, previous)
+                self.assertEqual((self.root / "sitemap.xml").read_bytes(), body)
+                self.assertIn(f"{self.event.url} (lastmod {NEW}); {variant[0]} (lastmod {variant[1]})", errors.getvalue())
+
+    def test_conflict_only_slug_in_targeted_dry_run_is_not_unknown_and_writes_nothing(self):
+        body = sitemap([(self.event.url, OLD), (self.event.url, NEW)])
+        with patch.object(download, "fetch_document", return_value=body), \
+                patch.object(download, "is_current") as current, contextlib.redirect_stderr(io.StringIO()), \
+                self.assertRaisesRegex(ValueError, "1 conflicting sitemap slug"):
+            download.run(self.args(event=["race"], dry_run=True), MagicMock())
+        current.assert_not_called()
+        self.assertEqual(self.snapshot(), {})
+
+    def test_invalid_lastmod_on_repeated_slug_aborts_before_any_write(self):
+        self.seed()
+        before = self.snapshot()
+        body = sitemap([(self.event.url, OLD), (self.event.url, NEW), (self.event.url, "invalid")])
+        with patch.object(download, "fetch_document", return_value=body), self.assertRaisesRegex(ValueError, "lastmod"):
+            download.run(self.args(), MagicMock())
+        self.assertEqual(self.snapshot(), before)
 
     def test_unchanged_complete_event_is_skipped_without_rebuilding(self):
         self.seed(NEW)

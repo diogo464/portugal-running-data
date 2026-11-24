@@ -32,7 +32,11 @@ uv run --no-project --with-requirements requirements.txt \
 Or, after installing `requirements.txt`, use the Python commands directly.
 The updater fetches and validates the entire sitemap, then processes events in
 sitemap order: page → HTML extraction → coordinates → images → regulations.
-It saves the validated sitemap at `events/sitemap.xml`.
+It saves the original validated XML bytes at `events/sitemap.xml`, including repeated rows.
+Exact repeats (same URL and same `lastmod` text) produce a warning and one event refresh at most.
+If one slug maps to distinct URLs or timestamps, the updater logs each variant and leaves
+that event untouched. The rest of the pass can checkpoint, but the conflict blocks release.
+Malformed entries still stop the pass before the sitemap or event directories are changed.
 
 - `events/<slug>/lastmod` contains the sitemap’s exact lastmod text. A matching
   marker with complete required artifacts skips that event, without fetching its
