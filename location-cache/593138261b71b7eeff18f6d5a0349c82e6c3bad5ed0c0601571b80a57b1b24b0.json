@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "negreiros, barcelos, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Negreiros",
+            "short_name": "Negreiros",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Negreiros",
+            "short_name": "Negreiros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Negreiros, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.4438657,
+              "lng": -8.5984521
+            },
+            "southwest": {
+              "lat": 41.4140466,
+              "lng": -8.6344502
+            }
+          },
+          "location": {
+            "lat": 41.4306246,
+            "lng": -8.6175416
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.4438657,
+              "lng": -8.5984521
+            },
+            "southwest": {
+              "lat": 41.4140466,
+              "lng": -8.6344502
+            }
+          }
+        },
+        "place_id": "ChIJ0aXrDIdaJA0ReGhlOxi6ETU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

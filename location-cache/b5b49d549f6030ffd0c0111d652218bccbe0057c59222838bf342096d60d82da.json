@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua da pena, santa luzia, funchal, ilha da madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua da Pena",
+            "short_name": "R. da Pena",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Funchal",
+            "short_name": "Funchal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Funchal (Santa Luzia)",
+            "short_name": "Funchal (Santa Luzia)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Funchal",
+            "short_name": "Funchal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "9050-067",
+            "short_name": "9050-067",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. da Pena, 9050-067 Funchal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.6566569,
+              "lng": -16.9022915
+            },
+            "southwest": {
+              "lat": 32.6544859,
+              "lng": -16.9045047
+            }
+          },
+          "location": {
+            "lat": 32.6559546,
+            "lng": -16.9031498
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 32.6569203802915,
+              "lng": -16.9020491197085
+            },
+            "southwest": {
+              "lat": 32.6542224197085,
+              "lng": -16.9047470802915
+            }
+          }
+        },
+        "place_id": "ChIJT5Tu-QxgYAwRAuwuEoaJK3k",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
