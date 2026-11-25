@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro histórico de belgrado, sérvia, belgrado, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Belgrado",
+            "short_name": "BG",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "City of Belgrade",
+            "short_name": "City of Belgrade",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sérvia",
+            "short_name": "RS",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Belgrado, Sérvia",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 44.94267319999999,
+              "lng": 20.6234838
+            },
+            "southwest": {
+              "lat": 44.6880149,
+              "lng": 20.2214526
+            }
+          },
+          "location": {
+            "lat": 44.8125449,
+            "lng": 20.46123
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 44.94267319999999,
+              "lng": 20.6234838
+            },
+            "southwest": {
+              "lat": 44.6880149,
+              "lng": 20.2214526
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJvT-116N6WkcR5H4X8lxkuB0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "request": {
+    "address": "strömbron (junto ao palácio real), estocolmo, suécia, se",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Strömbron",
+            "short_name": "Strömbron",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Stockholm",
+            "short_name": "Stockholm",
+            "types": [
+              "postal_town"
+            ]
+          },
+          {
+            "long_name": "Stockholms län",
+            "short_name": "Stockholms län",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Suécia",
+            "short_name": "SE",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Strömbron, Stockholm, Suécia",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 59.32973619999999,
+              "lng": 18.0736601
+            },
+            "southwest": {
+              "lat": 59.32782519999999,
+              "lng": 18.0726597
+            }
+          },
+          "location": {
+            "lat": 59.3287547,
+            "lng": 18.0730371
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 59.3301296802915,
+              "lng": 18.0745088802915
+            },
+            "southwest": {
+              "lat": 59.32743171970849,
+              "lng": 18.0718109197085
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJYfz4AVmdX0YROjWG2gcFZ_U",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Kungliga slottet",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Södermalm",
+            "short_name": "Södermalm",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Stockholm",
+            "short_name": "Stockholm",
+            "types": [
+              "postal_town"
+            ]
+          },
+          {
+            "long_name": "Stockholms län",
+            "short_name": "Stockholms län",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Suécia",
+            "short_name": "SE",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "107 70",
+            "short_name": "107 70",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Kungliga slottet, 107 70 Stockholm, Suécia",
+        "geometry": {
+          "location": {
+            "lat": 59.3268215,
+            "lng": 18.0717194
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 59.3281397302915,
+              "lng": 18.0734848
+            },
+            "southwest": {
+              "lat": 59.3254417697085,
+              "lng": 18.0696767
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJAUpMflidX0YRNj52SJZ6-b0",
+        "plus_code": {
+          "compound_code": "83GC+PM Estocolmo, Suécia",
+          "global_code": "9FFW83GC+PM"
+        },
+        "types": [
+          "establishment",
+          "museum",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": 48286,
+  "slug": "trail-actib-2026",
+  "url": "https://www.portugalrunning.com/eventos/trail-actib-2026/",
+  "title": "Trail ACTIB 2026",
+  "date": "2026-10-25",
+  "date_start": "2026-10-25",
+  "date_end": null,
+  "description": "O Trail ACTIB 2026 realiza-se a 25 de outubro de 2026 em Borralha, no concelho de Águeda. Organizado pelo dinâmico Águeda Action Club – ACTIB em parceria com a Câmara Municipal de Águeda, o evento representa a última etapa decisiva do prestigiado Troféu Trail Terras de Águeda.\n\nCom epicentro no mítico Crossódromo Internacional de Águeda (Parque Empresarial do Casarão), os atletas terão a oportunidade singular de percorrer a pista internacional e os deslumbrantes trilhos florestais da região. Podes escolher entre o Trail Longo (25 km), Trail Curto (15 km), Mini Trail (10 km), Caminhada (8 km) e o Trail Kids (1 km).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail ACTIB 2026?",
+      "answer": "O evento realiza-se no domingo, 25 de outubro de 2026, com partida e chegada no emblemático Crossódromo Internacional de Águeda, no Parque Empresarial do Casarão, freguesia de Borralha, concelho de Águeda."
+    },
+    {
+      "question": "Quais são as distâncias e altimetrias do Trail ACTIB 2026?",
+      "answer": "A prova disponibiliza o Trail Longo (25 km com 900m D+), Trail Curto (15 km com 600m D+), Mini Trail (10 km com 300m D+), Caminhada de 8 km e o Trail Kids de 1 km."
+    },
+    {
+      "question": "Quais são os horários de partida das diferentes distâncias?",
+      "answer": "As partidas têm início às 09:00 para o Trail Longo (25 km), 09:30 para o Trail Curto (15 km), 09:45 para o Mini Trail (10 km), 09:50 para a Caminhada (8 km) e 12:00 para o Trail Kids."
+    },
+    {
+      "question": "Quais são os valores e prazos de inscrição?",
+      "answer": "As inscrições terminam a 16 de outubro de 2026 na Lap2Go. O Trail Longo custa 13,00 € (1ª fase) e 17,00 € (2ª fase); o Trail Curto custa 11,00 € e 15,00 €; o Mini Trail custa 11,00 € e 12,00 €; a Caminhada tem o valor de 10,00 € e o Trail Kids é gratuito."
+    },
+    {
+      "question": "O que inclui o percurso da prova?",
+      "answer": "Os percursos exploram os trilhos e encostas naturais de Águeda e incluem a passagem emocionante pela pista de motocross do Crossódromo Internacional de Águeda."
+    }
+  ],
+  "short_description": "Consulta os resultados oficiais e classificações do Trail Actib 2026. Vê todos os tempos dos atletas finalistas, pódios gerais e info da nova edição!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-actib.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-trail-actib.webp"
+  ],
+  "categories": [
+    "kids",
+    "trail",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "kids-trail",
+    "trail",
+    "trail-curto",
+    "trail-longo"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Águeda Action Club – ACTIB | CM Águeda",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Crossódromo Internacional de Águeda, Borralha",
+    "street_address": null,
+    "locality": "Águeda",
+    "region": "Aveiro",
+    "country": "PT"
+  },
+  "terrain_profile": null,
+  "surface_type": null,
+  "logistics_support": null,
+  "event_url": "https://lap2go.com/pt/event/trail-actib-2026",
+  "registration_url": null,
+  "results_url": "https://lap2go.com/pt/event/trail-actib-2026",
+  "regulations_url": "https://s3.lap2go.com/events/2026/trail-actib/Regulamento-trail-actib-2026-min.pdf",
+  "modified_at": "2026-10-26T09:17:36+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 25 Km",
+      "date": "2026-10-25",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "13.00 €",
+          "until": "2026-09-06"
+        },
+        {
+          "name": "Fase 2",
+          "price": "17.00 €",
+          "until": "2026-10-16"
+        }
+      ],
+      "schedule_notes": [
+        "900m D+"
+      ]
+    },
+    {
+      "name": "Trail Curto 15 Km",
+      "date": "2026-10-25",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11.00 €",
+          "until": "2026-09-06"
+        },
+        {
+          "name": "Fase 2",
+          "price": "15.00 €",
+          "until": "2026-10-16"
+        }
+      ],
+      "schedule_notes": [
+        "600m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail 10 Km",
+      "date": "2026-10-25",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "Fase 1",
+          "price": "11.00 €",
+          "until": "2026-09-06"
+        },
+        {
+          "name": "Fase 2",
+          "price": "12.00 €",
+          "until": "2026-10-16"
+        }
+      ],
+      "schedule_notes": [
+        "300m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 8 Km",
+      "date": "2026-10-25",
+      "time": "09:50",
+      "pricing": [
+        {
+          "name": "Fase Única",
+          "price": "10.00 €",
+          "until": "2026-10-16"
+        }
+      ]
+    },
+    {
+      "name": "Trail Kids 1 Km",
+      "date": "2026-10-25",
+      "time": "12:00",
+      "pricing": [
+        {
+          "name": "Gratuita",
+          "price": "0.00 €",
+          "until": "2026-10-16"
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 40.5762594,
+    "longitude": -8.449049
+  }
+}

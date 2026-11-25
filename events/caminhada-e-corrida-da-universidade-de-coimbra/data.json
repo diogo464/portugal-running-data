@@ -30,8 +30,9 @@
     }
   ],
   "short_description": "A Caminhada e Corrida da Universidade de Coimbra 2027 realiza-se a 28 de fevereiro em Coimbra com 12,9 km, 7,37 km e 4 km. Garante já a tua inscrição oficial!",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/10/caminhada-e-corrida-da-universidade-de-coimbra-2027.webp",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-caminhada-e-corrida-da-universidade-de-coimbra-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-caminhada-e-corrida-da-universidade-de-coimbra-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/10/caminhada-e-corrida-da-universidade-de-coimbra-2027.webp"
   ],
   "categories": [
@@ -50,8 +51,8 @@
   "organizer": "Universidade de Coimbra (Healthy Campus UC)",
   "organizer_slugs": [],
   "location": {
-    "name": "Rua Larga (Partida) / Estádio Universitário de Coimbra (Chegada)",
-    "street_address": "Rua Larga (Partida) / Estádio Universitário de Coimbra (Chegada)",
+    "name": "Coimbra",
+    "street_address": null,
     "locality": "Coimbra",
     "region": "Coimbra",
     "country": "PT"
@@ -63,10 +64,10 @@
   "registration_url": "https://www.uc.pt/healthycampusuc/iniciativas/caminhada-e-corrida/",
   "results_url": null,
   "regulations_url": null,
-  "modified_at": "2026-10-29T07:32:53+00:00",
+  "modified_at": "2026-11-24T19:00:02+00:00",
   "subevents": [
     {
-      "name": "Corrida Ano de Fundação 12,9 km",
+      "name": "Corrida Ano de Fundação (12,90 km)",
       "date": "2027-02-28",
       "time": null,
       "pricing": [
@@ -78,7 +79,7 @@
       ]
     },
     {
-      "name": "Corrida de Aniversário 7,37 km",
+      "name": "Corrida de Aniversário (7,37 km)",
       "date": "2027-02-28",
       "time": null,
       "pricing": [
@@ -90,7 +91,7 @@
       ]
     },
     {
-      "name": "Caminhada UC 4 km",
+      "name": "Caminhada UC (4 km)",
       "date": "2027-02-28",
       "time": null,
       "pricing": [
@@ -103,7 +104,7 @@
     }
   ],
   "coordinates": {
-    "latitude": 40.2059267,
-    "longitude": -8.4343317
+    "latitude": 40.2033145,
+    "longitude": -8.4102573
   }
 }

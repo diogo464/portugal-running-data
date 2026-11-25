@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mostra d'oltremare, nápoles, itália, it",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "54",
+            "short_name": "54",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Viale John Fitzgerald Kennedy",
+            "short_name": "Viale John Fitzgerald Kennedy",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Napoli",
+            "short_name": "Napoli",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Napoli",
+            "short_name": "Napoli",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Città Metropolitana di Napoli",
+            "short_name": "NA",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Campania",
+            "short_name": "Campania",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Itália",
+            "short_name": "IT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "80125",
+            "short_name": "80125",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Viale John Fitzgerald Kennedy, 54, 80125 Napoli NA, Itália",
+        "geometry": {
+          "location": {
+            "lat": 40.8244867,
+            "lng": 14.1915723
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.8258574302915,
+              "lng": 14.1929762302915
+            },
+            "southwest": {
+              "lat": 40.82315946970851,
+              "lng": 14.1902782697085
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJ95bRQcsOOxMRA4D44XNFw7Y",
+        "plus_code": {
+          "compound_code": "R5FR+QJ Nápoles, Itália",
+          "global_code": "8FGPR5FR+QJ"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

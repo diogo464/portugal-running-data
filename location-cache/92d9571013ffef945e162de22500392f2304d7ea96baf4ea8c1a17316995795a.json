@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça da república, mourão, évora, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praça da República",
+            "short_name": "Praça da República",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Mourão",
+            "short_name": "Mourão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mourão",
+            "short_name": "Mourão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mourão",
+            "short_name": "Mourão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito de Évora",
+            "short_name": "Distrito de Évora",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7240-233",
+            "short_name": "7240-233",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Praça da República, 7240-233 Mourão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.3836957,
+              "lng": -7.3435539
+            },
+            "southwest": {
+              "lat": 38.3827244,
+              "lng": -7.344735399999999
+            }
+          },
+          "location": {
+            "lat": 38.3834629,
+            "lng": -7.3443634
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.38455903029151,
+              "lng": -7.342795669708497
+            },
+            "southwest": {
+              "lat": 38.38186106970851,
+              "lng": -7.345493630291502
+            }
+          }
+        },
+        "place_id": "ChIJZdJdA4fMEA0RQrS_pv-7gso",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

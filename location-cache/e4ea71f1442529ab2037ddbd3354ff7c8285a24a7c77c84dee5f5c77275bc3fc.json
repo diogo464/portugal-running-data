@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "request": {
+    "address": "associação da aldeia do casmilo, condeixa-a-nova, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Casmilo",
+            "short_name": "Casmilo",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Condeixa-a-Nova",
+            "short_name": "Condeixa-a-Nova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Furadouro",
+            "short_name": "Furadouro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Condeixa-a-Nova",
+            "short_name": "Condeixa-a-Nova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Casmilo, Condeixa-a-Nova, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.0595989,
+              "lng": -8.4959088
+            },
+            "southwest": {
+              "lat": 40.0529932,
+              "lng": -8.5037991
+            }
+          },
+          "location": {
+            "lat": 40.0569531,
+            "lng": -8.4989426
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.0595989,
+              "lng": -8.4959088
+            },
+            "southwest": {
+              "lat": 40.0529932,
+              "lng": -8.5037991
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJoVoDgEJfIg0RtsvKrZCESp0",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alfândega régia / praça d. joão ii, vila do conde, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "31D",
+            "short_name": "31D",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua do Cais dos Assentos",
+            "short_name": "R. do Cais dos Assentos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4480-754",
+            "short_name": "4480-754",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Cais dos Assentos 31D, 4480-754 Vila do Conde, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.3488151,
+            "lng": -8.7443108
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3500762302915,
+              "lng": -8.743199569708498
+            },
+            "southwest": {
+              "lat": 41.3473782697085,
+              "lng": -8.745897530291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJHYKrngBEJA0R_oZqeByEFDA",
+        "plus_code": {
+          "compound_code": "87X4+G7 Vila do Conde, Portugal",
+          "global_code": "8CHH87X4+G7"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Cais da Alfândega",
+            "short_name": "Rua Cais da Alfândega",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila do Conde",
+            "short_name": "Vila do Conde",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4480-702",
+            "short_name": "4480-702",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Rua Cais da Alfândega, 4480-702 Vila do Conde, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.350093,
+            "lng": -8.743851
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.35143688029149,
+              "lng": -8.742418119708498
+            },
+            "southwest": {
+              "lat": 41.3487389197085,
+              "lng": -8.745116080291503
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJTUmGwQBEJA0RKSXdv5uTXPY",
+        "plus_code": {
+          "compound_code": "9724+2F Vila do Conde, Portugal",
+          "global_code": "8CHH9724+2F"
+        },
+        "types": [
+          "establishment",
+          "museum",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

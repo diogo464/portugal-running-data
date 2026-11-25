@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "casa da gastronomia, cesar, oliveira de azeméis, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "750",
+            "short_name": "750",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua do Monte",
+            "short_name": "R. do Monte",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Monte",
+            "short_name": "Monte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cesar",
+            "short_name": "Cesar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oliveira de Azeméis",
+            "short_name": "Oliveira de Azeméis",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3700-634",
+            "short_name": "3700-634",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Monte 750, 3700-634 Monte, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.9134862,
+            "lng": -8.4455426
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 40.9146637302915,
+              "lng": -8.444263369708498
+            },
+            "southwest": {
+              "lat": 40.9119657697085,
+              "lng": -8.4469613302915
+            }
+          }
+        },
+        "place_id": "ChIJ-7h1KwB_Iw0RQCK6tIOjqGc",
+        "plus_code": {
+          "compound_code": "WH73+9Q Cesar, Portugal",
+          "global_code": "8CGHWH73+9Q"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

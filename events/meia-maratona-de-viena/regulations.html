@@ -1,0 +1,1928 @@
+<!doctype html>
+<html lang="de" data-bs-theme="auto"> 
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vienna City Marathon - Teilnahmebedingungen</title>
+    <link href="/res/thirdparty/2023/bootstrap5/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/res/thirdparty/2023/bootstrap5/css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/res/thirdparty/2023/bootstrap-icons/bootstrap-icons-1.10.5/font/bootstrap-icons.css">
+
+    <link href="/res/font/PFBeauSansProWeb_fam/PFBeauSansProWeb_fam/fonts.css" rel="stylesheet">
+    <link href="/res/css/_vcm_dominik.css" rel="stylesheet">
+    <link href="/res/css/_tabs.css" rel="stylesheet">
+    <link href="/res/css/_dropdown.css" rel="stylesheet">
+    <link href="/res/css/_mega-site-navigation.css" rel="stylesheet">
+
+    <link rel="icon" href="/res/img/ui/VCM_logo_blue.png" type="image/png">
+    
+    <link rel="apple-touch-icon" href="/res/img/ui/VCM_logo_blue.png"/>
+  
+    <link rel="stylesheet" href="/res/thirdparty/2023/cookie-consent-js/cookie-consent-js-master/src/cookie-consent_vcm.css?0"/>
+<script src="/res/thirdparty/2023/cookie-consent-js/cookie-consent-js-master/src/cookie-consent.js"></script>
+<script>
+
+
+function allowTrackingStuff() {
+
+//CHATLING - Sprachabhängiges Laden
+/*
+(function() {
+    var lang = "de";
+    var chatbotId, scriptId;
+    
+    if (lang === "de") {
+        chatbotId = "2293134417";
+    } else {
+        chatbotId = "7584424269";
+    }
+    
+    
+    window.chtlConfig = { chatbotId: chatbotId };
+    
+    
+    var script = document.createElement('script');
+    script.async = true;
+    script.setAttribute('data-id', chatbotId);
+    script.id = 'chtl-script';
+    script.type = 'text/javascript';
+    script.src = 'https://chatling.ai/js/embed.js';
+    document.getElementsByTagName('head')[0].appendChild(script);
+})();
+*/
+
+//heykajo Chat - Sprachabhängiges Laden
+(function() {
+    var lang = "de";
+
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://chat.heykajo.ai/widget.js';
+    script.dataset.bot = 'vcm';
+    script.dataset.sprache = (lang === "de") ? "de" : "en";
+    document.getElementsByTagName('head')[0].appendChild(script);
+})();
+
+
+//MATOMO
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://webanalytics.soft.uni-linz.ac.at/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '3']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+  
+  //MS CLarity
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "jyafbz8zhc");
+
+
+
+
+
+  
+//Usersnap
+//  window.onUsersnapLoad = function(api) {
+//    api.init();
+//  }
+//  var script = document.createElement('script');
+//  script.defer = 1;
+//  script.src = 'https://widget.usersnap.com/global/load/57150e14-a42a-4ad2-b880-e1c7579d1a84?onload=onUsersnapLoad';
+//  document.getElementsByTagName('head')[0].appendChild(script);
+
+//MouseFlow
+//     window._mfq = window._mfq || [];
+//     (function() {
+//         var mf = document.createElement("script");
+//         mf.type = "text/javascript"; mf.defer = true;
+//         mf.src = "//cdn.mouseflow.com/projects/86178851-a9b7-4580-a6b0-47218c0ef426.js";
+//         document.getElementsByTagName("head")[0].appendChild(mf);
+//     })();
+    
+//Hotjar
+//     (function(h,o,t,j,a,r){
+//         h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+//         h._hjSettings={hjid:3273544,hjsv:6};
+//         a=o.getElementsByTagName('head')[0];
+//         r=o.createElement('script');r.async=1;
+//         r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+//         a.appendChild(r);
+//     })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+
+//FB
+//     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+//     n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+//     n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+//     t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+//     document,'script','//connect.facebook.net/en_US/fbevents.js');
+// 
+//     fbq('init', '833645186712354');
+//     fbq('track', 'PageView');
+    
+    
+//GOOGLE
+//     (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+//     (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+//     m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+//     })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+// 
+//     ga('create', 'UA-84595255-1', 'auto');
+//     ga('set','anonymizeIp', true); //dsgvo
+//     ga('send', 'pageview');
+}
+
+
+var cookieConsent = new CookieConsent({
+    buttonPrimaryClass: "btn btn-primary", 
+    buttonSecondaryClass: "btn btn-secondary", 
+    privacyPolicyUrl: "?go=datenschutz",
+    autoShowModal: true, 
+    lang: "de",//navigator.language, 
+    blockAccess: false, 
+    position: "right", 
+    content: { 
+        de: {
+            title: "Cookie-Einstellungen",
+            body: "Wir nutzen Cookies auf unserer Website. Einige sind technisch notwendig, " +
+                "andere helfen uns dabei, Inhalte zu personalisieren und deine Erfahrung zu verbessern. " +
+                "Weitere Informationen findest du in unserer Datenschutzerklärung. --privacy-policy--.",
+            privacyPolicy: "Datenschutzerklärung",
+            buttonAcceptAll: "Alle Cookies akzeptieren",
+            buttonAcceptTechnical: "Technisch notwendige Cookies akzeptieren"
+        },
+        en: {
+            title: "Cookie settings",
+            body: "We use cookies to personalize content and analyze access to our website. " +
+                "You can choose whether you only accept cookies that are necessary for the functioning of the website " +
+                "or whether you also want to allow tracking cookies. For more information, please refer to our --privacy-policy--.",
+            privacyPolicy: "privacy policy",
+            buttonAcceptAll: "Accept all cookies",
+            buttonAcceptTechnical: "Only accept technically necessary cookies"
+        }
+    },
+    cookieName: "cookie-consent-tracking-allowed-4vcm",  //NOTICE rename to force new consent
+    modalId: "cookieConsentModal", 
+    postSelectionCallback:function() {
+        if (cookieConsent.trackingAllowed()) {
+            allowTrackingStuff();
+        }
+    }
+});
+
+if (cookieConsent.trackingAllowed()) {
+    allowTrackingStuff();
+}
+
+</script>
+<noscript>
+    <img referrerpolicy="no-referrer-when-downgrade" src="https://webanalytics.soft.uni-linz.ac.at/matomo.php?idsite=3&amp;rec=1"  style="border:0" alt="">
+</noscript>
+
+
+<meta property="fb:app_id" content="328546973829312" />
+
+<meta property="og:url"                content="https://www.vienna-marathon.com/" />
+    <meta property="og:type"               content="website" />
+    <meta property="og:title"              content="Vienna City Marathon - Teilnahmebedingungen" />
+    <meta property="og:description"        content="VCM #TogetherWeRun" />
+    <meta property="og:image"              content="https://www.vienna-marathon.com/res/img/ogp/default.jpg" />
+    </head>
+
+
+<script>
+    function callLocalFunction() {
+      this.list = new Array();
+    }
+    cf = new callLocalFunction(); 
+    sf = new callLocalFunction();
+    rf = new callLocalFunction();
+</script>
+  
+<body>
+
+<!-- HEADER-->
+  
+<style>
+    li .mn8-text-base a[href*="wienerlinien"],
+    li .mn8-text-base a[href*="startnummer"],
+    li .mn8-text-base a[href*="vcm-kids"],
+    li .mn8-text-base a[href*="merchandise"],
+    li .mn8-text-base a[href*="streckenhighlights"],
+    li .mn8-text-base a[href*="viennacitycard"],
+    li .mn8-text-base a[href*="viennatips"],
+    li .mn8-text-base a[href*="adizero"],
+    li .mn8-text-base a[href*="arrive"],
+    li .mn8-text-base a[href*="pipeup"],
+    li .mn8-text-base a[href*="yourfinishline"],
+    li .mn8-text-base a[href*="garderobe"],
+    /*li .mn8-text-base a[href*="touroperator"],*/
+    li .mn8-text-base a[href*="glaubandich-schlusslaeufer"],
+    li .mn8-text-base a[href*="runningdoctors"] {
+        display: none;
+    }
+
+    .mega-nav--desktop .mega-nav__tabs-control {
+        padding: 15px 5px;
+    }
+
+    img.eventimg.mn8-block {
+        margin-top: -70px;
+    }
+    .sponsorleiste-menu img {
+        height: 34px;
+    }
+</style>
+
+<!-- HEADER-->
+<header id="headerv2" class="sticky-md-top mega-nav mega-nav--mobile mega-nav--desktop@md js-mega-nav" data-hover="off">
+    <nav class="navbar navbar-expand-lg navbar-light container p-1">
+        <div class="mega-nav__container">
+            <!-- logo -->
+            <a class="navbar-brand" href="?go=welcome"><img src="/res/img/ui/VCM_logo_blue.png" 
+                    class="mx-auto d-block" alt="Logo" id="logo-v2"></a>
+
+            <!-- icon buttons --mobile -->
+            <div class="mega-nav__icon-btns mega-nav__icon-btns--mobile">
+
+                <li id="menue-right" class="mega-nav__icon-btns mega-nav__icon-btns--desktop d-flex align-items-center">
+
+                    <a class="vcm-header-icons m-1 mega-nav__icon-btn mega-nav__icon-btn--search " href="https://manage.vienna-marathon.com/login/vienna-city-marathon"  target="_blank">
+                        <i class="bi bi-person"></i>
+                    </a>
+
+                    <button class="vcm-header-icons m-1 mega-nav__icon-btn mega-nav__icon-btn--search"
+                        aria-label="Toggle search" aria-controls="mega-nav-search">
+                        <i class="bi bi-search"></i>
+                    </button> <a href="?go=teilnahmebedingungen&lang=en" 
+                        class="link-light vcm-header-icons m-1 langswitch">EN</a> </li>
+
+
+                <button class="mega-nav__icon-btn mega-nav__icon-btn--menu" aria-label="Toggle menu"
+                    aria-controls="mega-nav-navigation">
+                    <span class="mega-nav__menu-label">MENU</span>
+                    <svg class="mn8-icon" viewBox="0 0 24 24">
+                        <g class="icon__group" fill="none" stroke="currentColor" stroke-linecap="square"
+                            stroke-miterlimit="10" stroke-width="2">
+                            <path d="M1 6h22" />
+                            <path d="M1 12h22" />
+                            <path d="M1 18h22" />
+                        </g>
+                    </svg>
+                </button>
+
+            </div>
+
+            <div class="mega-nav__nav js-mega-nav__nav" id="mega-nav-navigation" role="navigation" aria-label="Main">
+                <div class="mega-nav__nav-inner">
+                    <ul class="mega-nav__items">
+                        <li class="mega-nav__label">Menu</li>
+
+                        <!-- layout 1 -> tabbed content -->
+                        <li class="mega-nav__item js-mega-nav__item">
+                            <button class="mega-nav__control js-mega-nav__control">
+                                Bewerbe<i class="mega-nav__arrow-icon" aria-hidden="true">
+                                    <svg class="mn8-icon" viewBox="0 0 16 16">
+                                        <g class="icon__group" fill="none" stroke="currentColor" stroke-linecap="square"
+                                            stroke-miterlimit="10" stroke-width="2">
+                                            <path d="M2 2l12 12" />
+                                            <path d="M14 2L2 14" />
+                                        </g>
+                                    </svg>
+                                </i>
+                            </button>
+
+                            <div class="mega-nav__sub-nav-wrapper">
+                                <div class="mega-nav__sub-nav mega-nav__sub-nav--layout-1">
+                                    <!-- links - visible on mobile -->
+                                    <ul class="mega-nav__sub-items">
+                                        <h3 class="mn8-text-base"><a href="?go=marathon" 
+                                                class="mega-nav__card-title">Marathon<svg
+                                                    class="mn8-icon mn8-icon--xs mn8-margin-left-auto"
+                                                    viewBox="0 0 16 16" aria-hidden="true">
+                                                    <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                                        stroke-linecap="square" stroke-miterlimit="10"
+                                                        stroke-width="1" />
+                                                </svg></a></h3>
+                        </li>
+                        <li>
+                            <h3 class="mn8-text-base"><a href="?go=halfmarathon"  class="mega-nav__card-title">
+                                    Wiener Städtische Halbmarathon<svg class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                        aria-hidden="true">
+                                        <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                            stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                    </svg></a></h3>
+                        </li>
+                        <li>
+                            <h3 class="mn8-text-base"><a href="?go=relay"  class="mega-nav__card-title">
+                                    Powerade Staffelmarathon<svg class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                        aria-hidden="true">
+                                        <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                            stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                    </svg></a></h3>
+                        </li>
+                        <li>
+                            <h3 class="mn8-text-base"><a href="?go=vienna10k" 
+                                    class="mega-nav__card-title">Tchibo Coffee Run 10K<svg
+                                        class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                        aria-hidden="true">
+                                        <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                            stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                    </svg></a></h3>
+
+                        </li>
+                        <li>
+                            <h3 class="mn8-text-base"><a href="?go=vienna5k" 
+                                    class="mega-nav__card-title">Vienna 5K<svg
+                                        class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                        aria-hidden="true">
+                                        <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                            stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                    </svg></a></h3>
+
+                        </li>
+                        <li>
+                            <h3 class="mn8-text-base"><a href="?go=minirun-2027" 
+                                    class="mega-nav__card-title">SanLucar Mini Run<svg
+                                        class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                        aria-hidden="true">
+                                        <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                            stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                    </svg></a></h3>
+                        </li>
+                        <li>
+                            <h3 class="mn8-text-base"><a href="?go=juniorrun-2027" 
+                                    class="mega-nav__card-title">SanLucar Junior Run<svg
+                                        class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                        aria-hidden="true">
+                                        <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                            stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                    </svg></a></h3>
+                        </li>
+                        <li>
+                            <h3 class="mn8-text-base"><a href="?go=superrun-2027" 
+                                    class="mega-nav__card-title">SanLucar Super Hero Run<svg
+                                        class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                        aria-hidden="true">
+                                        <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                            stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                    </svg></a></h3>
+                        </li>
+                        <li>
+                            <h3 class="mn8-text-base"><a href="?go=inclusionrun" 
+                                    class="mega-nav__card-title">Coca-Cola Inklusion Run<svg
+                                        class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                        aria-hidden="true">
+                                        <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                            stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                    </svg></a></h3>
+                        </li>
+                    </ul>
+
+                    <!-- tabs - visible on desktop -->
+
+
+
+
+
+                    <div class="mega-nav__tabs mn8-grid mn8-gap-lg js-tabs" data-tabs-layout="vertical">
+
+
+                        <div class="mn8-col-5">
+                            <ul class="mega-nav__tabs-controls js-tabs__controls" aria-label="Bewerbeauswahl">
+                                <li>
+                                    <a href="#tabmarathon"  class="desktop mega-nav__tabs-control js-tabs__trigger"
+                                        aria-selected="true">
+                                        <span class="mn8-flex mn8-items-center mn8-gap-xs">
+
+                                            <i class="mn8-margin-right-3xs">Marathon</i>
+
+                                            <svg class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                                aria-hidden="true">
+                                                <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                                    stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#tabhalfmarathon"  class="mega-nav__tabs-control js-tabs__trigger"
+                                        aria-selected="true">
+                                        <span class="mn8-flex mn8-items-center mn8-gap-xs">
+
+                                            <i class="mn8-margin-right-3xs">Wiener
+                                                Städtische Halbmarathon</i>
+
+                                            <svg class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                                aria-hidden="true">
+                                                <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                                    stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#tabrelay"  class="mega-nav__tabs-control js-tabs__trigger"
+                                        aria-selected="true">
+                                        <span class="mn8-flex mn8-items-center mn8-gap-xs">
+
+                                            <i class="mn8-margin-right-3xs">Powerade
+                                                Staffelmarathon</i>
+
+                                            <svg class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                                aria-hidden="true">
+                                                <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                                    stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#tabvienna10k"  class="mega-nav__tabs-control js-tabs__trigger"
+                                        aria-selected="true">
+                                        <span class="mn8-flex mn8-items-center mn8-gap-xs">
+                                            <i class="mn8-margin-right-3xs">Tchibo Coffee Run 10K</i>
+
+                                            <svg class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                                aria-hidden="true">
+                                                <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                                    stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#tabvienna5k"  class="mega-nav__tabs-control js-tabs__trigger"
+                                        aria-selected="true">
+                                        <span class="mn8-flex mn8-items-center mn8-gap-xs">
+                                            <i class="mn8-margin-right-3xs">Vienna 5K</i>
+
+                                            <svg class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                                aria-hidden="true">
+                                                <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                                    stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#tabminirun"  class="mega-nav__tabs-control js-tabs__trigger"
+                                        aria-selected="true">
+                                        <span class="mn8-flex mn8-items-center mn8-gap-xs">
+                                            <i class="mn8-margin-right-3xs">SanLucar Mini Run</i>
+
+                                            <svg class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                                aria-hidden="true">
+                                                <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                                    stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#tabjuniorrun"  class="mega-nav__tabs-control js-tabs__trigger"
+                                        aria-selected="true">
+                                        <span class="mn8-flex mn8-items-center mn8-gap-xs">
+                                            <i class="mn8-margin-right-3xs">SanLucar Junior Run</i>
+
+                                            <svg class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                                aria-hidden="true">
+                                                <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                                    stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#tabsuperrun"  class="mega-nav__tabs-control js-tabs__trigger"
+                                        aria-selected="true">
+                                        <span class="mn8-flex mn8-items-center mn8-gap-xs">
+                                            <i class="mn8-margin-right-3xs">SanLucar Super Hero Run</i>
+
+                                            <svg class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                                aria-hidden="true">
+                                                <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                                    stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="#tabinclusionrun"  class="mega-nav__tabs-control js-tabs__trigger"
+                                        aria-selected="true">
+                                        <span class="mn8-flex mn8-items-center mn8-gap-xs">
+
+                                            <i class="mn8-margin-right-3xs">Coca-Cola Inclusion Run</i>
+
+                                            <svg class="mn8-icon mn8-icon--xs mn8-margin-left-auto" viewBox="0 0 16 16"
+                                                aria-hidden="true">
+                                                <path d="M5,2l6,6L5,14" fill="none" stroke="currentColor"
+                                                    stroke-linecap="square" stroke-miterlimit="10" stroke-width="1" />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+
+                            </ul>
+                            <ul>
+                                <li class="nav-showall">
+                                    <a class="link-fx-1 lw7-color-contrast-higher borderless" href="?go=events">
+                                        <span> Zeige alle Bewerbe</span>
+                                        <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                            <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <circle cx="16" cy="16" r="15.5" />
+                                                <line x1="10" y1="18" x2="16" y2="12" />
+                                                <line x1="16" y1="12" x2="22" y2="18" />
+                                            </g>
+                                        </svg>
+                                    </a>
+
+                                </li>
+
+                            </ul>
+                        </div>
+
+                        <div class="mn8-col-7 js-tabs__panels">
+                            <section id="tabmarathon" class="mega-nav__tabs-panel js-tabs__panel">
+                                <a href="?go=marathon"  class="mega-nav__tabs-img mn8-margin-bottom-md">
+                                    <img class="eventimg mn8-block mn8-width-100%" src="/res/img/nuggets/Nugget_800x600_MA.jpg"  alt="Vienna City Marathon 42K">
+                                </a>
+
+                                <div class="mn8-text-component">
+                                    <h2 class="mn8-text-xl">Marathon 42k</h2>
+                                    <p class="mn8-color-contrast-medium">Dein
+                                        Marathon-Traum startet hier! Laufe zu den modernen und klassischen Highlights
+                                        von Wien und feiere deinen Zieleinlauf im Herzen der Stadt.</p>
+                                    <div class="navmenu-cta-container left space-40 gap-15">
+                                        <a class="btn vcm-btn-primary blue" href="?go=marathon" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', 'Marathon - Info-Navigation']);">Mehr erfahren</a>
+                                        <!--
+                                        <a class="btn vcm-btn-secondary" href="?go=groupregistration" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', 'Marathon - GruppenInfo-Navigation']);">Gruppenanmeldung</a>
+                                        -->
+
+                                    <!---->
+                                        <a class="link-fx-1 lw7-color-contrast-higher" href="https://events.vienna-marathon.com/events/c0af0e08b2f9d796d7fd/registration_options" 
+                                            onclick="_paq.push(['trackEvent', 'Anmeldung - Bewerb Navigation', 'Link Click', 'Marathon - CTA-Navigation']);">
+                                            <span>
+<!--
+                                                Direkt zur Anmeldung-->
+                                                Zur Warteliste</span>
+                                            <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                                <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="16" cy="16" r="15.5" />
+                                                    <line x1="10" y1="18" x2="16" y2="12" />
+                                                    <line x1="16" y1="12" x2="22" y2="18" />
+                                                </g>
+                                            </svg>
+                                        </a>
+                                    <!--
+                                        <span>Anmeldung geschlossen</span>-->
+
+                                        <!--
+                                        <span>Anmeldung öffnet am 16. Juni</span>
+                                        -->
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section id="tabhalfmarathon" class="mega-nav__tabs-panel js-tabs__panel">
+                                <a href="?go=halfmarathon"  class="mega-nav__tabs-img mn8-margin-bottom-md">
+                                    <img class="eventimg mn8-block mn8-width-100%" src="/res/img/nuggets/Nugget_800x600_HM.jpg"  alt="Halbmarathon 21K">
+                                </a>
+
+                                <div class="mn8-text-component">
+                                    <h2 class="mn8-text-xl">Wiener Städtische
+                                        Halbmarathon</h2>
+                                    <p class="mn8-color-contrast-medium">Anstrengung,
+                                        Stolz, Glück: Erlebe alle Emotionen und die eindrucksvolle Wiener Szenerie auf
+                                        der halben Marathondistanz.</p>
+                                    <div class="navmenu-cta-container left space-40 gap-15">
+                                        <a class="btn vcm-btn-primary blue" href="?go=halfmarathon" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', 'HM - Info-Navigation']);">Mehr erfahren</a>
+                                        <!--
+                                        <a class="btn vcm-btn-secondary" href="?go=groupregistration" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', 'HM - GruppenInfo-Navigation']);">Gruppenanmeldung</a>
+                                        -->
+                                    <!---->
+                                        <a class="link-fx-1 lw7-color-contrast-higher" href="https://events.vienna-marathon.com/events/c0af0e08b2f9d796d7fd/registration_options" 
+                                            onclick="_paq.push(['trackEvent', 'Anmeldung - Bewerb Navigation', 'Link Click', 'HM - CTA-Navigation']);">
+                                            <span>
+<!--
+                                                Direkt zur Anmeldung-->
+
+                                                Zur Warteliste</span>
+                                            <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                                <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="16" cy="16" r="15.5" />
+                                                    <line x1="10" y1="18" x2="16" y2="12" />
+                                                    <line x1="16" y1="12" x2="22" y2="18" />
+                                                </g>
+                                            </svg>
+                                        </a>
+                                    
+                                        <!--
+                                    <span>Anmeldung geschlossen</span>
+-->
+                                        <!--
+                                        <span>Anmeldung öffnet am 16. Juni</span>
+                                        -->
+
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section id="tabrelay" class="mega-nav__tabs-panel js-tabs__panel">
+                                <a href="?go=relay"  class="mega-nav__tabs-img mn8-margin-bottom-md">
+                                    <img class="eventimg mn8-block mn8-width-100%" src="/res/img/nuggets/Nugget_800x600_Staffel.jpg"  alt="Staffelmarathon">
+                                </a>
+
+                                <div class="mn8-text-component">
+                                    <h2 class="mn8-text-xl">Powerade Staffelmarathon</h2>
+                                    <p class="mn8-color-contrast-medium">Teile die
+                                        Strecke, vergrößere die Freude. Spüre den Teamspirit in der Staffel gemeinsam
+                                        mit Familie, Freund*innen und Kolleg*innen.</p>
+                                    <div class="navmenu-cta-container left space-40 gap-15">
+                                        <a class="btn vcm-btn-primary blue" href="?go=relay" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', 'Relay - Info-Navigation']);">Mehr erfahren</a>
+                                        <!--
+                                        <a class="btn vcm-btn-secondary" href="?go=groupregistration" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', 'Relay - GruppenInfo-Navigation']);">Gruppenanmeldung</a>
+                                        -->
+
+                                    <!---->
+                                        <a class="link-fx-1 lw7-color-contrast-higher" href="https://events.vienna-marathon.com/events/c0af0e08b2f9d796d7fd/registration_options" 
+                                            onclick="_paq.push(['trackEvent', 'Anmeldung - Bewerb Navigation', 'Link Click', 'Relay - CTA-Navigation']);">
+                                            <span>
+                                                <!--
+                                                Direkt zur Anmeldung-->
+
+                                                Zur Warteliste</span>
+                                            <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                                <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="16" cy="16" r="15.5" />
+                                                    <line x1="10" y1="18" x2="16" y2="12" />
+                                                    <line x1="16" y1="12" x2="22" y2="18" />
+                                                </g>
+                                            </svg>
+                                        </a>
+                                    <!--
+                                        <span>Anmeldung geschlossen</span>
+                                        <!--
+                                        <span>Anmeldung öffnet im Herbst 2025</span>
+                                        -->
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section id="tabvienna10k" class="mega-nav__tabs-panel js-tabs__panel">
+                                <a href="?go=vienna10k"  class="mega-nav__tabs-img mn8-margin-bottom-md">
+                                    <img class="eventimg mn8-block mn8-width-100%" src="/res/img/nuggets/10k_nugget_2027.jpg"  alt="Tchibo coffee Run 10K">
+                                </a>
+
+                                <div class="mn8-text-component">
+                                    <h2 class="mn8-text-xl">Tchibo Coffee Run 10K</h2>
+                                    <p class="mn8-color-contrast-medium">Dein Auftaktlauf beim Vienna City Marathon: Start auf der Reichsbrücke, 10 Kilometer am Sonntag früh, Kaffee & Wiener Gebäck im VCM-Ziel.</p>
+                                    <div class="navmenu-cta-container left space-40 gap-15">
+                                        <a class="btn vcm-btn-primary blue" href="?go=vienna10k" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', '10K - Info-Navigation']);">Mehr erfahren</a>
+
+                                        <!--<a class="btn vcm-btn-secondary" href="?go=groupregistration"  onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', '5K - GruppenInfo-Navigation']);">Gruppenanmeldung</a>-->
+
+
+                                        <!----> <a class="link-fx-1 lw7-color-contrast-higher" href="https://events.vienna-marathon.com/events/c0af0e08b2f9d796d7fd/registration_options" 
+                                            onclick="_paq.push(['trackEvent', 'Anmeldung - Bewerb Navigation', 'Link Click', '10K - Info-Navigation']);">
+                                            <span>Direkt zur Anmeldung</span>
+                                            <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                                <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="16" cy="16" r="15.5" />
+                                                    <line x1="10" y1="18" x2="16" y2="12" />
+                                                    <line x1="16" y1="12" x2="22" y2="18" />
+                                                </g>
+                                            </svg>
+                                        </a>
+<!--
+                                        <span>Anmeldung geschlossen</span>-->
+                                        <!--
+                                        <span>Anmeldung öffnet im Herbst 2025</span>
+                                        -->
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section id="tabvienna5k" class="mega-nav__tabs-panel js-tabs__panel">
+                                <a href="?go=vienna5k"  class="mega-nav__tabs-img mn8-margin-bottom-md">
+                                    <img class="eventimg mn8-block mn8-width-100%" src="/res/img/nuggets/Nugget_800x600_5K.jpg"  alt="Vienna 5K">
+                                </a>
+
+                                <div class="mn8-text-component">
+                                    <h2 class="mn8-text-xl">Vienna 5K</h2>
+                                    <p class="mn8-color-contrast-medium">Laufen, gehen,
+                                        walken: Einmal auf der Ringstraße um die Innenstadt. „Bewegung für alle“ auf
+                                        Wiens historischem Pracht-Boulevard.</p>
+                                    <div class="navmenu-cta-container left space-40 gap-15">
+                                        <a class="btn vcm-btn-primary blue" href="?go=vienna5k" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', '5K - Info-Navigation']);">Mehr erfahren</a>
+
+                                        <!--<a class="btn vcm-btn-secondary" href="?go=groupregistration"  onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', '5K - GruppenInfo-Navigation']);">Gruppenanmeldung</a>-->
+
+                                        <!-- <a class="btn vcm-btn-secondary" href="?go=schultrophy" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', '5K - GruppenInfo-Navigation']);">Schultrophy</a>
+                                        -->
+
+                                        <!----> <a class="link-fx-1 lw7-color-contrast-higher" href="https://events.vienna-marathon.com/events/c0af0e08b2f9d796d7fd/registration_options" 
+                                            onclick="_paq.push(['trackEvent', 'Anmeldung - Bewerb Navigation', 'Link Click', '5K - Info-Navigation']);">
+                                            <span>Direkt zur Anmeldung</span>
+                                            <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                                <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="16" cy="16" r="15.5" />
+                                                    <line x1="10" y1="18" x2="16" y2="12" />
+                                                    <line x1="16" y1="12" x2="22" y2="18" />
+                                                </g>
+                                            </svg>
+                                        </a>
+                                        <!--
+                                        <span>Anmeldung geschlossen</span>-->
+                                        <!--
+                                        <span>Anmeldung öffnet im Herbst 2025</span>
+                                        -->
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section id="tabminirun" class="mega-nav__tabs-panel js-tabs__panel">
+                                <a href="?go=minirun-2027"  class="mega-nav__tabs-img mn8-margin-bottom-md">
+                                    <img class="eventimg mn8-block mn8-width-100%" src="/res/img/nuggets/ppl-nugget.jpg"  alt=" Kinder laufen am Start los, am Rand jubeln Leute  ">
+                                </a>
+
+                                <div class="mn8-text-component">
+                                    <h2 class="mn8-text-xl">SanLucar Mini Run</h2>
+                                    <p class="mn8-color-contrast-medium">Kleine Laufschuhe, große Abenteuer! Laufspaß, frisches Obst und lustige Highlights, inspiriert von Disney Micky &amp; Friends. Für alle von 3-6 Jahren.</p>
+                                    <div class="navmenu-cta-container left space-40 gap-15">
+                                        <a class="btn vcm-btn-primary blue" href="?go=minirun-2027" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', 'MiniRun - Info-Navigation']);">Mehr erfahren</a>
+                                        <a class="link-fx-1 lw7-color-contrast-higher" href="https://events.vienna-marathon.com/events/c0af0e08b2f9d796d7fd/registration_options" 
+                                            onclick="_paq.push(['trackEvent', 'Anmeldung - Bewerb Navigation', 'Link Click', 'MiniRun - CTA-Navigation']);">
+                                            <span>Direkt zur Anmeldung</span>
+                                            <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                                <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="16" cy="16" r="15.5" />
+                                                    <line x1="10" y1="18" x2="16" y2="12" />
+                                                    <line x1="16" y1="12" x2="22" y2="18" />
+                                                </g>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section id="tabjuniorrun" class="mega-nav__tabs-panel js-tabs__panel">
+                                <a href="?go=juniorrun-2027"  class="mega-nav__tabs-img mn8-margin-bottom-md">
+                                    <img class="eventimg mn8-block mn8-width-100%" src="/res/img/nuggets/Nugget_800x600_TDM800.jpg"  alt="SanLucar Junior Run">
+                                </a>
+
+                                <div class="mn8-text-component">
+                                    <h2 class="mn8-text-xl">SanLucar Junior Run</h2>
+                                    <p class="mn8-color-contrast-medium">Zusammen laufen, jeden Schritt feiern! Mit Freundinnen und Freunden aktiv sein und sich als Teil von etwas Größerem fühlen. Für alle von 5-10 Jahren.</p>
+                                    <div class="navmenu-cta-container left space-40 gap-15">
+                                        <a class="btn vcm-btn-primary blue" href="?go=juniorrun-2027" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', 'JuniorRun - Info-Navigation']);">Mehr erfahren</a>
+                                        <a class="link-fx-1 lw7-color-contrast-higher" href="https://events.vienna-marathon.com/events/c0af0e08b2f9d796d7fd/registration_options" 
+                                            onclick="_paq.push(['trackEvent', 'Anmeldung - Bewerb Navigation', 'Link Click', 'JuniorRun - CTA-Navigation']);">
+                                            <span>Direkt zur Anmeldung</span>
+                                            <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                                <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="16" cy="16" r="15.5" />
+                                                    <line x1="10" y1="18" x2="16" y2="12" />
+                                                    <line x1="16" y1="12" x2="22" y2="18" />
+                                                </g>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section id="tabsuperrun" class="mega-nav__tabs-panel js-tabs__panel">
+                                <a href="?go=superrun-2027"  class="mega-nav__tabs-img mn8-margin-bottom-md">
+                                    <img class="eventimg mn8-block mn8-width-100%" src="/res/img/nuggets/Nugget_800x600_TDM1600.jpg"  alt="SanLucar Super Hero Run">
+                                </a>
+
+                                <div class="mn8-text-component">
+                                    <h2 class="mn8-text-xl">SanLucar Super Hero Run</h2>
+                                    <p class="mn8-color-contrast-medium">Gemeinsam starten, stolz ins Ziel! Freude am Laufen und Spaß am Wettbewerb für Kinder und Jugendliche von 6-14 Jahren.</p>
+                                    <div class="navmenu-cta-container left space-40 gap-15">
+                                        <a class="btn vcm-btn-primary blue" href="?go=superrun-2027" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', 'SuperHeroRun - Info-Navigation']);">Mehr erfahren</a>
+                                        <a class="link-fx-1 lw7-color-contrast-higher" href="https://events.vienna-marathon.com/events/c0af0e08b2f9d796d7fd/registration_options" 
+                                            onclick="_paq.push(['trackEvent', 'Anmeldung - Bewerb Navigation', 'Link Click', 'SuperHeroRun - CTA-Navigation']);">
+                                            <span>Direkt zur Anmeldung</span>
+                                            <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                                <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="16" cy="16" r="15.5" />
+                                                    <line x1="10" y1="18" x2="16" y2="12" />
+                                                    <line x1="16" y1="12" x2="22" y2="18" />
+                                                </g>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section id="tabinclusion" class="mega-nav__tabs-panel js-tabs__panel">
+                                <a href="?go=inclusionrun"  class="mega-nav__tabs-img mn8-margin-bottom-md">
+                                    <img class="eventimg mn8-block mn8-width-100%" src="/res/img/nuggets/Nugget_800x600_CCI.jpg"  alt="Coca Cola Inklusion Run">
+                                </a>
+
+                                <div class="mn8-text-component">
+                                    <h2 class="mn8-text-xl">Coca-Cola Inclusion Run</h2>
+                                    <p class="mn8-color-contrast-medium">„Miteinand“ und
+                                        ohne Barrieren! Der Coca-Cola Inclusion Run steht für Gemeinschaft, Inklusion
+                                        und pure Freude an der Bewegung.</p>
+                                    <div class="navmenu-cta-container left space-40 gap-15">
+                                        <a class="btn vcm-btn-primary blue" href="?go=inclusionrun" 
+                                            onclick="_paq.push(['trackEvent', 'Info - Bewerb Navigation', 'Button Click', 'IR - Info-Navigation']);">Mehr erfahren</a>
+                                        <span>Anmeldung in Vorbereitung</span>
+                                        <!-- Anmeldelink folgt, sobald die Anmeldung öffnet:
+                                        <a class="link-fx-1 lw7-color-contrast-higher" href="https://register.vienna-marathon.com/?event=ef5b582d9de2a4a661f8" 
+                                            onclick="_paq.push(['trackEvent', 'Anmeldung - Bewerb Navigation', 'Link Click', 'IR - CTA-Navigation']);">
+                                            <span>Direkt zur Anmeldung</span>
+                                            <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                                <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="16" cy="16" r="15.5" />
+                                                    <line x1="10" y1="18" x2="16" y2="12" />
+                                                    <line x1="16" y1="12" x2="22" y2="18" />
+                                                </g>
+                                            </svg>
+                                        </a>-->
+
+                                        <!--
+                                        <span>Anmeldung öffnet im Herbst 2025</span>
+                                        -->
+
+                                    </div>
+                                </div>
+                            </section>
+
+                        </div>
+                    </div>
+                    <div class="vcm-hr-white-blue space-top-20"></div>
+                    <div class="sponsorleiste-menu">
+                        <img src="/res/img/sponsoren/erstebank.jpg"  alt="Erste Bank">
+                        <img src="/res/img/sponsoren/wienenergie.jpg"  alt="Wien Energie">
+                        <img src="/res/img/sponsoren/WienerStaedtische.png"  alt="Wr. Städtische">
+                        <img src="/res/img/logo/sponsor/CocaCola.png"  alt="Coca Cola">
+                        <img src="/res/img/sponsoren/tchibo.jpg"  alt="Tchibo">
+                        <img src="/res/img/sponsoren/bmw-denzel.jpg"  alt="BMW">
+                        <img src="/res/img/sponsoren/Adidas.png"  alt="adidas">
+                        <img src="/res/img/sponsoren/OpecFund.png"  alt="OPEC">
+                        <img src="/res/img/sponsoren/Powerade.png"  alt="Powerade">
+                    </div>
+                </div>
+            </div>
+            </li>
+
+            <!-- layout 2 -> multiple lists -->
+            <li class="mega-nav__item js-mega-nav__item">
+                <button class="mega-nav__control js-mega-nav__control">
+                    Event Info
+                    <i class="mega-nav__arrow-icon" aria-hidden="true">
+                        <svg class="mn8-icon" viewBox="0 0 16 16">
+                            <g class="icon__group" fill="none" stroke="currentColor" stroke-linecap="square"
+                                stroke-miterlimit="10" stroke-width="2">
+                                <path d="M2 2l12 12" />
+                                <path d="M14 2L2 14" />
+                            </g>
+                        </svg>
+                    </i>
+                </button>
+
+                <div class="mega-nav__sub-nav-wrapper">
+                    <div class="mega-nav__sub-nav mega-nav__sub-nav--layout-2">
+
+                        <div class="mega-nav__card mn8-width-100% mn8-max-width-xs mn8-margin-x-auto">
+                            <div class="card-link-wrapper">
+                                <a href="?go=eventinfo#ichlaufe" 
+                                    class="mn8-block mn8-radius-lg mn8-overflow-hidden card-link forceReloadLink desktop">
+                                    <figure class="mn8-media-wrapper-4:3">
+                                        <img class="mn8-block mn8-width-100%" src="/res/img/nuggets/Nugget_800x600_InfosTeilnehmer.jpg" 
+                                            alt="Infos fuer Teilnehmerinnen">
+                                    </figure>
+                                </a>
+                                <h3 class="mn8-text-base">
+                                    <a class="link-fx-1 lw7-color-contrast-higher borderless card-link forceReloadLink" href="?go=eventinfo#ichlaufe">
+                                        <span>Infos für Teilnehmer*innen</span>
+                                        <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                            <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <circle cx="16" cy="16" r="15.5"></circle>
+                                                <line x1="10" y1="18" x2="16" y2="12"></line>
+                                                <line x1="16" y1="12" x2="22" y2="18"></line>
+                                            </g>
+                                        </svg>
+                                    </a>
+                                </h3>
+                            </div>
+                        </div>
+
+                        <div class="mega-nav__card mn8-width-100% mn8-max-width-xs mn8-margin-x-auto">
+                            <div class="card-link-wrapper">
+                                <a href="?go=eventinfo#ichfeurean" 
+                                    class="mn8-block mn8-radius-lg mn8-overflow-hidden card-link forceReloadLink desktop">
+                                    <figure class="mn8-media-wrapper-4:3">
+                                        <img class="mn8-block mn8-width-100%" src="/res/img/nuggets/Nugget_800x600_InfosZuseher.jpg" 
+                                            alt="InfosfuerZuseherinnen">
+                                    </figure>
+                                </a>
+                                <h3 class="mn8-text-base">
+                                    <a class="link-fx-1 lw7-color-contrast-higher borderless card-link forceReloadLink" href="?go=eventinfo#ichfeurean">
+                                        <span>Infos für Zuseher*innen</span>
+                                        <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                            <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <circle cx="16" cy="16" r="15.5"></circle>
+                                                <line x1="10" y1="18" x2="16" y2="12"></line>
+                                                <line x1="16" y1="12" x2="22" y2="18"></line>
+                                            </g>
+                                        </svg>
+                                    </a>
+                                </h3>
+                            </div>
+                        </div>
+
+                        <ul class="mega-nav__sub-items">
+                            <li class="mega-nav__label"><a class="nolinkstyle" href="?go=eventinfo">Allgemeine Infos</a></li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=welthauptstadt-der-musik" 
+                                        class="mega-nav__card-title">Welthauptstadt der Musik </a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=hotelbooking" 
+                                        class="mega-nav__card-title">Hotel Deals</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=startnummer" 
+                                        class="mega-nav__card-title">Rund um die Startnummer</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=garderobe" 
+                                        class="mega-nav__card-title">Garderobe</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=start" 
+                                        class="mega-nav__card-title">Dein Start am VCM-Sonntag</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=course" 
+                                        class="mega-nav__card-title">Strecke</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=streckenhighlights" 
+                                        class="mega-nav__card-title">Strecken Highlights</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=merchandise" 
+                                        class="mega-nav__card-title">Wo erhalte ich meine Bestellungen?</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=runningdoctors" 
+                                        class="mega-nav__card-title">Running Doctors</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=glaubandich-schlusslaeufer" 
+                                        class="mega-nav__card-title">#glaubandich Schlussläufer</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=timetable" 
+                                        class="mega-nav__card-title">Zeitplan</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=arrive" 
+                                        class="mega-nav__card-title">Anreise</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=touroperator" 
+                                        class="mega-nav__card-title">Reisebüros</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=traffic" 
+                                        class="mega-nav__card-title">Verkehr</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=fotoservice" 
+                                        class="mega-nav__card-title">Fotoservice</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=result" 
+                                        class="mega-nav__card-title">Ergebnisse</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=wienerlinien" 
+                                        class="mega-nav__card-title">Wiener Linien</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=viennatips" 
+                                        class="mega-nav__card-title">vienna-tips</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=pipeup" 
+                                        class="mega-nav__card-title">Pipeup</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=yourfinishline" 
+                                        class="mega-nav__card-title">Your Finish Line</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=adizero" 
+                                        class="mega-nav__card-title">ADIZERO</a>
+                                </h3>
+                            </li>
+                            </ul>
+
+
+                    </div>
+                </div>
+            </li>
+
+            <!-- layout 3 -> gallery -->
+            <li class="mega-nav__item js-mega-nav__item">
+                <button class="mega-nav__control js-mega-nav__control">
+                    Vorbereitung<i class="mega-nav__arrow-icon" aria-hidden="true">
+                        <svg class="mn8-icon" viewBox="0 0 16 16">
+                            <g class="icon__group" fill="none" stroke="currentColor" stroke-linecap="square"
+                                stroke-miterlimit="10" stroke-width="2">
+                                <path d="M2 2l12 12" />
+                                <path d="M14 2L2 14" />
+                            </g>
+                        </svg>
+                    </i>
+                </button>
+
+                <div class="mega-nav__sub-nav-wrapper">
+                    <div class="mega-nav__sub-nav mega-nav__sub-nav--layout-2">
+                        <div class="mega-nav__card">
+                            <a href="?go=training" 
+                                class="mn8-block mn8-radius-lg mn8-overflow-hidden desktop">
+                                <figure class="mn8-media-wrapper-4:3">
+                                    <img class="mn8-block mn8-width-100%" src="/res/img/nuggets/Training-2.jpg" 
+                                        alt="Training">
+                                </figure>
+                            </a>
+                            <h3 class="mn8-text-base">
+                                <a class="link-fx-1 lw7-color-contrast-higher borderless card-link" href="?go=training">
+                                    <span>Training</span>
+                                    <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                        <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="16" cy="16" r="15.5"></circle>
+                                            <line x1="10" y1="18" x2="16" y2="12"></line>
+                                            <line x1="16" y1="12" x2="22" y2="18"></line>
+                                        </g>
+                                    </svg>
+                                </a>
+                            </h3>
+                        </div>
+
+                        <div class="mega-nav__card">
+                            <a href="?go=trainingsquartier" 
+                                class="mn8-block mn8-radius-lg mn8-overflow-hidden desktop">
+                                <figure class="mn8-media-wrapper-4:3">
+                                    <img class="mn8-block mn8-width-100%" src="/res/img/content/trainingsquartier/Hausansicht4.jpg" 
+                                        alt="Training">
+                                </figure>
+                            </a>
+                            <h3 class="mn8-text-base">
+                                <a class="link-fx-1 lw7-color-contrast-higher borderless card-link" href="?go=trainingsquartier">
+                                    <span>Trainingsquartier</span>
+                                    <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                        <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="16" cy="16" r="15.5"></circle>
+                                            <line x1="10" y1="18" x2="16" y2="12"></line>
+                                            <line x1="16" y1="12" x2="22" y2="18"></line>
+                                        </g>
+                                    </svg>
+                                </a>
+                            </h3>
+                        </div>
+
+                        <div class="mega-nav__card">
+                            <a href="?go=health"  class="mn8-block mn8-radius-lg mn8-overflow-hidden desktop">
+                                <figure class="mn8-media-wrapper-4:3">
+                                    <img class="mn8-block mn8-width-100%" src="/res/img/nuggets/stretching-1.jpg" 
+                                        alt="Gesundheit">
+                                </figure>
+                            </a>
+                            <h3 class="mn8-text-base">
+                                <a class="link-fx-1 lw7-color-contrast-higher borderless card-link" href="?go=health">
+                                    <span>Gesundheit</span>
+                                    <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                        <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="16" cy="16" r="15.5"></circle>
+                                            <line x1="10" y1="18" x2="16" y2="12"></line>
+                                            <line x1="16" y1="12" x2="22" y2="18"></line>
+                                        </g>
+                                    </svg>
+                                </a>
+                            </h3>
+                        </div>
+
+<!--
+                        <div class="mega-nav__card">
+                            <a href="?go=vcmppartnerruns" 
+                                class="mn8-block mn8-radius-lg mn8-overflow-hidden desktop">
+                                <figure class="mn8-media-wrapper-4:3">
+                                    <img class="mn8-block mn8-width-100%" src="/res/img/nuggets/VCMPartnerlaeufe.jpg" 
+                                        alt="VCM Partnerläufe">
+                                </figure>
+                            </a>
+                            <h3 class="mn8-text-base">
+                                <a class="link-fx-1 lw7-color-contrast-higher borderless card-link" href="?go=vcmppartnerruns">
+                                    <span>VCM Partnerläufe</span>
+                                    <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                        <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="16" cy="16" r="15.5"></circle>
+                                            <line x1="10" y1="18" x2="16" y2="12"></line>
+                                            <line x1="16" y1="12" x2="22" y2="18"></line>
+                                        </g>
+                                    </svg>
+                                </a>
+                            </h3>
+                        </div>-->
+
+                    </div>
+                </div>
+            </li>
+
+            <!-- layout 2 -> multiple lists -->
+            <li class="mega-nav__item js-mega-nav__item">
+                <button class="mega-nav__control js-mega-nav__control">
+                    Community
+                    <i class="mega-nav__arrow-icon" aria-hidden="true">
+                        <svg class="mn8-icon" viewBox="0 0 16 16">
+                            <g class="icon__group" fill="none" stroke="currentColor" stroke-linecap="square"
+                                stroke-miterlimit="10" stroke-width="2">
+                                <path d="M2 2l12 12" />
+                                <path d="M14 2L2 14" />
+                            </g>
+                        </svg>
+                    </i>
+                </button>
+
+                <div class="mega-nav__sub-nav-wrapper">
+                    <div class="mega-nav__sub-nav mega-nav__sub-nav--layout-news">
+
+
+                        <div class="news-container desktop">
+    <ul>
+    <li class="mega-nav__label">News</li>
+
+    </ul>
+
+    <div class="news-list-container">
+      <a href="?go=news&newsid=4542"  class="news-item link-fx-1 borderless">
+        <img src="/var/news/4542/260418_VCM_Samstag_0193.jpg"  alt="" class="news-image">
+        <div class="news-info">
+            <p class="news-date">24. Nov. 26</p>
+            <h2 class="news-title">SanLucar Magic Runs: Kleine Laufschuhe, große Abenteuer!</h2>
+            <p class="news-summary"><p>Jetzt anmelden und am 17. April 2027 bei unseren Kinderläufen dabei sein!</p></p>
+        </div>
+        <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="16" cy="16" r="15.5"></circle>
+                <line x1="10" y1="18" x2="16" y2="12"></line>
+                <line x1="16" y1="12" x2="22" y2="18"></line>
+            </g>
+        </svg>
+        </a>
+      <a href="?go=news&newsid=4541"  class="news-item link-fx-1 borderless">
+        <img src="/var/news/4541/VCM_MaxLouis-Köbele_Finish.jpg"  alt="Bild: VCM / MaxLouis Köbele" class="news-image">
+        <div class="news-info">
+            <p class="news-date">23. Nov. 26</p>
+            <h2 class="news-title">Respect and Enjoy the Marathon!</h2>
+            <p class="news-summary"><p>Die wichtigsten Take-aways für dein Training vom 1. VCM Marathon Lab</p></p>
+        </div>
+        <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="16" cy="16" r="15.5"></circle>
+                <line x1="10" y1="18" x2="16" y2="12"></line>
+                <line x1="16" y1="12" x2="22" y2="18"></line>
+            </g>
+        </svg>
+        </a>
+      <a href="?go=news&newsid=4540"  class="news-item link-fx-1 borderless">
+        <img src="/var/news/4540/VCM_Marathon_Lab_19.11.26_cut.png"  alt="" class="news-image">
+        <div class="news-info">
+            <p class="news-date">11. Nov. 26</p>
+            <h2 class="news-title">VCM Marathon Lab</h2>
+            <p class="news-summary"><p>Deine Vorbereitung, dein Wissen, deine Community am 19.11. in der Sport Arena Wien. Jetzt anmelden!</p></p>
+        </div>
+        <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="16" cy="16" r="15.5"></circle>
+                <line x1="10" y1="18" x2="16" y2="12"></line>
+                <line x1="16" y1="12" x2="22" y2="18"></line>
+            </g>
+        </svg>
+        </a>
+      </div>
+    
+    <ul>
+    <li class="nav-showall">
+        <a class="link-fx-1 lw7-color-contrast-higher borderless" href="?go=news">
+        <span>Zeige alle News</span>
+        <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="16" cy="16" r="15.5" />
+            <line x1="10" y1="18" x2="16" y2="12" />
+            <line x1="16" y1="12" x2="22" y2="18" />
+            </g>
+        </svg>
+        </a>
+    </li>
+    </ul>
+
+</div>
+
+
+<ul class="mega-nav__sub-items">
+                            <li class="mega-nav__label"><a class="nolinkstyle" href="?go=community">Community</a></li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=news" 
+                                        class="mega-nav__card-title">News</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=newsletter_subscribe" 
+                                        class="mega-nav__card-title">Newsletter</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=app" 
+                                        class="mega-nav__card-title">VCM App</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=mythoshauptallee" 
+                                        class="mega-nav__card-title">Mythos Hauptallee</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=sustainability" 
+                                        class="mega-nav__card-title">Nachhaltigkeit</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=charity" 
+                                        class="mega-nav__card-title">Charity</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=clubofhonour" 
+                                        class="mega-nav__card-title">Club of Honour</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=ambassadors" 
+                                        class="mega-nav__card-title">Ambassadors</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=team" 
+                                        class="mega-nav__card-title">Team & Kontakt</a>
+                                </h3>
+                            </li>
+                            </ul>
+
+                    </div>
+                </div>
+            </li>
+
+            <!-- layout 2 -> multiple lists -->
+            <li class="mega-nav__item js-mega-nav__item">
+                <button class="mega-nav__control js-mega-nav__control">
+                    Weitere Events<i class="mega-nav__arrow-icon" aria-hidden="true">
+                        <svg class="mn8-icon" viewBox="0 0 16 16">
+                            <g class="icon__group" fill="none" stroke="currentColor" stroke-linecap="square"
+                                stroke-miterlimit="10" stroke-width="2">
+                                <path d="M2 2l12 12" />
+                                <path d="M14 2L2 14" />
+                            </g>
+                        </svg>
+                    </i>
+                </button>
+
+                <div class="mega-nav__sub-nav-wrapper">
+                    <div class="mega-nav__sub-nav mega-nav__sub-nav--layout-2">
+
+                        <div class="mega-nav__card mn8-width-100% mn8-max-width-xs mn8-margin-x-auto desktop">
+                            <div class="card-link-wrapper">
+                                <a href="?go=winterruns" 
+                                    class="mn8-block mn8-radius-lg mn8-overflow-hidden card-link">
+                                    <figure class="mn8-media-wrapper-4:3">
+                                        <img class="mn8-block mn8-width-100%" src="/res/img/nuggets/Nugget_800x600_VCMWinterlaufserie.jpg" 
+                                            alt="Image description">
+                                    </figure>
+                                </a>
+                                <h3 class="mn8-text-base">
+                                    <a class="link-fx-1 lw7-color-contrast-higher borderless card-link" href="?go=winterruns">
+                                        <span>VCM Winterlaufserie</span>
+                                        <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                            <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <circle cx="16" cy="16" r="15.5"></circle>
+                                                <line x1="10" y1="18" x2="16" y2="12"></line>
+                                                <line x1="16" y1="12" x2="22" y2="18"></line>
+                                            </g>
+                                        </svg>
+                                    </a>
+                                </h3>
+                            </div>
+                        </div>
+<!--
+                        <div class="mega-nav__card mn8-width-100% mn8-max-width-xs mn8-margin-x-auto desktop">
+                            <div class="card-link-wrapper">
+                                <a href="?go=vcmppartnerruns" 
+                                    class="mn8-block mn8-radius-lg mn8-overflow-hidden card-link">
+                                    <figure class="mn8-media-wrapper-4:3">
+                                        <img class="mn8-block mn8-width-100%" src="/res/img/nuggets/VCMPartnerlaeufe.jpg"  alt="VCM Partnerläufe">
+                                    </figure>
+                                </a>
+                                <h3 class="mn8-text-base">
+                                    <a class="link-fx-1 lw7-color-contrast-higher borderless card-link" href="?go=vcmppartnerruns">
+                                        <span>VCM Partnerläufe</span>
+                                        <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                            <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <circle cx="16" cy="16" r="15.5"></circle>
+                                                <line x1="10" y1="18" x2="16" y2="12"></line>
+                                                <line x1="16" y1="12" x2="22" y2="18"></line>
+                                            </g>
+                                        </svg>
+                                    </a>
+                                </h3>
+                            </div>
+                        </div>
+                    -->
+                        <div class="mega-nav__card mn8-width-100% mn8-max-width-xs mn8-margin-x-auto desktop">
+                            <div class="card-link-wrapper">
+                                <a href="https://woerthersee-marathon.at"  target="_blank"
+                                    class="mn8-block mn8-radius-lg mn8-overflow-hidden card-link">
+                                    <figure class="mn8-media-wrapper-4:3">
+                                        <img class="mn8-block mn8-width-100%" src="res/img/nuggets/hero-bg-2.jpg"  alt="Wörthersee Marathon">
+                                    </figure>
+                                </a>
+                                <h3 class="mn8-text-base">
+                                    <a class="link-fx-1 lw7-color-contrast-higher borderless card-link" href="https://woerthersee-marathon.at"  target="_blank">
+                                        <span>Wörthersee Marathon
+                                        </span>
+                                        <svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true">
+                                            <g fill="none" stroke="currentColor" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <circle cx="16" cy="16" r="15.5"></circle>
+                                                <line x1="10" y1="18" x2="16" y2="12"></line>
+                                                <line x1="16" y1="12" x2="22" y2="18"></line>
+                                            </g>
+                                        </svg>
+                                    </a>
+                                </h3>
+                            </div>
+                        </div>
+
+
+                        <ul class="mega-nav__sub-items">
+                            <li class="mega-nav__label"><a class="nolinkstyle" href="?go=moreevents">Weitere Events</a>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base">
+                                    <a href="?go=welthauptstadt-der-musik" 
+                                        class="mega-nav__card-title">Das Konzert zum
+                                        Marathon
+                                        </a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=moreevents-vcmppartnerruns" 
+                                        class="mega-nav__card-title">VCM Partnerläufe</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=winterruns" 
+                                        class="mega-nav__card-title">VCM Winterlaufserie</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=superhalfs-europa" 
+                                        class="mega-nav__card-title">SuperHalfs Europa</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=viennasportsworld" 
+                                        class="mega-nav__card-title">Vienna Sports World</a>
+                                </h3>
+                            </li>
+                            <li>
+                                <h3 class="mn8-text-base"><a href="?go=afterraceparty" 
+                                        class="mega-nav__card-title">Stiegl After Race Party</a>
+                                </h3>
+                            </li>
+                            </ul>
+
+
+                    </div>
+                </div>
+            </li>
+
+
+            <!-- link -->
+            <li class="mega-nav__item js-mega-nav__item">
+                <button class="mega-nav__control js-mega-nav__control">
+                    Shop
+                    <i class="mega-nav__arrow-icon" aria-hidden="true">
+                        <svg class="mn8-icon" viewBox="0 0 16 16">
+                            <g class="icon__group" fill="none" stroke="currentColor" stroke-linecap="square"
+                                stroke-miterlimit="10" stroke-width="2">
+                                <path d="M2 2l12 12" />
+                                <path d="M14 2L2 14" />
+                            </g>
+                        </svg>
+                    </i>
+                </button>
+
+                <div class="mega-nav__sub-nav-wrapper">
+                    <div class="mega-nav__sub-nav mega-nav__sub-nav--layout-4 shopnav">
+                        <a href="https://shop.vienna-marathon.com/"  class="shopbanner" aria-label="Shop now">
+                            <div class="shopbanner__grid">
+                                <div aria-hidden="true">
+                                    <figure class="shopbanner__figure"
+                                        style="background-image: url('/res/img/ui/shopdemoshirt2025.jpg');background-size:cover;">
+                                    </figure>
+                                </div>
+
+                                <div class="shopbanner__text">
+                                    <h2>Rüste dich für das Rennen!</h2>
+                                    <p class="shopmessage">Shirts, Caps & mehr – Alles,
+                                        was du für deinen Lauf brauchst, findest du in unserem VCM Online Shop!</p>
+
+                                    <p class="shopbanner__link-wrapper">
+                                        <span class="btn vcm-btn-primary blue">VCM Online
+                                            Shop öffnen</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </li>
+            <li class="mega-nav__item js-mega-nav__item">
+                <a href="?go=b2b"  class="mega-nav__control js-mega-nav__control">
+                    B2B
+                </a>
+            </li>
+
+
+            </ul>
+
+            <ul class="mega-nav__items desktop-sm">
+                <!-- icon buttons --desktop -->
+                <li id="menue-right" class="mega-nav__icon-btns mega-nav__icon-btns--desktop d-flex align-items-center">
+
+                    <a class="vcm-header-icons m-1 mega-nav__icon-btn mega-nav__icon-btn--search " href="https://manage.vienna-marathon.com/login/vienna-city-marathon"  target="_blank">
+                        <i class="bi bi-person"></i>
+                    </a>
+
+                    <button class="vcm-header-icons m-1 mega-nav__icon-btn mega-nav__icon-btn--search"
+                        aria-label="Toggle search" aria-controls="mega-nav-search">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+
+                    <!--
+                <button class="vcm-header-icons m-1 mega-nav__icon-btn mega-nav__icon-btn--search"
+                  aria-label="Toggle search" aria-controls="mega-nav-search" data-bs-toggle="modal"
+                  data-bs-target="#infoModal">
+                  <i class="bi bi-search"></i>
+                </button>
+
+                
+                <a href="#"  class="link-light vcm-header-icons m-1" data-bs-toggle="modal"
+                  data-bs-target="#infoModal"><img src="https://vcm0420.nexton.at/v2/img/lang2.svg"  class="link-light" alt="Language Switch"></a>
+                  -->
+
+                    <a href="?go=teilnahmebedingungen&lang=en" 
+                        class="link-light vcm-header-icons m-1 langswitch">EN</a> </li>
+
+                <!-- button -->
+                <!---->
+                <li class="mega-nav__item">
+                    <a href="https://events.vienna-marathon.com/events/c0af0e08b2f9d796d7fd/registration_options" 
+                        class="btn vcm-btn-primary" target="_blank"
+                        onclick="_paq.push(['trackEvent', 'Anmeldung - Topnavigation', 'Button Click', 'CTA-0']);">Hier anmelden</a>
+                </li>
+
+            </ul>
+        </div>
+        </div>
+
+        <!-- search -->
+<div class="mega-nav__search js-mega-nav__search" id="mega-nav-search"> 
+    <div class="container"><!-- mega-nav__search-inner-->
+
+        <div class="row" style="padding-top:10px;">
+            <div class="col-sm-12">
+              <form id="vcmNavSearchForm">
+                <input type="hidden" name="qryLang" value="de">
+                <div class="input-group space-2rem">
+                    <input type="text" name="qry"  class="form-control" placeholder="Suche nach..." aria-label="Suche nach..." aria-describedby="button-addon2" id="navSearchField" value="">
+                    <button type="submit" class="btn btn-outline-secondary" type="button" id="button-addon2"><i class="bi bi-search"></i></button>
+                </div>
+
+                <div class="search-switch">
+                   <div class="searchfilter-title">
+                    Suche in:
+                   </div>
+
+                   <div class="col form-check form-switch">
+                    <input class="form-check-input" type="checkbox"  id="flexSwitchCheckDefault" name="qryIn" value="topology" checked>
+                    <label class="form-check-label" for="flexSwitchCheckDefault">Webseite</label>
+                   </div>
+                   <div class="col form-check form-switch">
+                    <input class="form-check-input" type="checkbox"  id="flexSwitchCheckDefault" name="qryIn" value="database_news" checked>
+                    <label class="form-check-label" for="flexSwitchCheckDefault">News</label>
+                   </div>
+                   <div class="col form-check form-switch">
+                    <input class="form-check-input" type="checkbox"  id="flexSwitchCheckDefault" disabled>
+                    <label class="form-check-label" for="flexSwitchCheckDefault">Publikationen</label>
+                   </div>
+                   <div class="col form-check form-switch">
+                    <input class="form-check-input" type="checkbox"  id="flexSwitchCheckDefault" name="qryIn" value="database_result" checked>
+                    <label class="form-check-label" for="flexSwitchCheckDefault" >Läuferergebnisse</label>
+                   </div>
+                </div>
+                <div class="search-switch space-top-20">
+                   <div class="searchfilter-title">
+                    Sortieren:
+                   </div>
+                   <div class="form-check">
+                      <label class="checkbox form-check-label" for="sortDateRelevance">
+                        <input class="form-check-input searchCk" type="radio" name="sortDate"  id="sortDateRelevance" value="0"  checked >
+                        <div class="checkbox-circle">
+                          <svg viewBox="0 0 52 52" class="checkmark">
+                            <circle fill="none" r="25" cy="26" cx="26" class="checkmark-circle"></circle>
+                            <path d="M16 26l9.2 8.4 17.4-21.4" class="checkmark-kick"></path>
+                          </svg>
+                        </div>
+                        <small>Relevanz</small>
+                      </label>
+                    </div>
+                    <div class="form-check">
+                      <label class="checkbox form-check-label" for="sortDateDatum">
+                        <input class="form-check-input searchCk" type="radio" name="sortDate"  id="sortDateDatum" value="1"  >
+                        <div class="checkbox-circle">
+                          <svg viewBox="0 0 52 52" class="checkmark">
+                            <circle fill="none" r="25" cy="26" cx="26" class="checkmark-circle"></circle>
+                            <path d="M16 26l9.2 8.4 17.4-21.4" class="checkmark-kick"></path>
+                          </svg>
+                        </div>
+                        <small>Datum</small>
+                      </label>
+                    </div>
+
+                </div>
+              </form>
+            </div>
+        </div>
+        
+        
+        <div class="row">
+            <div class="col-sm-12" id="searchResultsSpace">
+                
+            </div>
+            <div class="mn8-margin-top-lg center">
+                    <div class="vcm-hr-white-blue m-3"></div>
+                    
+    <ul class="news-kat-nav nav nav-tabs flex-center">
+        <li role="presentation" id=""><a href="?go=course"  class="mega-nav__quick-link">Strecke</a></li>
+        <li role="presentation" id=""><a href="?go=training"  class="mega-nav__quick-link">Training</a></li>
+        <li role="presentation" id=""><a href="?go=result"  class="mega-nav__quick-link">Ergebnisse</a></li>
+        <li role="presentation" id=""><a href="?go=team"  class="mega-nav__quick-link">Kontakt</a></li>
+    </ul>
+    
+    
+                        
+                        
+                        
+                        
+                </div>
+        </div>
+
+    </div>
+</div> 
+
+
+<script>
+cf.list.push( function() {
+  formCatch({id:"#vcmNavSearchForm", action:"content/frame/topmenu/searchresults.html", target:"#searchResultsSpace", actionUseGet:true});
+  
+  
+    $( "#vcmNavSearchForm" ).submit(function( event ) {
+        event.preventDefault(); 
+        if (cookieConsent.trackingAllowed()) {
+            _paq.push(['trackSiteSearch',
+                    // https://developer.matomo.org/guides/tracking-javascript-guide
+                    // Search keyword searched for
+                    $( "#navSearchField" ).val()
+                    // Search category selected in your search engine. If you do not need this, set to false
+                    //"Organic Food",
+                    // Number of results on the Search results page. Zero indicates a 'No Result Search Keyword'. Set to false if you don't know
+                    //0
+                ]);
+        }
+    });
+   
+   
+});
+
+//   formCatch({id:"#vcmNavSearchFormNext", action:"content/widget/nav/search_modal.epl", target:"#modalVCM_navSearchBtn div.modal-body"});
+  
+
+  
+</script>
+<!-- search -->
+        <!--        <div class="mega-nav__search js-mega-nav__search" id="mega-nav-search">
+          <div class="mega-nav__search-inner">
+            <input class="mn8-form-control mn8-width-100%" type="search" name="megasite-search"  id="megasite-search"
+              placeholder="Search..." aria-label="Search" value="">
+
+            <div class="mn8-margin-top-lg">
+              <p class="mega-nav__label">Quick Links</p>
+
+              <ul>
+                <li><a href="#0"  class="mega-nav__quick-link">Bewerbe</a></li>
+                <li><a href="#0"  class="mega-nav__quick-link">Event Guide</a></li>
+                <li><a href="#0"  class="mega-nav__quick-link">Teilnahmebedingungen</a></li>
+                <li><a href="#0"  class="mega-nav__quick-link">FAQs</a></li>
+                <li><a href="#0"  class="mega-nav__quick-link">Kontakt</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>-->
+
+        </div>
+
+    </nav>
+    <div class="vcm-bg-image-seperator" style="background-image: url('/res/img/ui/VCM-HG_bunt_2.png');"></div>
+</header>
+<div id="overlay"
+    style="display:none; position:fixed; top:0; left:0; right:0; bottom:0; background-color:rgba(0, 0, 0, 0.5); z-index:100;">
+</div>
+
+<!-- Info Modal
+<div class="modal fade" id="infoModal" tabindex="-1" aria-labelledby="infoModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="infoModalLabel">Information</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Diese Funktion befindet sich in Arbeit und ist bald verfügbar.</div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+ --><script defer>
+            cf.list.push( function() {
+                const editableDivs = document.querySelectorAll('.vcmeditable');
+                if(editableDivs.length == 0) {
+                    $("#inVcmEditShowOption").hide();
+                }
+            });
+        </script>
+    <!-- HERO -->
+  <div class="vcm-hero-30 vcm-bg-image vcm-fx-rounded-bottom" 
+    style="background-image: url('/res/img/hero/Teilnahmebedingungen.jpg');background-position: 50% 50%;"/>
+	    <div class="custom-shape-divider-bottom-1683114044">
+	    <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+	        <path d="M0,0V6c0,21.6,291,111.46,741,110.26,445.39,3.6,459-88.3,459-110.26V0Z" class="shape-fill"></path>
+	    </svg>
+	</div>
+  </div>
+
+
+  <!-- HOMEPAGE CONTAINER -->
+  <main class="container">
+
+    <!-- Breadcrumb Start -->
+	<ul class="breadcrumb">
+		<li><a href="?go=welcome"><i class="bi bi-house-door-fill"></i></a></li>
+		<li><i class="bi bi-chevron-right"></i><a href="?go=teilnahmebedingungen">Teilnahmebedingungen</a></li>
+        
+        </ul>
+    <!-- Breadcrumb End -->
+ 
+    <div data-editor="InlineEditor" id="_noid">
+            
+            
+            <!-- le al 160625 -->
+<div class="row" id="teilnahmebedingungen">
+    <div class="col-12 col-md-12 col-lg-12 col-xl-12">
+        <div class="vcmeditable" style=""><h1 class="">Teilnahmebedingungen</h1></div>
+        <div class="vcm-hr-white-blue-ltr space-bottom-2rem">&nbsp;</div>
+        <div class="vcmeditable" style=""><!------ Link Box START ------><div class="card flex-md-row boxshadow"><div class="col p-4 d-flex flex-column position-static"><span>Teilnahmebedingungen | Vienna City Marathon</span></div><p class="card-link"><a class="link-fx-1 lw7-color-contrast-higher" href="https://www.vienna-marathon.com/var/upload/public/2027/VCM_Allgemeine_Teilnahmebedingungen_2026_DE.pdf"><span>Download</span>&nbsp;<svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="15.5"></circle><line x1="10" y1="18" x2="16" y2="12"></line><line x1="16" y1="12" x2="22" y2="18"></line></g></svg>&nbsp;</a></p></div><!------ Link Box START ------><!------ Link Box ENDE ------><div class="card flex-md-row boxshadow"><div class="col p-4 d-flex flex-column position-static"><span>Teilnahmebedingungen | VCM Marketing Event Service&nbsp;</span></div><p class="card-link"><a class="link-fx-1 lw7-color-contrast-higher" href="https://www.vienna-marathon.com/var/upload/public/2027/VCM_Allgemeine_Teilnahmebedingungen_2026_DE.pdf"><span>Download</span>&nbsp;<svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="15.5"></circle><line x1="10" y1="18" x2="16" y2="12"></line><line x1="16" y1="12" x2="22" y2="18"></line></g></svg>&nbsp;</a></p></div><!------ Link Box START ------><!------ Link Box START ------><div class="card flex-md-row boxshadow"><div class="col p-4 d-flex flex-column position-static"><span>Teilnahmebedingungen | VCM Winterlaufserie</span></div><p class="card-link"><a class="link-fx-1 lw7-color-contrast-higher" href="https://www.vienna-marathon.com/var/upload/public/2025/Teilnahmebedingungen_Winterlaufserie_202526.pdf"><span>Download</span>&nbsp;<svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="15.5"></circle><line x1="10" y1="18" x2="16" y2="12"></line><line x1="16" y1="12" x2="22" y2="18"></line></g></svg>&nbsp;</a></p></div><!------ Link Box START ------><!------ Link Box ENDE ------><!-- 
+<div class="card flex-md-row boxshadow">
+                    
+                
+            
+        
+    <div class="col p-4 d-flex flex-column position-static">
+                                        <span>Teilnahmebedingungen und Datenschutz | INEOS </span><a style="color:currentcolor;text-decoration-color:rgba(114, 128, 141, 0.38);" href="x-apple-data-detectors://0"      dir="ltr" x-apple-data-detectors="true" x-apple-data-detectors-type="calendar-event" x-apple-data-detectors-result="0"><span>1:59</span></a><span> Pace Challenge</span>
+                                    
+                            
+                    
+            
+    </div>
+                    
+                
+            
+        
+    <p class="card-link">
+                                        <a class="link-fx-1 lw7-color-contrast-higher" href="https://www.vienna-marathon.com/var/pool/agb/Teilnahmebedingungen_und_Datenschutz_INEOS_159_Pace_Challenge.pdf"><span>Download</span>&nbsp;<svg class="lw7-icon" viewbox="0 0 32 32" aria-hidden="true"> <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="15.5"></circle><line x1="10" y1="18" x2="16" y2="12"></line><line x1="16" y1="12" x2="22" y2="18"></line></g></svg>&nbsp;</a>
+                                    
+                            
+                    
+            
+    </p>
+</div>
+ --><!------ Link Box ENDE ------><!------ Link Box START ------><div class="card flex-md-row boxshadow"><div class="col p-4 d-flex flex-column position-static"><span>Wettkampfregeln für internationale Topathleten und ÖLV Kaderathleten | Vienna City Marathon</span></div><p class="card-link"><a class="link-fx-1 lw7-color-contrast-higher" href="https://www.vienna-marathon.com/var/upload/public/2026/Wettkampfregeln_Elite_D_2026-v2.pdf"><span>Download</span>&nbsp;<svg class="lw7-icon" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="15.5"></circle><line x1="10" y1="18" x2="16" y2="12"></line><line x1="16" y1="12" x2="22" y2="18"></line></g></svg>&nbsp;</a></p></div><!------ Link Box ENDE ------></div>
+    </div>
+</div></div>
+    </main>
+  
+  <!-- le al 130625-->
+
+<!-- FOOTER CONTAINER -->
+<footer class="space-top-50">
+    <!--<h2 class="text-center container">Partner & Sponsoren des VCM</h2>-->
+    <div class="vcm-hr-white-blue space-top-50"></div>
+    <div id="vcm-footer-logos" class="carousel text-light text-center">
+        <div>
+            <!-- First set of images -->
+            <a href="https://www.sparkasse.at/erstebank/privatkunden"  target="_blank"><img src="/res/img/sponsoren/erstebank.jpg"  alt="Logo Erste Bank"></a>
+            <a href="https://www.wienenergie.at/"  target="_blank"><img src="/res/img/sponsoren/wienenergie.jpg"  alt="Logo "></a>
+            <a href="https://www.wienerstaedtische.at/"  target="_blank"><img src="/res/img/sponsoren/WienerStaedtische.png"  alt="Logo Wiener Städtische"></a>
+            <a href="https://www.coca-cola.com/at/de"  target="_blank"><img src="/res/img/sponsoren/CocaCola.png"  alt="Logo Coca Cola"></a>
+            <a href="https://www.eduscho.at/"  target="_blank"><img src="/res/img/sponsoren/tchibo.jpg"  alt="Logo Tchibo"></a>
+            <a href="https://www.denzel.at/neuwagen/bmw"  target="_blank"><img src="/res/img/sponsoren/bmw-denzel.jpg"  alt="Logo BMW"></a>
+            <a href="https://www.adidas.at/running-schuhe"  target="_blank"><img src="/res/img/sponsoren/Adidas.png"  alt="Logo adidas"></a>
+            <a href="https://opecfund.org/"  target="_blank"><img src="/res/img/sponsoren/OpecFund.png"  alt="Logo opec"></a>
+            <a href="https://www.sanlucar.com/"  target="_blank"><img src="/res/img/sponsoren/SanLucar.png"  alt="Logo San Lucar"></a>
+            <a href="https://www.stiegl.at/"  target="_blank"><img src="/res/img/sponsoren/Stiegl.jpg"  alt="Logo Stiegl"></a>
+            <a href="https://www.coca-cola.com/at/de/brands/powerade"  target="_blank"><img src="/res/img/sponsoren/10Powerade.png"  alt="Logo Powerade"></a>
+
+            <a href="https://www.coca-cola.com/at/de/brands/romerquelle"  target="_blank"><img src="/res/img/sponsoren/Roemerquelle.png"  alt="Logo Römerquelle"></a>
+            <a href="https://www.wien.gv.at/"  target="_blank"><img src="/res/img/sponsoren/StadtWien.png"  alt="Logo Stadt Wien"></a>
+            <a href="https://www.wien.gv.at/kontakt/ma48"  target="_blank"><img src="/res/img/sponsoren/logoMA48.png"  alt="Logo MA48"></a>
+            <a href="https://www.wien.info/de"  target="_blank"><img src="/res/img/sponsoren/Vienna.png"  alt="Logo Wien Tourismus"></a>
+            <a href="https://orf.at/"  target="_blank"><img src="/res/img/sponsoren/ORF.png"  alt="Logo ORF"></a>
+
+            <a href="https://www.krone.at/"  target="_blank"><img src="/res/img/sponsoren/KronenZeitung.png"  alt="Logo Krone"></a>
+            <a href="https://www.oeamtc.at/"  target="_blank"><img src="/res/img/sponsoren/OEAMTC.png"  alt="Logo ÖAMTC"></a>
+            <a href="https://www.muellertransporte.at/"  target="_blank"><img src="/res/img/sponsoren/Mueller.png"  alt="Logo Müller"></a>
+            <a href="https://www.infoscreen.at/"  target="_blank"><img src="/res/img/sponsoren/Infoscreen.png"  alt="Logo Infoscreen"></a>
+            <a href="https://www.roteskreuz.at/"  target="_blank"><img src="/res/img/sponsoren/23RotesKreuz.png"  alt="Logo Rotes Kreuz"></a>
+            <!-- Second set of images (duplicate of the first set) -->
+            <a href="https://www.sparkasse.at/erstebank/privatkunden"  target="_blank"><img src="/res/img/sponsoren/erstebank.jpg"  alt="Logo Erste Bank"></a>
+            <a href="https://www.wienenergie.at/"  target="_blank"><img src="/res/img/sponsoren/wienenergie.jpg"  alt="Logo "></a>
+            <a href="https://www.wienerstaedtische.at/"  target="_blank"><img src="/res/img/sponsoren/WienerStaedtische.png"  alt="Logo Wiener Städtische"></a>
+            <a href="https://www.coca-cola.com/at/de"  target="_blank"><img src="/res/img/sponsoren/CocaCola.png"  alt="Logo Coca Cola"></a>
+            <a href="https://www.eduscho.at/"  target="_blank"><img src="/res/img/sponsoren/tchibo.jpg"  alt="Logo Tchibo"></a>
+            <a href="https://www.denzel.at/neuwagen/bmw"  target="_blank"><img src="/res/img/sponsoren/bmw-denzel.jpg"  alt="Logo BMW"></a>
+            <a href="https://www.adidas.at/running-schuhe"  target="_blank"><img src="/res/img/sponsoren/Adidas.png"  alt="Logo adidas"></a>
+            <a href="https://opecfund.org/"  target="_blank"><img src="/res/img/sponsoren/OpecFund.png"  alt="Logo opec"></a>
+            <a href="https://www.sanlucar.com/"  target="_blank"><img src="/res/img/sponsoren/SanLucar.png"  alt="Logo San Lucar"></a>
+            <a href="https://www.stiegl.at/"  target="_blank"><img src="/res/img/sponsoren/Stiegl.jpg"  alt="Logo Stiegl"></a>
+            <a href="https://www.coca-cola.com/at/de/brands/powerade"  target="_blank"><img src="/res/img/sponsoren/10Powerade.png"  alt="Logo Powerade"></a>
+
+            <a href="https://www.coca-cola.com/at/de/brands/romerquelle"  target="_blank"><img src="/res/img/sponsoren/Roemerquelle.png"  alt="Logo Römerquelle"></a>
+            <a href="https://www.wien.gv.at/"  target="_blank"><img src="/res/img/sponsoren/StadtWien.png"  alt="Logo Stadt Wien"></a>
+            <a href="https://www.wien.gv.at/kontakt/ma48"  target="_blank"><img src="/res/img/sponsoren/logoMA48.png"  alt="Logo MA48"></a>
+            <a href="https://www.wien.info/de"  target="_blank"><img src="/res/img/sponsoren/Vienna.png"  alt="Logo Wien Tourismus"></a>
+            <a href="https://orf.at/"  target="_blank"><img src="/res/img/sponsoren/ORF.png"  alt="Logo ORF"></a>
+            <a href="https://www.krone.at/"  target="_blank"><img src="/res/img/sponsoren/KronenZeitung.png"  alt="Logo Krone"></a>
+            <a href="https://www.oeamtc.at/"  target="_blank"><img src="/res/img/sponsoren/OEAMTC.png"  alt="Logo ÖAMTC"></a>
+            <a href="https://www.muellertransporte.at/"  target="_blank"><img src="/res/img/sponsoren/Mueller.png"  alt="Logo Müller"></a>
+            <a href="https://www.infoscreen.at/"  target="_blank"><img src="/res/img/sponsoren/Infoscreen.png"  alt="Logo Infoscreen"></a>
+            <a href="https://www.roteskreuz.at/"  target="_blank"><img src="/res/img/sponsoren/23RotesKreuz.png"  alt="Logo Rotes Kreuz"></a>
+        </div>
+    </div>
+
+    <div id="vcm-footer-nav" class="container-fluid vcm-bg-blue text-light py-5 text-center ">
+        <ul class="nav justify-content-center my-3">
+            <li class="nav-item">
+                <a href="https://www.vienna-marathon.com/"><img src="/res/img/ui/VCM_Logo.png"  class="mx-auto d-block" alt="Logo VCM" id="logo"></a>
+            </li>
+        </ul>
+        <ul class="nav justify-content-center my-3 fs-1">
+            <li class="nav-item"><a class="nav-link link-light" href="https://www.instagram.com/vienna_city_marathon"  target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="39" height="39" viewBox="0 0 16 16"><path fill="white" d="M8 5.67C6.71 5.67 5.67 6.72 5.67 8S6.72 10.33 8 10.33S10.33 9.28 10.33 8S9.28 5.67 8 5.67ZM15 8c0-.97 0-1.92-.05-2.89c-.05-1.12-.31-2.12-1.13-2.93c-.82-.82-1.81-1.08-2.93-1.13C9.92 1 8.97 1 8 1s-1.92 0-2.89.05c-1.12.05-2.12.31-2.93 1.13C1.36 3 1.1 3.99 1.05 5.11C1 6.08 1 7.03 1 8s0 1.92.05 2.89c.05 1.12.31 2.12 1.13 2.93c.82.82 1.81 1.08 2.93 1.13C6.08 15 7.03 15 8 15s1.92 0 2.89-.05c1.12-.05 2.12-.31 2.93-1.13c.82-.82 1.08-1.81 1.13-2.93c.06-.96.05-1.92.05-2.89Zm-7 3.59c-1.99 0-3.59-1.6-3.59-3.59S6.01 4.41 8 4.41s3.59 1.6 3.59 3.59s-1.6 3.59-3.59 3.59Zm3.74-6.49c-.46 0-.84-.37-.84-.84s.37-.84.84-.84s.84.37.84.84a.8.8 0 0 1-.24.59a.8.8 0 0 1-.59.24Z"/></svg></a></li>
+            <li class="nav-item"><a class="nav-link link-light" href="https://www.facebook.com/vienna.city.marathon"  target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 16 16"><path fill="white" d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131c.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/></svg></a></li>
+            <li class="nav-item"><a class="nav-link link-light" href="https://www.youtube.com/channel/UCceU4F1W2qQGdcKaMe-FyCA"  target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="39" height="39" viewBox="0 0 24 24"><path fill="white" fill-rule="evenodd" d="M9.522 15.553V8.81l6.484 3.383l-6.484 3.36ZM23.76 7.641s-.235-1.654-.954-2.382c-.913-.956-1.936-.96-2.405-1.016C17.043 4 12.005 4 12.005 4h-.01s-5.038 0-8.396.243c-.47.055-1.492.06-2.406 1.016C.474 5.987.24 7.641.24 7.641S0 9.584 0 11.525v1.822c0 1.942.24 3.884.24 3.884s.234 1.653.953 2.382c.914.956 2.113.926 2.647 1.026c1.92.184 8.16.241 8.16.241s5.043-.007 8.401-.25c.47-.056 1.492-.061 2.405-1.017c.72-.729.954-2.382.954-2.382s.24-1.942.24-3.885v-1.82c0-1.942-.24-3.885-.24-3.885Z"/></svg></a></li>
+        </ul>
+
+        <div class="container">
+            <div class="vcm-hr-blue-white "></div>
+            <ul class="nav justify-content-center my-3">
+                <li class="nav-item"><a class="nav-link link-light" href="?go=newsletter_subscribe">Newsletter</a></li>
+                <li class="nav-item"><a class="nav-link link-light" href="?go=b2b">B2B</a></li>
+                <li class="nav-item"><a class="nav-link link-light" href="?go=media">Media</a></li>
+                <li class="nav-item"><a class="nav-link link-light" href="?go=team">Kontakt</a></li>
+                <li class="nav-item"><a class="nav-link link-light" href="?go=jobs">Jobs</a></li>
+                <li class="nav-item"><a class="nav-link link-light" href="?go=impressum">Impressum</a></li>
+                <li class="nav-item"><a class="nav-link link-light" href="?go=teilnahmebedingungen">                  Teilnahmebedingungen</a></li>
+                <li class="nav-item"><a class="nav-link link-light" href="https://www.vienna-marathon.com/var/pool/downloadinfo/Platzordnung.pdf">Platzordnung</a></li>
+                <li class="nav-item"><a class="nav-link link-light" href="?go=datenschutz">Datenschutz</a></li>
+                <li class="nav-item"><a class="nav-link link-light" href="#"  onclick="cookieConsent.reset();">Cookie settings</a></li>
+            </ul>
+            <div class="vcm-hr-blue-white space-bottom-2rem"></div>
+            <a href="https://www.vcm-group.at/"  target="_blank"><img src="/res/img/ui/vcmgroup-logo.svg"  class="mx-auto d-block" alt="Logo VCM Group" id="logo2"></a>
+        </div>
+    </div>
+
+    <!--
+    <pre>
+      </pre>
+-->
+</footer>
+
+
+
+<script src="/res/thirdparty/2023/bootstrap5/js/bootstrap.bundle.min.js"></script>
+<script src="/res/thirdparty/2023/jquery/jquery-3.7.1.min.js"></script>
+<script src="/res/js/web_main.js" defer></script>
+<script src="/res/js/web_modal.js" defer></script>
+<script src="/res/js/web_form.js" defer></script>
+
+<script src="/res/js/_diagonal-movement.js"></script>
+<script src="/res/js/_dropdown.js"></script>
+<script src="/res/js/_mega-site-navigation.js"></script>
+<script src="/res/js/_tabs.js"></script>
+<script src="/res/js/_logocarousel.js"></script>
+<script src="/res/js/_filter-navigation.js"></script>
+<script src="/res/js/_filter.js"></script>
+<script src="/res/js/_vcm.js"></script>
+<script src="/res/js/_heroimageconfig.js"></script>
+
+<script async src="//www.vienna-marathon.com/ads/www/delivery/asyncjs.php"></script>
+</body>
+
+</html>

@@ -6,32 +6,33 @@
   "date": "2027-02-21",
   "date_start": "2027-02-21",
   "date_end": "2027-02-21",
-  "description": "A Meia Maratona de Nápoles 2027 (Napoli City Half Marathon) realiza-se no domingo, 21 de fevereiro de 2027, com partida e meta na emblemática Mostra d’Oltremare, em Nápoles, Itália. Distinguida com o selo World Athletics Heritage e Road Race Label, a prova é organizada pela Napoli Running ASD e reúne mais de 7.000 participantes de todo o mundo num percurso panorâmico.\n\nO traçado de 21,097 km é homologado e reconhecido internacionalmente pela sua extrema rapidez, percorrendo a orla marítima do Golfo de Nápoles, Castel dell’Ovo, Piazza del Plebiscito e as imponentes vistas sobre o Vesúvio e a ilha de Capri. Em paralelo, realiza-se a prova solidária e estafeta de 5 km para famílias e atletas em iniciação.\n\nA organização assegura cronometragem eletrónica com chip oficial, abastecimentos certificados a cada 5 km, t-shirt técnica oficial, medalha comemorativa de finalista e transporte público gratuito para os atletas inscritos no dia da competição.",
+  "description": "A Meia Maratona de Nápoles 2027 (Coelmo Napoli City Half Marathon) realiza-se no domingo, 21 de fevereiro de 2027, com partida e meta na emblemática Mostra d’Oltremare, em Nápoles, Itália. Em 2027, a prova abre oficialmente a temporada inaugural da nova série internacional SuperHalfs EUROPA, reunindo até 12.000 participantes num dos percursos de 21,1 km mais rápidos de Itália.\n\nO traçado homologado de 21,0975 km combina vistas panorâmicas sobre o Mediterrâneo, o Golfo de Nápoles, o Castel dell’Ovo, a Piazza del Plebiscito e o vulcão Vesúvio. A sua velocidade está comprovada nos recordes oficiais: 59:01 no setor masculino (recorde nacional italiano de Yeman Crippa em 2026) e 1:06:47 no feminino (Violah Cheptoo, 2020). Em paralelo, decorre a estafeta/caminhada solidária de 5 km.\n\nOrganizada pela Napoli Running ASD com selo World Athletics Road Race Label, a prova assegura cronometragem eletrónica com chip, tempo limite de 3h00, abastecimentos a cada 5 km, t-shirt técnica, medalha de finalista, transporte público gratuito no dia da corrida e carimbo digital oficial no SuperPassport SuperHalfs EUROPA. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
   "faq": [
     {
       "question": "Quando e onde se realiza a Meia Maratona de Nápoles 2027?",
       "answer": "A prova realiza-se no domingo, 21 de fevereiro de 2027, com partida e chegada na Mostra d’Oltremare (Viale J.F. Kennedy), em Nápoles, Itália."
     },
     {
-      "question": "Quais são as distâncias disponíveis no evento?",
-      "answer": "O evento dispõe da Meia Maratona oficial de 21,097 km homologada e da Staffetta / Caminhada solidária de 5 km."
+      "question": "A Meia Maratona de Nápoles 2027 faz parte das SuperHalfs EUROPA?",
+      "answer": "Sim. A Coelmo Napoli City Half Marathon é a primeira etapa do calendário inaugural da série SuperHalfs EUROPA em 2027 (que inclui também Varsóvia, Belgrado, Viena, Riga e Estocolmo). Basta associar o número do teu SuperPassport à inscrição."
     },
     {
       "question": "Como é o percurso da Napoli City Half Marathon?",
-      "answer": "É um percurso costeiro de uma só volta, totalmente plano e muito veloz, com passagem panorâmica pelo centro histórico napolitano e beira-mar."
+      "answer": "É um percurso costeiro de volta única, praticamente plano e muito rápido (palco do recorde de Itália de 59:01 por Yeman Crippa em 2026), passando pelo Lungomare, Castel dell’Ovo e centro histórico de Nápoles."
     },
     {
-      "question": "Onde posso realizar a inscrição oficial?",
-      "answer": "As inscrições oficiais decorrem online no portal oficial da organização em https://www.napolirunning.com/."
+      "question": "Qual é o tempo limite para concluir os 21,1 km?",
+      "answer": "O tempo limite oficial estabelecido pela Napoli Running ASD é de 3 horas para a distância de Meia Maratona."
     },
     {
-      "question": "Qual é o tempo limite para completar a prova?",
-      "answer": "O tempo limite estabelecido pela organização é de 3 horas para a distância de 21,097 km."
+      "question": "Onde posso efetuar a inscrição oficial?",
+      "answer": "As inscrições oficiais decorrem online no site da organização em napolirunning.com/cnchm/?lang=en."
     }
   ],
-  "short_description": "A Meia Maratona de Nápoles realiza-se a 21 de fevereiro de 2027 em Itália. Percurso rápido de 21 km junto ao Golfo de Nápoles. Garante já o teu dorsal oficial!",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-de-napoles.webp",
+  "short_description": "A Meia Maratona de Nápoles 2027 realiza-se a 21 de fevereiro em Itália (SuperHalfs EUROPA). Percurso rápido de 21,1 km junto ao Golfo. Garante o teu dorsal!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-de-napoles-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-meia-maratona-de-napoles-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-meia-maratona-de-napoles.webp"
   ],
   "categories": [
@@ -44,47 +45,54 @@
     "corrida",
     "meiamaratona"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
+  "circuits": [
+    "super-halfs"
+  ],
+  "circuit_slugs": [
+    "superhalfs"
+  ],
   "organizer": "Napoli Running ASD",
   "organizer_slugs": [],
   "location": {
-    "name": "Nápoles, Itália",
-    "street_address": "Nápoles",
-    "locality": "Itália",
+    "name": "Mostra d'Oltremare, Nápoles, Itália",
+    "street_address": "Mostra d'Oltremare",
+    "locality": "Nápoles",
     "region": "Itália",
     "country": "IT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Praticamente plano com vista sobre o Golfo de Nápoles",
+  "surface_type": "Asfalto rápido e plano à beira-mar",
   "logistics_support": null,
   "event_url": null,
-  "registration_url": "https://www.napolirunning.com/?lang=en",
+  "registration_url": "https://www.napolirunning.com/cnchm/?lang=en",
   "results_url": null,
-  "regulations_url": "https://www.napolirunning.com/?lang=en",
-  "modified_at": "2026-11-11T07:46:24+00:00",
+  "regulations_url": "https://www.napolirunning.com/cnchm/?lang=en",
+  "modified_at": "2026-11-24T21:15:43+00:00",
   "subevents": [
     {
-      "name": "Napoli City Half Marathon 21 km",
+      "name": "Coelmo Napoli City Half Marathon (SuperHalfs EUROPA) (21,0975 km)",
       "date": "2027-02-21",
       "time": "08:30",
       "pricing": [
         {
           "name": null,
-          "price": "35.00 €",
+          "price": "35,00 €",
           "until": null,
           "after": null
         }
+      ],
+      "schedule_notes": [
+        "⏱️ Limite: 3h00"
       ]
     },
     {
-      "name": "Staffetta / Caminhada 5 km",
+      "name": "Estafeta / Caminhada Solidária 5 km",
       "date": "2027-02-21",
       "time": "09:00",
       "pricing": [
         {
           "name": null,
-          "price": "15.00 €",
+          "price": "15,00 €",
           "until": null,
           "after": null
         }
@@ -92,7 +100,7 @@
     }
   ],
   "coordinates": {
-    "latitude": 40.8517983,
-    "longitude": 14.26812
+    "latitude": 40.8244867,
+    "longitude": 14.1915723
   }
 }

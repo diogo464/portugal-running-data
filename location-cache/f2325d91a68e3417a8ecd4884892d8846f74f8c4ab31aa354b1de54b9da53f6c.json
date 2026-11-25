@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ponte poniatowski (partida), varsóvia, polónia, pl",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Poniatowskiego",
+            "short_name": "Poniatowskiego",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Warszawa",
+            "short_name": "Warszawa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Powiat Warszawa",
+            "short_name": "Powiat Warszawa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Województwo mazowieckie",
+            "short_name": "Województwo mazowieckie",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Polônia",
+            "short_name": "PL",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "05-090",
+            "short_name": "05-090",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Poniatowskiego, 05-090 Warszawa, Polônia",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 52.13471890000002,
+              "lng": 20.9043743
+            },
+            "southwest": {
+              "lat": 52.12297859999997,
+              "lng": 20.9019947
+            }
+          },
+          "location": {
+            "lat": 52.1286867,
+            "lng": 20.9034387
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 52.13471890000002,
+              "lng": 20.90453348029151
+            },
+            "southwest": {
+              "lat": 52.12297859999997,
+              "lng": 20.90183551970851
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "EidQb25pYXRvd3NraWVnbywgMDUtMDkwIFdhcnN6YXdhLCBQb2xhbmQiLiosChQKEglNGbAW_DMZRxH--uLS39vBgBIUChIJAZ-GmmbMHkcR_NPqiCq-8HI",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

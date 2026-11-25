@@ -1,17 +1,39 @@
 {
-  "id": 47014,
+  "id": 75759,
   "slug": "cesar-trail",
   "url": "https://www.portugalrunning.com/eventos/cesar-trail/",
-  "title": "Cesar Trail 2026",
-  "date": "2026-02-15",
-  "date_start": "2026-02-15",
-  "date_end": null,
-  "description": "A Villa Cesari, é o organizador do III CESAR TRAIL em parceria com o Município de Oliveira de Azeméis.. A corrida e a caminhada terão partida e chegada na casa Gastronomia, em Cesar, percorrendo trilhos e caminhos dos concelhos de Cesar, Fajões, Macieira de Sarnes e Nogueira do Cravo.",
-  "faq": [],
-  "short_description": "Guia completo da Cesar Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2025/12/banner-cesar-trail-2026-min.jpg",
+  "title": "Cesar Trail 2027",
+  "date": "2027-02-21",
+  "date_start": "2027-02-21",
+  "date_end": "2027-02-21",
+  "description": "O Cesar Trail 2027 (4ª edição) realiza-se no dia 21 de fevereiro de 2027 (domingo), com partida e chegada na Casa da Gastronomia, em Cesar, Oliveira de Azeméis (distrito de Aveiro), às 09:30.\n\nO programa inclui o Cesar Trail de 16 km (competitivo, para maiores de 18 anos) e uma Caminhada de 8 km sem caráter competitivo. Os percursos decorrem quase na totalidade por trilhos e caminhos naturais, atravessando várias linhas de água e rios, com tempo limite de 4 horas e barreira intermédia às 11:30 (km 8).\n\nOrganizado pela Villa Cesari em parceria com a Junta de Freguesia de Cesar e o Município de Oliveira de Azeméis, o evento assegura t-shirt técnica, reforço alimentar, seguro desportivo, abastecimentos (sem copos descartáveis) e medalha finisher no trail competitivo. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando, a que horas e onde parte o Cesar Trail 2027?",
+      "answer": "O Cesar Trail 2027 realiza-se no domingo, 21 de fevereiro de 2027, com partida simultânea às 09:30 para o Trail de 16 km e para a Caminhada de 8 km, na Casa da Gastronomia, em Cesar (Oliveira de Azeméis). O controlo zero abre às 09:15."
+    },
+    {
+      "question": "Qual o horário do secretariado para levantamento do dorsal?",
+      "answer": "O secretariado funciona no sábado, 20 de fevereiro, das 15:00 às 17:00, e no domingo, 21 de fevereiro, das 08:00 às 09:00. Deves levar documento de identificação, comprovativo de pagamento e alfinetes para o dorsal."
+    },
+    {
+      "question": "Quais são os preços e prazos de inscrição do Cesar Trail 2027?",
+      "answer": "O Cesar Trail (16 km) custa 12,00 € até 7 de fevereiro de 2027 e 15,00 € de 8 a 17 de fevereiro (23:59). A Caminhada (8 km) tem o valor único de 8,00 € até 17 de fevereiro de 2027."
+    },
+    {
+      "question": "Que material obrigatório é exigido no Cesar Trail 16 km?",
+      "answer": "Na prova competitiva de 16 km é obrigatório transportar dorsal visível, manta térmica, telemóvel com carga completa e apito (penalização de 30 minutos por item em falta). Não são fornecidos copos descartáveis nos abastecimentos, pelo que deves levar recipiente próprio."
+    },
+    {
+      "question": "Qual é o tempo limite (cut-off) e o que inclui a inscrição?",
+      "answer": "O tempo limite é de 4 horas (encerramento às 13:30), com barreira intermédia no Trail 16 km ao km 8 às 11:30. A inscrição inclui t-shirt técnica, seguro desportivo, abastecimentos e reforço alimentar; no Trail 16 km inclui ainda chip eletrónico, medalha finisher e banhos."
+    }
+  ],
+  "short_description": "O Cesar Trail 2027 realiza-se a 21 de fevereiro em Cesar, Oliveira de Azeméis (16 km e Caminhada 8 km). Consulta horários, preços, regulamento e inscreve-te!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-cesar-trail-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2025/12/banner-cesar-trail-2026-min.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-cesar-trail-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-cesar-trail.webp"
   ],
   "categories": [
     "trail",
@@ -24,23 +46,59 @@
   ],
   "circuits": [],
   "circuit_slugs": [],
-  "organizer": null,
+  "organizer": "Villa Cesari (com Junta de Freguesia de Cesar e Município de Oliveira de Azeméis)",
   "organizer_slugs": [],
   "location": {
-    "name": "Cesar, Oliveira de Azeméis",
-    "street_address": "Cesar, Oliveira de Azeméis"
+    "name": "Casa da Gastronomia, Cesar, Oliveira de Azeméis",
+    "street_address": "Casa da Gastronomia",
+    "locality": "Oliveira de Azeméis",
+    "region": "Aveiro",
+    "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Acidentado com trilhos técnicos e passagens ribeirinhas",
+  "surface_type": "Trilhos florestais, caminhos rurais e travessias de linhas de água",
   "logistics_support": null,
-  "event_url": "https://lap2go.com/pt/event/cesar-trail-2026",
-  "registration_url": null,
-  "results_url": "https://lap2go.com/pt/event/cesar-trail-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:56:16+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://lap2go.com/pt/event/cesar-trail-2027",
+  "results_url": null,
+  "regulations_url": "https://s3.lap2go.com/events/2027/cesar-trail/Regulamento-cesar-trail-2027-min.pdf",
+  "modified_at": "2026-11-24T05:29:18+00:00",
+  "subevents": [
+    {
+      "name": "Cesar Trail (16 km)",
+      "date": "2027-02-21",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (até 7 fev 2027)",
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (8 a 17 fev 2027)",
+          "price": "15,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada (8 km)",
+      "date": "2027-02-21",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Fase Única (até 17 fev 2027)",
+          "price": "8,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
-    "latitude": 40.917926,
-    "longitude": -8.4385884
+    "latitude": 40.9134862,
+    "longitude": -8.4455426
   }
 }

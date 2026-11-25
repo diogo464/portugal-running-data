@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "request": {
+    "address": "parque temático black pig, santo andré, santiago do cacém, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "herdade do sobral, 7500-011 aldeia de",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Santo André",
+            "short_name": "Santo André",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santiago do Cacém",
+            "short_name": "Santiago do Cacém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7500-011",
+            "short_name": "7500-011",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "herdade do sobral, 7500-011 aldeia de, 7500-011, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.050062,
+            "lng": -8.7422004
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.05122293029149,
+              "lng": -8.7408705197085
+            },
+            "southwest": {
+              "lat": 38.0485249697085,
+              "lng": -8.743568480291502
+            }
+          }
+        },
+        "place_id": "ChIJcZa8xH3HGw0RMRn0SBhhoEU",
+        "plus_code": {
+          "compound_code": "3725+24 Santa Cruz, Portugal",
+          "global_code": "8CCH3725+24"
+        },
+        "types": [
+          "amusement_park",
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

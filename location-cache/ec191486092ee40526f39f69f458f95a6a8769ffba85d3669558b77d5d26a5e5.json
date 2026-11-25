@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ponte erasmus / coolsingel, roterdão, países baixos, nl",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Coolsingel",
+            "short_name": "Coolsingel",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Rotterdam",
+            "short_name": "Rotterdam",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rotterdam",
+            "short_name": "Rotterdam",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Zuid-Holland",
+            "short_name": "ZH",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Países Baixos",
+            "short_name": "NL",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Coolsingel, Rotterdam, Países Baixos",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 51.9242808,
+              "lng": 4.4816606
+            },
+            "southwest": {
+              "lat": 51.91752870000001,
+              "lng": 4.4776695
+            }
+          },
+          "location": {
+            "lat": 51.9209209,
+            "lng": 4.4797361
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 51.9242808,
+              "lng": 4.4816606
+            },
+            "southwest": {
+              "lat": 51.91752870000001,
+              "lng": 4.4776695
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJV4Pcy1gzxEcRACBodJyTzbw",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Erasmusbrug",
+            "short_name": "Erasmusbrug",
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "tourist_attraction"
+            ]
+          },
+          {
+            "long_name": "Erasmusbrug",
+            "short_name": "Erasmusbrug",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Rotterdam",
+            "short_name": "Rotterdam",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Rotterdam",
+            "short_name": "Rotterdam",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Zuid-Holland",
+            "short_name": "ZH",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Países Baixos",
+            "short_name": "NL",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3011 BN",
+            "short_name": "3011 BN",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Erasmusbrug, Erasmusbrug, 3011 BN Rotterdam, Países Baixos",
+        "geometry": {
+          "location": {
+            "lat": 51.909004,
+            "lng": 4.4871227
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 51.9120935,
+              "lng": 4.4903238
+            },
+            "southwest": {
+              "lat": 51.9077928,
+              "lng": 4.4819816
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJW08dqWYzxEcRWFwW9N9RO_Q",
+        "plus_code": {
+          "compound_code": "WF5P+JR Roterdão, Países Baixos",
+          "global_code": "9F36WF5P+JR"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

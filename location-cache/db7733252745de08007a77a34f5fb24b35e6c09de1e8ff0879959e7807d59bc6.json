@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "request": {
+    "address": "complexo desportivo municipal josé afonso, grândola, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Complexo Desportivo Municipal José Afonso",
+            "short_name": "Complexo Desportivo Mun. José Afonso",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "347",
+            "short_name": "347",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Luís Alves Serrano",
+            "short_name": "R. Luís Alves Serrano",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Grândola",
+            "short_name": "Grândola",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Grândola e Santa Margarida da Serra",
+            "short_name": "União das freguesias de Grândola e Santa Margarida da Serra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Grândola",
+            "short_name": "Grândola",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "7570-239",
+            "short_name": "7570-239",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Complexo Desportivo Mun. José Afonso, R. Luís Alves Serrano 347, 7570-239 Grândola, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.17388529999999,
+              "lng": -8.5622118
+            },
+            "southwest": {
+              "lat": 38.1734123,
+              "lng": -8.563003499999999
+            }
+          },
+          "location": {
+            "lat": 38.17361959999999,
+            "lng": -8.5625734
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1749977802915,
+              "lng": -8.561274469708497
+            },
+            "southwest": {
+              "lat": 38.1722998197085,
+              "lng": -8.563972430291502
+            }
+          }
+        },
+        "place_id": "ChIJt63vlAfSGw0RrcVLNCT5VQE",
+        "types": [
+          "premise",
+          "street_address"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

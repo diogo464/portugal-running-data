@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "request": {
+    "address": "wagramer strasse / ponte reichsbrücke (partida) e ringstrasse / burgtheater (chegada), viena, áustria, at",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "2",
+            "short_name": "2",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Universitätsring",
+            "short_name": "Universitätsring",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Innere Stadt",
+            "short_name": "Innere Stadt",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Wien",
+            "short_name": "Wien",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Wien",
+            "short_name": "Wien",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Wien",
+            "short_name": "Wien",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Áustria",
+            "short_name": "AT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1010",
+            "short_name": "1010",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Universitätsring 2, 1010 Wien, Áustria",
+        "geometry": {
+          "location": {
+            "lat": 48.21029619999999,
+            "lng": 16.36146
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 48.21169763029149,
+              "lng": 16.3624937302915
+            },
+            "southwest": {
+              "lat": 48.20899966970849,
+              "lng": 16.35979576970849
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJzyPFSJYHbUcRXmqp1UY0UTo",
+        "plus_code": {
+          "compound_code": "6966+4H Viena, Áustria",
+          "global_code": "8FWR6966+4H"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Ringstraße",
+            "short_name": "Ringstraße",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Krems an der Donau",
+            "short_name": "Krems an der Donau",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Krems an der Donau",
+            "short_name": "Krems an der Donau",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Niederösterreich",
+            "short_name": "Niederösterreich",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Áustria",
+            "short_name": "AT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3500",
+            "short_name": "3500",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Ringstraße, 3500 Krems an der Donau, Áustria",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 48.41270919999999,
+              "lng": 15.6070446
+            },
+            "southwest": {
+              "lat": 48.4034156,
+              "lng": 15.5872932
+            }
+          },
+          "location": {
+            "lat": 48.4074096,
+            "lng": 15.5964603
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 48.41270919999999,
+              "lng": 15.6070446
+            },
+            "southwest": {
+              "lat": 48.4034156,
+              "lng": 15.5872932
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJbd3zpUOEckcRyrxs4GQQyqc",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Reichsbrücke & Wagramer Straße",
+            "short_name": "Reichsbrücke & Wagramer Straße",
+            "types": [
+              "intersection"
+            ]
+          },
+          {
+            "long_name": "Donaustadt",
+            "short_name": "Donaustadt",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Wien",
+            "short_name": "Wien",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Wien",
+            "short_name": "Wien",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Wien",
+            "short_name": "Wien",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Áustria",
+            "short_name": "AT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1220",
+            "short_name": "1220",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Reichsbrücke & Wagramer Straße, 1220 Wien, Áustria",
+        "geometry": {
+          "location": {
+            "lat": 48.2302672,
+            "lng": 16.4134837
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 48.2316161802915,
+              "lng": 16.4148326802915
+            },
+            "southwest": {
+              "lat": 48.2289182197085,
+              "lng": 16.4121347197085
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "EjRSZWljaHNicsO8Y2tlICYgV2FncmFtZXIgU3RyYcOfZSwgMTIyMCBXaWVuLCBBdXN0cmlhImYiZAoUChIJ6Y8gqeYGbUcRL0BMfLDeXogSFAoSCemPIKnmBm1HES9ATHyw3l6IGhQKEgmrYIGy4wZtRxGOoAUzNUv4ahoUChIJ50FKKqkGbUcRwbAOV6meP98iCg3QWr8cFbV_yAk",
+        "types": [
+          "intersection"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
