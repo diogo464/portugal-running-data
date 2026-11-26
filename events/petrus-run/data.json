@@ -1,17 +1,39 @@
 {
-  "id": 46892,
+  "id": 76513,
   "slug": "petrus-run",
   "url": "https://www.portugalrunning.com/eventos/petrus-run/",
-  "title": "Petrus Run 2026",
-  "date": "2026-04-19",
-  "date_start": "2026-04-19",
-  "date_end": null,
-  "description": "A Junta de Freguesia de Pedroso e Seixezelo, com o apoio organizativo do Clube Spiridon de Gaia e do Clube os Gaienses/Toyota, promoverão uma prova de atletismo em estrada designada Petrus Run Intermarché 2026. Esta iniciativa tem por objetivo difundir a freguesia através de uma iniciativa desportiva de periocidade anual, promovendo o desporto e as boas práticas ao nível da saúde preventiva.",
-  "faq": [],
-  "short_description": "Guia completo da Petrus Run 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2025/11/banner-petrus-run-2026-min.jpg",
+  "title": "Petrus Run 2027",
+  "date": "2027-04-18",
+  "date_start": "2027-04-18",
+  "date_end": "2027-04-18",
+  "description": "A Petrus Run 2027 (12ª edição) realiza-se no domingo, 18 de abril de 2027, com partida e chegada na pista do Estádio Municipal Jorge Sampaio, em Pedroso, concelho de Vila Nova de Gaia (distrito do Porto).\n\nO programa integra a Corrida de 10 km (partida às 10h00, aberta a atletas federados e não federados nascidos em 2009 ou antes, percorrendo artérias emblemáticas de Pedroso como a Av. José Maria Pedroto, Paradela e Largo França Borges) e a Caminhada Solidária de 5 km (partida às 10h10), na qual 1,00 € de cada inscrição reverte para uma instituição de cariz social.\n\nOrganizada pela Junta de Freguesia de Pedroso com o apoio organizativo do Clube Spiridon de Gaia e do Clube de Atletismo Os Gaienses, a prova tem inscrições abertas entre 30 de novembro de 2026 e 13 de abril de 2027. O levantamento de dorsais decorre a 17 de abril no Salão Nobre da Junta de Freguesia de Pedroso e a 18 de abril (08h00–09h00) na bilheteira do Estádio Jorge Sampaio. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Petrus Run 2027?",
+      "answer": "A 12ª Petrus Run realiza-se no domingo, 18 de abril de 2027, com partida e chegada no Estádio Municipal Jorge Sampaio, em Pedroso, Vila Nova de Gaia (Porto)."
+    },
+    {
+      "question": "Quais são as distâncias e os horários de partida?",
+      "answer": "A Corrida de 10 km parte às 10h00 e a Caminhada Solidária de 5 km parte às 10h10, ambas a partir do Estádio Municipal Jorge Sampaio."
+    },
+    {
+      "question": "Quanto custa a inscrição e quais são as fases de preço?",
+      "answer": "As inscrições decorrem de 30 de novembro de 2026 a 13 de abril de 2027: na Corrida 10 km, 11,00 € até 14 de março, 13,00 € de 15 a 28 de março e 16,00 € de 29 de março a 13 de abril. A Caminhada de 5 km custa 6,00 € em fase única (1,00 € reverte para uma instituição social)."
+    },
+    {
+      "question": "Onde e a que horas se levantam os dorsais da Petrus Run 2027?",
+      "answer": "O levantamento decorre no sábado, 17 de abril (09h30–12h30 e 14h00–18h00) no Salão Nobre da Junta de Freguesia de Pedroso, e no domingo, 18 de abril (08h00–09h00) na bilheteira do Estádio Municipal Jorge Sampaio."
+    },
+    {
+      "question": "Quem organiza a 12ª Petrus Run em Pedroso?",
+      "answer": "O evento é organizado pela Junta de Freguesia de Pedroso, com o apoio organizativo do Clube Spiridon de Gaia e do Clube de Atletismo Os Gaienses."
+    }
+  ],
+  "short_description": "A 12ª Petrus Run 2027 realiza-se a 18 de abril em Pedroso, Vila Nova de Gaia, com corrida de 10 km às 10h00 e caminhada solidária de 5 km. Consulta preços!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-petrus-run-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2025/11/banner-petrus-run-2026-min.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-petrus-run-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-petrus-run.webp"
   ],
   "categories": [
     "10k",
@@ -25,23 +47,65 @@
   ],
   "circuits": [],
   "circuit_slugs": [],
-  "organizer": null,
+  "organizer": "Junta de Freguesia de Pedroso, Clube Spiridon de Gaia e Clube de Atletismo Os Gaienses",
   "organizer_slugs": [],
   "location": {
-    "name": "Pedroso, Vila Nova de Gaia",
-    "street_address": "Pedroso, Vila Nova de Gaia"
+    "name": "Estádio Municipal Jorge Sampaio, Pedroso, Vila Nova de Gaia",
+    "street_address": "Estádio Municipal Jorge Sampaio",
+    "locality": "Vila Nova de Gaia",
+    "region": "Porto",
+    "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Urbano ondulado",
+  "surface_type": "Asfalto urbano em Pedroso e pista do Estádio Municipal Jorge Sampaio",
   "logistics_support": null,
-  "event_url": "https://lap2go.com/pt/event/petrus-run-2026",
-  "registration_url": null,
-  "results_url": "https://lap2go.com/pt/event/petrus-run-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:53:24+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://lap2go.com/pt/event/petrus-run-2027",
+  "results_url": null,
+  "regulations_url": "https://s3.lap2go.com/events/2027/petrus-run/Regulamento-petrus-run-2027-min.pdf",
+  "modified_at": "2026-11-26T00:18:27+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-04-18",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (30 de novembro de 2026 a 14 de março de 2027)",
+          "price": "11,00 € (2027-03-14)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (15 a 28 de março de 2027)",
+          "price": "13,00 € (2027-03-28)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (29 de março a 13 de abril de 2027)",
+          "price": "16,00 € (2027-04-13)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada Solidária 5 km",
+      "date": "2027-04-18",
+      "time": "10:10",
+      "pricing": [
+        {
+          "name": "Fase única (30 de novembro de 2026 a 13 de abril de 2027)",
+          "price": "6,00 € (2027-04-13)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
-    "latitude": 41.0635619,
-    "longitude": -8.5584366
+    "latitude": 41.0671433,
+    "longitude": -8.5448374
   }
 }

@@ -1,17 +1,39 @@
 {
-  "id": 50911,
+  "id": 75918,
   "slug": "cristo-rei-trail",
   "url": "https://www.portugalrunning.com/eventos/cristo-rei-trail/",
-  "title": "Cristo Rei Trail 2026",
-  "date": "2026-06-27",
-  "date_start": "2026-06-27",
-  "date_end": null,
-  "description": "O Cristo Rei Trail faz parte do Circuito de Trail da Madeira e integra duas provas competitivas. Com chegadas na promenade dos Reis Magos, venha conhecer alguns dos melhores trilhos da Ilha da Madeira.",
-  "faq": [],
-  "short_description": "Guia completo da Cristo Rei Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cristo-rei-trail-2026.webp",
+  "title": "Cristo Rei Trail 2027",
+  "date": "2027-06-26",
+  "date_start": "2027-06-26",
+  "date_end": "2027-06-26",
+  "description": "O Cristo Rei Trail 2027 realiza-se a 26 de junho de 2027 (sábado) em Caniço, Santa Cruz. A prova integra oficialmente o calendário da AARAM como a 11ª etapa do Circuito Trail Madeira 2026/2027 (ver todas as 14 etapas do Circuito Trail Madeira).\n\nCom organização a cargo de Associação Desportiva do Garajau | AARAM, o evento apresenta as distâncias oficiais do quadro da época 2026/2027 (Trail Longo 28 km, Trail Sprint 16 km). Os horários exatos de partida, regulamento específico e valores de inscrição serão atualizados nesta ficha assim que a organização os oficializar.\n\nExplora também o calendário completo de Trail na Madeira e o guia oficial do Circuito Trail Madeira 2026/2027 para planear as provas pontuáveis da temporada. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Cristo Rei Trail 2027?",
+      "answer": "O Cristo Rei Trail 2027 está agendado para sábado, 26 de junho de 2027, em Caniço, Santa Cruz."
+    },
+    {
+      "question": "Quais são as distâncias do Cristo Rei Trail 2027?",
+      "answer": "De acordo com o quadro oficial da AARAM para a época 2026/2027, a prova contempla: Trail Longo 28 km, Trail Sprint 16 km."
+    },
+    {
+      "question": "O Cristo Rei Trail 2027 pontua para o Circuito Trail Madeira?",
+      "answer": "Sim. A prova corresponde à 11ª etapa do Circuito Trail Madeira 2026/2027, pontuando para os rankings oficiais da AARAM."
+    },
+    {
+      "question": "Quem organiza o Cristo Rei Trail 2027?",
+      "answer": "A organização está a cargo de Associação Desportiva do Garajau | AARAM."
+    },
+    {
+      "question": "Quando abrem as inscrições e sai o regulamento detalhado?",
+      "answer": "As datas e distâncias oficiais constam no calendário da época 2026/2027 da AARAM. O regulamento específico, horários e tarifas de inscrição são publicados pela organização à medida que a data da prova se aproxima."
+    }
+  ],
+  "short_description": "O Cristo Rei Trail 2027 decorre a 26 de junho em Santa Cruz, Ilha da Madeira, com provas de 28 km e 16 km do Circuito Trail Madeira 2026/2027. Consulta o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-cristo-rei-trail-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/09/cristo-rei-trail-2026.webp"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-cristo-rei-trail-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/circuito-trail-madeira-discover-2027.webp"
   ],
   "categories": [
     "trail"
@@ -21,23 +43,45 @@
     "trail-curto",
     "trail-longo"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
-  "organizer_slugs": [],
+  "circuits": [
+    "circuit-madeira-trail"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-madeira"
+  ],
+  "organizer": "Associação Desportiva do Garajau | AARAM",
+  "organizer_slugs": [
+    "aaram"
+  ],
   "location": {
-    "name": "Caniço, Madeira",
-    "street_address": "Caniço, Madeira"
+    "name": "Caniço, Santa Cruz",
+    "street_address": "Caniço",
+    "locality": "Santa Cruz",
+    "region": "Madeira",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://lap2go.com/pt/event/cristo-rei-trail-2026",
+  "event_url": null,
   "registration_url": null,
-  "results_url": "https://lap2go.com/pt/event/cristo-rei-trail-2026",
+  "results_url": null,
   "regulations_url": null,
-  "modified_at": "2026-08-23T20:56:48+00:00",
-  "subevents": [],
+  "modified_at": "2026-11-25T08:07:54+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 28 km",
+      "date": "2027-06-26",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Trail Sprint 16 km",
+      "date": "2027-06-26",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 32.6503682,
     "longitude": -16.8518296

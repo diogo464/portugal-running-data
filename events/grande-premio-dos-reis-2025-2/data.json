@@ -1,17 +1,39 @@
 {
-  "id": 39595,
+  "id": 76564,
   "slug": "grande-premio-dos-reis-2025-2",
   "url": "https://www.portugalrunning.com/eventos/grande-premio-dos-reis-2025-2/",
-  "title": "Grande Prémio dos Reis 2025",
-  "date": "2025-01-11",
-  "date_start": "2025-01-11",
-  "date_end": null,
-  "description": "A Associação de Atletismo do Algarve e a Câmara Municipal de Faro, com o apoio da FAGAR, vão realizar na Cidade de Faro, o 53º Grande Prémio dos Reis integrando o Campeonato Regional de Estrada, no dia 11 de Janeiro de 2025 (Sábado), decorrendo também a 8ª Edição da Grande Corrida da Água.",
-  "faq": [],
-  "short_description": "Resultados oficiais, classificações e percurso do Grande Prémio dos Reis 2025 (11 de janeiro). Consulta os tempos dos finalistas, pódios e detalhes da prova!",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2025/01/Popruf36r2298-1.jpg",
+  "title": "Grande Prémio dos Reis 2027",
+  "date": "2027-01-03",
+  "date_start": "2027-01-03",
+  "date_end": "2027-01-03",
+  "description": "O Grande Prémio dos Reis 2027 (XXIV edição) realiza-se no domingo, 3 de janeiro de 2027, com partida e chegada no Largo Conselheiro Aires de Ornelas (frente ao Café Relógio), na Camacha, concelho de Santa Cruz (Ilha da Madeira). A prova abre o ano nos circuitos regionais Madeira a Correr e Mini Madeira a Correr.\n\nO programa inicia-se com os escalões jovens: Sub-10 (400 m às 09h10), Sub-12 (800 m às 09h15), Sub-14 (1,2 km às 09h25) e Sub-16/Sub-18 (2,4 km às 09h35). A Prova Principal de 6,3 km parte às 10h00, passando pela Rua Maria Ascensão, Igreja Matriz da Camacha, Estrada Regional 102 e Vale Paraíso antes do regresso ao largo.\n\nOrganizado pela Casa do Povo da Camacha (CPC) em parceria com a AARAM, o evento destina-se a atletas federados com dorsal com chip ativado para 2026/2027 (sem necessidade de inscrição prévia). A entrega de prémios decorre às 10h45.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Grande Prémio dos Reis 2027?",
+      "answer": "A XXIV edição realiza-se no domingo, 3 de janeiro de 2027, no Largo Conselheiro Aires de Ornelas (frente ao Café Relógio), na Camacha, concelho de Santa Cruz (Ilha da Madeira)."
+    },
+    {
+      "question": "Quais são as distâncias e os horários de partida?",
+      "answer": "Sub-10 (400 m) parte às 09h10, Sub-12 (800 m) às 09h15, Sub-14 (1,2 km) às 09h25, Sub-16 e Sub-18 (2,4 km) às 09h35 e a Prova Principal de 6,3 km parte às 10h00. A entrega de prémios decorre às 10h45."
+    },
+    {
+      "question": "Como funcionam as inscrições para o Grande Prémio dos Reis 2027?",
+      "answer": "As provas destinam-se a atletas federados na AARAM com dorsal com chip ativado para a época 2026/2027, não sendo necessária inscrição prévia. Quem ainda não tiver chip deve solicitá-lo à AARAM até 2 dias antes da prova."
+    },
+    {
+      "question": "O Grande Prémio dos Reis pontua para os circuitos da AARAM?",
+      "answer": "Sim. A prova principal pontua para o circuito Madeira a Correr e os escalões jovens (Sub-12 a Sub-18) pontuam para o Mini Madeira a Correr."
+    },
+    {
+      "question": "Quem organiza o XXIV Grande Prémio dos Reis na Camacha?",
+      "answer": "O evento é organizado pela Casa do Povo da Camacha (CPC) em parceria com a Associação de Atletismo da Região Autónoma da Madeira (AARAM)."
+    }
+  ],
+  "short_description": "O XXIV Grande Prémio dos Reis 2027 realiza-se a 3 de janeiro na Camacha, Santa Cruz (Madeira), com prova principal de 6,3 km às 10h00 e jovens. Consulta já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-grande-premio-dos-reis-2025-2-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2025/01/Popruf36r2298-1.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-grande-premio-dos-reis-2025-2-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/grande-premio-dos-reis-2025-2-2027.webp"
   ],
   "categories": [
     "kids",
@@ -24,23 +46,94 @@
   ],
   "circuits": [],
   "circuit_slugs": [],
-  "organizer": null,
-  "organizer_slugs": [],
+  "organizer": "Casa do Povo da Camacha (CPC) e AARAM",
+  "organizer_slugs": [
+    "aaram"
+  ],
   "location": {
-    "name": "Faro",
-    "street_address": "Faro, Portugal"
+    "name": "Largo Conselheiro Aires de Ornelas, Camacha, Santa Cruz",
+    "street_address": "Largo Conselheiro Aires de Ornelas",
+    "locality": "Santa Cruz",
+    "region": "Madeira",
+    "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Urbano ondulado",
+  "surface_type": "Asfalto urbano na Camacha, Santa Cruz",
   "logistics_support": null,
-  "event_url": "https://www.crono.aaalgarve.org/eventos/53-grande-premio-dos-reis-2025",
-  "registration_url": null,
-  "results_url": "https://www.crono.aaalgarve.org/eventos/53-grande-premio-dos-reis-2025",
-  "regulations_url": null,
-  "modified_at": "2026-08-24T09:11:41+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://atletismodamadeira.pt/event/grande-premio-dos-reis-11/",
+  "results_url": null,
+  "regulations_url": "https://atletismodamadeira.pt/wp-content/uploads/2026/11/E27-11_GP_Reis.pdf",
+  "modified_at": "2026-11-26T00:37:49+00:00",
+  "subevents": [
+    {
+      "name": "Prova Principal (6,3 km)",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "pricing": [
+        {
+          "name": null,
+          "price": "0,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Sub-16 e Sub-18 (2,4 km)",
+      "date": "2027-01-03",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": null,
+          "price": "0,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Sub-14 (1,2 km)",
+      "date": "2027-01-03",
+      "time": "09:25",
+      "pricing": [
+        {
+          "name": null,
+          "price": "0,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Sub-12 (800 m) (0,8 km)",
+      "date": "2027-01-03",
+      "time": "09:15",
+      "pricing": [
+        {
+          "name": null,
+          "price": "0,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Sub-10 (400 m) (0,4 km)",
+      "date": "2027-01-03",
+      "time": "09:10",
+      "pricing": [
+        {
+          "name": null,
+          "price": "0,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
-    "latitude": 37.0164626,
-    "longitude": -7.9351983
+    "latitude": 32.6795118,
+    "longitude": -16.845402
   }
 }

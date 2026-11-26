@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "request": {
+    "address": "adro da igreja paroquial de alvelos, barcelos, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Tv. do Pinheiro",
+            "short_name": "Tv. do Pinheiro",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Rio Covo (Santa Eugénia)",
+            "short_name": "Rio Covo (Santa Eugénia)",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alvelos",
+            "short_name": "Alvelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4755-461",
+            "short_name": "4755-461",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Tv. do Pinheiro, 4755-461 Rio Covo (Santa Eugénia), Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.5041635,
+            "lng": -8.6216444
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.50558083029149,
+              "lng": -8.620226019708497
+            },
+            "southwest": {
+              "lat": 41.50288286970849,
+              "lng": -8.622923980291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJASaueJxRJA0RGVbreo8WunM",
+        "plus_code": {
+          "compound_code": "G93H+M8 Rio Covo (Santa Eugénia), Portugal",
+          "global_code": "8CHHG93H+M8"
+        },
+        "types": [
+          "church",
+          "establishment",
+          "place_of_worship",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

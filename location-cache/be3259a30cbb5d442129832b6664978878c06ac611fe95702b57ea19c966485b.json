@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "porto da cruz, machico, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Porto da Cruz",
+            "short_name": "Porto da Cruz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto da Cruz",
+            "short_name": "Porto da Cruz",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Machico",
+            "short_name": "Machico",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Porto da Cruz, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 32.7641909,
+            "lng": -16.82826
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.76553988029149,
+              "lng": -16.8269110197085
+            },
+            "southwest": {
+              "lat": 32.76284191970849,
+              "lng": -16.8296089802915
+            }
+          }
+        },
+        "place_id": "ChIJbz2VaZpmYAwR6BXbdNCZIWU",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Machico",
+            "short_name": "Machico",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Machico",
+            "short_name": "Machico",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Machico, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.7442205,
+              "lng": -16.7553925
+            },
+            "southwest": {
+              "lat": 32.71331300000001,
+              "lng": -16.8273921
+            }
+          },
+          "location": {
+            "lat": 32.7290634,
+            "lng": -16.7745121
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.7442205,
+              "lng": -16.7553925
+            },
+            "southwest": {
+              "lat": 32.71331300000001,
+              "lng": -16.8273921
+            }
+          }
+        },
+        "place_id": "ChIJNWG5TApjYAwRsip0tQK8Kos",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

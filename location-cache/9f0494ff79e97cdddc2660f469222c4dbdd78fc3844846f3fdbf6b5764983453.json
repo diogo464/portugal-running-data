@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo conselheiro aires de ornelas, camacha, santa cruz, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo Conselheiro Aires de Ornelas",
+            "short_name": "Largo Conselheiro Aires de Ornelas",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Camacha",
+            "short_name": "Camacha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Camacha",
+            "short_name": "Camacha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Cruz",
+            "short_name": "Santa Cruz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "9135-053",
+            "short_name": "9135-053",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Conselheiro Aires de Ornelas, 9135-053 Camacha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.6800102,
+              "lng": -16.8453094
+            },
+            "southwest": {
+              "lat": 32.6791165,
+              "lng": -16.8455169
+            }
+          },
+          "location": {
+            "lat": 32.6795118,
+            "lng": -16.845402
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 32.6809123302915,
+              "lng": -16.8440641697085
+            },
+            "southwest": {
+              "lat": 32.6782143697085,
+              "lng": -16.8467621302915
+            }
+          }
+        },
+        "place_id": "ChIJPZ1EEaNhYAwRoTcwS9JGXL4",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

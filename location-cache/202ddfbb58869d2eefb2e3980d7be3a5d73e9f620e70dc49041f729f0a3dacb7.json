@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "barreiro, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Barreiro",
+            "short_name": "Barreiro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barreiro",
+            "short_name": "Barreiro",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barreiro",
+            "short_name": "Barreiro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Barreiro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6749108,
+              "lng": -9.0431449
+            },
+            "southwest": {
+              "lat": 38.6287859,
+              "lng": -9.0948558
+            }
+          },
+          "location": {
+            "lat": 38.6608149,
+            "lng": -9.0790724
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6749108,
+              "lng": -9.0431449
+            },
+            "southwest": {
+              "lat": 38.6287859,
+              "lng": -9.0948558
+            }
+          }
+        },
+        "place_id": "ChIJNVChMEE2GQ0R97WUXVzARvY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

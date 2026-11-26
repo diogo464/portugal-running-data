@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "caniço, santa cruz, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Caniço",
+            "short_name": "Caniço",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Caniço, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.6717981,
+              "lng": -16.8066128
+            },
+            "southwest": {
+              "lat": 32.6362958,
+              "lng": -16.8638577
+            }
+          },
+          "location": {
+            "lat": 32.6503682,
+            "lng": -16.8518296
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.6717981,
+              "lng": -16.8066128
+            },
+            "southwest": {
+              "lat": 32.6362958,
+              "lng": -16.8638577
+            }
+          }
+        },
+        "place_id": "ChIJO-P40NBhYAwRlF8UjZBt2vY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

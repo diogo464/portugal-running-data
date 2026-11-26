@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "request": {
+    "address": "av. silva gomes, amora / baía do seixal, seixal, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Baía Natural do Seixal",
+            "short_name": "Av. Baía Natural do Seixal",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Amora",
+            "short_name": "Amora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias do Seixal, Arrentela e Aldeia de Paio Pires",
+            "short_name": "União das freguesias do Seixal, Arrentela e Aldeia de Paio Pires",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Baía Natural do Seixal, Amora, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.6415224,
+            "lng": -9.1061225
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6428568802915,
+              "lng": -9.104785919708496
+            },
+            "southwest": {
+              "lat": 38.6401589197085,
+              "lng": -9.1074838802915
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJXZ1YYPw1GQ0RsXxkqeqcufw",
+        "plus_code": {
+          "compound_code": "JVRV+JH Amora, Portugal",
+          "global_code": "8CCGJVRV+JH"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "tourist_attraction"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Avenida Silva Gomes",
+            "short_name": "Av. Silva Gomes",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Amora",
+            "short_name": "Amora",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Amora",
+            "short_name": "Amora",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Av. Silva Gomes, Amora, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6281136,
+              "lng": -9.1096477
+            },
+            "southwest": {
+              "lat": 38.6217188,
+              "lng": -9.1120681
+            }
+          },
+          "location": {
+            "lat": 38.6250707,
+            "lng": -9.1104397
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6281136,
+              "lng": -9.109508919708498
+            },
+            "southwest": {
+              "lat": 38.6217188,
+              "lng": -9.112206880291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJt56omAVKGQ0RGo2nIrFyr0I",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

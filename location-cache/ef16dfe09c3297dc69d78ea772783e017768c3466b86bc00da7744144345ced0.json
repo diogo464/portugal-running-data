@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "camacha, santa cruz, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Camacha",
+            "short_name": "Camacha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Camacha",
+            "short_name": "Camacha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Cruz",
+            "short_name": "Santa Cruz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Camacha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.6970845,
+              "lng": -16.8371638
+            },
+            "southwest": {
+              "lat": 32.6654859,
+              "lng": -16.8743342
+            }
+          },
+          "location": {
+            "lat": 32.6801685,
+            "lng": -16.8466102
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.6970845,
+              "lng": -16.8371638
+            },
+            "southwest": {
+              "lat": 32.6654859,
+              "lng": -16.8743342
+            }
+          }
+        },
+        "place_id": "ChIJMeiRYK9hYAwRKgtnLBQ3Z6U",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,17 +1,39 @@
 {
-  "id": 47791,
+  "id": 76529,
   "slug": "trilhos-da-nexebra-trail",
   "url": "https://www.portugalrunning.com/eventos/trilhos-da-nexebra-trail/",
-  "title": "Trilhos da Nexebra Trail 2026",
-  "date": "2026-05-09",
-  "date_start": "2026-05-09",
-  "date_end": null,
-  "description": "O Trilhos da Nexebra Trail (TNT) 2026 será a 8ª edição do evento de trail running, agendado para os dias 9 e 10 de maio de 2026, em Chão de Couce, Ansião, Portugal, oferecendo provas de várias distâncias e formatos para diferentes níveis, com inscrições abertas e percursos que exploram as paisagens históricas das Terras de Sicó.",
-  "faq": [],
-  "short_description": "Guia completo da Trilhos da Nexebra Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/01/69299576d7f9c_1000006800.jpg",
+  "title": "Trilhos da Nexebra Trail 2027",
+  "date": "2027-05-08",
+  "date_start": "2027-05-08",
+  "date_end": "2027-05-08",
+  "description": "Os Trilhos da Nexebra Trail 2027 (IX edição – TNT®) realizam-se nos dias 8 e 9 de maio de 2027 (sábado e domingo), com partida e chegada na Zona de Lazer de Chão de Couce, junto ao Campo de Futebol do Lusitano Ginásio de Chão de Couce, no concelho de Ansião (distrito de Leiria).\n\nO fim de semana arranca no sábado (8 de maio) com o Trail Kids (15h30) e o Up/Down Nexebra 2,5K (169 m D+, 18h30). No domingo (9 de maio), as provas principais começam às 08h30 com o Trail 36K (1 500 m D+, limite 7h00), seguindo-se o Trail Sprint 22K (850 m D+, limite 4h30), o Trail Jovem 14K (470 m D+, limite 3h30) e a Caminhada 11K (350 m D+).\n\nOrganizado pelo Lusitano Ginásio de Chão de Couce (LGCC) e integrado no Campeonato Municipal de Trail de Ansião (CMTA) e no calendário ADAL, o evento tem inscrições em três fases entre 15 de dezembro de 2026 e 4 de maio de 2027. O secretariado funciona no sábado (15h00–18h00) e no domingo (07h00–09h00) junto à Zona de Lazer. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realizam os Trilhos da Nexebra Trail 2027?",
+      "answer": "A IX edição realiza-se nos dias 8 e 9 de maio de 2027 na Zona de Lazer de Chão de Couce (junto ao Campo de Futebol do LGCC), no concelho de Ansião, distrito de Leiria."
+    },
+    {
+      "question": "Quais são as provas e desníveis do TNT 2027?",
+      "answer": "No sábado (8 mai) decorrem o Trail Kids (15h30) e o Up/Down Nexebra 2,5K (169 m D+, 18h30). No domingo (9 mai) disputam-se o Trail 36K (1 500 m D+, partida às 08h30), Trail Sprint 22K (850 m D+), Trail Jovem 14K (470 m D+) e Caminhada 11K (350 m D+)."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição dos Trilhos da Nexebra 2027?",
+      "answer": "As inscrições decorrem de 15 de dezembro de 2026 a 4 de maio de 2027 em três fases: Trail 36K (16 € / 18 € / 20 €), Trail Sprint 22K (15 € / 17 € / 19 €), Trail Jovem 14K (14 € / 16 € / 18 €), Caminhada 11K (13 € / 15 € / 16,50 €), Up/Down (6,50 €) e Trail Kids (5 €)."
+    },
+    {
+      "question": "Quais são os horários do secretariado?",
+      "answer": "O secretariado funciona junto à Zona de Lazer e Sede do LGCC no sábado, 8 de maio (15h00 às 18h00), e no domingo, 9 de maio (07h00 às 09h00)."
+    },
+    {
+      "question": "O evento pontua para circuitos oficiais?",
+      "answer": "Sim. Os Trilhos da Nexebra Trail 2027 integram o Campeonato Municipal de Trail de Ansião (CMTA) e o calendário da ADAL (com desconto de 1 € para associados ADAL na 2ª e 3ª fases)."
+    }
+  ],
+  "short_description": "Os IX Trilhos da Nexebra Trail 2027 realizam-se a 8 e 9 de maio em Chão de Couce, Ansião (Leiria), com 36K, 22K, 14K, 11K, Up/Down e Kids. Consulta preços!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trilhos-da-nexebra-trail-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/01/69299576d7f9c_1000006800.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trilhos-da-nexebra-trail-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-trilhos-da-nexebra-trail.webp"
   ],
   "categories": [
     "kids",
@@ -31,23 +53,166 @@
   "circuit_slugs": [
     "circuito-atrp"
   ],
-  "organizer": null,
+  "organizer": "Lusitano Ginásio de Chão de Couce (LGCC)",
   "organizer_slugs": [],
   "location": {
-    "name": "Ansião, Leiria",
-    "street_address": "Ansião, Leiria"
+    "name": "Zona de Lazer de Chão de Couce, Ansião, Leiria",
+    "street_address": "Zona de Lazer de Chão de Couce",
+    "locality": "Ansião",
+    "region": "Leiria",
+    "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Montanhoso ondulado na região de Ansião (até 1500 m D+)",
+  "surface_type": "Trilhos calcários, caminhos rurais e serras de Chão de Couce (Sicó)",
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/trilhos-da-nexebra-trail-2026",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/trilhos-da-nexebra-trail-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:24:29+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://stopandgo.net/events/trilhos-da-nexebra-trail-2027",
+  "results_url": null,
+  "regulations_url": "https://stopandgo.net/storage/events/trilhos-da-nexebra-trail-2027/regulamento_pt_1795603480.pdf",
+  "modified_at": "2026-11-26T00:25:55+00:00",
+  "subevents": [
+    {
+      "name": "Trail 36K (36 km)",
+      "date": "2027-05-09",
+      "time": "08:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (15 de dezembro a 15 de janeiro de 2027)",
+          "price": "16,00 € (2027-01-15)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (16 de janeiro a 31 de março de 2027)",
+          "price": "18,00 € (2027-03-31)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (1 de abril a 4 de maio de 2027)",
+          "price": "20,00 € (2027-05-04)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 1500 m D+"
+      ]
+    },
+    {
+      "name": "Trail Sprint 22K (22 km)",
+      "date": "2027-05-09",
+      "time": null,
+      "pricing": [
+        {
+          "name": "1ª Fase (15 de dezembro a 15 de janeiro de 2027)",
+          "price": "15,00 € (2027-01-15)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (16 de janeiro a 31 de março de 2027)",
+          "price": "17,00 € (2027-03-31)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (1 de abril a 4 de maio de 2027)",
+          "price": "19,00 € (2027-05-04)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 850 m D+"
+      ]
+    },
+    {
+      "name": "Trail Jovem 14K (14 km)",
+      "date": "2027-05-09",
+      "time": null,
+      "pricing": [
+        {
+          "name": "1ª Fase (15 de dezembro a 15 de janeiro de 2027)",
+          "price": "14,00 € (2027-01-15)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (16 de janeiro a 31 de março de 2027)",
+          "price": "16,00 € (2027-03-31)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (1 de abril a 4 de maio de 2027)",
+          "price": "18,00 € (2027-05-04)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 470 m D+"
+      ]
+    },
+    {
+      "name": "Caminhada 11K (11 km)",
+      "date": "2027-05-09",
+      "time": null,
+      "pricing": [
+        {
+          "name": "1ª Fase (15 de dezembro a 15 de janeiro de 2027)",
+          "price": "13,00 € (2027-01-15)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (16 de janeiro a 31 de março de 2027)",
+          "price": "15,00 € (2027-03-31)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (1 de abril a 4 de maio de 2027)",
+          "price": "16,50 € (2027-05-04)",
+          "until": null,
+          "after": null
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 350 m D+"
+      ]
+    },
+    {
+      "name": "Up/Down Nexebra 2,5K (2,5 km)",
+      "date": "2027-05-08",
+      "time": "18:30",
+      "pricing": [
+        {
+          "name": "Até 4 de maio de 2027",
+          "price": "6,50 €",
+          "until": "2027-05-04"
+        }
+      ],
+      "schedule_notes": [
+        "⛰️ 169 m D+"
+      ]
+    },
+    {
+      "name": "Trail Kids",
+      "date": "2027-05-08",
+      "time": "15:30",
+      "pricing": [
+        {
+          "name": "Até 4 de maio de 2027",
+          "price": "5,00 €",
+          "until": "2027-05-04"
+        }
+      ]
+    }
+  ],
   "coordinates": {
-    "latitude": 39.9107177,
-    "longitude": -8.438509999999999
+    "latitude": 39.8977389,
+    "longitude": -8.3673696
   }
 }

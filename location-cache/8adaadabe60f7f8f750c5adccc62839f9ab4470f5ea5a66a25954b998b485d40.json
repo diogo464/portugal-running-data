@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "escola básica e secundária à beira douro, medas, gondomar, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Escola Básica e Secundária À Beira Douro, 383",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Rua dos Crastos",
+            "short_name": "R. dos Crastos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Medas",
+            "short_name": "Medas",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Melres e Medas",
+            "short_name": "União das freguesias de Melres e Medas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Gondomar",
+            "short_name": "Gondomar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Escola Básica e Secundária À Beira Douro, 383, R. dos Crastos, Medas, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.0728211,
+            "lng": -8.453744799999999
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.07367238029149,
+              "lng": -8.452540319708499
+            },
+            "southwest": {
+              "lat": 41.07097441970849,
+              "lng": -8.455238280291503
+            }
+          }
+        },
+        "place_id": "ChIJecHzPhaHJA0R_XfbkvyIrA0",
+        "plus_code": {
+          "compound_code": "3GFW+4G Medas, Portugal",
+          "global_code": "8CHH3GFW+4G"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "school"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

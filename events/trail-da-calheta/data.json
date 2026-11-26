@@ -1,44 +1,93 @@
 {
-  "id": 48694,
+  "id": 75917,
   "slug": "trail-da-calheta",
   "url": "https://www.portugalrunning.com/eventos/trail-da-calheta/",
-  "title": "Trail da Calheta 2026",
-  "date": "2026-03-08",
-  "date_start": "2026-03-08",
-  "date_end": null,
-  "description": "O “Trail da Calheta” é um evento de trail running, que decorre integralmente no concelho da Calheta e que integra duas provas pontuáveis para o ranking do CIRCUITO TRAIL MADEIRA, época 2026-26.",
-  "faq": [],
-  "short_description": "Guia completo da Trail da Calheta 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/02/banner-trail-da-calheta-2026-min.jpg",
+  "title": "Trail da Calheta 2027",
+  "date": "2027-05-16",
+  "date_start": "2027-05-16",
+  "date_end": "2027-05-16",
+  "description": "O Trail da Calheta 2027 realiza-se a 16 de maio de 2027 (domingo) em Calheta, Ilha da Madeira. A prova integra oficialmente o calendário da AARAM para o Circuito Trail Madeira 2026/2027 (ver o calendário oficial do Circuito Trail Madeira).\n\nCom organização a cargo de Estrela da Calheta Futebol Clube | AARAM, o evento apresenta no quadro oficial revisto a 25 de novembro de 2026 duas distâncias pontuáveis: Trail Longo 35 km (2400 m D+) e Trail Sprint 17 km (800 m D+). Os horários exatos de partida, regulamento específico e valores de inscrição serão atualizados nesta ficha assim que a organização os oficializar.\n\nExplora também o calendário completo de Trail na Madeira e o guia oficial do Circuito Trail Madeira 2026/2027 para planear as provas pontuáveis da temporada. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail da Calheta 2027?",
+      "answer": "De acordo com o quadro oficial da AARAM revisto a 25 de novembro de 2026, o Trail da Calheta 2027 realiza-se no domingo, 16 de maio de 2027, na Calheta, Ilha da Madeira."
+    },
+    {
+      "question": "Quais são as distâncias e desníveis do Trail da Calheta 2027?",
+      "answer": "O quadro oficial da AARAM para a época 2026/2027 confirma duas provas: Trail Longo 35 km com 2400 m D+ e Trail Sprint 17 km com 800 m D+."
+    },
+    {
+      "question": "O Trail da Calheta 2027 pontua para o Circuito Trail Madeira?",
+      "answer": "Sim. A prova integra o calendário oficial do Circuito Trail Madeira 2026/2027, pontuando para os rankings regionais da AARAM."
+    },
+    {
+      "question": "Quem organiza o Trail da Calheta 2027?",
+      "answer": "A organização está a cargo do Estrela da Calheta Futebol Clube (ECFC), em articulação com a AARAM."
+    },
+    {
+      "question": "Quando abrem as inscrições e sai o regulamento detalhado?",
+      "answer": "A data, distâncias e desníveis oficiais constam no calendário da época 2026/2027 da AARAM. O regulamento específico, horários e tarifas de inscrição são publicados pela organização à medida que a prova se aproxima."
+    }
+  ],
+  "short_description": "O Trail da Calheta 2027 realiza-se a 16 de maio na Calheta, Ilha da Madeira, com percursos de 35 km (2400 m D+) e 17 km (800 m D+) no Circuito Trail Madeira.",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-da-calheta-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/02/banner-trail-da-calheta-2026-min.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-da-calheta-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/circuito-trail-madeira-discover-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
+    "trail-curto",
     "trail-longo"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
-  "organizer_slugs": [],
+  "circuits": [
+    "circuit-madeira-trail"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-madeira"
+  ],
+  "organizer": "Estrela da Calheta Futebol Clube | AARAM",
+  "organizer_slugs": [
+    "aaram"
+  ],
   "location": {
-    "name": "Calheta, Madeira",
-    "street_address": "Calheta, Madeira"
+    "name": "Calheta, Ilha da Madeira",
+    "street_address": null,
+    "locality": "Calheta",
+    "region": "Madeira",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://lap2go.com/pt/event/trail-da-calheta-2026",
+  "event_url": null,
   "registration_url": null,
-  "results_url": "https://lap2go.com/pt/event/trail-da-calheta-2026",
+  "results_url": null,
   "regulations_url": null,
-  "modified_at": "2026-08-23T21:51:09+00:00",
-  "subevents": [],
+  "modified_at": "2026-11-25T22:15:48+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 35 km",
+      "date": "2027-05-16",
+      "time": null,
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 2400 m D+"
+      ]
+    },
+    {
+      "name": "Trail Sprint 17 km",
+      "date": "2027-05-16",
+      "time": null,
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 800 m D+"
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 32.7331781,
     "longitude": -17.1928035

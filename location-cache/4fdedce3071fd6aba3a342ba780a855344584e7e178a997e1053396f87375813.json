@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "request": {
+    "address": "zona de lazer de chão de couce, ansião, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Travessa da Zona de Lazer",
+            "short_name": "Tv. da Zona de Lazer",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Chão de Couce",
+            "short_name": "Chão de Couce",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Chão de Couce",
+            "short_name": "Chão de Couce",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ansião",
+            "short_name": "Ansião",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Tv. da Zona de Lazer, Chão de Couce, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.89802640000001,
+              "lng": -8.3672943
+            },
+            "southwest": {
+              "lat": 39.8975079,
+              "lng": -8.3679578
+            }
+          },
+          "location": {
+            "lat": 39.8977389,
+            "lng": -8.3673696
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.89911613029151,
+              "lng": -8.366277069708497
+            },
+            "southwest": {
+              "lat": 39.89641816970851,
+              "lng": -8.368975030291502
+            }
+          }
+        },
+        "place_id": "ChIJ4wEt6e6OIg0RV0LOiYvkM6U",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

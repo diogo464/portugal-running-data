@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "request": {
+    "address": "estádio municipal jorge sampaio, pedroso, vila nova de gaia, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Rio da Costa",
+            "short_name": "R. Rio da Costa",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Pedroso",
+            "short_name": "Pedroso",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Pedroso e Seixezelo",
+            "short_name": "União das freguesias de Pedroso e Seixezelo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Gaia",
+            "short_name": "Vila Nova de Gaia",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4415-320",
+            "short_name": "4415-320",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Rio da Costa, 4415-320 Pedroso, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.0671433,
+            "lng": -8.5448374
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.06832473029149,
+              "lng": -8.5448374
+            },
+            "southwest": {
+              "lat": 41.0656267697085,
+              "lng": -8.5488407
+            }
+          }
+        },
+        "place_id": "ChIJAWCsLUF8JA0R1-B4wB2vzmQ",
+        "plus_code": {
+          "compound_code": "3F84+V3 Pedroso, Portugal",
+          "global_code": "8CHH3F84+V3"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest",
+          "stadium"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

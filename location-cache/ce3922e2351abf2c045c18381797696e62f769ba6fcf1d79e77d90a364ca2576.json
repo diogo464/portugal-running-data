@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são vicente, ilha da madeira, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Vicente",
+            "short_name": "São Vicente",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Vicente",
+            "short_name": "São Vicente",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Vicente",
+            "short_name": "São Vicente",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Vicente, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.8091635,
+              "lng": -17.024217
+            },
+            "southwest": {
+              "lat": 32.7784169,
+              "lng": -17.0521848
+            }
+          },
+          "location": {
+            "lat": 32.803304,
+            "lng": -17.0455668
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.8091635,
+              "lng": -17.024217
+            },
+            "southwest": {
+              "lat": 32.7784169,
+              "lng": -17.0521848
+            }
+          }
+        },
+        "place_id": "ChIJRc0CdNREYAwR1lYyzHXZ7Zs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "São Vicente",
+            "short_name": "São Vicente",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Vicente",
+            "short_name": "São Vicente",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "São Vicente, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.8156429,
+              "lng": -16.983232
+            },
+            "southwest": {
+              "lat": 32.7462877,
+              "lng": -17.0801666
+            }
+          },
+          "location": {
+            "lat": 32.803308,
+            "lng": -17.0455716
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 32.8156429,
+              "lng": -16.983232
+            },
+            "southwest": {
+              "lat": 32.7462877,
+              "lng": -17.0801666
+            }
+          }
+        },
+        "place_id": "ChIJ0Wv1YDhbYAwRPXp2nngpoIA",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

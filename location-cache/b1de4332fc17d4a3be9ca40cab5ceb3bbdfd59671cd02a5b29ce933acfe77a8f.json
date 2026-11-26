@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praça do município, valpaços, vila real, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Praça",
+            "short_name": "Rua Praça",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Tinhela e Alvarelhos",
+            "short_name": "Tinhela e Alvarelhos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valpaços",
+            "short_name": "Valpaços",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Rua Praça, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.71427509999999,
+              "lng": -7.291421399999999
+            },
+            "southwest": {
+              "lat": 41.7133247,
+              "lng": -7.291758700000001
+            }
+          },
+          "location": {
+            "lat": 41.7138107,
+            "lng": -7.2915588
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.71514888029149,
+              "lng": -7.290241069708497
+            },
+            "southwest": {
+              "lat": 41.71245091970849,
+              "lng": -7.292939030291501
+            }
+          }
+        },
+        "place_id": "ChIJiVKhWuniOg0Rz8cU4FU89ok",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Largo Praça",
+            "short_name": "Largo Praça",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Carrazedo de Montenegro",
+            "short_name": "Carrazedo de Montenegro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Carrazedo de Montenegro e Curros",
+            "short_name": "Carrazedo de Montenegro e Curros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valpaços",
+            "short_name": "Valpaços",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Praça, Carrazedo de Montenegro, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5633517,
+              "lng": -7.426432399999999
+            },
+            "southwest": {
+              "lat": 41.5630604,
+              "lng": -7.4268971
+            }
+          },
+          "location": {
+            "lat": 41.5631564,
+            "lng": -7.42671
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5645550302915,
+              "lng": -7.425315769708497
+            },
+            "southwest": {
+              "lat": 41.5618570697085,
+              "lng": -7.428013730291502
+            }
+          }
+        },
+        "place_id": "ChIJAWSpYogYOw0R_zThZWjGd7Q",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Praça",
+            "short_name": "Rua Praça",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Barreiros",
+            "short_name": "Barreiros",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sonim e Barreiros",
+            "short_name": "Sonim e Barreiros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valpaços",
+            "short_name": "Valpaços",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "5430-031",
+            "short_name": "5430-031",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Rua Praça, 5430-031 Barreiros, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.6888496,
+              "lng": -7.2273651
+            },
+            "southwest": {
+              "lat": 41.6875211,
+              "lng": -7.2283971
+            }
+          },
+          "location": {
+            "lat": 41.6882481,
+            "lng": -7.2274647
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.6895343302915,
+              "lng": -7.226532119708498
+            },
+            "southwest": {
+              "lat": 41.6868363697085,
+              "lng": -7.229230080291503
+            }
+          }
+        },
+        "place_id": "ChIJIZZf44MCOw0RFOJPQF5AzT8",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Largo Praça",
+            "short_name": "Largo Praça",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lebução",
+            "short_name": "Lebução",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lebução, Fiães e Nozelos",
+            "short_name": "Lebução, Fiães e Nozelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valpaços",
+            "short_name": "Valpaços",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo Praça, Lebução, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7561216,
+              "lng": -7.256014299999999
+            },
+            "southwest": {
+              "lat": 41.7557508,
+              "lng": -7.256604299999998
+            }
+          },
+          "location": {
+            "lat": 41.7559161,
+            "lng": -7.2563128
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7572851802915,
+              "lng": -7.254960319708496
+            },
+            "southwest": {
+              "lat": 41.7545872197085,
+              "lng": -7.2576582802915
+            }
+          }
+        },
+        "place_id": "ChIJ2e9QxLD8Og0Rsf1CR6hVwH0",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Luís Praça",
+            "short_name": "R. Luís Praça",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Lebução",
+            "short_name": "Lebução",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lebução, Fiães e Nozelos",
+            "short_name": "Lebução, Fiães e Nozelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Valpaços",
+            "short_name": "Valpaços",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Luís Praça, Lebução, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.7565231,
+              "lng": -7.2567307
+            },
+            "southwest": {
+              "lat": 41.756144,
+              "lng": -7.2567729
+            }
+          },
+          "location": {
+            "lat": 41.7563449,
+            "lng": -7.2567499
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 41.7576825302915,
+              "lng": -7.255402819708498
+            },
+            "southwest": {
+              "lat": 41.7549845697085,
+              "lng": -7.258100780291502
+            }
+          }
+        },
+        "place_id": "ChIJDSNi57D8Og0RA-Tvbbzq9R8",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

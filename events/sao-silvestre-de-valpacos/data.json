@@ -1,0 +1,113 @@
+{
+  "id": 76487,
+  "slug": "sao-silvestre-de-valpacos",
+  "url": "https://www.portugalrunning.com/eventos/sao-silvestre-de-valpacos/",
+  "title": "São Silvestre de Valpaços 2027",
+  "date": "2027-01-16",
+  "date_start": "2027-01-16",
+  "date_end": "2027-01-16",
+  "description": "A São Silvestre de Valpaços 2027 realiza-se no sábado, 16 de janeiro de 2027, às 18h00, com partida e chegada na Praça do Município de Valpaços, no distrito de Vila Real. A prova combina competição noturna em estrada, convívio comunitário e uma forte vertente solidária a favor da APPACDM de Valpaços.\n\nO programa integra uma Corrida de 10 km com cronometragem eletrónica por chip (sem tempo máximo de conclusão, com ponto de abastecimento de água e escalões Seniores, V30, V40 e V+50) e uma Caminhada de 5 km de caráter não competitivo, que arranca logo após a partida da corrida principal.\n\nOrganizada pela Liga de Desporto Amador de Valpaços em parceria com o Município de Valpaços, a prova destina 25% do valor de cada inscrição à APPACDM de Valpaços (2,50 € na corrida e 1,25 € na caminhada). O levantamento de dorsais decorre no próprio dia 16 de janeiro (10h00–12h30 e 14h30–17h30) e todos os finalistas recebem medalha. Esta prova integra o calendário oficial das Corridas de São Silvestre em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a São Silvestre de Valpaços 2027?",
+      "answer": "A São Silvestre de Valpaços 2027 realiza-se no sábado, 16 de janeiro de 2027, às 18h00, com partida e chegada na Praça do Município de Valpaços (distrito de Vila Real)."
+    },
+    {
+      "question": "Quais são as distâncias e os horários do programa?",
+      "answer": "A Corrida de 10 km (com cronometragem por chip e sem tempo limite) parte às 18h00, seguida imediatamente pela Caminhada não competitiva de 5 km."
+    },
+    {
+      "question": "Quais são os preços de inscrição da São Silvestre de Valpaços 2027?",
+      "answer": "A Corrida de 10 km custa 10,00 € até 31 de dezembro de 2026, 12,50 € de 1 a 15 de janeiro (12,00 € online até 10 jan) e 15,00 € no dia da prova. A Caminhada de 5 km tem o valor único de 5,00 €."
+    },
+    {
+      "question": "Onde e a que horas se levantam os dorsais?",
+      "answer": "O levantamento dos dorsais e material de participação decorre no secretariado do evento no próprio dia 16 de janeiro de 2027, entre as 10h00 e as 12h30 e entre as 14h30 e as 17h30."
+    },
+    {
+      "question": "A São Silvestre de Valpaços tem vertente solidária?",
+      "answer": "Sim. A organização destina 25% do valor de cada inscrição à APPACDM de Valpaços — 2,50 € por cada inscrição na Corrida de 10 km e 1,25 € por cada inscrição na Caminhada de 5 km."
+    }
+  ],
+  "short_description": "A São Silvestre de Valpaços 2027 realiza-se a 16 de janeiro às 18h00 em Valpaços, Vila Real, com corrida 10 km e caminhada 5 km solidária. Consulta o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sao-silvestre-de-valpacos-2027.webp",
+  "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sao-silvestre-de-valpacos-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-sao-silvestre-de-valpacos.webp"
+  ],
+  "categories": [
+    "10k",
+    "run",
+    "saint-silvester",
+    "walk"
+  ],
+  "category_slugs": [
+    "caminhada",
+    "corrida",
+    "corrida-10-km",
+    "sao-silvestre"
+  ],
+  "circuits": [],
+  "circuit_slugs": [],
+  "organizer": "Liga de Desporto Amador de Valpaços e Município de Valpaços",
+  "organizer_slugs": [],
+  "location": {
+    "name": "Praça do Município, Valpaços, Vila Real",
+    "street_address": "Praça do Município",
+    "locality": "Valpaços",
+    "region": "Vila Real",
+    "country": "PT"
+  },
+  "terrain_profile": "Urbano ondulado",
+  "surface_type": "Asfalto urbano no centro de Valpaços",
+  "logistics_support": null,
+  "event_url": null,
+  "registration_url": "https://sinctime.com/evento/576",
+  "results_url": null,
+  "regulations_url": "https://sinctime.com/storage/files/eventos/73ff/b4ae/3401/431b/8d9a/9023/2110/203c.pdf",
+  "modified_at": "2026-11-25T23:58:18+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 10 km",
+      "date": "2027-01-16",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Até 31 de dezembro de 2026",
+          "price": "10,00 €",
+          "until": "2026-12-31"
+        },
+        {
+          "name": "De 1 a 15 de janeiro de 2027",
+          "price": "12,50 €",
+          "after": "2027-01-01",
+          "until": "2027-01-15",
+          "after_inclusive": true
+        },
+        {
+          "name": "No dia da prova (16 de janeiro de 2027)",
+          "price": "15,00 € (2027-01-16)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 5 km",
+      "date": "2027-01-16",
+      "time": "18:00",
+      "pricing": [
+        {
+          "name": "Até 10 de janeiro de 2027 (online)",
+          "price": "5,00 € (2027-01-10)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
+  "coordinates": {
+    "latitude": 41.7138107,
+    "longitude": -7.2915588
+  }
+}

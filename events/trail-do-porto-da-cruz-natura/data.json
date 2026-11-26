@@ -1,17 +1,39 @@
 {
-  "id": 52923,
+  "id": 75919,
   "slug": "trail-do-porto-da-cruz-natura",
   "url": "https://www.portugalrunning.com/eventos/trail-do-porto-da-cruz-natura/",
-  "title": "Trail do Porto da Cruz Natura 2026",
-  "date": "2026-07-19",
-  "date_start": "2026-07-19",
-  "date_end": null,
-  "description": "A Junta de Freguesia do Porto da Cruz é a entidade organizadora do evento denominado ‘13º Trail Porto da Cruz Natura’, que decorrerá a 19 de Julho de 2026.\n\nO Trail do Porto da Cruz Natura é um evento que integra três provas, Trail do Porto da Cruz Natura 50km (TUPCN com cerca de 50km 3300mD+), o Trail Longo do Porto da Cruz Natura (TLPCN com cerca de 25km 1500mD+) e o Trail Curto do Porto da Cruz Natura (TCPCN com cerca de 12km 350m D+).\n\nEste evento decorrerá com absoluto respeito pelo meio ambiente.",
-  "faq": [],
-  "short_description": "Guia completo da Trail do Porto da Cruz Natura 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/07/504378171_1368411731765631_7665017484910859570_n.webp",
+  "title": "Trail do Porto da Cruz Natura 2027",
+  "date": "2027-07-18",
+  "date_start": "2027-07-18",
+  "date_end": "2027-07-18",
+  "description": "O Trail do Porto da Cruz Natura 2027 realiza-se a 18 de julho de 2027 (domingo) em Porto da Cruz, Machico. A prova integra oficialmente o calendário da AARAM como a 12ª etapa do Circuito Trail Madeira 2026/2027 (ver todas as 14 etapas do Circuito Trail Madeira).\n\nCom organização a cargo de Junta de Freguesia do Porto da Cruz | AARAM, o evento apresenta as distâncias oficiais do quadro da época 2026/2027 (Trail Ultra 50 km, Trail Longo 30 km, Trail Sprint 15 km). Os horários exatos de partida, regulamento específico e valores de inscrição serão atualizados nesta ficha assim que a organização os oficializar.\n\nExplora também o calendário completo de Trail na Madeira e o guia oficial do Circuito Trail Madeira 2026/2027 para planear as provas pontuáveis da temporada. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail do Porto da Cruz Natura 2027?",
+      "answer": "O Trail do Porto da Cruz Natura 2027 está agendado para domingo, 18 de julho de 2027, em Porto da Cruz, Machico."
+    },
+    {
+      "question": "Quais são as distâncias do Trail do Porto da Cruz Natura 2027?",
+      "answer": "De acordo com o quadro oficial da AARAM para a época 2026/2027, a prova contempla: Trail Ultra 50 km, Trail Longo 30 km, Trail Sprint 15 km."
+    },
+    {
+      "question": "O Trail do Porto da Cruz Natura 2027 pontua para o Circuito Trail Madeira?",
+      "answer": "Sim. A prova corresponde à 12ª etapa do Circuito Trail Madeira 2026/2027, pontuando para os rankings oficiais da AARAM."
+    },
+    {
+      "question": "Quem organiza o Trail do Porto da Cruz Natura 2027?",
+      "answer": "A organização está a cargo de Junta de Freguesia do Porto da Cruz | AARAM."
+    },
+    {
+      "question": "Quando abrem as inscrições e sai o regulamento detalhado?",
+      "answer": "As datas e distâncias oficiais constam no calendário da época 2026/2027 da AARAM. O regulamento específico, horários e tarifas de inscrição são publicados pela organização à medida que a data da prova se aproxima."
+    }
+  ],
+  "short_description": "O Trail do Porto da Cruz Natura 2027 realiza-se a 18 de julho em Machico, Madeira, com 50 km, 30 km e 15 km no Circuito Trail Madeira 2026/2027. Vê o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-do-porto-da-cruz-natura-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/07/504378171_1368411731765631_7665017484910859570_n.webp"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-do-porto-da-cruz-natura-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/circuito-trail-madeira-discover-2027.webp"
   ],
   "categories": [
     "trail"
@@ -23,28 +45,54 @@
     "trail-ultra"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "circuit-madeira-trail"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "circuito-trail-madeira"
   ],
-  "organizer": null,
-  "organizer_slugs": [],
+  "organizer": "Junta de Freguesia do Porto da Cruz | AARAM",
+  "organizer_slugs": [
+    "aaram"
+  ],
   "location": {
-    "name": "Machico, Ilha da Madeira",
-    "street_address": "Machico, Ilha da Madeira"
+    "name": "Porto da Cruz, Machico",
+    "street_address": "Porto da Cruz",
+    "locality": "Machico",
+    "region": "Madeira",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://www.trail-natura.com/pt/",
+  "event_url": null,
   "registration_url": null,
-  "results_url": "https://www.trail-natura.com/pt/",
+  "results_url": null,
   "regulations_url": null,
-  "modified_at": "2026-08-23T20:29:03+00:00",
-  "subevents": [],
+  "modified_at": "2026-11-25T08:08:28+00:00",
+  "subevents": [
+    {
+      "name": "Trail Ultra 50 km",
+      "date": "2027-07-18",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Trail Longo 30 km",
+      "date": "2027-07-18",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Trail Sprint / Jovem 15 km",
+      "date": "2027-07-18",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
-    "latitude": 32.7290634,
-    "longitude": -16.7745121
+    "latitude": 32.7641909,
+    "longitude": -16.82826
   }
 }

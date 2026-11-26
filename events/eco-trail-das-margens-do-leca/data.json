@@ -1,17 +1,39 @@
 {
-  "id": 48438,
+  "id": 76524,
   "slug": "eco-trail-das-margens-do-leca",
   "url": "https://www.portugalrunning.com/eventos/eco-trail-das-margens-do-leca/",
-  "title": "Eco Trail das Margens do Leça 2026",
-  "date": "2026-05-17",
-  "date_start": "2026-05-17",
-  "date_end": null,
-  "description": "O 2º Eco Trail das Margens do Leça realiza-se a 17 de maio de 2026, com partida e chegada no Largo do Souto, em Custóias (Matosinhos), oferecendo um percurso predominantemente de trail que percorre as margens recuperadas do Rio Leça. O evento conta com três distâncias: Trail Longo (18 km), Trail Curto (12 km) e uma Caminhada (6 km), permitindo aos participantes desfrutar de um ambiente que funde natureza e zonas urbanas num percurso de baixo desnível técnico. A sua característica única é a promoção da sustentabilidade e a valorização do corredor ecológico do Leça, sendo uma prova ideal para quem procura rapidez e contacto com a biodiversidade ribeirinha no mês de maio.",
-  "faq": [],
-  "short_description": "Guia completo da Eco Trail das Margens do Leça 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/01/banner-eco-trail-margens-leca-2026_Rev20260130-min.jpg",
+  "title": "Eco Trail das Margens do Leça 2027",
+  "date": "2027-05-02",
+  "date_start": "2027-05-02",
+  "date_end": "2027-05-02",
+  "description": "O Eco Trail das Margens do Leça 2027 (3ª edição) realiza-se no domingo, 2 de maio de 2027, com partida e chegada no Largo do Souto, em Custóias, concelho de Matosinhos (distrito do Porto). O evento valoriza o contacto com a natureza e os trilhos ribeirinhos do Rio Leça.\n\nO programa integra o Trail Longo de 18 km (partida às 09h00), o Trail Curto de 13 km (partida às 09h20) e uma Caminhada de 7 km que arranca logo após o Trail Curto, seguindo pelo Corredor Verde do Leça até à Ponte do Carro antes do regresso ao Largo do Souto.\n\nOrganizado pelo Centro Popular dos Trabalhadores do Bairro de Carcavelos em parceria com as Juntas de Freguesia de Custóias, Leça do Balio e Guifões e a Câmara Municipal de Matosinhos, o evento tem limite de 1.500 participantes e inclui t-shirt técnica, medalha nas provas competitivas, seguro desportivo, banhos quentes e lanche reforçado no final. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Eco Trail das Margens do Leça 2027?",
+      "answer": "A 3ª edição realiza-se no domingo, 2 de maio de 2027, com partida e chegada no Largo do Souto, em Custóias, concelho de Matosinhos (Porto)."
+    },
+    {
+      "question": "Quais são as distâncias e os horários de partida?",
+      "answer": "O Trail Longo de 18 km parte às 09h00, o Trail Curto de 13 km parte às 09h20 e a Caminhada de 7 km pelo Corredor Verde do Leça arranca logo após a partida do Trail Curto."
+    },
+    {
+      "question": "Quais são os preços e fases de inscrição do Eco Trail das Margens do Leça 2027?",
+      "answer": "Até 31 de março de 2027, os valores são 13,00 € (Trail Longo 18 km), 11,00 € (Trail Curto 13 km) e 5,00 € (Caminhada 7 km). A partir de 1 de abril sobem para 16,00 €, 14,00 € e 8,00 €, respetivamente (limite de 1.500 participantes)."
+    },
+    {
+      "question": "O que está incluído na inscrição?",
+      "answer": "A inscrição inclui t-shirt técnica alusiva ao evento, medalha de participação nas provas competitivas, seguro desportivo, acesso a balneários com banhos quentes e lanche reforçado no final."
+    },
+    {
+      "question": "Qual é a idade mínima de participação?",
+      "answer": "As provas competitivas (18 km e 13 km) destinam-se a maiores de 18 anos, permitindo atletas de 16 e 17 anos com autorização dos responsáveis legais. Na Caminhada de 7 km podem participar menores de 10 anos acompanhados por um adulto."
+    }
+  ],
+  "short_description": "O 3º Eco Trail das Margens do Leça 2027 realiza-se a 2 de maio em Custóias, Matosinhos, com 18 km, 13 km e caminhada 7 km. Consulta horários, preços e guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-eco-trail-das-margens-do-leca-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/01/banner-eco-trail-margens-leca-2026_Rev20260130-min.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-eco-trail-das-margens-do-leca-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-eco-trail-das-margens-do-leca.webp"
   ],
   "categories": [
     "trail",
@@ -24,23 +46,84 @@
   ],
   "circuits": [],
   "circuit_slugs": [],
-  "organizer": null,
+  "organizer": "Centro Popular dos Trabalhadores do Bairro de Carcavelos",
   "organizer_slugs": [],
   "location": {
-    "name": "Custóias, Matosinhos",
-    "street_address": "Custóias, Matosinhos"
+    "name": "Largo do Souto, Custóias, Matosinhos",
+    "street_address": "Largo do Souto",
+    "locality": "Matosinhos",
+    "region": "Porto",
+    "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Ondulado suave ao longo das margens do Rio Leça",
+  "surface_type": "Caminhos rurais, trilhos ribeirinhos e Corredor Verde do Rio Leça",
   "logistics_support": null,
-  "event_url": "https://lap2go.com/pt/event/eco-trail-margens-leca-2026",
-  "registration_url": null,
-  "results_url": "https://lap2go.com/pt/event/eco-trail-margens-leca-2026",
-  "regulations_url": null,
-  "modified_at": "2026-10-31T20:42:42+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://lap2go.com/pt/event/eco-trail-margens-leca-2027",
+  "results_url": null,
+  "regulations_url": "https://s3.lap2go.com/events/2027/eco-trail-margens-leca/Regulamento-eco-trail-margens-leca-2027-min.pdf",
+  "modified_at": "2026-11-26T00:22:01+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 18 km",
+      "date": "2027-05-02",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (30 de novembro de 2026 a 31 de março de 2027)",
+          "price": "13,00 € (2027-03-31)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (1 a 28 de abril de 2027)",
+          "price": "16,00 € (2027-04-28)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Trail Curto 13 km",
+      "date": "2027-05-02",
+      "time": "09:20",
+      "pricing": [
+        {
+          "name": "1ª Fase (30 de novembro de 2026 a 31 de março de 2027)",
+          "price": "11,00 € (2027-03-31)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (1 a 28 de abril de 2027)",
+          "price": "14,00 € (2027-04-28)",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 7 km",
+      "date": "2027-05-02",
+      "time": "09:25",
+      "pricing": [
+        {
+          "name": "1ª Fase (30 de novembro de 2026 a 31 de março de 2027)",
+          "price": "5,00 € (2027-03-31)",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (1 a 28 de abril de 2027)",
+          "price": "8,00 € (2027-04-28)",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
-    "latitude": 41.2023934,
-    "longitude": -8.6414565
+    "latitude": 41.2026868,
+    "longitude": -8.642112599999999
   }
 }

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "porto santo, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Porto Santo",
+            "short_name": "Porto Santo",
+            "types": [
+              "establishment",
+              "natural_feature"
+            ]
+          },
+          {
+            "long_name": "Porto Santo",
+            "short_name": "Porto Santo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto Santo",
+            "short_name": "Porto Santo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Porto Santo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 33.1091421,
+              "lng": -16.289275
+            },
+            "southwest": {
+              "lat": 33.0242169,
+              "lng": -16.3979016
+            }
+          },
+          "location": {
+            "lat": 33.0759749,
+            "lng": -16.3346061
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 33.1091421,
+              "lng": -16.289275
+            },
+            "southwest": {
+              "lat": 33.0242169,
+              "lng": -16.3979016
+            }
+          }
+        },
+        "place_id": "ChIJd7YPgqrCXwwRVOzxsD2Kwms",
+        "types": [
+          "establishment",
+          "natural_feature"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

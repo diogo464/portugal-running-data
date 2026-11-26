@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "request": {
+    "address": "largo do souto, custóias, matosinhos, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Largo do Souto",
+            "short_name": "Largo do Souto",
+            "types": [
+              "establishment",
+              "park",
+              "point_of_interest"
+            ]
+          },
+          {
+            "long_name": "Jardim do Largo do Souto",
+            "short_name": "Jardim do Largo do Souto",
+            "types": [
+              "premise"
+            ]
+          },
+          {
+            "long_name": "784",
+            "short_name": "784",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua António Sérgio",
+            "short_name": "R. António Sérgio",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Custóias",
+            "short_name": "Custóias",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Custóias, Leça do Balio e Guifões",
+            "short_name": "União das freguesias de Custóias, Leça do Balio e Guifões",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Matosinhos",
+            "short_name": "Matosinhos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4460-707",
+            "short_name": "4460-707",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Largo do Souto, Jardim do Largo do Souto, R. António Sérgio 784, 4460-707 Custóias, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.2026868,
+            "lng": -8.642112599999999
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 41.2043538302915,
+              "lng": -8.640562219708498
+            },
+            "southwest": {
+              "lat": 41.2016558697085,
+              "lng": -8.643260180291502
+            }
+          }
+        },
+        "place_id": "ChIJPzNzZwxmJA0R2O5S6_C8vpo",
+        "plus_code": {
+          "compound_code": "6935+35 Custóias, Portugal",
+          "global_code": "8CHH6935+35"
+        },
+        "types": [
+          "establishment",
+          "park",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "request": {
+    "address": "rua velha da ajuda, são martinho, funchal, madeira, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Velha da Ajuda",
+            "short_name": "R. Velha da Ajuda",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "São Martinho",
+            "short_name": "São Martinho",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Funchal",
+            "short_name": "Funchal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Martinho",
+            "short_name": "São Martinho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Funchal",
+            "short_name": "Funchal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madeira",
+            "short_name": "Madeira",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Velha da Ajuda, São Martinho, Funchal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 32.6407617,
+              "lng": -16.9299579
+            },
+            "southwest": {
+              "lat": 32.6370555,
+              "lng": -16.9454524
+            }
+          },
+          "location": {
+            "lat": 32.638438,
+            "lng": -16.937609
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 32.6407617,
+              "lng": -16.9299579
+            },
+            "southwest": {
+              "lat": 32.6370555,
+              "lng": -16.9454524
+            }
+          }
+        },
+        "place_id": "ChIJBZT--_NfYAwRHCQJ1rcq-nE",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

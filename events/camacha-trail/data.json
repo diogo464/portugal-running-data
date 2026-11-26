@@ -1,17 +1,39 @@
 {
-  "id": 51646,
+  "id": 75920,
   "slug": "camacha-trail",
   "url": "https://www.portugalrunning.com/eventos/camacha-trail/",
-  "title": "Camacha Trail 2026",
-  "date": "2026-08-02",
-  "date_start": "2026-08-02",
-  "date_end": null,
-  "description": "O “Camacha Trail” é um evento de Trail Running, que ocorre na Freguesia da Camacha, Santa Cruz, na ilha da Madeira. As provas apresentam-se em formato circular e integram o Circuito Regional “Trail Madeira” 2026/2026 da AARAM – Associação de Atletismo da Região Autónoma da Madeira.",
-  "faq": [],
-  "short_description": "Guia completo da Camacha Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/camacha-trail-2026.webp",
+  "title": "Camacha Trail 2027",
+  "date": "2027-08-01",
+  "date_start": "2027-08-01",
+  "date_end": "2027-08-01",
+  "description": "O Camacha Trail 2027 realiza-se a 1 de agosto de 2027 (domingo) em Camacha, Santa Cruz. A prova integra oficialmente o calendário da AARAM como a 13ª etapa do Circuito Trail Madeira 2026/2027 (ver todas as 14 etapas do Circuito Trail Madeira).\n\nCom organização a cargo de Casa do Povo da Camacha | AARAM, o evento apresenta as distâncias oficiais do quadro da época 2026/2027 (Trail Longo 26 km, Trail Sprint 15 km, Trail Jovem 9 km). Os horários exatos de partida, regulamento específico e valores de inscrição serão atualizados nesta ficha assim que a organização os oficializar.\n\nExplora também o calendário completo de Trail na Madeira e o guia oficial do Circuito Trail Madeira 2026/2027 para planear as provas pontuáveis da temporada. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Camacha Trail 2027?",
+      "answer": "O Camacha Trail 2027 está agendado para domingo, 1 de agosto de 2027, em Camacha, Santa Cruz."
+    },
+    {
+      "question": "Quais são as distâncias do Camacha Trail 2027?",
+      "answer": "De acordo com o quadro oficial da AARAM para a época 2026/2027, a prova contempla: Trail Longo 26 km, Trail Sprint 15 km, Trail Jovem 9 km."
+    },
+    {
+      "question": "O Camacha Trail 2027 pontua para o Circuito Trail Madeira?",
+      "answer": "Sim. A prova corresponde à 13ª etapa do Circuito Trail Madeira 2026/2027, pontuando para os rankings oficiais da AARAM."
+    },
+    {
+      "question": "Quem organiza o Camacha Trail 2027?",
+      "answer": "A organização está a cargo de Casa do Povo da Camacha | AARAM."
+    },
+    {
+      "question": "Quando abrem as inscrições e sai o regulamento detalhado?",
+      "answer": "As datas e distâncias oficiais constam no calendário da época 2026/2027 da AARAM. O regulamento específico, horários e tarifas de inscrição são publicados pela organização à medida que a data da prova se aproxima."
+    }
+  ],
+  "short_description": "O Camacha Trail 2027 realiza-se a 1 de agosto na Camacha, Santa Cruz, Madeira, com provas de 26 km, 15 km e 9 km no Circuito Trail Madeira. Consulta o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-camacha-trail-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/09/camacha-trail-2026.webp"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-camacha-trail-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/circuito-trail-madeira-discover-2027.webp"
   ],
   "categories": [
     "trail"
@@ -21,23 +43,51 @@
     "trail-curto",
     "trail-longo"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
-  "organizer_slugs": [],
+  "circuits": [
+    "circuit-madeira-trail"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-madeira"
+  ],
+  "organizer": "Casa do Povo da Camacha | AARAM",
+  "organizer_slugs": [
+    "aaram"
+  ],
   "location": {
-    "name": "Camacha, Madeira",
-    "street_address": "Camacha, Madeira"
+    "name": "Camacha, Santa Cruz",
+    "street_address": "Camacha",
+    "locality": "Santa Cruz",
+    "region": "Madeira",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://lap2go.com/pt/event/camacha-trail-2026",
+  "event_url": null,
   "registration_url": null,
-  "results_url": "https://lap2go.com/pt/event/camacha-trail-2026",
+  "results_url": null,
   "regulations_url": null,
-  "modified_at": "2026-08-23T20:37:01+00:00",
-  "subevents": [],
+  "modified_at": "2026-11-25T08:08:55+00:00",
+  "subevents": [
+    {
+      "name": "Trail Longo 26 km",
+      "date": "2027-08-01",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Trail Sprint 15 km",
+      "date": "2027-08-01",
+      "time": null,
+      "pricing": []
+    },
+    {
+      "name": "Trail Jovem 9 km",
+      "date": "2027-08-01",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 32.6801685,
     "longitude": -16.8466102

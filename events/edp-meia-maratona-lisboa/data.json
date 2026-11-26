@@ -6,7 +6,7 @@
   "date": "2027-03-07",
   "date_start": "2027-03-07",
   "date_end": "2027-03-07",
-  "description": "A EDP Meia Maratona de Lisboa 2027 (conhecida como Meia de Lisboa) realiza-se no domingo, 7 de março de 2027, com início previsto para as 09:30, travessia da Ponte 25 de Abril e chegada na Praça do Império, em frente ao Centro Cultural de Belém e ao Mosteiro dos Jerónimos, em Lisboa. Organizada pelo Maratona Clube de Portugal, integra o circuito SuperHalfs e possui a chancela World Athletics Elite Label.\n\nA prova principal de 21,097 km (limitada a 20 000 participantes, idade mínima de 18 anos) dispõe de tempo limite de 3 horas (até às 12:30), abastecimentos oficiais a cada 5 km e pacers de ritmo (<4:00, <4:30, <5:00 e <5:30 min/km), acompanhada no mesmo dia pela Vodafone 10K. O evento tem transmissão em direto na RTP 1 e o apoio das autarquias de Lisboa, Oeiras e Almada.\n\nO levantamento do dorsal e do kit de participação (t-shirt técnica, dorsal e saco de equipamento) decorre na SportExpo, na Sala Rio do Centro de Congressos de Lisboa, nos dias 4, 5 e 6 de março de 2027, das 10:00 às 20:00, não havendo entrega no dia da prova. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "description": "A EDP Meia Maratona de Lisboa 2027 (conhecida como Meia de Lisboa) realiza-se no domingo, 7 de março de 2027, com início previsto para as 09:30, travessia da Ponte 25 de Abril e chegada na Praça do Império, em frente ao Centro Cultural de Belém e ao Mosteiro dos Jerónimos, em Lisboa. Organizada pelo Maratona Clube de Portugal, integra o circuito SuperHalfs e possui a chancela World Athletics Elite Label.\n\nA prova principal de 21,097 km (limitada a 20 000 participantes, idade mínima de 18 anos) encontra-se com inscrições esgotadas e Lista de Espera oficial aberta (com prioridade para portadores do Passaporte SuperHalfs), dispondo de tempo limite de 3 horas (até às 12:30), abastecimentos oficiais a cada 5 km e pacers de ritmo (<4:00, <4:30, <5:00 e <5:30 min/km). No mesmo domingo decorre a Vodafone 10K (inscrições abertas a 37,00 €), antecedida no sábado (6 de março) pela Hyundai 7K (15,00 €), Mimosa Passeio da Família (4 km) e EDP New Generation (1,5 km).\n\nO levantamento do dorsal e do kit de participação (t-shirt técnica, dorsal e saco de equipamento) decorre na SportExpo, na Sala Rio do Centro de Congressos de Lisboa, nos dias 4, 5 e 6 de março de 2027, das 10:00 às 20:00, não havendo entrega no dia da prova. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
   "faq": [
     {
       "question": "Quando e a que horas parte a EDP Meia Maratona de Lisboa 2027?",
@@ -25,11 +25,11 @@
       "answer": "Sim. A organização disponibiliza abastecimentos oficiais a cada 5 km e na meta, bem como pacers oficiais para os ritmos de <4:00, <4:30, <5:00 e <5:30 min/km."
     },
     {
-      "question": "Qual é a idade mínima e o limite de participantes?",
-      "answer": "A EDP Meia Maratona de Lisboa (21,097 km) tem idade mínima de 18 anos e um limite máximo de 20 000 participantes, integrando o circuito internacional SuperHalfs."
+      "question": "As inscrições para a EDP Meia Maratona de Lisboa 2027 estão abertas e qual é o preço?",
+      "answer": "Os 21,097 km (limite de 20 000 atletas, idade mínima de 18 anos) encontram-se esgotados, mas está aberta a Lista de Espera oficial (com prioridade para membros SuperHalfs). Para o mesmo domingo (7 de março), a Vodafone 10K tem inscrições abertas a 37,00 €."
     }
   ],
-  "short_description": "A EDP Meia Maratona de Lisboa 2027 realiza-se a 7 de março às 09:30 na Ponte 25 de Abril até Belém (21,1 km e 10 km). Consulta regulamento, SportExpo e guia!",
+  "short_description": "A EDP Meia Maratona de Lisboa 2027 realiza-se a 7 de março às 09:30 na Ponte 25 de Abril até Belém (21,1 km e 10 km). Consulta lista de espera, preços e guia!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-edp-meia-maratona-lisboa-2027-v2.webp",
   "images": [
     "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-edp-meia-maratona-lisboa-2027-v2.webp",
@@ -54,8 +54,8 @@
   "organizer": "Maratona Clube de Portugal (MCP)",
   "organizer_slugs": [],
   "location": {
-    "name": "Ponte 25 de Abril → Belém, Lisboa",
-    "street_address": "Ponte 25 de Abril → Belém",
+    "name": "Lisboa",
+    "street_address": null,
     "locality": "Lisboa",
     "region": "Lisboa",
     "country": "PT"
@@ -67,7 +67,7 @@
   "registration_url": "https://maratonaclubedeportugal.com/corrida-marco/edp-meia-maratona-de-lisboa/",
   "results_url": null,
   "regulations_url": "https://maratonaclubedeportugal.com/wp-content/uploads/REGULAMENTO_EDP_MEIA-_MARATONA_DE-LISBOA_2027_PT-.docx.pdf",
-  "modified_at": "2026-11-22T19:15:53+00:00",
+  "modified_at": "2026-11-25T17:09:01+00:00",
   "subevents": [
     {
       "name": "EDP Meia Maratona de Lisboa 21,1 km (21,097 km)",
@@ -79,11 +79,18 @@
       "name": "Vodafone 10K (10 km)",
       "date": "2027-03-07",
       "time": "09:30",
-      "pricing": []
+      "pricing": [
+        {
+          "name": null,
+          "price": "37,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
     }
   ],
   "coordinates": {
-    "latitude": 38.6995436,
-    "longitude": -9.179240799999999
+    "latitude": 38.7222524,
+    "longitude": -9.1393366
   }
 }

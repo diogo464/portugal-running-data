@@ -1,17 +1,39 @@
 {
-  "id": 50164,
+  "id": 76550,
   "slug": "trail-serra-das-flores",
   "url": "https://www.portugalrunning.com/eventos/trail-serra-das-flores/",
-  "title": "Trail Serra das Flores 2026",
-  "date": "2026-05-31",
-  "date_start": "2026-05-31",
-  "date_end": null,
-  "description": "O Trail Serra das Flores 2026 realiza-se na localidade de Gondomar, no distrito do Porto, percorrendo trilhos técnicos e montanhosos da Serra das Flores e montes adjacentes. Previsto para o mês de maio (especificamente a 31 de maio de 2026), o evento\n\nO TSF – TRAIL SERRA DAS FLORES, é um evento de trail-running que decorre na Serra das Flores e montes adjacentes e que integra 3 provas, todas elas de formato circular, non-stop: – TRAIL CURTO SERRA DAS FLORES 21km – (TCSF 21) – MINI TRAIL SERRA DAS FLORES 12km – (MTSF 12) – CAMINHADA TRAIL SERRA DAS FLORES – 10km – (CTSF 10) A organização estará a cargo da S4L, com a coorganização da Câmara Municipal de Gondomar (CMG) e Junta da União de Freguesias de Melres e Medas (JUFMM)",
-  "faq": [],
-  "short_description": "Guia completo da Trail Serra das Flores 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/03/69c49d6d84152_272448990_102973655631916_6230169175351274735_n.jpg",
+  "title": "Trail Serra das Flores 2027",
+  "date": "2027-05-16",
+  "date_start": "2027-05-16",
+  "date_end": "2027-05-16",
+  "description": "O Trail Serra das Flores 2027 (6ª edição) realiza-se no domingo, 16 de maio de 2027, com partida e chegada junto à Escola Básica e Secundária à Beira Douro, em Medas (União de Freguesias de Melres e Medas, concelho de Gondomar, distrito do Porto).\n\nOs percursos atravessam a EN108 para explorar os trilhos e estradões florestais da Serra das Flores em três distâncias: o Trail Curto TCSF 21 (21 km com 800 m D+, partida às 09h00 e limite de 4h00), o Mini Trail MTSF 12 (12 km com 400 m D+, partida às 09h30 e limite de 3h00) e a Caminhada CTSF 10 (10 km com 200 m D+, partida às 09h45).\n\nOrganizado pela S4L com coorganização da Câmara Municipal de Gondomar e da Junta da União de Freguesias de Melres e Medas, o evento conta com secretariado no sábado, 15 de maio (14h00–20h00), e no domingo a partir das 07h00, com cerimónia de entrega de prémios às 12h30. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Serra das Flores 2027?",
+      "answer": "A 6ª edição realiza-se no domingo, 16 de maio de 2027, com partida e chegada na Escola Básica e Secundária à Beira Douro, em Medas (União de Freguesias de Melres e Medas, Gondomar, Porto)."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e tempos limite?",
+      "answer": "O Trail Curto (TCSF 21) tem 21 km com 800 m D+ e limite de 4h00; o Mini Trail (MTSF 12) tem 12 km com 400 m D+ e limite de 3h00; a Caminhada (CTSF 10) tem 10 km com 200 m D+ e limite de 3h00."
+    },
+    {
+      "question": "Quais são os horários de partida do Trail Serra das Flores 2027?",
+      "answer": "O Trail Curto 21 km parte às 09h00, o Mini Trail 12 km parte às 09h30 e a Caminhada 10 km parte às 09h45. A entrega de prémios inicia-se às 12h30."
+    },
+    {
+      "question": "Onde e quando funciona o secretariado da prova?",
+      "answer": "O secretariado funciona na Escola Básica e Secundária à Beira Douro (Medas) no sábado, 15 de maio (14h00 às 20h00), e no domingo, 16 de maio, a partir das 07h00."
+    },
+    {
+      "question": "Quem organiza o Trail Serra das Flores em Gondomar?",
+      "answer": "O evento é organizado pela S4L, com a coorganização da Câmara Municipal de Gondomar e da Junta da União de Freguesias de Melres e Medas."
+    }
+  ],
+  "short_description": "O 6º Trail Serra das Flores 2027 realiza-se a 16 de maio em Medas, Gondomar (Porto), com 21 km (800 m D+), 12 km e caminhada 10 km. Consulta horários e guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-serra-das-flores-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/03/69c49d6d84152_272448990_102973655631916_6230169175351274735_n.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-serra-das-flores-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-trail-serra-das-flores.webp"
   ],
   "categories": [
     "trail",
@@ -29,23 +51,54 @@
   "circuit_slugs": [
     "circuito-atrp"
   ],
-  "organizer": null,
+  "organizer": "S4L, Câmara Municipal de Gondomar e Junta da União de Freguesias de Melres e Medas",
   "organizer_slugs": [],
   "location": {
-    "name": "Gondomar, Porto",
-    "street_address": "Gondomar, Porto"
+    "name": "Escola Básica e Secundária à Beira Douro, Medas, Gondomar",
+    "street_address": "Escola Básica e Secundária à Beira Douro",
+    "locality": "Gondomar",
+    "region": "Porto",
+    "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Montanhoso na Serra das Flores (até 800 m D+)",
+  "surface_type": "Trilhos técnicos, caminhos e estradões florestais na Serra das Flores",
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/trail-serra-das-flores-2026",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/trail-serra-das-flores-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:12:01+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://stopandgo.net/events/trail-serra-das-flores-2027",
+  "results_url": null,
+  "regulations_url": "https://stopandgo.net/storage/events/trail-serra-das-flores-2027/regulamento_pt_1795598085.pdf",
+  "modified_at": "2026-11-26T00:30:05+00:00",
+  "subevents": [
+    {
+      "name": "Trail Curto (TCSF 21) (21 km)",
+      "date": "2027-05-16",
+      "time": "09:00",
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 800 m D+"
+      ]
+    },
+    {
+      "name": "Mini Trail (MTSF 12) (12 km)",
+      "date": "2027-05-16",
+      "time": "09:30",
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 400 m D+"
+      ]
+    },
+    {
+      "name": "Caminhada (CTSF 10) (10 km)",
+      "date": "2027-05-16",
+      "time": "09:45",
+      "pricing": [],
+      "schedule_notes": [
+        "⛰️ 200 m D+"
+      ]
+    }
+  ],
   "coordinates": {
-    "latitude": 41.1178539,
-    "longitude": -8.495222799999999
+    "latitude": 41.0728211,
+    "longitude": -8.453744799999999
   }
 }
