@@ -1,44 +1,96 @@
 {
-  "id": 46922,
+  "id": 76844,
   "slug": "che-a-correr",
   "url": "https://www.portugalrunning.com/eventos/che-a-correr/",
-  "title": "Che a Correr 2026",
-  "date": "2026-03-22",
-  "date_start": "2026-03-22",
-  "date_end": null,
-  "description": "A IIª EDIÇÃO CHE A CORRER é um evento de natureza desportiva, que visa promover o desporto e hábitos de vida saudáveis. O evento é uma organização conjunta entre a AA CHE Morense, a Câmara Municipal de Mora e a Junta de Freguesia de Mora.",
-  "faq": [],
-  "short_description": "Guia completo da Che a Correr 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2025/11/6926debcd0a7e_4061_cartaz-cartaz_460.jpg",
+  "title": "CHE a Correr 2027",
+  "date": "2027-03-21",
+  "date_start": "2027-03-21",
+  "date_end": "2027-03-21",
+  "description": "O CHE a Correr 2027 (3ª edição) realiza-se no dia 21 de março de 2027 (domingo) na Vila de Mora, no distrito de Évora, numa organização conjunta da AA CHE Morense, da Câmara Municipal de Mora e da Junta de Freguesia de Mora. A partida e a chegada ficam instaladas na Rua de Cabeção, junto ao Campo Municipal de Mora.\n\nO programa integra uma Corrida de 9 km (partida às 09:30, maiores de 18 anos) e uma Caminhada de 6 km (partida às 09:35, a partir dos 6 anos), ambas com tempo limite de 2h30. O traçado percorre as principais artérias e zonas envolventes da Vila de Mora, com cronometragem eletrónica por chip na corrida, abastecimento intermédio de líquidos, abastecimento final de sólidos e líquidos, seguro desportivo, t-shirt técnica unissexo, medalha finisher e acesso a duches junto à chegada.\n\nAs inscrições encerram às 23:59 de 16 de março de 2027 (12,00 € na Corrida 9 km e 7,00 € na Caminhada 6 km, com almoço opcional de bifana e bebida por 5,00 €). O secretariado funciona no sábado, 20 de março (16:00–19:00, na sede da AA CHE Morense) e no domingo, 21 de março (07:30–09:00, no Campo de Futebol de Mora). A prova atribui prémios monetários aos 10 primeiros da geral masculina e feminina (de 200 € a 10 €), prémios da Geral Absoluta e um prémio de 50 € para quem bater os recordes do percurso de 2026 (00:28:48 em masculinos e 00:33:50 em femininos).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o CHE a Correr 2027?",
+      "answer": "A 3ª edição do CHE a Correr realiza-se no domingo, 21 de março de 2027, na Vila de Mora (distrito de Évora), com partida e chegada na Rua de Cabeção, junto ao Campo Municipal. A Corrida de 9 km parte às 09:30 e a Caminhada de 6 km às 09:35."
+    },
+    {
+      "question": "Quais são os preços e o prazo limite de inscrição?",
+      "answer": "As inscrições devem ser regularizadas até às 23:59 de 16 de março de 2027. A Corrida de 9 km custa 12,00 € e a Caminhada de 6 km custa 7,00 €, existindo ainda a opção de almoço (bifana e bebida) por 5,00 €."
+    },
+    {
+      "question": "Onde e quando posso levantar o dorsal?",
+      "answer": "O levantamento do dorsal decorre no sábado, 20 de março de 2027, das 16:00 às 19:00 na sede da AA CHE Morense, e no domingo, 21 de março, das 07:30 às 09:00 no Campo de Futebol de Mora."
+    },
+    {
+      "question": "O que inclui a inscrição e qual é o tempo limite?",
+      "answer": "A inscrição inclui t-shirt técnica unissexo, medalha finisher, seguro desportivo, abastecimentos (intermédio de líquidos na corrida e final de sólidos e líquidos), duches junto à chegada e dorsal com chip eletrónico na Corrida. O tempo limite para ambas as distâncias é de 2h30."
+    },
+    {
+      "question": "Existem prémios monetários e escalões na Corrida de 9 km?",
+      "answer": "Sim. Há prémios monetários para os 10 primeiros da geral masculina e feminina (de 200 € para o 1º lugar até 10 € para o 10º), prémios para os 3 primeiros da Geral Absoluta (100 €, 50 € e 25 €), prémio de 50 € por recorde do percurso e troféus para os 3 primeiros de cada escalão (Juniores a Vet VI) e melhores equipas."
+    }
+  ],
+  "short_description": "A 3ª edição do CHE a Correr 2027 realiza-se a 21 de março em Mora, Évora, com Corrida 9 km e Caminhada 6 km. Consulta o regulamento e garante o teu dorsal!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-che-a-correr-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2025/11/6926debcd0a7e_4061_cartaz-cartaz_460.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-che-a-correr-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-che-a-correr.webp"
   ],
   "categories": [
+    "10k",
     "run",
     "walk"
   ],
   "category_slugs": [
     "caminhada",
     "corrida",
+    "corrida-10-km",
     "corridas-inferior-10"
   ],
   "circuits": [],
   "circuit_slugs": [],
-  "organizer": null,
+  "organizer": "AA CHE Morense, Câmara Municipal de Mora e Junta de Freguesia de Mora",
   "organizer_slugs": [],
   "location": {
     "name": "Mora, Évora",
-    "street_address": "Mora, Évora"
+    "street_address": null,
+    "locality": "Mora",
+    "region": "Évora",
+    "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Urbano e periférico da Vila de Mora",
+  "surface_type": "Asfalto e artérias urbanas",
   "logistics_support": null,
-  "event_url": "https://acorrer.pt/eventos/4061/info",
-  "registration_url": null,
-  "results_url": "https://acorrer.pt/eventos/4061/info",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:41:58+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://acorrer.pt/eventos/3-edicao-che-a-correr",
+  "results_url": null,
+  "regulations_url": "https://assets.acorrer.pt/media/10505/6b05a5cb90117_Regulamento.pdf",
+  "modified_at": "2026-11-26T20:52:22+00:00",
+  "subevents": [
+    {
+      "name": "Corrida 9 km",
+      "date": "2027-03-21",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "Até 16 de março de 2027",
+          "price": "12,00 €",
+          "until": "2027-03-16"
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 6 km",
+      "date": "2027-03-21",
+      "time": "09:35",
+      "pricing": [
+        {
+          "name": "Até 16 de março de 2027",
+          "price": "7,00 €",
+          "until": "2027-03-16"
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 38.9447445,
     "longitude": -8.1653387

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "centro histórico de riga, letónia, riga, lv",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Centro Histórico de Riga",
+            "short_name": "Centro Histórico de Riga",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Central District",
+            "short_name": "Central District",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Riga",
+            "short_name": "Riga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Letônia",
+            "short_name": "LV",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "1050",
+            "short_name": "1050",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Centro Histórico de Riga, Central District, Riga, LV-1050, Letônia",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 56.9533611,
+              "lng": 24.1156299
+            },
+            "southwest": {
+              "lat": 56.942548,
+              "lng": 24.095233
+            }
+          },
+          "location": {
+            "lat": 56.9492755,
+            "lng": 24.1048991
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 56.9533611,
+              "lng": 24.1156299
+            },
+            "southwest": {
+              "lat": 56.942548,
+              "lng": 24.095233
+            }
+          }
+        },
+        "place_id": "ChIJxeROBdfP7kYRD8N4fl17ivM",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
