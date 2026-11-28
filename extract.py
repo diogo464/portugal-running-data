@@ -59,18 +59,8 @@ PORTUGUESE_MONTHS = {
     "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12,
 }
 
-CIRCUIT_MAP = {
-    "circuito-atrp": "atrp",
-    "superhalfs": "super-halfs",
-    "trofeu-de-almada": "trofeu-almada",
-    "trofeu-atletismo-de-almada": "trofeu-atletismo-almada",
-    "circuito-trail-madeira": "circuit-madeira-trail",
-    "circuito-estrelas-de-portugal": "estrelas-de-portugal",
-    "circuito-de-atletismo-do-barreiro": "atletismo-barreiro",
-    "majors": "majors",
-    "3-rios-trail-trophy": "rios-trail-trophy",
-    "circuito-4-estacoes": "quatro-estacoes",
-}
+# The calendar adapter tests its accepted IDs against this same versioned registry.
+CIRCUIT_MAP: dict[str, str] = json.loads(Path(__file__).with_name("circuit-ids.json").read_text(encoding="utf-8"))
 
 
 @dataclass

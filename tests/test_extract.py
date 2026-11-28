@@ -150,6 +150,28 @@ class ExtractTests(unittest.TestCase):
         self.assertEqual(data["circuits"], ["quatro-estacoes"])
         self.assertEqual(data["circuit_slugs"], ["circuito-4-estacoes"])
 
+    def test_regional_circuit_classes_preserve_source_and_emit_expected_ids(self):
+        cases = json.loads((Path(__file__).parent / "fixtures/regional-circuit-cases.json").read_text())
+        for case in cases:
+            with self.subTest(event=case["event"]):
+                classes = " ".join("event_type_5-" + s for s in case["source_slugs"])
+                data = extract.extract_event(make_html().replace("event_type_5-circuito-4-estacoes", classes))
+                self.assertEqual(data["circuit_slugs"], case["source_slugs"])
+                self.assertEqual(data["circuits"], case["circuits"])
+
+    def test_almada_aliases_do_not_duplicate_or_rewrite_historical_circuits(self):
+        raw = ["trofeu-almada-atletismo", "trofeu-atletismo-de-almada", "trofeu-de-almada"]
+        classes = " ".join("event_type_5-" + s for s in raw)
+        data = extract.extract_event(make_html().replace("event_type_5-circuito-4-estacoes", classes))
+        self.assertEqual(data["circuit_slugs"], raw)
+        self.assertEqual(data["circuits"], ["trofeu-almada", "trofeu-atletismo-almada"])
+
+    def test_unknown_circuits_still_fail_even_alongside_a_recognized_circuit(self):
+        html = make_html().replace("event_type_5-circuito-4-estacoes",
+                                   "event_type_5-porto-trail-series-aap event_type_5-unreviewed-new-circuit")
+        with self.assertRaisesRegex(ValueError, "Unknown circuit slugs.*unreviewed-new-circuit"):
+            extract.extract_event(html)
+
     def test_event_registration_and_results_links_are_distinct(self):
         data = extract.extract_event(make_html())
         self.assertEqual(data["event_url"], "https://official.example/")

@@ -498,6 +498,13 @@ class SubeventTests(unittest.TestCase):
         self.assertIsNone(race["date"])
         self.assertIsNone(race["time"])
 
+    def test_approximate_elevations_remain_verbatim_race_notes(self):
+        for note in ("⛰️ ~300 m D+", "⛰️ ~456 m D+"):
+            with self.subTest(note=note):
+                race = extract.extract_event(race_page(schedule=note))["subevents"][0]
+                self.assertEqual(race, {"name": "Race", "date": None, "time": None,
+                                        "pricing": [], "schedule_notes": [note]})
+
     def test_elevation_only_does_not_invent_a_date_or_time(self):
         race = extract.extract_event(race_page(schedule="87m / 145m D+"))["subevents"][0]
         self.assertIsNone(race["date"])
@@ -509,6 +516,7 @@ class SubeventTests(unittest.TestCase):
             "87m / unknown D+", "87m / 145 D+", "87m / 145km D+",
             "87m / 145m / 200m D+", "-87m / 145m D+", "87€ / 145€ D+",
             "87m / 145m D+ extra text", "⛰️ 6 30 m D+", "⛰️ 6300 000 m D+",
+            "⛰️ ~300 km D+", "⛰️ ~~300 m D+", "⛰️ ~ m D+", "⛰️ ~300 m D+ extra",
         ):
             with self.subTest(elevation=elevation):
                 with self.assertRaisesRegex(ValueError, "Unknown schedule component"):
