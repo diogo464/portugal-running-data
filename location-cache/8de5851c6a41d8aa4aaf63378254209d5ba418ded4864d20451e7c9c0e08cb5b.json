@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "aguada de cima, águeda, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Aguada de Cima",
+            "short_name": "Aguada de Cima",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Aguada de Cima, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5538006,
+              "lng": -8.3468476
+            },
+            "southwest": {
+              "lat": 40.4998542,
+              "lng": -8.4532394
+            }
+          },
+          "location": {
+            "lat": 40.5186756,
+            "lng": -8.426475
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5538006,
+              "lng": -8.3468476
+            },
+            "southwest": {
+              "lat": 40.4998542,
+              "lng": -8.4532394
+            }
+          }
+        },
+        "place_id": "ChIJpfSD69MIIw0RQFmQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

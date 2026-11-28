@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "abóboda, cascais, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Abóboda",
+            "short_name": "Abóboda",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Domingos de Rana",
+            "short_name": "São Domingos de Rana",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São Domingos de Rana",
+            "short_name": "São Domingos de Rana",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cascais",
+            "short_name": "Cascais",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2785-019",
+            "short_name": "2785-019",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Abóboda, 2785-019 São Domingos de Rana, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.7259454,
+            "lng": -9.3338541
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7272943802915,
+              "lng": -9.332505119708498
+            },
+            "southwest": {
+              "lat": 38.7245964197085,
+              "lng": -9.335203080291503
+            }
+          }
+        },
+        "place_id": "ChIJsw-XhRrPHg0RVKnZ2DF6fsg",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

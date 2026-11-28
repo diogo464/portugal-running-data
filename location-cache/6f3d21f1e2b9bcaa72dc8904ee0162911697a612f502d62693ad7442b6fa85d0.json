@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alfândega da fé, bragança, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alfândega da Fé",
+            "short_name": "Alfândega da Fé",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alfândega da Fé",
+            "short_name": "Alfândega da Fé",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alfândega da Fé",
+            "short_name": "Alfândega da Fé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bragança",
+            "short_name": "Bragança",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alfândega da Fé, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.3530264,
+              "lng": -6.9525524
+            },
+            "southwest": {
+              "lat": 41.3259402,
+              "lng": -6.980857299999999
+            }
+          },
+          "location": {
+            "lat": 41.344363,
+            "lng": -6.9601807
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.3530264,
+              "lng": -6.9525524
+            },
+            "southwest": {
+              "lat": 41.3259402,
+              "lng": -6.980857299999999
+            }
+          }
+        },
+        "place_id": "ChIJY08MQgiZOw0RYkYM6otCv48",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ferreira do alentejo, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ferreira do Alentejo",
+            "short_name": "Ferreira do Alentejo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Ferreira do Alentejo e Canhestros",
+            "short_name": "União das freguesias de Ferreira do Alentejo e Canhestros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ferreira do Alentejo",
+            "short_name": "Ferreira do Alentejo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ferreira do Alentejo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.1403905,
+              "lng": -8.0259966
+            },
+            "southwest": {
+              "lat": 37.9647717,
+              "lng": -8.2739701
+            }
+          },
+          "location": {
+            "lat": 38.0593873,
+            "lng": -8.114071299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1403905,
+              "lng": -8.0259966
+            },
+            "southwest": {
+              "lat": 37.9647717,
+              "lng": -8.2739701
+            }
+          }
+        },
+        "place_id": "ChIJWePvDfE_Gg0RRBzPFH2NHsQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Ferreira do Alentejo",
+            "short_name": "Ferreira do Alentejo",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ferreira do Alentejo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.2240719,
+              "lng": -7.9770614
+            },
+            "southwest": {
+              "lat": 37.9646677,
+              "lng": -8.4096542
+            }
+          },
+          "location": {
+            "lat": 38.0741061,
+            "lng": -8.1775638
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.2240719,
+              "lng": -7.9770614
+            },
+            "southwest": {
+              "lat": 37.9646677,
+              "lng": -8.4096542
+            }
+          }
+        },
+        "place_id": "ChIJy1qH83EVGg0RiuN48xHHxLk",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

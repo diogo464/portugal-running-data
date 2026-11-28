@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "espite, ourém, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Espite",
+            "short_name": "Espite",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Espite",
+            "short_name": "Espite",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Espite, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.7629395,
+            "lng": -8.6366807
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7642884802915,
+              "lng": -8.635331719708498
+            },
+            "southwest": {
+              "lat": 39.76159051970851,
+              "lng": -8.638029680291503
+            }
+          }
+        },
+        "place_id": "ChIJaV81bUB6Ig0RwO0sQj3hdKc",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Espite",
+            "short_name": "Espite",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ourém",
+            "short_name": "Ourém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Espite, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7900221,
+              "lng": -8.602710799999999
+            },
+            "southwest": {
+              "lat": 39.7420212,
+              "lng": -8.671967
+            }
+          },
+          "location": {
+            "lat": 39.7629395,
+            "lng": -8.6366807
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7900221,
+              "lng": -8.602710799999999
+            },
+            "southwest": {
+              "lat": 39.7420212,
+              "lng": -8.671967
+            }
+          }
+        },
+        "place_id": "ChIJ_6smTTh6Ig0Ri5_iv-09_jg",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

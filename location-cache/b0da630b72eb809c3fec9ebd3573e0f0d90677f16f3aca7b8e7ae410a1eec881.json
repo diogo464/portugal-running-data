@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santa bárbara de nexe, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Bárbara de Nexe",
+            "short_name": "Santa Bárbara de Nexe",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Bárbara de Nexe",
+            "short_name": "Santa Bárbara de Nexe",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Bárbara de Nexe, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.1035956,
+            "lng": -7.963840599999998
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.10494458029149,
+              "lng": -7.962491619708496
+            },
+            "southwest": {
+              "lat": 37.1022466197085,
+              "lng": -7.965189580291501
+            }
+          }
+        },
+        "place_id": "ChIJmWe0sAiyGg0RTl4mTrD0DT0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

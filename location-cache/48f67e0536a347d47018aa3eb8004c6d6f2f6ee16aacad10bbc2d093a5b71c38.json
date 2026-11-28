@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova de cerveira, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova de Cerveira",
+            "short_name": "Vila Nova de Cerveira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Cerveira",
+            "short_name": "Vila Nova de Cerveira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Cerveira",
+            "short_name": "Vila Nova de Cerveira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova de Cerveira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.9483564,
+              "lng": -8.7073823
+            },
+            "southwest": {
+              "lat": 41.9298207,
+              "lng": -8.7542715
+            }
+          },
+          "location": {
+            "lat": 41.9383326,
+            "lng": -8.744077299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.9483564,
+              "lng": -8.7073823
+            },
+            "southwest": {
+              "lat": 41.9298207,
+              "lng": -8.7542715
+            }
+          }
+        },
+        "place_id": "ChIJVTY-eGSWJQ0RyBoIFMHMkcQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

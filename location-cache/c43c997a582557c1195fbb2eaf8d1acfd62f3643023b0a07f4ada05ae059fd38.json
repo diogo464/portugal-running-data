@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "request": {
+    "address": "são marcos, sintra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "São Marcos",
+            "short_name": "São Marcos",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Agualva-Cacém",
+            "short_name": "Agualva-Cacém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias do Cacém e São Marcos",
+            "short_name": "União das Freguesias do Cacém e São Marcos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2735-521",
+            "short_name": "2735-521",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "São Marcos, 2735-521 Agualva-Cacém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7659371,
+              "lng": -9.287586899999999
+            },
+            "southwest": {
+              "lat": 38.7465485,
+              "lng": -9.3070267
+            }
+          },
+          "location": {
+            "lat": 38.7527854,
+            "lng": -9.297368299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7659371,
+              "lng": -9.287586899999999
+            },
+            "southwest": {
+              "lat": 38.7465485,
+              "lng": -9.3070267
+            }
+          }
+        },
+        "place_id": "ChIJz2EmgmjOHg0RR_T1SGMromk",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "São Marcos",
+            "short_name": "São Marcos",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Agualva-Cacém",
+            "short_name": "Agualva-Cacém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias do Cacém e São Marcos",
+            "short_name": "União das Freguesias do Cacém e São Marcos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2735-521",
+            "short_name": "2735-521",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "São Marcos, 2735-521 Agualva-Cacém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7659371,
+              "lng": -9.287586899999999
+            },
+            "southwest": {
+              "lat": 38.7465485,
+              "lng": -9.3070267
+            }
+          },
+          "location": {
+            "lat": 38.7528546,
+            "lng": -9.2976005
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7659371,
+              "lng": -9.287586899999999
+            },
+            "southwest": {
+              "lat": 38.7465485,
+              "lng": -9.3070267
+            }
+          }
+        },
+        "place_id": "ChIJFY0zFmnOHg0RUEuR5L3rAAU",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

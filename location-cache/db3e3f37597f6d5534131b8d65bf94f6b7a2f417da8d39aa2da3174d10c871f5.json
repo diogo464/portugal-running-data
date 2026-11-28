@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "castanheira do vouga, águeda, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Castanheira do Vouga",
+            "short_name": "Castanheira do Vouga",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Belazaima do Chão, Castanheira do Vouga e Agadão",
+            "short_name": "União das freguesias de Belazaima do Chão, Castanheira do Vouga e Agadão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Castanheira do Vouga, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.61019040000001,
+              "lng": -8.3037058
+            },
+            "southwest": {
+              "lat": 40.5408567,
+              "lng": -8.3884557
+            }
+          },
+          "location": {
+            "lat": 40.5883197,
+            "lng": -8.360760299999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.61019040000001,
+              "lng": -8.3037058
+            },
+            "southwest": {
+              "lat": 40.5408567,
+              "lng": -8.3884557
+            }
+          }
+        },
+        "place_id": "ChIJAUHnAjEMIw0R5jTgCUzddEk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

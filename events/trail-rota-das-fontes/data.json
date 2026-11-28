@@ -1,50 +1,69 @@
 {
-  "id": 46971,
+  "id": 75865,
   "slug": "trail-rota-das-fontes",
   "url": "https://www.portugalrunning.com/eventos/trail-rota-das-fontes/",
-  "title": "Trail Rota das Fontes 2026",
-  "date": "2026-05-24",
-  "date_start": "2026-05-24",
-  "date_end": null,
-  "description": "O 7º Trail / Caminhada Rota das Fontes decorrerá no lugar da Igreja em Castanheira do Vouga, Águeda, junto às instalações da referida Associação. O Trail e a Caminhada decorrerão quase na totalidade por caminhos e trilhos.",
-  "faq": [],
-  "short_description": "Guia completo da Trail Rota das Fontes 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-rota-das-fontes-2026.webp",
+  "title": "Trail Rota das Fontes 2027",
+  "date": "2027-04-11",
+  "date_start": "2027-04-11",
+  "date_end": "2027-04-11",
+  "description": "O Trail Rota das Fontes 2027 realiza-se no domingo, 11 de abril de 2027, em Castanheira do Vouga, no concelho de Águeda. A prova constitui a 2ª etapa do Troféu de Trail Terras de Águeda 2027.\n\nOrganizado pela Associação Humanitária Castanheirense em parceria com a Câmara Municipal de Águeda, o evento leva os atletas pelos trilhos serranos e caminhos de natureza da zona de Castanheira do Vouga. Os pormenores sobre distâncias, altimetrias, horários de partida e valores de inscrição de 2027 serão atualizados assim que o regulamento oficial for disponibilizado.\n\nO circuito de Águeda arranca com o LAAC Trail 2027 (28 de fevereiro) e continua depois com o ADT Trail 2027 (30 de maio), o Trail dos Arrozais 2027 (26 de setembro) e o Trail ACTIB 2027 (24 de outubro). Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Trail Rota das Fontes 2027?",
+      "answer": "O Trail Rota das Fontes 2027 está agendado para domingo, 11 de abril de 2027, em Castanheira do Vouga, no concelho de Águeda (distrito de Aveiro)."
+    },
+    {
+      "question": "Qual é o papel da prova no Troféu de Trail Terras de Águeda 2027?",
+      "answer": "A prova corresponde à 2ª etapa oficial do Troféu de Trail Terras de Águeda 2027, sucedendo ao LAAC Trail (28 de fevereiro)."
+    },
+    {
+      "question": "Quem organiza o Trail Rota das Fontes 2027?",
+      "answer": "A organização é assegurada pela Associação Humanitária Castanheirense em articulação com a Câmara Municipal de Águeda."
+    },
+    {
+      "question": "Quando ficam disponíveis o regulamento e as inscrições de 2027?",
+      "answer": "A data de 11 de abril de 2027 já está oficializada no calendário do troféu. Assim que a organização publicar o regulamento de 2027 com distâncias, horários e tarifas, esta página será atualizada com todos os detalhes."
+    },
+    {
+      "question": "Que outras provas integram o Troféu de Trail Terras de Águeda 2027?",
+      "answer": "O circuito de 2027 reúne cinco etapas: LAAC Trail (28 de fevereiro), Trail Rota das Fontes (11 de abril), ADT Trail (30 de maio), Trail dos Arrozais (26 de setembro) e Trail ACTIB (24 de outubro)."
+    }
+  ],
+  "short_description": "O Trail Rota das Fontes 2027 realiza-se a 11 de abril em Castanheira do Vouga, Águeda, na 2ª etapa do Troféu de Trail Terras de Águeda. Consulta o guia oficial!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-rota-das-fontes-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-rota-das-fontes-2026.webp"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-rota-das-fontes-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/trofeu-trail-terras-de-agueda-2027.webp"
   ],
   "categories": [
-    "kids",
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
-    "kids-trail",
-    "trail",
-    "trail-curto",
-    "trail-longo"
+    "trail"
   ],
   "circuits": [
-    "atrp"
+    "trofeu-trail-terras-de-agueda"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "trofeu-trail-terras-de-agueda"
   ],
-  "organizer": null,
+  "organizer": "Associação Humanitária Castanheirense | CM Águeda",
   "organizer_slugs": [],
   "location": {
     "name": "Castanheira do Vouga, Águeda",
-    "street_address": "Castanheira do Vouga, Águeda"
+    "street_address": "Castanheira do Vouga",
+    "locality": "Águeda",
+    "region": "Aveiro",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://acorrer.pt/eventos/rota-das-fontes-2026",
+  "event_url": null,
   "registration_url": null,
-  "results_url": "https://acorrer.pt/eventos/rota-das-fontes-2026",
+  "results_url": null,
   "regulations_url": null,
-  "modified_at": "2026-08-23T20:43:22+00:00",
+  "modified_at": "2026-11-24T22:34:11+00:00",
   "subevents": [],
   "coordinates": {
     "latitude": 40.5883197,

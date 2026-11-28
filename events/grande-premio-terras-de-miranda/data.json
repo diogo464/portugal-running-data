@@ -2,46 +2,78 @@
   "id": 51078,
   "slug": "grande-premio-terras-de-miranda",
   "url": "https://www.portugalrunning.com/eventos/grande-premio-terras-de-miranda/",
-  "title": "Grande Prémio Terras de Miranda 2026",
-  "date": "2026-06-28",
-  "date_start": "2026-06-28",
-  "date_end": null,
-  "description": "O Grande Prémio Terras de Miranda 2026 é organizado pela Associação Abutrica, com o apoio das entidades locais e enquadramento regulamentar da Federação Portuguesa de Atletismo e da Associação de Atletismo de Coimbra",
-  "faq": [],
-  "short_description": "Guia completo da Grande Prémio Terras de Miranda 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/05/2026-05-07_18-31-30_69fccc7297239.webp",
+  "title": "2ª Edição GP Atletismo Terras de Miranda 2027",
+  "date": "2027-05-30",
+  "date_start": "2027-05-30",
+  "date_end": "2027-05-30",
+  "description": "O evento 2ª Edição GP Atletismo Terras de Miranda 2027 realiza-se a 30 de maio de 2027 (domingo) em Miranda do Corvo, Coimbra. A prova integra oficialmente o calendário da época como 6ª prova do Circuito Distrital de Provas de Estrada de Coimbra ADAC 2026/2027 (ver todas as 9 provas do Circuito Distrital de Estrada de Coimbra ADAC).\n\nIntegrada no calendário desportivo 2026/2027 da Associação Distrital de Atletismo de Coimbra (ADAC), a prova pontua para a classificação individual e coletiva do circuito. Os horários exatos de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local publicar o regulamento específico da edição de 2027.\n\nConsulta também o calendário completo de corridas em Coimbra e o diretório de Circuitos e Troféus em Portugal. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza 2ª Edição GP Atletismo Terras de Miranda 2027?",
+      "answer": "2ª Edição GP Atletismo Terras de Miranda 2027 consta no Calendário Desportivo ADAC 2026/2027 (novembro de 2026) para domingo, 30 de maio de 2027, em Miranda do Corvo, Coimbra."
+    },
+    {
+      "question": "2ª Edição GP Atletismo Terras de Miranda 2027 pontua para o Circuito Distrital de Estrada de Coimbra?",
+      "answer": "Sim. Corresponde oficialmente à 6ª prova do Circuito Distrital de Provas de Estrada de Coimbra ADAC 2026/2027, homologada pela ADAC."
+    },
+    {
+      "question": "Que distâncias integram o Circuito Distrital de Provas de Estrada ADAC?",
+      "answer": "O circuito reúne 9 provas de Milha (1.609,34 m), 5 km / Légua e 10 km em estrada no distrito de Coimbra entre dezembro de 2026 e setembro de 2027."
+    },
+    {
+      "question": "Quem pode pontuar na classificação oficial do CDPE/ADAC?",
+      "answer": "As provas estão abertas a atletas populares, mas apenas atletas filiados na FPA através da ADAC (com 20 anos completos a 30 de setembro) pontuam para a classificação oficial do circuito."
+    },
+    {
+      "question": "Quando serão divulgados os horários e taxas da edição de 2027?",
+      "answer": "A data está confirmada no Calendário Oficial ADAC 2026/2027. Os horários de partida, percursos e taxas serão divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "A 2ª Edição do GP Atletismo Terras de Miranda 2027 realiza-se a 30 de maio em Miranda do Corvo como etapa oficial do Circuito de Estrada ADAC Coimbra. Vê já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-grande-premio-terras-de-miranda-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-grande-premio-terras-de-miranda-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/05/2026-05-07_18-31-30_69fccc7297239.webp"
   ],
   "categories": [
     "10k",
-    "kids",
-    "run",
-    "walk"
+    "run"
   ],
   "category_slugs": [
-    "caminhada",
     "corrida",
-    "corrida-10-km",
-    "kids"
+    "corrida-10-km"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "circuito-estrada-coimbra-adac"
+  ],
+  "circuit_slugs": [
+    "circuito-estrada-coimbra-adac"
+  ],
+  "organizer": "Associação Abutrica / ADAC",
   "organizer_slugs": [],
   "location": {
     "name": "Miranda do Corvo, Coimbra",
-    "street_address": "Miranda do Corvo, Coimbra"
+    "street_address": null,
+    "locality": "Miranda do Corvo",
+    "region": "Coimbra",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/grande-premio-terras-de-miranda-2026",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/grande-premio-terras-de-miranda-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T20:53:17+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://adac.pt/estrada/",
+  "results_url": null,
+  "regulations_url": "https://adac.pt/wp-content/uploads/2026/11/Calendario-2026.2027-Versao_novembro.pdf",
+  "modified_at": "2026-11-26T06:38:25+00:00",
+  "subevents": [
+    {
+      "name": "2ª Edição GP Atletismo Terras de Miranda 2027 (Corrida de Estrada (~10 km))",
+      "date": "2027-05-30",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 40.09019809999999,
     "longitude": -8.329640099999999

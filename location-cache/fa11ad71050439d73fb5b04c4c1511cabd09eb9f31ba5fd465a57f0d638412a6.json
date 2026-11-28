@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "seixal, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias do Seixal, Arrentela e Aldeia de Paio Pires",
+            "short_name": "União das freguesias do Seixal, Arrentela e Aldeia de Paio Pires",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Seixal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6480091,
+              "lng": -9.078461299999999
+            },
+            "southwest": {
+              "lat": 38.6368149,
+              "lng": -9.107494899999999
+            }
+          },
+          "location": {
+            "lat": 38.6406452,
+            "lng": -9.098403099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6480091,
+              "lng": -9.078461299999999
+            },
+            "southwest": {
+              "lat": 38.6368149,
+              "lng": -9.107494899999999
+            }
+          }
+        },
+        "place_id": "ChIJj6MCcfNJGQ0RMWYtPME8rQw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

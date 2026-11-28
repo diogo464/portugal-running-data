@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "caparica, almada, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Caparica",
+            "short_name": "Caparica",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Caparica e Trafaria",
+            "short_name": "União das freguesias de Caparica e Trafaria",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almada",
+            "short_name": "Almada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Caparica, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6788806,
+              "lng": -9.1814761
+            },
+            "southwest": {
+              "lat": 38.6285674,
+              "lng": -9.2278418
+            }
+          },
+          "location": {
+            "lat": 38.6598627,
+            "lng": -9.2024847
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6788806,
+              "lng": -9.1814761
+            },
+            "southwest": {
+              "lat": 38.6285674,
+              "lng": -9.2278418
+            }
+          }
+        },
+        "place_id": "ChIJhTpb3tbKHg0RRYkjDUnPVPM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

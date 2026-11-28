@@ -2,48 +2,81 @@
   "id": 48416,
   "slug": "trail-do-moleiro",
   "url": "https://www.portugalrunning.com/eventos/trail-do-moleiro/",
-  "title": "Trail do Moleiro 2026",
-  "date": "2026-05-17",
-  "date_start": "2026-05-17",
-  "date_end": null,
-  "description": "O evento desportivo, V Trail do Moleiro promovido e organizado pela Equipa de Trail e o Clube Campesino R.F.C., com o apoio da Câmara Municipal de Castro Marim e a Junta de Freguesia de Castro Marim.\n\nTrail Sprint 18 Km Trail 31 Km Mini Trail 10Km Caminhada 10 Km",
-  "faq": [],
-  "short_description": "Guia completo da Trail do Moleiro 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/01/697754228d695_cartaz-cartaz_460-1.jpg",
+  "title": "Trail do Moleiro 2027",
+  "date": "2027-05-16",
+  "date_start": "2027-05-16",
+  "date_end": "2027-05-16",
+  "description": "O evento Trail do Moleiro 2027 realiza-se a 16 de maio de 2027 (domingo) em Castro Marim, Faro. A prova integra oficialmente o calendário da época como a 8ª etapa do Circuito de Trail do Algarve AAALG 2026/2027 (ver todas as 11 etapas do Circuito de Trail do Algarve).\n\nCom organização local de CRFC / AAALG sob supervisão técnica da Associação de Atletismo do Algarve (AAALG), a prova contempla as categorias oficiais de Trail Sprint (≤ 26 km) e Trail (26–45 km), com desconto de 20% na taxa de inscrição para atletas filiados na AAALG. Os horários exatos e tarifas específicas serão atualizados assim que a organização abrir inscrições.\n\nConsulta também o calendário completo de corridas no Algarve e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Trail do Moleiro 2027?",
+      "answer": "Trail do Moleiro 2027 está agendado no calendário oficial AAALG para domingo, 16 de maio de 2027, em Castro Marim, Faro."
+    },
+    {
+      "question": "Trail do Moleiro 2027 pontua para o Circuito de Trail do Algarve?",
+      "answer": "Sim. Corresponde à 8ª etapa do Circuito de Trail do Algarve AAALG 2026/2027, pontuando para os rankings individuais e coletivos da AAALG."
+    },
+    {
+      "question": "Os atletas filiados na AAALG têm desconto na inscrição?",
+      "answer": "Sim. De acordo com o Comunicado Oficial n.º 03-26/27 da AAALG, atletas filiados na associação têm 20% de desconto na taxa de inscrição."
+    },
+    {
+      "question": "Qual é o equipamento mínimo obrigatório nas provas do CTALG?",
+      "answer": "No Controlo 0 é exigido o equipamento mínimo de segurança: manta térmica de sobrevivência, apito, telemóvel e reservatório de água."
+    },
+    {
+      "question": "Quando abrem as inscrições e saem os horários exatos?",
+      "answer": "A data e as vertentes constam no Calendário Regional 2026/2027 da AAALG. Os horários de partida, percursos detalhados e taxas serão publicados pela organização com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Trail do Moleiro 2027 realiza-se a 16 de maio em Castro Marim, integrando o Circuito de Trail do Algarve AAALG 2026/2027 em Sprint e Trail. Vê o guia já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-do-moleiro-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/01/697754228d695_cartaz-cartaz_460-1.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-do-moleiro-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/trail-do-moleiro-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto",
-    "trail-longo"
+    "trail-longo",
+    "trail-ultra"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "circuito-trail-algarve-aaalg"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "circuito-trail-algarve-aaalg"
   ],
-  "organizer": null,
+  "organizer": "CRFC / AAALG",
   "organizer_slugs": [],
   "location": {
     "name": "Castro Marim, Faro",
-    "street_address": "Castro Marim, Faro"
+    "street_address": null,
+    "locality": "Castro Marim",
+    "region": "Faro",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://acorrer.pt/eventos/4182/info",
-  "registration_url": null,
-  "results_url": "https://acorrer.pt/eventos/4182/info",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:24:54+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://www.aaalgarve.org/index.php/circuitos-aaalgarve",
+  "results_url": null,
+  "regulations_url": "https://www.aaalgarve.org/images/COMUNICADOS2027/c_-_3_-_26-27.pdf",
+  "modified_at": "2026-11-25T19:16:25+00:00",
+  "subevents": [
+    {
+      "name": "Trail do Moleiro 2027 (Trail Sprint (≤ 26 km) e Trail (26–45 km))",
+      "date": "2027-05-16",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 37.2174177,
     "longitude": -7.441205099999999

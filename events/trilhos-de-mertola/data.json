@@ -2,50 +2,81 @@
   "id": 48334,
   "slug": "trilhos-de-mertola",
   "url": "https://www.portugalrunning.com/eventos/trilhos-de-mertola/",
-  "title": "Trilhos de Mértola 2026",
-  "date": "2026-03-01",
-  "date_start": "2026-03-01",
-  "date_end": null,
-  "description": "O evento desportivo Trilhos de Mértola – Trail Run integra as seguintes distâncias: a) – Trail Kids b) – Caminhada e Mini Trail – 9 km c) – Trail Sprint – 17 km d) – Trail – 30 km",
-  "faq": [],
-  "short_description": "Guia completo da Trilhos de Mértola 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trilhos-de-mertola-2026.webp",
+  "title": "Trilhos de Mértola 2027",
+  "date": "2027-02-28",
+  "date_start": "2027-02-28",
+  "date_end": "2027-02-28",
+  "description": "O evento Trilhos de Mértola 2027 realiza-se a 28 de fevereiro de 2027 (domingo) em Mértola, Beja. A prova integra oficialmente a época como etapa de Sprint e Trail do Circuito de Trail do Baixo Alentejo AABeja 2026/2027 (ver todas as 13 etapas do Circuito de Trail do Baixo Alentejo).\n\nHomologada pela Associação de Atletismo de Beja (AABeja), a etapa pontua para os rankings individuais (100 a 1 ponto) e coletivos (4 primeiros atletas por clube) dos federados na AABeja. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Beja e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Trilhos de Mértola 2027?",
+      "answer": "Trilhos de Mértola 2027 está agendado no calendário oficial da AABeja para domingo, 28 de fevereiro de 2027, em Mértola, Beja."
+    },
+    {
+      "question": "Trilhos de Mértola 2027 pontua para o Circuito de Trail do Baixo Alentejo?",
+      "answer": "Sim. Corresponde à etapa de Sprint e Trail do Circuito de Trail do Baixo Alentejo AABeja 2026/2027, homologada pela Associação de Atletismo de Beja (AABeja)."
+    },
+    {
+      "question": "Quantas provas contam para a classificação final do CTBA Beja?",
+      "answer": "Contam os melhores resultados em 50% das etapas: 6 provas no Circuito Distrital de Sprint (15 a 29 km) e 4 provas no Circuito Distrital de Trail (30 a 45 km)."
+    },
+    {
+      "question": "Qual o equipamento obrigatório no Circuito de Trail do Baixo Alentejo?",
+      "answer": "O regulamento AABeja exige manta térmica, apito, telemóvel, reservatório de água com mínimo de 0,5 L e dorsal visível na parte frontal."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e o enquadramento constam no Calendário Oficial 2026/2027 da AABeja. Os horários de partida, percursos GPX e valores de inscrição são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "Os Trilhos de Mértola 2027 realizam-se a 28 de fevereiro em Mértola, Beja, integrando o Circuito de Trail do Baixo Alentejo AABeja (Sprint e Trail). Vê o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trilhos-de-mertola-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trilhos-de-mertola-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/trilhos-de-mertola-2026.webp"
   ],
   "categories": [
-    "kids",
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
-    "kids-trail",
     "trail",
     "trail-curto",
-    "trail-longo"
+    "trail-longo",
+    "trail-ultra"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "circuito-trail-baixo-alentejo-aabeja"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "circuito-trail-baixo-alentejo-aabeja"
   ],
-  "organizer": null,
+  "organizer": "ADNM / Associação de Atletismo de Beja",
   "organizer_slugs": [],
   "location": {
     "name": "Mértola, Beja",
-    "street_address": "Mértola, Beja"
+    "street_address": null,
+    "locality": "Mértola",
+    "region": "Beja",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/trilhos-de-mertola-2026",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/trilhos-de-mertola-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T22:01:37+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://aabeja.org/",
+  "results_url": null,
+  "regulations_url": "https://www.optimeios.com/back/fotos/aabe2244/documentos/regulamento_ctba_2027.pdf",
+  "modified_at": "2026-11-25T22:47:32+00:00",
+  "subevents": [
+    {
+      "name": "Trilhos de Mértola 2027 (Trail Sprint (15–29 km) e Trail (30–45 km))",
+      "date": "2027-02-28",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 37.6415148,
     "longitude": -7.6606665

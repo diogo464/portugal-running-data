@@ -2,49 +2,79 @@
   "id": 50593,
   "slug": "rota-da-broa",
   "url": "https://www.portugalrunning.com/eventos/rota-da-broa/",
-  "title": "Rota da Broa 2026",
-  "date": "2026-06-07",
-  "date_start": "2026-06-07",
-  "date_end": null,
-  "description": "O Trail Rota da Broa, organizado pelo Centro Cultural de Cumeeira, tem como objetivo dar a conhecer a todos os atletas alguns dos locais mais emblem·ticos da Freguesia da Cumeeira e permitir a realizaÁ„o de uma atividade fÌsica no meio da Natureza. A prova ir· realizar-se nos dias 6 e 7 de Junho de 2026 no lugar de Cumeeira e ser· constituÌda por quatro vertentes, Trail Kid`s, Caminhada, Trail Jovem e Trail Sprint.",
-  "faq": [],
-  "short_description": "Guia completo da Rota da Broa 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/04/1775861462-1.webp",
+  "title": "Trail Rota da Broa 2027",
+  "date": "2027-06-06",
+  "date_start": "2027-06-06",
+  "date_end": "2027-06-06",
+  "description": "O evento Trail Rota da Broa 2027 realiza-se a 6 de junho de 2027 (domingo) em Cumeeira, Penela, com organização de Centro Cultural de Cumeeira. A prova integra oficialmente a época como etapa de Trail Curto (19 km) do Circuito Distrital de Trail de Coimbra ADAC 2026/2027 (ver todas as 28 provas do Circuito Distrital de Trail de Coimbra).\n\nEnquadrada na vertente oficial de Trail Curto (19 km) da Associação Distrital de Atletismo de Coimbra (ADAC), a competição pontua para as classificações individuais (100 a 1 ponto) e coletivas (15 a 1 ponto) dos atletas filiados na FPA/ADAC. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Coimbra e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Trail Rota da Broa 2027?",
+      "answer": "Trail Rota da Broa 2027 está agendado no calendário oficial da ADAC para domingo, 6 de junho de 2027, em Cumeeira, Penela."
+    },
+    {
+      "question": "Quem organiza Trail Rota da Broa 2027?",
+      "answer": "A organização local está a cargo de Centro Cultural de Cumeeira, em parceria com a Associação Distrital de Atletismo de Coimbra (ADAC)."
+    },
+    {
+      "question": "Trail Rota da Broa 2027 pontua para o Circuito Distrital de Trail de Coimbra?",
+      "answer": "Sim. Corresponde à etapa de Trail Curto (19 km) do Circuito Distrital de Trail de Coimbra ADAC 2026/2027, pontuando para os rankings individuais e coletivos da ADAC."
+    },
+    {
+      "question": "Como funciona a pontuação no Circuito de Trail de Coimbra (ADAC)?",
+      "answer": "Cada etapa atribui 100 pontos ao 1º classificado geral M/F até 1 ponto a partir do 100º lugar; coletivamente somam-se as posições dos 3 primeiros atletas da equipa (15 a 1 ponto)."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e a distância pontuável constam no Calendário Oficial 2026/2027 da ADAC. Os horários de partida, percursos GPX e valores de inscrição são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Trail Rota da Broa 2027 realiza-se a 6 de junho em Cumeeira, Penela, pontuando para o Circuito Distrital de Trail Curto (19 km) da ADAC. Consulta o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-rota-da-broa-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/04/1775861462-1.webp"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-rota-da-broa-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/rota-da-broa-2027.webp"
   ],
   "categories": [
-    "kids",
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
-    "kids-trail",
     "trail",
     "trail-curto"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "circuito-trail-coimbra-adac"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "circuito-trail-coimbra-adac"
   ],
-  "organizer": null,
+  "organizer": "Centro Cultural de Cumeeira",
   "organizer_slugs": [],
   "location": {
     "name": "Cumeeira, Penela",
-    "street_address": "Cumeeira, Penela"
+    "street_address": "Cumeeira",
+    "locality": "Penela",
+    "region": "Coimbra",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://www.queroir.pt/evento/rotadabroa2026",
-  "registration_url": null,
-  "results_url": "https://www.queroir.pt/evento/rotadabroa2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:03:17+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://adac.pt/trail-running/",
+  "results_url": null,
+  "regulations_url": "https://adac.pt/wp-content/uploads/2026/08/Calendario_Provas_Trail_ADAC_2026_2027-B.pdf",
+  "modified_at": "2026-11-26T08:45:42+00:00",
+  "subevents": [
+    {
+      "name": "Trail Rota da Broa 2027 (Trail Curto (19 km))",
+      "date": "2027-06-06",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 39.9431804,
     "longitude": -8.3827705

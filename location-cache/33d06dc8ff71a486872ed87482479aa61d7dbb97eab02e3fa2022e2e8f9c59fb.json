@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "santa clara de louredo, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Clara de Louredo",
+            "short_name": "Santa Clara de Louredo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Clara de Louredo",
+            "short_name": "Santa Clara de Louredo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Clara de Louredo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 37.9713786,
+            "lng": -7.872053900000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.9727275802915,
+              "lng": -7.870704919708499
+            },
+            "southwest": {
+              "lat": 37.97002961970851,
+              "lng": -7.873402880291503
+            }
+          }
+        },
+        "place_id": "ChIJ06ncfwB0Gg0R-E3T6nCSSYw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Santa Clara de Louredo",
+            "short_name": "Santa Clara de Louredo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Santa Clara de Louredo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.99754710000001,
+              "lng": -7.808614499999999
+            },
+            "southwest": {
+              "lat": 37.9053928,
+              "lng": -7.959069899999999
+            }
+          },
+          "location": {
+            "lat": 37.9713786,
+            "lng": -7.872053900000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.99754710000001,
+              "lng": -7.808614499999999
+            },
+            "southwest": {
+              "lat": 37.9053928,
+              "lng": -7.959069899999999
+            }
+          }
+        },
+        "place_id": "ChIJh81BdEZxGg0RAFGQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

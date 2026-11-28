@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila verde, figueira da foz, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Verde",
+            "short_name": "Vila Verde",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Figueira da Foz",
+            "short_name": "Figueira da Foz",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Verde, Figueira da Foz, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.1621441,
+              "lng": -8.764426
+            },
+            "southwest": {
+              "lat": 40.1106452,
+              "lng": -8.8387662
+            }
+          },
+          "location": {
+            "lat": 40.1427862,
+            "lng": -8.8049884
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1621441,
+              "lng": -8.764426
+            },
+            "southwest": {
+              "lat": 40.1106452,
+              "lng": -8.8387662
+            }
+          }
+        },
+        "place_id": "ChIJ-bcrP9pHIg0R4KaQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -2,44 +2,70 @@
   "id": 49743,
   "slug": "trail-dos-descobrimentos",
   "url": "https://www.portugalrunning.com/eventos/trail-dos-descobrimentos/",
-  "title": "Trail dos Descobrimentos 2026",
-  "date": "2026-05-24",
-  "date_start": "2026-05-24",
-  "date_end": null,
-  "description": "O Trail dos Descobrimentos regressa no dia 24 de Maio de 2026 com novos percursos e convida todos os amantes da natureza, do desporto e da superação pessoal a viver uma experiência única no concelho de Belmonte, com paisagens deslumbrantes para a encosta oriental da Serra da Estrela e Beira Interior. Este evento desportivo foi pensado para todos, desde atletas mais experientes até participantes que procuram simplesmente desfrutar de uma caminhada em plena comunhão com a natureza. A partida da 5ª edição do Trail dos Descobrimentos terá lugar no Carvalhal Formoso e conduzirá os participantes por cenários naturais de grande beleza até à chegada no histórico Castelo de Belmonte, um local emblemático que confere ainda mais significado e identidade a esta prova. O evento é composto por três provas: a. Trail Longo (Sprint) – ≈ 25km, destinado a quem procura desafio, resistência e adrenalina; b. Trail Jovem/Mini – ≈ 15km, ideal para atletas em início de percurso ou que privilegiam distâncias intermédias; c. Caminhada – ≈ 10km, perfeita para desfrutar do ambiente natural, do convívio e da beleza da região a um ritmo mais tranquilo.",
-  "faq": [],
-  "short_description": "Guia completo da Trail dos Descobrimentos 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/03/699ed4726c49b_CARTAZ_Trail_Descobrimentos_net-cartaz_460.jpg",
+  "title": "Trail dos Descobrimentos 2027",
+  "date": "2027-05-23",
+  "date_start": "2027-05-23",
+  "date_end": "2027-05-23",
+  "description": "O evento Trail dos Descobrimentos 2027 realiza-se a 23 de maio de 2027 (domingo) em Belmonte, Castelo Branco, como prova oficial de trail em Belmonte do Calendário AACB Castelo Branco 2026/2027 (ver todas as 9 provas de Trail de Castelo Branco AACB).\n\nConfirmada no Calendário Provisório de Provas 2026/2027 (Versão 2, 16/11/2026) da Associação de Atletismo de Castelo Branco (AACB), esta prova percorre os trilhos de montanha da Beira Baixa. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os divulgar.\n\nConsulta também o calendário nacional de trail running e o guia de circuitos e troféus em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Trail dos Descobrimentos 2027?",
+      "answer": "Trail dos Descobrimentos 2027 consta no Calendário Oficial 2026/2027 (V2) da AACB para domingo, 23 de maio de 2027, em Belmonte, Castelo Branco."
+    },
+    {
+      "question": "Trail dos Descobrimentos 2027 integra o calendário da Associação de Atletismo de Castelo Branco?",
+      "answer": "Sim. A prova integra oficialmente o Calendário de Trail e Montanha 2026/2027 da AACB."
+    },
+    {
+      "question": "Quando serão divulgados os horários e percursos definitivos?",
+      "answer": "Os horários de partida, distâncias finais, percursos GPX e taxas de inscrição são publicados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Trail dos Descobrimentos 2027 realiza-se a 23 de maio em Belmonte, Castelo Branco, no Calendário Oficial de Trail da AACB 2026/2027. Consulta todos os dados!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-dos-descobrimentos-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/03/699ed4726c49b_CARTAZ_Trail_Descobrimentos_net-cartaz_460.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-dos-descobrimentos-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/trail-dos-descobrimentos-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto",
     "trail-longo"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "circuito-trail-castelo-branco-aacb"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-castelo-branco-aacb"
+  ],
+  "organizer": "Clube Parceiro AACB / Belmonte",
   "organizer_slugs": [],
   "location": {
     "name": "Belmonte, Castelo Branco",
-    "street_address": "Belmonte, Castelo Branco"
+    "street_address": null,
+    "locality": "Belmonte",
+    "region": "Castelo Branco",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://acorrer.pt/eventos/trail-dos-descobrimentos-2026",
-  "registration_url": null,
-  "results_url": "https://acorrer.pt/eventos/trail-dos-descobrimentos-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T20:46:11+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://www.aacb.net/",
+  "results_url": null,
+  "regulations_url": "https://www.aacb.net/CalAACB2627V2.pdf",
+  "modified_at": "2026-11-26T12:24:30+00:00",
+  "subevents": [
+    {
+      "name": "Trail dos Descobrimentos 2027",
+      "date": "2027-05-23",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 40.351063,
     "longitude": -7.3408535

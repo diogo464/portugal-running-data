@@ -2,41 +2,77 @@
   "id": 46047,
   "slug": "nexe-107-trail-ultra-endurance",
   "url": "https://www.portugalrunning.com/eventos/nexe-107-trail-ultra-endurance/",
-  "title": "Nexe 107 – Trail Ultra Endurance 2026",
-  "date": "2026-01-02",
-  "date_start": "2026-01-02",
-  "date_end": null,
-  "description": "A Algarviana Team – Associação Cultural e Desportiva, sem fins lucrativos e com sede em Gorjões, com o apoio da Câmara Municipal de Faro e da Junta de Freguesia de Santa Bárbara de Nexe, organiza e promove a primeira edição do evento desportivo “Nexe 107 – Trail Ultra Endurance” nos dias 2 e 3 de janeiro de 2026.",
-  "faq": [],
-  "short_description": "Guia completo da Nexe 107 – Trail Ultra Endurance 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2025/10/Popx7k4119328-1.jpg",
+  "title": "Ultra Trail Nexe 107 2027",
+  "date": "2027-09-17",
+  "date_start": "2027-09-17",
+  "date_end": "2027-09-17",
+  "description": "O evento Ultra Trail Nexe 107 2027 realiza-se a 17 de setembro de 2027 (sexta-feira) em Santa Bárbara de Nexe, Faro. A prova integra oficialmente o calendário da época como a 11ª e última etapa do Circuito de Trail do Algarve AAALG 2026/2027 (17 e 18 de setembro) (ver todas as 11 etapas do Circuito de Trail do Algarve).\n\nCom organização local de ATEAM / AAALG sob supervisão técnica da Associação de Atletismo do Algarve (AAALG), a prova contempla as categorias oficiais de Ultra Trail (46–85 km) e Trail Endurance, com desconto de 20% na taxa de inscrição para atletas filiados na AAALG. Os horários exatos e tarifas específicas serão atualizados assim que a organização abrir inscrições.\n\nConsulta também o calendário completo de corridas no Algarve e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Ultra Trail Nexe 107 2027?",
+      "answer": "Ultra Trail Nexe 107 2027 está agendado no calendário oficial AAALG para sexta-feira, 17 de setembro de 2027, em Santa Bárbara de Nexe, Faro."
+    },
+    {
+      "question": "Ultra Trail Nexe 107 2027 pontua para o Circuito de Trail do Algarve?",
+      "answer": "Sim. Corresponde à 11ª e última etapa do Circuito de Trail do Algarve AAALG 2026/2027 (17 e 18 de setembro), pontuando para os rankings individuais e coletivos da AAALG."
+    },
+    {
+      "question": "Os atletas filiados na AAALG têm desconto na inscrição?",
+      "answer": "Sim. De acordo com o Comunicado Oficial n.º 03-26/27 da AAALG, atletas filiados na associação têm 20% de desconto na taxa de inscrição."
+    },
+    {
+      "question": "Qual é o equipamento mínimo obrigatório nas provas do CTALG?",
+      "answer": "No Controlo 0 é exigido o equipamento mínimo de segurança: manta térmica de sobrevivência, apito, telemóvel e reservatório de água."
+    },
+    {
+      "question": "Quando abrem as inscrições e saem os horários exatos?",
+      "answer": "A data e as vertentes constam no Calendário Regional 2026/2027 da AAALG. Os horários de partida, percursos detalhados e taxas serão publicados pela organização com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Ultra Trail Nexe 107 2027 realiza-se a 17 e 18 de setembro em Santa Bárbara de Nexe, Faro, encerrando o Circuito de Ultra Trail do Algarve AAALG. Vê tudo!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-nexe-107-trail-ultra-endurance-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2025/10/Popx7k4119328-1.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-nexe-107-trail-ultra-endurance-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/nexe-107-trail-ultra-endurance-2027.webp"
   ],
   "categories": [
     "trail"
   ],
   "category_slugs": [
     "trail",
-    "trail-endurance"
+    "trail-ultra"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "circuito-trail-algarve-aaalg"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-algarve-aaalg"
+  ],
+  "organizer": "ATEAM / AAALG",
   "organizer_slugs": [],
   "location": {
-    "name": "Santa Barbara de Nexe, Faro",
-    "street_address": "Santa Barbara de Nexe, Faro"
+    "name": "Santa Bárbara de Nexe, Faro",
+    "street_address": "Santa Bárbara de Nexe",
+    "locality": "Faro",
+    "region": "Faro",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://www.crono.aaalgarve.org/eventos/nexe-107-endurance-trail",
-  "registration_url": null,
-  "results_url": "https://www.crono.aaalgarve.org/eventos/nexe-107-endurance-trail",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T22:10:28+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://www.aaalgarve.org/index.php/circuitos-aaalgarve",
+  "results_url": null,
+  "regulations_url": "https://www.aaalgarve.org/images/COMUNICADOS2027/c_-_3_-_26-27.pdf",
+  "modified_at": "2026-11-25T19:19:12+00:00",
+  "subevents": [
+    {
+      "name": "Ultra Trail Nexe 107 2027 (Ultra Trail (46–85 km) e Trail Endurance)",
+      "date": "2027-09-17",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 37.1035956,
     "longitude": -7.963840599999998

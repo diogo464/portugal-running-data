@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "penacova, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Penacova",
+            "short_name": "Penacova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penacova",
+            "short_name": "Penacova",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penacova",
+            "short_name": "Penacova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Penacova, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3236779,
+              "lng": -8.2242348
+            },
+            "southwest": {
+              "lat": 40.2414926,
+              "lng": -8.3201383
+            }
+          },
+          "location": {
+            "lat": 40.2704883,
+            "lng": -8.28054
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3236779,
+              "lng": -8.2242348
+            },
+            "southwest": {
+              "lat": 40.2414926,
+              "lng": -8.3201383
+            }
+          }
+        },
+        "place_id": "ChIJr7nFUgzjIg0Rcjhnv2dwK0E",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "seixo de mira, mira, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Seixo",
+            "short_name": "Seixo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seixo",
+            "short_name": "Seixo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Seixo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.5095369,
+              "lng": -8.6938085
+            },
+            "southwest": {
+              "lat": 40.4453258,
+              "lng": -8.7673461
+            }
+          },
+          "location": {
+            "lat": 40.46135150000001,
+            "lng": -8.7220853
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.5095369,
+              "lng": -8.6938085
+            },
+            "southwest": {
+              "lat": 40.4453258,
+              "lng": -8.7673461
+            }
+          }
+        },
+        "place_id": "ChIJI5na2ZuwIw0R94NCgVAiFC4",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

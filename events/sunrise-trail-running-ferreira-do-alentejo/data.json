@@ -2,44 +2,79 @@
   "id": 50096,
   "slug": "sunrise-trail-running-ferreira-do-alentejo",
   "url": "https://www.portugalrunning.com/eventos/sunrise-trail-running-ferreira-do-alentejo/",
-  "title": "Sunrise Trail Running Ferreira do Alentejo 2026",
-  "date": "2026-05-17",
-  "date_start": "2026-05-17",
-  "date_end": null,
-  "description": "O Sunrise Trail Running Ferreira do Alentejo 2026 realiza-se no dia 17 de maio de 2026, em Ferreira do Alentejo, distrito de Beja. Organizado pela associação SINGArunners, o evento destaca-se por percorrer os trilhos típicos do Baixo Alentejo, caracterizados por terrenos predominantemente rurais com estradões e zonas de cultivo. A prova oferece habitualmente três distâncias: Trail Longo (aprox. 30 km) com cerca de 650m D+, Trail Sprint (aprox. 15 km) e uma Caminhada (10 km). A sua característica única é a promoção da modalidade na região através de percursos que ligam as diferentes freguesias do concelho (como Odivelas do Alentejo ou Canhestros, dependendo da edição), culminando frequentemente num almoço convívio que celebra a gastronomia local.",
-  "faq": [],
-  "short_description": "Guia completo da Sunrise Trail Running Ferreira do Alentejo 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/03/69bc26bccab5b_Cartaz_SUNRISE_TRAIL-cartaz_460.jpg",
+  "title": "Sunrise Trail Running 2027",
+  "date": "2027-05-23",
+  "date_start": "2027-05-23",
+  "date_end": "2027-05-23",
+  "description": "O evento Sunrise Trail Running 2027 realiza-se a 23 de maio de 2027 (domingo) em Ferreira do Alentejo, Beja. A prova integra oficialmente a época como etapa Trail do CTBA e prova única do Campeonato Distrital de Sprint da AABeja 2026/2027 (ver todas as 13 etapas do Circuito de Trail do Baixo Alentejo).\n\nHomologada pela Associação de Atletismo de Beja (AABeja), a etapa pontua para os rankings individuais (100 a 1 ponto) e coletivos (4 primeiros atletas por clube) dos federados na AABeja. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Beja e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Sunrise Trail Running 2027?",
+      "answer": "Sunrise Trail Running 2027 está agendado no calendário oficial da AABeja para domingo, 23 de maio de 2027, em Ferreira do Alentejo, Beja."
+    },
+    {
+      "question": "Sunrise Trail Running 2027 pontua para o Circuito de Trail do Baixo Alentejo?",
+      "answer": "Sim. Corresponde à etapa Trail do CTBA e prova única do Campeonato Distrital de Sprint da AABeja 2026/2027, homologada pela Associação de Atletismo de Beja (AABeja)."
+    },
+    {
+      "question": "Quantas provas contam para a classificação final do CTBA Beja?",
+      "answer": "Contam os melhores resultados em 50% das etapas: 6 provas no Circuito Distrital de Sprint (15 a 29 km) e 4 provas no Circuito Distrital de Trail (30 a 45 km)."
+    },
+    {
+      "question": "Qual o equipamento obrigatório no Circuito de Trail do Baixo Alentejo?",
+      "answer": "O regulamento AABeja exige manta térmica, apito, telemóvel, reservatório de água com mínimo de 0,5 L e dorsal visível na parte frontal."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e o enquadramento constam no Calendário Oficial 2026/2027 da AABeja. Os horários de partida, percursos GPX e valores de inscrição são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Sunrise Trail Running 2027 realiza-se a 23 de maio em Ferreira do Alentejo, acolhendo o Campeonato Distrital de Sprint e o Circuito CTBA AABeja. Vê o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sunrise-trail-running-ferreira-do-alentejo-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/03/69bc26bccab5b_Cartaz_SUNRISE_TRAIL-cartaz_460.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sunrise-trail-running-ferreira-do-alentejo-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/sunrise-trail-running-ferreira-do-alentejo-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto",
-    "trail-longo"
+    "trail-longo",
+    "trail-ultra"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "circuito-trail-baixo-alentejo-aabeja"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-baixo-alentejo-aabeja"
+  ],
+  "organizer": "Singa Runners / AABeja",
   "organizer_slugs": [],
   "location": {
     "name": "Ferreira do Alentejo, Beja",
-    "street_address": "Ferreira do Alentejo, Beja"
+    "street_address": null,
+    "locality": "Ferreira do Alentejo",
+    "region": "Beja",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://acorrer.pt/eventos/4270/info",
-  "registration_url": null,
-  "results_url": "https://acorrer.pt/eventos/4270/info",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:15:36+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://aabeja.org/",
+  "results_url": null,
+  "regulations_url": "https://www.optimeios.com/back/fotos/aabe2244/documentos/regulamento_ctba_2027.pdf",
+  "modified_at": "2026-11-25T22:52:51+00:00",
+  "subevents": [
+    {
+      "name": "Sunrise Trail Running 2027 (Campeonato Distrital de Sprint (15–29 km) e Trail (30–45 km))",
+      "date": "2027-05-23",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 38.0593873,
     "longitude": -8.114071299999999

@@ -2,43 +2,79 @@
   "id": 47181,
   "slug": "trail-iberlince-barrancos",
   "url": "https://www.portugalrunning.com/eventos/trail-iberlince-barrancos/",
-  "title": "Trail Iberlince Barrancos 2026",
-  "date": "2026-05-23",
-  "date_start": "2026-05-23",
-  "date_end": null,
-  "description": "O Clube Linces de Noudar – Barrancos é uma Associação sem fins lucrativos, com sede em Barrancos, e que promove a prova de Trail “VIII Trail Iberlince de Barrancos” no dia 7 de fevereiro de 2026.\n\nAs inscrições têm os seguintes valores: a) Trail Sprint17K: 15,00€ b) Mini Trail 10K: 12,00€ c) Caminhada 10K 10,00 €",
-  "faq": [],
-  "short_description": "Guia completo da Trail Iberlince Barrancos 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2025/12/69a1597709fce_cartaz-cartaz_460.jpg",
+  "title": "Trail Iberlince Barrancos 2027",
+  "date": "2027-02-06",
+  "date_start": "2027-02-06",
+  "date_end": "2027-02-06",
+  "description": "O evento Trail Iberlince Barrancos 2027 realiza-se a 6 de fevereiro de 2027 (sábado) em Barrancos, Beja. A prova integra oficialmente a época como etapa de Sprint e Trail do Circuito de Trail do Baixo Alentejo AABeja 2026/2027 (ver todas as 13 etapas do Circuito de Trail do Baixo Alentejo).\n\nHomologada pela Associação de Atletismo de Beja (AABeja), a etapa pontua para os rankings individuais (100 a 1 ponto) e coletivos (4 primeiros atletas por clube) dos federados na AABeja. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Beja e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Trail Iberlince Barrancos 2027?",
+      "answer": "Trail Iberlince Barrancos 2027 está agendado no calendário oficial da AABeja para sábado, 6 de fevereiro de 2027, em Barrancos, Beja."
+    },
+    {
+      "question": "Trail Iberlince Barrancos 2027 pontua para o Circuito de Trail do Baixo Alentejo?",
+      "answer": "Sim. Corresponde à etapa de Sprint e Trail do Circuito de Trail do Baixo Alentejo AABeja 2026/2027, homologada pela Associação de Atletismo de Beja (AABeja)."
+    },
+    {
+      "question": "Quantas provas contam para a classificação final do CTBA Beja?",
+      "answer": "Contam os melhores resultados em 50% das etapas: 6 provas no Circuito Distrital de Sprint (15 a 29 km) e 4 provas no Circuito Distrital de Trail (30 a 45 km)."
+    },
+    {
+      "question": "Qual o equipamento obrigatório no Circuito de Trail do Baixo Alentejo?",
+      "answer": "O regulamento AABeja exige manta térmica, apito, telemóvel, reservatório de água com mínimo de 0,5 L e dorsal visível na parte frontal."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e o enquadramento constam no Calendário Oficial 2026/2027 da AABeja. Os horários de partida, percursos GPX e valores de inscrição são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Trail Iberlince Barrancos 2027 realiza-se a 6 de fevereiro em Barrancos, Beja, integrando o Circuito de Trail do Baixo Alentejo (Sprint e Trail). Vê o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-iberlince-barrancos-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2025/12/69a1597709fce_cartaz-cartaz_460.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-iberlince-barrancos-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/trail-iberlince-barrancos-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
-    "trail-curto"
+    "trail-curto",
+    "trail-longo",
+    "trail-ultra"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "circuito-trail-baixo-alentejo-aabeja"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-baixo-alentejo-aabeja"
+  ],
+  "organizer": "Clube Lince de Noudar / AABeja",
   "organizer_slugs": [],
   "location": {
     "name": "Barrancos, Beja",
-    "street_address": "Barrancos, Beja"
+    "street_address": null,
+    "locality": "Barrancos",
+    "region": "Beja",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://acorrer.pt/eventos/viii-trail-iberlince-de-barrancos",
-  "registration_url": null,
-  "results_url": "https://acorrer.pt/eventos/viii-trail-iberlince-de-barrancos",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T20:46:45+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://aabeja.org/",
+  "results_url": null,
+  "regulations_url": "https://www.optimeios.com/back/fotos/aabe2244/documentos/regulamento_ctba_2027.pdf",
+  "modified_at": "2026-11-25T22:45:45+00:00",
+  "subevents": [
+    {
+      "name": "Trail Iberlince Barrancos 2027 (Trail Sprint (15–29 km) e Trail (30–45 km))",
+      "date": "2027-02-06",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 38.1328809,
     "longitude": -6.977312599999999

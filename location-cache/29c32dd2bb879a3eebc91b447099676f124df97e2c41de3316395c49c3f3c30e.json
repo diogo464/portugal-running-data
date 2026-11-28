@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "corroios, seixal, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Corroios",
+            "short_name": "Corroios",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Corroios",
+            "short_name": "Corroios",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Seixal",
+            "short_name": "Seixal",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Corroios, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6556673,
+              "lng": -9.1231081
+            },
+            "southwest": {
+              "lat": 38.5737516,
+              "lng": -9.1783893
+            }
+          },
+          "location": {
+            "lat": 38.6302235,
+            "lng": -9.1605062
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6556673,
+              "lng": -9.1231081
+            },
+            "southwest": {
+              "lat": 38.5737516,
+              "lng": -9.1783893
+            }
+          }
+        },
+        "place_id": "ChIJ06gGwXA1GQ0RIgL1Wcg2WOI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

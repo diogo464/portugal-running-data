@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cumeeira, penela, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cumeeira",
+            "short_name": "Cumeeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Penela",
+            "short_name": "Penela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cumeeira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.9886804,
+              "lng": -8.3185944
+            },
+            "southwest": {
+              "lat": 39.9237866,
+              "lng": -8.4088612
+            }
+          },
+          "location": {
+            "lat": 39.9431804,
+            "lng": -8.3827705
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.9886804,
+              "lng": -8.3185944
+            },
+            "southwest": {
+              "lat": 39.9237866,
+              "lng": -8.4088612
+            }
+          }
+        },
+        "place_id": "ChIJS23LKD6MIg0RdMx03QZONkE",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "caxias, oeiras, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Caxias",
+            "short_name": "Caxias",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias",
+            "short_name": "União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Caxias, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7161411,
+              "lng": -9.2600339
+            },
+            "southwest": {
+              "lat": 38.6969718,
+              "lng": -9.285478699999999
+            }
+          },
+          "location": {
+            "lat": 38.7015302,
+            "lng": -9.275749399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7161411,
+              "lng": -9.2600339
+            },
+            "southwest": {
+              "lat": 38.6969718,
+              "lng": -9.285478699999999
+            }
+          }
+        },
+        "place_id": "ChIJh6KKdvjLHg0RlyZ30Syrya0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

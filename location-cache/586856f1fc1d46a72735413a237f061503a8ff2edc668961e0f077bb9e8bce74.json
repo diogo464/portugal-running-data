@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "praia de mira, mira, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Praia de Mira",
+            "short_name": "Praia de Mira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Praia de Mira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.52036469999999,
+              "lng": -8.759214
+            },
+            "southwest": {
+              "lat": 40.3805381,
+              "lng": -8.8256765
+            }
+          },
+          "location": {
+            "lat": 40.4576289,
+            "lng": -8.801109
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.52036469999999,
+              "lng": -8.759214
+            },
+            "southwest": {
+              "lat": 40.3805381,
+              "lng": -8.8256765
+            }
+          }
+        },
+        "place_id": "ChIJ7XsKNHa3Iw0REKiQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mira",
+            "short_name": "Mira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.4627393,
+              "lng": -8.687094499999999
+            },
+            "southwest": {
+              "lat": 40.3710037,
+              "lng": -8.785450599999999
+            }
+          },
+          "location": {
+            "lat": 40.4287977,
+            "lng": -8.738126099999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.4627393,
+              "lng": -8.687094499999999
+            },
+            "southwest": {
+              "lat": 40.3710037,
+              "lng": -8.785450599999999
+            }
+          }
+        },
+        "place_id": "ChIJ48CixzGxIw0RZxIi4ZpGt9g",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

@@ -2,49 +2,72 @@
   "id": 46186,
   "slug": "ultra-trilhos-da-gardunha",
   "url": "https://www.portugalrunning.com/eventos/ultra-trilhos-da-gardunha/",
-  "title": "UTG - Ultra Trilhos da Gardunha 2026",
-  "date": "2026-05-02",
-  "date_start": "2026-05-02",
-  "date_end": null,
-  "description": "Os Ultra Trilhos da Gardunha 2026, também conhecidos pela sigla UTG 2026, realizam-se a 2 de maio de 2026. Com partida e chegada no Louriçal do Campo, esta prova de Trail da Gardunha 2026 percorre os trilhos técnicos da Beira Baixa, sendo um evento de referência no calendário nacional. O percurso foca-se na elevada altimetria Serra da Gardunha, atraindo atletas que procuram desníveis acentuados e terreno desafiante.\n\n📋 Dados Técnicos:\n\n⭐ Diferenciador: Passagem obrigatória pelos pontos mais altos da Serra da Gardunha, oferecendo um contacto direto com os blocos de granito característicos da região e a travessia técnica de cristas que exigem agilidade e resistência.\n\n🌍 Sobre o Local: A Serra da Gardunha, situada no distrito de Castelo Branco, oferece uma biodiversidade rica e vistas ímpares sobre a Cova da Beira. Para a recuperação pós-prova, a sugestão regional foca-se nas Cerejas do Fundão (pelo seu poder anti-inflamatório natural) e no Maranho da Sertã, um prato tradicional robusto ideal para repor energias após o esforço físico intenso.",
-  "faq": [],
-  "short_description": "Guia completo da UTG - Ultra Trilhos da Gardunha 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2025/11/UTG-26-Banner.webp",
+  "title": "Ultra Trilhos da Gardunha 2027",
+  "date": "2027-05-01",
+  "date_start": "2027-05-01",
+  "date_end": "2027-05-01",
+  "description": "O evento Ultra Trilhos da Gardunha 2027 realiza-se a 1 de maio de 2027 (sábado) em Louriçal do Campo, Castelo Branco, como prova de referência de ultra trail na Serra da Gardunha do Calendário AACB 2026/2027 (ver todas as 9 provas de Trail de Castelo Branco AACB).\n\nConfirmada no Calendário Provisório de Provas 2026/2027 (Versão 2, 16/11/2026) da Associação de Atletismo de Castelo Branco (AACB), esta prova percorre os trilhos de montanha da Beira Baixa. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os divulgar.\n\nConsulta também o calendário nacional de trail running e o guia de circuitos e troféus em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Ultra Trilhos da Gardunha 2027?",
+      "answer": "Ultra Trilhos da Gardunha 2027 consta no Calendário Oficial 2026/2027 (V2) da AACB para sábado, 1 de maio de 2027, em Louriçal do Campo, Castelo Branco."
+    },
+    {
+      "question": "Ultra Trilhos da Gardunha 2027 integra o calendário da Associação de Atletismo de Castelo Branco?",
+      "answer": "Sim. A prova integra oficialmente o Calendário de Trail e Montanha 2026/2027 da AACB."
+    },
+    {
+      "question": "Quando serão divulgados os horários e percursos definitivos?",
+      "answer": "Os horários de partida, distâncias finais, percursos GPX e taxas de inscrição são publicados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Ultra Trilhos da Gardunha 2027 realiza-se a 1 de maio no Louriçal do Campo, Castelo Branco, no Calendário Oficial de Trail AACB 2026/2027. Consulta o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-ultra-trilhos-da-gardunha-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-ultra-trilhos-da-gardunha-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2025/11/UTG-26-Banner.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
-    "trail-curto",
     "trail-longo",
     "trail-ultra"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "circuito-trail-castelo-branco-aacb"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "circuito-trail-castelo-branco-aacb"
   ],
-  "organizer": null,
+  "organizer": "Clube Parceiro AACB / Louriçal do Campo",
   "organizer_slugs": [],
   "location": {
     "name": "Louriçal do Campo, Castelo Branco",
-    "street_address": "Louriçal do Campo, Castelo Branco"
+    "street_address": "Louriçal do Campo",
+    "locality": "Castelo Branco",
+    "region": "Castelo Branco",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://meutempo.pt/prova?utg25",
-  "registration_url": null,
-  "results_url": "https://meutempo.pt/prova?utg25",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:08:52+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://www.aacb.net/",
+  "results_url": null,
+  "regulations_url": "https://www.aacb.net/CalAACB2627V2.pdf",
+  "modified_at": "2026-11-26T12:23:46+00:00",
+  "subevents": [
+    {
+      "name": "Ultra Trilhos da Gardunha 2027",
+      "date": "2027-05-01",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 40.0446331,
     "longitude": -7.509562300000001

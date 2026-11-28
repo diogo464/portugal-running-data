@@ -1,49 +1,72 @@
 {
-  "id": 47958,
+  "id": 75864,
   "slug": "laac-trail",
   "url": "https://www.portugalrunning.com/eventos/laac-trail/",
-  "title": "LAAC Trail 2026",
-  "date": "2026-03-01",
-  "date_start": "2026-03-01",
-  "date_end": null,
-  "description": "A 6a Edição do LAAC TRAIL, prova inserida no trofeu de Trail Terras de Águeda, vai decorrer no dia 01 de março de 2026 e vai contar com cinco distancias, Trail Longo, Trail Curto, Mini Trail, Caminhada e Trail Kids. Este evento é organizado pela Secção Gimnodesportiva da LAAC – Liga dos Amigos de Aguada de Cima e vai ter inicio e chegada junto ao pavilhão gimnodesportivo.",
-  "faq": [],
-  "short_description": "Guia completo da LAAC Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/01/banner-laac-trail-2026-min.jpg",
+  "title": "LAAC Trail 2027",
+  "date": "2027-02-28",
+  "date_start": "2027-02-28",
+  "date_end": "2027-02-28",
+  "description": "O LAAC Trail 2027 realiza-se no domingo, 28 de fevereiro de 2027, em Aguada de Cima, no concelho de Águeda. Esta prova inaugura oficialmente a temporada como a 1ª etapa do Troféu de Trail Terras de Águeda 2027.\n\nCom organização da Liga dos Amigos de Aguada de Cima (LAAC) em articulação com a Câmara Municipal de Águeda, o evento percorre os trilhos florestais e caminhos rurais da freguesia de Aguada de Cima. As distâncias oficiais, horários de partida, regulamento e abertura de inscrições para a edição de 2027 serão atualizados nesta página assim que forem divulgados pela organização.\n\nDepois do arranque em Aguada de Cima, o circuito municipal prossegue com o Trail Rota das Fontes 2027 (11 de abril), o ADT Trail 2027 (30 de maio), o Trail dos Arrozais 2027 (26 de setembro) e o Trail ACTIB 2027 (24 de outubro). Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o LAAC Trail 2027?",
+      "answer": "O LAAC Trail 2027 está agendado para domingo, 28 de fevereiro de 2027, na vila de Aguada de Cima, concelho de Águeda, distrito de Aveiro."
+    },
+    {
+      "question": "O LAAC Trail 2027 integra algum circuito de trail?",
+      "answer": "Sim. O evento é a 1ª etapa do Troféu de Trail Terras de Águeda 2027, o circuito municipal composto por cinco provas entre fevereiro e outubro."
+    },
+    {
+      "question": "Quem organiza o LAAC Trail 2027?",
+      "answer": "A organização está a cargo da Liga dos Amigos de Aguada de Cima (LAAC), em parceria com a Câmara Municipal de Águeda."
+    },
+    {
+      "question": "Quando abrem as inscrições e sai o regulamento de 2027?",
+      "answer": "A data oficial já foi anunciada no calendário do Troféu de Trail Terras de Águeda 2027. O regulamento completo, as distâncias definitivas, os horários e os valores de inscrição serão publicados nesta página assim que a organização os oficializar."
+    },
+    {
+      "question": "Quais são as restantes etapas do Troféu de Trail Terras de Águeda 2027?",
+      "answer": "Além do LAAC Trail (28 de fevereiro), o troféu inclui o Trail Rota das Fontes (11 de abril), o ADT Trail (30 de maio), o Trail dos Arrozais (26 de setembro) e o Trail ACTIB (24 de outubro)."
+    }
+  ],
+  "short_description": "O LAAC Trail 2027 realiza-se a 28 de fevereiro em Aguada de Cima, Águeda, abrindo o Troféu de Trail Terras de Águeda. Consulta a data, local e guia da prova!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-laac-trail-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-laac-trail-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/01/banner-laac-trail-2026-min.jpg"
   ],
   "categories": [
-    "kids",
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
-    "kids-trail",
-    "trail",
-    "trail-curto",
-    "trail-longo"
+    "trail"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "trofeu-trail-terras-de-agueda"
+  ],
+  "circuit_slugs": [
+    "trofeu-trail-terras-de-agueda"
+  ],
+  "organizer": "LAAC – Liga dos Amigos de Aguada de Cima | CM Águeda",
   "organizer_slugs": [],
   "location": {
-    "name": "Vila de Aguada de Cima, Águeda",
-    "street_address": "Vila de Aguada de Cima, Águeda"
+    "name": "Aguada de Cima, Águeda",
+    "street_address": "Aguada de Cima",
+    "locality": "Águeda",
+    "region": "Aveiro",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://lap2go.com/pt/event/laac-trail-2026",
+  "event_url": null,
   "registration_url": null,
-  "results_url": "https://lap2go.com/pt/event/laac-trail-2026",
+  "results_url": null,
   "regulations_url": null,
-  "modified_at": "2026-08-23T21:52:44+00:00",
+  "modified_at": "2026-11-24T22:33:44+00:00",
   "subevents": [],
   "coordinates": {
-    "latitude": 40.5214363,
-    "longitude": -8.4269493
+    "latitude": 40.5186756,
+    "longitude": -8.426475
   }
 }

@@ -2,48 +2,79 @@
   "id": 47776,
   "slug": "trail-santa-luzia",
   "url": "https://www.portugalrunning.com/eventos/trail-santa-luzia/",
-  "title": "Trail Santa Luzia 2026",
-  "date": "2026-04-12",
-  "date_start": "2026-04-12",
-  "date_end": null,
-  "description": "Prova designada Trail Santa Luzia (TSL), sendo no ano 2026 a sua 12.ª Edição, nas versões:",
-  "faq": [],
-  "short_description": "Guia completo da Trail Santa Luzia 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/01/6940b54fedf0e_408807139_817224023746998_4449813686966457778_n-1.jpg",
+  "title": "Trail de Santa Luzia 2027",
+  "date": "2027-04-18",
+  "date_start": "2027-04-18",
+  "date_end": "2027-04-18",
+  "description": "O evento Trail de Santa Luzia 2027 realiza-se a 18 de abril de 2027 (domingo) em Viana do Castelo. A prova integra oficialmente a época do Alto Minho como prova oficial do Campeonato Regional de Trail Longo da AAVC 2026/2027 (ver calendário completo da Taça de Trail e Regionais AAVC).\n\nPromovida sob a égide da Associação de Atletismo de Viana do Castelo (AAVC), a participação nas classificações regionais requer filiação na FPA/AAVC e inscrição obrigatória na plataforma do organizador e em FPA Competições. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Viana do Castelo e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Trail de Santa Luzia 2027?",
+      "answer": "Trail de Santa Luzia 2027 está agendado no calendário oficial da AAVC para domingo, 18 de abril de 2027, em Viana do Castelo."
+    },
+    {
+      "question": "Trail de Santa Luzia 2027 integra o calendário oficial da AAVC?",
+      "answer": "Sim. Corresponde à prova oficial do Campeonato Regional de Trail Longo da AAVC 2026/2027, homologada pela Associação de Atletismo de Viana do Castelo."
+    },
+    {
+      "question": "Como funciona a pontuação na Taça de Trail AAVC?",
+      "answer": "Cada atleta recebe pontos iguais à sua classificação (1º = 1 pt, 2º = 2 pts…), vencendo quem somar o menor número de pontos nas 3 melhores provas (de 5) em Trail Sprint ou Trail Longo."
+    },
+    {
+      "question": "É necessário inscrever-me em FPA Competições?",
+      "answer": "Sim. Segundo o regulamento AAVC 2026/2027, atletas filiados que pretendam pontuar têm de se inscrever obrigatoriamente na plataforma da organização e no portal FPA Competições."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e o enquadramento constam no Calendário Oficial 2026/2027 da AAVC. Os horários de partida, percursos GPX e taxas finais são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Trail de Santa Luzia 2027 realiza-se a 18 de abril em Viana do Castelo, decidindo o Campeonato Regional de Trail Longo da AAVC 2026/2027. Consulta o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-santa-luzia-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-santa-luzia-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/01/6940b54fedf0e_408807139_817224023746998_4449813686966457778_n-1.jpg"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
-    "trail-curto",
     "trail-longo"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "taca-trail-viana-aavc"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "taca-trail-viana-aavc"
   ],
-  "organizer": null,
+  "organizer": "Associação de Atletismo de Viana do Castelo (AAVC)",
   "organizer_slugs": [],
   "location": {
     "name": "Viana do Castelo",
-    "street_address": "Viana do Castelo"
+    "street_address": null,
+    "locality": "Viana do Castelo",
+    "region": "Viana do Castelo",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/xii-trail-santa-luzia",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/xii-trail-santa-luzia",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:38:40+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://atletismoviana.pt/aavc/trail-viana/taca-de-trail/",
+  "results_url": null,
+  "regulations_url": "https://atletismoviana.pt/aavc/wp-content/uploads/2026/10/Regulamento-Taca-de-Trail-AAVC.pdf",
+  "modified_at": "2026-11-25T22:27:56+00:00",
+  "subevents": [
+    {
+      "name": "Trail de Santa Luzia 2027 (Campeonato Regional de Trail Longo (25–35 km))",
+      "date": "2027-04-18",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.723447,
     "longitude": -8.770147

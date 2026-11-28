@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sede da arlu (rua da floresta), azabucho, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "425",
+            "short_name": "425",
+            "types": [
+              "street_number"
+            ]
+          },
+          {
+            "long_name": "Rua Lugares Unidos",
+            "short_name": "R. Lugares Unidos",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "short_name": "União das Freguesias de Leiria, Pousos, Barreira e Cortes",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2410-024",
+            "short_name": "2410-024",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "R. Lugares Unidos 425, 2410-024 Leiria, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.7468806,
+            "lng": -8.7588933
+          },
+          "location_type": "ROOFTOP",
+          "viewport": {
+            "northeast": {
+              "lat": 39.74837323029151,
+              "lng": -8.757656769708497
+            },
+            "southwest": {
+              "lat": 39.74567526970851,
+              "lng": -8.760354730291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJpRzbG5BzIg0RR0fw9ORkIqc",
+        "plus_code": {
+          "compound_code": "P6WR+QC Leiria, Portugal",
+          "global_code": "8CFHP6WR+QC"
+        },
+        "types": [
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

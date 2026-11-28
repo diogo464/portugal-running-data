@@ -2,51 +2,46 @@
   "id": 50930,
   "slug": "himalaias-trail",
   "url": "https://www.portugalrunning.com/eventos/himalaias-trail/",
-  "title": "Himalaias Trail 2026",
-  "date": "2026-09-20",
-  "date_start": "2026-09-20",
-  "date_end": null,
-  "description": "O Himalaias Trail 2026 (3ª edição – António de Andrade) realiza-se no domingo, 20 de setembro de 2026, em Oleiros, no distrito de Castelo Branco. Inspirado na histórica expedição do jesuíta oleirense Padre António de Andrade — o primeiro europeu a cruzar os Himalaias e a entrar no Tibete em 1624 —, o evento desafia os atletas numa épica aventura de montanha no coração da Beira Baixa.\n\nCom partidas divididas entre a Ribeira da Isna (às 08:00 para o HT35K) e Fernão Porco (às 09:30 para o HT20K, HT15K e Caminhada), e meta situada no concelho de Oleiros, o programa integra a Taça Distrital da ATRP e o Circuito de Trail da Beira Baixa, com as provas HT35K (35 km com 1900m D+), HT20K (20 km com 1000m D+), HT15K (15 km com 600m D+) e a Caminhada Rota do Vento (14 km).",
+  "title": "Himalaias Trail 2027",
+  "date": "2027-09-18",
+  "date_start": "2027-09-18",
+  "date_end": "2027-09-18",
+  "description": "O evento Himalaias Trail 2027 realiza-se a 18 de setembro de 2027 (sábado) em Oleiros, Castelo Branco, como prova oficial de trail em Oleiros (18–19 set) do Calendário AACB Castelo Branco 2026/2027 (ver todas as 9 provas de Trail de Castelo Branco AACB).\n\nConfirmada no Calendário Provisório de Provas 2026/2027 (Versão 2, 16/11/2026) da Associação de Atletismo de Castelo Branco (AACB), esta prova percorre os trilhos de montanha da Beira Baixa. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os divulgar.\n\nConsulta também o calendário nacional de trail running e o guia de circuitos e troféus em Portugal.",
   "faq": [
     {
-      "question": "Quando e onde se realiza o Himalaias Trail 2026?",
-      "answer": "O evento realiza-se no domingo, 20 de setembro de 2026, com partidas divididas entre Ribeira da Isna e Fernão Porco, e meta em Oleiros."
+      "question": "Quando e onde se realiza Himalaias Trail 2027?",
+      "answer": "Himalaias Trail 2027 consta no Calendário Oficial 2026/2027 (V2) da AACB para sábado, 18 de setembro de 2027, em Oleiros, Castelo Branco."
     },
     {
-      "question": "Quais são as distâncias e desníveis das provas?",
-      "answer": "Estão disponíveis as distâncias HT35K (35 km / 1900m D+), HT20K (20 km / 1000m D+), HT15K (15 km / 600m D+) e Caminhada de 14 km (450m D+)."
+      "question": "Himalaias Trail 2027 integra o calendário da Associação de Atletismo de Castelo Branco?",
+      "answer": "Sim. A prova integra oficialmente o Calendário de Trail e Montanha 2026/2027 da AACB."
     },
     {
-      "question": "Qual é a inspiração histórica deste evento?",
-      "answer": "A prova presta homenagem ao explorador oleirense António de Andrade, que no século XVII liderou a primeira expedição europeia aos Himalaias e ao Tibete."
-    },
-    {
-      "question": "As provas integram os circuitos oficiais da ATRP?",
-      "answer": "Sim, o evento é homologado pela ATRP e FPA, acolhendo a Taça Distrital e pontuando para o Circuito de Trail da Beira Baixa."
-    },
-    {
-      "question": "Como posso acompanhar os tempos e classificações oficiais?",
-      "answer": "As classificações finais e os tempos em direto são disponibilizados na plataforma Stop and Go após a validação oficial dos postos de controlo e da meta em Oleiros."
+      "question": "Quando serão divulgados os horários e percursos definitivos?",
+      "answer": "Os horários de partida, distâncias finais, percursos GPX e taxas de inscrição são publicados pela organização local com a aproximação do evento."
     }
   ],
-  "short_description": "Resultados oficiais e classificações do Himalaias Trail 2026. Consulta todos os tempos dos atletas, pódios masculinos e femininos e vencedores da prova!",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-himalaias-trail-2.webp",
+  "short_description": "O Himalaias Trail 2027 realiza-se a 18 e 19 de setembro em Oleiros, Castelo Branco, no Calendário Oficial de Trail da AACB 2026/2027. Consulta todos os dados!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-himalaias-trail-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-himalaias-trail-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/cartaz-himalaias-trail-2.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto",
     "trail-longo"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": "Município de Oleiros / ATRP / Stop and Go",
+  "circuits": [
+    "circuito-trail-castelo-branco-aacb"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-castelo-branco-aacb"
+  ],
+  "organizer": "Clube Parceiro AACB / Oleiros",
   "organizer_slugs": [],
   "location": {
     "name": "Oleiros, Castelo Branco",
@@ -58,111 +53,17 @@
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/himalaias-trail-2026",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/himalaias-trail-2026",
-  "regulations_url": "https://stopandgo.net/events/himalaias-trail-2026/rules",
-  "modified_at": "2026-10-19T11:05:57+00:00",
+  "event_url": null,
+  "registration_url": "https://www.aacb.net/",
+  "results_url": null,
+  "regulations_url": "https://www.aacb.net/CalAACB2627V2.pdf",
+  "modified_at": "2026-11-26T12:28:17+00:00",
   "subevents": [
     {
-      "name": "HT35K Trail Longo",
-      "date": "2026-09-20",
-      "time": "08:00",
-      "pricing": [
-        {
-          "name": "1ª Fase",
-          "price": "20.00 €",
-          "until": "2026-05-22"
-        },
-        {
-          "name": "2ª Fase",
-          "price": "25.00 €",
-          "until": "2026-08-10"
-        },
-        {
-          "name": "3ª Fase",
-          "price": "30.00 €",
-          "until": "2026-09-11"
-        }
-      ],
-      "schedule_notes": [
-        "1900m D+"
-      ]
-    },
-    {
-      "name": "HT20K Trail Curto",
-      "date": "2026-09-20",
-      "time": "09:30",
-      "pricing": [
-        {
-          "name": "1ª Fase",
-          "price": "18.00 €",
-          "until": "2026-05-22"
-        },
-        {
-          "name": "2ª Fase",
-          "price": "23.00 €",
-          "until": "2026-08-10"
-        },
-        {
-          "name": "3ª Fase",
-          "price": "25.00 €",
-          "until": "2026-09-11"
-        }
-      ],
-      "schedule_notes": [
-        "1000m D+"
-      ]
-    },
-    {
-      "name": "HT15K Trail do Pinhal",
-      "date": "2026-09-20",
-      "time": "09:30",
-      "pricing": [
-        {
-          "name": "1ª Fase",
-          "price": "16.00 €",
-          "until": "2026-05-22"
-        },
-        {
-          "name": "2ª Fase",
-          "price": "22.00 €",
-          "until": "2026-08-10"
-        },
-        {
-          "name": "3ª Fase",
-          "price": "25.00 €",
-          "until": "2026-09-11"
-        }
-      ],
-      "schedule_notes": [
-        "600m D+"
-      ]
-    },
-    {
-      "name": "Caminhada Rota do Vento (CRV)",
-      "date": "2026-09-20",
-      "time": "09:30",
-      "pricing": [
-        {
-          "name": "1ª Fase",
-          "price": "15.00 €",
-          "until": "2026-05-22"
-        },
-        {
-          "name": "2ª Fase",
-          "price": "20.00 €",
-          "until": "2026-08-10"
-        },
-        {
-          "name": "3ª Fase",
-          "price": "25.00 €",
-          "until": "2026-09-11"
-        }
-      ],
-      "schedule_notes": [
-        "450m D+"
-      ]
+      "name": "Himalaias Trail 2027",
+      "date": "2027-09-18",
+      "time": null,
+      "pricing": []
     }
   ],
   "coordinates": {

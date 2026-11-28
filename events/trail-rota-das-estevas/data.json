@@ -2,46 +2,81 @@
   "id": 47379,
   "slug": "trail-rota-das-estevas",
   "url": "https://www.portugalrunning.com/eventos/trail-rota-das-estevas/",
-  "title": "Trail Rota das Estevas 2026",
-  "date": "2026-03-29",
-  "date_start": "2026-03-29",
-  "date_end": null,
-  "description": "O Trail Rota das Estevas 2026 é organizado pelo Grupo Desportivo Serrano, em colaboração com a Câmara Municipal de Loulé e Junta Freguesia de Alte, que será realizada por trilhos e caminhos do concelho de Loulé, no dia 29 Março de 2026Os percursos têm as seguintes distâncias aproximadamente:\n\n-Trail de 36 Km, com partida e chegada na sede do Grupo Desportivo Serrano; -Trail Sprint de 20 Km, com partida e chegada na sede do Grupo Desportivo Serrano; Mini Trail de 11 Km com partida e chegada na sede do Grupo Desportivo Serrano; -Caminhada de 7 Km, com partida e chegada na sede do Grupo Desportivo Serrano;",
-  "faq": [],
-  "short_description": "Guia completo da Trail Rota das Estevas 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-rota-das-estevas-2026.webp",
+  "title": "4º Trail Rota das Estevas – Monte Ruivo 2027",
+  "date": "2027-03-14",
+  "date_start": "2027-03-14",
+  "date_end": "2027-03-14",
+  "description": "O evento 4º Trail Rota das Estevas – Monte Ruivo 2027 realiza-se a 14 de março de 2027 (domingo) em Alte, Loulé. A prova integra oficialmente o calendário da época como a 7ª etapa do Circuito de Trail do Algarve AAALG 2026/2027 (ver todas as 11 etapas do Circuito de Trail do Algarve).\n\nCom organização local de GDS / AAALG sob supervisão técnica da Associação de Atletismo do Algarve (AAALG), a prova contempla as categorias oficiais de Trail Sprint (≤ 26 km) e Trail (26–45 km), com desconto de 20% na taxa de inscrição para atletas filiados na AAALG. Os horários exatos e tarifas específicas serão atualizados assim que a organização abrir inscrições.\n\nConsulta também o calendário completo de corridas no Algarve e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza 4º Trail Rota das Estevas – Monte Ruivo 2027?",
+      "answer": "4º Trail Rota das Estevas – Monte Ruivo 2027 está agendado no calendário oficial AAALG para domingo, 14 de março de 2027, em Alte, Loulé."
+    },
+    {
+      "question": "4º Trail Rota das Estevas – Monte Ruivo 2027 pontua para o Circuito de Trail do Algarve?",
+      "answer": "Sim. Corresponde à 7ª etapa do Circuito de Trail do Algarve AAALG 2026/2027, pontuando para os rankings individuais e coletivos da AAALG."
+    },
+    {
+      "question": "Os atletas filiados na AAALG têm desconto na inscrição?",
+      "answer": "Sim. De acordo com o Comunicado Oficial n.º 03-26/27 da AAALG, atletas filiados na associação têm 20% de desconto na taxa de inscrição."
+    },
+    {
+      "question": "Qual é o equipamento mínimo obrigatório nas provas do CTALG?",
+      "answer": "No Controlo 0 é exigido o equipamento mínimo de segurança: manta térmica de sobrevivência, apito, telemóvel e reservatório de água."
+    },
+    {
+      "question": "Quando abrem as inscrições e saem os horários exatos?",
+      "answer": "A data e as vertentes constam no Calendário Regional 2026/2027 da AAALG. Os horários de partida, percursos detalhados e taxas serão publicados pela organização com a aproximação do evento."
+    }
+  ],
+  "short_description": "O 4º Trail Rota das Estevas – Monte Ruivo 2027 realiza-se a 14 de março em Alte, Loulé, integrando o Circuito de Trail do Algarve AAALG 2026/2027. Vê tudo!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-rota-das-estevas-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-rota-das-estevas-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-rota-das-estevas-2026.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto",
-    "trail-longo"
+    "trail-longo",
+    "trail-ultra"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "circuito-trail-algarve-aaalg"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-algarve-aaalg"
+  ],
+  "organizer": "GDS / AAALG",
   "organizer_slugs": [],
   "location": {
     "name": "Alte, Loulé",
-    "street_address": "Alte, Loulé"
+    "street_address": "Alte",
+    "locality": "Loulé",
+    "region": "Faro",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://acorrer.pt/eventos/4125/info",
-  "registration_url": null,
-  "results_url": "https://acorrer.pt/eventos/4125/info",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:30:06+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://www.aaalgarve.org/index.php/circuitos-aaalgarve",
+  "results_url": null,
+  "regulations_url": "https://www.aaalgarve.org/images/COMUNICADOS2027/c_-_3_-_26-27.pdf",
+  "modified_at": "2026-11-25T19:15:28+00:00",
+  "subevents": [
+    {
+      "name": "4º Trail Rota das Estevas – Monte Ruivo 2027 (Trail Sprint (≤ 26 km) e Trail (26–45 km))",
+      "date": "2027-03-14",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
-    "latitude": 37.2360554,
-    "longitude": -8.1761673
+    "latitude": 37.2361971,
+    "longitude": -8.1763125
   }
 }

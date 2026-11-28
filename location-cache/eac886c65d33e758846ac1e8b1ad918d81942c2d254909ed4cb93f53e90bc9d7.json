@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "agualva-cacém, sintra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Agualva-Cacém",
+            "short_name": "Agualva-Cacém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Agualva-Cacém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7912318,
+              "lng": -9.2780095
+            },
+            "southwest": {
+              "lat": 38.7465485,
+              "lng": -9.318137
+            }
+          },
+          "location": {
+            "lat": 38.7721713,
+            "lng": -9.2922648
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7912318,
+              "lng": -9.2780095
+            },
+            "southwest": {
+              "lat": 38.7465485,
+              "lng": -9.318137
+            }
+          }
+        },
+        "place_id": "ChIJ-7Q6Az3OHg0R5OmQTMrfTJ4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Agualva",
+            "short_name": "Agualva",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Agualva-Cacém",
+            "short_name": "Agualva-Cacém",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das Freguesias de Agualva e Mira-Sintra",
+            "short_name": "União das Freguesias de Agualva e Mira-Sintra",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Agualva, Agualva-Cacém, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7857205,
+              "lng": -9.2780095
+            },
+            "southwest": {
+              "lat": 38.7567212,
+              "lng": -9.307712
+            }
+          },
+          "location": {
+            "lat": 38.772246,
+            "lng": -9.2923602
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7857205,
+              "lng": -9.2780095
+            },
+            "southwest": {
+              "lat": 38.7567212,
+              "lng": -9.307712
+            }
+          }
+        },
+        "place_id": "ChIJC1lJAhHOHg0RIEuR5L3rAAU",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

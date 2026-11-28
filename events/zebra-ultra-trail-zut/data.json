@@ -2,44 +2,77 @@
   "id": 46509,
   "slug": "zebra-ultra-trail-zut",
   "url": "https://www.portugalrunning.com/eventos/zebra-ultra-trail-zut/",
-  "title": "Zebra Ultra Trail - ZUT - 2026",
-  "date": "2026-05-03",
-  "date_start": "2026-05-03",
-  "date_end": null,
-  "description": "Sob organização da Secção de Atletismo do C. F. “Os Marialvas”, com o apoio institucional da Câmara Municipal de Cantanhede e outras instituições locais de relevo, realiza-se a 3 de maio de 2026 a primeira edição do ZUT – Zebra Ultra Trail uma prova Trail Running que percorrerá percursos e trilhos maioritariamente envolventes à localidade da Cordinhã, no município de Cantanhede.",
-  "faq": [],
-  "short_description": "Guia completo da Zebra Ultra Trail - ZUT - 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2025/11/215922026420_17312_Dist226NciaCancelada.webp",
+  "title": "Zebra Trail 2027",
+  "date": "2027-05-09",
+  "date_start": "2027-05-09",
+  "date_end": "2027-05-09",
+  "description": "O evento Zebra Trail 2027 realiza-se a 9 de maio de 2027 (domingo) em Cordinhã, Cantanhede, com organização de Clube de Futebol “Os Marialvas”. A prova integra oficialmente a época como etapa de Mini Trail (15 km) do Circuito Distrital de Trail de Coimbra ADAC 2026/2027 (ver todas as 28 provas do Circuito Distrital de Trail de Coimbra).\n\nEnquadrada na vertente oficial de Mini Trail (15 km) da Associação Distrital de Atletismo de Coimbra (ADAC), a competição pontua para as classificações individuais (100 a 1 ponto) e coletivas (15 a 1 ponto) dos atletas filiados na FPA/ADAC. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Coimbra e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Zebra Trail 2027?",
+      "answer": "Zebra Trail 2027 está agendado no calendário oficial da ADAC para domingo, 9 de maio de 2027, em Cordinhã, Cantanhede."
+    },
+    {
+      "question": "Quem organiza Zebra Trail 2027?",
+      "answer": "A organização local está a cargo de Clube de Futebol “Os Marialvas”, em parceria com a Associação Distrital de Atletismo de Coimbra (ADAC)."
+    },
+    {
+      "question": "Zebra Trail 2027 pontua para o Circuito Distrital de Trail de Coimbra?",
+      "answer": "Sim. Corresponde à etapa de Mini Trail (15 km) do Circuito Distrital de Trail de Coimbra ADAC 2026/2027, pontuando para os rankings individuais e coletivos da ADAC."
+    },
+    {
+      "question": "Como funciona a pontuação no Circuito de Trail de Coimbra (ADAC)?",
+      "answer": "Cada etapa atribui 100 pontos ao 1º classificado geral M/F até 1 ponto a partir do 100º lugar; coletivamente somam-se as posições dos 3 primeiros atletas da equipa (15 a 1 ponto)."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e a distância pontuável constam no Calendário Oficial 2026/2027 da ADAC. Os horários de partida, percursos GPX e valores de inscrição são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Zebra Trail 2027 realiza-se a 9 de maio em Cordinhã, Cantanhede, integrando o Circuito Distrital de Mini Trail (15 km) da ADAC Coimbra. Vê o guia oficial!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-zebra-ultra-trail-zut-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-zebra-ultra-trail-zut-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2025/11/215922026420_17312_Dist226NciaCancelada.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
-    "trail-curto",
-    "trail-longo"
+    "trail-curto"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "circuito-trail-coimbra-adac"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-coimbra-adac"
+  ],
+  "organizer": "Clube de Futebol “Os Marialvas”",
   "organizer_slugs": [],
   "location": {
     "name": "Cordinhã, Cantanhede",
-    "street_address": "Cordinhã, Cantanhede"
+    "street_address": "Cordinhã",
+    "locality": "Cantanhede",
+    "region": "Coimbra",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://www.runmanager.net/Eventos/zut-zebra-ultra-trail/992",
-  "registration_url": null,
-  "results_url": "https://www.runmanager.net/Eventos/zut-zebra-ultra-trail/992",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T20:57:41+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://adac.pt/trail-running/",
+  "results_url": null,
+  "regulations_url": "https://adac.pt/wp-content/uploads/2026/08/Calendario_Provas_Trail_ADAC_2026_2027-B.pdf",
+  "modified_at": "2026-11-26T08:45:42+00:00",
+  "subevents": [
+    {
+      "name": "Zebra Trail 2027 (Mini Trail (15 km))",
+      "date": "2027-05-09",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 40.3381593,
     "longitude": -8.5355511

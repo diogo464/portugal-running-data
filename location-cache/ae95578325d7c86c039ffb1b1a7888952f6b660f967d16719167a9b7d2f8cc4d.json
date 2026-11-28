@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "monchique, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Monchique",
+            "short_name": "Monchique",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Monchique",
+            "short_name": "Monchique",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Monchique",
+            "short_name": "Monchique",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Monchique, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.3277884,
+              "lng": -8.5433168
+            },
+            "southwest": {
+              "lat": 37.3010122,
+              "lng": -8.5791235
+            }
+          },
+          "location": {
+            "lat": 37.3182266,
+            "lng": -8.555469
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.3277884,
+              "lng": -8.5433168
+            },
+            "southwest": {
+              "lat": 37.3010122,
+              "lng": -8.5791235
+            }
+          }
+        },
+        "place_id": "ChIJQVpSze8hGw0RZgOBxAGMa2g",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Monchique",
+            "short_name": "Monchique",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Monchique, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.4119845,
+              "lng": -8.4199786
+            },
+            "southwest": {
+              "lat": 37.2098178,
+              "lng": -8.7551335
+            }
+          },
+          "location": {
+            "lat": 37.3050243,
+            "lng": -8.5940814
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.4119845,
+              "lng": -8.4199786
+            },
+            "southwest": {
+              "lat": 37.2098178,
+              "lng": -8.7551335
+            }
+          }
+        },
+        "place_id": "ChIJQ7ja2OghGw0RprufQc9JrDY",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

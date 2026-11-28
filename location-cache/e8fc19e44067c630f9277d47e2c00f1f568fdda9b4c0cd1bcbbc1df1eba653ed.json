@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "maceira, leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Maceira",
+            "short_name": "Maceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Maceira, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.7425568,
+              "lng": -8.8540839
+            },
+            "southwest": {
+              "lat": 39.6368745,
+              "lng": -8.9415914
+            }
+          },
+          "location": {
+            "lat": 39.6847989,
+            "lng": -8.8883052
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.7425568,
+              "lng": -8.8540839
+            },
+            "southwest": {
+              "lat": 39.6368745,
+              "lng": -8.9415914
+            }
+          }
+        },
+        "place_id": "ChIJ8YMvLbELIg0RQMCQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Maceira",
+            "short_name": "Maceira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Maceira",
+            "short_name": "Maceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Maceira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.6847989,
+            "lng": -8.8883052
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.68614788029149,
+              "lng": -8.886956219708498
+            },
+            "southwest": {
+              "lat": 39.68344991970849,
+              "lng": -8.889654180291503
+            }
+          }
+        },
+        "place_id": "ChIJE285uasLIg0RHWoyUJj7hw8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

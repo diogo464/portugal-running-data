@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mosteiros, arronches, portalegre, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mosteiros",
+            "short_name": "Mosteiros",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Arronches",
+            "short_name": "Arronches",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mosteiros, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.1997512,
+              "lng": -7.237876
+            },
+            "southwest": {
+              "lat": 39.1296757,
+              "lng": -7.365451799999999
+            }
+          },
+          "location": {
+            "lat": 39.17314710000001,
+            "lng": -7.2914947
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.1997512,
+              "lng": -7.237876
+            },
+            "southwest": {
+              "lat": 39.1296757,
+              "lng": -7.365451799999999
+            }
+          }
+        },
+        "place_id": "ChIJ2whtNXumFw0RUOOQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

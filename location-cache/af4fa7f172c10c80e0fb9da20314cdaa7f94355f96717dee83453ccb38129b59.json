@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "mértola, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Mértola",
+            "short_name": "Mértola",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mértola",
+            "short_name": "Mértola",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mértola",
+            "short_name": "Mértola",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Mértola, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.8320221,
+              "lng": -7.5650881
+            },
+            "southwest": {
+              "lat": 37.5822521,
+              "lng": -7.7640352
+            }
+          },
+          "location": {
+            "lat": 37.6415148,
+            "lng": -7.6606665
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.8320221,
+              "lng": -7.5650881
+            },
+            "southwest": {
+              "lat": 37.5822521,
+              "lng": -7.7640352
+            }
+          }
+        },
+        "place_id": "ChIJq8xkRrt9EA0RmKY7gnJpwCQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

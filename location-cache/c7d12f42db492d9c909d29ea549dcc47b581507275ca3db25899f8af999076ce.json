@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "request": {
+    "address": "piscina natural da laja das rosas, criação velha, madalena, açores, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Unnamed Road",
+            "short_name": "",
+            "types": []
+          },
+          {
+            "long_name": "Madalena",
+            "short_name": "Madalena",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Criação Velha",
+            "short_name": "Criação Velha",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Madalena",
+            "short_name": "Madalena",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Açores",
+            "short_name": "Açores",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "9950-236",
+            "short_name": "9950-236",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Unnamed Road, 9950-236 Madalena, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.5048078,
+            "lng": -28.5406666
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 38.5061629802915,
+              "lng": -28.5392715697085
+            },
+            "southwest": {
+              "lat": 38.5034650197085,
+              "lng": -28.54196953029151
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJE_xIgIWNRwsRYgSp7e5XYOY",
+        "plus_code": {
+          "compound_code": "GF35+WP Madalena, Portugal",
+          "global_code": "89CHGF35+WP"
+        },
+        "types": [
+          "bar",
+          "establishment",
+          "point_of_interest"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

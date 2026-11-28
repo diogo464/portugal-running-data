@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "request": {
+    "address": "algueirão-mem martins, sintra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Algueirão",
+            "short_name": "Algueirão",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Algueirão-Mem Martins",
+            "short_name": "Algueirão-Mem Martins",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Algueirão-Mem Martins",
+            "short_name": "Algueirão-Mem Martins",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2725-079",
+            "short_name": "2725-079",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Algueirão, 2725-079 Algueirão-Mem Martins, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.8061358,
+            "lng": -9.337299999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.8074847802915,
+              "lng": -9.335951019708498
+            },
+            "southwest": {
+              "lat": 38.8047868197085,
+              "lng": -9.338648980291502
+            }
+          }
+        },
+        "place_id": "ChIJ9VWqhUbQHg0RlczxVIOLCD8",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Algueirão-Mem Martins",
+            "short_name": "Algueirão-Mem Martins",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Algueirão-Mem Martins",
+            "short_name": "Algueirão-Mem Martins",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Algueirão-Mem Martins, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.812312,
+              "lng": -9.3231533
+            },
+            "southwest": {
+              "lat": 38.7788246,
+              "lng": -9.367220399999999
+            }
+          },
+          "location": {
+            "lat": 38.79732389999999,
+            "lng": -9.3432155
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.812312,
+              "lng": -9.3231533
+            },
+            "southwest": {
+              "lat": 38.7788246,
+              "lng": -9.367220399999999
+            }
+          }
+        },
+        "place_id": "ChIJqTvWEz7QHg0Rw4B3uMl-JvM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

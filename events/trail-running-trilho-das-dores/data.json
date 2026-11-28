@@ -2,48 +2,80 @@
   "id": 46999,
   "slug": "trail-running-trilho-das-dores",
   "url": "https://www.portugalrunning.com/eventos/trail-running-trilho-das-dores/",
-  "title": "Trail Running Trilho das Dores 2026",
-  "date": "2026-03-29",
-  "date_start": "2026-03-29",
-  "date_end": null,
-  "description": "O Trail Running Trilho das Dores 2026 realiza-se nas Abitureiras, concelho de Santarém, no coração do Ribatejo. Este evento, agora na sua 12.ª edição, é reconhecido pela sua elevada exigência técnica e física (justificando o nome “Dores”), apresentando percursos de terreno variado com trilhos naturais, subidas íngremes e passagens por propriedades privadas e zonas ribeirinhas. As distâncias competitivas dividem-se em Trail Longo (31 km) com aproximadamente 1100m D+, Trail Curto (18 km) com cerca de 600m D+, e um Mini-Trail (12 km) de 300m D+, além de uma caminhada de lazer de 12 km. A sua característica única reside na dureza dos trilhos aliada a um ambiente de grande camaradagem e ao suporte logístico de excelência na pequena aldeia de Abitureiras.",
-  "faq": [],
-  "short_description": "Guia completo da Trail Running Trilho das Dores 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2025/12/pop_76s0985926.jpg",
+  "title": "XIII Trilho das Dores 2027",
+  "date": "2027-04-11",
+  "date_start": "2027-04-11",
+  "date_end": "2027-04-11",
+  "description": "O evento XIII Trilho das Dores 2027 realiza-se a 11 de abril de 2027 (domingo) em Abitureiras, Santarém, com organização de AT Dores. A prova integra oficialmente o calendário da época como XIII edição e etapa oficial do Circuito Regional de Trail de Santarém AAS 2026/2027 (ver todas as 18 provas do Circuito Regional de Trail de Santarém).\n\nPromovido pela Associação de Atletismo de Santarém (AAS), o campeonato divide-se nas versões Trail Sprint (15 a 30 km) e Trail (30 a 45 km) para atletas filiados na AAS, com pontuação individual proporcional ao tempo do vencedor. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Santarém e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza XIII Trilho das Dores 2027?",
+      "answer": "XIII Trilho das Dores 2027 está agendado no calendário oficial da AAS para domingo, 11 de abril de 2027, em Abitureiras, Santarém."
+    },
+    {
+      "question": "Quem organiza XIII Trilho das Dores 2027?",
+      "answer": "A organização local está a cargo de AT Dores, em articulação com a Associação de Atletismo de Santarém (AAS)."
+    },
+    {
+      "question": "XIII Trilho das Dores 2027 pontua para o Circuito Regional de Trail de Santarém?",
+      "answer": "Sim. Corresponde à XIII edição e etapa oficial do Circuito Regional de Trail de Santarém AAS 2026/2027, pontuando para os rankings individuais e coletivos da AAS."
+    },
+    {
+      "question": "Quantas provas contam para a classificação final da AAS Santarém?",
+      "answer": "Segundo o Regulamento Oficial 2026/2027 da AAS, é necessário completar um mínimo de 8 provas, contabilizando-se os 7 melhores resultados."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data consta no Calendário Distrital 2026/2027 da AAS. Os horários de partida, percursos GPX e valores de inscrição são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "A XIII edição do Trilho das Dores 2027 realiza-se a 11 de abril em Abitureiras, Santarém, pontuando para o Circuito Regional de Trail AAS 2026/2027. Consulta!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-running-trilho-das-dores-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2025/12/pop_76s0985926.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-running-trilho-das-dores-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/trail-running-trilho-das-dores-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto",
     "trail-longo"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "circuito-trail-santarem-aas"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "circuito-trail-santarem-aas"
   ],
-  "organizer": null,
+  "organizer": "AT Dores",
   "organizer_slugs": [],
   "location": {
     "name": "Abitureiras, Santarém",
-    "street_address": "Abitureiras, Santarém"
+    "street_address": "Abitureiras",
+    "locality": "Santarém",
+    "region": "Santarém",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://www.trilhoperdido.com/evento/12-Trail-Running-Trilho-das-Dores",
-  "registration_url": null,
-  "results_url": "https://www.trilhoperdido.com/evento/12-Trail-Running-Trilho-das-Dores",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:15:50+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://www.aasantarem.pt/category/runners/circuito/",
+  "results_url": null,
+  "regulations_url": "https://www.aasantarem.pt/wp-content/uploads/2026/09/Regulamento-do-Campeonato-de-Trail-2027.pdf",
+  "modified_at": "2026-11-25T22:07:43+00:00",
+  "subevents": [
+    {
+      "name": "XIII Trilho das Dores 2027 (Trail Sprint (15–30 km))",
+      "date": "2027-04-11",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 39.3148294,
     "longitude": -8.7821951

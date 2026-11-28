@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "barcarena, oeiras, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Barcarena",
+            "short_name": "Barcarena",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Barcarena, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7519504,
+              "lng": -9.2596859
+            },
+            "southwest": {
+              "lat": 38.7145746,
+              "lng": -9.3058908
+            }
+          },
+          "location": {
+            "lat": 38.7330247,
+            "lng": -9.280344200000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7519504,
+              "lng": -9.2596859
+            },
+            "southwest": {
+              "lat": 38.7145746,
+              "lng": -9.3058908
+            }
+          }
+        },
+        "place_id": "ChIJkT56SoPOHg0R8EeQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

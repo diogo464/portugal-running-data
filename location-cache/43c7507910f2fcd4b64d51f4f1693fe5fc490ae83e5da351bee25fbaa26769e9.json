@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "request": {
+    "address": "monte abraão, sintra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Monte Abraão",
+            "short_name": "Monte Abraão",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Queluz",
+            "short_name": "Queluz",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Monte Abraão",
+            "short_name": "Monte Abraão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Monte Abraão, Queluz, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7681592,
+              "lng": -9.257428599999999
+            },
+            "southwest": {
+              "lat": 38.7486369,
+              "lng": -9.2731171
+            }
+          },
+          "location": {
+            "lat": 38.7611932,
+            "lng": -9.2626761
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7681592,
+              "lng": -9.257428599999999
+            },
+            "southwest": {
+              "lat": 38.7486369,
+              "lng": -9.2731171
+            }
+          }
+        },
+        "place_id": "ChIJIQOJ8MPNHg0RY2W_pmHC8wM",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

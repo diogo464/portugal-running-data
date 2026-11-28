@@ -2,48 +2,80 @@
   "id": 44468,
   "slug": "amazing-espite-trail",
   "url": "https://www.portugalrunning.com/eventos/amazing-espite-trail/",
-  "title": "Amazing Espite Trail 2026",
-  "date": "2026-07-19",
-  "date_start": "2026-07-19",
-  "date_end": null,
-  "description": "O clube vai contar com o apoio da junta de freguesia de Espite, da câmara municipal de Ourém, do Bombeiros de Ourém – Secção de Espite e de todas as entidades que têm vindo apoiar o clube.\n\nTrail Longo K31\n\nTrail Sprint K19\n\nMini Trail / Caminhada K10",
-  "faq": [],
-  "short_description": "Guia completo da Amazing Espite Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/amazing-espite-trail-2026.webp",
+  "title": "VII Amazing Espite Trail 2027",
+  "date": "2027-07-25",
+  "date_start": "2027-07-25",
+  "date_end": "2027-07-25",
+  "description": "O evento VII Amazing Espite Trail 2027 realiza-se a 25 de julho de 2027 (domingo) em Espite, Ourém, com organização de CD Espite. A prova integra oficialmente o calendário da época como prova oficial do Campeonato Regional de Trail da AAS Santarém 2026/2027 (pontuação a dobrar) (ver todas as 18 provas do Circuito Regional de Trail de Santarém).\n\nPromovido pela Associação de Atletismo de Santarém (AAS), o campeonato divide-se nas versões Trail Sprint (15 a 30 km) e Trail (30 a 45 km) para atletas filiados na AAS, com pontuação individual proporcional ao tempo do vencedor. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Santarém e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza VII Amazing Espite Trail 2027?",
+      "answer": "VII Amazing Espite Trail 2027 está agendado no calendário oficial da AAS para domingo, 25 de julho de 2027, em Espite, Ourém."
+    },
+    {
+      "question": "Quem organiza VII Amazing Espite Trail 2027?",
+      "answer": "A organização local está a cargo de CD Espite, em articulação com a Associação de Atletismo de Santarém (AAS)."
+    },
+    {
+      "question": "VII Amazing Espite Trail 2027 pontua para o Circuito Regional de Trail de Santarém?",
+      "answer": "Sim. Corresponde à prova oficial do Campeonato Regional de Trail da AAS Santarém 2026/2027 (pontuação a dobrar), pontuando para os rankings individuais e coletivos da AAS."
+    },
+    {
+      "question": "Quantas provas contam para a classificação final da AAS Santarém?",
+      "answer": "Segundo o Regulamento Oficial 2026/2027 da AAS, é necessário completar um mínimo de 8 provas, contabilizando-se os 7 melhores resultados."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data consta no Calendário Distrital 2026/2027 da AAS. Os horários de partida, percursos GPX e valores de inscrição são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O VII Amazing Espite Trail 2027 realiza-se a 25 de julho em Espite, Ourém, acolhendo o Campeonato Regional de Trail da AAS Santarém com pontuação a dobrar!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-amazing-espite-trail-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-amazing-espite-trail-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/amazing-espite-trail-2026.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
-    "trail-curto",
-    "trail-longo"
+    "trail-longo",
+    "trail-ultra"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "circuito-trail-santarem-aas"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "circuito-trail-santarem-aas"
   ],
-  "organizer": null,
+  "organizer": "CD Espite",
   "organizer_slugs": [],
   "location": {
     "name": "Espite, Ourém",
-    "street_address": "Espite, Ourém"
+    "street_address": "Espite",
+    "locality": "Ourém",
+    "region": "Santarém",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/the-vi-amazing-espite-trail",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/the-vi-amazing-espite-trail",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:18:28+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://www.aasantarem.pt/category/runners/circuito/",
+  "results_url": null,
+  "regulations_url": "https://www.aasantarem.pt/wp-content/uploads/2026/09/Regulamento-do-Campeonato-de-Trail-2027.pdf",
+  "modified_at": "2026-11-25T22:09:02+00:00",
+  "subevents": [
+    {
+      "name": "VII Amazing Espite Trail 2027 (Campeonato Regional de Trail (30–45 km))",
+      "date": "2027-07-25",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 39.7629395,
     "longitude": -8.6366807

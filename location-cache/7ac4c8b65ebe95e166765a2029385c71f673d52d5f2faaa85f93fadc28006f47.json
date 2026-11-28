@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "louriçal do campo, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Louriçal do Campo",
+            "short_name": "Louriçal do Campo",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Louriçal do Campo",
+            "short_name": "Louriçal do Campo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Louriçal do Campo, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.0446331,
+            "lng": -7.509562300000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.0459820802915,
+              "lng": -7.508213319708498
+            },
+            "southwest": {
+              "lat": 40.0432841197085,
+              "lng": -7.510911280291502
+            }
+          }
+        },
+        "place_id": "ChIJzwiUXMdAPQ0Rtc9Ju3tCQzE",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Louriçal do Campo",
+            "short_name": "Louriçal do Campo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Louriçal do Campo, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.0718075,
+              "lng": -7.4801894
+            },
+            "southwest": {
+              "lat": 39.9850661,
+              "lng": -7.535980899999999
+            }
+          },
+          "location": {
+            "lat": 40.0446331,
+            "lng": -7.509562300000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.0718075,
+              "lng": -7.4801894
+            },
+            "southwest": {
+              "lat": 39.9850661,
+              "lng": -7.535980899999999
+            }
+          }
+        },
+        "place_id": "ChIJN2_babhAPQ0RBaNQs2slou4",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

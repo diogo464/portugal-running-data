@@ -2,44 +2,77 @@
   "id": 47782,
   "slug": "cross-trail-soure",
   "url": "https://www.portugalrunning.com/eventos/cross-trail-soure/",
-  "title": "Cross Trail Soure 1111 2026",
-  "date": "2026-04-26",
-  "date_start": "2026-04-26",
-  "date_end": null,
-  "description": "O X CROSS TRAIL SOURE 1111 realizar-se-á no dia 26 de abril de 2026, domingo, será constituído por duas distâncias competitivas (Trail Curto 17k, Mini Trail 13k e Caminhada).\n\nTrail Curto 17k Prova com uma distância aproximada de 17 Km, terá início pelas 09h15, com partida e chegada no Parque dos Bacelos, na Vila de Soure. Mini Trail 13k\n\nProva inserida no Circuito Distrital de Trail Running de Coimbra – Mini, circuito da responsabilidade da ADAC – Associação Distrital de Atletismo de Coimbra, com uma distância aproximada de 13 Km, terá início pelas 09h30, com partida e chegada no Parque dos Bacelos, na Vila de Soure.\n\nCaminhada Percurso com uma distância de aproximadamente 10 Km, terá início pelas 09h45, com partida e chegada no Parque dos Bacelos, na Vila de Soure.",
-  "faq": [],
-  "short_description": "Guia completo da Cross Trail Soure 1111 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/01/693b05981657a_WhatsApp_Image_2025-11-26_at_09.03.02-1.jpg",
+  "title": "Cross Trail Soure 1111 2027",
+  "date": "2027-04-25",
+  "date_start": "2027-04-25",
+  "date_end": "2027-04-25",
+  "description": "O evento Cross Trail Soure 1111 2027 realiza-se a 25 de abril de 2027 (domingo) em Soure, Coimbra, com organização de APPACDM Soure (Soure MOV). A prova integra oficialmente a época como etapa de Trail Curto (17 km) do Circuito Distrital de Trail de Coimbra ADAC 2026/2027 (ver todas as 28 provas do Circuito Distrital de Trail de Coimbra).\n\nEnquadrada na vertente oficial de Trail Curto (17 km) da Associação Distrital de Atletismo de Coimbra (ADAC), a competição pontua para as classificações individuais (100 a 1 ponto) e coletivas (15 a 1 ponto) dos atletas filiados na FPA/ADAC. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Coimbra e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Cross Trail Soure 1111 2027?",
+      "answer": "Cross Trail Soure 1111 2027 está agendado no calendário oficial da ADAC para domingo, 25 de abril de 2027, em Soure, Coimbra."
+    },
+    {
+      "question": "Quem organiza Cross Trail Soure 1111 2027?",
+      "answer": "A organização local está a cargo de APPACDM Soure (Soure MOV), em parceria com a Associação Distrital de Atletismo de Coimbra (ADAC)."
+    },
+    {
+      "question": "Cross Trail Soure 1111 2027 pontua para o Circuito Distrital de Trail de Coimbra?",
+      "answer": "Sim. Corresponde à etapa de Trail Curto (17 km) do Circuito Distrital de Trail de Coimbra ADAC 2026/2027, pontuando para os rankings individuais e coletivos da ADAC."
+    },
+    {
+      "question": "Como funciona a pontuação no Circuito de Trail de Coimbra (ADAC)?",
+      "answer": "Cada etapa atribui 100 pontos ao 1º classificado geral M/F até 1 ponto a partir do 100º lugar; coletivamente somam-se as posições dos 3 primeiros atletas da equipa (15 a 1 ponto)."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e a distância pontuável constam no Calendário Oficial 2026/2027 da ADAC. Os horários de partida, percursos GPX e valores de inscrição são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Cross Trail Soure 1111 2027 realiza-se a 25 de abril em Soure, Coimbra, pontuando para o Circuito Distrital de Trail Curto (17 km) da ADAC. Consulta o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-cross-trail-soure-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/01/693b05981657a_WhatsApp_Image_2025-11-26_at_09.03.02-1.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-cross-trail-soure-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cross-trail-soure-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
-    "trail-curto",
-    "trail-longo"
+    "trail-curto"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "circuito-trail-coimbra-adac"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-coimbra-adac"
+  ],
+  "organizer": "APPACDM Soure (Soure MOV)",
   "organizer_slugs": [],
   "location": {
     "name": "Soure, Coimbra",
-    "street_address": "Soure, Coimbra"
+    "street_address": null,
+    "locality": "Soure",
+    "region": "Coimbra",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/x-cross-trail-soure-1111",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/x-cross-trail-soure-1111",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:20:26+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://adac.pt/trail-running/",
+  "results_url": null,
+  "regulations_url": "https://adac.pt/wp-content/uploads/2026/08/Calendario_Provas_Trail_ADAC_2026_2027-B.pdf",
+  "modified_at": "2026-11-25T21:44:14+00:00",
+  "subevents": [
+    {
+      "name": "Cross Trail Soure 1111 2027 (Trail Curto (17 km))",
+      "date": "2027-04-25",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 40.0610524,
     "longitude": -8.6239203

@@ -2,15 +2,37 @@
   "id": 46596,
   "slug": "trail-serra-de-monchique",
   "url": "https://www.portugalrunning.com/eventos/trail-serra-de-monchique/",
-  "title": "Trail Serra de Monchique 2026",
-  "date": "2026-02-22",
-  "date_start": "2026-02-22",
-  "date_end": null,
-  "description": "O VI Trail Serra de Monchique é organizado pelo Clube Desportivo e Cultural da Nave, com o apoio institucional da Câmara Municipal de Monchique e Junta de Freguesia de Monchique.\n\nExistirão três provas com carácter competitivo:",
-  "faq": [],
-  "short_description": "Guia completo da Trail Serra de Monchique 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-serra-de-monchique-2026.webp",
+  "title": "VI Trail Serra de Monchique 2027",
+  "date": "2027-02-21",
+  "date_start": "2027-02-21",
+  "date_end": "2027-02-21",
+  "description": "O evento VI Trail Serra de Monchique 2027 realiza-se a 21 de fevereiro de 2027 (domingo) em Monchique, Faro. A prova integra oficialmente o calendário da época como a 6ª etapa do Circuito de Trail do Algarve AAALG 2026/2027 (ver todas as 11 etapas do Circuito de Trail do Algarve).\n\nCom organização local de CDCN / AAALG sob supervisão técnica da Associação de Atletismo do Algarve (AAALG), a prova contempla as categorias oficiais de Trail Sprint (≤ 26 km) e Trail (26–45 km), com desconto de 20% na taxa de inscrição para atletas filiados na AAALG. Os horários exatos e tarifas específicas serão atualizados assim que a organização abrir inscrições.\n\nConsulta também o calendário completo de corridas no Algarve e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza VI Trail Serra de Monchique 2027?",
+      "answer": "VI Trail Serra de Monchique 2027 está agendado no calendário oficial AAALG para domingo, 21 de fevereiro de 2027, em Monchique, Faro."
+    },
+    {
+      "question": "VI Trail Serra de Monchique 2027 pontua para o Circuito de Trail do Algarve?",
+      "answer": "Sim. Corresponde à 6ª etapa do Circuito de Trail do Algarve AAALG 2026/2027, pontuando para os rankings individuais e coletivos da AAALG."
+    },
+    {
+      "question": "Os atletas filiados na AAALG têm desconto na inscrição?",
+      "answer": "Sim. De acordo com o Comunicado Oficial n.º 03-26/27 da AAALG, atletas filiados na associação têm 20% de desconto na taxa de inscrição."
+    },
+    {
+      "question": "Qual é o equipamento mínimo obrigatório nas provas do CTALG?",
+      "answer": "No Controlo 0 é exigido o equipamento mínimo de segurança: manta térmica de sobrevivência, apito, telemóvel e reservatório de água."
+    },
+    {
+      "question": "Quando abrem as inscrições e saem os horários exatos?",
+      "answer": "A data e as vertentes constam no Calendário Regional 2026/2027 da AAALG. Os horários de partida, percursos detalhados e taxas serão publicados pela organização com a aproximação do evento."
+    }
+  ],
+  "short_description": "O VI Trail Serra de Monchique 2027 realiza-se a 21 de fevereiro em Monchique, pontuando para o Circuito de Trail do Algarve (Sprint e Trail). Consulta o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-serra-de-monchique-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-serra-de-monchique-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-serra-de-monchique-2026.webp"
   ],
   "categories": [
@@ -23,28 +45,40 @@
     "trail-ultra"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "circuito-trail-algarve-aaalg"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "circuito-trail-algarve-aaalg"
   ],
-  "organizer": null,
+  "organizer": "CDCN / AAALG",
   "organizer_slugs": [],
   "location": {
     "name": "Monchique, Faro",
-    "street_address": "Monchique, Faro"
+    "street_address": null,
+    "locality": "Monchique",
+    "region": "Faro",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://www.crono.aaalgarve.org/eventos/vi-trail-serra-de-monchique",
-  "registration_url": null,
-  "results_url": "https://www.crono.aaalgarve.org/eventos/vi-trail-serra-de-monchique",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:55:23+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://www.aaalgarve.org/index.php/circuitos-aaalgarve",
+  "results_url": null,
+  "regulations_url": "https://www.aaalgarve.org/images/COMUNICADOS2027/c_-_3_-_26-27.pdf",
+  "modified_at": "2026-11-25T19:14:41+00:00",
+  "subevents": [
+    {
+      "name": "VI Trail Serra de Monchique 2027 (Trail Sprint (≤ 26 km) e Trail (26–45 km))",
+      "date": "2027-02-21",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
-    "latitude": 37.3050243,
-    "longitude": -8.5940814
+    "latitude": 37.3182266,
+    "longitude": -8.555469
   }
 }

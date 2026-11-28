@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "travassô, águeda, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Travassô",
+            "short_name": "Travassô",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Travassô e Óis da Ribeira",
+            "short_name": "União das freguesias de Travassô e Óis da Ribeira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Águeda",
+            "short_name": "Águeda",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Travassô, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.6094737,
+              "lng": -8.4625155
+            },
+            "southwest": {
+              "lat": 40.5802719,
+              "lng": -8.5253413
+            }
+          },
+          "location": {
+            "lat": 40.5967433,
+            "lng": -8.5049633
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.6094737,
+              "lng": -8.4625155
+            },
+            "southwest": {
+              "lat": 40.5802719,
+              "lng": -8.5253413
+            }
+          }
+        },
+        "place_id": "ChIJcSpiRvOgIw0RHSe1sSqyKfM",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

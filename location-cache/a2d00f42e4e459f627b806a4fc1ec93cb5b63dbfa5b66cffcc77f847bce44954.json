@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cordinhã, cantanhede, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cordinhã",
+            "short_name": "Cordinhã",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cordinhã",
+            "short_name": "Cordinhã",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cantanhede",
+            "short_name": "Cantanhede",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cordinhã, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.3556635,
+              "lng": -8.513103899999999
+            },
+            "southwest": {
+              "lat": 40.3143314,
+              "lng": -8.5565634
+            }
+          },
+          "location": {
+            "lat": 40.3381593,
+            "lng": -8.5355511
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3556635,
+              "lng": -8.513103899999999
+            },
+            "southwest": {
+              "lat": 40.3143314,
+              "lng": -8.5565634
+            }
+          }
+        },
+        "place_id": "ChIJc0JnAiGrIw0RKGmjRvI3XxM",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

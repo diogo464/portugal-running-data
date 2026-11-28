@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "request": {
+    "address": "barrancos, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Barrancos",
+            "short_name": "Barrancos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barrancos",
+            "short_name": "Barrancos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barrancos",
+            "short_name": "Barrancos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Barrancos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.1479914,
+              "lng": -6.9579065
+            },
+            "southwest": {
+              "lat": 38.1192641,
+              "lng": -6.9961234
+            }
+          },
+          "location": {
+            "lat": 38.1328809,
+            "lng": -6.977312599999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.1479914,
+              "lng": -6.9579065
+            },
+            "southwest": {
+              "lat": 38.1192641,
+              "lng": -6.9961234
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJzxM3FUMiEQ0RKQ-ERyAtwoI",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+            "short_name": "União das freguesias de Beja (Santiago Maior e São João Baptista)",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Beja, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.0746209,
+              "lng": -7.8177491
+            },
+            "southwest": {
+              "lat": 37.97009,
+              "lng": -7.959504799999999
+            }
+          },
+          "location": {
+            "lat": 38.0153039,
+            "lng": -7.8627308
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.0746209,
+              "lng": -7.8177491
+            },
+            "southwest": {
+              "lat": 37.97009,
+              "lng": -7.959504799999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJh83fpXFzGg0Rk1HM5nDqWmo",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

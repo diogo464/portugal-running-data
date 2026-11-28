@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "request": {
+    "address": "cruz quebrada-dafundo, oeiras, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Cruz Quebrada",
+            "short_name": "Cruz Quebrada",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "short_name": "União das freguesias de Algés, Linda-a-Velha e Cruz Quebrada-Dafundo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cruz Quebrada, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.71897810000001,
+              "lng": -9.235898599999999
+            },
+            "southwest": {
+              "lat": 38.6970909,
+              "lng": -9.2668146
+            }
+          },
+          "location": {
+            "lat": 38.7011324,
+            "lng": -9.25006
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.71897810000001,
+              "lng": -9.235898599999999
+            },
+            "southwest": {
+              "lat": 38.6970909,
+              "lng": -9.2668146
+            }
+          }
+        },
+        "place_id": "ChIJX4csjInLHg0Ros0EgBOMz5Q",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Cruz Quebrada-Dafundo",
+            "short_name": "Cruz Quebrada-Dafundo",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cruz Quebrada",
+            "short_name": "Cruz Quebrada",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Cruz Quebrada-Dafundo",
+            "short_name": "Cruz Quebrada-Dafundo",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Cruz Quebrada-Dafundo, Cruz Quebrada, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.71897810000001,
+              "lng": -9.235898599999999
+            },
+            "southwest": {
+              "lat": 38.6970906,
+              "lng": -9.2668146
+            }
+          },
+          "location": {
+            "lat": 38.7011257,
+            "lng": -9.25006
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.71897810000001,
+              "lng": -9.235898599999999
+            },
+            "southwest": {
+              "lat": 38.6970906,
+              "lng": -9.2668146
+            }
+          }
+        },
+        "place_id": "ChIJN7OlUoHLHg0RlhEociPvTEA",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

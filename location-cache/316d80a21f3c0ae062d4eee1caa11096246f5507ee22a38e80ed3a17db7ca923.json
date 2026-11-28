@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "caminha, viana do castelo, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Caminha",
+            "short_name": "Caminha",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Caminha (Matriz) e Vilarelho",
+            "short_name": "União das freguesias de Caminha (Matriz) e Vilarelho",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Caminha",
+            "short_name": "Caminha",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viana do Castelo",
+            "short_name": "Viana do Castelo",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Caminha, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.884986,
+              "lng": -8.8206904
+            },
+            "southwest": {
+              "lat": 41.8497209,
+              "lng": -8.8673021
+            }
+          },
+          "location": {
+            "lat": 41.8732082,
+            "lng": -8.837845399999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.884986,
+              "lng": -8.8206904
+            },
+            "southwest": {
+              "lat": 41.8497209,
+              "lng": -8.8673021
+            }
+          }
+        },
+        "place_id": "ChIJyTd9DHfAJQ0RtLXKx4Ks6ss",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

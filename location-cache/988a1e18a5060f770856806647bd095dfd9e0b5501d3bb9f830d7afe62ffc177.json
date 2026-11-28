@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alvelos, barcelos, braga, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alvelos",
+            "short_name": "Alvelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alvelos",
+            "short_name": "Alvelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alvelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.51871209999999,
+              "lng": -8.6073256
+            },
+            "southwest": {
+              "lat": 41.4914651,
+              "lng": -8.6312952
+            }
+          },
+          "location": {
+            "lat": 41.501586,
+            "lng": -8.6212347
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.51871209999999,
+              "lng": -8.6073256
+            },
+            "southwest": {
+              "lat": 41.4914651,
+              "lng": -8.6312952
+            }
+          }
+        },
+        "place_id": "ChIJ7bTvap1RJA0RMGyQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Alvelos",
+            "short_name": "Alvelos",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alvelos",
+            "short_name": "Alvelos",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcelos",
+            "short_name": "Barcelos",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Braga",
+            "short_name": "Braga",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alvelos, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.51871209999999,
+              "lng": -8.6073256
+            },
+            "southwest": {
+              "lat": 41.4914651,
+              "lng": -8.6312952
+            }
+          },
+          "location": {
+            "lat": 41.5046296,
+            "lng": -8.618816100000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.51871209999999,
+              "lng": -8.6073256
+            },
+            "southwest": {
+              "lat": 41.4914651,
+              "lng": -8.6312952
+            }
+          }
+        },
+        "place_id": "ChIJ1QQfrJ5RJA0R60bLiHXTlvw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

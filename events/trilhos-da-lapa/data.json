@@ -2,48 +2,80 @@
   "id": 47002,
   "slug": "trilhos-da-lapa",
   "url": "https://www.portugalrunning.com/eventos/trilhos-da-lapa/",
-  "title": "Trilhos da Lapa 2026",
-  "date": "2026-03-22",
-  "date_start": "2026-03-22",
-  "date_end": null,
-  "description": "A Associação Recreativa, Cultural e Desportiva da Mendiga leva a cabo a organização da 5ª Edição dos “Trilhos da Lapa”, evento a realizar-se no dia 21 e 22 de março de 2026.",
-  "faq": [],
-  "short_description": "Guia completo da Trilhos da Lapa 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2025/12/pop_i9oc241899-1.jpg",
+  "title": "Trilhos da Lapa 2027",
+  "date": "2027-03-21",
+  "date_start": "2027-03-21",
+  "date_end": "2027-03-21",
+  "description": "O evento Trilhos da Lapa 2027 realiza-se a 21 de março de 2027 (domingo) em Mendiga, Porto de Mós. A prova integra oficialmente o calendário da época como a 7ª etapa do Circuito de Trail Sprint ADAL 2026/2027 (ver todas as 14 etapas do Circuito de Trail ADAL Leiria).\n\nEnquadrada nas categorias oficiais FPA/ITRA da Associação Distrital de Atletismo de Leiria (ADAL) (Trail Sprint (< 26 km)), a prova atribui desconto permanente de 1 € na inscrição a atletas filiados na ADAL. Os horários exatos de partida, regulamento específico e valores de inscrição serão atualizados nesta ficha assim que a organização local os divulgar.\n\nConsulta também o calendário completo de corridas em Leiria e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Trilhos da Lapa 2027?",
+      "answer": "Trilhos da Lapa 2027 está agendado no calendário oficial ADAL para domingo, 21 de março de 2027, em Mendiga, Porto de Mós."
+    },
+    {
+      "question": "Trilhos da Lapa 2027 pontua para o Circuito de Trail ADAL Leiria?",
+      "answer": "Sim. Corresponde à 7ª etapa do Circuito de Trail Sprint ADAL 2026/2027, pontuando para os rankings oficiais de atletas filiados na ADAL."
+    },
+    {
+      "question": "Os atletas filiados na ADAL têm desconto na inscrição?",
+      "answer": "Sim. De acordo com o regulamento oficial 2026/2027 do Circuito de Trail ADAL, os atletas filiados beneficiam de 1 € de desconto permanente na inscrição."
+    },
+    {
+      "question": "Como funciona a pontuação no Circuito de Trail ADAL 2026/2027?",
+      "answer": "Cada etapa atribui 100 pontos ao 1º lugar (M/F), 90 ao 2º e 80 ao 3º, contando as melhores pontuações de mais de 50% das provas da respetiva categoria."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e categoria constam no regulamento oficial da época 2026/2027 da ADAL. Os horários de partida, percursos detalhados e taxas são publicados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "Os Trilhos da Lapa 2027 realizam-se a 21 de março em Mendiga, Porto de Mós, integrando o Circuito de Trail Sprint ADAL Leiria 2026/2027. Vê o guia oficial!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trilhos-da-lapa-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2025/12/pop_i9oc241899-1.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trilhos-da-lapa-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/trilhos-da-lapa-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto",
     "trail-longo"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "circuito-trail-leiria-adal"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "circuito-trail-leiria-adal"
   ],
-  "organizer": null,
+  "organizer": "Clube Filiado ADAL / ADAL",
   "organizer_slugs": [],
   "location": {
     "name": "Mendiga, Porto de Mós",
-    "street_address": "Mendiga, Porto de Mós"
+    "street_address": "Mendiga",
+    "locality": "Porto de Mós",
+    "region": "Leiria",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://www.recordepessoal.pt/evento/5trilhosdalapa2026",
-  "registration_url": null,
-  "results_url": "https://www.recordepessoal.pt/evento/5trilhosdalapa2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:42:22+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://www.adal.pt/",
+  "results_url": null,
+  "regulations_url": "https://www.adal.pt/ficheirosmenu/6ac6655f9767a.pdf",
+  "modified_at": "2026-11-25T18:25:42+00:00",
+  "subevents": [
+    {
+      "name": "Trilhos da Lapa 2027 (Trail Sprint (< 26 km))",
+      "date": "2027-03-21",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 39.4984386,
     "longitude": -8.8482916

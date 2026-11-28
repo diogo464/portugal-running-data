@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "monte de caparica, almada, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Monte de Caparica",
+            "short_name": "Monte de Caparica",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Caparica",
+            "short_name": "Caparica",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Caparica e Trafaria",
+            "short_name": "União das freguesias de Caparica e Trafaria",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almada",
+            "short_name": "Almada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Monte de Caparica, Caparica, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.665845,
+            "lng": -9.194594600000002
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.66719398029151,
+              "lng": -9.1932456197085
+            },
+            "southwest": {
+              "lat": 38.66449601970851,
+              "lng": -9.195943580291505
+            }
+          }
+        },
+        "place_id": "ChIJEaCo4NbKHg0RIqTM077rACY",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

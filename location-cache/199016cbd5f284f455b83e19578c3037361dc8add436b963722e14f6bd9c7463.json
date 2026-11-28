@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "request": {
+    "address": "abitureiras, santarém, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Abitureiras",
+            "short_name": "Abitureiras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Abitureiras",
+            "short_name": "Abitureiras",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Abitureiras, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.3148294,
+            "lng": -8.7821951
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3161783802915,
+              "lng": -8.780846119708498
+            },
+            "southwest": {
+              "lat": 39.3134804197085,
+              "lng": -8.783544080291502
+            }
+          }
+        },
+        "place_id": "ChIJ9flhCS7rGA0RSFkxj4EPHC8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Abitureiras",
+            "short_name": "Abitureiras",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santarém",
+            "short_name": "Santarém",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Abitureiras, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.3548284,
+              "lng": -8.749817900000002
+            },
+            "southwest": {
+              "lat": 39.2892085,
+              "lng": -8.821175199999999
+            }
+          },
+          "location": {
+            "lat": 39.3148294,
+            "lng": -8.7821951
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3548284,
+              "lng": -8.749817900000002
+            },
+            "southwest": {
+              "lat": 39.2892085,
+              "lng": -8.821175199999999
+            }
+          }
+        },
+        "place_id": "ChIJm0DEntOUGA0R8MGQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

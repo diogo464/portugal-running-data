@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "carnaxide, oeiras, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Carnaxide",
+            "short_name": "Carnaxide",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Carnaxide e Queijas",
+            "short_name": "União das freguesias de Carnaxide e Queijas",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Oeiras",
+            "short_name": "Oeiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Carnaxide, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.7384774,
+              "lng": -9.2112112
+            },
+            "southwest": {
+              "lat": 38.7162335,
+              "lng": -9.2631889
+            }
+          },
+          "location": {
+            "lat": 38.7238227,
+            "lng": -9.236989999999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.7384774,
+              "lng": -9.2112112
+            },
+            "southwest": {
+              "lat": 38.7162335,
+              "lng": -9.2631889
+            }
+          }
+        },
+        "place_id": "ChIJuxJuC17MHg0RQ0d0gvPaYb8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

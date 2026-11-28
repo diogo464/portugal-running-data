@@ -2,51 +2,82 @@
   "id": 47737,
   "slug": "melgaco-alvarinho-trail",
   "url": "https://www.portugalrunning.com/eventos/melgaco-alvarinho-trail/",
-  "title": "Melgaço Alvarinho Trail 2026",
-  "date": "2026-03-15",
-  "date_start": "2026-03-15",
-  "date_end": null,
-  "description": "O 11º Melgaço Alvarinho Trail / Quintas de Melgaço (MAT) é organizado pela Melsport E.M., com apoio da C.M. de Melgaço, Associação Trail Running de Portugal, Associação de Atletismo de Viana do Castelo e Associação Humanitária dos Bombeiros Voluntários de Melgaço. Será realizada no dia 15 de março de 2026.\n\nCaminhada de 11km e 400 metros de Desnível Positivo, grau de dificuldade médio. Trail Curto de 20 km e 1100 metros de Desnível Positivo, grau de dificuldade médio (Circuito Sprint Séries 150 ATRP). Trail Longo de 33 km e 1.850 metros de Desnível Positivo, grau de dificuldade médio (Séries 100 ATRP). Ultra Trail de 50 km e 2.800 metros de Desnível Positivo, grau de dificuldade médio (Séries 100 ATRP).",
-  "faq": [],
-  "short_description": "Guia completo da Melgaço Alvarinho Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/01/69549189db1b0_StopAndGo-1.jpg",
+  "title": "Melgaço Alvarinho Trail 2027",
+  "date": "2027-03-14",
+  "date_start": "2027-03-14",
+  "date_end": "2027-03-14",
+  "description": "O evento Melgaço Alvarinho Trail 2027 realiza-se a 14 de março de 2027 (domingo) em Melgaço, Viana do Castelo. A prova integra oficialmente a época do Alto Minho como 3ª etapa oficial da Taça de Trail AAVC 2026/2027 (Sprint e Longo) (ver calendário completo da Taça de Trail e Regionais AAVC).\n\nPromovida sob a égide da Associação de Atletismo de Viana do Castelo (AAVC), a participação nas classificações regionais requer filiação na FPA/AAVC e inscrição obrigatória na plataforma do organizador e em FPA Competições. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Viana do Castelo e o calendário nacional de trail running para planeares a tua temporada. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Melgaço Alvarinho Trail 2027?",
+      "answer": "Melgaço Alvarinho Trail 2027 está agendado no calendário oficial da AAVC para domingo, 14 de março de 2027, em Melgaço, Viana do Castelo."
+    },
+    {
+      "question": "Melgaço Alvarinho Trail 2027 integra o calendário oficial da AAVC?",
+      "answer": "Sim. Corresponde à 3ª etapa oficial da Taça de Trail AAVC 2026/2027 (Sprint e Longo), homologada pela Associação de Atletismo de Viana do Castelo."
+    },
+    {
+      "question": "Como funciona a pontuação na Taça de Trail AAVC?",
+      "answer": "Cada atleta recebe pontos iguais à sua classificação (1º = 1 pt, 2º = 2 pts…), vencendo quem somar o menor número de pontos nas 3 melhores provas (de 5) em Trail Sprint ou Trail Longo."
+    },
+    {
+      "question": "É necessário inscrever-me em FPA Competições?",
+      "answer": "Sim. Segundo o regulamento AAVC 2026/2027, atletas filiados que pretendam pontuar têm de se inscrever obrigatoriamente na plataforma da organização e no portal FPA Competições."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e o enquadramento constam no Calendário Oficial 2026/2027 da AAVC. Os horários de partida, percursos GPX e taxas finais são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Melgaço Alvarinho Trail 2027 realiza-se a 14 de março em Melgaço como 3ª etapa da Taça de Trail AAVC (Sprint e Longo) em Viana do Castelo. Consulta o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-melgaco-alvarinho-trail-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/01/69549189db1b0_StopAndGo-1.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-melgaco-alvarinho-trail-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/melgaco-alvarinho-trail-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto",
-    "trail-longo",
-    "trail-ultra"
+    "trail-longo"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "taca-trail-viana-aavc"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "taca-trail-viana-aavc"
   ],
-  "organizer": null,
+  "organizer": "MelSpor / AAVC",
   "organizer_slugs": [],
   "location": {
     "name": "Melgaço, Viana do Castelo",
-    "street_address": "Melgaço, Viana do Castelo"
+    "street_address": null,
+    "locality": "Melgaço",
+    "region": "Viana do Castelo",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/melgaco-alvarinho-trail-2026",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/melgaco-alvarinho-trail-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:45:28+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://atletismoviana.pt/aavc/trail-viana/taca-de-trail/",
+  "results_url": null,
+  "regulations_url": "https://atletismoviana.pt/aavc/wp-content/uploads/2026/10/Regulamento-Taca-de-Trail-AAVC.pdf",
+  "modified_at": "2026-11-26T08:45:36+00:00",
+  "subevents": [
+    {
+      "name": "Melgaço Alvarinho Trail 2027 (Trail Sprint (15–21 km) e Trail Longo (25–35 km))",
+      "date": "2027-03-14",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
-    "latitude": 42.0418571,
-    "longitude": -8.1994276
+    "latitude": 42.1150676,
+    "longitude": -8.259597399999999
   }
 }

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ponte de sor, portalegre, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ponte de Sor",
+            "short_name": "Ponte de Sor",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponte de Sor",
+            "short_name": "Pte. de Sor",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ponte de Sor",
+            "short_name": "Pte. de Sor",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ponte de Sor, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.3538351,
+              "lng": -7.824360700000001
+            },
+            "southwest": {
+              "lat": 39.2006636,
+              "lng": -8.0962611
+            }
+          },
+          "location": {
+            "lat": 39.2524027,
+            "lng": -8.0093497
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.3538351,
+              "lng": -7.824360700000001
+            },
+            "southwest": {
+              "lat": 39.2006636,
+              "lng": -8.0962611
+            }
+          }
+        },
+        "place_id": "ChIJc89Gmk47GA0RWR5qLk6WgV0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

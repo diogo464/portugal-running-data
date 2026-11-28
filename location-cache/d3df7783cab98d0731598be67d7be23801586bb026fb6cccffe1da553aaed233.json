@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ameal, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ameal",
+            "short_name": "Ameal",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Taveiro, Ameal e Arzila",
+            "short_name": "União das freguesias de Taveiro, Ameal e Arzila",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ameal, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.2064756,
+              "lng": -8.503961799999999
+            },
+            "southwest": {
+              "lat": 40.15987579999999,
+              "lng": -8.560984699999999
+            }
+          },
+          "location": {
+            "lat": 40.19037900000001,
+            "lng": -8.5433463
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.2064756,
+              "lng": -8.503961799999999
+            },
+            "southwest": {
+              "lat": 40.15987579999999,
+              "lng": -8.560984699999999
+            }
+          }
+        },
+        "place_id": "ChIJp-0zyRtXIg0R1DF0g-CFBz8",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

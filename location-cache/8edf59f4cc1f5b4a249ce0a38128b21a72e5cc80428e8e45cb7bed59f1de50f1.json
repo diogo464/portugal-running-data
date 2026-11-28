@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sobral de ceira, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sobral",
+            "short_name": "Sobral",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Ceira",
+            "short_name": "Ceira",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Ceira",
+            "short_name": "Ceira",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sobral, Ceira, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.1643498,
+            "lng": -8.3845653
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.1656987802915,
+              "lng": -8.383216319708499
+            },
+            "southwest": {
+              "lat": 40.1630008197085,
+              "lng": -8.385914280291503
+            }
+          }
+        },
+        "place_id": "ChIJn29sFqbwIg0RZGgowKmcQLQ",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

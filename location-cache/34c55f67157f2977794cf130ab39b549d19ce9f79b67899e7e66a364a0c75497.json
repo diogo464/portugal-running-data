@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "ouguela, campo maior, portalegre, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Ouguela",
+            "short_name": "Ouguela",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Campo Maior",
+            "short_name": "Campo Maior",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João Baptista",
+            "short_name": "São João Baptista",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Campo Maior",
+            "short_name": "Campo Maior",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Ouguela, Campo Maior, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 39.0791348,
+            "lng": -7.031597199999999
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.08048378029149,
+              "lng": -7.030248219708497
+            },
+            "southwest": {
+              "lat": 39.0777858197085,
+              "lng": -7.032946180291502
+            }
+          }
+        },
+        "place_id": "ChIJBRHuFhf_Fg0RwA6BT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

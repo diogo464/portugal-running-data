@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "request": {
+    "address": "lixa, felgueiras, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Lixa",
+            "short_name": "Lixa",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Felgueiras",
+            "short_name": "Felgueiras",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vila Cova da Lixa e Borba de Godim",
+            "short_name": "União das freguesias de Vila Cova da Lixa e Borba de Godim",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Felgueiras",
+            "short_name": "Felgueiras",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "4615-634",
+            "short_name": "4615-634",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Lixa, 4615-634 Felgueiras, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 41.3210679,
+            "lng": -8.14167
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.32241688029149,
+              "lng": -8.140321019708498
+            },
+            "southwest": {
+              "lat": 41.31971891970849,
+              "lng": -8.143018980291503
+            }
+          }
+        },
+        "place_id": "ChIJlSj6UKXqJA0RMqXM077rACY",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

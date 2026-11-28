@@ -2,50 +2,81 @@
   "id": 48616,
   "slug": "castellum-trail",
   "url": "https://www.portugalrunning.com/eventos/castellum-trail/",
-  "title": "Castellum Trail 2026",
-  "date": "2026-05-17",
-  "date_start": "2026-05-17",
-  "date_end": null,
-  "description": "Sob organização do Centro Cultural e Recreativo de Alcabideque / Vikings Trail Runners, com o apoio institucional da Câmara Municipal de Condeixa-a-Nova e da União das Freguesias de Condeixa-a-Velha e Condeixa-a-Nova, entre outras instituições locais de relevo, realiza-se a 17 de maio de 2026 a VIII edição do Castellum Trail [Edição MMXXVI], uma prova Trail Running que percorrerá percursos e trilhos maioritariamente envolventes à localidade de Alcabideque, no município de Condeixa.\n\nTrail Sprint -Distância Máxima Estimada: +/- 16 quilómetros\n\nMini Trail / Trail Jovem -Distância Máxima Estimada: +/- 12 quilómetros\n\nCaminhada -Distância Máxima Estimada: +/- 12 quilómetros",
-  "faq": [],
-  "short_description": "Guia completo da Castellum Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/02/697e7edf71195_611188725_1449989153803547_5952563964592046593_n.jpg",
+  "title": "Castellum Trail 2027",
+  "date": "2027-05-16",
+  "date_start": "2027-05-16",
+  "date_end": "2027-05-16",
+  "description": "O evento Castellum Trail 2027 realiza-se a 16 de maio de 2027 (domingo) em Alcabideque, Condeixa-a-Nova, com organização de CCR Alcabideque. A prova integra oficialmente a época como etapa de Trail Curto (18 km) do Circuito Distrital de Trail de Coimbra ADAC 2026/2027 (ver todas as 28 provas do Circuito Distrital de Trail de Coimbra).\n\nEnquadrada na vertente oficial de Trail Curto (18 km) da Associação Distrital de Atletismo de Coimbra (ADAC), a competição pontua para as classificações individuais (100 a 1 ponto) e coletivas (15 a 1 ponto) dos atletas filiados na FPA/ADAC. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Coimbra e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Castellum Trail 2027?",
+      "answer": "Castellum Trail 2027 está agendado no calendário oficial da ADAC para domingo, 16 de maio de 2027, em Alcabideque, Condeixa-a-Nova."
+    },
+    {
+      "question": "Quem organiza Castellum Trail 2027?",
+      "answer": "A organização local está a cargo de CCR Alcabideque, em parceria com a Associação Distrital de Atletismo de Coimbra (ADAC)."
+    },
+    {
+      "question": "Castellum Trail 2027 pontua para o Circuito Distrital de Trail de Coimbra?",
+      "answer": "Sim. Corresponde à etapa de Trail Curto (18 km) do Circuito Distrital de Trail de Coimbra ADAC 2026/2027, pontuando para os rankings individuais e coletivos da ADAC."
+    },
+    {
+      "question": "Como funciona a pontuação no Circuito de Trail de Coimbra (ADAC)?",
+      "answer": "Cada etapa atribui 100 pontos ao 1º classificado geral M/F até 1 ponto a partir do 100º lugar; coletivamente somam-se as posições dos 3 primeiros atletas da equipa (15 a 1 ponto)."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e a distância pontuável constam no Calendário Oficial 2026/2027 da ADAC. Os horários de partida, percursos GPX e valores de inscrição são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Castellum Trail 2027 realiza-se a 16 de maio em Alcabideque, Condeixa-a-Nova, como etapa de Trail Curto (18 km) do Circuito ADAC Coimbra. Consulta o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-castellum-trail-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/02/697e7edf71195_611188725_1449989153803547_5952563964592046593_n.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-castellum-trail-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/castellum-trail-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
-    "trail-curto",
-    "trail-longo"
+    "trail-curto"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "circuito-trail-coimbra-adac"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "circuito-trail-coimbra-adac"
   ],
-  "organizer": null,
+  "organizer": "CCR Alcabideque",
   "organizer_slugs": [],
   "location": {
-    "name": "Condeixa-a-Nova, Coimbra",
-    "street_address": "Condeixa-a-Nova, Coimbra"
+    "name": "Alcabideque, Condeixa-a-Nova",
+    "street_address": "Alcabideque",
+    "locality": "Condeixa-a-Nova",
+    "region": "Coimbra",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/castellum-trail-2026",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/castellum-trail-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:53:32+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://adac.pt/trail-running/",
+  "results_url": null,
+  "regulations_url": "https://adac.pt/wp-content/uploads/2026/08/Calendario_Provas_Trail_ADAC_2026_2027-B.pdf",
+  "modified_at": "2026-11-25T21:45:42+00:00",
+  "subevents": [
+    {
+      "name": "Castellum Trail 2027 (Trail Curto (18 km))",
+      "date": "2027-05-16",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
-    "latitude": 40.1141535,
-    "longitude": -8.498116399999999
+    "latitude": 40.1085344,
+    "longitude": -8.463448
   }
 }

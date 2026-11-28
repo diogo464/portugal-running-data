@@ -2,44 +2,74 @@
   "id": 47936,
   "slug": "sunset-senhora-dos-chaos-trail",
   "url": "https://www.portugalrunning.com/eventos/sunset-senhora-dos-chaos-trail/",
-  "title": "Sunset Senhora dos Chãos Trail 2026",
-  "date": "2026-05-02",
-  "date_start": "2026-05-02",
-  "date_end": null,
-  "description": "O Sunset Sra dos Chãos Trail é organizado pela TOG – Associação Running Team e será realizado no dia 02 de maio de 2026, no espaço envolvente à capela da Nossa Senhora dos Chãos, em Valongo, independentemente das condições climatéricas do dia, desde que a organização entenda que não constituam risco aos participantes. A organização acompanha, em permanência, a evolução das condições meteorológicas podendo anular a prova em qualquer altura. O Sunset Sra dos Chãos Trail será constituído por 4 eventos:\n\nMini-Trail – cerca de 10km -Trail – cerca de 13 km -Trail Longo – cerca de 23 km -Caminhada – cerca de 10 km, sem fins competitivos. (a organização reserva o direito de alterar as distâncias se assim o entender)",
-  "faq": [],
-  "short_description": "Guia completo da Sunset Senhora dos Chãos Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/sunset-senhora-dos-chaos-trail-2026.webp",
+  "title": "Trail Sra dos Chãos 2027",
+  "date": "2027-05-01",
+  "date_start": "2027-05-01",
+  "date_end": "2027-05-01",
+  "description": "O evento Trail Sra dos Chãos 2027 realiza-se a 1 de maio de 2027 (sábado) em Valongo, Porto e integra oficialmente o calendário da 5ª edição como etapa oficial de Trail Sprint (23 km) do Porto Trail Series AAP 2026/2027 (ver todas as 23 provas do Porto Trail Series AAP).\n\nEnquadrada nas distâncias oficiais de Trail Sprint (23 km) da Associação de Atletismo do Porto (AAP), a etapa conta para o ranking distrital e para o estatuto de Finalizador dos atletas filiados na FPA/AAP. Os horários de partida, percursos GPX e taxas serão atualizados nesta ficha assim que a organização local os divulgar.\n\nConsulta também o calendário completo de corridas no Porto e o calendário nacional de trail running para planeares a tua época.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Trail Sra dos Chãos 2027?",
+      "answer": "Trail Sra dos Chãos 2027 está confirmado no calendário oficial do Porto Trail Series (AAP) para sábado, 1 de maio de 2027, em Valongo, Porto."
+    },
+    {
+      "question": "Que distâncias pontuam no Trail Sra dos Chãos 2027 para o Porto Trail Series?",
+      "answer": "Esta etapa pontua oficialmente para Trail Sprint (23 km) na 5ª edição do Porto Trail Series (AAP 2026/2027)."
+    },
+    {
+      "question": "Quem pode pontuar no ranking oficial do Porto Trail Series (AAP)?",
+      "answer": "A pontuação oficial do PTS é restrita a atletas filiados na Associação de Atletismo do Porto (AAP / FPA) com exame médico e seguro desportivo válidos."
+    },
+    {
+      "question": "Quando saem os horários de partida e regulamento específico?",
+      "answer": "A data e as distâncias pontuáveis constam no calendário oficial fechado da AAP 2026/2027. Os horários de partida, percursos detalhados e taxas são publicados pela organização local com a aproximação da prova."
+    }
+  ],
+  "short_description": "O Trail Sra dos Chãos 2027 realiza-se a 1 de maio em Valongo, Porto, como etapa de Trail Sprint (23 km) do Porto Trail Series AAP 2026/2027. Consulta o guia já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sunset-senhora-dos-chaos-trail-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sunset-senhora-dos-chaos-trail-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/sunset-senhora-dos-chaos-trail-2026.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto",
     "trail-longo"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "porto-trail-series-aap"
+  ],
+  "circuit_slugs": [
+    "porto-trail-series-aap"
+  ],
+  "organizer": "Clube Parceiro AAP / Valongo",
   "organizer_slugs": [],
   "location": {
     "name": "Valongo, Porto",
-    "street_address": "Valongo, Porto"
+    "street_address": null,
+    "locality": "Valongo",
+    "region": "Porto",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://www.portimer.pt/eventos/sunset_sra_chaos_2026",
-  "registration_url": null,
-  "results_url": "https://www.portimer.pt/eventos/sunset_sra_chaos_2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:23:56+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://sites.google.com/view/porto-trail-series",
+  "results_url": null,
+  "regulations_url": "https://sites.google.com/view/porto-trail-series",
+  "modified_at": "2026-11-26T10:48:25+00:00",
+  "subevents": [
+    {
+      "name": "Trail Sra dos Chãos 2027 (Trail Sprint (23 km))",
+      "date": "2027-05-01",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.1934558,
     "longitude": -8.5012261

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "eiras, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Eiras",
+            "short_name": "Eiras",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Eiras e São Paulo de Frades",
+            "short_name": "União das freguesias de Eiras e São Paulo de Frades",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3020-172",
+            "short_name": "3020-172",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Eiras, 3020-172 Coimbra, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.2482705,
+            "lng": -8.4164827
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.24961948029149,
+              "lng": -8.415133719708498
+            },
+            "southwest": {
+              "lat": 40.24692151970849,
+              "lng": -8.417831680291503
+            }
+          }
+        },
+        "place_id": "ChIJHVrkPLX-Ig0Rt4nYTDrHS18",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

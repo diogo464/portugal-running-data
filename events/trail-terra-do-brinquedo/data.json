@@ -2,50 +2,76 @@
   "id": 49647,
   "slug": "trail-terra-do-brinquedo",
   "url": "https://www.portugalrunning.com/eventos/trail-terra-do-brinquedo/",
-  "title": "Trail Terra do Brinquedo 2026",
-  "date": "2026-06-14",
-  "date_start": "2026-06-14",
-  "date_end": null,
-  "description": "A Edição de 2026 do Trail Terra do Brinquedo, será realizada nos dias 13 e 14 de Junho, em Alfena, Concelho de Valongo. Irá percorrer trilhos e caminhos nas serras de Alfena e Quinta Rei. A prova será constituída por 4 provas, no dia 13 de Junho (Sábado) será realizado o Trail Kids, não tendo cariz competitivo. No dia 14 de Junho (Domingo), serão realizados o Trail Sprint com 21km Série 100 ATRP, Mini-trail com 13km e a Caminhada com 9 km. As provas de 13km e 21km são parte integrante do Circuito Trilhos de Valongo. A organização deste evento estará a cargo da KeMedo Team Associação Desportos em Natureza e conta com a coorganização da Câmara Municipal de Valongo e Junta Freguesia de Alfena.",
-  "faq": [],
-  "short_description": "Guia completo da Trail Terra do Brinquedo 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-terra-do-brinquedo-2026.webp",
+  "title": "Trail Terra do Brinquedo 2027",
+  "date": "2027-06-13",
+  "date_start": "2027-06-13",
+  "date_end": "2027-06-13",
+  "description": "O evento Trail Terra do Brinquedo 2027 realiza-se a 13 de junho de 2027 (domingo) em Valongo, Porto e integra oficialmente o calendário da 5ª edição como etapa oficial de Trail Sprint (21 km) e Trail Jovem (13 km) do Porto Trail Series AAP 2026/2027 (ver todas as 23 provas do Porto Trail Series AAP).\n\nEnquadrada nas distâncias oficiais de Trail Sprint (21 km) e Trail Jovem (13 km) da Associação de Atletismo do Porto (AAP), a etapa conta para o ranking distrital e para o estatuto de Finalizador dos atletas filiados na FPA/AAP. Os horários de partida, percursos GPX e taxas serão atualizados nesta ficha assim que a organização local os divulgar.\n\nConsulta também o calendário completo de corridas no Porto e o calendário nacional de trail running para planeares a tua época. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Trail Terra do Brinquedo 2027?",
+      "answer": "Trail Terra do Brinquedo 2027 está confirmado no calendário oficial do Porto Trail Series (AAP) para domingo, 13 de junho de 2027, em Valongo, Porto."
+    },
+    {
+      "question": "Que distâncias pontuam no Trail Terra do Brinquedo 2027 para o Porto Trail Series?",
+      "answer": "Esta etapa pontua oficialmente para Trail Sprint (21 km) e Trail Jovem (13 km) na 5ª edição do Porto Trail Series (AAP 2026/2027)."
+    },
+    {
+      "question": "Quem pode pontuar no ranking oficial do Porto Trail Series (AAP)?",
+      "answer": "A pontuação oficial do PTS é restrita a atletas filiados na Associação de Atletismo do Porto (AAP / FPA) com exame médico e seguro desportivo válidos."
+    },
+    {
+      "question": "Quando saem os horários de partida e regulamento específico?",
+      "answer": "A data e as distâncias pontuáveis constam no calendário oficial fechado da AAP 2026/2027. Os horários de partida, percursos detalhados e taxas são publicados pela organização local com a aproximação da prova."
+    }
+  ],
+  "short_description": "O Trail Terra do Brinquedo 2027 realiza-se a 13 de junho em Valongo, Porto, com provas de 13 km e 21 km do Porto Trail Series AAP 2026/2027. Consulta o guia já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-terra-do-brinquedo-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-terra-do-brinquedo-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-terra-do-brinquedo-2026.webp"
   ],
   "categories": [
-    "kids",
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
-    "kids-trail",
     "trail",
     "trail-curto",
     "trail-longo"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "porto-trail-series-aap"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "porto-trail-series-aap"
   ],
-  "organizer": null,
+  "organizer": "Clube Parceiro AAP / Alfena, Valongo",
   "organizer_slugs": [],
   "location": {
     "name": "Valongo, Porto",
-    "street_address": "Valongo, Porto"
+    "street_address": null,
+    "locality": "Valongo",
+    "region": "Porto",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/trail-terra-do-brinquedo-2026",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/trail-terra-do-brinquedo-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:46:42+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://sites.google.com/view/porto-trail-series",
+  "results_url": null,
+  "regulations_url": "https://sites.google.com/view/porto-trail-series",
+  "modified_at": "2026-11-26T10:49:16+00:00",
+  "subevents": [
+    {
+      "name": "Trail Terra do Brinquedo 2027 (Trail Sprint (21 km) e Trail Jovem (13 km))",
+      "date": "2027-06-13",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.1934558,
     "longitude": -8.5012261

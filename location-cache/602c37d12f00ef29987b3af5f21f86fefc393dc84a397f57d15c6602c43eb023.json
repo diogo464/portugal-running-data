@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "charneca de caparica, almada, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Charneca de Caparica",
+            "short_name": "Charneca de Caparica",
+            "types": [
+              "colloquial_area",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Charneca de Caparica e Sobreda",
+            "short_name": "União das freguesias de Charneca de Caparica e Sobreda",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almada",
+            "short_name": "Almada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Charneca de Caparica, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6469386,
+              "lng": -9.1567659
+            },
+            "southwest": {
+              "lat": 38.5505282,
+              "lng": -9.21243
+            }
+          },
+          "location": {
+            "lat": 38.6279559,
+            "lng": -9.1973177
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6469386,
+              "lng": -9.1567659
+            },
+            "southwest": {
+              "lat": 38.5505282,
+              "lng": -9.21243
+            }
+          }
+        },
+        "place_id": "ChIJ7XVZeclKGQ0RQFaQ5L3rAAU",
+        "types": [
+          "colloquial_area",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

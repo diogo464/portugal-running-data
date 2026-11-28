@@ -2,47 +2,80 @@
   "id": 50051,
   "slug": "sunset-ouguela-sentinela-da-raya",
   "url": "https://www.portugalrunning.com/eventos/sunset-ouguela-sentinela-da-raya/",
-  "title": "Sunset Ouguela Sentinela da Raya 2026",
-  "date": "2026-06-13",
-  "date_start": "2026-06-13",
-  "date_end": null,
-  "description": "O 2º Sunset “Ouguela, Sentinela da raya” 2026 integra:",
-  "faq": [],
-  "short_description": "Guia completo da Sunset Ouguela Sentinela da Raya 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/03/pop_4k196xq959.jpg",
+  "title": "III Sunset Trail Ouguela 2027",
+  "date": "2027-06-12",
+  "date_start": "2027-06-12",
+  "date_end": "2027-06-12",
+  "description": "O evento III Sunset Trail Ouguela 2027 realiza-se a 12 de junho de 2027 (sábado) em Ouguela, Campo Maior. A prova integra oficialmente a época no Alto Alentejo como 8ª etapa do Circuito Distrital de Trail de Portalegre AADP 2026/2027 (Jovem e Sprint) (ver todas as 10 etapas do Circuito Distrital de Trail de Portalegre).\n\nHomologada pela Associação de Atletismo do Distrito de Portalegre (AADP), a etapa pontua pela tabela oficial de 100 a 1 ponto para os atletas filiados na AADP (filiação concluída até 31 de dezembro de 2026). Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Portalegre e o calendário nacional de trail running para planeares a tua temporada.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza III Sunset Trail Ouguela 2027?",
+      "answer": "III Sunset Trail Ouguela 2027 está agendado no calendário oficial da AADP para sábado, 12 de junho de 2027, em Ouguela, Campo Maior."
+    },
+    {
+      "question": "III Sunset Trail Ouguela 2027 pontua para o Circuito Distrital de Trail de Portalegre?",
+      "answer": "Sim. Corresponde à 8ª etapa do Circuito Distrital de Trail de Portalegre AADP 2026/2027 (Jovem e Sprint), homologada pela Associação de Atletismo do Distrito de Portalegre (AADP)."
+    },
+    {
+      "question": "Quantas provas contam para a classificação final da AADP?",
+      "answer": "Exige-se um mínimo de 30% das provas (3 em Jovem/Sprint, 2 em Trail), somando-se até 50% + 1 prova (máx. 6 em Jovem/Sprint e 5 em Trail)."
+    },
+    {
+      "question": "Como se obtém o Prémio de Finalista no Circuito AADP?",
+      "answer": "São distinguidos como Finalistas os atletas filiados na AADP que concluam 80% das provas da respetiva vertente (7 em Jovem, 8 em Sprint ou 6 em Trail)."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e as vertentes constam no Calendário Oficial 2026/2027 da AADP. Os horários de partida, percursos GPX e taxas finais são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O III Sunset Trail Ouguela 2027 realiza-se a 12 de junho em Ouguela, Campo Maior, como 8ª etapa do Circuito Distrital de Trail AADP (Jovem e Sprint). Vê já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sunset-ouguela-sentinela-da-raya-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/03/pop_4k196xq959.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sunset-ouguela-sentinela-da-raya-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/sunset-ouguela-sentinela-da-raya-2027.webp"
   ],
   "categories": [
-    "kids",
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
-    "kids-trail",
     "trail",
-    "trail-curto"
+    "trail-curto",
+    "trail-longo"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "circuito-trail-portalegre-aadp"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-portalegre-aadp"
+  ],
+  "organizer": "Associação de Atletismo do Distrito de Portalegre (AADP)",
   "organizer_slugs": [],
   "location": {
-    "name": "Campo Maior, Portalegre",
-    "street_address": "Campo Maior, Portalegre"
+    "name": "Ouguela, Campo Maior",
+    "street_address": "Ouguela",
+    "locality": "Campo Maior",
+    "region": "Portalegre",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://www.trilhoperdido.com/evento/2-Sunset-Ouguela",
-  "registration_url": null,
-  "results_url": "https://www.trilhoperdido.com/evento/2-Sunset-Ouguela",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:16:50+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://aadp.pt/calendario/",
+  "results_url": null,
+  "regulations_url": "https://aadp.pt/wp-content/uploads/2026/10/Circuito-trail-26_27-1.pdf",
+  "modified_at": "2026-11-25T23:11:03+00:00",
+  "subevents": [
+    {
+      "name": "III Sunset Trail Ouguela 2027 (Trail Jovem e Trail Sprint (15–26 km))",
+      "date": "2027-06-12",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
-    "latitude": 39.0441326,
-    "longitude": -7.0713572
+    "latitude": 39.0791348,
+    "longitude": -7.031597199999999
   }
 }

@@ -2,51 +2,74 @@
   "id": 49973,
   "slug": "ultra-trail-vila-de-mouros",
   "url": "https://www.portugalrunning.com/eventos/ultra-trail-vila-de-mouros/",
-  "title": "Ultra Trail Vila de Mouros 2026",
-  "date": "2026-06-20",
-  "date_start": "2026-06-20",
-  "date_end": null,
-  "description": "O Ultra Trail Vila de Mouros 2026 é um evento de trail running de alta exigência técnica realizado na emblemática Serra da Estrela, com base na Covilhã, Portugal. Agendada para o fim de semana de 20 e 21 de junho de 2026, a prova oferece distâncias para todos os níveis: a prova rainha Ultra Trail de 45 kmo Trail de 30 km, o Sprint de 16 km além do Jovem Trail (12 km), Trail Kids e uma caminhada de 9 km. A sua característica principal é o cenário montanhoso de tirar o fôlego, cruzando trilhos naturais e zonas de altitude que proporcionam vistas panorâmicas sobre a região da Beira Baixa, aliando o desafio físico à promoção do turismo de natureza no ponto mais alto de Portugal continental.",
-  "faq": [],
-  "short_description": "Guia completo da Ultra Trail Vila de Mouros 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/03/69b354fa4ef2c_Imagem1.jpg",
+  "title": "Ultra Trail Vila de Mouros 2027",
+  "date": "2027-06-20",
+  "date_start": "2027-06-20",
+  "date_end": "2027-06-20",
+  "description": "O evento Ultra Trail Vila de Mouros 2027 realiza-se a 20 de junho de 2027 (domingo) em Covilhã, Castelo Branco, como prova oficial de ultra trail em Vila do Carvalho (Covilhã) do Calendário AACB 2026/2027 (ver todas as 9 provas de Trail de Castelo Branco AACB).\n\nConfirmada no Calendário Provisório de Provas 2026/2027 (Versão 2, 16/11/2026) da Associação de Atletismo de Castelo Branco (AACB), esta prova percorre os trilhos de montanha da Beira Baixa. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os divulgar.\n\nConsulta também o calendário nacional de trail running e o guia de circuitos e troféus em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Ultra Trail Vila de Mouros 2027?",
+      "answer": "Ultra Trail Vila de Mouros 2027 consta no Calendário Oficial 2026/2027 (V2) da AACB para domingo, 20 de junho de 2027, em Covilhã, Castelo Branco."
+    },
+    {
+      "question": "Ultra Trail Vila de Mouros 2027 integra o calendário da Associação de Atletismo de Castelo Branco?",
+      "answer": "Sim. A prova integra oficialmente o Calendário de Trail e Montanha 2026/2027 da AACB."
+    },
+    {
+      "question": "Quando serão divulgados os horários e percursos definitivos?",
+      "answer": "Os horários de partida, distâncias finais, percursos GPX e taxas de inscrição são publicados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Ultra Trail Vila de Mouros 2027 realiza-se a 20 de junho em Vila do Carvalho, Covilhã, no Calendário Oficial de Trail da AACB 2026/2027. Consulta o guia já!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-ultra-trail-vila-de-mouros-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/03/69b354fa4ef2c_Imagem1.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-ultra-trail-vila-de-mouros-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/ultra-trail-vila-de-mouros-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
-    "trail-curto",
     "trail-longo",
     "trail-ultra"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "circuito-trail-castelo-branco-aacb"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "circuito-trail-castelo-branco-aacb"
   ],
-  "organizer": null,
+  "organizer": "Clube Parceiro AACB / Vila do Carvalho, Covilhã",
   "organizer_slugs": [],
   "location": {
     "name": "Covilhã, Castelo Branco",
-    "street_address": "Covilhã, Castelo Branco"
+    "street_address": null,
+    "locality": "Covilhã",
+    "region": "Castelo Branco",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/ultra-trail-vila-de-mouros-2026",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/ultra-trail-vila-de-mouros-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:20:16+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://www.aacb.net/",
+  "results_url": null,
+  "regulations_url": "https://www.aacb.net/CalAACB2627V2.pdf",
+  "modified_at": "2026-11-26T12:26:31+00:00",
+  "subevents": [
+    {
+      "name": "Ultra Trail Vila de Mouros 2027",
+      "date": "2027-06-20",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
-    "latitude": 40.2805633,
-    "longitude": -7.504327199999999
+    "latitude": 39.8197117,
+    "longitude": -7.4964662
   }
 }

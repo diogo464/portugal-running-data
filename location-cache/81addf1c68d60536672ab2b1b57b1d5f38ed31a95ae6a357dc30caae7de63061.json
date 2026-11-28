@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila pouca de aguiar, vila real, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Pouca de Aguiar",
+            "short_name": "Vila Pouca de Aguiar",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Pouca de Aguiar",
+            "short_name": "Vila Pouca de Aguiar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Pouca de Aguiar",
+            "short_name": "Vila Pouca de Aguiar",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Real",
+            "short_name": "Vila Real",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Pouca de Aguiar, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.5285471,
+              "lng": -7.595449800000001
+            },
+            "southwest": {
+              "lat": 41.4733852,
+              "lng": -7.661670099999998
+            }
+          },
+          "location": {
+            "lat": 41.5002387,
+            "lng": -7.6432318
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.5285471,
+              "lng": -7.595449800000001
+            },
+            "southwest": {
+              "lat": 41.4733852,
+              "lng": -7.661670099999998
+            }
+          }
+        },
+        "place_id": "ChIJLeqtLhkwOw0RQq6uH5k7M7g",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

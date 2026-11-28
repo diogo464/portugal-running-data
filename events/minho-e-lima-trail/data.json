@@ -2,48 +2,80 @@
   "id": 46638,
   "slug": "minho-e-lima-trail",
   "url": "https://www.portugalrunning.com/eventos/minho-e-lima-trail/",
-  "title": "Minho e Lima Trail 2026",
-  "date": "2026-03-01",
-  "date_start": "2026-03-01",
-  "date_end": null,
-  "description": "A “IX Minho e Lima Trail” é um evento organizado pela Associação Minho e Lima Trail, com o apoio e colaboração do Município de Ponte de Lima, das Juntas de Freguesia de Arca e Ponte de Lima, Fornelos e Queijada, Boalhosa, Serdedelo, Ribeira e Fontão e com o apoio de várias empresas locais.\n\nA IX edição do MLT integra o Campeonato Regional de Trail 2026/2026 da Associação de Atletismo de Viana do Castelo.\n\nO evento será realizado no dia 01 de março de 2026, na vila de Ponte de Lima e apresentará três provas distintas: -o Trail Longo com a distância aproximada de 30 km; -o Trail Curto com a distância aproximada de 16 km; -a Caminhada Solidária com a distância aproximada de 11 km.\n\nA Caminhada é um evento solidário em que a receita reverte a favor dos Bombeiros Voluntários de Ponte de Lima.",
-  "faq": [],
-  "short_description": "Guia completo da Minho e Lima Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2025/11/20260301_Cartaz-1.jpg",
+  "title": "Minho e Lima Trail 2027",
+  "date": "2027-02-21",
+  "date_start": "2027-02-21",
+  "date_end": "2027-02-21",
+  "description": "O evento Minho e Lima Trail 2027 realiza-se a 21 de fevereiro de 2027 (domingo) em Ponte de Lima, Viana do Castelo. A prova integra oficialmente a época do Alto Minho como prova oficial do Campeonato Regional de Trail Sprint da AAVC 2026/2027 (ver calendário completo da Taça de Trail e Regionais AAVC).\n\nPromovida sob a égide da Associação de Atletismo de Viana do Castelo (AAVC), a participação nas classificações regionais requer filiação na FPA/AAVC e inscrição obrigatória na plataforma do organizador e em FPA Competições. Os horários de partida, percursos detalhados e taxas serão atualizados nesta ficha assim que a organização local os publicar.\n\nConsulta também o calendário completo de corridas em Viana do Castelo e o calendário nacional de trail running para planeares a tua temporada. Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Minho e Lima Trail 2027?",
+      "answer": "Minho e Lima Trail 2027 está agendado no calendário oficial da AAVC para domingo, 21 de fevereiro de 2027, em Ponte de Lima, Viana do Castelo."
+    },
+    {
+      "question": "Minho e Lima Trail 2027 integra o calendário oficial da AAVC?",
+      "answer": "Sim. Corresponde à prova oficial do Campeonato Regional de Trail Sprint da AAVC 2026/2027, homologada pela Associação de Atletismo de Viana do Castelo."
+    },
+    {
+      "question": "Como funciona a pontuação na Taça de Trail AAVC?",
+      "answer": "Cada atleta recebe pontos iguais à sua classificação (1º = 1 pt, 2º = 2 pts…), vencendo quem somar o menor número de pontos nas 3 melhores provas (de 5) em Trail Sprint ou Trail Longo."
+    },
+    {
+      "question": "É necessário inscrever-me em FPA Competições?",
+      "answer": "Sim. Segundo o regulamento AAVC 2026/2027, atletas filiados que pretendam pontuar têm de se inscrever obrigatoriamente na plataforma da organização e no portal FPA Competições."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da prova?",
+      "answer": "A data e o enquadramento constam no Calendário Oficial 2026/2027 da AAVC. Os horários de partida, percursos GPX e taxas finais são divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Minho e Lima Trail 2027 realiza-se a 21 de fevereiro em Ponte de Lima, acolhendo o Campeonato Regional de Trail Sprint da AAVC Viana do Castelo. Vê o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-minho-e-lima-trail-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-minho-e-lima-trail-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2025/11/20260301_Cartaz-1.jpg"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto",
     "trail-longo"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "taca-trail-viana-aavc"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "taca-trail-viana-aavc"
   ],
-  "organizer": null,
+  "organizer": "Associação de Atletismo de Viana do Castelo (AAVC)",
   "organizer_slugs": [],
   "location": {
     "name": "Ponte de Lima, Viana do Castelo",
-    "street_address": "Ponte de Lima, Viana do Castelo"
+    "street_address": null,
+    "locality": "Ponte de Lima",
+    "region": "Viana do Castelo",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://cyclonessports.com/index.php/350-ix-minho-e-lima-trail",
-  "registration_url": null,
-  "results_url": "https://cyclonessports.com/index.php/350-ix-minho-e-lima-trail",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:52:38+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://atletismoviana.pt/aavc/trail-viana/taca-de-trail/",
+  "results_url": null,
+  "regulations_url": "https://atletismoviana.pt/aavc/wp-content/uploads/2026/10/Regulamento-Taca-de-Trail-AAVC.pdf",
+  "modified_at": "2026-11-25T22:27:40+00:00",
+  "subevents": [
+    {
+      "name": "Minho e Lima Trail 2027 (Campeonato Regional de Trail Sprint (15–21 km))",
+      "date": "2027-02-21",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.7622565,
     "longitude": -8.5832339

@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "proença-a-nova, castelo branco, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua Doutor António Proença",
+            "short_name": "R. Dr. António Proença",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. Dr. António Proença, Castelo Branco, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8230561,
+              "lng": -7.4756665
+            },
+            "southwest": {
+              "lat": 39.8190424,
+              "lng": -7.4807398
+            }
+          },
+          "location": {
+            "lat": 39.8205248,
+            "lng": -7.4787243
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8230561,
+              "lng": -7.4756665
+            },
+            "southwest": {
+              "lat": 39.8190424,
+              "lng": -7.4807398
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJF65YV39ePQ0RzMfm8KnBDWA",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Proença-a-Nova",
+            "short_name": "Proença-a-Nova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Castelo Branco",
+            "short_name": "Castelo Branco",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Proença-a-Nova, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.87060779999999,
+              "lng": -7.7396663
+            },
+            "southwest": {
+              "lat": 39.5657831,
+              "lng": -8.035753699999999
+            }
+          },
+          "location": {
+            "lat": 39.7582894,
+            "lng": -7.828636800000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.87060779999999,
+              "lng": -7.7396663
+            },
+            "southwest": {
+              "lat": 39.5657831,
+              "lng": -8.035753699999999
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJeclWhFSoIg0RmIixhkPVU8Q",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

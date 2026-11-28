@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alcabideque, condeixa-a-nova, coimbra, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alcabideque",
+            "short_name": "Alcabideque",
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "long_name": "Condeixa-a-Nova",
+            "short_name": "Condeixa-a-Nova",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Condeixa-a-Velha e Condeixa-a-Nova",
+            "short_name": "União das freguesias de Condeixa-a-Velha e Condeixa-a-Nova",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Condeixa-a-Nova",
+            "short_name": "Condeixa-a-Nova",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Coimbra",
+            "short_name": "Coimbra",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alcabideque, Condeixa-a-Nova, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.1085344,
+            "lng": -8.463448
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.10988338029149,
+              "lng": -8.462099019708498
+            },
+            "southwest": {
+              "lat": 40.10718541970849,
+              "lng": -8.464796980291503
+            }
+          }
+        },
+        "place_id": "ChIJz3YpRz_2Ig0RsH2BT8DrAAo",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

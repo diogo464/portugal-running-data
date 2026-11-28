@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "sobreda, almada, setúbal, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Sobreda",
+            "short_name": "Sobreda",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Charneca de Caparica e Sobreda",
+            "short_name": "União das freguesias de Charneca de Caparica e Sobreda",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Almada",
+            "short_name": "Almada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Setúbal",
+            "short_name": "Setúbal",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Sobreda, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.6633727,
+              "lng": -9.1682758
+            },
+            "southwest": {
+              "lat": 38.6224975,
+              "lng": -9.2016371
+            }
+          },
+          "location": {
+            "lat": 38.6507254,
+            "lng": -9.1892043
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.6633727,
+              "lng": -9.1682758
+            },
+            "southwest": {
+              "lat": 38.6224975,
+              "lng": -9.2016371
+            }
+          }
+        },
+        "place_id": "ChIJa-drMTU1GQ0Rb62KDF1Bho0",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

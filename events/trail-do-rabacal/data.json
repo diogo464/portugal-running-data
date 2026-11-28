@@ -2,43 +2,77 @@
   "id": 50891,
   "slug": "trail-do-rabacal",
   "url": "https://www.portugalrunning.com/eventos/trail-do-rabacal/",
-  "title": "Trail do Rabaçal 2026",
-  "date": "2026-06-07",
-  "date_start": "2026-06-07",
-  "date_end": null,
-  "description": "Terá lugar no dia 07 de junho de 2026 a 2ª edição do Trail do Rabaçal promovido pela Câmara Municipal de Vinhais, Associação de Jovens Redordelenses, Junta de Freguesia de Rebordelo e conta o apoio técnico da Associação de Atletismo de Bragança.\n\nA prova é aberta a atletas filiados na Federação Portuguesa de Atletismo e populares em representação individual, atletas estrangeiros só podem participar a convite da organização.",
-  "faq": [],
-  "short_description": "Guia completo da Trail do Rabaçal 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-do-rabacal-2026.webp",
+  "title": "Trail do Rabaçal 2027",
+  "date": "2027-06-12",
+  "date_start": "2027-06-12",
+  "date_end": "2027-06-12",
+  "description": "O evento Trail do Rabaçal 2027 realiza-se a 12 de junho de 2027 (sábado) em Rebordelo, Vinhais. A prova integra oficialmente o calendário da época como Taça Distrital de Trail de Bragança AABr 2026/2027 (em Rebordelo, Vinhais) (ver todas as 5 provas de Trail e Montanha de Bragança AABr).\n\nHomologada pela Associação de Atletismo de Bragança (AABr), a prova faz parte do calendário oficial 2026/2027 do distrito no Nordeste Transmontano. Os horários exatos de partida, percursos GPX, altimetrias e taxas de inscrição serão atualizados nesta ficha assim que a organização local publicar o regulamento específico da edição de 2027.\n\nConsulta também o calendário completo de corridas em Bragança e o calendário nacional de trail running para planeares a tua época.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Trail do Rabaçal 2027?",
+      "answer": "Trail do Rabaçal 2027 consta no Calendário Oficial 2026/2027 (V5) da AABr para sábado, 12 de junho de 2027, em Rebordelo, Vinhais."
+    },
+    {
+      "question": "Qual o enquadramento de Trail do Rabaçal 2027 na AABr?",
+      "answer": "Integra oficialmente o quadro competitivo como Taça Distrital de Trail de Bragança AABr 2026/2027 (em Rebordelo, Vinhais)."
+    },
+    {
+      "question": "Quais são as provas de trail da AABr em 2026/2027?",
+      "answer": "O calendário oficial inclui 5 provas no distrito: I Trail dos Lagos do Sabor (22 nov), Trail do Coice – Km Vertical (7 fev), Trail dos Diabos de Vinhais (13–20 fev), V Trail Contrabando do Café (11 abr) e Trail do Rabaçal (12 jun)."
+    },
+    {
+      "question": "Quem pode disputar os títulos distritais da AABr?",
+      "answer": "Os títulos distritais oficiais destinam-se a atletas e clubes filiados na Associação de Atletismo de Bragança (AABr / FPA), estando as provas abertas a atletas populares nas respetivas inscrições."
+    },
+    {
+      "question": "Quando saem os horários e o regulamento específico da edição de 2027?",
+      "answer": "A data consta no Calendário de Competições 2026/2027 da AABr. Os horários, percursos e taxas serão divulgados pela organização local com a aproximação do evento."
+    }
+  ],
+  "short_description": "O Trail do Rabaçal 2027 realiza-se a 12 de junho em Rebordelo, Vinhais, como prova oficial da Taça Distrital de Trail de Bragança AABr 2026/2027. Vê o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-do-rabacal-2027.webp",
   "images": [
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-do-rabacal-2027.webp",
     "https://www.portugalrunning.com/wp-content/uploads/2026/09/trail-do-rabacal-2026.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto"
   ],
-  "circuits": [],
-  "circuit_slugs": [],
-  "organizer": null,
+  "circuits": [
+    "circuito-trail-braganca-aabr"
+  ],
+  "circuit_slugs": [
+    "circuito-trail-braganca-aabr"
+  ],
+  "organizer": "REB / Associação de Atletismo de Bragança (AABr)",
   "organizer_slugs": [],
   "location": {
     "name": "Rebordelo, Vinhais",
-    "street_address": "Rebordelo, Vinhais"
+    "street_address": "Rebordelo",
+    "locality": "Vinhais",
+    "region": "Bragança",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://www.sinctime.com/evento/498",
-  "registration_url": null,
-  "results_url": "https://www.sinctime.com/evento/498",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T20:57:21+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://aabr.pt/",
+  "results_url": null,
+  "regulations_url": "https://aabr.pt/adm_program/modules/documents-files/get_file.php?file_uuid=7c9a2e6d-7bce-4d28-b28f-9e6d253c1e9c",
+  "modified_at": "2026-11-26T00:27:08+00:00",
+  "subevents": [
+    {
+      "name": "Trail do Rabaçal 2027",
+      "date": "2027-06-12",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.7517596,
     "longitude": -7.1520926

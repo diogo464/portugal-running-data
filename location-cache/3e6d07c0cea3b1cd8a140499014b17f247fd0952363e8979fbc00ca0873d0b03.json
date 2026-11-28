@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "marvão, portalegre, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Marvão",
+            "short_name": "Marvão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Santa Maria de Marvão",
+            "short_name": "Santa Maria de Marvão",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Marvão",
+            "short_name": "Marvão",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portalegre",
+            "short_name": "Portalegre",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Marvão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.4036477,
+              "lng": -7.362798700000001
+            },
+            "southwest": {
+              "lat": 39.3842447,
+              "lng": -7.3895922
+            }
+          },
+          "location": {
+            "lat": 39.3940078,
+            "lng": -7.3764477
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 39.4036477,
+              "lng": -7.362798700000001
+            },
+            "southwest": {
+              "lat": 39.3842447,
+              "lng": -7.3895922
+            }
+          }
+        },
+        "place_id": "ChIJT4wkDxW_Fw0R1kDG6Lnwmr4",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

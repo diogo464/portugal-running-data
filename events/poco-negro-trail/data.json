@@ -2,50 +2,78 @@
   "id": 49994,
   "slug": "poco-negro-trail",
   "url": "https://www.portugalrunning.com/eventos/poco-negro-trail/",
-  "title": "Poço Negro Trail 2026",
-  "date": "2026-07-05",
-  "date_start": "2026-07-05",
-  "date_end": null,
-  "description": "O Poço Negro Trail 2026 é um evento de trail running que atinge a sua 9.ª edição, realizando-se na freguesia de Rio Mau, concelho de Penafiel, no Norte de Portugal. A prova está confirmada para o dia 5 de julho de 2026 e destaca-se pelo seu cariz solidário, com as receitas a reverterem para a Associação de Desenvolvimento local. Os atletas podem optar por três distâncias competitivas: o Trail Longo (31 km) com um desnível positivo de aproximadamente 1500 m, o Trail Curto (15 km) com cerca de 600 m D+, e um Mini-Trail/Caminhada (8 km) com 250 m D+. O percurso atravessa cenários naturais marcantes como a Serra da Boneca, a zona da Estivada e o vale do Rio Mau, sendo a passagem pelas proximidades da cascata e lagoa que dá nome à prova a sua característica mais icónica e refrescante.",
-  "faq": [],
-  "short_description": "Guia completo da Poço Negro Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/03/banner-poco-negro-trail-2026-min-1.jpg",
+  "title": "Poço Negro Trail 2027",
+  "date": "2027-07-04",
+  "date_start": "2027-07-04",
+  "date_end": "2027-07-04",
+  "description": "O evento Poço Negro Trail 2027 realiza-se a 4 de julho de 2027 (domingo) em Penafiel, Porto e integra oficialmente o calendário da 5ª edição como etapa oficial de Trail (31 km) e Trail Jovem (15 km) do Porto Trail Series AAP 2026/2027 (ver todas as 23 provas do Porto Trail Series AAP).\n\nEnquadrada nas distâncias oficiais de Trail (31 km) e Trail Jovem (15 km) da Associação de Atletismo do Porto (AAP), a etapa conta para o ranking distrital e para o estatuto de Finalizador dos atletas filiados na FPA/AAP. Os horários de partida, percursos GPX e taxas serão atualizados nesta ficha assim que a organização local os divulgar.\n\nConsulta também o calendário completo de corridas no Porto e o calendário nacional de trail running para planeares a tua época.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza Poço Negro Trail 2027?",
+      "answer": "Poço Negro Trail 2027 está confirmado no calendário oficial do Porto Trail Series (AAP) para domingo, 4 de julho de 2027, em Penafiel, Porto."
+    },
+    {
+      "question": "Que distâncias pontuam no Poço Negro Trail 2027 para o Porto Trail Series?",
+      "answer": "Esta etapa pontua oficialmente para Trail (31 km) e Trail Jovem (15 km) na 5ª edição do Porto Trail Series (AAP 2026/2027)."
+    },
+    {
+      "question": "Quem pode pontuar no ranking oficial do Porto Trail Series (AAP)?",
+      "answer": "A pontuação oficial do PTS é restrita a atletas filiados na Associação de Atletismo do Porto (AAP / FPA) com exame médico e seguro desportivo válidos."
+    },
+    {
+      "question": "Quando saem os horários de partida e regulamento específico?",
+      "answer": "A data e as distâncias pontuáveis constam no calendário oficial fechado da AAP 2026/2027. Os horários de partida, percursos detalhados e taxas são publicados pela organização local com a aproximação da prova."
+    }
+  ],
+  "short_description": "O Poço Negro Trail 2027 realiza-se a 4 de julho em Penafiel, Porto, com provas oficiais de 15 km e 31 km do Porto Trail Series AAP 2026/2027. Consulta o guia!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-poco-negro-trail-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/03/banner-poco-negro-trail-2026-min-1.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-poco-negro-trail-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/poco-negro-trail-2027.webp"
   ],
   "categories": [
-    "trail",
-    "walk"
+    "trail"
   ],
   "category_slugs": [
-    "caminhada",
     "trail",
     "trail-curto",
     "trail-longo"
   ],
   "circuits": [
-    "atrp"
+    "atrp",
+    "porto-trail-series-aap"
   ],
   "circuit_slugs": [
-    "circuito-atrp"
+    "circuito-atrp",
+    "porto-trail-series-aap"
   ],
-  "organizer": null,
+  "organizer": "Clube Parceiro AAP / Rio Mau, Penafiel",
   "organizer_slugs": [],
   "location": {
-    "name": "Rio Mau, Penafiel",
-    "street_address": "Rio Mau, Penafiel"
+    "name": "Penafiel, Porto",
+    "street_address": null,
+    "locality": "Penafiel",
+    "region": "Porto",
+    "country": "PT"
   },
   "terrain_profile": null,
   "surface_type": null,
   "logistics_support": null,
-  "event_url": "https://lap2go.com/pt/event/poco-negro-trail-2026",
-  "registration_url": null,
-  "results_url": "https://lap2go.com/pt/event/poco-negro-trail-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:23:25+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://sites.google.com/view/porto-trail-series",
+  "results_url": null,
+  "regulations_url": "https://sites.google.com/view/porto-trail-series",
+  "modified_at": "2026-11-26T10:51:25+00:00",
+  "subevents": [
+    {
+      "name": "Poço Negro Trail 2027 (Trail (31 km) e Trail Jovem (15 km))",
+      "date": "2027-07-04",
+      "time": null,
+      "pricing": []
+    }
+  ],
   "coordinates": {
-    "latitude": 41.0530542,
-    "longitude": -8.3674684
+    "latitude": 41.1630618,
+    "longitude": -8.2869478
   }
 }

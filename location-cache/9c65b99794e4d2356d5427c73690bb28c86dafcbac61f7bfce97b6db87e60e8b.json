@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "request": {
+    "address": "alte, loulé, faro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Alte",
+            "short_name": "Alte",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alte",
+            "short_name": "Alte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alte, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.3427529,
+              "lng": -8.1095291
+            },
+            "southwest": {
+              "lat": 37.1869364,
+              "lng": -8.2320077
+            }
+          },
+          "location": {
+            "lat": 37.2361971,
+            "lng": -8.1763125
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.3427529,
+              "lng": -8.1095291
+            },
+            "southwest": {
+              "lat": 37.1869364,
+              "lng": -8.2320077
+            }
+          }
+        },
+        "place_id": "ChIJo9DRvy7HGg0RsLSQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Alte",
+            "short_name": "Alte",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Alte",
+            "short_name": "Alte",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Loulé",
+            "short_name": "Loulé",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Faro",
+            "short_name": "Faro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Alte, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 37.3427529,
+              "lng": -8.1095291
+            },
+            "southwest": {
+              "lat": 37.1869364,
+              "lng": -8.2320077
+            }
+          },
+          "location": {
+            "lat": 37.2360554,
+            "lng": -8.1761673
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 37.3427529,
+              "lng": -8.1095291
+            },
+            "southwest": {
+              "lat": 37.1869364,
+              "lng": -8.2320077
+            }
+          }
+        },
+        "place_id": "ChIJk1fuYALHGg0RUML9JyqOJ-Y",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
