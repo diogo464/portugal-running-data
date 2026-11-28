@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "request": {
+    "address": "frazão, paços de ferreira, porto, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Frazão",
+            "short_name": "Frazão",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Frazão Arreigada",
+            "short_name": "Frazão Arreigada",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paços de Ferreira",
+            "short_name": "Paços de Ferreira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Frazão, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.275271,
+              "lng": -8.3842251
+            },
+            "southwest": {
+              "lat": 41.2505996,
+              "lng": -8.4268518
+            }
+          },
+          "location": {
+            "lat": 41.2595267,
+            "lng": -8.4019754
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.275271,
+              "lng": -8.3842251
+            },
+            "southwest": {
+              "lat": 41.2505996,
+              "lng": -8.4268518
+            }
+          }
+        },
+        "place_id": "ChIJybzgpH6LJA0R2ur3wvg_Tyw",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Frazão Arreigada",
+            "short_name": "Frazão Arreigada",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Paços de Ferreira",
+            "short_name": "Paços de Ferreira",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Porto",
+            "short_name": "Porto",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Frazão Arreigada, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.275271,
+              "lng": -8.3840718
+            },
+            "southwest": {
+              "lat": 41.2424619,
+              "lng": -8.4268518
+            }
+          },
+          "location": {
+            "lat": 41.2590478,
+            "lng": -8.401101800000001
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.275271,
+              "lng": -8.3840718
+            },
+            "southwest": {
+              "lat": 41.2424619,
+              "lng": -8.4268518
+            }
+          }
+        },
+        "place_id": "ChIJl-1nr3OLJA0REPOQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

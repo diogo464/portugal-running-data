@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "request": {
+    "address": "barcouço, mealhada, aveiro, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Barcouço",
+            "short_name": "Barcouço",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Barcouço",
+            "short_name": "Barcouço",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mealhada",
+            "short_name": "Mealhada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "3050-089",
+            "short_name": "3050-089",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "3050-089 Barcouço, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 40.3036115,
+            "lng": -8.4744146
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.3049604802915,
+              "lng": -8.473065619708496
+            },
+            "southwest": {
+              "lat": 40.3022625197085,
+              "lng": -8.4757635802915
+            }
+          }
+        },
+        "place_id": "ChIJVTk6Pe3_Ig0RAMFwKOOqjnA",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Barcouço",
+            "short_name": "Barcouço",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Mealhada",
+            "short_name": "Mealhada",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Aveiro",
+            "short_name": "Aveiro",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Barcouço, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.32812,
+              "lng": -8.446349999999999
+            },
+            "southwest": {
+              "lat": 40.2788093,
+              "lng": -8.5299534
+            }
+          },
+          "location": {
+            "lat": 40.3036115,
+            "lng": -8.4744146
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.32812,
+              "lng": -8.446349999999999
+            },
+            "southwest": {
+              "lat": 40.2788093,
+              "lng": -8.5299534
+            }
+          }
+        },
+        "place_id": "ChIJNUeaO15VIg0RoGCQ5L3rAAU",
+        "types": [
+          "administrative_area_level_3",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

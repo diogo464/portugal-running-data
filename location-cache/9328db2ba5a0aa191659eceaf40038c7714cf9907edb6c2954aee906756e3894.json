@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "request": {
+    "address": "pêro pinheiro, sintra, lisboa, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Pero Pinheiro",
+            "short_name": "Pero Pinheiro",
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Pêro Pinheiro",
+            "short_name": "Pêro Pinheiro",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar",
+            "short_name": "União das freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Sintra",
+            "short_name": "Sintra",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Lisboa",
+            "short_name": "Lisboa",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          },
+          {
+            "long_name": "2715-091",
+            "short_name": "2715-091",
+            "types": [
+              "postal_code"
+            ]
+          }
+        ],
+        "formatted_address": "Pero Pinheiro, 2715-091 Pêro Pinheiro, Portugal",
+        "geometry": {
+          "location": {
+            "lat": 38.8551367,
+            "lng": -9.3213828
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.85648568029149,
+              "lng": -9.320033819708497
+            },
+            "southwest": {
+              "lat": 38.8537877197085,
+              "lng": -9.322731780291502
+            }
+          }
+        },
+        "place_id": "ChIJ9V-LcijRHg0RrGSo4BVM7IA",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

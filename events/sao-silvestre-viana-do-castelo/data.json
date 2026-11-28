@@ -10,11 +10,11 @@
   "faq": [
     {
       "question": "Qual é a data e os horários de partida da São Silvestre Viana do Castelo 2026?",
-      "answer": "A 13ª São Silvestre Viana do Castelo realiza-se no sábado, dia 26 de dezembro de 2026, na Avenida dos Combatentes da Grande Guerra. A corrida de 10 km parte às 18:30 e a caminhada de 5 km inicia-se às 18:40."
+      "answer": "A 13ª São Silvestre Viana do Castelo realiza-se no sábado, dia 26 de dezembro de 2026, na Avenida dos Combatentes da Grande Guerra. Segundo o regulamento oficial, a corrida de 10 km parte às 18:30 e a caminhada de 5 km inicia-se às 18:40."
     },
     {
       "question": "Quais são os preços e fases de inscrição na corrida e na caminhada?",
-      "answer": "Nas primeiras 500 inscrições confirmadas, a Corrida 10 km custa 10,00 € (Kit T-shirt) ou 15,00 € (Kit T-shirt + Sweat), e a Caminhada 5 km custa 5,00 € (Kit T-shirt) ou 10,00 € (Kit T-shirt + Sweat). Da inscrição 501 até 20 de dezembro de 2026, a Corrida passa a 13,00 € (ou 20,00 € c/ Sweat) e a Caminhada a 9,00 € (ou 15,00 € c/ Sweat), com limite total de 2.000 participantes."
+      "answer": "Na fase atual (ativa até 20 de dezembro de 2026 às 23:59, com limite total de 2.000 participantes), a Corrida de 10 km custa 13,00 € e a Caminhada de 5 km custa 9,00 €, ambos com t-shirt incluída. Existe ainda a opção de acrescentar sweat oficial (+7,00 €). As primeiras 500 inscrições tinham valores promocionais de 10,00 € (corrida) e 5,00 € (caminhada)."
     },
     {
       "question": "Onde e quando funciona o secretariado para levantamento do kit e dorsal?",
@@ -29,7 +29,7 @@
       "answer": "A prova é organizada pelo Município de Viana do Castelo em conjunto com a XLife Events, Lda. Atribui prémios monetários aos 5 primeiros da geral masculina e feminina (500 €, 300 €, 150 €, 75 € e 50 €), às 3 melhores equipas (100 €, 50 € e 25 €), prémios por escalão e sorteia um dorsal no valor de 500 € no final da entrega de prémios entre todos os participantes que terminem a prova."
     }
   ],
-  "short_description": "A São Silvestre Viana do Castelo 2026 (13ª edição) realiza-se a 26 de dezembro com corrida de 10 km e caminhada de 5 km. Consulta o percurso e inscreve-te!",
+  "short_description": "A São Silvestre de Viana do Castelo 2026 realiza-se a 26 de dezembro às 18:30 no centro histórico de Viana, com Corrida 10 km e Caminhada 5 km. Inscreve-te já!",
   "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sao-silvestre-viana-do-castelo-2026-v2.webp",
   "images": [
     "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-sao-silvestre-viana-do-castelo-2026-v2.webp",
@@ -52,56 +52,54 @@
   "organizer": "Município de Viana do Castelo e XLife Events",
   "organizer_slugs": [],
   "location": {
-    "name": "Avenida dos Combatentes da Grande Guerra, Viana do Castelo",
+    "name": "Avenida dos Combatentes da Grande Guerra",
     "street_address": "Avenida dos Combatentes da Grande Guerra",
     "locality": "Viana do Castelo",
     "region": "Viana do Castelo",
     "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Plano e rápido pelas artérias do centro histórico e zona ribeirinha",
+  "surface_type": "Asfalto e calçada urbana",
   "logistics_support": null,
   "event_url": null,
   "registration_url": "https://sinctime.com/evento/543",
   "results_url": null,
   "regulations_url": "https://sinctime.com/storage/files/eventos/1754/2dcf/fe91/4e80/8fc0/0d7d/8f7e/e27c.pdf",
-  "modified_at": "2026-11-15T23:12:50+00:00",
+  "modified_at": "2026-11-27T21:43:02+00:00",
   "subevents": [
     {
-      "name": "Corrida de São Silvestre 10K",
+      "name": "Corrida de São Silvestre 10K (10 km)",
       "date": "2026-12-26",
       "time": "18:30",
       "pricing": [
         {
-          "name": "1ª Fase (Primeiras 500)",
-          "price": "10.00 € (Kit T-shirt (15.00 € c/ Sweat))",
+          "name": "1ª Fase (Primeiras 500 — esgotada)",
+          "price": "10.00 € (Primeiras 500 inscrições)",
           "until": null,
           "after": null
         },
         {
-          "name": "2ª Fase (501 a 2000)",
-          "price": "13.00 € (até 20/12 (20.00 € c/ Sweat))",
-          "until": null,
-          "after": null
+          "name": "2ª Fase (Atual — Kit T-shirt; +7,00 € c/ Sweat)",
+          "price": "13.00 €",
+          "until": "2026-12-20"
         }
       ]
     },
     {
-      "name": "Caminhada 5K",
+      "name": "Caminhada 5K (5 km)",
       "date": "2026-12-26",
       "time": "18:40",
       "pricing": [
         {
-          "name": "1ª Fase (Primeiras 500)",
-          "price": "5.00 € (Kit T-shirt (10.00 € c/ Sweat))",
+          "name": "1ª Fase (Primeiras 500 — esgotada)",
+          "price": "5.00 € (Primeiras 500 inscrições)",
           "until": null,
           "after": null
         },
         {
-          "name": "2ª Fase (501 a 2000)",
-          "price": "9.00 € (até 20/12 (15.00 € c/ Sweat))",
-          "until": null,
-          "after": null
+          "name": "2ª Fase (Atual — Kit T-shirt; +7,00 € c/ Sweat)",
+          "price": "9.00 €",
+          "until": "2026-12-20"
         }
       ]
     }

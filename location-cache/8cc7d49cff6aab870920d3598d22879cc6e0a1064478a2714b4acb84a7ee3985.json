@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vila nova de foz côa, guarda, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vila Nova de Foz Côa",
+            "short_name": "Vila Nova de Foz Côa",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Foz Coa",
+            "short_name": "Vila Nova de Foz Coa",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vila Nova de Foz Côa",
+            "short_name": "Vila Nova de Foz Côa",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Distrito da Guarda",
+            "short_name": "Distrito da Guarda",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vila Nova de Foz Côa, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 41.1793516,
+              "lng": -7.0838252
+            },
+            "southwest": {
+              "lat": 41.0359114,
+              "lng": -7.1843873
+            }
+          },
+          "location": {
+            "lat": 41.0822466,
+            "lng": -7.1403598
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 41.1793516,
+              "lng": -7.0838252
+            },
+            "southwest": {
+              "lat": 41.0359114,
+              "lng": -7.1843873
+            }
+          }
+        },
+        "place_id": "ChIJ4XDAR6p_Ow0RdeVzTlUUieQ",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

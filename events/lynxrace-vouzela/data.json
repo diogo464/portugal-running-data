@@ -1,42 +1,169 @@
 {
-  "id": 47810,
+  "id": 76883,
   "slug": "lynxrace-vouzela",
   "url": "https://www.portugalrunning.com/eventos/lynxrace-vouzela/",
-  "title": "Lynxrace Vouzela 2026",
-  "date": "2026-06-14",
-  "date_start": "2026-06-14",
-  "date_end": null,
-  "description": "A LYNXRACE é uma Corrida de Obstáculos, um desafio que pode ser feito em COMPETITIVE (competição) ou em OPEN (diversão). Os atletas terão de ultrapassar 30 obstáculos ao longo de 10km ou 20 obstáculos ao longo de 05km. Em 2026, o CIRCUITO LYNX, é constituído por três corridas",
-  "faq": [],
-  "short_description": "Guia completo da Lynxrace Vouzela 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/01/694450619f995_417678222_890165573117272_2152374058396869119_n.jpg",
+  "title": "Lynxrace Vouzela 2027",
+  "date": "2027-06-13",
+  "date_start": "2027-06-13",
+  "date_end": "2027-06-13",
+  "description": "A Lynxrace Vouzela 2027 realiza-se no domingo, 13 de junho de 2027, com partida e chegada em frente à Câmara Municipal de Vouzela (distrito de Viseu), integrando o calendário oficial do Circuito LYNX 2027. A organização está a cargo da LYNXRACE.\n\nO programa de corrida de obstáculos (OCR) inclui quatro formatos: Competição 10 km (+30 obstáculos obrigatórios com prémios monetários), Open 10 km (+30 obstáculos, cronometrada sem competição), Open 5 km (+20 obstáculos, cronometrada sem competição) e Kids 2 km (+15 obstáculos, dos 6 aos 12 anos). A primeira saída está marcada para as 09:00 (briefing da Competição às 08:40).\n\nAs inscrições decorrem em três fases até às 23:59 de 3 de junho de 2027 (1ª fase a 1 de dezembro, 2ª fase a 1 de janeiro e 3ª fase a 1 de maio de 2027), com oferta de 1 inscrição por cada 10 atletas em grupo. O levantamento do dorsal funciona na véspera (15:00–17:00) e no dia da prova (07:30–10:00). Todos os participantes recebem medalha, havendo prémios financeiros para o top 3 geral M/F na Competição e troféus por equipas. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Lynxrace Vouzela 2027?",
+      "answer": "Realiza-se no domingo, 13 de junho de 2027, com partida e chegada em frente à Câmara Municipal de Vouzela (distrito de Viseu). A primeira saída é às 09:00."
+    },
+    {
+      "question": "Quais são as distâncias e obstáculos disponíveis?",
+      "answer": "Inclui Competição 10 km (+30 obstáculos), Open 10 km (+30 obstáculos), Open 5 km (+20 obstáculos) e Kids 2 km (+15 obstáculos, dos 6 aos 12 anos, adulto acompanhante 10,00 €)."
+    },
+    {
+      "question": "Quais são as fases de preços e o prazo limite de inscrição?",
+      "answer": "As inscrições encerram a 3 de junho de 2027 (23:59) em três fases: Competição 10 km (26 € / 29 € / 35 €), Open 10 km (24 € / 28 € / 32 €), Open 5 km (20 € / 23 € / 28 €) e Kids 2 km (12 € / 15 € / 16 €)."
+    },
+    {
+      "question": "Onde e quando posso efetuar o levantamento do dorsal?",
+      "answer": "O levantamento do dorsal decorre na véspera (sábado, 12 de junho) das 15:00 às 17:00 e no dia da prova (domingo, 13 de junho) das 07:30 às 10:00."
+    },
+    {
+      "question": "Existem descontos de equipa e prémios monetários?",
+      "answer": "Sim. Por cada 10 atletas inscritos em grupo ou equipa há uma inscrição de oferta. Todos recebem medalha e na Competição há prémios monetários para o top 3 geral M/F, medalhas por escalão e troféus por equipas."
+    }
+  ],
+  "short_description": "A Lynxrace Vouzela 2027 realiza-se a 13 de junho em Vouzela, Viseu, com OCR de 10 km, 5 km e Kids 2 km. Consulta preços, obstáculos, horários e inscrições!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-lynxrace-vouzela-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/01/694450619f995_417678222_890165573117272_2152374058396869119_n.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-lynxrace-vouzela-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-lynxrace-vouzela.webp"
   ],
   "categories": [
+    "kids",
     "run"
   ],
   "category_slugs": [
-    "corrida",
-    "obstaculos"
+    "obstaculos",
+    "ocr-kids"
   ],
   "circuits": [],
   "circuit_slugs": [],
-  "organizer": null,
+  "organizer": "LYNXRACE",
   "organizer_slugs": [],
   "location": {
     "name": "Vouzela, Viseu",
-    "street_address": "Vouzela, Viseu"
+    "street_address": null,
+    "locality": "Vouzela",
+    "region": "Viseu",
+    "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Misto com obstáculos técnicos",
+  "surface_type": "Terra batida, obstáculos e centro urbano",
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/lynxrace-vouzela-2026",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/lynxrace-vouzela-2026",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:21:58+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://stopandgo.net/events/lynxrace-vouzela-2027",
+  "results_url": null,
+  "regulations_url": "https://stopandgo.net/storage/events/lynxrace-vouzela-2027/regulamento_pt_v2_1795719923.pdf",
+  "modified_at": "2026-11-27T08:59:19+00:00",
+  "subevents": [
+    {
+      "name": "Competição 10 km (+30 obstáculos)",
+      "date": "2027-06-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/12/2026 a 31/12/2026)",
+          "price": "26,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (01/01/2027 a 30/04/2027)",
+          "price": "29,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (01/05/2027 a 03/06/2027)",
+          "price": "35,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Open 10 km (+30 obstáculos)",
+      "date": "2027-06-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/12/2026 a 31/12/2026)",
+          "price": "24,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (01/01/2027 a 30/04/2027)",
+          "price": "28,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (01/05/2027 a 03/06/2027)",
+          "price": "32,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Open 5 km (+20 obstáculos)",
+      "date": "2027-06-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/12/2026 a 31/12/2026)",
+          "price": "20,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (01/01/2027 a 30/04/2027)",
+          "price": "23,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (01/05/2027 a 03/06/2027)",
+          "price": "28,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Kids 2 km (+15 obstáculos)",
+      "date": "2027-06-13",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/12/2026 a 31/12/2026)",
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (01/01/2027 a 30/04/2027)",
+          "price": "15,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (01/05/2027 a 03/06/2027)",
+          "price": "16,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.7229086,
     "longitude": -8.1122167

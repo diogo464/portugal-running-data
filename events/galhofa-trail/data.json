@@ -1,17 +1,39 @@
 {
-  "id": 46995,
+  "id": 76898,
   "slug": "galhofa-trail",
   "url": "https://www.portugalrunning.com/eventos/galhofa-trail/",
-  "title": "Galhofa Trail 2026",
-  "date": "2026-01-25",
-  "date_start": "2026-01-25",
-  "date_end": null,
-  "description": "A Freguesia de Arcas, em Macedo de Cavaleiros, vai receber o Galhofa Trail, com uma corrida de 12 km e caminhada de 6 km, pelo meio da natureza e pela aldeia. O evento decorre no mesmo fim de semana que a Galhofa de Arcas, uma tradição ancestral dedicada aos Caretos.",
-  "faq": [],
-  "short_description": "Guia completo da Galhofa Trail 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/09/galhofa-trail-2026.webp",
+  "title": "Galhofa Trail 2027",
+  "date": "2027-01-17",
+  "date_start": "2027-01-17",
+  "date_end": "2027-01-17",
+  "description": "O Galhofa Trail 2027 (2ª edição) realiza-se no domingo, 17 de janeiro de 2027, na aldeia de Arcas, no concelho de Macedo de Cavaleiros (distrito de Bragança). Organizado pelo Núcleo de Costumes e Tradições de Arcas, com o apoio da Junta de Freguesia de Arcas e do Município de Macedo de Cavaleiros, o evento combina desporto, natureza e tradição transmontana.\n\nO programa integra três vertentes em percursos que misturam trilhos de terra batida e troços em asfalto: Trail 15 km (aberto a atletas federados e não federados a partir dos 18 anos), Mini Trail 6 km (para atletas até aos 18 anos) e Caminhada 6 km (aberta a todas as idades, incluindo crianças acompanhadas por um adulto).\n\nAs inscrições oficiais decorrem online com partida agendada para as 09:00, contando com o apoio operacional da GNR e dos Bombeiros Voluntários de Macedo de Cavaleiros. Consulta o regulamento oficial em PDF nesta página para todos os detalhes de participação e logística. Consulta o calendário nacional de provas de Trail Running em Portugal.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o Galhofa Trail 2027?",
+      "answer": "A 2ª edição do Galhofa Trail realiza-se no domingo, 17 de janeiro de 2027, na aldeia de Arcas, concelho de Macedo de Cavaleiros (distrito de Bragança), com partida às 09:00."
+    },
+    {
+      "question": "Quais são as distâncias disponíveis no Galhofa Trail 2027?",
+      "answer": "O evento inclui Trail de 15 km, Mini Trail de 6 km e Caminhada de 6 km, em percursos que combinam trilhos de terra batida e asfalto."
+    },
+    {
+      "question": "Quais são as idades de participação em cada distância?",
+      "answer": "O Trail de 15 km destina-se a maiores de 18 anos, o Mini Trail de 6 km a jovens até aos 18 anos e a Caminhada de 6 km está aberta a todas as idades (crianças acompanhadas por adulto)."
+    },
+    {
+      "question": "Quem organiza o Galhofa Trail 2027?",
+      "answer": "A organização pertence ao Núcleo de Costumes e Tradições de Arcas, com a colaboração da Junta de Freguesia de Arcas, Município de Macedo de Cavaleiros, GNR e Bombeiros Voluntários."
+    },
+    {
+      "question": "Onde posso consultar o regulamento oficial e inscrever-me?",
+      "answer": "O regulamento oficial em PDF e a ligação direta para as inscrições online encontram-se disponíveis nos botões oficiais desta página."
+    }
+  ],
+  "short_description": "O Galhofa Trail 2027 realiza-se a 17 de janeiro em Arcas, Macedo de Cavaleiros, com Trail 15 km, Mini Trail 6 km e Caminhada 6 km. Consulta o regulamento!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-galhofa-trail-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/09/galhofa-trail-2026.webp"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-galhofa-trail-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-galhofa-trail.webp"
   ],
   "categories": [
     "trail",
@@ -24,21 +46,43 @@
   ],
   "circuits": [],
   "circuit_slugs": [],
-  "organizer": null,
+  "organizer": "Núcleo de Costumes e Tradições de Arcas",
   "organizer_slugs": [],
   "location": {
     "name": "Arcas, Macedo de Cavaleiros",
-    "street_address": "Arcas, Macedo de Cavaleiros"
+    "street_address": "Arcas",
+    "locality": "Macedo de Cavaleiros",
+    "region": "Bragança",
+    "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Montanhoso",
+  "surface_type": "Terra batida, trilhos e asfalto",
   "logistics_support": null,
-  "event_url": "https://waitastart.com/galhofa-trail-2026/",
-  "registration_url": null,
-  "results_url": "https://waitastart.com/galhofa-trail-2026/",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:58:40+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://waitastart.com/evento/galhofa-trail-2027/",
+  "results_url": null,
+  "regulations_url": "https://waitastart.com/regulamentos/regulamento_trail_arcas_2027.pdf",
+  "modified_at": "2026-11-27T08:51:14+00:00",
+  "subevents": [
+    {
+      "name": "Trail 15 km",
+      "date": "2027-01-17",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "Mini Trail 6 km",
+      "date": "2027-01-17",
+      "time": "09:00",
+      "pricing": []
+    },
+    {
+      "name": "Caminhada 6 km",
+      "date": "2027-01-17",
+      "time": "09:00",
+      "pricing": []
+    }
+  ],
   "coordinates": {
     "latitude": 41.6394324,
     "longitude": -7.044467099999999

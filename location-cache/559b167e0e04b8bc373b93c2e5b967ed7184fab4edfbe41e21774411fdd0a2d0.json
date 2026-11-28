@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "request": {
+    "address": "moura, beja, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Moura",
+            "short_name": "Moura",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "São João Baptista",
+            "short_name": "São João Baptista",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Moura",
+            "short_name": "Moura",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Moura, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.2293663,
+              "lng": -7.3133293
+            },
+            "southwest": {
+              "lat": 38.0200767,
+              "lng": -7.532777200000001
+            }
+          },
+          "location": {
+            "lat": 38.1426988,
+            "lng": -7.4512581
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.2293663,
+              "lng": -7.3133293
+            },
+            "southwest": {
+              "lat": 38.0200767,
+              "lng": -7.532777200000001
+            }
+          }
+        },
+        "place_id": "ChIJCYqlfobAEA0RpIfEV3Xm3rs",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Moura",
+            "short_name": "Moura",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Beja",
+            "short_name": "Beja",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Moura, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 38.331146,
+              "lng": -6.986829699999999
+            },
+            "southwest": {
+              "lat": 37.9606065,
+              "lng": -7.532777200000001
+            }
+          },
+          "location": {
+            "lat": 38.1314891,
+            "lng": -7.3084571
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 38.331146,
+              "lng": -6.986829699999999
+            },
+            "southwest": {
+              "lat": 37.9606065,
+              "lng": -7.532777200000001
+            }
+          }
+        },
+        "place_id": "ChIJ95xjI2-_EA0RMTGZTXvyyWc",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

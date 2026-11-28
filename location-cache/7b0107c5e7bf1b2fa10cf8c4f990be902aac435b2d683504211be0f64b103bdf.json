@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "request": {
+    "address": "vouzela, viseu, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Vouzela",
+            "short_name": "Vouzela",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "União das freguesias de Vouzela e Paços de Vilharigues",
+            "short_name": "União das freguesias de Vouzela e Paços de Vilharigues",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Vouzela",
+            "short_name": "Vouzela",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Viseu",
+            "short_name": "Viseu",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Vouzela, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 40.7355094,
+              "lng": -8.086348599999999
+            },
+            "southwest": {
+              "lat": 40.7123519,
+              "lng": -8.1293016
+            }
+          },
+          "location": {
+            "lat": 40.7229086,
+            "lng": -8.1122167
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 40.7355094,
+              "lng": -8.086348599999999
+            },
+            "southwest": {
+              "lat": 40.7123519,
+              "lng": -8.1293016
+            }
+          }
+        },
+        "place_id": "ChIJfWCIebdBIw0RtOR-hS9CMuk",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

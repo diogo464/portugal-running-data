@@ -1,17 +1,39 @@
 {
-  "id": 47728,
+  "id": 76865,
   "slug": "trail-trilhos-dos-cornos",
   "url": "https://www.portugalrunning.com/eventos/trail-trilhos-dos-cornos/",
-  "title": "Trail Trilhos dos Cornos 2026",
-  "date": "2026-03-01",
-  "date_start": "2026-03-01",
-  "date_end": null,
-  "description": "O IV Trail Trilhos dos Cornos será realizado no dia 01 de Março de 2026, na Aldeia de Adões, Freguesia de Barcouço e Município da Mealhada.\n\nÉ uma prova que vai percorrer trilhos e caminhos em locais rurais e florestais, sendo organizada pela equipa de Trail Adões Trail e contando com o apoio do Centro Cultural e Recreativo de Adões, do Município da Mealhada, da junta de freguesia de Barcouço, da União de Freguesias de Trouxemil e Torre Vilela e de diversos patrocinadores. Este evento será composto por um Trail Curto com cerca de 20km (Circuito Nacional de Trail Sprint Série 100), um Mini Trail com cerca de 13Km e por uma Caminhada com cerca de 10kms.",
-  "faq": [],
-  "short_description": "Guia completo da Trail Trilhos dos Cornos 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2024/12/470568356_925611839694049_1824349871393281723_n-1.jpg",
+  "title": "V Trail Trilhos dos Cornos 2027",
+  "date": "2027-03-21",
+  "date_start": "2027-03-21",
+  "date_end": "2027-03-21",
+  "description": "O V Trail Trilhos dos Cornos 2027 realiza-se no domingo, 21 de março de 2027, em Adões, Barcouço (concelho da Mealhada, distrito de Aveiro), com partida e chegada no Centro Cultural e Recreativo de Adões. A prova é organizada pelo Adões Trail.\n\nO programa conta com duas provas competitivas e uma caminhada, todas com tempo limite de 4 horas: Trail Curto 21 km (cerca de 1100 m D+, partida às 09:00, maiores de 18 anos), Mini Trail 14 km (cerca de 550 m D+, partida às 09:30, a partir dos 16 anos com autorização) e Caminhada 10 km (cerca de 300 m D+, partida às 09:45, sem classificação, para todas as idades).\n\nAs inscrições decorrem em duas fases até às 23:59 de 14 de março de 2027 (1ª fase de 1 de dezembro a 31 de janeiro e 2ª fase a partir de 1 de fevereiro), com oferta da 11ª inscrição em grupos de 10 atletas. A inscrição inclui dorsal, seguro, abastecimentos, assistência médica, cronometragem, fotografias, medalha finisher, bolo de cornos, kit do atleta, reforço final, banho quente e uma bebida (extras opcionais: refeição 2,00 € e t-shirt personalizada 6,50 €). Secretariado no CCR de Adões no sábado, 20 de março (14:30–21:00) e domingo, 21 de março (07:00–09:30). Explora também o calendário das melhores Meias Maratonas em Portugal e prepara a tua prova na Calculadora de Ritmo (Pace).",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza o V Trail Trilhos dos Cornos 2027?",
+      "answer": "Realiza-se no domingo, 21 de março de 2027, em Adões, Barcouço (Mealhada, Aveiro), com partida e chegada no Centro Cultural e Recreativo de Adões."
+    },
+    {
+      "question": "Quais são as distâncias, desníveis e horários de partida?",
+      "answer": "O evento inclui Trail Curto 21 km (1100 m D+, 09:00), Mini Trail 14 km (550 m D+, 09:30) e Caminhada 10 km (300 m D+, 09:45), todos com tempo limite de 4 horas."
+    },
+    {
+      "question": "Quais são os preços e o prazo limite de inscrição?",
+      "answer": "As inscrições encerram a 14 de março de 2027 (23:59) em duas fases: Trail Curto (18 € / 21 €), Mini Trail (14 € / 17 €) e Caminhada (12 € / 15 €). Extras opcionais: refeição (2,00 €) e t-shirt personalizada (6,50 €)."
+    },
+    {
+      "question": "Onde e quando posso levantar o dorsal?",
+      "answer": "O levantamento do dorsal decorre no Centro Cultural e Recreativo de Adões no sábado, 20 de março (14:30–21:00) e no domingo, 21 de março (07:00–09:30), com documento de identificação."
+    },
+    {
+      "question": "Qual o material obrigatório no Trail Curto e o que inclui a inscrição?",
+      "answer": "No Trail Curto 21 km é obrigatório telemóvel funcional, manta térmica, apito e reservatório de água (mínimo 500 ml). A inscrição inclui dorsal, seguro, abastecimentos, medalha finisher, bolo de cornos, reforço final, banho quente e bebida."
+    }
+  ],
+  "short_description": "O V Trail Trilhos dos Cornos 2027 realiza-se a 21 de março em Barcouço, Mealhada, com 21 km, 14 km e Caminhada 10 km. Consulta percursos, preços e inscrições!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-trilhos-dos-cornos-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2024/12/470568356_925611839694049_1824349871393281723_n-1.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-trail-trilhos-dos-cornos-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-trail-trilhos-dos-cornos.webp"
   ],
   "categories": [
     "trail",
@@ -25,21 +47,82 @@
   ],
   "circuits": [],
   "circuit_slugs": [],
-  "organizer": null,
+  "organizer": "Adões Trail",
   "organizer_slugs": [],
   "location": {
     "name": "Barcouço, Mealhada",
-    "street_address": "Barcouço, Mealhada"
+    "street_address": "Barcouço",
+    "locality": "Mealhada",
+    "region": "Aveiro",
+    "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Montanhoso (até 1100 m D+)",
+  "surface_type": "Trilhos florestais e caminhos rurais",
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/iv-trail-trilhos-dos-cornos",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/iv-trail-trilhos-dos-cornos",
-  "regulations_url": null,
-  "modified_at": "2026-08-23T21:54:27+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://stopandgo.net/events/v-trail-trilhos-dos-cornos-2027",
+  "results_url": null,
+  "regulations_url": "https://stopandgo.net/storage/events/v-trail-trilhos-dos-cornos-2027/regulamento_pt_1795716662.pdf",
+  "modified_at": "2026-11-27T08:36:20+00:00",
+  "subevents": [
+    {
+      "name": "Trail Curto 21 km (1100 m D+)",
+      "date": "2027-03-21",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/12/2026 a 31/01/2027)",
+          "price": "18,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (01/02/2027 a 14/03/2027)",
+          "price": "21,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Mini Trail 14 km (550 m D+)",
+      "date": "2027-03-21",
+      "time": "09:30",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/12/2026 a 31/01/2027)",
+          "price": "14,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (01/02/2027 a 14/03/2027)",
+          "price": "17,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Caminhada 10 km (300 m D+)",
+      "date": "2027-03-21",
+      "time": "09:45",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/12/2026 a 31/01/2027)",
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (01/02/2027 a 14/03/2027)",
+          "price": "15,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
     "latitude": 40.3036115,
     "longitude": -8.4744146

@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "request": {
+    "address": "interseção da rua do loural com o largo dos 13, bajouca de cima (bajouca, leiria), leiria, pt",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Rua do Loural",
+            "short_name": "R. do Loural",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Bajouca",
+            "short_name": "Bajouca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bajouca",
+            "short_name": "Bajouca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "R. do Loural, Bajouca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.893506,
+              "lng": -8.77841
+            },
+            "southwest": {
+              "lat": 39.88229219999999,
+              "lng": -8.780475899999999
+            }
+          },
+          "location": {
+            "lat": 39.8878471,
+            "lng": -8.7792261
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.893506,
+              "lng": -8.778093969708497
+            },
+            "southwest": {
+              "lat": 39.88229219999999,
+              "lng": -8.780791930291501
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJKVq863BsIg0RZYoX_LJFKzc",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "address_components": [
+          {
+            "long_name": "Largo dos 13",
+            "short_name": "Largo dos 13",
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "long_name": "Bajouca",
+            "short_name": "Bajouca",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Bajouca",
+            "short_name": "Bajouca",
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Leiria",
+            "short_name": "Leiria",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Portugal",
+            "short_name": "PT",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Largo dos 13, Bajouca, Portugal",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 39.8935845,
+              "lng": -8.7775492
+            },
+            "southwest": {
+              "lat": 39.8925756,
+              "lng": -8.7796151
+            }
+          },
+          "location": {
+            "lat": 39.8929915,
+            "lng": -8.7785593
+          },
+          "location_type": "GEOMETRIC_CENTER",
+          "viewport": {
+            "northeast": {
+              "lat": 39.8944290302915,
+              "lng": -8.777233169708497
+            },
+            "southwest": {
+              "lat": 39.89173106970851,
+              "lng": -8.779931130291502
+            }
+          }
+        },
+        "partial_match": true,
+        "place_id": "ChIJkbBltXdsIg0RJDmH8LCZjko",
+        "types": [
+          "route"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}

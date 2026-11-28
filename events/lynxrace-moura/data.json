@@ -1,17 +1,39 @@
 {
-  "id": 47749,
+  "id": 76860,
   "slug": "lynxrace-moura",
   "url": "https://www.portugalrunning.com/eventos/lynxrace-moura/",
-  "title": "Lynxrace Moura 2026",
-  "date": "2026-03-22",
-  "date_start": "2026-03-22",
-  "date_end": null,
-  "description": "A LYNX MOURA é a nossa prova alentejana. Começa e acaba no Castelo de Moura e passa por trilhos inspiradores da paisagem raiana e os atletas vão ser testados ao longo de um percurso que passa por olivais, trilhos íngremes, uma ribeira, uma cascata e piscina. Esta LYNX também é uma etapa da LIGA OCR 2026 da FPOCR. A LYNX MOURA 2026 é uma Corrida de Obstáculos, patrocinada pela Câmara Municipal de Moura, com três distâncias: +2Km (KIDS); +5 Km (FUN), +10 Km (competição e FUN).",
-  "faq": [],
-  "short_description": "Guia completo da Lynxrace Moura 2026. Consulta datas, percurso, altimetria e inscrições oficiais no portal Portugal Running.",
-  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/01/69444eff1b855_417678222_890165573117272_2152374058396869119_n.jpg",
+  "title": "Lynxrace Moura 2027",
+  "date": "2027-03-21",
+  "date_start": "2027-03-21",
+  "date_end": "2027-03-21",
+  "description": "A Lynxrace Moura 2027 realiza-se no domingo, 21 de março de 2027, com partida e chegada no icónico Castelo de Moura (concelho de Moura, distrito de Beja), integrando o calendário oficial do Circuito LYNX 2027. A organização está a cargo da LYNXRACE.\n\nO programa de corrida de obstáculos (OCR) divide-se em quatro variantes: Competição 10 km (+30 obstáculos obrigatórios, sistema de 3 pulseiras e prémios monetários), Open 10 km (+30 obstáculos, cronometrada sem competição), Open 5 km (+20 obstáculos, cronometrada sem competição) e Kids 2 km (+15 obstáculos, dos 6 aos 12 anos). As partidas decorrem em vagas a partir das 09:00 (briefing da Competição às 08:40).\n\nAs inscrições decorrem em três fases até às 23:59 de 10 de março de 2027 (1ª fase a partir de 1 de dezembro de 2026, 2ª fase a 1 de janeiro de 2027 e 3ª fase a 1 de fevereiro de 2027), com oferta de 1 inscrição por cada 10 atletas em grupo. O levantamento do dorsal funciona no sábado, 20 de março (15:00–17:00) e no domingo, 21 de março (07:30–10:00). Todos os finalistas recebem medalha, com prémios monetários para o top 3 geral M/F na Competição e abastecimentos de água e fruta. Descobre mais provas no guia de Corridas de 10 km e calcula o teu ritmo na Calculadora de Pace.",
+  "faq": [
+    {
+      "question": "Quando e onde se realiza a Lynxrace Moura 2027?",
+      "answer": "A prova realiza-se no domingo, 21 de março de 2027, com partida e chegada no Castelo de Moura (distrito de Beja). O briefing da Competição 10 km é às 08:40 e a primeira vaga parte às 09:00."
+    },
+    {
+      "question": "Quais são as distâncias e obstáculos disponíveis?",
+      "answer": "O evento inclui Competição 10 km (+30 obstáculos), Open 10 km (+30 obstáculos), Open 5 km (+20 obstáculos) e Kids 2 km (+15 obstáculos, dos 6 aos 12 anos, com opção de adulto acompanhante por 10,00 €)."
+    },
+    {
+      "question": "Quais são as fases de preços e o prazo limite de inscrição?",
+      "answer": "As inscrições encerram a 10 de março de 2027 (23:59) e dividem-se em 3 fases (dezembro, janeiro e fevereiro/março): Competição 10 km (26 € / 29 € / 35 €), Open 10 km (24 € / 28 € / 32 €), Open 5 km (20 € / 23 € / 28 €) e Kids 2 km (12 € / 15 € / 16 €)."
+    },
+    {
+      "question": "Onde e quando posso efetuar o levantamento do dorsal?",
+      "answer": "O levantamento do dorsal decorre na véspera (sábado, 20 de março) das 15:00 às 17:00 e no dia da prova (domingo, 21 de março) das 07:30 às 10:00."
+    },
+    {
+      "question": "Como funcionam as penalizações e os prémios na Competição?",
+      "answer": "Na Competição 10 km todos os obstáculos são obrigatórios (sistema de 3 pulseiras; perder mais de 2 exclui dos pódios). Todos os participantes recebem medalha e há prémios monetários para os 3 primeiros da geral M/F, medalhas por escalão e troféus por equipas."
+    }
+  ],
+  "short_description": "A Lynxrace Moura 2027 realiza-se a 21 de março no Castelo de Moura, Beja, com OCR de 10 km, 5 km e Kids 2 km. Consulta preços, obstáculos e inscrições oficiais!",
+  "image": "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-lynxrace-moura-2027.webp",
   "images": [
-    "https://www.portugalrunning.com/wp-content/uploads/2026/01/69444eff1b855_417678222_890165573117272_2152374058396869119_n.jpg"
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/discover-lynxrace-moura-2027.webp",
+    "https://www.portugalrunning.com/wp-content/uploads/2026/11/cartaz-lynxrace-moura.webp"
   ],
   "categories": [
     "kids",
@@ -23,23 +45,127 @@
   ],
   "circuits": [],
   "circuit_slugs": [],
-  "organizer": null,
+  "organizer": "LYNXRACE",
   "organizer_slugs": [],
   "location": {
     "name": "Moura, Beja",
-    "street_address": "Moura, Beja"
+    "street_address": null,
+    "locality": "Moura",
+    "region": "Beja",
+    "country": "PT"
   },
-  "terrain_profile": null,
-  "surface_type": null,
+  "terrain_profile": "Misto com obstáculos técnicos",
+  "surface_type": "Terra batida, obstáculos e zona histórica",
   "logistics_support": null,
-  "event_url": "https://stopandgo.net/events/lynxrace-moura-2026",
-  "registration_url": null,
-  "results_url": "https://stopandgo.net/events/lynxrace-moura-2026",
-  "regulations_url": null,
-  "modified_at": "2026-10-29T18:43:50+00:00",
-  "subevents": [],
+  "event_url": null,
+  "registration_url": "https://stopandgo.net/events/lynxrace-moura-2027",
+  "results_url": null,
+  "regulations_url": "https://stopandgo.net/storage/events/lynxrace-moura-2027/regulamento_pt_v2_1795719923.pdf",
+  "modified_at": "2026-11-27T08:58:55+00:00",
+  "subevents": [
+    {
+      "name": "Competição 10 km (+30 obstáculos)",
+      "date": "2027-03-21",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/12/2026 a 31/12/2026)",
+          "price": "26,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (01/01/2027 a 31/01/2027)",
+          "price": "29,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (01/02/2027 a 10/03/2027)",
+          "price": "35,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Open 10 km (+30 obstáculos)",
+      "date": "2027-03-21",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/12/2026 a 31/12/2026)",
+          "price": "24,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (01/01/2027 a 31/01/2027)",
+          "price": "28,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (01/02/2027 a 10/03/2027)",
+          "price": "32,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Open 5 km (+20 obstáculos)",
+      "date": "2027-03-21",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/12/2026 a 31/12/2026)",
+          "price": "20,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (01/01/2027 a 31/01/2027)",
+          "price": "23,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (01/02/2027 a 10/03/2027)",
+          "price": "28,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    },
+    {
+      "name": "Kids 2 km (+15 obstáculos)",
+      "date": "2027-03-21",
+      "time": "09:00",
+      "pricing": [
+        {
+          "name": "1ª Fase (01/12/2026 a 31/12/2026)",
+          "price": "12,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "2ª Fase (01/01/2027 a 31/01/2027)",
+          "price": "15,00 €",
+          "until": null,
+          "after": null
+        },
+        {
+          "name": "3ª Fase (01/02/2027 a 10/03/2027)",
+          "price": "16,00 €",
+          "until": null,
+          "after": null
+        }
+      ]
+    }
+  ],
   "coordinates": {
-    "latitude": 38.15,
-    "longitude": -7.469721999999999
+    "latitude": 38.1426988,
+    "longitude": -7.4512581
   }
 }

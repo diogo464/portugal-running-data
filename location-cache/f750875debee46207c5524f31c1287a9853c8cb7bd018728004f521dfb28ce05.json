@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "request": {
+    "address": "zurique, suíça, ch",
+    "language": "pt"
+  },
+  "response": {
+    "results": [
+      {
+        "address_components": [
+          {
+            "long_name": "Zurique",
+            "short_name": "Zurique",
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "long_name": "distrito de Zurique",
+            "short_name": "distrito de Zurique",
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Zurique",
+            "short_name": "ZH",
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "long_name": "Suíça",
+            "short_name": "CH",
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "formatted_address": "Zurique, Suíça",
+        "geometry": {
+          "bounds": {
+            "northeast": {
+              "lat": 47.4346651,
+              "lng": 8.625452899999999
+            },
+            "southwest": {
+              "lat": 47.32021839999999,
+              "lng": 8.4480183
+            }
+          },
+          "location": {
+            "lat": 47.3768866,
+            "lng": 8.541694
+          },
+          "location_type": "APPROXIMATE",
+          "viewport": {
+            "northeast": {
+              "lat": 47.4346651,
+              "lng": 8.625452899999999
+            },
+            "southwest": {
+              "lat": 47.32021839999999,
+              "lng": 8.4480183
+            }
+          }
+        },
+        "place_id": "ChIJGaK-SZcLkEcRA9wf5_GNbuY",
+        "types": [
+          "locality",
+          "political"
+        ]
+      }
+    ],
+    "status": "OK"
+  }
+}
